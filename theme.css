@@ -191,16 +191,13 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .cap:hover{background:var(--stone)}
 .cap:focus-visible{outline-offset:-4px}
 .cap-i{display:block;font-size:1.3rem;margin-bottom:12px}
-/* Six icônes en céramique : elles remplacent le tracé, le pictogramme d'origine reste dans le texte */
-.cap:is([data-arg=coran],[data-arg=sira],[data-arg=anbiya],[data-arg=hadith],[data-arg=fiqh],[data-arg=aqida]) .cap-i{height:40px;margin-bottom:10px}
-.cap[data-arg=coran]{--relief:url(assets/icones/coran.webp)}
-.cap[data-arg=sira]{--relief:url(assets/icones/sira.webp)}
-.cap[data-arg=anbiya]{--relief:url(assets/icones/anbiya.webp)}
-.cap[data-arg=hadith]{--relief:url(assets/icones/hadith.webp)}
-.cap[data-arg=fiqh]{--relief:url(assets/icones/fiqh.webp)}
-.cap[data-arg=aqida]{--relief:url(assets/icones/aqida.webp)}
-.cap:is([data-arg=coran],[data-arg=sira],[data-arg=anbiya],[data-arg=hadith],[data-arg=fiqh],[data-arg=aqida]) .e-ico{display:block;width:40px;height:40px}
-.cap:is([data-arg=coran],[data-arg=sira],[data-arg=anbiya],[data-arg=hadith],[data-arg=fiqh],[data-arg=aqida]) .e-ico::before{background:var(--relief) center/contain no-repeat;-webkit-mask:none;mask:none}
+/* Formes en céramique : theme.js choisit l'image, le pictogramme d'origine reste dans le texte */
+.e-ico.e-relief{width:28px;height:28px;vertical-align:-.45em}
+.e-ico.e-relief::before{background:var(--relief) center/contain no-repeat;-webkit-mask:none;mask:none}
+.cap-i:has(.e-relief){height:40px;margin-bottom:10px}
+.cap-i .e-relief{display:block;width:40px;height:40px}
+.sug-e .e-relief,.sug-sec .e-relief{width:32px;height:32px}
+.sug-e:has(.e-relief){padding-top:0}
 .cap-t{font-size:.98rem;font-weight:550;line-height:1.35;color:var(--ink)}
 .cap-d{font-size:.82rem;line-height:1.55;color:var(--ink-2);margin-top:4px}
 

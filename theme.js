@@ -50,6 +50,17 @@
     "⚠": "<path d='m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3'/><path d='M12 9v4'/><path d='M12 17h.01'/>"
   };
   const TARGETS = '.cap-i,.sug-e,.cat-ico,.folder-ico,.recent-ico,.recent-save,.vp-ico,#accBtn>span[aria-hidden],.sug-sec,.detail-label,.detail-hadith-title,.detail-isnad-label,.src-card-era,.src-card-more,.ask-cat-btn,.m-ai-badge,.m-act,.mc-btn,#modalTitle,.cat-intro,.qibla-block-title,.qibla-activate-btn,.qibla-btn,.loc-btn,.trad-loading,.prayer-empty,.m-err .m-av';
+  // ── FORMES EN CÉRAMIQUE ── assets/icones/<nom>.webp ; les petites étiquettes gardent leur tracé, plus lisible
+  const RELIEF = { "📖": "coran", "🕌": "sira", "⭐": "anbiya", "📜": "hadith", "⚖": "fiqh", "🌙": "aqida", "💎": "diamant", "🌿": "feuille", "🔗": "chaine", "🌟": "khatam", "✨": "eclat", "☝": "doigt", "💧": "goutte", "📿": "perles", "🤲": "dua", "🕋": "kaaba", "📚": "livres", "🧭": "boussole", "👤": "personne", "📁": "dossier", "📂": "dossier" };
+  // Questions de l'accueil dont le pictogramme n'illustrait pas le sujet
+  const SUJET = { salat: 'tapis', zakat: 'pieces', sawm: 'lanterne', hajj: 'kaaba', prophet: 'sira' };
+  const EN_RELIEF = '.cap-i,.sug-e,.sug-sec,.cat-ico,.folder-ico,.recent-ico,#accBtn>span,#modalTitle';
+  const forme = (el, e) => {
+    if (!el.matches(EN_RELIEF)) return '';
+    const sug = el.matches('.sug-e') && el.closest('.sug');
+    if (sug && e === '🕋' && sug.dataset.arg === 'chahada') return 'hadith';
+    return (sug && SUJET[sug.dataset.arg]) || RELIEF[e] || '';
+  };
   const uri = {};
   const mask = e => uri[e] || (uri[e] = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='#000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'>${ICONS[e]}</svg>`)}")`);
   const LEAD = new RegExp('^(\\s*)(' + Object.keys(ICONS).join('|') + ')(\\uFE0F?)', 'u');
@@ -63,6 +74,8 @@
       const s = document.createElement('span');
       s.className = 'e-ico'; s.textContent = m[2] + m[3];
       s.style.setProperty('--ico', mask(m[2]));
+      const nom = forme(el, m[2]);
+      if (nom) { s.classList.add('e-relief'); s.style.setProperty('--relief', `url("${new URL(`assets/icones/${nom}.webp`, document.baseURI)}")`); }
       first.data = first.data.slice(m[0].length);
       el.insertBefore(s, first); if (m[1]) s.before(m[1]);
     });
