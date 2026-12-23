@@ -48,6 +48,20 @@ test('les noms propres du catalogue sont ceux des sources ; les nombres annoncé
   assert.equal(nombres.sources, 82); assert.equal(nombres.hadiths, 35); assert.equal(CODES.length, 22);
   for (const c of fichiers) { const t = json(`langues/${c}.json`); for (const k of ['status', 'mTitle']) if (t[k]) assert.ok(t[k].includes('{n}'), `${c} ${k}`); if (t.compte?.intro) assert.ok(t.compte.intro.includes('{n}'), c); }
 });
+test('dates, durées et ponctuation s\'écrivent dans la langue', () => {
+  const j = new Date(2026, 11, 23);
+  assert.equal(N.date('ha', j), '23 ga Disamba, 2026'); assert.equal(N.date('ur', j), '23 دسمبر، 2026'); assert.equal(N.date('fa', j), '۲۳ دسامبر ۲۰۲۶');
+  assert.equal(N.duree('fa', 539), '۸ ساعت و ۵۹ دقیقه'); assert.equal(N.duree('tr', 45), '45 dk'); assert.equal(N.duree('fr', 539), '8h 59min');
+  for (const c of CODES) { const d = N.LANGUES[c].duree; if (d) { const [a, b] = d.split('|'); assert.ok(/\{h\}.*\{m\}/.test(a) && /\{m\}/.test(b) && !b.includes('{h}'), c); } }
+  assert.deepEqual(['fr', 'ur', 'zh-Hans', 'de'].map(N.deuxPoints), ['\u00a0: ', ': ', '：', ': ']);
+});
+test('les 114 sourates portent un nom et un sens dans chaque langue, dans son écriture', () => {
+  const ECRITURE = { ur: 'Arabic', fa: 'Arabic', bn: 'Bengali', hi: 'Devanagari', ru: 'Cyrillic', 'zh-Hans': 'Han', 'zh-Hant': 'Han' };
+  for (const f of readdirSync(chemin('contenus/sourates'))) {
+    const c = f.slice(0, -5), l = json('contenus/sourates/' + f); assert.equal(l.length, 114, c); assert.equal(new Set(l.map(x => x[0])).size, 114, c);
+    for (const [nom, sens] of l) { assert.ok(new RegExp(`^[\\p{Script=${ECRITURE[c] || 'Latin'}}\\p{M}\\s()'\u200c-]+$`, 'u').test(nom), `${c} : ${nom}`); assert.ok(sens && sens === sens.trim() && !/[<>"]/.test(sens), `${c} : ${nom}`); }
+  }
+});
 test('le serveur reçoit les fichiers dont il a besoin', () => {
   const { functions } = json('vercel.json');
   for (const [f, o] of Object.entries(functions)) { assert.ok(o.includeFiles.length <= 256, f); const l = new Set(globSync(o.includeFiles, { cwd: new URL('..', import.meta.url).pathname })); for (const c of fichiers) assert.ok(l.has(`langues/${c}.json`), f + ' ' + c); assert.ok(l.has('langues/glossaire.json')); }

@@ -96,7 +96,7 @@ async function villesDuMonde(q, langue, L) {
 export function ouvrir(corps, { langue, L, reglages, garder, decrire, toast }) {
   const p = L.priere, b = L.boussole, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s), points = p.points;
   const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, nomDe = l => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
-  const duree = h => { const m = Math.round(h * 60), u = (n, unit) => N.nombre(langue, n, { style: 'unit', unit, unitDisplay: 'narrow' }); return (m >= 60 ? u(Math.floor(m / 60), 'hour') + ' ' : '') + u(m % 60, 'minute'); };
+  const duree = h => N.duree(langue, Math.round(h * 60));
   corps.innerHTML = `<div class="prayer-view"><div class="loc-search"><input type="text" class="loc-input" id="locInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}" value="${reglages.loc ? esc(nomDe(reglages.loc)) : ''}"><button class="loc-btn" type="button" aria-label="${esc(p.useGeo)}" title="${esc(p.useGeo)}">📍</button></div><div class="loc-results" id="locResults" aria-live="polite"></div><div id="prayerContent">${reglages.loc ? '' : `<div class="prayer-empty">🕌<br>${esc(p.noLoc)}</div>`}</div></div>`;
   const vue = corps.firstElementChild, champ = vue.querySelector('input'), liste = vue.querySelector('.loc-results'), fond = vue.querySelector('#prayerContent');
   let trouvees = [], attente = 0, tour = 0;

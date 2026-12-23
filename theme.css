@@ -409,6 +409,8 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .clr-btn{position:absolute;inset-inline-end:4px;bottom:5px;width:44px;height:44px;background:none;border:0;font-size:1rem;color:var(--ink-2);visibility:hidden}
 #qi:placeholder-shown{padding-inline-end:12px}
 #qi::placeholder{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:374px){#qi::placeholder{font-size:15px}}
+@media(max-width:339px){#qi::placeholder{font-size:13px}}
 #qi:not(:placeholder-shown)~.clr-btn{visibility:visible}
 .send-btn{width:54px;height:54px;flex-shrink:0;border-radius:var(--r2);display:grid;place-items:center}
 .send-btn svg{width:21px;height:21px}

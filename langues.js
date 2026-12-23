@@ -8,6 +8,7 @@
   // consulter : édition à lire sur QuranEnc.com, dont la reprise n'est pas encore autorisée
   // secours : langues affichées, dans l'ordre, quand un texte n'existe pas encore dans celle-ci
   // loc : réglage de date et de nombre ; chiffres : premier chiffre (le zéro) de la langue ; point : son point final
+  // duree : « 8 heures 59 minutes », puis les minutes seules, quand l'écriture du navigateur est trop abrégée ; mois et jour : pour le haoussa, que les navigateurs ne connaissent pas
   const LANGUES = {
     fr: { nom: 'Français', etat: 'publiee', coran: 'fr', secours: [], loc: 'fr-FR' },
     en: { nom: 'English', etat: 'publiee', coran: 'en', secours: ['fr'], loc: 'en-GB' },
@@ -16,20 +17,20 @@
     pt: { nom: 'Português', etat: 'publiee', coran: 'pt', secours: ['es'], loc: 'pt-BR' },
     id: { nom: 'Bahasa Indonesia', etat: 'relecture', coran: 'id', secours: ['ms', 'en'], loc: 'id-ID' },
     ur: { nom: 'اردو', court: 'اردو', rtl: true, point: '۔', etat: 'relecture', coran: 'ur', secours: ['en'], loc: 'ur-PK-u-nu-latn' },
-    bn: { nom: 'বাংলা', court: 'বাংলা', point: '।', etat: 'relecture', coran: 'bn', secours: ['en'], loc: 'bn-BD', chiffres: 0x9e6 },
+    bn: { nom: 'বাংলা', court: 'বাংলা', point: '।', etat: 'relecture', coran: 'bn', secours: ['en'], loc: 'bn-BD', chiffres: 0x9e6, duree: '{h} ঘণ্টা {m} মিনিট|{m} মিনিট' },
     ms: { nom: 'Bahasa Melayu', etat: 'relecture', coran: null, secours: ['id', 'en'], loc: 'ms-MY' },
-    ha: { nom: 'Hausa', etat: 'relecture', coran: 'ha', secours: ['en'], loc: 'ha-NG' },
-    hi: { nom: 'हिन्दी', court: 'हिन्दी', point: '।', etat: 'relecture', coran: 'hi', secours: ['en'], loc: 'hi-IN-u-nu-latn' },
-    tr: { nom: 'Türkçe', etat: 'relecture', coran: 'tr', secours: ['en'], loc: 'tr-TR' },
-    fa: { nom: 'فارسی', court: 'فارسی', rtl: true, etat: 'relecture', coran: 'fa', secours: ['en'], loc: 'fa-IR-u-ca-gregory', chiffres: 0x6f0 },
+    ha: { nom: 'Hausa', etat: 'relecture', coran: 'ha', secours: ['en'], loc: 'ha-NG', duree: 'awa {h} da minti {m}|minti {m}', jour: '{j} ga {m}, {a}', mois: 'Janairu Faburairu Maris Afirilu Mayu Yuni Yuli Agusta Satumba Oktoba Nuwamba Disamba' },
+    hi: { nom: 'हिन्दी', court: 'हिन्दी', point: '।', etat: 'relecture', coran: 'hi', secours: ['en'], loc: 'hi-IN-u-nu-latn', duree: '{h} घंटे {m} मिनट|{m} मिनट' },
+    tr: { nom: 'Türkçe', etat: 'relecture', coran: 'tr', secours: ['en'], loc: 'tr-TR', duree: '{h} sa {m} dk|{m} dk' },
+    fa: { nom: 'فارسی', court: 'فارسی', rtl: true, etat: 'relecture', coran: 'fa', secours: ['en'], loc: 'fa-IR-u-ca-gregory', chiffres: 0x6f0, duree: '{h} ساعت و {m} دقیقه|{m} دقیقه' },
     sw: { nom: 'Kiswahili', etat: 'relecture', coran: 'sw', secours: ['en'], loc: 'sw-TZ' },
     bm: { nom: 'Bamanankan', etat: 'ebauche', coran: null, secours: ['fr'], loc: 'fr-FR' },
     snk: { nom: 'Sooninkanxanne', etat: 'ebauche', coran: null, secours: ['fr'], loc: 'fr-FR' },
-    'zh-Hans': { nom: '简体中文', court: '简体', point: '。', etat: 'relecture', coran: 'zh-Hans', secours: ['en'], loc: 'zh-CN' },
+    'zh-Hans': { nom: '简体中文', court: '简体', point: '。', etat: 'relecture', coran: 'zh-Hans', secours: ['en'], loc: 'zh-CN', duree: '{h} 小时 {m} 分钟|{m} 分钟' },
     'zh-Hant': { nom: '繁體中文', court: '繁體', point: '。', etat: 'relecture', coran: null, secours: ['zh-Hans', 'en'], loc: 'zh-TW' },
     ru: { nom: 'Русский', etat: 'relecture', coran: null, consulter: 'russian_rwwad', secours: ['en'], loc: 'ru-RU' },
-    de: { nom: 'Deutsch', etat: 'relecture', coran: 'de', secours: ['en'], loc: 'de-DE' },
-    nl: { nom: 'Nederlands', etat: 'relecture', coran: 'nl', secours: ['en'], loc: 'nl-NL' },
+    de: { nom: 'Deutsch', etat: 'relecture', coran: 'de', secours: ['en'], loc: 'de-DE', duree: '{h} Std. {m} Min.|{m} Min.' },
+    nl: { nom: 'Nederlands', etat: 'relecture', coran: 'nl', secours: ['en'], loc: 'nl-NL', duree: '{h} uur {m} min|{m} min' },
     it: { nom: 'Italiano', etat: 'relecture', coran: null, consulter: 'italian_rwwad', secours: ['en'], loc: 'it-IT' }
   };
   const CODES = Object.keys(LANGUES);
@@ -49,10 +50,17 @@
   const dire = (c, t, v = {}) => String(t).replace(/\{(\w+)\}/g, (m, k) => (v[k] === undefined ? m : typeof v[k] === 'number' ? chiffres(c, v[k]) : v[k]));
   const regles = {};
   const pluriel = (c, formes, n) => { let q = 'other'; try { q = (regles[c] ||= new Intl.PluralRules(LANGUES[c].loc)).select(n); } catch (e) {} return dire(c, formes[q] ?? formes.other, { n }); };
-  const nombre = (c, n, o) => { try { return new Intl.NumberFormat(LANGUES[c].loc, o).format(n); } catch (e) { return String(n); } };
+  const nombre = (c, n, o) => { try { return new Intl.NumberFormat([LANGUES[c].loc, 'en-GB'], o).format(n); } catch (e) { return String(n); } };
+  // Ponctuation de la langue, pour les phrases composées par l'app
+  const virgule = c => (rtl(c) ? '، ' : c.startsWith('zh') ? '，' : ', '), deuxPoints = c => (c === 'fr' ? '\u00a0: ' : c.startsWith('zh') ? '：' : ': ');
+  const duree = (c, minutes) => {
+    const h = Math.floor(minutes / 60), m = minutes % 60, u = (n, unit) => nombre(c, n, { style: 'unit', unit, unitDisplay: 'narrow' });
+    return LANGUES[c].duree ? dire(c, LANGUES[c].duree.split('|')[h ? 0 : 1], { h, m }) : (h ? u(h, 'hour') + ' ' : '') + u(m, 'minute');
+  };
   // Date du jour en toutes lettres. Bambara et soninké : aucune table de dates sûre, la date s'écrit en chiffres.
   const date = (c, d, o = { day: 'numeric', month: 'long', year: 'numeric' }) => {
     if (LANGUES[c].etat === 'ebauche') return d.toISOString().slice(0, 10).split('-').reverse().join('/');
+    if (LANGUES[c].mois) return dire(c, LANGUES[c].jour, { j: d.getDate(), m: LANGUES[c].mois.split(' ')[d.getMonth()], a: d.getFullYear() });
     try { return new Intl.DateTimeFormat(LANGUES[c].loc, o).format(d); } catch (e) { return d.toISOString().slice(0, 10); }
   };
   // Première langue où cette partie existe : la langue demandée, puis ses langues de secours, puis le français
@@ -69,5 +77,5 @@
     }
   };
 
-  globalThis.NOUR_LANGUES = { LANGUES, CODES, FICHIERS, connue, rtl, court, publiee, offertes, chiffres, dire, pluriel, nombre, date, disponible, chemin, fondre, lire };
+  globalThis.NOUR_LANGUES = { LANGUES, CODES, FICHIERS, connue, rtl, court, publiee, offertes, chiffres, dire, pluriel, nombre, duree, virgule, deuxPoints, date, disponible, chemin, fondre, lire };
 })();

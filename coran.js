@@ -113,7 +113,7 @@ function corpsDuSens(p, { langue, L }) {
     <blockquote class="verset-sens" ${attributs}>${p.versets.map(v => `<p>${numero(v)}${lier(esc(v.sens))}</p>`).join('')}</blockquote>
     ${notes.length ? `<details class="verset-note"><summary>${esc(L.coran.note)}</summary><div ${attributs}>${notes.map(v => `<p>${lier(esc(v.note)).replace(/\n/g, '<br>')}</p>`).join('')}</div></details>` : ''}`;
 }
-const editeur = (p, { langue, L }) => `<bdi>${esc(p.auteur)}</bdi>. <a href="${adresse(p.edition, langue, `/${p.s}/${p.a}`)}" target="_blank" rel="noopener">${N.dire(langue, esc(L.coran.edition), { s: 'QuranEnc.com', v: esc(p.version) })}</a>`;
+const editeur = (p, { langue, L }) => `<bdi>${esc(p.auteur)}</bdi>${N.virgule(langue)}<a href="${adresse(p.edition, langue, `/${p.s}/${p.a}`)}" target="_blank" rel="noopener">${N.dire(langue, esc(L.coran.edition), { s: 'QuranEnc.com', v: esc(p.version) })}</a>`;
 export const sens = (p, o) => `<div class="verset">${corpsDuSens(p, o)}<p class="cr-credit">${editeur(p, o)}</p></div>`;
 // Le passage à l'écran : l'arabe, le sens, puis où le lire et l'édition. En arabe, le verset se lit seul.
 export function carte(p, o) {
@@ -126,9 +126,9 @@ export function citation(p, { langue, L }) {
   const lignes = [`﴿${p.versets.map(v => `${v.arabe} ${v.numero}`).join(' ')}﴾`], uni = t => t.replace(/\s*\n\s*/g, '\n').trim();
   if (langue !== 'ar') {
     lignes.push(p.versets.map(v => (p.b > p.a ? `(${N.chiffres(p.edition, v.n)}) ` : '') + uni(v.sens)).join('\n'));
-    for (const v of p.versets) if (v.note) lignes.push(`${L.coran.note} : ${uni(v.note)}`);
+    for (const v of p.versets) if (v.note) lignes.push(`${L.coran.note}${N.deuxPoints(langue)}${uni(v.note)}`);
   }
-  lignes.push(`**${lieuDe(p, langue)}**${langue === 'ar' ? '' : ` · ${p.auteur}, ${N.dire(langue, L.coran.edition, { s: 'QuranEnc.com', v: p.version })}${p.edition === langue ? '' : `. ${N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit })}`}`}`);
+  lignes.push(`**${lieuDe(p, langue)}**${langue === 'ar' ? '' : ` · ${p.auteur}${N.virgule(langue)}${N.dire(langue, L.coran.edition, { s: 'QuranEnc.com', v: p.version })}${p.edition === langue ? '' : `${N.LANGUES[langue].point || '.'} ${N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit })}`}`}`);
   return lignes.flatMap((x, i) => (i ? [''] : []).concat(x.split('\n'))).map(x => (x ? '> ' + x : '>')).join('\n');
 }
 
@@ -446,7 +446,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
       try { await Promise.all([...v.map(n => bloc(l, n)), N.LANGUES[l] && noms(l)]); } catch (e) { console.error('[coran]', e); if (vue === 'traduire') corps.innerHTML = `<div class="cr-avis"><p>${esc(t.panne)}</p><button class="cr-plein" data-cr="encoretrad">${esc(t.encore)}</button></div>`; return; }
       if (fini || vue !== 'traduire' || visibles()[0] !== v[0] || langueTrad() !== l) return;
     }
-    const signature = `${esc(auteur(l, langue))}, ${esc(dire(t.edition, { s: 'QuranEnc.com', v: info.version }))}`; let h = '';
+    const signature = `${esc(auteur(l, langue))}${N.virgule(langue)}${esc(dire(t.edition, { s: 'QuranEnc.com', v: info.version }))}`; let h = '';
     v.forEach((n, k) => {
       const textes = arrivee(l, n), debut = premierDe(n);
       textes.forEach((x, i) => {
