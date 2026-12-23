@@ -5,6 +5,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { lettres, signes } from '../outils/coran/normaliser.mjs';
 import { sourate } from '../api/_tafsirs.js';
+import { N, LANGUES } from '../api/_langues.js';
 
 const lire = f => readFileSync(new URL('../' + f, import.meta.url)), json = f => JSON.parse(lire(f)), sha = o => createHash('sha256').update(o).digest('hex');
 const index = json('assets/coran/index.json'), bloc = (dossier, i) => `assets/coran/${dossier}/${String(i + 1).padStart(2, '0')}.json`;
@@ -49,16 +50,35 @@ test('les fichiers livrés portent les empreintes que le lecteur contrôle', () 
   for (const [dossier, l] of Object.entries(index.empreintes)) { assert.equal(l.length, 31); l.forEach((h, i) => assert.equal(sha(lire(bloc(dossier, i))), h, bloc(dossier, i))); }
 });
 test('chaque traduction suit les pages : un texte par verset, avec son auteur et sa version', () => {
-  const langues = Object.keys(index.traductions); assert.deepEqual(langues, ['fr', 'en', 'ar', 'es', 'pt']); assert.deepEqual([...langues].sort(), Object.keys(index.empreintes).filter(x => x !== 'texte').sort());
+  // une édition par langue du registre, sauf celles dont aucune n'est publiée et autorisée ; et l'édition en n'ko, pour qui lit cette écriture
+  const langues = Object.keys(index.traductions); assert.deepEqual([...langues].sort(), [...new Set(LANGUES.map(c => N.LANGUES[c].coran).filter(Boolean)), 'nqo'].sort());
+  assert.deepEqual(LANGUES.filter(c => !N.LANGUES[c].coran), ['ms', 'bm', 'snk', 'zh-Hant', 'ru', 'it']); assert.deepEqual([...langues].sort(), Object.keys(index.empreintes).filter(x => x !== 'texte').sort());
   for (const g of langues) {
     const l = Array.from({ length: 31 }, (_, i) => json(bloc(g, i))).flat(); assert.equal(l.length, 604);
     l.forEach((p, i) => { assert.equal(p.length, (premiers[i + 1] ?? 6236) - premiers[i], `${g}, page ${i + 1}`); for (const v of p) assert.ok((Array.isArray(v) ? v[0] : v).trim(), `${g}, page ${i + 1}`); });
     const { nom, cle, version } = index.traductions[g]; assert.ok(nom && /^[a-z_]+$/.test(cle) && /^\d+(\.\d+)+$/.test(version), g);
   }
 });
-test('le lecteur parle les cinq langues, sans texte oublié', () => {
-  const source = lire('coran.js').toString(), TXT = new Function('return ' + source.match(/const TXT = (\{[\s\S]*?\n\});/)[1])(), cles = Object.keys(TXT.fr);
-  assert.deepEqual(Object.keys(TXT), ['fr', 'en', 'ar', 'es', 'pt']);
-  for (const [g, t] of Object.entries(TXT)) { assert.deepEqual(Object.keys(t), cles, g); for (const c of cles) { assert.ok(t[c].trim(), g + ' ' + c); assert.deepEqual((t[c].match(/\{\w+\}/g) || []).sort(), (TXT.fr[c].match(/\{\w+\}/g) || []).sort(), g + ' ' + c); } }
-  for (const c of source.matchAll(/\bt\.(\w+)/g)) if (!['nom', 'source', 'split'].includes(c[1])) assert.ok(cles.includes(c[1]), 't.' + c[1]);
+test('le lecteur ne demande aucun texte qui n\'existe pas', () => {
+  const source = lire('coran.js').toString(), fr = json('langues/fr.json'), textes = { ...fr, ...fr.coran };
+  for (const [, c] of source.matchAll(/\b(?:L\.coran|t)\.(\w+)/g)) if (!['nom', 'split', 'replace'].includes(c)) assert.ok(c in textes, 'coran.' + c);
+});
+test('un verset cité ailleurs vient du mushaf et d\'une édition nommée ; sans édition dans la langue, on dit laquelle est montrée', async () => {
+  globalThis.document ||= { fonts: { add() {} }, querySelectorAll: () => [], head: { append() {} } }; globalThis.FontFace ||= class { async load() { return this; } };
+  const vrai = globalThis.fetch; globalThis.fetch = async u => { const f = decodeURIComponent(new URL(u).pathname).split('/Nourislamia/').pop().replace(/^.*?(assets|contenus|langues)\//, '$1/'); return new Response(lire(f)); };
+  try {
+    const { passage, citation } = await import('../coran.js'), L = json('langues/fr.json'), v = (s, a) => versets.find(x => x.s === s && x.a === a);
+    const cite = async (ref, langue) => { const p = await passage(ref, langue); return { p, t: citation(p, { langue, L }) }; };
+    for (const [ref, s, a, langue] of [['1:1', 1, 1, 'en'], ['2:1', 2, 1, 'en'], ['2:255', 2, 255, 'ur'], ['114:6', 114, 6, 'zh-Hans']]) {
+      const { p, t } = await cite(ref, langue); assert.equal(p.versets[0].arabe, v(s, a).texte, ref); assert.equal(p.page, v(s, a).page, ref);
+      assert.equal(p.edition, langue); assert.ok(t.startsWith(`> ﴿${v(s, a).texte} `)); assert.ok(t.includes(`QuranEnc.com, version ${index.traductions[langue].version}`), ref); assert.ok(t.split('\n').every(l => l[0] === '>'));
+    }
+    assert.match((await cite('1:1', 'en')).p.versets[0].sens, /^In the name of Allāh/); assert.match((await cite('2:1', 'en')).p.versets[0].sens, /^Alif, Lām, Meem/);
+    const suite = await cite('94:5-6', 'fr'); assert.deepEqual(suite.p.versets.map(x => x.n), [5, 6]); assert.match(suite.t, /\(5\) .*\n> \(6\) /);
+    const malais = await cite('2:255', 'ms'); assert.equal(malais.p.edition, 'id'); assert.match(malais.t, /malais.*indonésien/);
+    const arabe = await cite('2:255', 'ar'); assert.equal(arabe.t.split('\n').length, 3); assert.match(arabe.t, /سورة البقرة، 2:255/);
+    for (const faux of ['2:287', '115:1', '0:1', '2:5-3', 'x']) await assert.rejects(passage(faux, 'fr'), faux);
+    // Des lettres écrites sous leur forme liée dans l'édition ourdoue redeviennent des lettres ordinaires ; aucune autre ne change
+    const ourdou = await cite('2:255', 'ur'); assert.ok(!/[\uFE70-\uFEFC]/.test(ourdou.t));
+  } finally { globalThis.fetch = vrai; }
 });

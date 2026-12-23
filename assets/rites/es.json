@@ -10,6 +10,7 @@
   "tour": "Gira la maqueta con el dedo", "echelle": "Maqueta esquemática, sin escala", "maquette": "Maqueta en relieve de los lugares sagrados",
   "annuler": "Deshacer", "recommencer": "Empezar de nuevo", "sur": "{n} de 7",
   "sources": "¿De dónde vienen estos textos?",
+  "qui": ["Hombre", "Mujer"],
   "methode": ["Cada gesto muestra su fuente: un versículo del Corán o un hadiz. Tócala para leer el texto árabe y su sentido.", "Los hadices vienen de Bukhari y de Muslim, y de otras cuatro colecciones cuando un sabio del hadiz los ha juzgado auténticos o buenos.", "Lo que no se apoya en un texto directo está señalado: «Opinión de los sabios» o «Consejo práctico».", "Para tu caso particular, pregunta a un sabio."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },

@@ -1,16 +1,17 @@
-// node --test   Les guides de la Omra et du Hajj : chaque geste a sa source, chaque texte existe dans les cinq langues, aucun verset n'a changé.
+// node --test   Les guides de la Omra et du Hajj : chaque geste a sa source, chaque texte existe dans chaque langue, aucun verset n'a changé.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { sourate } from '../api/_tafsirs.js';
+import { LANGUES as CODES } from '../api/_langues.js';
 
 const chemin = f => new URL('../' + f, import.meta.url), lire = f => readFileSync(chemin(f), 'utf8'), rites = n => JSON.parse(lire(`assets/rites/${n}.json`));
-const LANGUES = ['fr', 'en', 'ar', 'es', 'pt'], T = Object.fromEntries(LANGUES.map(l => [l, rites(l)])), plan = rites('plan'), src = rites('sources'), coran = JSON.parse(lire('assets/coran/index.json'));
+const LANGUES = CODES.filter(l => existsSync(chemin(`assets/rites/${l}.json`))), T = Object.fromEntries(LANGUES.map(l => [l, rites(l)])), plan = rites('plan'), src = rites('sources'), coran = JSON.parse(lire('assets/coran/index.json'));
 const etapes = Object.entries(plan).flatMap(([g, l]) => l.map((p, i) => ({ g, i, p, ou: g + '/' + p.id }))), jetons = s => (s.match(/\{\w\}/g) || []).sort().join();
 const forme = (o, p = '') => (typeof o === 'string' ? [`${p} ${o.trim() ? jetons(o) : 'VIDE'}`] : Object.entries(o).flatMap(([k, v]) => forme(v, `${p}/${k}`)));
 
-test('les cinq langues disent la même chose, sans texte oublié', () => {
+test('toutes les langues disent la même chose, sans texte oublié', () => {
   for (const l of LANGUES) {
     const { sens, paroles, sourates, ...t } = T[l], { sens: s, paroles: q, sourates: _, ...fr } = T.fr;
     // En arabe, un verset est nommé par sa sourate, et il n'y a pas de traducteur à citer
@@ -36,7 +37,7 @@ test('chaque hadith a son recueil, son degré et son sens', () => {
     assert.ok(T.fr.livres[h.r] && /^\d+$/.test(h.n), k); assert.ok(/[\u064b-\u0652]/.test(h.ar), k + ' : texte sans signes');
     if (/bukhari|muslim/.test(h.r)) assert.equal(h.d, undefined, k); else assert.ok(['sahih', 'hasan'].includes(h.d) && T.fr.juges[h.p], k + ' : degré');
   }
-  for (const l of ['fr', 'en', 'es', 'pt']) assert.deepEqual(Object.keys(T[l].sens).sort(), Object.keys(src.hadiths).sort(), l);
+  for (const l of LANGUES.filter(l => l !== 'ar')) assert.deepEqual(Object.keys(T[l].sens).sort(), Object.keys(src.hadiths).sort(), l);
   // Ces textes arabes sont découpés par outils/rites/extraire.py. S'ils changent, relire les nouveaux avant de changer cette empreinte.
   const textes = [...Object.entries(src.hadiths).map(([k, h]) => `${k} ${h.r} ${h.n} ${h.ar}`), ...Object.entries(src.paroles).map(([k, a]) => `${k} ${a}`)].sort().join('\n');
   assert.equal(createHash('sha256').update(textes).digest('hex').slice(0, 24), '9fead614e8c9a31c18dac53e');
@@ -56,8 +57,7 @@ test('chaque vue a son image de secours, et chaque lieu son nom', () => {
   for (const { p, ou } of etapes) for (const k of p.lieux || []) assert.ok(vues[p.vue].lieux[k], `${ou} ${k}`);
 });
 test('le guide ne demande aucun mot ni aucune action qui n\'existe pas', () => {
-  const js = lire('hajj.js'), MOTS = new Function('return ' + js.match(/const MOTS = (\{[\s\S]*?\n\});/)[1])(); assert.deepEqual(Object.keys(MOTS), LANGUES);
-  for (const l of LANGUES) { assert.deepEqual(Object.keys(MOTS[l]), Object.keys(MOTS.fr), l); assert.ok(Object.values(MOTS[l]).every(x => x.trim()), l); }
+  const js = lire('hajj.js'), textes = JSON.parse(lire('langues/fr.json')); for (const [, c] of js.matchAll(/\bL\.(\w+)/g)) assert.ok(c in textes, 'L.' + c);
   for (const [, c] of js.matchAll(/\bu\.(\w+)/g)) assert.ok(c in T.fr.ui, 'ui.' + c);
   const actions = js.slice(js.lastIndexOf('({ fermer, relancer')); for (const [, c] of js.matchAll(/data-cr="(\w+)"/g)) assert.match(actions, new RegExp(`\\b${c}\\b`), 'action ' + c);
 });

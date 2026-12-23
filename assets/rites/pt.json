@@ -10,6 +10,7 @@
   "tour": "Gire a maquete com o dedo", "echelle": "Maquete esquemática, sem escala", "maquette": "Maquete em relevo dos lugares sagrados",
   "annuler": "Desfazer", "recommencer": "Recomeçar", "sur": "{n} de 7",
   "sources": "De onde vêm estes textos?",
+  "qui": ["Homem", "Mulher"],
   "methode": ["Cada gesto mostra a sua fonte: um versículo do Alcorão ou um hadith. Toque nela para ler o texto árabe e o seu sentido.", "Os hadiths vêm de Bukhari e de Muslim, e de outras quatro coletâneas quando um sábio do hadith os julgou autênticos ou bons.", "O que não se apoia em um texto direto está indicado: «Opinião dos sábios» ou «Conselho prático».", "Para o seu caso particular, pergunte a um sábio."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },

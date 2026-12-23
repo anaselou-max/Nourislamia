@@ -10,6 +10,7 @@
   "tour": "Tourne la maquette avec le doigt", "echelle": "Maquette schématique, sans échelle", "maquette": "Maquette en relief des lieux saints",
   "annuler": "Annuler", "recommencer": "Recommencer", "sur": "{n} sur 7",
   "sources": "D'où viennent ces textes ?",
+  "qui": ["Homme", "Femme"],
   "methode": ["Chaque geste montre sa source : un verset du Coran ou un hadith. Touche-la pour lire le texte arabe et son sens.", "Les hadiths viennent de Bukhari et de Muslim, et de quatre autres recueils quand un savant du hadith les a jugés authentiques ou bons.", "Ce qui ne repose pas sur un texte direct est signalé : « Avis des savants » ou « Conseil pratique ».", "Pour ton cas particulier, demande à un savant."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },

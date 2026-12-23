@@ -1,0 +1,4 @@
+{
+ "lisez_moi": "Relectures humaines effectivement réalisées. Une langue ne passe à « publiee » dans langues.js qu'avec une entrée ici (contrôlé par tests/langues.test.mjs). Dépôt public : écrire le rôle du relecteur, jamais son nom ni ses coordonnées. Exemple : { \"langue\": \"ur\", \"date\": \"2027-01-15\", \"relecteur\": \"locuteur natif, formé en sciences islamiques\", \"portee\": [\"interface\", \"contenus\", \"glossaire\"] }",
+ "relectures": []
+}

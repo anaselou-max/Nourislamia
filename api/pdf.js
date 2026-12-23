@@ -8,33 +8,37 @@ import puppeteer from 'puppeteer-core';
 import '../export.js';
 import { regles, prendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
+import { N, admise, textes, message } from './_langues.js';
 
 const MAX_QUESTION = 9000, MAX_REPONSE = 80000;
-const TEXTES = {
-  fr: { dir: 'ltr', expQuestion: 'Question', expAnswer: 'Réponse authentifiée', expFooter: 'Sources authentiques avec chaînes de transmission vérifiables', expVerify: 'Chaque réponse provient de sources authentiques (Coran, Sunna, savants reconnus) avec Isnad vérifiable.', compte: 'Connecte-toi pour télécharger le PDF.', limite: 'Trop de PDF à la suite. Réessaie plus tard.', panne: 'PDF indisponible pour le moment.' },
-  en: { dir: 'ltr', expQuestion: 'Question', expAnswer: 'Authenticated answer', expFooter: 'Authentic sources with verifiable chains of transmission', expVerify: 'Every answer comes from authentic sources (Quran, Sunna, recognized scholars) with verifiable Isnad.', compte: 'Sign in to download the PDF.', limite: 'Too many PDFs in a row. Try again later.', panne: 'PDF unavailable right now.' },
-  ar: { dir: 'rtl', expQuestion: 'السؤال', expAnswer: 'الجواب الموثّق', expFooter: 'مصادر صحيحة بسلاسل إسناد قابلة للتحقق', expVerify: 'كل جواب مأخوذ من مصادر صحيحة (القرآن، السنة، العلماء المعتبرون) بإسناد قابل للتحقق.', compte: 'سجّل الدخول لتنزيل ملف PDF.', limite: 'ملفات كثيرة متتالية. حاول لاحقاً.', panne: 'ملف PDF غير متاح حالياً.' },
-  es: { dir: 'ltr', expQuestion: 'Pregunta', expAnswer: 'Respuesta autenticada', expFooter: 'Fuentes auténticas con cadenas de transmisión verificables', expVerify: 'Cada respuesta proviene de fuentes auténticas (Corán, Sunna, sabios reconocidos) con Isnad verificable.', compte: 'Inicia sesión para descargar el PDF.', limite: 'Demasiados PDF seguidos. Inténtalo más tarde.', panne: 'PDF no disponible en este momento.' },
-  pt: { dir: 'ltr', expQuestion: 'Pergunta', expAnswer: 'Resposta autenticada', expFooter: 'Fontes autênticas com cadeias de transmissão verificáveis', expVerify: 'Cada resposta vem de fontes autênticas (Alcorão, Suna, sábios reconhecidos) com Isnad verificável.', compte: 'Entre para baixar o PDF.', limite: 'Muitos PDFs seguidos. Tente mais tarde.', panne: 'PDF indisponível no momento.' }
-};
-
-const lire = f => readFile(join(process.cwd(), f));
+const lire = f => readFile(join(process.cwd(), f)), ecrit = f => readFile(join(process.cwd(), f), 'utf8');
 const donnee = (type, b) => `data:${type};base64,${b.toString('base64')}`;
-async function embarque(css, dossier) {
-  const refs = [...new Set([...css.matchAll(/url\(([^)]+\.woff2)\)/g)].map(m => m[1]))];
-  const d = await Promise.all(refs.map(u => lire(join(dossier, u))));
-  refs.forEach((u, i) => { css = css.split(`url(${u})`).join(`url(${donnee('font/woff2', d[i])})`); });
+// Un fichier n'est lu qu'une fois par serveur
+const lus = new Map();
+const une = (cle, f) => { if (!lus.has(cle)) lus.set(cle, f().catch(e => { lus.delete(cle); throw e; })); return lus.get(cle); };
+async function embarquer(css, dossier) {
+  const refs = [...new Set([...css.matchAll(/url\(([^)]+\.(?:woff2|ttf))\)/g)].map(m => m[1]))];
+  const d = await Promise.all(refs.map(u => une(join(dossier, u), async () => donnee(u.endsWith('ttf') ? 'font/ttf' : 'font/woff2', await lire(join(dossier, u))))));
+  refs.forEach((u, i) => { css = css.split(`url(${u})`).join(`url(${d[i]})`); });
   return css;
 }
-// Le serveur n'a presque aucune police : les pictogrammes et flèches viennent du projet
-let base, picto;
-const ressources = () => base ||= Promise.all([
-  readFile(join(process.cwd(), 'export.css'), 'utf8').then(c => embarque(c, '.')),
-  lire('assets/marque/nour-islamia-entete.svg'), lire('assets/marque/nour-islamia-rosace.svg')
-]).then(([css, e, r]) => ({ css, entete: donnee('image/svg+xml', e), rosace: donnee('image/svg+xml', r) })).catch(e => { base = null; throw e; });
-const NOTO = 'node_modules/@fontsource/noto-emoji';
-const pictogrammes = () => picto ||= readFile(join(process.cwd(), NOTO, '400.css'), 'utf8')
-  .then(c => embarque(c.replace(/, url\([^)]*\.woff\) format\('woff'\)/g, ''), NOTO)).catch(e => { picto = null; throw e; });
+// Le serveur n'a presque aucune police. Le chinois et les pictogrammes viennent de paquets découpés en petits fichiers :
+// seuls ceux qui contiennent les lettres du document sont embarqués.
+const PAQUETS = [
+  [/\p{Script=Han}|[\u3000-\u303f\uff00-\uffef]/u, 'noto-sans-sc', ['400', '600']],
+  [/\p{Script=Han}|[\u3000-\u303f\uff00-\uffef]/u, 'noto-sans-tc', ['400', '600'], 'zh-Hant'],
+  [/\p{Extended_Pictographic}/u, 'noto-emoji', ['400']]
+];
+async function polices(lang, texte) {
+  const l = [une('export.css', () => ecrit('export.css')).then(css => embarquer(nourPolices(css, { lang, texte }), '.'))];
+  for (const [lettres, paquet, graisses, seule] of PAQUETS) if ((!seule || seule === lang) && lettres.test(texte)) for (const g of graisses) {
+    const dossier = 'node_modules/@fontsource/' + paquet;
+    l.push(une(paquet + g, () => ecrit(join(dossier, g + '.css')).then(c => c.replace(/, url\([^)]*\.woff\) format\('woff'\)/g, '')))
+      .then(css => embarquer(nourPolices(css, { lang, texte }), dossier)));
+  }
+  return (await Promise.all(l)).join('\n');
+}
+const image = f => une(f, async () => donnee('image/svg+xml', await lire(f)));
 
 let navigateur;
 async function ouvrir() {
@@ -50,17 +54,18 @@ async function ouvrir() {
 }
 
 export function controler(b) {
-  if (!b || !Object.hasOwn(TEXTES, b.lang) || typeof b.question !== 'string' || typeof b.reponse !== 'string' || !b.reponse.trim()) return false;
+  if (!b || !admise(b.lang) || typeof b.question !== 'string' || typeof b.reponse !== 'string' || !b.reponse.trim()) return false;
+  if (b.origine && !admise(b.origine)) return false;
   return b.question.length <= MAX_QUESTION && b.reponse.length <= MAX_REPONSE;
 }
 
-export async function fabriquer({ lang, question, reponse, jour }) {
-  const L = TEXTES[lang], { css, entete, rosace } = await ressources();
-  const d = /^20\d\d-\d\d-\d\d$/.test(jour) && !isNaN(new Date(jour)) ? new Date(jour + 'T12:00:00Z') : new Date();
-  const emoji = /\p{Extended_Pictographic}/u.test(question + reponse) ? await pictogrammes() : '';
-  const style = `<style>${css}${emoji}
-:root{--serif:'Source Serif 4','Naskh','Nour Fleches','Noto Emoji',serif;--ui:'Readex Pro','Naskh','Nour Fleches','Noto Emoji',sans-serif;--naskh:'Naskh','Nour Fleches','Source Serif 4','Noto Emoji',serif}</style>`;
-  const html = nourDocument({ hist: [{ role: 'user', content: question }, { role: 'assistant', content: reponse }], L, lang, date: nourDate(lang, d), iso: d.toISOString().slice(0, 10), css: style, entete, rosace, imprime: false });
+// origine : langue d'écriture, quand la réponse affichée est une traduction
+export async function fabriquer({ lang, question, reponse, jour, origine = '' }) {
+  const T = await textes(lang), d = /^20\d\d-\d\d-\d\d$/.test(jour) && !isNaN(new Date(jour)) ? new Date(jour + 'T12:00:00Z') : new Date();
+  const gabarit = { hist: [{ role: 'user', content: question }, { role: 'assistant', content: reponse }], L: { ...T, dir: N.rtl(lang) ? 'rtl' : 'ltr' }, lang, note: nourNote(T, lang, origine), date: N.date(lang, d), iso: d.toISOString().slice(0, 10), imprime: false, css: '', entete: '', rosace: '' };
+  const lettres = nourDocument(gabarit).replace(/<[^>]*>/g, '');                                       // le texte du document, libellés compris
+  const [css, entete, rosace] = await Promise.all([polices(lang, lettres), image('assets/marque/nour-islamia-entete.svg'), image('assets/marque/nour-islamia-rosace.svg')]);
+  const html = nourDocument({ ...gabarit, css: `<style>${css}</style>`, entete, rosace });
   const b = await ouvrir(), contexte = await b.createBrowserContext();
   try {
     const page = await contexte.newPage();
@@ -77,7 +82,7 @@ export async function fabriquer({ lang, question, reponse, jour }) {
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   let lang = 'fr';
-  const refuser = (statut, code) => res.status(statut).json({ error: { type: code, message: TEXTES[lang][code] } });
+  const refuser = async (statut, code) => res.status(statut).json({ error: { type: code, message: await message(lang, { compte: 'pdfCompte', limite: 'pdfLimite' }[code] || 'pdfPanne') } });
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return refuser(405, 'panne'); }
   if (!origineAdmise(req)) return refuser(403, 'panne');
   if (!/^application\/json\b/i.test(req.headers['content-type'] || '')) return refuser(415, 'panne');

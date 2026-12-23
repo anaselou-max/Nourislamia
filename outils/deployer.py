@@ -1,9 +1,12 @@
-"""Publie la branche main sur Vercel : python3 outils/deployer.py production (ou preview).
+"""Publie la branche main sur Vercel : python3 outils/deployer.py production
+Version de prévisualisation, à une adresse à part : python3 outils/deployer.py preview [branche]
+Elle propose aussi les langues qui attendent une relecture, avec leur état ; le site en ligne ne montre que les langues publiées.
 L'accès à api.vercel.com est fourni par l'environnement ; aucune clé ici."""
 import concurrent.futures, hashlib, io, json, subprocess, sys, tarfile, time, urllib.error, urllib.request
 
 FICHIERS = ['index.html', 'account.js', 'bibliotheque.js', 'theme.css', 'theme.js', 'export.js', 'export.css',
-            'coran.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css',
+            'coran.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'priere.js',
+            'langues.js', 'langues', 'contenus.js', 'contenus',
             'assets', 'api', 'vercel.json', 'package.json', 'package-lock.json']
 
 
@@ -28,12 +31,16 @@ def envoyer(nom, octets):
 
 
 def main():
-    cible = sys.argv[1] if len(sys.argv) == 2 else ''
-    if cible not in ('production', 'preview', 'verifier'):
+    cible, branche = sys.argv[1] if len(sys.argv) > 1 else '', sys.argv[2] if len(sys.argv) > 2 else 'main'
+    if len(sys.argv) > 3 or cible not in ('production', 'preview', 'verifier') or (cible == 'production' and branche != 'main'):
         sys.exit(__doc__)
     projet = appel('GET', '/v9/projects/nimax')['id']
-    archive = tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', 'main', *FICHIERS])))
+    archive = tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', branche, *FICHIERS])))
     contenus = {m.name: archive.extractfile(m).read() for m in archive if m.isfile()}
+    if cible == 'preview':
+        tete = b'<meta charset="UTF-8">'
+        assert contenus['index.html'].count(tete) == 1
+        contenus['index.html'] = contenus['index.html'].replace(tete, tete + b'\n<meta name="nour-apercu" content="1">')
     if cible == 'verifier':
         return print(f'Accès Vercel correct, {len(contenus)} fichiers prêts, rien de publié.')
     with concurrent.futures.ThreadPoolExecutor(8) as p:

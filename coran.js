@@ -1,47 +1,14 @@
 // coran.js — Lecteur du Coran : le livre en volume, la traduction de la page et l'explication des savants.
 // Chargé seulement quand on ouvre le Coran. Le texte arabe est contrôlé (empreinte SHA-256) avant d'être affiché.
+import './langues.js';
 import { composer, dessiner, reliure, garde, toucher, bandes, POLICE } from './coran-page.js';
 
-const BASE = new URL('./', import.meta.url), CLE = 'nour_coran', PAGES = 604, PAR_BLOC = 20;
-
-// ── TEXTES ────────────────────────────────────────
-const TXT = {
-  fr: { fermer: 'Fermer', sourates: 'Sourates', titre: 'Le Coran', sous: 'Mushaf de Médine, 604 pages', ouvrir: 'Ouvrir le Coran', reprendre: 'Reprendre à la page {p}', debut: 'Revenir à la première page', abrege: 'p.\u00a0{p}', page: 'Page {p}', pages: 'Pages {a} et {b}',
-    traduire: 'Traduire la page', masquer: 'Masquer', savants: 'Explication des savants', etiquette: 'Savants', suivante: 'Page suivante', precedente: 'Page précédente', geste: 'Glisse vers la droite pour tourner la page',
-    chercher: 'Chercher une sourate', aller: 'Aller à la page', va: 'Aller', rien: 'Aucune sourate ne porte ce nom.', versets: '{n} versets', langue: 'Langue de la traduction', taille: 'Agrandir ou réduire',
-    attente: 'Chargement…', panne: 'Le chargement a échoué. Vérifie ta connexion, puis réessaie.', altere: 'Cette page ne correspond pas au texte vérifié. Elle n\'est donc pas affichée.', encore: 'Réessayer',
-    sens: 'Traduction du sens des versets par {t}. Elle ne remplace pas le texte arabe.', simple: 'Explication simple des versets : At-Tafsir Al-Muyassar, Complexe du Roi Fahd. Elle ne remplace pas le texte du Coran.', source: 'Source : {s}', edition: '{s}, version {v}', montrer: 'Verset {n}, montrer sur la page', note: 'Note du traducteur',
-    lecture: 'L\'IA lit les tafsirs de la sourate…', methode: 'Synthèse écrite par une IA à partir des tafsirs ci-dessous. Chaque numéro ouvre le passage du savant.', references: 'Tafsirs lus', extraits: 'extraits', credit: 'Texte et police du Complexe du Roi Fahd pour l\'impression du Saint Coran, Médine. Lecture de Hafs, contrôlée lettre par lettre.', verset: 'verset {a}', deverset: 'versets {a} à {b}' },
-  en: { fermer: 'Close', sourates: 'Surahs', titre: 'The Quran', sous: 'Madinah Mushaf, 604 pages', ouvrir: 'Open the Quran', reprendre: 'Continue on page {p}', debut: 'Go back to the first page', abrege: 'p.\u00a0{p}', page: 'Page {p}', pages: 'Pages {a} and {b}',
-    traduire: 'Translate the page', masquer: 'Hide', savants: 'Scholars\' explanation', etiquette: 'Scholars', suivante: 'Next page', precedente: 'Previous page', geste: 'Swipe right to turn the page',
-    chercher: 'Search for a surah', aller: 'Go to page', va: 'Go', rien: 'No surah has that name.', versets: '{n} verses', langue: 'Translation language', taille: 'Enlarge or reduce',
-    attente: 'Loading…', panne: 'Loading failed. Check your connection, then try again.', altere: 'This page does not match the verified text, so it is not shown.', encore: 'Try again',
-    sens: 'Translation of the meaning of the verses by {t}. It does not replace the Arabic text.', simple: 'Plain explanation of the verses: At-Tafsir Al-Muyassar, King Fahd Complex. It does not replace the text of the Quran.', source: 'Source: {s}', edition: '{s}, version {v}', montrer: 'Verse {n}, show on the page', note: 'Translator\'s note',
-    lecture: 'The AI is reading the tafsirs of the surah…', methode: 'Summary written by an AI from the tafsirs below. Each number opens the scholar\'s passage.', references: 'Tafsirs read', extraits: 'excerpts', credit: 'Text and typeface by the King Fahd Complex for the Printing of the Holy Quran, Madinah. Hafs reading, checked letter by letter.', verset: 'verse {a}', deverset: 'verses {a} to {b}' },
-  ar: { fermer: 'إغلاق', sourates: 'السور', titre: 'القرآن الكريم', sous: 'مصحف المدينة، 604 صفحات', ouvrir: 'افتح المصحف', reprendre: 'تابع من الصفحة {p}', debut: 'العودة إلى الصفحة الأولى', abrege: 'ص\u00a0{p}', page: 'الصفحة {p}', pages: 'الصفحتان {a} و{b}',
-    traduire: 'معاني الصفحة', masquer: 'إخفاء', savants: 'تفسير العلماء', etiquette: 'التفسير', suivante: 'الصفحة التالية', precedente: 'الصفحة السابقة', geste: 'اسحب إلى اليمين لقلب الصفحة',
-    chercher: 'ابحث عن سورة', aller: 'اذهب إلى الصفحة', va: 'اذهب', rien: 'لا توجد سورة بهذا الاسم.', versets: 'عدد الآيات: {n}', langue: 'لغة الترجمة', taille: 'تكبير أو تصغير',
-    attente: 'جارٍ التحميل…', panne: 'تعذّر التحميل. تحقق من الاتصال ثم أعد المحاولة.', altere: 'هذه الصفحة لا تطابق النص الموثّق، لذلك لم تُعرض.', encore: 'أعد المحاولة',
-    sens: 'ترجمة معاني الآيات: {t}. وهي لا تغني عن النص العربي.', simple: 'التفسير الميسر، مجمع الملك فهد لطباعة المصحف الشريف. وهو لا يغني عن نص القرآن.', source: 'المصدر: {s}', edition: '{s}، الإصدار {v}', montrer: 'الآية {n}، أظهرها في الصفحة', note: 'حاشية المترجم',
-    lecture: 'يقرأ الذكاء الاصطناعي تفاسير السورة…', methode: 'ملخص كتبه الذكاء الاصطناعي من التفاسير المذكورة أدناه. كل رقم يفتح نص المفسّر.', references: 'التفاسير المقروءة', extraits: 'مقتطفات', credit: 'النص والخط من مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة. رواية حفص، وقد روجع النص حرفًا حرفًا.', verset: 'الآية {a}', deverset: 'الآيات {a} إلى {b}' },
-  es: { fermer: 'Cerrar', sourates: 'Suras', titre: 'El Corán', sous: 'Mushaf de Medina, 604 páginas', ouvrir: 'Abrir el Corán', reprendre: 'Seguir en la página {p}', debut: 'Volver a la primera página', abrege: 'p.\u00a0{p}', page: 'Página {p}', pages: 'Páginas {a} y {b}',
-    traduire: 'Traducir la página', masquer: 'Ocultar', savants: 'Explicación de los sabios', etiquette: 'Sabios', suivante: 'Página siguiente', precedente: 'Página anterior', geste: 'Desliza a la derecha para pasar la página',
-    chercher: 'Buscar una sura', aller: 'Ir a la página', va: 'Ir', rien: 'Ninguna sura lleva ese nombre.', versets: '{n} versículos', langue: 'Idioma de la traducción', taille: 'Ampliar o reducir',
-    attente: 'Cargando…', panne: 'La carga ha fallado. Comprueba tu conexión e inténtalo de nuevo.', altere: 'Esta página no coincide con el texto verificado, por eso no se muestra.', encore: 'Reintentar',
-    sens: 'Traducción del sentido de los versículos por {t}. No sustituye al texto árabe.', simple: 'Explicación sencilla de los versículos: At-Tafsir Al-Muyassar, Complejo del Rey Fahd. No sustituye al texto del Corán.', source: 'Fuente: {s}', edition: '{s}, versión {v}', montrer: 'Versículo {n}, mostrar en la página', note: 'Nota del traductor',
-    lecture: 'La IA lee los tafsires de la sura…', methode: 'Síntesis escrita por una IA a partir de los tafsires de abajo. Cada número abre el pasaje del sabio.', references: 'Tafsires leídos', extraits: 'extractos', credit: 'Texto y tipografía del Complejo Rey Fahd para la Impresión del Sagrado Corán, Medina. Lectura de Hafs, comprobada letra por letra.', verset: 'versículo {a}', deverset: 'versículos {a} a {b}' },
-  pt: { fermer: 'Fechar', sourates: 'Suratas', titre: 'O Alcorão', sous: 'Mushaf de Medina, 604 páginas', ouvrir: 'Abrir o Alcorão', reprendre: 'Continuar na página {p}', debut: 'Voltar à primeira página', abrege: 'p.\u00a0{p}', page: 'Página {p}', pages: 'Páginas {a} e {b}',
-    traduire: 'Traduzir a página', masquer: 'Ocultar', savants: 'Explicação dos sábios', etiquette: 'Sábios', suivante: 'Próxima página', precedente: 'Página anterior', geste: 'Deslize para a direita para virar a página',
-    chercher: 'Buscar uma surata', aller: 'Ir para a página', va: 'Ir', rien: 'Nenhuma surata tem esse nome.', versets: '{n} versículos', langue: 'Idioma da tradução', taille: 'Ampliar ou reduzir',
-    attente: 'Carregando…', panne: 'O carregamento falhou. Verifique sua conexão e tente novamente.', altere: 'Esta página não corresponde ao texto verificado, por isso não é exibida.', encore: 'Tentar novamente',
-    sens: 'Tradução do sentido dos versículos por {t}. Ela não substitui o texto árabe.', simple: 'Explicação simples dos versículos: At-Tafsir Al-Muyassar, Complexo do Rei Fahd. Ela não substitui o texto do Alcorão.', source: 'Fonte: {s}', edition: '{s}, versão {v}', montrer: 'Versículo {n}, mostrar na página', note: 'Nota do tradutor',
-    lecture: 'A IA está lendo os tafsires da surata…', methode: 'Síntese escrita por uma IA a partir dos tafsires abaixo. Cada número abre o trecho do sábio.', references: 'Tafsires lidos', extraits: 'trechos', credit: 'Texto e fonte do Complexo Rei Fahd para a Impressão do Sagrado Alcorão, Medina. Leitura de Hafs, conferida letra por letra.', verset: 'versículo {a}', deverset: 'versículos {a} a {b}' }
-};
-const LANGUES = { fr: 'Français', en: 'English', ar: 'العربية', es: 'Español', pt: 'Português' }, RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };
+const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_coran', PAGES = 604, PAR_BLOC = 20;
+const RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };           // colonnes de index.json ; les autres langues ont contenus/sourates/<langue>.json
+const NKO = { nom: 'ߒߞߏ', traduit: 'N’Ko' };               // édition en écriture n'ko, pour qui la lit : ce n'est pas une langue de l'app
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const lier = s => s.replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?ﷺ])/g, '\u00a0');                      // la ponctuation ne passe jamais seule à la ligne ; les mots restent les mêmes
-const dire = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => v[k]);
 const borne = (x, a, b) => Math.min(b, Math.max(a, x));
 const nombre = i => String(i).padStart(2, '0');
 const icone = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -52,6 +19,9 @@ const ICONES = {
 };
 
 // ── DONNÉES ───────────────────────────────────────
+// Quelques éditions écrivent des lettres arabes sous leur forme déjà liée (ﻻ, ﻇ), absente de nos polices : la même lettre, écrite normalement, se lie toute seule
+const lettres = t => t.replace(/[\uFB50-\uFD3D\uFD50-\uFDF9\uFE70-\uFEFC]/g, c => c.normalize('NFKC').replace(/^[ \u0640](?=[\u064B-\u0652])/, ''));
+const souvenir = () => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } };
 const memoire = new Map();
 let index = null, debuts = [];
 function lire(chemin, empreinte) {
@@ -62,7 +32,7 @@ function lire(chemin, empreinte) {
       const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', o))].map(x => x.toString(16).padStart(2, '0')).join('');
       if (h !== empreinte) throw Object.assign(new Error('empreinte ' + chemin), { altere: true });
     }
-    return JSON.parse(new TextDecoder().decode(o));
+    return JSON.parse(lettres(new TextDecoder().decode(o)));
   })().catch(e => { memoire.delete(chemin); throw e; }));
   return memoire.get(chemin);
 }
@@ -79,19 +49,87 @@ const arrivee = (dossier, page) => blocs.get(dossier + '/' + nombre(Math.ceil(pa
 const sourateDe = rang => { let a = 0, b = 113; while (a < b) { const m = (a + b + 1) >> 1; debuts[m] <= rang ? a = m : b = m - 1; } return a + 1; };
 const premierDe = page => (page > PAGES ? 6236 : index.premiers[page - 1]);
 
-let prets = null;
+const prets = {};
+const unefois = (cle, faire) => (prets[cle] ||= faire().catch(e => { delete prets[cle]; throw e; }));
+const donnees = () => unefois('index', async () => { index = await lire('index.json'); let n = 0; debuts = index.sourates.map(s => (n += s.v) - s.v); });
+const police = () => unefois('police', async () => document.fonts.add(await new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`).load()));
+const style = () => unefois('style', async () => {
+  const url = new URL('coran.css', BASE).href; let e = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); if (e?.sheet) return;      // le guide du Hajj a pu la charger avant
+  if (!e) { e = document.createElement('link'); e.rel = 'stylesheet'; e.href = url; document.head.append(e); }
+  await new Promise((ok, non) => { e.addEventListener('load', ok); e.addEventListener('error', () => { e.remove(); non(new Error('coran.css')); }); });
+});
+// Nom usuel de chaque sourate et sens de ce nom, dans la langue ; à défaut, dans sa première langue de secours
+const NOMS = {}, enIndex = c => c === 'ar' || RANG_NOM[c];
+const noms = langue => unefois('noms ' + langue, async () => {
+  const c = [langue, ...(N.LANGUES[langue]?.secours || []), 'fr'].find(x => enIndex(x) || N.FICHIERS[x]?.s);
+  NOMS[langue] = enIndex(c) ? c : await N.lire(new URL(N.chemin(`contenus/sourates/${c}.json`), BASE));
+});
+function nommer(i, langue) {
+  const n = index.sourates[i - 1].n, l = NOMS[langue];
+  return Array.isArray(l) ? { nom: l[i - 1][0], sens: l[i - 1][1] } : l === 'ar' ? { nom: n[0], sens: '' } : { nom: n[1], sens: n[RANG_NOM[l] || 2] };
+}
 // Police, sommaire et moteur du livre. Peut être appelé en avance, dès que le doigt approche du bouton.
-export function preparer() {
-  return prets ||= (async () => {
-    const police = new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`), url = new URL('coran.css', BASE).href;
-    let style = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); const prete = !!style?.sheet;      // le guide du Hajj a pu la charger avant
-    if (!style) { style = document.createElement('link'); style.rel = 'stylesheet'; style.href = url; document.head.append(style); }
-    const [, ix] = await Promise.all([
-      police.load().then(f => document.fonts.add(f)), lire('index.json'),
-      prete || new Promise((ok, non) => { style.addEventListener('load', ok); style.addEventListener('error', () => { style.remove(); non(new Error('coran.css')); }); })
-    ]);
-    index = ix; let n = 0; debuts = ix.sourates.map(s => (n += s.v) - s.v);
-  })().catch(e => { prets = null; throw e; });
+export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), style(), noms(langue)]);
+
+// ── ÉDITIONS ── une édition publiée par langue ; le lecteur garde la main sur son choix
+const auteur = (l, langue) => (l === langue && index.traductions[l].local) || index.traductions[l].nom;
+const sensEdition = l => (N.rtl(l) || l === 'nqo' ? 'rtl' : 'ltr');
+const nomEdition = (l, L) => { const propre = N.LANGUES[l]?.nom || NKO.nom, ici = L.langues[l] || NKO.traduit; return propre === ici ? ici : `${ici} (\u2068${propre}\u2069)`; };
+// Adresse du passage chez QuranEnc, dans la langue du lecteur quand leur site l'a
+const SITE = { ms: 'id', ru: 'en', bm: 'fr', snk: 'fr', 'zh-Hans': 'zh', 'zh-Hant': 'zh' };
+const adresse = (l, langue, lieu = '') => `https://quranenc.com/${SITE[langue] || langue}/browse/${N.LANGUES[l]?.consulter || index.traductions[l].cle}${lieu}`;
+// Pour une citation : l'édition de la langue ; si elle n'existe pas, celle que le lecteur a choisie, sinon la première langue de secours
+const editionDe = langue => [N.LANGUES[langue].coran, souvenir().l, ...N.LANGUES[langue].secours, 'en'].find(x => index.traductions[x]);
+
+// ── PASSAGES CITÉS ── un verset cité ailleurs dans l'app vient toujours du mushaf contrôlé et d'une édition publiée
+const REPERE = /^(\d{1,3}):(\d{1,3})(?:-(\d{1,3}))?$/;
+const pageDe = rang => { let a = 0, b = PAGES - 1; while (a < b) { const m = (a + b + 1) >> 1; index.premiers[m] <= rang ? a = m : b = m - 1; } return a + 1; };
+function situerPassage(ref) {
+  const m = REPERE.exec(ref) || [], s = +m[1], a = +m[2], b = +(m[3] || a);
+  if (!(s >= 1 && s <= 114 && a >= 1 && b >= a && b <= index.sourates[s - 1].v)) throw new Error('verset inconnu : ' + ref);
+  return { s, a, b, r: debuts[s - 1] + a - 1 };
+}
+// Les versets d'une page, sans bandeau ni basmala d'ouverture ; chaque page commence et finit avec un verset
+function versetsDe(n) {
+  const l = []; let mots = [];
+  for (const ligne of arrivee('texte', n)) if (ligne[0] !== '#' && ligne !== '*') for (const m of ligne.split(' ')) if (/^[٠-٩]+$/.test(m)) { l.push([mots.join(' '), m]); mots = []; } else mots.push(m);
+  return l;
+}
+export async function passage(ref, langue) {
+  await Promise.all([donnees(), police(), noms(langue)]);
+  const { s, a, b, r } = situerPassage(ref), l = editionDe(langue), page = pageDe(r), pages = Array.from({ length: pageDe(r + b - a) - page + 1 }, (_, i) => page + i);
+  await Promise.all(pages.flatMap(n => [bloc('texte', n), bloc(l, n)]));
+  const versets = Array.from({ length: b - a + 1 }, (_, i) => {
+    const n = pageDe(r + i), k = r + i - premierDe(n), x = arrivee(l, n)[k], [arabe, numero] = versetsDe(n)[k], [sens, note] = Array.isArray(x) ? x : [x];
+    return { n: a + i, arabe, numero, sens: sens.replace(/^(\d+)[.,] /, (m, c) => (+c === a + i ? '' : m)), note };
+  });
+  return { ...index.traductions[l], ref: `${s}:${a}${b > a ? '-' + b : ''}`, s, a, b, page, nom: nommer(s, langue).nom, versets, edition: l, auteur: auteur(l, langue) };
+}
+const lieuDe = (p, langue) => (langue === 'ar' ? `سورة ${p.nom}، ${p.ref}` : `${p.nom} ${p.ref}`);
+// Le sens publié, avec la note du traducteur ; si la langue n'a pas d'édition autorisée, on dit laquelle est montrée
+function corpsDuSens(p, { langue, L }) {
+  const attributs = `lang="${p.edition}" dir="${sensEdition(p.edition)}"`, notes = p.versets.filter(v => v.note), numero = v => (p.b > p.a ? `<b>${N.chiffres(p.edition, v.n)}</b>` : '');
+  return `${p.edition === langue ? '' : `<p class="avis-langue">${esc(N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit }))}</p>`}
+    <blockquote class="verset-sens" ${attributs}>${p.versets.map(v => `<p>${numero(v)}${lier(esc(v.sens))}</p>`).join('')}</blockquote>
+    ${notes.length ? `<details class="verset-note"><summary>${esc(L.coran.note)}</summary><div ${attributs}>${notes.map(v => `<p>${lier(esc(v.note)).replace(/\n/g, '<br>')}</p>`).join('')}</div></details>` : ''}`;
+}
+const editeur = (p, { langue, L }) => `<bdi>${esc(p.auteur)}</bdi>. <a href="${adresse(p.edition, langue, `/${p.s}/${p.a}`)}" target="_blank" rel="noopener">${N.dire(langue, esc(L.coran.edition), { s: 'QuranEnc.com', v: esc(p.version) })}</a>`;
+export const sens = (p, o) => `<div class="verset">${corpsDuSens(p, o)}<p class="cr-credit">${editeur(p, o)}</p></div>`;
+// Le passage à l'écran : l'arabe, le sens, puis où le lire et l'édition. En arabe, le verset se lit seul.
+export function carte(p, o) {
+  const { langue, L } = o, seul = langue === 'ar';
+  return `<figure class="verset"><blockquote class="verset-ar" lang="ar" dir="rtl">﴿${p.versets.map(v => `${esc(v.arabe)} ${v.numero}`).join(' ')}﴾</blockquote>${seul ? '' : corpsDuSens(p, o)}
+    <figcaption><button class="verset-lien" data-action="lireVerset" data-arg="${p.ref}" title="${esc(N.dire(langue, L.lireVerset, { p: p.page }))}"><bdi>${esc(p.nom)}</bdi> <bdi dir="ltr">${N.chiffres(langue, p.ref)}</bdi></button>${seul ? '' : `<span>${editeur(p, o)}</span>`}</figcaption></figure>`;
+}
+// Le même passage en texte, pour copier, partager et le PDF
+export function citation(p, { langue, L }) {
+  const lignes = [`﴿${p.versets.map(v => `${v.arabe} ${v.numero}`).join(' ')}﴾`], uni = t => t.replace(/\s*\n\s*/g, '\n').trim();
+  if (langue !== 'ar') {
+    lignes.push(p.versets.map(v => (p.b > p.a ? `(${N.chiffres(p.edition, v.n)}) ` : '') + uni(v.sens)).join('\n'));
+    for (const v of p.versets) if (v.note) lignes.push(`${L.coran.note} : ${uni(v.note)}`);
+  }
+  lignes.push(`**${lieuDe(p, langue)}**${langue === 'ar' ? '' : ` · ${p.auteur}, ${N.dire(langue, L.coran.edition, { s: 'QuranEnc.com', v: p.version })}${p.edition === langue ? '' : `. ${N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit })}`}`}`);
+  return lignes.flatMap((x, i) => (i ? [''] : []).concat(x.split('\n'))).map(x => (x ? '> ' + x : '>')).join('\n');
 }
 
 // ── LIVRE À PLAT ── pour les appareils sans 3D et pour qui préfère moins de mouvement
@@ -132,10 +170,12 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
 // ── LECTEUR ───────────────────────────────────────
 let E = null;                                              // lecteur ouvert
 
-export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
+// L : textes de la langue ; ou : « 2:255 » pour ouvrir le livre à ce verset, sa traduction à côté
+export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' }) {
   if (E) return;
-  const t = TXT[langue] || TXT.fr, rtl = langue === 'ar', rendreLeFocus = document.activeElement;
-  const garder = (() => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } })();
+  const t = { ...L.coran, fermer: L.fermer, attente: L.attente, panne: L.panne, encore: L.encore }, rtl = N.rtl(langue), rendreLeFocus = document.activeElement;
+  const dire = (s, v) => N.dire(langue, s, v), chiffre = n => N.chiffres(langue, n), virgule = rtl ? '، ' : langue.startsWith('zh') ? '、' : ', ';
+  const garder = souvenir();
   const noter = o => { Object.assign(garder, o); try { localStorage.setItem(CLE, JSON.stringify(garder)); } catch (e) {} };
   const R = document.createElement('section');
   Object.assign(R, { id: 'coran', className: 'cr', dir: rtl ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', t.titre);
@@ -145,8 +185,8 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   autour.forEach(e => { e.inert = true; });
   const teinte = document.querySelector('meta[name=theme-color]'), couleur = teinte?.content; if (teinte) teinte.content = '#D5DCD5';
 
-  let livre = null, toile = null, format = null, observateur = null, vie = null, page = borne(garder.p | 0 || 1, 1, PAGES), vue = '', haut = false, choisi = -1, fini = false, mises = new Map();
-  const $ = s => R.querySelector(s), nom = i => index.sourates[i - 1].n, sens = i => (RANG_NOM[langue] ? nom(i)[RANG_NOM[langue]] : '');
+  let livre = null, toile = null, format = null, observateur = null, vie = null, page = borne(garder.p | 0 || 1, 1, PAGES), vue = '', haut = false, choisi = -1, fini = false, mises = new Map(), visite = !!ou;      // visite : ouvert depuis une citation, le marque-page du lecteur ne bouge pas
+  const $ = s => R.querySelector(s), arabe = i => index.sourates[i - 1].n[0], ici = i => nommer(i, langue), titreDe = i => (langue === 'ar' ? 'سورة ' : '') + ici(i).nom;
 
   function fermer() {
     if (fini) return; fini = true;
@@ -164,7 +204,8 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   async function demarrer() {
     vie?.abort(); vie = new AbortController();
     R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:#536460">${esc(t.attente)}</p>`; R.classList.add('vu');
-    try { await preparer(); await Promise.all([bloc('texte', page), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
+    let cible = null;
+    try { await preparer(langue); if (ou) { cible = situerPassage(ou).r; page = pageDe(cible); } await Promise.all([bloc('texte', page), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
     if (fini) return;
     R.innerHTML = `
       <div class="cr-scene"></div>
@@ -186,6 +227,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     gestes($('.cr-scene')); tirer($('.cr-ptete'));
     $('.cr-corps').addEventListener('scroll', suivreLecture, { passive: true });
     livre.arriver(); $('[data-cr=ouvrir]').focus({ preventScroll: true });
+    if (cible !== null) { ou = ''; ouvrir(page).then(() => { if (!fini && livre.ouvert) choisir(cible, true); }, () => {}); }
   }
   function panne(e) {
     if (fini) return; console.error('[coran]', e);
@@ -223,7 +265,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     if (cle === 'garde') return garde(ctx, format.H, k);
     const m = miseEnPage(ctx, cle);
     if (!m) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#FBF6E8'; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height); bloc('texte', cle).then(() => livre?.repeindre(), e => { if (e.altere) panne(e); }); return false; }
-    dessiner(ctx, m, { nom: nom(sourateDe(m.premier))[0], juz: index.juz.findLastIndex(v => v <= m.premier) + 1, savants: t.etiquette, sourate: i => ({ nom: nom(i)[0], versets: index.sourates[i - 1].v }) }, k, eclaire);
+    dessiner(ctx, m, { nom: arabe(sourateDe(m.premier)), juz: index.juz.findLastIndex(v => v <= m.premier) + 1, savants: t.etiquette, sourate: i => ({ nom: arabe(i), versets: index.sourates[i - 1].v }) }, k, eclaire);
   }
   function monter(rouvrir) {
     livre?.dispose(); toile?.remove(); mises.clear();
@@ -267,16 +309,16 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   const visibles = () => (livre?.ouvert || E.ouvre ? livre.pages() : [page]);
 
   function tournee() {
-    const v = visibles(); page = v[0]; noter({ p: page }); if (v.every(n => arrivee('texte', n))) voisins(page); else assurer(page).catch(() => {});
+    const v = visibles(); page = v[0]; if (!visite) noter({ p: page }); visite = false; if (v.every(n => arrivee('texte', n))) voisins(page); else assurer(page).catch(() => {});
     if (choisi >= 0) { choisi = -1; livre.eclairer(0, null); }
     enHaut(); $('.cr-geste').classList.remove('vu'); situer(); if (vue === 'traduire') traduction(); else if (vue === 'savants') { $('.cr-chips')?.remove(); $('.cr-corps').insertAdjacentHTML('afterbegin', puces(E.savant)); }
   }
   const sourates = () => { const v = visibles(), a = sourateDe(premierDe(v[0])), b = sourateDe(premierDe(v[v.length - 1] + 1) - 1); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
   function situer() {
     const v = visibles(), s = sourates();
-    $('.cr-ou strong').textContent = rtl ? nom(s[0])[0] : nom(s[0])[1]; $('.cr-ou span').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
+    $('.cr-ou strong').textContent = ici(s[0]).nom; $('.cr-ou span').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
     $('.cr-suiv').disabled = v.includes(PAGES); $('.cr-prec').disabled = v.includes(1);
-    $('.cr-texte').textContent = v.map(n => (arrivee('texte', n) || []).map(l => (l[0] === '#' ? 'سورة ' + nom(+l.slice(1))[0] : l === '*' ? 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ' : l)).join(' ')).join(' ');
+    $('.cr-texte').textContent = v.map(n => (arrivee('texte', n) || []).map(l => (l[0] === '#' ? 'سورة ' + arabe(+l.slice(1)) : l === '*' ? 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ' : l)).join(' ')).join(' ');
   }
   async function aller(n) {
     n = borne(n | 0, 1, PAGES); if (!format.cote) panneau('');
@@ -339,7 +381,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     const b = e.target.closest('[data-cr]'), v = e.target.closest('.cr-v'); if (v && !b) { if (e.target.closest('.cr-note')) return; if (!getSelection().toString()) choisir(+v.dataset.v, true); return; } if (!b) return;
     const faire = { fermer, relancer: demarrer, ouvrir: () => ouvrir(), debut: () => ouvrir(1), suivante: () => livre.tourner(1), precedente: () => livre.tourner(-1), masquer: () => panneau(''),
       sourates: () => panneau(vue === 'sourates' ? '' : 'sourates'), traduire: () => panneau(vue === 'traduire' ? '' : 'traduire'), savants: () => panneau(vue === 'savants' ? '' : 'savants', sourates()[0]),
-      taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), encoretrad: traduction, encoresavants: () => savants(E.savant) }[b.dataset.cr];
+      taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), edition: () => { noter({ l: b.dataset.l }); $('.cr-outils').innerHTML = ''; return traduction(); }, encoretrad: traduction, encoresavants: () => savants(E.savant) }[b.dataset.cr];
     if (faire) Promise.resolve(faire()).catch(() => {});
   });
 
@@ -377,21 +419,28 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   }
 
   // ── Traduction de la page ──
-  const langues = () => Object.keys(index.traductions);
-  const langueTrad = () => { const l = langues(); return [garder.l, langue, langue === 'ar' ? 'ar' : '', 'en'].find(x => l.includes(x)) || l[0]; };
+  const editions = () => Object.keys(index.traductions), langueTrad = () => [garder.l, N.LANGUES[langue].coran].find(x => index.traductions[x]);      // le choix du lecteur, sinon l'édition de sa langue
+  // Aucune édition autorisée dans cette langue : on le dit, et le lecteur choisit
+  function sansEdition() {
+    const proches = [...new Set([...N.LANGUES[langue].secours, 'en', 'ar'])].filter(x => index.traductions[x]), dehors = N.LANGUES[langue].consulter, l = L.langues[langue];
+    return `<div class="cr-avis"><p>${esc(dire(t.absente, { l }))}</p><div class="cr-editions">${proches.map(k => `<button class="cr-petit" data-cr="edition" data-l="${k}">${esc(nomEdition(k, L))}</button>`).join('')}</div>${dehors ? `<a href="${adresse(langue, langue)}" target="_blank" rel="noopener">${esc(dire(t.consulter, { l }))}</a>` : ''}</div>`;
+  }
   async function traduction() {
     const v = visibles(), l = langueTrad(), corps = $('.cr-corps'), info = index.traductions[l];
     $('#crTitre').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
     if (!$('.cr-outils select')) {
-      $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><select>${langues().map(k => `<option value="${k}"${k === l ? ' selected' : ''}>${LANGUES[k]}</option>`).join('')}</select></label>`;
+      const tri = editions().map(k => [k, nomEdition(k, L)]).sort((a, b) => (b[0] === langue) - (a[0] === langue) || a[1].localeCompare(b[1], N.LANGUES[langue].loc));
+      $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><b aria-hidden="true"></b><select>${l ? '' : `<option value="" selected disabled>${esc(t.langue)}</option>`}${tri.map(([k, n]) => `<option value="${k}"${k === l ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>`;
       $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); traduction(); };
     }
-    if (!v.every(n => arrivee(l, n))) {
+    $('.cr-choix b').textContent = l ? L.langues[l] || NKO.traduit : t.langue;                 // le nom seul ; la liste donne aussi l'écriture d'origine
+    if (!l) { corps.innerHTML = sansEdition(); corps.scrollTop = 0; return; }
+    if (!v.every(n => arrivee(l, n)) || (N.LANGUES[l] && !NOMS[l])) {
       corps.innerHTML = `<p class="cr-avis">${esc(t.attente)}</p>`;
-      try { await Promise.all(v.map(n => bloc(l, n))); } catch (e) { console.error('[coran]', e); if (vue === 'traduire') corps.innerHTML = `<div class="cr-avis"><p>${esc(t.panne)}</p><button class="cr-plein" data-cr="encoretrad">${esc(t.encore)}</button></div>`; return; }
+      try { await Promise.all([...v.map(n => bloc(l, n)), N.LANGUES[l] && noms(l)]); } catch (e) { console.error('[coran]', e); if (vue === 'traduire') corps.innerHTML = `<div class="cr-avis"><p>${esc(t.panne)}</p><button class="cr-plein" data-cr="encoretrad">${esc(t.encore)}</button></div>`; return; }
       if (fini || vue !== 'traduire' || visibles()[0] !== v[0] || langueTrad() !== l) return;
     }
-    const sensLecture = l === 'ar' ? 'rtl' : 'ltr'; let h = '';
+    const signature = `${esc(auteur(l, langue))}, ${esc(dire(t.edition, { s: 'QuranEnc.com', v: info.version }))}`; let h = '';
     v.forEach((n, k) => {
       const textes = arrivee(l, n), debut = premierDe(n);
       textes.forEach((x, i) => {
@@ -399,11 +448,12 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
         const groupe = l === 'ar'; if (groupe && i && textes[i - 1] === x) return;
         const r = debut + i, s = sourateDe(r), num = r - debuts[s - 1] + 1, [texte, note] = Array.isArray(x) ? x : [x]; let w = r; if (groupe) while (textes[w - debut + 1] === x) w++;
         const au = num + w - r, lu = lier(esc(texte)).replace(/^(\d+)[.,] /, (m, c) => (+c === num ? '' : m));                 // l'édition espagnole écrit le numéro du verset : il est dans le médaillon
-        if (num === 1 || (!i && !k)) h += `<h3>${esc(l === 'ar' ? 'سورة ' + nom(s)[0] : nom(s)[1])}${l !== 'ar' ? `<small>${esc(nom(s)[RANG_NOM[l]])}</small>` : ''}</h3>`;
-        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: w > r ? num + '-' + au : num }))}">${num}${w > r ? '<i></i>' + au : ''}</button><div><p>${lu}</p>${note ? `<details class="cr-note"><summary>${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}</details>` : ''}</div></article>`;
+        const n = nommer(s, N.LANGUES[l] ? l : langue); if (num === 1 || (!i && !k)) h += `<h3>${esc((l === 'ar' ? 'سورة ' : '') + n.nom)}${n.sens ? `<small>${esc(n.sens)}</small>` : ''}</h3>`;
+        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: chiffre(w > r ? num + '-' + au : num) }))}">${N.chiffres(l, num)}${w > r ? '<i></i>' + N.chiffres(l, au) : ''}</button><div><p>${lu}</p>${note ? `<details class="cr-note"><summary lang="${langue}" dir="${R.dir}">${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}<small><bdi>${signature}</bdi></small></details>` : ''}</div></article>`;
       });
     });
-    corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensLecture}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: info.nom }))}<br>${dire(esc(t.source), { s: dire(esc(t.edition), { s: `<a href="https://quranenc.com/${langue}/browse/${info.cle}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
+    const debut = premierDe(v[0]), s = sourateDe(debut);
+    corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensEdition(l)}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: `\u2068${auteur(l, langue)}\u2069` }))}<br>${dire(esc(t.source), { s: dire(esc(t.edition), { s: `<a href="${adresse(l, langue, `/${s}/${debut - debuts[s - 1] + 1}`)}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
     corps.scrollTop = 0; const p = premierDe(v[0]), fin = premierDe(v[v.length - 1] + 1);
     choisir(choisi >= p && choisi < fin ? choisi : p, choisi > p && choisi < fin);
   }
@@ -441,9 +491,12 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   // ── Sommaire ──
   function sommaire() {
     $('#crTitre').textContent = t.sourates;
-    const s = sourates(), ligne = (x, i) => `<li data-n="${esc(simple(x.n.join(' ') + ' ' + (i + 1)))}"${s.includes(i + 1) ? ' class="ici"' : ''}><button class="cr-s" data-cr="page" data-p="${x.p}"><span class="cr-n">${i + 1}</span><span class="cr-noms"><b>${esc(rtl ? x.n[0] : x.n[1])}</b><small>${rtl ? '' : esc(sens(i + 1)) + ', '}${esc(dire(t.abrege, { p: x.p }))}</small></span>${rtl ? '' : `<span class="cr-ar" lang="ar" dir="rtl">${esc(x.n[0])}</span>`}</button><button class="cr-petit" data-cr="expliquer" data-s="${i + 1}" aria-label="${esc(t.savants + ', ' + x.n[1])}">${esc(t.etiquette)}</button></li>`;
+    const s = sourates(), ligne = (x, i) => {
+      const n = ici(i + 1), page = dire(t.abrege, { p: x.p });
+      return `<li data-n="${esc(simple([...x.n, n.nom, n.sens, i + 1].join(' ')))}"${s.includes(i + 1) ? ' class="ici"' : ''}><button class="cr-s" data-cr="page" data-p="${x.p}"><span class="cr-n">${chiffre(i + 1)}</span><span class="cr-noms"><b>${esc(n.nom)}</b><small>${n.sens ? `<bdi>${esc(n.sens)}</bdi>${virgule}` : ''}${esc(page)}</small></span>${rtl ? '' : `<span class="cr-ar" lang="ar" dir="rtl">${esc(x.n[0])}</span>`}</button><button class="cr-petit" data-cr="expliquer" data-s="${i + 1}" aria-label="${esc(t.savants + virgule + n.nom)}">${esc(t.etiquette)}</button></li>`;
+    };
     $('.cr-corps').innerHTML = `<div class="cr-cherche"><label class="cr-champ">${ICONES.loupe}<span class="cr-cache">${esc(t.chercher)}</span><input type="search" placeholder="${esc(t.chercher)}" autocomplete="off" enterkeyhint="search"></label>
-      <form class="cr-saut"><label for="crPage">${esc(t.aller)}</label><input id="crPage" type="text" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="${page}"><button class="cr-petit">${esc(t.va)}</button></form></div><ul class="cr-sourates">${index.sourates.map(ligne).join('')}</ul><p class="cr-avis cr-rien" hidden>${esc(t.rien)}</p><p class="cr-credit">${esc(t.credit)}</p>`;
+      <form class="cr-saut"><label for="crPage">${esc(t.aller)}</label><input id="crPage" type="text" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="${chiffre(page)}"><button class="cr-petit">${esc(t.va)}</button></form></div><ul class="cr-sourates">${index.sourates.map(ligne).join('')}</ul><p class="cr-avis cr-rien" hidden>${esc(t.rien)}</p><p class="cr-credit">${esc(t.credit)}</p>`;
     const l = [...R.querySelectorAll('.cr-sourates li')];
     $('.cr-champ input').oninput = e => { const q = simple(e.target.value); let n = 0; for (const x of l) { x.hidden = !!q && !x.dataset.n.includes(q); n += !x.hidden; } $('.cr-rien').hidden = n > 0; };
     $('.cr-saut').onsubmit = e => { e.preventDefault(); const n = parseInt(chiffresLatins($('#crPage').value), 10); if (n >= 1 && n <= PAGES) { $('#crPage').blur(); aller(n).catch(() => {}); } else $('#crPage').focus(); };
@@ -455,13 +508,13 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   // Les autres sourates de la page, à toucher : l'IA ne travaille que sur demande, jamais parce qu'on tourne la page
   function puces(s) {
     const l = [...new Set([s, ...sourates()])].sort((a, b) => a - b);
-    return l.length > 1 ? `<div class="cr-chips">${l.map(i => `<button data-cr="expliquer" data-s="${i}" aria-pressed="${i === s}">${esc(rtl ? nom(i)[0] : nom(i)[1])}</button>`).join('')}</div>` : '';
+    return l.length > 1 ? `<div class="cr-chips">${l.map(i => `<button data-cr="expliquer" data-s="${i}" aria-pressed="${i === s}">${esc(ici(i).nom)}</button>`).join('')}</div>` : '';
   }
   async function savants(s) {
     const corps = $('.cr-corps'), autres = sourates().includes(s) ? puces(s) : '';
     arretSavants?.abort(); const arret = arretSavants = new AbortController(); E.savant = s; citee = -1; corps.scrollTop = 0;
     $('#crTitre').textContent = t.savants;
-    corps.innerHTML = `${autres}<h3>${esc(rtl ? 'سورة ' + nom(s)[0] : nom(s)[1])}<small>${esc(rtl ? dire(t.versets, { n: index.sourates[s - 1].v }) : sens(s) + ', ' + dire(t.versets, { n: index.sourates[s - 1].v }))}</small></h3><p class="cr-attente" role="status">${esc(t.lecture)}</p><div class="cr-savants" lang="${langue}"></div>`;
+    corps.innerHTML = `${autres}<h3>${esc(titreDe(s))}<small>${esc([ici(s).sens, dire(t.versets, { n: index.sourates[s - 1].v })].filter(Boolean).join(virgule))}</small></h3><p class="cr-attente" role="status">${esc(t.lecture)}</p><div class="cr-savants" lang="${langue}"></div>`;
     const zone = $('.cr-savants');
     try {
       await expliquer({ s, langue, signal: arret.signal, sur: d => {
@@ -475,7 +528,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
       zone.innerHTML = `<div class="cr-avis"><p>${esc(e.dit || t.panne)}</p><button class="cr-plein" data-cr="encoresavants">${esc(t.encore)}</button></div>`;
     }
   }
-  const lieu = (c, sources) => sources[c.s].nom + (rtl ? '، ' : ', ') + (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
+  const lieu = (c, sources) => sources[c.s].nom + virgule + (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
   function rendre({ blocs: l, sources, fini: complet }) {
     const { textes, citations, numeros } = numeroter(l), ligne = x => lier(esc(x)).replace(/(\p{L})'/gu, '$1’').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
     let h = '', para = '';
@@ -492,13 +545,14 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
       }
     });
     pousser(); E.sources = sources; E.citations = citations;
-    return h + (complet ? `<div class="cr-credit"><p>${esc(t.methode)}</p><p><b>${esc(t.references)}</b></p><ul>${sources.map(x => `<li>${esc(x.nom)}${x.extraits ? ' (' + esc(t.extraits) + ')' : ''}<br><small>${esc(x.version ? dire(t.edition, { s: x.source, v: x.version }) : x.source)}</small></li>`).join('')}</ul></div>` : '');
+    const legende = h && `<ul class="cr-legende"><li>${esc(t.savSynthese)}</li><li><span class="cr-ref" aria-hidden="true">1</span>${esc(t.savCitations)}</li></ul>`;
+    return legende + h + (complet ? `<div class="cr-credit"><p>${esc(t.savEdition)}</p><p>${esc(t.methode)}</p><p><b>${esc(t.references)}</b></p><ul>${sources.map(x => `<li>${esc(x.nom)}${x.extraits ? ' (' + esc(t.extraits) + ')' : ''}<br><small>${esc(x.version ? dire(t.edition, { s: x.source, v: x.version }) : x.source)}</small></li>`).join('')}</ul></div>` : '');
   }
   function citer(b) {
     const ouverte = b.nextElementSibling?.matches('.cr-citation') && b.nextElementSibling; R.querySelectorAll('.cr-citation').forEach(e => e.remove());
     citee = ouverte ? -1 : [...R.querySelectorAll('.cr-ref')].indexOf(b); if (ouverte) return;
     const c = E.citations[+b.dataset.k], x = document.createElement('span'); x.className = 'cr-citation';
-    const passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p); return `<span dir="${ar ? 'rtl' : 'ltr'}"${ar ? ' lang="ar"' : ''}>${lier(esc(p))}</span>`; };           // un tafsir anglais cite aussi l'arabe
+    const propre = E.sources[c.s].langue, passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p), l = ar && !['ur', 'fa'].includes(propre) ? 'ar' : propre || langue; return `<span dir="${ar ? 'rtl' : 'ltr'}" lang="${l}">${lier(esc(p))}</span>`; };      // un tafsir anglais cite aussi l'arabe
     x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(lieu(c, E.sources))}</b>${c.x.split('\n').map(passage).join('')}`; b.after(x);
   }
 
@@ -508,9 +562,9 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   E.creer = await moteur; if (!fini) await demarrer();
 }
 
-// Recherche sans accents ni signes, dans toutes les langues ; chiffres arabes acceptés
-const chiffresLatins = s => s.replace(/[٠-٩]/g, c => c.charCodeAt(0) - 0x660);
-const simple = s => chiffresLatins(s).normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g, '').replace(/[\u0622\u0623\u0625\u0671]/g, '\u0627').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+// Recherche sans accents ni signes, dans toutes les langues ; chiffres arabes, persans, indiens et bengalis acceptés
+const ZEROS = [0x660, 0x6f0, 0x966, 0x9e6, 0xff10], chiffresLatins = s => s.replace(/\p{Nd}/gu, c => { const n = c.codePointAt(0), z = ZEROS.find(z => n >= z && n < z + 10); return z ? n - z : c; });
+const simple = s => chiffresLatins(s).normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g, '').replace(/[\u0622\u0623\u0625\u0671]/g, '\u0627').replace(/[\u06cc\u0649]/g, '\u064a').replace(/\u06a9/g, '\u0643').replace(/[\u06c1\u06c3\u0629]/g, '\u0647').replace(/ı/g, 'i').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
 // Un numéro ouvre exactement le passage qui appuie sa phrase. Sur une même phrase, les passages d'un même endroit se lisent sous un seul numéro
 export function numeroter(blocs) {

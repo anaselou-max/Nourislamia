@@ -2,9 +2,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { EventEmitter } from 'node:events';
+import { readFileSync } from 'node:fs';
 process.env.ANTHROPIC_API_KEY = 'cle-secrete';
 const { default: handler, controler } = await import('../api/chat.js');
 const { reseau, prendreEnMemoire } = await import('../api/_quota.js');
+const { N: NL, LANGUES: CODES } = await import('../api/_langues.js');
+const json = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url))), COMMUN = json('contenus/commun.json'), GLOSSAIRE = json('langues/glossaire.json');
 
 let appels = [], repondre;
 const sse = 'data: {"type":"content_block_delta","delta":{"text":"Salam"}}\n\n';
@@ -43,7 +46,7 @@ test('origine, méthode et format sont contrôlés sans appeler l\'IA', async ()
 test('les demandes mal formées sont refusées', async () => {
   const u = c => ({ role: 'user', content: c });
   for (const b of [null, 'x', [], {}, { ...Q, mode: 'libre' }, { ...Q, lang: 'xx' }, { ...Q, messages: [] }, { ...Q, messages: Array(9).fill(u('a')) }, { ...Q, messages: [{ role: 'system', content: 'a' }] },
-    { ...Q, messages: [{ role: 'user', content: [{ type: 'image' }] }] }, { ...Q, messages: [u('a'), { role: 'assistant', content: 'b' }] }, { ...Q, messages: [u(' ')] }, { ...Q, mode: 'translate' }]) assert.equal((await appeler(b)).code, 400, JSON.stringify(b));
+    { ...Q, messages: [{ role: 'user', content: [{ type: 'image' }] }] }, { ...Q, messages: [u('a'), { role: 'assistant', content: 'b' }] }, { ...Q, messages: [u(' ')] }, { ...Q, rubrique: 'autre' }, { ...Q, mode: 'translate', messages: [u('a'), u('b')] }]) assert.equal((await appeler(b)).code, 400, JSON.stringify(b));
   assert.equal((await appeler({ ...Q, messages: [u('a'.repeat(8001))] })).code, 413);
   assert.equal(appels.length, 0);
 });
@@ -55,6 +58,25 @@ test('l\'historique trop long perd ses échanges les plus anciens et commence pa
 test('la traduction a ses propres consignes', async () => {
   await appeler({ mode: 'translate', lang: 'ar', messages: [{ role: 'user', content: '###0###\nBonjour' }] });
   assert.match(JSON.parse(appels[0].o.body).system, /traducteur.*vers arabe/);
+});
+test('une réponse écrite dans une autre langue se traduit aussi en français', async () => {
+  assert.ok((await appeler({ ...Q, mode: 'translate' })).fini); assert.match(JSON.parse(appels[0].o.body).system, /traducteur.*vers français/);
+});
+test('l\'IA pose un repère à la place des versets, et chaque rubrique garde son périmètre', async () => {
+  const consignes = async o => { appels = []; await appeler({ ...Q, ...o }); return JSON.parse(appels[0].o.body).system; };
+  assert.ok(!(await consignes({})).includes('[[2:255]]'));                       // page ouverte avant la mise à jour : elle ne sait pas remplacer un repère
+  assert.match(await consignes({ versets: 1 }), /N'écris jamais le texte arabe d'un verset/);
+  const prophetes = await consignes({ rubrique: 'anbiya' }); for (const l of COMMUN.sources.anbiya) assert.ok(prophetes.includes(l[0]), l[0]); assert.match(prophetes, /UNIQUEMENT/);
+  assert.match(await consignes({ rubrique: 'fiqh' }), /hanafite, malikite, chafi'ite, hanbalite/); assert.ok(!(await consignes({})).includes('RUBRIQUE CHOISIE'));
+  assert.match(await consignes({}), new RegExp(`UNIQUEMENT depuis ${Object.values(COMMUN.sources).flat().length} sources`));
+});
+test('chaque langue a sa consigne et son glossaire ; une langue en attente n\'existe pas sur le site en ligne', async () => {
+  for (const lang of CODES) {
+    appels = []; await appeler({ ...Q, lang }); const s = JSON.parse(appels[0].o.body).system, terme = GLOSSAIRE.obligatoire[lang];
+    assert.match(s, /LANGUE DE LA RÉPONSE|Réponds en français/, lang); if (lang !== 'fr') assert.ok(s.includes(terme), lang);
+  }
+  process.env.VERCEL_ENV = 'production';
+  try { for (const lang of CODES) assert.equal((await appeler({ ...Q, lang })).code, NL.publiee(lang) ? undefined : 400, lang); } finally { delete process.env.VERCEL_ENV; }
 });
 test('limite par minute, message dans la langue de la page', async () => {
   const h = { 'x-real-ip': '9.9.9.9' };

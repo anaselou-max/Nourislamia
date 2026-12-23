@@ -164,6 +164,21 @@
 .hj[lang=ar] :is(.hj-gestes>li,.hj-ou){font-size:17px;line-height:1.75}
 .hj[lang=ar] .hj-notes{font-size:16px;line-height:1.75}
 
+/* ── Autres écritures ── */
+.hj:is([lang=ur],[lang=fa]) :is(.hj-gestes>li,.hj-ou,.hj-mot,.hj-methode){font-size:16.5px;line-height:1.95}
+.hj:is([lang=ur],[lang=fa]) :is(.hj-notes,.hj-moment,.hj-seuil p,.hj-choix small){line-height:1.9}
+.hj:is([lang=ur],[lang=fa]) :is(.hj-page h2,.hj h3,.hj-voeu){line-height:1.7}
+.hj:is([lang=bn],[lang=hi]) :is(.hj-gestes>li,.hj-ou,.hj-notes,.hj-mot,.hj-methode){line-height:1.75}
+.hj[lang|=zh] :is(.hj-gestes>li,.hj-ou,.hj-notes,.hj-mot,.hj-methode){line-height:1.8}
+.hj-sens:lang(ur){font:400 18px/2.3 var(--read)}
+.hj-sens:lang(fa){font:400 16.5px/2 var(--read)}
+.hj-sens:is(:lang(bn),:lang(hi),:lang(zh)){line-height:1.85}
+/* Le guide n'est pas encore écrit dans la langue choisie : on le dit */
+.hj-secours{margin:0 0 16px;padding:10px 14px;border-radius:12px;background:var(--ivoire);font-size:14px;line-height:1.55;color:var(--dore-texte)}
+/* Verset : traduction publiée, avec son édition */
+.hj-edition{margin-top:12px}
+.hj-edition .cr-credit{margin:10px 0 0;padding-top:10px}
+
 /* ── Petit téléphone ── */
 @media(max-width:359px){
   .hj-seuil h2{font-size:31px}.hj-guide{min-height:74px;padding:12px 16px}.hj-guide b{font-size:21px}

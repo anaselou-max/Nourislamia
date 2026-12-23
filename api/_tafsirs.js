@@ -1,4 +1,5 @@
 // api/_tafsirs.js — Tafsirs donnés à l'IA : où les prendre, et comment les découper en courts passages qu'elle peut citer.
+import { N, LANGUES } from './_langues.js';
 
 // Nom et nombre de versets des 114 sourates : les mêmes que dans assets/coran/index.json (contrôlé par les tests)
 const NOMS = 'Al-Fatihah|Al-Baqarah|Ali ’Imran|An-Nisa|Al-Ma’idah|Al-An’am|Al-A’raf|Al-Anfal|At-Tawbah|Yunus|Hud|Yusuf|Ar-Ra’d|Ibrahim|Al-Hijr|An-Nahl|Al-Isra|Al-Kahf|Maryam|Taha|Al-Anbiya|Al-Hajj|Al-Mu’minun|An-Nur|Al-Furqan|Ash-Shu’ara|An-Naml|Al-Qasas|Al-’Ankabut|Ar-Rum|Luqman|As-Sajdah|Al-Ahzab|Saba|Fatir|Ya-Sin|As-Saffat|Sad|Az-Zumar|Ghafir|Fussilat|Ash-Shura|Az-Zukhruf|Ad-Dukhan|Al-Jathiyah|Al-Ahqaf|Muhammad|Al-Fath|Al-Hujurat|Qaf|Adh-Dhariyat|At-Tur|An-Najm|Al-Qamar|Ar-Rahman|Al-Waqi’ah|Al-Hadid|Al-Mujadila|Al-Hashr|Al-Mumtahanah|As-Saff|Al-Jumu’ah|Al-Munafiqun|At-Taghabun|At-Talaq|At-Tahrim|Al-Mulk|Al-Qalam|Al-Haqqah|Al-Ma’arij|Nuh|Al-Jinn|Al-Muzzammil|Al-Muddaththir|Al-Qiyamah|Al-Insan|Al-Mursalat|An-Naba|An-Nazi’at|’Abasa|At-Takwir|Al-Infitar|Al-Mutaffifin|Al-Inshiqaq|Al-Buruj|At-Tariq|Al-A’la|Al-Ghashiyah|Al-Fajr|Al-Balad|Ash-Shams|Al-Layl|Ad-Duha|Ash-Sharh|At-Tin|Al-’Alaq|Al-Qadr|Al-Bayyinah|Az-Zalzalah|Al-’Adiyat|Al-Qari’ah|At-Takathur|Al-’Asr|Al-Humazah|Al-Fil|Quraysh|Al-Ma’un|Al-Kawthar|Al-Kafirun|An-Nasr|Al-Masad|Al-Ikhlas|Al-Falaq|An-Nas'.split('|');
@@ -12,12 +13,12 @@ async function json(adresse) {
   return r.json();
 }
 // Un passage explique les versets a à b. QuranEnc demande que la version de l'édition soit citée avec elle.
-const quranenc = (cle, nom, arabe, rtl = false) => ({ nom, arabe, rtl, site: 'QuranEnc.com', async lire(n) {
+const quranenc = (cle, nom, arabe, langue) => ({ nom, arabe, langue, rtl: N.rtl(langue), site: 'QuranEnc.com', async lire(n) {
   const [{ result }, { version }] = await Promise.all([json(`https://quranenc.com/api/v1/translation/sura/${cle}/${n}`), json('https://quranenc.com/api/v1/translations/updates?key=' + cle)]);
   if (!result.length) throw new Error('réponse vide');
   return { version, passages: result.map(v => ({ a: +v.aya, b: +v.aya, texte: v.translation })) };
 } });
-const qurancom = (cle, nom, arabe, rtl = true) => ({ nom, arabe, rtl, site: 'Quran.com', async lire(n) {
+const qurancom = (cle, nom, arabe, langue = 'ar') => ({ nom, arabe, langue, rtl: N.rtl(langue), site: 'Quran.com', async lire(n) {
   const l = [];
   for (let page = 1; page; ) {
     const d = await json(`https://api.quran.com/api/v4/tafsirs/${cle}/by_chapter/${n}?per_page=300&page=${page}`);
@@ -37,14 +38,32 @@ const CLASSIQUES = [
   qurancom('ar-tafsir-al-baghawi', 'Tafsir Al-Baghawi', 'تفسير البغوي')
 ];
 const ARABES = [qurancom('ar-tafsir-ibn-kathir', ...IBN_KATHIR), ...CLASSIQUES];
-// D'abord un tafsir concis, lu en entier, puis les grands classiques. QuranEnc n'a pas Al-Mukhtasar en anglais ni en portugais : c'est l'arabe, ou l'espagnol, qui est lu.
-export const SOURCES = {
-  fr: [quranenc('french_mokhtasar', ...MUKHTASAR), ...ARABES],
-  en: [quranenc('arabic_mokhtasar', ...MUKHTASAR, true), qurancom('en-tafisr-ibn-kathir', ...IBN_KATHIR, false), ...CLASSIQUES],
-  ar: [quranenc('arabic_mokhtasar', ...MUKHTASAR, true), quranenc('arabic_moyassar', 'At-Tafsir Al-Muyassar', 'التفسير الميسر', true), ...ARABES],
-  es: [quranenc('spanish_mokhtasar', ...MUKHTASAR), ...ARABES],
-  pt: [quranenc('spanish_mokhtasar', ...MUKHTASAR), ...ARABES]
+const mukhtasar = (cle, langue) => quranenc(cle + '_mokhtasar', ...MUKHTASAR, langue);
+const ARABE = mukhtasar('arabic', 'ar'), ANGLAIS = qurancom('en-tafisr-ibn-kathir', ...IBN_KATHIR, 'en');
+// D'abord un tafsir concis, lu en entier, puis les grands classiques. Quand Al-Mukhtasar n'existe pas dans la langue du lecteur,
+// c'est l'arabe, ou une langue proche, qui est lu. Chaque passage est montré dans la langue de son édition.
+const PROPRES = {
+  fr: [mukhtasar('french', 'fr'), ...ARABES],
+  en: [ARABE, ANGLAIS, ...CLASSIQUES],
+  ar: [ARABE, quranenc('arabic_moyassar', 'At-Tafsir Al-Muyassar', 'التفسير الميسر', 'ar'), ...ARABES],
+  es: [mukhtasar('spanish', 'es'), ...ARABES],
+  pt: [mukhtasar('spanish', 'es'), ...ARABES],
+  id: [mukhtasar('indonesian', 'id'), ...ARABES],
+  ms: [mukhtasar('indonesian', 'id'), ...ARABES],
+  bn: [mukhtasar('bengali', 'bn'), ...ARABES],
+  hi: [mukhtasar('hindi', 'hi'), ...ARABES],
+  tr: [mukhtasar('turkish', 'tr'), ...ARABES],
+  fa: [mukhtasar('persian', 'fa'), ...ARABES],
+  'zh-Hans': [mukhtasar('chinese', 'zh-Hans'), ...ARABES],
+  'zh-Hant': [mukhtasar('chinese', 'zh-Hans'), ...ARABES],
+  it: [mukhtasar('italian', 'it'), ...ARABES],
+  ur: [ARABE, qurancom('tafseer-ibn-e-kaseer-urdu', ...IBN_KATHIR, 'ur'), ...CLASSIQUES],
+  ru: [ARABE, qurancom('ru-tafseer-al-saddi', 'Tafsir As-Sa’di', 'تفسير السعدي', 'ru'), ARABES[0], ...CLASSIQUES.slice(1)],
+  bm: [mukhtasar('french', 'fr'), ...ARABES],
+  snk: [mukhtasar('french', 'fr'), ...ARABES]
 };
+// Haoussa, swahili, allemand, néerlandais : l'arabe, et Ibn Kathir en anglais
+export const SOURCES = Object.fromEntries(LANGUES.map(c => [c, PROPRES[c] || [ARABE, ANGLAIS, ...CLASSIQUES]]));
 
 // ── COMMENT LES DÉCOUPER ──────────────────────────
 const SIGNES = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', laquo: '«', raquo: '»', hellip: '…', ndash: '–', mdash: '—', zwnj: '\u200c', zwj: '\u200d', rlm: '\u200f', lrm: '\u200e' };
@@ -96,7 +115,7 @@ export async function reunir(n, langue) {
   let reste = TOTAL; const documents = [];
   lus.forEach(({ s, passages, version }, i) => {
     const c = choisir(passages, s.rtl, i ? reste / (lus.length - i) : Math.min(CONCIS, reste)); reste -= c.poids;
-    if (c.blocs.length) documents.push({ nom: langue === 'ar' ? s.arabe : s.nom, source: s.site, version, rtl: s.rtl, extraits: c.extraits, blocs: c.blocs });
+    if (c.blocs.length) documents.push({ nom: N.rtl(langue) ? s.arabe : s.nom, source: s.site, version, rtl: s.rtl, langue: s.langue, extraits: c.extraits, blocs: c.blocs });
   });
   return { documents, complet: repondu.length === SOURCES[langue].length };
 }

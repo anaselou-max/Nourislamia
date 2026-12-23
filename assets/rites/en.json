@@ -10,6 +10,7 @@
   "tour": "Turn the model with your finger", "echelle": "Simplified model, not to scale", "maquette": "Relief model of the holy places",
   "annuler": "Undo", "recommencer": "Start again", "sur": "{n} of 7",
   "sources": "Where do these texts come from?",
+  "qui": ["Men", "Women"],
   "methode": ["Every action shows its source: a verse of the Quran or a hadith. Tap it to read the Arabic text and its meaning.", "The hadiths come from Bukhari and Muslim, and from four other collections when a hadith scholar has graded them authentic or good.", "Anything not based on a direct text is marked “Scholars' opinion” or “Practical advice”.", "For your own situation, ask a scholar."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },

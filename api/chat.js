@@ -1,23 +1,17 @@
 // api/chat.js — Relais sécurisé vers l'IA de Nour Islamia.
 // La clé API et les consignes restent sur le serveur. Chaque demande est contrôlée puis comptée avant d'être payée.
-import { consignes, LANGUES } from './_consignes.js';
+import { consignes, RUBRIQUES } from './_consignes.js';
+import { admise, message } from './_langues.js';
 import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
-const TEXTES = {
-  fr: { compte: 'Crée un compte gratuit ou connecte-toi pour poser ta question.', mois: 'Tu as utilisé tes questions gratuites du mois. Elles reviennent le 1er du mois prochain.', origine: 'Demande refusée.', forme: 'Demande invalide.', long: 'Ta question est trop longue. Raccourcis-la.', minute: 'Trop de questions à la suite. Réessaie dans une minute.', jour: 'Tu as atteint la limite du jour. Reviens demain.', total: 'Le service a atteint sa limite du jour. Reviens demain.', panne: 'Le service est indisponible pour le moment. Réessaie plus tard.' },
-  en: { compte: 'Create a free account or sign in to ask your question.', mois: 'You have used your free questions for this month. They come back on the 1st of next month.', origine: 'Request refused.', forme: 'Invalid request.', long: 'Your question is too long. Please shorten it.', minute: 'Too many questions in a row. Try again in a minute.', jour: 'You have reached today\'s limit. Come back tomorrow.', total: 'The service has reached today\'s limit. Come back tomorrow.', panne: 'The service is unavailable right now. Try again later.' },
-  ar: { compte: 'أنشئ حسابًا مجانيًا أو سجّل الدخول لطرح سؤالك.', mois: 'لقد استعملت أسئلتك المجانية لهذا الشهر. ستتجدد في أول الشهر القادم.', origine: 'تم رفض الطلب.', forme: 'طلب غير صالح.', long: 'سؤالك طويل جداً. يرجى اختصاره.', minute: 'أسئلة كثيرة متتالية. حاول مجدداً بعد دقيقة.', jour: 'لقد بلغت حد اليوم. عد غداً.', total: 'بلغت الخدمة حد اليوم. عد غداً.', panne: 'الخدمة غير متاحة حالياً. حاول لاحقاً.' },
-  es: { compte: 'Crea una cuenta gratuita o inicia sesión para hacer tu pregunta.', mois: 'Has usado tus preguntas gratuitas del mes. Vuelven el día 1 del próximo mes.', origine: 'Solicitud rechazada.', forme: 'Solicitud no válida.', long: 'Tu pregunta es demasiado larga. Acórtala.', minute: 'Demasiadas preguntas seguidas. Inténtalo de nuevo en un minuto.', jour: 'Has alcanzado el límite de hoy. Vuelve mañana.', total: 'El servicio ha alcanzado su límite de hoy. Vuelve mañana.', panne: 'El servicio no está disponible en este momento. Inténtalo más tarde.' },
-  pt: { compte: 'Crie uma conta gratuita ou entre para fazer sua pergunta.', mois: 'Você usou suas perguntas gratuitas do mês. Elas voltam no dia 1º do próximo mês.', origine: 'Pedido recusado.', forme: 'Pedido inválido.', long: 'Sua pergunta é longa demais. Encurte-a.', minute: 'Muitas perguntas seguidas. Tente novamente em um minuto.', jour: 'Você atingiu o limite de hoje. Volte amanhã.', total: 'O serviço atingiu o limite de hoje. Volte amanhã.', panne: 'O serviço está indisponível no momento. Tente mais tarde.' }
-};
-
 // Renvoie { messages } ou { erreur }. Ne garde que le rôle et le texte.
 export function controler(body) {
-  const { mode, lang, messages } = body || {};
-  if (!consignes(mode, LANGUES.includes(lang) ? lang : '') || !LANGUES.includes(lang)) return { erreur: 'forme' };
+  const { mode, lang, messages, rubrique } = body || {};
+  if ((mode !== 'chat' && mode !== 'translate') || !admise(lang)) return { erreur: 'forme' };
+  if (rubrique && !RUBRIQUES.includes(rubrique)) return { erreur: 'forme' };
   if (!Array.isArray(messages) || !messages.length || messages.length > MAX_MESSAGES) return { erreur: 'forme' };
   if (mode === 'translate' && messages.length !== 1) return { erreur: 'forme' };
   let propres = [];
@@ -36,7 +30,7 @@ export function controler(body) {
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   let lang = 'fr';
-  const refuser = (statut, code) => res.status(statut).json({ error: { type: code, message: TEXTES[lang][code] } });
+  const refuser = async (statut, code) => res.status(statut).json({ error: { type: code, message: await message(lang, code) } });
 
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return refuser(405, 'forme'); }
   if (!origineAdmise(req)) return refuser(403, 'origine');
@@ -44,7 +38,7 @@ export default async function handler(req, res) {
 
   let body;
   try { body = req.body; } catch (e) { return refuser(400, 'forme'); }         // JSON illisible
-  if (body && LANGUES.includes(body.lang)) lang = body.lang;
+  if (body && admise(body.lang)) lang = body.lang;
   const { messages, erreur } = controler(body);
   if (erreur) return refuser(erreur === 'long' ? 413 : 400, erreur);
 
@@ -67,10 +61,11 @@ export default async function handler(req, res) {
   const arret = new AbortController();
   res.on('close', () => arret.abort());
   try {
+    const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', versets: !!body.versets });
     const upstream = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: 'claude-sonnet-5-6', max_tokens: 16000, stream: true, system: consignes(body.mode, lang), messages }),
+      body: JSON.stringify({ model: 'claude-sonnet-5-6', max_tokens: 16000, stream: true, system, messages }),
       signal: arret.signal
     });
     if (!upstream.ok) {
@@ -89,6 +84,6 @@ export default async function handler(req, res) {
     console.error('[chat]', e.message);
     if (res.headersSent) return res.end();
     if (actif) await rendre(liste);
-    refuser(502, 'panne');
+    return refuser(502, 'panne');
   }
 }

@@ -77,8 +77,14 @@
 .cr-ptete h2{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 19px/1.4 var(--kufi);word-spacing:var(--gap);outline:0}
 .cr-poignee{position:absolute;inset:0 0 auto;height:24px;border:0;background:none}
 .cr-poignee::before{content:'';position:absolute;left:50%;top:9px;width:44px;height:5px;margin-left:-22px;border-radius:9px;background:var(--line-2)}
-.cr-choix select{min-height:44px;max-width:150px;padding:0 30px 0 12px;border:1px solid var(--line-2);border-radius:var(--r);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1.500 5 5 5-5' fill='none' stroke='%2332665C' stroke-width='1.800' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center;-webkit-appearance:none;appearance:none;font-size:16px}
-[dir=rtl] .cr-choix select{padding:0 12px 0 30px;background-position:left 11px center}
+.cr-choix{position:relative;display:flex;align-items:center;gap:9px;min-height:44px;max-width:min(190px,46vw);padding:0 12px;border:1px solid var(--line-2);border-radius:var(--r)}
+.cr-choix b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14.5px;font-weight:400}
+.cr-choix b::first-letter{text-transform:uppercase}
+.cr-choix::after{content:'';flex:none;width:7px;height:7px;margin-top:-4px;border:solid var(--accent);border-width:0 1.8px 1.8px 0;transform:rotate(45deg)}
+/* La vraie liste est posée dessus, invisible : le téléphone ouvre la sienne */
+.cr-choix select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer}
+.cr-choix:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+@media(hover:hover){.cr-choix:hover{background:var(--ivoire)}}
 .cr-corps{position:relative;flex:1;min-height:0;overflow:hidden auto;overscroll-behavior:contain;padding:8px 14px calc(var(--marge-b) + 28px);-webkit-user-select:text;user-select:text}
 .cr-panneau:not(.haut) .cr-corps::after{content:'';display:block;height:var(--cache,0px)}
 .cr-corps h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;padding:14px 10px 8px;font:500 23px/1.35 var(--kufi)}
@@ -101,6 +107,30 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 .cr-note{margin-top:2px;font-size:15px;line-height:1.55;color:var(--ink-2)}
 .cr-note summary{display:inline-flex;align-items:center;min-height:36px;padding-inline-end:14px;font:400 13.5px var(--ui);color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line-2);cursor:pointer;list-style:none}
 .cr-note summary::-webkit-details-marker{display:none}
+
+/* Écritures : chaque passage prend la police et l'interligne de sa langue, même si l'app est dans une autre */
+:is(.cr,.cr *):is(:lang(ur),:lang(fa),:lang(bn),:lang(hi),:lang(ru),:lang(zh),:lang(nqo),:lang(ha),:lang(bm),:lang(snk)){--serif:var(--read)}
+:is(.cr-versets,.cr-savants)[lang=ur]{font:400 19px/2.3 var(--serif)}
+:is(.cr-versets,.cr-savants)[lang=fa]{font:400 17px/2 var(--serif)}
+:is(.cr-versets,.cr-savants):is([lang=bn],[lang=hi]){font:400 17.5px/1.8 var(--serif)}
+:is(.cr-versets,.cr-savants)[lang|=zh]{font:400 18px/1.9 var(--serif)}
+.cr-versets[lang=nqo]{font:400 18px/2 var(--serif)}
+:is(.cr-versets,.cr-savants):is([lang=ru],[lang=ha],[lang=bm],[lang=snk]){font:400 17px/1.7 var(--serif)}
+.cr-note:lang(ur),.cr-citation:lang(ur){line-height:2.2}
+.cr-note:is(:lang(ar),:lang(fa)),.cr-citation:lang(fa){line-height:1.95}
+.cr-note:is(:lang(bn),:lang(hi),:lang(zh),:lang(nqo)){line-height:1.8}
+.cr-note small{display:block;margin:4px 0 6px;font:350 13px/1.6 var(--ui);color:var(--ink-2)}
+/* Aucune édition publiée et autorisée dans la langue du lecteur : on le dit, et il choisit */
+.cr-editions{list-style:none;display:grid;gap:8px;width:100%}
+.cr-editions button,.cr-editions a{display:grid;gap:1px;width:100%;min-height:56px;align-content:center;padding:8px 16px;border:1px solid var(--line-2);border-radius:14px;background:none;color:inherit;text-align:start;text-decoration:none}
+.cr-editions b{font-size:16px;font-weight:450;color:var(--ink)}
+.cr-editions small{font-size:13.5px;color:var(--ink-2)}
+@media(hover:hover){.cr-editions :is(button,a):hover{background:var(--ivoire)}}
+/* Synthèse de Nour et citations des ouvrages : deux signes, expliqués en tête */
+.cr-legende{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 4px;font:350 13.5px/1.5 var(--ui);color:var(--ink-2)}
+.cr-legende li{display:flex;align-items:center;gap:7px}
+.cr-legende .cr-ref{margin:0}
+.cr-legende svg{width:18px;height:18px;color:var(--accent)}
 
 /* Sourates */
 .cr-cherche{position:sticky;top:-8px;z-index:1;margin:-8px -14px 0;padding:14px 14px 10px;background:var(--papier)}
@@ -150,7 +180,7 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
   .cr-b{padding:0 7px;gap:5px;font-size:13.5px}
   .cr-ou{max-width:calc(100% - 196px)}.cr-ou strong{font-size:15px}
   .cr-bas{padding-inline:8px}.cr-bas button{padding-inline:8px;gap:7px;font-size:13.5px}
-  .cr-ptete{padding-inline-start:16px;gap:4px}.cr-ptete h2{font-size:16.5px}.cr-choix select{padding-inline:10px 26px;background-position:right 9px center}
+  .cr-ptete{padding-inline-start:16px;gap:4px}.cr-ptete h2{font-size:16.5px}.cr-choix{padding:0 9px;gap:6px}
   .cr-s{gap:9px}.cr-ar{font-size:22px}.cr-petit{padding-inline:10px}
 }
 

@@ -6,7 +6,7 @@ import { readFile } from 'node:fs/promises';
 process.env.ANTHROPIC_API_KEY = 'cle-secrete';
 const { default: handler, demande, citation } = await import('../api/savants.js');
 const { decouper, choisir, reunir, sourate, SOURCES } = await import('../api/_tafsirs.js');
-const { LANGUES } = await import('../api/_consignes.js');
+const { N, LANGUES } = await import('../api/_langues.js');
 console.error = () => {};
 
 let appels, enc, com, ia, table, n = 0;
@@ -60,7 +60,7 @@ test('l\'IA reçoit les tafsirs comme documents à citer, et des consignes ferm�
   assert.equal(docs[0].title, 'المختصر في التفسير'); assert.equal(docs[0].source.content[2].text, '[3] Sens du verset 3.');
   assert.match(b.system, /rien d'autre/); assert.match(b.system, /أجب باللغة العربية/); assert.ok(!o.body.includes('PIRATE'));
   assert.equal(b.messages[0].content.at(-1).text, 'Explique la sourate 113, Al-Falaq, 5 versets.');
-  assert.equal(demande(2, 'fr', []).system.includes('cinq ou six parties'), true);
+  assert.equal((await demande(2, 'fr', [])).system.includes('cinq ou six parties'), true);
 });
 test('un autre modèle prend la suite au milieu de la réponse : le texte se poursuit, rien ne se perd', async () => {
   const relais = [{ type: 'content_block_start', index: 3, content_block: { type: 'fallback', from: { model: 'a' }, to: { model: 'b' } } }, { type: 'content_block_stop', index: 3 }];
@@ -129,7 +129,7 @@ test('un tafsir trop long donne des extraits répartis dans la sourate, dans l\'
   const court = choisir(p.slice(0, 2), false, 9000); assert.equal(court.extraits, false); assert.equal(new Set(court.blocs.map(b => b.a)).size, 2);
   assert.equal(citation({ type: 'content_block_location', document_index: 5, start_block_index: 0, end_block_index: 1 }, []), null);
 });
-test('les plus longues sourates restent dans la limite de lecture, dans les cinq langues', async () => {
+test('les plus longues sourates restent dans la limite de lecture, dans toutes les langues', async () => {
   enc = s => J({ result: Array.from({ length: sourate(s).versets }, (_, i) => ({ aya: String(i + 1), translation: 'Le sens du verset est expliqué ici. '.repeat(12) })) });
   com = s => J({ tafsirs: Array.from({ length: sourate(s).versets }, (_, i) => ({ verse_key: `${s}:${i + 1}`, text: `<p>${'قال المفسر كلاما طويلا. '.repeat(90)}</p>` })) });
   for (const g of LANGUES) { const { documents, complet } = await reunir(2, g), t = documents.reduce((s, d) => s + d.blocs.reduce((x, b) => x + b.x.length / (d.rtl ? 2 : 3.5), 0), 0); assert.ok(complet && t <= 72000, g + ' ' + t); assert.ok(documents.every(d => d.blocs.length > 5)); }
@@ -146,6 +146,7 @@ test('un savant qui n\'a rien écrit sur la sourate n\'empêche pas de garder l\
 });
 test('chaque langue a cinq savants ou plus, et des noms écrits dans son alphabet', () => {
   for (const g of LANGUES) { const noms = SOURCES[g].map(s => (g === 'ar' ? s.arabe : s.nom)); assert.ok(noms.length >= 5 && new Set(noms).size === noms.length, g); assert.ok(noms.every(n => /[\u0600-\u06ff]/.test(n) === (g === 'ar')), g); }
+  assert.ok(SOURCES.ur.every(s => s.arabe) && LANGUES.filter(N.rtl).join() === 'ar,ur,fa');
 });
 test('les noms et les nombres de versets sont ceux du lecteur', async () => {
   const { sourates } = JSON.parse(await readFile(new URL('../assets/coran/index.json', import.meta.url)));

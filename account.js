@@ -12,50 +12,8 @@
   const K = { auth: 'nour_auth', owner: 'nour_owner', shadow: 'nour_sync_shadow', lang: 'Nour Islamia_lang' };
   const TB = { settings: 'nour_sync_settings', recents: 'nour_sync_recents', folders: 'nour_sync_folders', items: 'nour_sync_items' };
 
-  // ── TEXTES ────────────────────────────────────────
-  const TXT = {
-    fr: { need:'Inscris-toi gratuitement pour envoyer ta question. Elle reste écrite dans le champ.', code:'Code reçu par email', verify:'Valider', eCode:'Code incorrect ou expiré. Vérifie-le ou demande un nouvel email.', opt:'Facultatif :', acc:'Mon compte', out:'Non connecté', close:'✕ Fermer', login:'Se connecter', signup:'Créer un compte', email:'Email', pw:'Mot de passe', pw2:'Confirme le mot de passe', pwNew:'Nouveau mot de passe', forgot:'Mot de passe oublié ?', back:'Retour', sendReset:'Recevoir le lien', savePw:'Enregistrer', show:'Afficher le mot de passe',
-      intro:'Crée ton compte gratuit pour poser tes questions : 40 par mois. Tu peux aussi y retrouver tes dossiers, tes recherches et tes réglages de prière sur tous tes appareils.',
-      consent:'J\'accepte que mes recherches, dossiers et réglages soient enregistrés en ligne dans mon compte. Ils peuvent révéler mes convictions religieuses. Je peux tout supprimer à tout moment.',
-      merge:'Les données de ce téléphone seront ajoutées à ton compte.', consentNeed:'Coche la case d\'accord pour continuer.', consentBtn:'Activer la sauvegarde',
-      pwShort:'8 caractères minimum.', pwDiff:'Les deux mots de passe sont différents.', checkMail:'Un code vient d\'être envoyé à {e}. Saisis-le ici. Regarde aussi dans les spams.', resetSent:'Si un compte existe pour {e}, un lien vient d\'être envoyé. Regarde aussi dans les spams.', pwSaved:'Mot de passe enregistré.',
-      synced:'Sauvegardé', syncing:'Sauvegarde…', syncErr:'Sauvegarde en attente', syncOff:'Sauvegarde désactivée', syncNow:'Sauvegarder maintenant', logout:'Se déconnecter', logoutNote:'La déconnexion retire tes recherches et dossiers de ce téléphone. Ils restent dans ton compte.', logoutLoss:'Des changements ne sont pas encore sauvegardés et seront perdus. Te déconnecter quand même ?',
-      del:'Supprimer mon compte', delAsk:'Supprimer définitivement ton compte et toutes ses données, en ligne et sur ce téléphone ? C\'est irréversible.', delDone:'Compte supprimé.', resend:'Renvoyer l\'email', resent:'Email renvoyé.',
-      eCred:'Email ou mot de passe incorrect.', eConfirm:'Confirme d\'abord ton email avec le code reçu.', eRate:'Trop de tentatives. Réessaie dans quelques minutes.', eMailRate:'Trop d\'emails envoyés. Réessaie dans une heure.', eWeak:'Mot de passe trop simple. Choisis-en un plus long.', eSame:'Choisis un mot de passe différent de l\'ancien.', eExists:'Un compte existe déjà avec cet email. Connecte-toi ou réinitialise le mot de passe.', eMail:'Adresse email refusée. Vérifie-la.', eNet:'Connexion impossible. Vérifie Internet et réessaie.', eLink:'Ce lien a expiré ou a déjà servi. Demande-en un nouveau.', eOther:'Une erreur est survenue. Réessaie.' },
-    en: { need:'Sign up for free to send your question. It stays in the text box.', code:'Code received by email', verify:'Confirm', eCode:'Wrong or expired code. Check it or ask for a new email.', opt:'Optional:', acc:'My account', out:'Not signed in', close:'✕ Close', login:'Sign in', signup:'Create an account', email:'Email', pw:'Password', pw2:'Confirm password', pwNew:'New password', forgot:'Forgot password?', back:'Back', sendReset:'Send me the link', savePw:'Save', show:'Show password',
-      intro:'Create your free account to ask your questions: 40 per month. You can also find your folders, searches and prayer settings on all your devices.',
-      consent:'I agree that my searches, folders and settings are stored online in my account. They may reveal my religious beliefs. I can delete everything at any time.',
-      merge:'The data on this phone will be added to your account.', consentNeed:'Tick the agreement box to continue.', consentBtn:'Turn on backup',
-      pwShort:'At least 8 characters.', pwDiff:'The two passwords do not match.', checkMail:'A code has just been sent to {e}. Enter it here. Check your spam folder too.', resetSent:'If an account exists for {e}, a link has just been sent. Check your spam folder too.', pwSaved:'Password saved.',
-      synced:'Backed up', syncing:'Backing up…', syncErr:'Backup pending', syncOff:'Backup is off', syncNow:'Back up now', logout:'Sign out', logoutNote:'Signing out removes your searches and folders from this phone. They stay in your account.', logoutLoss:'Some changes are not backed up yet and will be lost. Sign out anyway?',
-      del:'Delete my account', delAsk:'Permanently delete your account and all its data, online and on this phone? This cannot be undone.', delDone:'Account deleted.', resend:'Resend the email', resent:'Email sent again.',
-      eCred:'Wrong email or password.', eConfirm:'First confirm your email with the code you received.', eRate:'Too many attempts. Try again in a few minutes.', eMailRate:'Too many emails sent. Try again in an hour.', eWeak:'Password too weak. Choose a longer one.', eSame:'Choose a password different from the old one.', eExists:'An account already exists with this email. Sign in or reset the password.', eMail:'Email address rejected. Please check it.', eNet:'Cannot connect. Check your internet and try again.', eLink:'This link has expired or was already used. Request a new one.', eOther:'Something went wrong. Try again.' },
-    ar: { need:'سجّل مجانًا لإرسال سؤالك. سيبقى مكتوبًا في الخانة.', code:'الرمز المرسل بالبريد', verify:'تأكيد', eCode:'الرمز غير صحيح أو منتهي الصلاحية. تحقق منه أو اطلب رسالة جديدة.', opt:'اختياري:', acc:'حسابي', out:'غير متصل', close:'✕ إغلاق', login:'تسجيل الدخول', signup:'إنشاء حساب', email:'البريد الإلكتروني', pw:'كلمة المرور', pw2:'تأكيد كلمة المرور', pwNew:'كلمة مرور جديدة', forgot:'نسيت كلمة المرور؟', back:'رجوع', sendReset:'إرسال الرابط', savePw:'حفظ', show:'إظهار كلمة المرور',
-      intro:'أنشئ حسابك المجاني لطرح أسئلتك: 40 سؤالًا في الشهر. ويمكنك أيضًا استعادة مجلداتك وعمليات بحثك وإعدادات الصلاة على جميع أجهزتك.',
-      consent:'أوافق على حفظ عمليات بحثي ومجلداتي وإعداداتي عبر الإنترنت في حسابي. قد تكشف عن معتقداتي الدينية. يمكنني حذف كل شيء في أي وقت.',
-      merge:'ستُضاف بيانات هذا الهاتف إلى حسابك.', consentNeed:'ضع علامة على مربع الموافقة للمتابعة.', consentBtn:'تفعيل الحفظ',
-      pwShort:'8 أحرف على الأقل.', pwDiff:'كلمتا المرور غير متطابقتين.', checkMail:'أُرسل رمز إلى {e}. أدخله هنا. تحقق أيضًا من البريد غير المرغوب فيه.', resetSent:'إذا كان هناك حساب لـ {e} فقد أُرسل رابط. تحقق أيضًا من البريد غير المرغوب فيه.', pwSaved:'تم حفظ كلمة المرور.',
-      synced:'تم الحفظ', syncing:'جارٍ الحفظ…', syncErr:'الحفظ قيد الانتظار', syncOff:'الحفظ معطّل', syncNow:'احفظ الآن', logout:'تسجيل الخروج', logoutNote:'تسجيل الخروج يزيل عمليات بحثك ومجلداتك من هذا الهاتف. وتبقى في حسابك.', logoutLoss:'بعض التغييرات لم تُحفظ بعد وستُفقد. هل تريد الخروج رغم ذلك؟',
-      del:'حذف حسابي', delAsk:'هل تريد حذف حسابك وجميع بياناته نهائيًا، عبر الإنترنت وعلى هذا الهاتف؟ لا يمكن التراجع.', delDone:'تم حذف الحساب.', resend:'إعادة إرسال الرسالة', resent:'أُعيد إرسال الرسالة.',
-      eCred:'البريد أو كلمة المرور غير صحيحة.', eConfirm:'أكّد بريدك أولًا بالرمز المرسل إليك.', eRate:'محاولات كثيرة. أعد المحاولة بعد دقائق.', eMailRate:'رسائل كثيرة. أعد المحاولة بعد ساعة.', eWeak:'كلمة المرور ضعيفة. اختر أطول منها.', eSame:'اختر كلمة مرور مختلفة عن القديمة.', eExists:'يوجد حساب بهذا البريد. سجّل الدخول أو أعد تعيين كلمة المرور.', eMail:'البريد مرفوض. تحقق منه.', eNet:'تعذّر الاتصال. تحقق من الإنترنت وأعد المحاولة.', eLink:'انتهت صلاحية الرابط أو استُخدم من قبل. اطلب رابطًا جديدًا.', eOther:'حدث خطأ. أعد المحاولة.' },
-    es: { need:'Regístrate gratis para enviar tu pregunta. Sigue escrita en el campo.', code:'Código recibido por correo', verify:'Validar', eCode:'Código incorrecto o caducado. Revísalo o pide un nuevo correo.', opt:'Opcional:', acc:'Mi cuenta', out:'Sin conexión a cuenta', close:'✕ Cerrar', login:'Iniciar sesión', signup:'Crear una cuenta', email:'Correo', pw:'Contraseña', pw2:'Confirma la contraseña', pwNew:'Nueva contraseña', forgot:'¿Olvidaste la contraseña?', back:'Volver', sendReset:'Recibir el enlace', savePw:'Guardar', show:'Mostrar contraseña',
-      intro:'Crea tu cuenta gratuita para hacer tus preguntas: 40 al mes. También puedes recuperar tus carpetas, búsquedas y ajustes de oración en todos tus dispositivos.',
-      consent:'Acepto que mis búsquedas, carpetas y ajustes se guarden en línea en mi cuenta. Pueden revelar mis convicciones religiosas. Puedo borrarlo todo en cualquier momento.',
-      merge:'Los datos de este teléfono se añadirán a tu cuenta.', consentNeed:'Marca la casilla de acuerdo para continuar.', consentBtn:'Activar la copia',
-      pwShort:'Mínimo 8 caracteres.', pwDiff:'Las contraseñas no coinciden.', checkMail:'Se ha enviado un código a {e}. Escríbelo aquí. Mira también en spam.', resetSent:'Si existe una cuenta para {e}, se ha enviado un enlace. Mira también en spam.', pwSaved:'Contraseña guardada.',
-      synced:'Guardado', syncing:'Guardando…', syncErr:'Copia pendiente', syncOff:'Copia desactivada', syncNow:'Guardar ahora', logout:'Cerrar sesión', logoutNote:'Al cerrar sesión se quitan tus búsquedas y carpetas de este teléfono. Siguen en tu cuenta.', logoutLoss:'Hay cambios sin guardar que se perderán. ¿Cerrar sesión igualmente?',
-      del:'Eliminar mi cuenta', delAsk:'¿Eliminar definitivamente tu cuenta y todos sus datos, en línea y en este teléfono? No se puede deshacer.', delDone:'Cuenta eliminada.', resend:'Reenviar el correo', resent:'Correo reenviado.',
-      eCred:'Correo o contraseña incorrectos.', eConfirm:'Confirma primero tu correo con el código recibido.', eRate:'Demasiados intentos. Prueba en unos minutos.', eMailRate:'Demasiados correos enviados. Prueba en una hora.', eWeak:'Contraseña muy débil. Elige una más larga.', eSame:'Elige una contraseña distinta de la anterior.', eExists:'Ya existe una cuenta con este correo. Inicia sesión o restablece la contraseña.', eMail:'Correo rechazado. Revísalo.', eNet:'Sin conexión. Revisa Internet e inténtalo de nuevo.', eLink:'El enlace ha caducado o ya se usó. Pide uno nuevo.', eOther:'Ha ocurrido un error. Inténtalo de nuevo.' },
-    pt: { need:'Cadastre-se grátis para enviar sua pergunta. Ela continua escrita no campo.', code:'Código recebido por e-mail', verify:'Confirmar', eCode:'Código incorreto ou expirado. Verifique-o ou peça um novo e-mail.', opt:'Opcional:', acc:'Minha conta', out:'Não conectado', close:'✕ Fechar', login:'Entrar', signup:'Criar uma conta', email:'E-mail', pw:'Senha', pw2:'Confirme a senha', pwNew:'Nova senha', forgot:'Esqueceu a senha?', back:'Voltar', sendReset:'Receber o link', savePw:'Salvar', show:'Mostrar senha',
-      intro:'Crie sua conta gratuita para fazer suas perguntas: 40 por mês. Você também pode encontrar suas pastas, buscas e ajustes de oração em todos os seus aparelhos.',
-      consent:'Aceito que minhas buscas, pastas e ajustes sejam salvos online na minha conta. Eles podem revelar minhas convicções religiosas. Posso apagar tudo a qualquer momento.',
-      merge:'Os dados deste telefone serão adicionados à sua conta.', consentNeed:'Marque a caixa de acordo para continuar.', consentBtn:'Ativar o backup',
-      pwShort:'Mínimo de 8 caracteres.', pwDiff:'As senhas são diferentes.', checkMail:'Um código foi enviado para {e}. Digite-o aqui. Veja também o spam.', resetSent:'Se existir uma conta para {e}, um link foi enviado. Veja também o spam.', pwSaved:'Senha salva.',
-      synced:'Salvo', syncing:'Salvando…', syncErr:'Backup pendente', syncOff:'Backup desativado', syncNow:'Salvar agora', logout:'Sair', logoutNote:'Ao sair, suas buscas e pastas são retiradas deste telefone. Elas continuam na sua conta.', logoutLoss:'Há alterações ainda não salvas que serão perdidas. Sair mesmo assim?',
-      del:'Excluir minha conta', delAsk:'Excluir definitivamente sua conta e todos os dados, online e neste telefone? Não é possível desfazer.', delDone:'Conta excluída.', resend:'Reenviar o e-mail', resent:'E-mail reenviado.',
-      eCred:'E-mail ou senha incorretos.', eConfirm:'Confirme primeiro seu e-mail com o código recebido.', eRate:'Muitas tentativas. Tente em alguns minutos.', eMailRate:'Muitos e-mails enviados. Tente em uma hora.', eWeak:'Senha muito fraca. Escolha uma mais longa.', eSame:'Escolha uma senha diferente da antiga.', eExists:'Já existe uma conta com este e-mail. Entre ou redefina a senha.', eMail:'E-mail recusado. Verifique-o.', eNet:'Sem conexão. Verifique a internet e tente de novo.', eLink:'Este link expirou ou já foi usado. Peça um novo.', eOther:'Ocorreu um erro. Tente de novo.' }
-  };
-  const tx = k => (TXT[APP.lang] || TXT.fr)[k] || TXT.fr[k];
+  // Textes : langues/<code>.json, partie « compte ». {n} : questions par mois, réglées sur le serveur (api/config.js)
+  const N = NOUR_LANGUES, tx = k => L.compte[k];
 
   let cfg = null, sb = null, sbLoading = null, user = null;
   let status = '';            // '', 'syncing', 'synced', 'error'
@@ -68,7 +26,7 @@
   const canon = v => (v && typeof v === 'object' && !Array.isArray(v) ? Object.keys(v).sort().map(k => [k, canon(v[k])]) : v);
   const same = (a, b) => JSON.stringify(canon(a)) === JSON.stringify(canon(b));
 
-  // Retire du téléphone tout ce qui appartient au compte (la langue et les traductions restent)
+  // Retire du téléphone tout ce qui appartient au compte (la langue reste)
   function clearLocal() {
     Object.keys(localStorage).forEach(k => {
       if (k.startsWith('nour_') && !k.startsWith('nour_trad_') && k !== K.auth) localStorage.removeItem(k);
@@ -91,9 +49,15 @@
   // qui ne le connaît pas, ne peut donc pas l'effacer en ligne
   const rangee = (name, parent) => (parent ? { name, parent_id: parent } : { name });
 
+  // Une langue en attente de relecture n'existe que dans la version d'essai : le compte garde la dernière langue publiée
+  function langueCompte() {
+    const l = localStorage.getItem(K.lang) || 'fr', x = !N.publiee(l) && shadow();
+    return N.publiee(l) ? l : (x && x.settings && x.settings.lang) || 'fr';
+  }
+
   function snapshot() {
     const s = { settings: {
-      lang: localStorage.getItem(K.lang) || 'fr',
+      lang: langueCompte(),
       method: localStorage.getItem('nour_pmethod') || 'MWL',
       asr: localStorage.getItem('nour_asr') || 'standard',
       loc: cloudLoc(lsGet('nour_loc', null))
@@ -185,11 +149,12 @@
       APP_PRAYER.loc = s.loc;
       if (s.loc) localStorage.setItem('nour_loc', JSON.stringify(s.loc)); else localStorage.removeItem('nour_loc');
     }
-    localStorage.setItem(K.lang, s.lang);
+    const suivre = N.publiee(s.lang) && N.publiee(langBefore);
+    if (suivre) localStorage.setItem(K.lang, s.lang);
     setShadow(c);
     STORE.recents = recents; STORE.folders = folders;
     renderRecents(); renderFolders();
-    if (s.lang !== langBefore) setLang(s.lang);
+    if (suivre && s.lang !== langBefore) setLang(s.lang);
   }
 
   let running = null, again = false;
@@ -333,13 +298,15 @@
     async syncnow() { await sync(); },
     async logout() {
       if (consented()) { while (running) await running; if (dirty()) await sync(); }
-      if (consented() && dirty() && !confirm(tx('logoutLoss'))) return;
+      if (consented() && dirty()) { view = 'partir'; return; }      // des changements seraient perdus : on demande d'abord
+      await DO.partir();
+    },
+    async partir() {
       const keep = !consented();                                   // rien n'est en ligne : on ne retire rien du téléphone
       await sb.auth.signOut({ scope: 'local' }).catch(() => {});
       leave(keep);
     },
     async remove() {
-      if (!confirm(tx('delAsk'))) return;
       clearTimeout(timer);
       while (running) await running;
       ok(await sb.rpc('nour_sync_delete_account'));
@@ -379,7 +346,7 @@
 .acc .go{width:100%;min-height:46px;border:0;border-radius:var(--r);background:var(--green-d);color:#fff;font:600 .92rem 'Inter',sans-serif;cursor:pointer}
 .acc button:disabled{opacity:.55;cursor:wait}
 .acc .lnk{display:block;width:100%;min-height:44px;border:0;background:none;color:var(--green-d);font:600 .84rem 'Inter',sans-serif;cursor:pointer;margin-top:4px}
-.acc .lnk.bad{color:#B3261E}
+.acc .lnk.bad{color:#B3261E}.acc .go.bad{background:#B3261E}
 .acc .who{font-weight:600;color:var(--txt);overflow-wrap:anywhere;margin-bottom:4px}
 .acc-note{font-size:.82rem;line-height:1.55;border-radius:var(--r);padding:11px 13px;margin-bottom:14px;background:var(--green-pale);color:var(--green-xd)}
 .acc-note.err{background:#FDECEA;color:#8C1D18}.acc-note:empty{display:none}`;
@@ -398,17 +365,21 @@
   const lnk = (act, label, bad) => `<button type="button" class="lnk${bad ? ' bad' : ''}" data-acc="${act}">${label}</button>`;
   const form = (act, inner, label) => `<form data-form="${act}" novalidate>${inner}<button class="go" type="submit">${label}</button></form>`;
 
+  const intro = () => N.dire(APP.lang, tx('intro'), { n: cfg.questions });
   const VIEWS = {
-    login: () => `<p>${tx('intro')}</p>${mergeNote()}` + form('login', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'current-password') + showPw(), tx('login')) + lnk('v:forgot', tx('forgot')) + lnk('v:signup', tx('signup')),
-    signup: () => `<p>${tx('intro')}</p>${mergeNote()}` + form('signup', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'new-password') + field('pw2', tx('pw2'), 'password', 'new-password') + showPw() + consentBox(true), tx('signup')) + lnk('v:login', tx('login')),
+    login: () => `<p>${intro()}</p>${mergeNote()}` + form('login', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'current-password') + showPw(), tx('login')) + lnk('v:forgot', tx('forgot')) + lnk('v:signup', tx('signup')),
+    signup: () => `<p>${intro()}</p>${mergeNote()}` + form('signup', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'new-password') + field('pw2', tx('pw2'), 'password', 'new-password') + showPw() + consentBox(true), tx('signup')) + lnk('v:login', tx('login')),
     forgot: () => form('forgot', field('email', tx('email'), 'email', 'username', pendingEmail), tx('sendReset')) + lnk('v:login', tx('back')),
     mail: () => form('code', `<label class="f">${tx('code')}<input name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="12" required dir="ltr"></label>`, tx('verify')) + lnk('resend', tx('resend')) + lnk('v:login', tx('login')),
     newpw: () => form('newpw', field('pw', tx('pwNew'), 'password', 'new-password') + field('pw2', tx('pw2'), 'password', 'new-password') + showPw(), tx('savePw')),
     account: () => `<p class="who">${esc(user.email || '')}</p><p id="accStatus"></p>` +
       (consented() ? `<button type="button" class="go" data-acc="syncnow">${tx('syncNow')}</button>` : `${mergeNote()}` + form('consent', consentBox(), tx('consentBtn'))) +
-      lnk('logout', tx('logout')) + (consented() ? `<p>${tx('logoutNote')}</p>` : '') + lnk('remove', tx('del'), true)
+      lnk('logout', tx('logout')) + (consented() ? `<p>${tx('logoutNote')}</p>` : '') + lnk('v:effacer', tx('del'), true),
+    partir: () => confirmer('logoutLoss', 'partir', 'logout'),
+    effacer: () => confirmer('delAsk', 'remove', 'del')
   };
-  const TITLES = { login: 'login', signup: 'signup', forgot: 'forgot', mail: 'signup', newpw: 'pwNew', account: 'acc' };
+  const confirmer = (question, faire, oui) => `<p>${tx(question)}</p><button type="button" class="go bad" data-acc="${faire}">${tx(oui)}</button>` + lnk('v:account', tx('back'));
+  const TITLES = { login: 'login', signup: 'signup', forgot: 'forgot', mail: 'signup', newpw: 'pwNew', account: 'acc', partir: 'logout', effacer: 'del' };
 
   function statusText() {
     if (!user) return tx('out');
@@ -427,12 +398,14 @@
     n.textContent = note ? note.t : '';
     if (note && note.resend) n.insertAdjacentHTML('beforeend', lnk('resend', tx('resend')));
   }
+  let dessinee = '';                                                // langue des textes à l'écran
   function draw() {
     drawStatus();
     if (!box.classList.contains('open')) return;
-    if (view === 'account' && !user) view = 'login';
+    dessinee = APP.lang;
+    if (['account', 'partir', 'effacer'].includes(view) && !user) view = 'login';
     $('accTitle').textContent = tx(TITLES[view]);
-    box.querySelector('.modal-close').textContent = tx('close');
+    box.querySelector('.modal-close').textContent = '✕ ' + L.fermer;
     $('accBody').innerHTML = '<div id="accNote" role="status"></div>' + VIEWS[view]();
     drawNote(); drawStatus();
   }
@@ -467,7 +440,7 @@
   // ── DÉMARRAGE ─────────────────────────────────────
   const session = async () => (await sb.auth.getSession()).data.session;
   window.NourAccount = {
-    touch: () => { drawStatus(); touch(); },
+    touch: () => { if (dessinee !== APP.lang) draw(); else drawStatus(); touch(); },
     // Jeton de connexion, pour que le serveur applique la limite du compte ; null sans compte
     token: async () => { const s = sb && await session(); return s ? s.access_token : null; },
     // Vrai s'il faut d'abord un compte : l'écran d'inscription s'ouvre alors
