@@ -74,7 +74,7 @@ export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), sty
 // ── ÉDITIONS ── une édition publiée par langue ; le lecteur garde la main sur son choix
 const auteur = (l, langue) => (l === langue && index.traductions[l].local) || index.traductions[l].nom;
 const sensEdition = l => (N.rtl(l) || l === 'nqo' ? 'rtl' : 'ltr');
-const nomEdition = (l, L) => { const propre = N.LANGUES[l]?.nom || NKO.nom, ici = L.langues[l] || NKO.traduit; return propre === ici ? ici : `${ici} (\u2068${propre}\u2069)`; };
+const nomEdition = (l, L) => { const propre = N.LANGUES[l]?.nom || NKO.nom, ici = L.langues[l] || NKO.traduit; return propre.toLowerCase() === ici.toLowerCase() ? ici : `${ici} (\u2068${propre}\u2069)`; };
 // Adresse du passage chez QuranEnc, dans la langue du lecteur quand leur site l'a
 const SITE = { ms: 'id', ru: 'en', bm: 'fr', snk: 'fr', 'zh-Hans': 'zh', 'zh-Hant': 'zh' };
 const adresse = (l, langue, lieu = '') => `https://quranenc.com/${SITE[langue] || langue}/browse/${N.LANGUES[l]?.consulter || index.traductions[l].cle}${lieu}`;
@@ -284,7 +284,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     if (fini || !livre || R.contains(document.activeElement) && document.activeElement.matches('input')) return;      // le clavier est ouvert
     const f = mesurer(); if (f.l === format.l && f.h === format.h) return;
     if (f.double !== format.double || f.cote !== format.cote || Math.abs(f.H - format.H) > 45) { const o = livre.ouvert || E.ouvre; monter(o); if (vue) placerPanneau(); return; }
-    Object.assign(format, f, { H: format.H }); livre.redimensionner(f.l, f.h, marges(f)); placerPanneau();
+    Object.assign(format, f, { H: format.H }); livre.redimensionner(f.l, f.h, marges(f)); placerPanneau(); centrer(); titreVisible();
   }
 
   async function ouvrir(n = page) {
@@ -317,8 +317,14 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   function situer() {
     const v = visibles(), s = sourates();
     $('.cr-ou strong').textContent = ici(s[0]).nom; $('.cr-ou span').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
-    $('.cr-suiv').disabled = v.includes(PAGES); $('.cr-prec').disabled = v.includes(1);
+    $('.cr-suiv').disabled = v.includes(PAGES); $('.cr-prec').disabled = v.includes(1); centrer();
     $('.cr-texte').textContent = v.map(n => (arrivee('texte', n) || []).map(l => (l[0] === '#' ? 'سورة ' + arabe(+l.slice(1)) : l === '*' ? 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ' : l)).join(' ')).join(' ');
+  }
+  // Le nom de la sourate reste au milieu ; il ne se décale que si les boutons, plus longs dans certaines langues, prennent sa place
+  function centrer() {
+    const o = $('.cr-ou'); o.style.left = o.style.maxWidth = ''; if (format.cote) return;
+    const [a, b] = ['.cr-haut [data-cr=fermer]', '.cr-liste'].map(x => $(x).getBoundingClientRect()).sort((x, y) => x.left - y.left), debut = a.right - R.getBoundingClientRect().left + 2, place = b.left - a.right - 4;
+    o.style.maxWidth = place + 'px'; const l = o.offsetWidth; o.style.left = borne(format.l / 2, debut + l / 2, debut + place - l / 2) + 'px';
   }
   async function aller(n) {
     n = borne(n | 0, 1, PAGES); if (!format.cote) panneau('');
@@ -392,7 +398,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     vue = v; if (change) haut = v === 'sourates' || v === 'savants';
     for (const [c, n] of [['traduire', 'traduire'], ['savants', 'savants'], ['sourates', 'sourates']]) { const b = $(`.cr-haut [data-cr=${c}],.cr-bas [data-cr=${c}]`); b.setAttribute('aria-expanded', v === n); }
     const p = $('.cr-panneau'); p.inert = !v; R.classList.toggle('panneau', !!v);
-    if (v) { p.dataset.vue = v; $('.cr-outils').innerHTML = ''; $('.cr-corps').scrollTop = 0; }
+    if (v) { p.dataset.vue = v; $('#crTitre').classList.remove('cr-cache'); $('.cr-outils').innerHTML = ''; $('.cr-corps').scrollTop = 0; }
     if (v !== 'traduire') { choisi = -1; livre.eclairer(0, null); }
     placerPanneau(); if (livre.ouvert) livre.redimensionner(format.l, format.h, marges(format), true);
     if (!v) { livre.decaler(Math.min(livre.decalage, livre.debord)); if (change) $(livre.ouvert ? '[data-cr=traduire]' : '[data-cr=ouvrir]').focus({ preventScroll: true }); return; }
@@ -433,7 +439,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
       $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><b aria-hidden="true"></b><select>${l ? '' : `<option value="" selected disabled>${esc(t.langue)}</option>`}${tri.map(([k, n]) => `<option value="${k}"${k === l ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>`;
       $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); traduction(); };
     }
-    $('.cr-choix b').textContent = l ? L.langues[l] || NKO.traduit : t.langue;                 // le nom seul ; la liste donne aussi l'écriture d'origine
+    $('.cr-choix b').textContent = l ? L.langues[l] || NKO.traduit : t.langue; titreVisible();  // le nom seul ; la liste donne aussi l'écriture d'origine
     if (!l) { corps.innerHTML = sansEdition(); corps.scrollTop = 0; return; }
     if (!v.every(n => arrivee(l, n)) || (N.LANGUES[l] && !NOMS[l])) {
       corps.innerHTML = `<p class="cr-avis">${esc(t.attente)}</p>`;
@@ -457,6 +463,8 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     corps.scrollTop = 0; const p = premierDe(v[0]), fin = premierDe(v[v.length - 1] + 1);
     choisir(choisi >= p && choisi < fin ? choisi : p, choisi > p && choisi < fin);
   }
+  // Quand la place manque à côté du choix de la langue, le numéro de page n'est plus écrit que dans la barre du haut
+  function titreVisible() { const h = $('#crTitre'), serre = e => e && e.scrollWidth > e.clientWidth; h.classList.remove('cr-cache'); h.classList.toggle('cr-cache', vue === 'traduire' && (serre(h) || serre($('.cr-choix b')))); }
   const article = r => [...R.querySelectorAll('.cr-v')].find(a => r >= +a.dataset.v && r <= +a.dataset.w), plage = r => { const a = article(r); return a ? [+a.dataset.v, +a.dataset.w] : [r, r]; };
   // Le verset lu dans la traduction s'éclaire sur la page arabe
   function choisir(r, defiler) {
@@ -492,7 +500,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   function sommaire() {
     $('#crTitre').textContent = t.sourates;
     const s = sourates(), ligne = (x, i) => {
-      const n = ici(i + 1), page = dire(t.abrege, { p: x.p });
+      const n = ici(i + 1), page = dire(t.abrege, { p: x.p }).replace(/ /g, '\u00a0');
       return `<li data-n="${esc(simple([...x.n, n.nom, n.sens, i + 1].join(' ')))}"${s.includes(i + 1) ? ' class="ici"' : ''}><button class="cr-s" data-cr="page" data-p="${x.p}"><span class="cr-n">${chiffre(i + 1)}</span><span class="cr-noms"><b>${esc(n.nom)}</b><small>${n.sens ? `<bdi>${esc(n.sens)}</bdi>${virgule}` : ''}${esc(page)}</small></span>${rtl ? '' : `<span class="cr-ar" lang="ar" dir="rtl">${esc(x.n[0])}</span>`}</button><button class="cr-petit" data-cr="expliquer" data-s="${i + 1}" aria-label="${esc(t.savants + virgule + n.nom)}">${esc(t.etiquette)}</button></li>`;
     };
     $('.cr-corps').innerHTML = `<div class="cr-cherche"><label class="cr-champ">${ICONES.loupe}<span class="cr-cache">${esc(t.chercher)}</span><input type="search" placeholder="${esc(t.chercher)}" autocomplete="off" enterkeyhint="search"></label>
@@ -500,7 +508,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     const l = [...R.querySelectorAll('.cr-sourates li')];
     $('.cr-champ input').oninput = e => { const q = simple(e.target.value); let n = 0; for (const x of l) { x.hidden = !!q && !x.dataset.n.includes(q); n += !x.hidden; } $('.cr-rien').hidden = n > 0; };
     $('.cr-saut').onsubmit = e => { e.preventDefault(); const n = parseInt(chiffresLatins($('#crPage').value), 10); if (n >= 1 && n <= PAGES) { $('#crPage').blur(); aller(n).catch(() => {}); } else $('#crPage').focus(); };
-    const ici = $('.cr-sourates .ici'); if (ici && livre.ouvert) $('.cr-corps').scrollTop = Math.max(0, ici.offsetTop - $('.cr-corps').clientHeight * .4);
+    const courante = $('.cr-sourates .ici'); if (courante && livre.ouvert) $('.cr-corps').scrollTop = Math.max(0, courante.offsetTop - $('.cr-corps').clientHeight * .4);
   }
 
   // ── Explication des savants ──
