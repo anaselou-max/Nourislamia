@@ -29,3 +29,4 @@ Tests : `node --test`.
 - `theme.css` : polices, mise en page et palette. Toutes les couleurs de l'interface se règlent dans `:root`, en haut du fichier. `theme.js` : icônes et chargement de la scène d'accueil.
 - `assets/moucharabieh.js` : relief de calcaire en 3D, compilé (Three.js r188). Source dans `scene/` : `npm install && npm run build`.
 - `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra ou la lumière change.
+- `assets/icones/*.webp` : six icônes en céramique des cartes d'accueil (160 px, affichées à 40 px), créées avec Recraft.
