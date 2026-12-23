@@ -49,12 +49,12 @@
     "📁": "<path d='M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z'/>",
     "⚠": "<path d='m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3'/><path d='M12 9v4'/><path d='M12 17h.01'/>"
   };
-  const TARGETS = '.cap-i,.sug-e,.cat-ico,.folder-ico,.recent-ico,.recent-save,.vp-ico,#accBtn>span[aria-hidden],.sug-sec,.detail-label,.detail-hadith-title,.detail-isnad-label,.src-card-era,.src-card-more,.ask-cat-btn,.m-ai-badge,.m-act,.mc-btn,#modalTitle,.cat-intro,.qibla-block-title,.qibla-activate-btn,.qibla-btn,.loc-btn,.trad-loading,.prayer-empty,.m-err .m-av';
+  const TARGETS = '.cap-i,.sug-e,.cat-ico,.folder-ico,.vp-ico,#accBtn>span[aria-hidden],.sug-sec,.detail-label,.detail-hadith-title,.detail-isnad-label,.src-card-era,.src-card-more,.ask-cat-btn,.m-ai-badge,.m-act,.mc-btn,#modalTitle,.cat-intro,.qibla-block-title,.qibla-activate-btn,.qibla-btn,.loc-btn,.trad-loading,.prayer-empty,.m-err .m-av';
   // ── FORMES EN CÉRAMIQUE ── assets/icones/<nom>.webp ; les petites étiquettes gardent leur tracé, plus lisible
   const RELIEF = { "📖": "coran", "🕌": "sira", "⭐": "anbiya", "📜": "hadith", "⚖": "fiqh", "🌙": "aqida", "💎": "diamant", "🌿": "feuille", "🔗": "chaine", "🌟": "khatam", "✨": "eclat", "☝": "doigt", "💧": "goutte", "📿": "perles", "🤲": "dua", "🕋": "kaaba", "📚": "livres", "🧭": "boussole", "👤": "personne", "📁": "dossier", "📂": "dossier" };
   // Questions de l'accueil dont le pictogramme n'illustrait pas le sujet
   const SUJET = { salat: 'tapis', zakat: 'pieces', sawm: 'lanterne', hajj: 'kaaba', prophet: 'sira' };
-  const EN_RELIEF = '.cap-i,.sug-e,.sug-sec,.cat-ico,.folder-ico,.recent-ico,#accBtn>span,#modalTitle';
+  const EN_RELIEF = '.cap-i,.sug-e,.sug-sec,.cat-ico,.folder-ico,#accBtn>span,#modalTitle';
   const forme = (el, e) => {
     if (!el.matches(EN_RELIEF)) return '';
     const sug = el.matches('.sug-e') && el.closest('.sug');

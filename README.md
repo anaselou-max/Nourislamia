@@ -5,7 +5,7 @@ Application web islamique : page unique (`index.html`), IA via `api/chat.js`, co
 ## Activer les comptes et la limite de questions
 Avec les comptes activés, poser une question demande un compte gratuit (email confirmé par un code) : 40 questions par mois civil (UTC).
 
-1. Supabase > SQL Editor : `supabase/001_comptes.sql` puis `supabase/002_quotas.sql` (déjà fait sur le projet `nour-islamia`).
+1. Supabase > SQL Editor : `supabase/001_comptes.sql` puis `supabase/002_quotas.sql` (déjà fait sur le projet `nour-islamia`), puis `supabase/003_sous_dossiers.sql` **avant** de mettre en ligne la version avec sous-dossiers.
 2. Supabase > Authentication > SMTP : brancher un service d'email. Sans lui, seuls les membres de l'équipe Supabase reçoivent le code.
 3. Supabase > Authentication > Emails > Confirm signup : coller `supabase/email-code.html`.
 4. Supabase > Authentication > URL Configuration : adresse du site dans Site URL et dans Redirect URLs (avec `/` à la fin).
@@ -21,8 +21,10 @@ Tests : `node --test`.
 
 ## Fichiers
 - `api/chat.js` : contrôle, compte puis relaie les demandes à l'IA. `api/_consignes.js` : consignes de l'IA. `api/_quota.js` : limites.
+- `bibliotheque.js` : « Mes recherches » : dossiers, sous-dossiers (un seul niveau) et recherches récentes, dans les cinq langues.
 - `account.js` : écran de compte et synchronisation (dossiers, recherches, langue, réglages de prière).
 - `api/config.js` : transmet l'adresse et la clé publique ; refuse une clé secrète.
+- `supabase/003_sous_dossiers.sql` : colonne facultative `parent_id` (dossier parent).
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 
 ## Apparence
