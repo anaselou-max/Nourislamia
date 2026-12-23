@@ -108,7 +108,7 @@
   function snap() {
     if (!stage.offsetHeight || (qi && qi.value)) return;
     const box = scroller.getBoundingClientRect(), fold = box.height, range = document.createRange(), lines = [];
-    document.querySelectorAll('.stage-text>*,.w-hadith,.w-ref,.w-desc,.verify-pill,.cap-t,.cap-d').forEach(el => {
+    document.querySelectorAll('.stage-text>*,.w-desc,.verify-pill,.cap-t,.cap-d').forEach(el => {
       range.selectNodeContents(el);
       for (const q of range.getClientRects()) if (q.width) lines.push([q.top - box.top + scroller.scrollTop - snapped, q.height]);
     });

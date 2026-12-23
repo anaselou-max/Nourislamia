@@ -206,15 +206,12 @@ body .acc-btn:hover{background:var(--pearl)}
 /* Réservé au grand titre de l'accueil : la taille suit l'écran, et aussi le réglage de texte de l'appareil */
 .w-brand{font:normal 400 clamp(2.6rem,1rem + 9.3vw,5.1rem)/1.05 'Nour Titre',Georgia,serif;letter-spacing:normal;color:#243F37;-webkit-text-stroke:.007em #243F37;margin-bottom:12px}
 .w-ar{font-family:var(--read);font-size:1.05rem;line-height:1.9;color:var(--ink-2);margin-top:4px}
-.w-bismillah{font-family:var(--naskh);font-size:1.4rem;line-height:2.15;color:var(--accent)}
 
 /* Sans fond : il recouvrirait les signes placés sous la dernière ligne arabe */
 .sheet{position:relative;z-index:2;padding:4px 20px 48px}
 .sheet>*{max-width:720px;margin-inline:auto}
 .w-center{padding-bottom:36px}
-.w-hadith{font-family:var(--naskh);font-size:clamp(1.15rem,5.7vw,1.5rem);line-height:2.1;text-wrap:balance}
-.w-ref{font-size:.84rem;line-height:1.6;color:var(--ink-2);margin:4px 0 16px}
-.w-desc{font-size:1rem;line-height:1.75;color:var(--ink-2);max-width:60ch}
+.w-desc{margin-top:14px;font-size:1rem;line-height:1.75;color:var(--ink-2);max-width:60ch}
 .w-desc strong{color:var(--ink);font-weight:550}
 .verify-pill{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:.92rem;font-weight:450;color:var(--accent)}
 .vp-ico{display:flex}
