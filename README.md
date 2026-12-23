@@ -1,17 +1,26 @@
 # NourIslamia
 
-Application web islamique : page unique (`index.html`), IA via `api/chat.js`, comptes facultatifs avec Supabase.
+Application web islamique : page unique (`index.html`), IA via `api/chat.js`, comptes gratuits avec Supabase.
 
-## Activer les comptes
-1. Supabase > SQL Editor : coller `supabase/001_comptes.sql`, puis Run.
-2. Vercel > Settings > Environment Variables : `SUPABASE_URL` et `SUPABASE_PUBLISHABLE_KEY` (clé `sb_publishable_…`, jamais `sb_secret_…`).
-3. Supabase > Authentication > URL Configuration : adresse du site dans Site URL et dans Redirect URLs (avec `/` à la fin).
-4. Avant l'ouverture au public : Supabase > Authentication > SMTP, avec un service d'email.
-5. Redéployer.
+## Activer les comptes et la limite de questions
+Avec les comptes activés, poser une question demande un compte gratuit (email confirmé par un code) : 40 questions par mois civil (UTC).
 
-Sans ces réglages, l'app fonctionne normalement et le bouton « Mon compte » reste caché.
+1. Supabase > SQL Editor : `supabase/001_comptes.sql` puis `supabase/002_quotas.sql` (déjà fait sur le projet `nour-islamia`).
+2. Supabase > Authentication > SMTP : brancher un service d'email. Sans lui, seuls les membres de l'équipe Supabase reçoivent le code.
+3. Supabase > Authentication > Emails > Confirm signup : coller `supabase/email-code.html`.
+4. Supabase > Authentication > URL Configuration : adresse du site dans Site URL et dans Redirect URLs (avec `/` à la fin).
+5. Vercel > Settings > Environment Variables : `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` (`sb_publishable_…`) et `SUPABASE_SECRET_KEY` (`sb_secret_…`, à ne mettre que là). Sans la clé secrète, les questions sont refusées.
+6. Console Anthropic : fixer un plafond de dépense mensuel.
+7. Redéployer.
+
+Sans `SUPABASE_URL`, le bouton « Mon compte » reste caché et les questions restent ouvertes sans compte (15 par jour, comptées par chaque serveur : protection partielle).
+
+Limites réglables (variables Vercel, facultatives) : `LIMIT_ACCOUNT_MONTH` (40), `LIMIT_MINUTE` (6), `LIMIT_GUEST_DAY` (15), `LIMIT_TRANSLATE_DAY` (60), `LIMIT_TOTAL_DAY` (500 demandes, tout le service). Le nombre 40 est aussi écrit dans les textes d'accueil de `account.js`. `ALLOWED_ORIGINS` : autres adresses autorisées, séparées par des virgules.
+
+Tests : `node --test`.
 
 ## Fichiers
+- `api/chat.js` : contrôle, compte puis relaie les demandes à l'IA. `api/_consignes.js` : consignes de l'IA. `api/_quota.js` : limites.
 - `account.js` : écran de compte et synchronisation (dossiers, recherches, langue, réglages de prière).
 - `api/config.js` : transmet l'adresse et la clé publique ; refuse une clé secrète.
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.

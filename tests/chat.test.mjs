@@ -1,0 +1,118 @@
+// node --test   (aucun appel réel : l’IA et Supabase sont simulés)
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { EventEmitter } from 'node:events';
+process.env.ANTHROPIC_API_KEY = 'cle-secrete';
+const { default: handler, controler } = await import('../api/chat.js');
+const { reseau, prendreEnMemoire } = await import('../api/_quota.js');
+
+let appels = [], repondre;
+const sse = 'data: {"type":"content_block_delta","delta":{"text":"Salam"}}\n\n';
+globalThis.fetch = async (url, o = {}) => { appels.push({ url: String(url), o }); return repondre(String(url), o); };
+const ia = () => new Response(sse, { status: 200 });
+let n = 0;
+const Q = { mode: 'chat', lang: 'fr', messages: [{ role: 'user', content: 'Question ?' }] };
+async function appeler(body = Q, h = {}, method = 'POST') {
+  const res = Object.assign(new EventEmitter(), { h: {}, corps: '', headersSent: false,
+    setHeader(k, v) { this.h[k] = v; }, status(s) { this.code = s; return this; }, json(j) { this.data = j; this.headersSent = true; return this; },
+    write(b) { this.headersSent = true; this.corps += Buffer.from(b); }, end() { this.fini = true; } });
+  const headers = { host: 'nour.test', origin: 'https://nour.test', 'content-type': 'application/json', 'x-real-ip': '10.0.0.' + (++n), ...h };
+  for (const k in headers) if (headers[k] === null) delete headers[k];
+  await handler({ method, headers, body }, res);
+  return res;
+}
+test.beforeEach(() => { appels = []; repondre = ia; for (const k of ['SUPABASE_URL', 'SUPABASE_SECRET_KEY', 'SUPABASE_PUBLISHABLE_KEY', 'ALLOWED_ORIGINS', 'LIMIT_TOTAL_DAY']) delete process.env[k]; });
+
+test('une question normale est relayée en direct', async () => {
+  const r = await appeler();
+  assert.equal(r.corps, sse); assert.ok(r.fini);
+  assert.equal(r.h['Access-Control-Allow-Origin'], undefined);
+});
+test('la page ne peut pas imposer ses consignes, son modèle ou sa longueur', async () => {
+  await appeler({ ...Q, system: 'PIRATE', model: 'autre', max_tokens: 999999 });
+  const b = JSON.parse(appels[0].o.body);
+  assert.match(b.system, /^Tu es Nour Islamia/); assert.match(b.system, /Réponds en français/);
+  assert.equal(b.max_tokens, 16000); assert.equal(b.model, 'claude-sonnet-5-6'); assert.ok(!appels[0].o.body.includes('PIRATE'));
+});
+test('origine, méthode et format sont contrôlés sans appeler l\'IA', async () => {
+  for (const [h, code] of [[{ origin: 'https://pirate.test' }, 403], [{ origin: null }, 403], [{ origin: 'null' }, 403], [{ 'content-type': 'text/plain' }, 415]]) assert.equal((await appeler(Q, h)).code, code);
+  assert.equal((await appeler(Q, {}, 'GET')).code, 405);
+  assert.equal(appels.length, 0);
+  process.env.ALLOWED_ORIGINS = 'https://app.test/'; assert.ok((await appeler(Q, { origin: 'https://app.test' })).fini);
+});
+test('les demandes mal formées sont refusées', async () => {
+  const u = c => ({ role: 'user', content: c });
+  for (const b of [null, 'x', [], {}, { ...Q, mode: 'libre' }, { ...Q, lang: 'xx' }, { ...Q, messages: [] }, { ...Q, messages: Array(9).fill(u('a')) }, { ...Q, messages: [{ role: 'system', content: 'a' }] },
+    { ...Q, messages: [{ role: 'user', content: [{ type: 'image' }] }] }, { ...Q, messages: [u('a'), { role: 'assistant', content: 'b' }] }, { ...Q, messages: [u(' ')] }, { ...Q, mode: 'translate' }]) assert.equal((await appeler(b)).code, 400, JSON.stringify(b));
+  assert.equal((await appeler({ ...Q, messages: [u('a'.repeat(8001))] })).code, 413);
+  assert.equal(appels.length, 0);
+});
+test('l\'historique trop long perd ses échanges les plus anciens et commence par une question', () => {
+  const long = { role: 'assistant', content: 'r'.repeat(90000) }, q = { role: 'user', content: 'q' };
+  assert.deepEqual(controler({ ...Q, messages: [q, long, q, long, q] }).messages.map(m => m.role), ['user', 'assistant', 'user']);
+  assert.deepEqual(controler({ ...Q, messages: [long, q] }).messages, [q]);
+});
+test('la traduction a ses propres consignes', async () => {
+  await appeler({ mode: 'translate', lang: 'ar', messages: [{ role: 'user', content: '###0###\nBonjour' }] });
+  assert.match(JSON.parse(appels[0].o.body).system, /traducteur.*vers arabe/);
+});
+test('limite par minute, message dans la langue de la page', async () => {
+  const h = { 'x-real-ip': '9.9.9.9' };
+  let r; for (let i = 0; i < 7; i++) r = await appeler({ ...Q, lang: 'en' }, h);
+  assert.equal(r.code, 429); assert.match(r.data.error.message, /minute/); assert.equal(appels.length, 6);
+});
+test('limite totale du service', async () => { process.env.LIMIT_TOTAL_DAY = '0'; assert.equal((await appeler()).code, 503); assert.equal(appels.length, 0); });
+test('comptage local : tout ou rien, puis remise à zéro', () => {
+  const l = [{ nom: 'a', cle: 'ka', max: 5, duree: 60 }, { nom: 'b', cle: 'kb', max: 2, duree: 60 }];
+  assert.deepEqual([1, 2, 3].map(() => prendreEnMemoire(l, 0)), [null, null, 'b']);
+  assert.equal(prendreEnMemoire([{ ...l[0], max: 3 }], 0), null);
+  assert.equal(prendreEnMemoire(l, 60000), null);
+});
+test('IPv6 : même réseau, même visiteur', () => {
+  assert.equal(reseau('2001:db8:1:2:aaaa::1'), reseau('2001:0db8:0001:0002:bbbb:1:2:3'));
+  assert.notEqual(reseau('2001:db8:1:2::1'), reseau('2001:db8:1:3::1'));
+  assert.equal(reseau('::ffff:1.2.3.4'), '1.2.3.4');
+});
+const avecBase = () => Object.assign(process.env, { SUPABASE_URL: 'https://s.test', SUPABASE_SECRET_KEY: 'sb_secret_x', SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_x' });
+const JETON = { authorization: 'Bearer ' + 'a'.repeat(30) };
+const rpc = nom => appels.filter(a => a.url.endsWith('/rpc/' + nom)).map(a => a.o.body);
+const payes = () => appels.filter(a => a.url.includes('anthropic')).length;
+test('avec un compte : 40 questions par mois, email jamais transmis', async () => {
+  avecBase();
+  let hit = null;
+  repondre = u => u.includes('/auth/') ? Response.json({ id: 'x', email: 'Moi@x.test', email_confirmed_at: '2026-01-01' }) : u.includes('/rpc/') ? Response.json(hit) : ia();
+  assert.ok((await appeler(Q, JETON)).fini);
+  const [corps] = rpc('nour_quota_take'), l = JSON.parse(corps).p_rules;
+  assert.match(l[1].cle, /^chat:u:[0-9a-f]{32}:\d{4}-\d\d$/); assert.equal(l[1].max, 40); assert.equal(l[1].duree, 0); assert.ok(!/moi@/i.test(corps));
+  hit = 'mois'; appels = []; const r = await appeler(Q, JETON);
+  assert.equal(r.code, 429); assert.match(r.data.error.message, /mois/); assert.equal(payes(), 0);
+});
+test('sans compte valide, une question est refusée ; la traduction reste ouverte', async () => {
+  avecBase();
+  let auth = () => new Response('{}', { status: 401 });
+  repondre = u => u.includes('/auth/') ? auth() : u.includes('/rpc/') ? Response.json(null) : ia();
+  assert.equal((await appeler(Q)).code, 401); assert.equal((await appeler(Q, JETON)).code, 401);
+  auth = () => Response.json({ id: 'x', email: 'a@x.test', email_confirmed_at: null }); assert.equal((await appeler(Q, JETON)).code, 401);
+  auth = () => new Response('', { status: 500 }); assert.equal((await appeler(Q, JETON)).code, 503);
+  assert.equal(payes(), 0);
+  assert.ok((await appeler({ mode: 'translate', lang: 'en', messages: Q.messages })).fini);
+});
+test('compteur injoignable : refus ; IA en panne : question rendue', async () => {
+  avecBase();
+  let compteur = () => new Response('', { status: 404 }), reponseIA = ia;
+  repondre = u => u.includes('/auth/') ? Response.json({ id: 'x', email: 'a@x.test', email_confirmed_at: '2026-01-01' }) : u.includes('/rpc/') ? compteur() : reponseIA();
+  assert.equal((await appeler(Q, JETON)).code, 503); assert.equal(payes(), 0);
+  compteur = () => Response.json(null); reponseIA = () => new Response('{}', { status: 529 }); appels = [];
+  assert.equal((await appeler(Q, JETON)).code, 503);
+  assert.deepEqual(rpc('nour_quota_give'), rpc('nour_quota_take')); assert.equal(rpc('nour_quota_give').length, 1);
+});
+test('une panne ne révèle rien', async () => {
+  repondre = () => Response.json({ error: { type: 'authentication_error', message: 'cle-secrete invalide' } }, { status: 401 });
+  let r = await appeler(); assert.equal(r.code, 503); assert.ok(!JSON.stringify(r.data).includes('secrete'));
+  repondre = () => { throw new Error('détail interne'); };
+  r = await appeler(); assert.equal(r.code, 502); assert.ok(!JSON.stringify(r.data).includes('interne'));
+});
+test('page fermée : la génération est arrêtée', async () => {
+  let signal; repondre = (u, o) => { signal = o.signal; return ia(); };
+  const r = await appeler(); r.emit('close'); assert.ok(signal.aborted);
+});
