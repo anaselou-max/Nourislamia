@@ -1,0 +1,948 @@
+{
+ "siecles": {
+  "8": "8. yüzyıl",
+  "9": "9. yüzyıl",
+  "10": "10. yüzyıl",
+  "11": "11. yüzyıl",
+  "12": "12. yüzyıl",
+  "13": "13. yüzyıl",
+  "14": "14. yüzyıl",
+  "15": "15. yüzyıl",
+  "16": "16. yüzyıl",
+  "18": "18. yüzyıl",
+  "20": "20. yüzyıl",
+  "20-21": "20.–21. yüzyıl"
+ },
+ "degres": {
+  "bm": "Sahih (Buhârî ve Müslim rivayeti)",
+  "sahih": "Sahih",
+  "albani": "Sahih (el-Elbânî sahih saymıştır)",
+  "mutawatir": "Mütevatir (çok sayıda râvi rivayet etmiştir)",
+  "tirmidhi": "Sahih (Tirmizî'ye göre hasen)",
+  "hasan": "Hasen (iyi)"
+ },
+ "livres": {
+  "bukhari": "Sahîh-i Buhârî",
+  "muslim": "Sahîh-i Müslim",
+  "tirmidhi": "Tirmizî",
+  "abudawud": "Sünen-i Ebû Dâvûd",
+  "adab": "el-Edebü'l-Müfred",
+  "awsat": "el-Mu'cemü'l-Evsat",
+  "kubra": "Nesâî (es-Sünenü'l-Kübrâ)"
+ },
+ "rubriques": {
+  "aqida": "İnanç",
+  "akhlaq": "Ahlak",
+  "fiqh": "Fıkıh",
+  "isnad": "Hadis ilmi",
+  "tibb": "Nebevî tıp",
+  "coran": "Kur'an",
+  "sira": "Peygamber ﷺ"
+ },
+ "mots": {
+  "prophete": "Peygamber ﷺ",
+  "jibril": "Peygamber ﷺ (Cibrîl hadisi)",
+  "compagnons": "birçok sahâbî (mütevatir hadis)",
+  "et": "{a} ve {b}",
+  "m": "{x} (r.a.)",
+  "f": "{x} (r.anhâ)",
+  "d": "{x} (r.anhümâ)",
+  "degre": "Derece: {d}",
+  "mort": "{x} (ö. {h}H / {g})",
+  "mortH": "{x} (ö. {h}H)",
+  "mortG": "{x} (ö. {g})",
+  "numero": "{x}, no: {n}",
+  "introduction": "{x} (mukaddime)",
+  "exemple": "Örnek — {t}",
+  "cite": "“{t}”",
+  "verset": "{s} Suresi ({r})"
+ },
+ "noms": {
+  "Tafsir Ibn Kathir": "İbn Kesîr Tefsiri",
+  "Ibn Kathir": "İbn Kesîr",
+  "Tafsir at-Tabari": "Taberî Tefsiri",
+  "Muhammad ibn Jarir at-Tabari": "Muhammed b. Cerîr et-Taberî",
+  "Tafsir al-Qurtubi": "Kurtubî Tefsiri",
+  "Al-Qurtubi": "Kurtubî",
+  "Tafsir as-Sa'di": "es-Sa'dî Tefsiri",
+  "Abd ar-Rahman as-Sa'di": "Abdurrahman es-Sa'dî",
+  "Riwayat Hafs": "Hafs rivayeti",
+  "Hafs ibn Sulayman": "Hafs b. Süleyman",
+  "Riwayat Warsh": "Verş rivayeti",
+  "Warsh": "Verş",
+  "Tafsir al-Baghawi": "Begavî Tefsiri",
+  "Al-Baghawi": "Begavî",
+  "Tafsir al-Jalalayn": "Celâleyn Tefsiri",
+  "Al-Mahalli et as-Suyuti": "el-Mahallî ve es-Süyûtî",
+  "Asbab an-Nuzul (al-Wahidi)": "Esbâbü'n-Nüzûl (el-Vâhidî)",
+  "Al-Wahidi": "el-Vâhidî",
+  "Ahkam al-Quran (al-Jassas)": "Ahkâmü'l-Kur'ân (el-Cessâs)",
+  "Al-Jassas": "el-Cessâs",
+  "Sira Ibn Hicham": "İbn Hişâm Siyeri",
+  "Ibn Hicham": "İbn Hişâm",
+  "Sira Ibn Kathir (Al-Bidaya)": "İbn Kesîr Siyeri (el-Bidâye)",
+  "Le Nectar Cacheté (Rahiq al-Makhtum)": "er-Rahîku'l-Mahtûm",
+  "Safi ar-Rahman al-Mubarakfuri": "Safiyyurrahman el-Mübârekfûrî",
+  "Zad al-Ma'ad": "Zâdü'l-Meâd",
+  "Ibn al-Qayyim": "İbnü'l-Kayyim",
+  "Ash-Shifa": "eş-Şifâ",
+  "Qadi Iyad": "Kādî İyâz",
+  "Al-Bidaya wa an-Nihaya": "el-Bidâye ve'n-Nihâye",
+  "Ash-Shama'il al-Muhammadiyya": "eş-Şemâilü'l-Muhammediyye",
+  "At-Tirmidhi": "Tirmizî",
+  "Qisas al-Anbiya (Ibn Kathir)": "Kasasü'l-Enbiyâ (İbn Kesîr)",
+  "Al-Bidaya wa an-Nihaya (partie Prophètes)": "el-Bidâye ve'n-Nihâye (peygamberler bölümü)",
+  "Tafsir Ibn Kathir (versets des Prophètes)": "İbn Kesîr Tefsiri (peygamber ayetleri)",
+  "Sahih al-Bukhari": "Sahîh-i Buhârî",
+  "Imam al-Bukhari": "İmam Buhârî",
+  "Sahih Muslim": "Sahîh-i Müslim",
+  "Imam Muslim": "İmam Müslim",
+  "Sunan Abi Dawud": "Sünen-i Ebû Dâvûd",
+  "Abu Dawud": "Ebû Dâvûd",
+  "Jami' at-Tirmidhi": "Tirmizî (el-Câmi')",
+  "Sunan an-Nasa'i": "Sünen-i Nesâî",
+  "An-Nasa'i": "Nesâî",
+  "Sunan Ibn Majah": "Sünen-i İbn Mâce",
+  "Ibn Majah": "İbn Mâce",
+  "Musnad Ahmad": "Müsned-i Ahmed",
+  "Imam Ahmad ibn Hanbal": "İmam Ahmed b. Hanbel",
+  "Muwatta' Malik": "Muvatta (Mâlik)",
+  "Imam Malik": "İmam Mâlik",
+  "Riyad as-Salihin": "Riyâzü's-Sâlihîn",
+  "Imam an-Nawawi": "İmam Nevevî",
+  "Bulugh al-Maram": "Bulûğu'l-Merâm",
+  "Ibn Hajar al-Asqalani": "İbn Hacer el-Askalânî",
+  "Al-Adab al-Mufrad": "el-Edebü'l-Müfred",
+  "Nukhbat al-Fikr": "Nuhbetü'l-Fiker",
+  "Irwa al-Ghalil": "İrvâü'l-Galîl",
+  "Muhammad Nasir ad-Din al-Albani": "Muhammed Nâsırüddin el-Elbânî",
+  "Sahih Ibn Khuzayma": "Sahîh-i İbn Huzeyme",
+  "Ibn Khuzayma": "İbn Huzeyme",
+  "Sahih Ibn Hibban": "Sahîh-i İbn Hibbân",
+  "Ibn Hibban": "İbn Hibbân",
+  "Mustadrak al-Hakim": "el-Müstedrek (el-Hâkim)",
+  "Al-Hakim an-Naysaburi": "Hâkim en-Nîsâbûrî",
+  "Sunan al-Kubra (al-Bayhaqi)": "es-Sünenü'l-Kübrâ (Beyhakî)",
+  "Al-Bayhaqi": "Beyhakî",
+  "Sunan ad-Darimi": "Sünen-i Dârimî",
+  "Ad-Darimi": "Dârimî",
+  "Musannaf Abd ar-Razzaq": "Abdürrezzâk'ın Musannef'i",
+  "Abd ar-Razzaq as-San'ani": "Abdürrezzâk es-San'ânî",
+  "Musannaf Ibn Abi Shayba": "İbn Ebî Şeybe'nin Musannef'i",
+  "Ibn Abi Shayba": "İbn Ebî Şeybe",
+  "Al-Arba'in an-Nawawiyya": "Nevevî'nin Kırk Hadisi",
+  "Al-Hidaya (Hanafite)": "el-Hidâye (Hanefî)",
+  "Al-Marghinani": "el-Merginânî",
+  "Al-Mudawwana (Malikite)": "el-Müdevvene (Mâlikî)",
+  "Sahnun": "Sahnûn",
+  "Al-Umm (Shafi'ite)": "el-Üm (Şâfiî)",
+  "Imam ash-Shafi'i": "İmam Şâfiî",
+  "Al-Mughni (Hanbalite)": "el-Muğnî (Hanbelî)",
+  "Ibn Qudama": "İbn Kudâme",
+  "Al-Majmu' (Shafi'ite)": "el-Mecmû' (Şâfiî)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidâyetü'l-Müctehid (Mâlikî)",
+  "Ibn Rushd / Averroès": "İbn Rüşd / Averroes",
+  "Majmu' al-Fatawa": "Mecmûu'l-Fetâvâ",
+  "Ibn Taymiyya": "İbn Teymiyye",
+  "Al-Muhalla": "el-Muhallâ",
+  "Ibn Hazm": "İbn Hazm",
+  "I'lam al-Muwaqqi'in": "İ'lâmü'l-Muvakkıîn",
+  "Al-Mabsut (as-Sarakhsi)": "el-Mebsût (es-Serahsî)",
+  "As-Sarakhsi": "es-Serahsî",
+  "Al-Risala (Ibn Abi Zayd)": "er-Risâle (İbn Ebî Zeyd)",
+  "Ibn Abi Zayd al-Qayrawani": "İbn Ebî Zeyd el-Kayrevânî",
+  "Minhaj at-Talibin (an-Nawawi)": "Minhâcü't-Tâlibîn (Nevevî)",
+  "Zad al-Mustaqni": "Zâdü'l-Müstakni'",
+  "Al-Hajjawi": "el-Haccâvî",
+  "Al-Ashbah wa an-Naza'ir": "el-Eşbâh ve'n-Nezâir",
+  "As-Suyuti": "es-Süyûtî",
+  "Kitab at-Tawhid": "Kitâbü't-Tevhîd",
+  "Muhammad ibn Abd al-Wahhab": "Muhammed b. Abdülvehhâb",
+  "Al-Aqida al-Wasitiyya": "el-Akîdetü'l-Vâsıtiyye",
+  "Al-Aqida at-Tahawiyya": "el-Akîdetü't-Tahâviyye",
+  "Imam at-Tahawi": "İmam Tahâvî",
+  "As-Sanusiyya": "es-Senûsiyye",
+  "As-Sanusi": "es-Senûsî",
+  "Lum'at al-I'tiqad": "Lüm'atü'l-İ'tikād",
+  "Sharh Usul al-I'tiqad": "Şerhu Usûli'l-İ'tikād",
+  "Al-Lalika'i": "el-Lâlekâî",
+  "Al-Ibana (al-Ash'ari)": "el-İbâne (el-Eş'arî)",
+  "Abu al-Hasan al-Ash'ari": "Ebü'l-Hasan el-Eş'arî",
+  "As-Sunna (Abdullah ibn Ahmad)": "es-Sünne (Abdullah b. Ahmed)",
+  "Abdullah ibn Ahmad ibn Hanbal": "Abdullah b. Ahmed b. Hanbel",
+  "Sharh as-Sunna (al-Barbahari)": "Şerhu's-Sünne (el-Berbehârî)",
+  "Al-Barbahari": "el-Berbehârî",
+  "At-Tawhid (Ibn Khuzayma)": "et-Tevhîd (İbn Huzeyme)",
+  "Ihya' Ulum ad-Din": "İhyâü Ulûmi'd-Dîn",
+  "Imam al-Ghazali": "İmam Gazzâlî",
+  "Makarim al-Akhlaq": "Mekârimü'l-Ahlâk",
+  "At-Tabarani": "Taberânî",
+  "Kitab az-Zuhd": "Kitâbü'z-Zühd",
+  "Riyad as-Salihin (Akhlaq)": "Riyâzü's-Sâlihîn (Ahlak)",
+  "At-Tibb an-Nabawi (Ibn Qayyim)": "et-Tıbbü'n-Nebevî (İbnü'l-Kayyim)",
+  "Zad al-Ma'ad (Tome 4)": "Zâdü'l-Meâd (4. cilt)",
+  "At-Tibb an-Nabawi (adh-Dhahabi)": "et-Tıbbü'n-Nebevî (ez-Zehebî)",
+  "Adh-Dhahabi": "ez-Zehebî",
+  "Muqaddimat Ibn as-Salah": "Mukaddimetü İbni's-Salâh",
+  "Ibn as-Salah": "İbnü's-Salâh",
+  "Tahdhib al-Kamal": "Tehzîbü'l-Kemâl",
+  "Al-Mizzi": "el-Mizzî",
+  "Mizan al-I'tidal": "Mîzânü'l-İ'tidâl",
+  "Taqrib at-Tahdhib": "Takrîbü't-Tehzîb",
+  "Al-Kifaya fi Ilm ar-Riwaya": "el-Kifâye fî İlmi'r-Rivâye",
+  "Al-Khatib al-Baghdadi": "Hatîb el-Bağdâdî",
+  "Al-Albani": "el-Elbânî",
+  "Tahqiq al-Arnaout": "el-Arnaût tahkiki",
+  "Shu'ayb al-Arnaout": "Şuayb el-Arnaût",
+  "Silsilat al-Ahadith as-Sahiha": "Silsiletü'l-Ehâdîsi's-Sahîha",
+  "Al-Bukhari": "Buhârî",
+  "al-Humaydi": "el-Humeydî",
+  "Sufyan": "Süfyân",
+  "Yahya ibn Sa'id": "Yahyâ b. Saîd",
+  "Muhammad ibn Ibrahim": "Muhammed b. İbrâhim",
+  "Alqama ibn Waqqas": "Alkame b. Vakkās",
+  "Umar ibn al-Khattab": "Ömer b. el-Hattâb",
+  "Ubaydullah ibn Musa": "Ubeydullah b. Mûsâ",
+  "Handhala": "Hanzale",
+  "Ikrima": "İkrime",
+  "Ibn Umar": "İbn Ömer",
+  "Muslim": "Müslim",
+  "Abu Hurayra": "Ebû Hüreyre",
+  "Anas ibn Malik": "Enes b. Mâlik",
+  "Abu Malik al-Ash'ari": "Ebû Mâlik el-Eş'arî",
+  "Abdullah ibn Amr": "Abdullah b. Amr",
+  "Uthman ibn Affan": "Osman b. Affân",
+  "Ahmad": "Ahmed",
+  "Mu'adh ibn Jabal": "Muâz b. Cebel",
+  "Ibn Abbas": "İbn Abbas",
+  "Ibn Mas'ud": "İbn Mes'ûd",
+  "al-Miqdam ibn Ma'dikarib": "Mikdâm b. Ma'dîkerib",
+  "Abu Dharr": "Ebû Zer",
+  "Jabir": "Câbir",
+  "Abu Qatada": "Ebû Katâde",
+  "Malik": "Mâlik",
+  "Tirmidhi": "Tirmizî",
+  "Nasa'i": "Nesâî",
+  "Abu Umama": "Ebû Ümâme",
+  "al-Humaydi Abdullah ibn az-Zubayr": "el-Humeydî Abdullah b. ez-Zübeyr",
+  "Yahya ibn Sa'id al-Ansari": "Yahyâ b. Saîd el-Ensârî",
+  "Muhammad ibn Ibrahim at-Taymi": "Muhammed b. İbrâhim et-Teymî",
+  "Alqama ibn Waqqas al-Laythi": "Alkame b. Vakkās el-Leysî",
+  "Abu Bakr ibn Abi Shayba": "Ebû Bekir b. Ebî Şeybe",
+  "Abu Usama": "Ebû Üsâme",
+  "Burayd": "Büreyd",
+  "Abu Burda": "Ebû Bürde",
+  "Abu Musa al-Ash'ari": "Ebû Mûsâ el-Eş'arî",
+  "Musaddad": "Müsedded",
+  "Abd al-Wahhab ath-Thaqafi": "Abdülvehhâb es-Sekafî",
+  "Abu Kurayb": "Ebû Küreyb",
+  "Waki'": "Vekî'",
+  "al-A'mash": "el-A'meş",
+  "Abi Salih": "Ebû Sâlih",
+  "Sumayy": "Sümey",
+  "Abu Salih": "Ebû Sâlih",
+  "an-Nasa'i": "Nesâî"
+ },
+ "hadiths": [
+  [
+   "Niyet",
+   "Ameller ancak niyetlere göredir ve herkes için ancak niyet ettiği şey vardır."
+  ],
+  [
+   "İslam'ın şartları",
+   "İslam beş temel üzerine kurulmuştur: Allah'tan başka ilah olmadığına ve Muhammed'in Allah'ın elçisi olduğuna şahitlik etmek, namazı kılmak, zekâtı vermek, hac ve Ramazan orucu."
+  ],
+  [
+   "İmanın şartları",
+   "(İman) Allah'a, meleklerine, kitaplarına, peygamberlerine ve ahiret gününe iman etmen, hayrıyla şerriyle kadere iman etmendir."
+  ],
+  [
+   "İhsan: en güzel şekilde yapmak",
+   "(İhsan) Allah'a, O'nu görüyormuşsun gibi ibadet etmendir; sen O'nu görmüyorsan da O seni görmektedir."
+  ],
+  [
+   "Güzel söz",
+   "Allah'a ve ahiret gününe iman eden ya hayır söylesin ya da sussun."
+  ],
+  [
+   "Kardeşi için istemek",
+   "Sizden biri, kendisi için istediğini kardeşi için de istemedikçe (tam anlamıyla) iman etmiş olmaz."
+  ],
+  [
+   "Gerçek güç (öfkeyi yenmek)",
+   "Güçlü kimse güreşte yenen değildir; güçlü kimse, öfke anında kendine hâkim olandır."
+  ],
+  [
+   "Ana babaya iyilik",
+   "Burnu yere sürtülsün, yine burnu yere sürtülsün, yine burnu yere sürtülsün o kimsenin ki, ana babasından birine veya ikisine yaşlılıklarında yetişir de (onlara iyilik ederek) cennete giremez."
+  ],
+  [
+   "Ramazan orucunun sevabı",
+   "Kim inanarak ve sevabını umarak Ramazan orucunu tutarsa, geçmiş günahları bağışlanır."
+  ],
+  [
+   "İlk hesabı sorulacak ibadet: namaz",
+   "Kıyamet günü kulun ilk hesaba çekileceği şey namazdır."
+  ],
+  [
+   "Temizlik, imanın yarısı",
+   "Temizlik imanın yarısıdır."
+  ],
+  [
+   "İlim öğrenmenin fazileti",
+   "Kim ilim aramak için bir yola girerse, Allah onun için bu sayede cennete giden bir yolu kolaylaştırır."
+  ],
+  [
+   "Din kolaylıktır",
+   "Şüphesiz din kolaylıktır. Kim dini zorlaştırırsa din ona galip gelir."
+  ],
+  [
+   "Yaratılanlara merhamet",
+   "Merhamet edenlere Rahmân merhamet eder. Yeryüzündekilere merhamet edin ki gökteki de size merhamet etsin."
+  ],
+  [
+   "Kur'an'ın fazileti",
+   "Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir."
+  ],
+  [
+   "Peygamber ﷺ sevgisi olmadan iman olmaz",
+   "Sizden biri, ben kendisine babasından, çocuğundan ve bütün insanlardan daha sevgili olmadıkça (tam anlamıyla) iman etmiş olmaz."
+  ],
+  [
+   "Güzel ahlakı tamamlamak",
+   "Ben ancak güzel ahlakı tamamlamak için gönderildim."
+  ],
+  [
+   "Çörek otu (tedavi)",
+   "Şüphesiz çörek otunda (el-Habbetü's-Sevdâ), ölüm (es-Sâm) dışında her hastalığa şifa vardır."
+  ],
+  [
+   "Her hastalığın bir şifası vardır",
+   "Allah hiçbir hastalık indirmemiştir ki şifasını da indirmiş olmasın."
+  ],
+  [
+   "Lâ ilâhe illallah'ın fazileti",
+   "Son sözü “Lâ ilâhe illallah” olan kimse cennete girer."
+  ],
+  [
+   "Mazlumun duası",
+   "Mazlumun bedduasından sakın; çünkü onunla Allah arasında perde yoktur."
+  ],
+  [
+   "Allah gecenin son üçte birinde iner",
+   "Rabbimiz Tebâreke ve Teâlâ, gecenin son üçte biri kalınca her gece dünya semasına iner."
+  ],
+  [
+   "Allah'ın 99 ismi",
+   "Allah'ın doksan dokuz ismi, yüzden bir eksik ismi vardır; kim onları sayarsa (öğrenir ve gereğince yaşarsa) cennete girer."
+  ],
+  [
+   "Haccın bağışlatması",
+   "Kim Allah için hacceder, kötü söz söylemez ve günah işlemezse, annesinin onu doğurduğu günkü gibi (tertemiz) döner."
+  ],
+  [
+   "Peygamber ﷺ adına yalan söylemek",
+   "Kim bilerek benim adıma yalan söylerse cehennemdeki yerine hazırlansın."
+  ],
+  [
+   "Doğru aktarmak",
+   "Allah, bizden bir hadis işitip onu başkasına ulaştırıncaya kadar ezberleyen kimsenin yüzünü ağartsın."
+  ],
+  [
+   "Ölçülü yemek",
+   "İnsanoğlu karnından daha kötü bir kap doldurmamıştır. Âdemoğluna belini doğrultacak birkaç lokma yeter."
+  ],
+  [
+   "Tebessüm sadakadır",
+   "Kardeşinin yüzüne tebessüm etmen senin için sadakadır."
+  ],
+  [
+   "İnsanların en hayırlısı",
+   "İnsanların en hayırlısı, insanlara en faydalı olandır."
+  ],
+  [
+   "Komşu",
+   "Cibrîl bana komşu hakkında o kadar tavsiyede bulundu ki, onu mirasçı kılacak sandım."
+  ],
+  [
+   "Eyyâm-ı bîd (3 aydınlık gün)",
+   "Her aydan üç gün oruç tutmak, bütün zamanı oruçla geçirmek gibidir (bir gün on gün sayılır)."
+  ],
+  [
+   "Aşure",
+   "Aşure günü orucunun, ondan önceki yılın (günahlarına) kefaret olmasını Allah'tan umarım."
+  ],
+  [
+   "Deniz suyu",
+   "Deniz hakkında: Onun suyu temizleyicidir, ölüsü helaldir."
+  ],
+  [
+   "Kur'an şefaat edecek",
+   "Kur'an okuyun; çünkü o, kıyamet günü okuyanlarına şefaatçi olarak gelecektir."
+  ],
+  [
+   "Âyetü'l-Kürsî",
+   "Kim her farz namazın ardından Âyetü'l-Kürsî'yi okursa, ölümden başka hiçbir şey onun cennete girmesine engel olmaz."
+  ]
+ ],
+ "sujets": {
+  "tawhid": {
+   "titre": "Tevhid — Allah'ın birliği",
+   "intro": "Tevhid İslam'ın temelidir: Allah'ın mutlak birliğine inanmak. Âlimler onu birbirini tamamlayan üç kısma ayırır; hepsinin delili Kur'an'dadır.",
+   "s": [
+    [
+     "1. Rubûbiyyet tevhidi (Rablik)",
+     "Bütün evreni yaratanın, ona sahip olanın ve onu yönetenin yalnızca Allah olduğuna inanmak."
+    ],
+    [
+     "2. Ulûhiyyet tevhidi (İbadet)",
+     "İbadeti, hiçbir ortak koşmadan yalnız Allah'a yöneltmek. Şehadetin anlamı budur."
+    ],
+    [
+     "3. İsim ve sıfat tevhidi",
+     "Allah'ın isim ve sıfatlarını, O'nun bildirdiği gibi, değiştirmeden ve benzetmeden kabul etmek."
+    ]
+   ],
+   "hadith": "Allah'ın kulları üzerindeki hakkı, O'na ibadet etmeleri ve O'na hiçbir şeyi ortak koşmamalarıdır."
+  },
+  "iman": {
+   "titre": "İmanın 6 şartı",
+   "intro": "İslam'da iman altı esasa dayanır. Bunları meşhur Cibrîl (a.s.) hadisinde bizzat Peygamber ﷺ bildirmiştir.",
+   "s": [
+    [
+     "1. Allah'a iman",
+     "Varlığına, Rab oluşuna, birliğine ve kusursuz sıfatlarına."
+    ],
+    [
+     "2. Meleklerine iman",
+     "O'na ibadet eden ve emirlerini yerine getiren, nurdan yaratılmış varlıklar."
+    ],
+    [
+     "3. Kitaplarına iman",
+     "Tevrat, İncil, Zebur ve bunları doğrulayan, (hükümlerini) yürürlükten kaldıran Kur'an."
+    ],
+    [
+     "4. Peygamberlerine iman",
+     "Âdem'den peygamberlerin sonuncusu Muhammed'e ﷺ kadar."
+    ],
+    [
+     "5. Ahiret gününe iman",
+     "Diriliş, hesap, cennet ve cehennem."
+    ],
+    [
+     "6. Kadere iman",
+     "Hayır da şer de hikmetine göre Allah'tandır."
+    ]
+   ],
+   "hadith": "(İman) Allah'a, meleklerine, kitaplarına, peygamberlerine ve ahiret gününe iman etmen, hayrıyla şerriyle kadere iman etmendir."
+  },
+  "chahada": {
+   "titre": "Şehadet — imanın tanıklığı",
+   "intro": "Şehadet (“Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden Resûlullah”) İslam'ın ilk şartı ve bu dine girişin anahtarıdır.",
+   "s": [
+    [
+     "Anlamı",
+     "Allah'tan başka ibadete layık ilah olmadığına ve Muhammed'in ﷺ O'nun elçisi olduğuna şahitlik etmek."
+    ],
+    [
+     "Şartları",
+     "Bilgi, kesin inanç, kabul, teslimiyet, ihlas, doğruluk ve sevgi. Şehadet yalnızca söylenmez, yaşanır."
+    ],
+    [
+     "Gerektirdikleri",
+     "Yalnız Allah'a ibadet etmek, Peygamber'e ﷺ uymak ve Allah'tan başka tapılan her şeyi reddetmek."
+    ]
+   ],
+   "hadith": "Son sözü “Lâ ilâhe illallah” olan kimse cennete girer."
+  },
+  "asma": {
+   "titre": "Allah'ın 99 ismi",
+   "intro": "En güzel isimler Allah'ındır (el-Esmâü'l-Hüsnâ). Peygamber ﷺ bunların 99 olduğunu, onları bilip gereğince yaşamanın cennete götürdüğünü öğretmiştir.",
+   "s": [
+    [
+     "Bu isimlerle dua etme emri",
+     "Allah, O'na isimleriyle dua etmemizi emreder."
+    ],
+    [
+     "Bazı örnekler",
+     "er-Rahmân (çok merhametli), er-Rahîm (çok bağışlayan ve esirgeyen), el-Melik (mutlak hükümdar), el-Kuddûs (her eksiklikten uzak), es-Selâm (esenlik veren), el-Gafûr (çok bağışlayan), er-Rezzâk (rızık veren), el-Bâsıt (genişlik veren)."
+    ]
+   ],
+   "hadith": "Allah'ın 99 ismi, yüzden bir eksik ismi vardır; kim onları sayarsa (öğrenir ve gereğince yaşarsa) cennete girer."
+  },
+  "salat": {
+   "titre": "Namaz — beş vakit",
+   "intro": "Namaz İslam'ın ikinci şartı ve kulun hesaba çekileceği ilk ameldir. Her gün beş vakit namaz farzdır.",
+   "s": [
+    [
+     "5 vakit",
+     "Sabah (tan vakti, 2 rekât), Öğle (4), İkindi (4), Akşam (gün batımı, 3), Yatsı (gece, 4)."
+    ],
+    [
+     "Özü",
+     "Peygamber ﷺ buyurdu: “Beni nasıl namaz kılarken gördüyseniz öyle kılın.” Namaz tekbirle (Allahu Ekber) başlar; Fâtiha okunur, rükû ve secde yapılır, teşehhüt ve selamla biter."
+    ]
+   ],
+   "hadith": "Kıyamet günü kulun ilk hesaba çekileceği şey namazdır."
+  },
+  "zakat": {
+   "titre": "Zekât — farz olan sadaka",
+   "intro": "Zekât İslam'ın üçüncü şartıdır: malın belirli bir kısmı her yıl hak sahiplerine verilir. Malı ve nefsi arındırır.",
+   "s": [
+    [
+     "Nisap (alt sınır)",
+     "Mal nisaba ulaşınca zekât farz olur: 85 g altın (veya 595 g gümüş) değerinde olması ve üzerinden tam bir hicrî yıl geçmesi gerekir."
+    ],
+    [
+     "Oranı",
+     "Bir yıl elde tutulan altın, gümüş ve nakdin %2,5'i. Hayvanlar ve ürünler için farklı oranlar uygulanır."
+    ],
+    [
+     "8 hak sahibi",
+     "Fakirler, yoksullar, zekât görevlileri, kalpleri ısındırılacak olanlar, köle azadı, borçlular, Allah yolu ve yolcular (Tevbe Suresi 9:60)."
+    ]
+   ],
+   "hadith": "İslam beş temel üzerine kurulmuştur... ve zekâtı vermek."
+  },
+  "sawm": {
+   "titre": "Oruç — Ramazan orucu",
+   "intro": "Ramazan orucu İslam'ın dördüncü şartıdır: tan vaktinden gün batımına kadar yemekten, içmekten ve cinsel ilişkiden uzak durmak.",
+   "s": [
+    [
+     "Farz oluşu",
+     "Ramazan orucu, gücü yeten her ergin Müslümana farzdır."
+    ],
+    [
+     "Orucu bozan şeyler",
+     "Bilerek yemek veya içmek, gündüz cinsel ilişki, bilerek kusmak ve âdet görmek. Unutarak yemek içmek orucu bozmaz."
+    ],
+    [
+     "Sevabı",
+     "Oruç, Allah'a has kılınmış bir ibadettir ve O, karşılığını sınırsız verir."
+    ]
+   ],
+   "hadith": "Kim inanarak ve sevabını umarak Ramazan orucunu tutarsa, geçmiş günahları bağışlanır."
+  },
+  "hajj": {
+   "titre": "Hac — Mekke yolculuğu",
+   "intro": "Hac İslam'ın beşinci şartıdır: Mekke'ye gitmek, bedenen ve malen gücü yetene ömürde bir kez farzdır.",
+   "s": [
+    [
+     "Farz oluşu",
+     "Hac, gücü yeten kimse için Allah'a karşı bir görevdir."
+    ],
+    [
+     "Başlıca menâsik",
+     "İhram (kutsal hâl), tavaf (Kâbe'nin etrafında 7 tur), sa'y (Safâ ile Merve arasında), Arafat vakfesi (en büyük rükün), Müzdelife, şeytan taşlama ve kurban."
+    ],
+    [
+     "Sevabı",
+     "Kabul edilmiş haccın karşılığı ancak cennettir ve günahları siler."
+    ]
+   ],
+   "hadith": "Kim Allah için hacceder, kötü söz söylemez ve günah işlemezse, annesinin onu doğurduğu günkü gibi (tertemiz) döner."
+  },
+  "wudu": {
+   "titre": "Abdest — temizlenme",
+   "intro": "Abdest, namazdan önce zorunlu olan temizliktir. Allah onu Kur'an'da emretmiş, Peygamber ﷺ de nasıl alınacağını göstermiştir.",
+   "s": [
+    [
+     "Kur'an'daki emir",
+     "Allah, vücudun hangi yerlerinin yıkanacağını bildirir."
+    ],
+    [
+     "Sünnete göre sırası",
+     "1) Niyet. 2) Besmele. 3) Elleri 3 kez yıkamak. 4) Ağzı ve burnu 3 kez temizlemek. 5) Yüzü 3 kez yıkamak. 6) Kolları dirseklere kadar 3 kez yıkamak. 7) Başı ve kulakları meshetmek. 8) Ayakları topuklara kadar 3 kez yıkamak."
+    ]
+   ],
+   "hadith": "Sizden birinin abdesti bozulunca, abdest alıncaya kadar Allah onun namazını kabul etmez."
+  },
+  "dhikr": {
+   "titre": "Sabah ve akşam zikirleri",
+   "intro": "Sabah ve akşam zikirleri korunma ve bereket kaynağıdır; Peygamber ﷺ onları güne başlarken ve günü bitirirken öğretmiştir.",
+   "s": [
+    [
+     "Emir",
+     "Allah, sabah akşam O'nu anmayı emreder."
+    ],
+    [
+     "Âyetü'l-Kürsî",
+     "Onu sabah okuyan akşama kadar korunur, akşam okuyan da sabaha kadar."
+    ],
+    [
+     "Son 3 sure",
+     "İhlâs, Felak ve Nâs sureleri sabah akşam 3 kez okununca her kötülükten korur."
+    ]
+   ],
+   "hadith": "Kim sabah ve akşam yüz kez “Sübhânallahi ve bihamdihî” derse, (kıyamet günü) hiç kimse ondan daha üstün bir şeyle gelmez."
+  },
+  "dua": {
+   "titre": "Dua — Allah'tan istemek",
+   "intro": "Dua ibadetin özüdür: doğrudan Allah'a yönelip O'ndan istemek. Kabul edilmesinin şartları ve özel vakitleri vardır.",
+   "s": [
+    [
+     "Allah karşılık verir",
+     "Allah, kendisine dua edene karşılık vereceğini vaat eder."
+    ],
+    [
+     "Şartları",
+     "İhlas, kabul edileceğine kesin inanç, uyanık bir kalp, helal lokma, acele etmemek, Allah'a hamd ve Peygamber'e ﷺ salavatla başlamak."
+    ],
+    [
+     "Bereketli vakitler",
+     "Gecenin son üçte biri, ezan ile kamet arası, secdede, cuma günü, oruçluyken ve arefe günü."
+    ]
+   ],
+   "hadith": "Rabbimiz gecenin son üçte biri kalınca dünya semasına iner ve buyurur: Bana dua eden yok mu, duasını kabul edeyim?"
+  },
+  "prophet": {
+   "titre": "Peygamber Muhammed ﷺ",
+   "intro": "Muhammed ﷺ (571-632) peygamberlerin sonuncusudur, âlemlere rahmet olarak gönderilmiştir. Hayatı ve ahlakı her Müslüman için en güzel örnektir.",
+   "s": [
+    [
+     "Görevi",
+     "Bütün insanlığa rahmet olarak gönderildi."
+    ],
+    [
+     "Ahlakı",
+     "Âişe (r.anhâ) onun ahlakının Kur'an olduğunu söylemiştir. O, insanların en cömerdi, en yumuşak huylusu ve en doğru sözlüsüydü."
+    ],
+    [
+     "Ona uymak",
+     "Peygamber'e ﷺ itaat, Allah'ın sevgisine ve bağışlamasına bağlıdır."
+    ]
+   ],
+   "hadith": "Ben ancak güzel ahlakı tamamlamak için gönderildim."
+  }
+ },
+ "sources": {
+  "coran/Tafsir Ibn Kathir": [
+   "En sahih ve en saygın tefsirlerden biri. Kur'an'ı Kur'an'la, sonra Sünnetle, sonra sahâbenin sözleriyle açıklar. Güvenilmez İsrailiyat rivayetlerini reddeder.",
+   "Temel başvuru — dünyanın her yerindeki âlimler kullanır"
+  ],
+  "coran/Tafsir at-Tabari": [
+   "Günümüze ulaşan en eski tam tefsir. Sahâbe ve tâbiînin yorumlarını isnadlarıyla toplar. Sonraki bütün tefsirlerin temelidir.",
+   "Temel eser — tefsirlerin anası"
+  ],
+  "coran/Tafsir al-Qurtubi": [
+   "Kur'an'dan çıkarılan hükümlere (Ahkâm) ağırlık veren tefsir. Fıkıhta çok ayrıntılıdır, 4 mezhebin görüşlerini verir.",
+   "Kur'an fıkhında başvuru eseri"
+  ],
+  "coran/Tafsir as-Sa'di": [
+   "Modern, açık ve anlaşılır tefsir. Ayrıntıda kaybolmadan ayetlerin genel anlamını açıklar. Pratik dersleri anlamak için idealdir.",
+   "Bugünkü okumalar için çok uygun"
+  ],
+  "coran/Riwayat Hafs": [
+   "Bugün İslam dünyasında en yaygın Kur'an kıraati; İmam Âsım'dan Hafs yoluyla aktarılmıştır. Basılı mushafların çoğunda bu kıraat bulunur.",
+   "Mütevatir rivayet (çok sayıda râvi) — kesin olarak sahih"
+  ],
+  "coran/Riwayat Warsh": [
+   "Kuzey ve Batı Afrika'da yaygın kıraat; İmam Nâfi'den Verş yoluyla aktarılmıştır. Bazı okuyuşlarda Hafs'tan ayrılır, anlamı asla değiştirmez.",
+   "Mütevatir rivayet — kesin olarak sahih"
+  ],
+  "coran/Tafsir al-Baghawi": [
+   "Rivayete dayalı tefsir (bi'l-me'sûr); açık ve güvenilir, ölçülülüğü ve titizliğiyle çok beğenilir.",
+   "Güvenilir klasik başvuru"
+  ],
+  "coran/Tafsir al-Jalalayn": [
+   "Kısa ve anlaşılır tefsir; ayetlerin anlamını hızla öğrenmek için çok kullanılır.",
+   "Kısa ve yaygın"
+  ],
+  "coran/Asbab an-Nuzul (al-Wahidi)": [
+   "Ayetlerin iniş sebepleri üzerine başvuru eseri; bağlamı anlamak için vazgeçilmezdir.",
+   "İniş sebepleri için başvuru"
+  ],
+  "coran/Ahkam al-Quran (al-Jassas)": [
+   "Hanefî mezhebine göre hüküm ayetlerinin tefsiri; hükümlerin nasıl çıkarıldığını gösterir.",
+   "Hanefî fıkhında başvuru"
+  ],
+  "sira/Sira Ibn Hicham": [
+   "Peygamber'in ﷺ günümüze ulaşan en eski tam siyeri; İbn İshak'ın eserine dayanır. Sonraki bütün siyerlerin ilk kaynağıdır.",
+   "Temel tarih kaynağı"
+  ],
+  "sira/Sira Ibn Kathir (Al-Bidaya)": [
+   "Sahih rivayetleri zayıflardan ayıran titiz bir siyer. el-Bidâye ve'n-Nihâye adlı büyük tarihinin bir bölümüdür.",
+   "Çok güvenilir — kaynaklar eleştiriyle ayıklanmıştır"
+  ],
+  "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
+   "Ödüllü, açık ve düzenli modern siyer. İslam Dünyası Birliği'nin ödülünü kazandı. Peygamber'in ﷺ hayatını tanımak için idealdir.",
+   "Herkese önerilir — modern ve anlaşılır"
+  ],
+  "sira/Zad al-Ma'ad": [
+   "Peygamber'in ﷺ her alandaki yol göstericiliğini inceler: ibadet, tıp, ilişkiler, savaş. Yalnızca siyer değil, nebevî bir yaşam rehberidir.",
+   "Bütün âlimlerin kabul ettiği bir başyapıt"
+  ],
+  "sira/Ash-Shifa": [
+   "Peygamber'in ﷺ özellikleri, ahlakı ve hakları üzerine bir eser. Allah'ın Elçisi'ne duyulan sevgi ve saygının klasiğidir.",
+   "İslam dünyasının saygın klasiği"
+  ],
+  "sira/Al-Bidaya wa an-Nihaya": [
+   "Büyük tarih ansiklopedisi: evrenin yaratılışından zamanın sonuna kadar; Peygamber'in ﷺ hayatını ve halifelerin tarihini içerir.",
+   "Temel tarih kaynağı"
+  ],
+  "sira/Ash-Shama'il al-Muhammadiyya": [
+   "Peygamber'in ﷺ görünüşünü, ahlakını ve günlük alışkanlıklarını ayrıntılarıyla anlatır. Onun şahsı hakkındaki sahih hadislerin derlemesidir.",
+   "Sahih — büyük muhaddis Tirmizî'nin eseri"
+  ],
+  "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
+   "YALNIZCA Kur'an'dan ve sahih hadislerden alınan peygamber kıssaları. İbn Kesîr uydurma İsrailiyat rivayetlerini kesin biçimde reddeder.",
+   "EN güvenilir başvuru — uydurma hikâyelerden uzak"
+  ],
+  "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
+   "Tarih ansiklopedisinin İslam'dan önceki peygamberlere ayrılan bölümü; kaynaklar eleştirel olarak incelenir.",
+   "Titiz ve doğrulanmış"
+  ],
+  "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
+   "Peygamberleri (Mûsâ, İbrâhim, Îsâ...) anlatan Kur'an ayetlerinin açıklamaları; bağlamı ve dersleriyle.",
+   "Kur'an kıssalarının sahih yorumu"
+  ],
+  "hadith/Sahih al-Bukhari": [
+   "Kur'an'dan sonra en sahih kitap. Buhârî, 600.000 hadis arasından yaklaşık 7.275 hadisi tarihin en sıkı ölçütleriyle seçti.",
+   "Sahihliğin en yüksek derecesi — kesin sahih"
+  ],
+  "hadith/Sahih Muslim": [
+   "En sahih ikinci derleme. Düzenli tertibi ve isnadlarının niteliğiyle tanınır.",
+   "Kesin sahih — Buhârî'den sonra ikinci başvuru"
+  ],
+  "hadith/Sunan Abi Dawud": [
+   "Hüküm hadislerine (Ahkâm) ağırlık veren derleme. Fıkıh için vazgeçilmezdir. Sahih ve hasen hadisler içerir.",
+   "6 temel kitaptan (Kütüb-i Sitte) biri"
+  ],
+  "hadith/Jami' at-Tirmidhi": [
+   "Her hadisin derecesi ve mezheplerin görüşleri hakkındaki açıklamalarıyla benzersizdir. Sahih, hasen veya zayıf olduğunu belirtir.",
+   "Kütüb-i Sitte'den — hadislerin derecesi için değerli"
+  ],
+  "hadith/Sunan an-Nasa'i": [
+   "Râvi seçimindeki titizliğiyle tanınır. İki Sahih'ten sonra Sünenler arasında en sıkısıdır.",
+   "Kütüb-i Sitte'den — çok titiz"
+  ],
+  "hadith/Sunan Ibn Majah": [
+   "Kütüb-i Sitte'nin altıncısı. Başka yerde bulunmayan hadisler içerir; dereceleri değişir, kontrol edilmelidir.",
+   "Kütüb-i Sitte'den — diğer kaynaklarla karşılaştırın"
+  ],
+  "hadith/Musnad Ahmad": [
+   "27.000'den fazla hadis içeren, rivayet eden sahâbîye göre düzenlenmiş çok büyük bir derleme. Araştırmacılar için bir hazine.",
+   "Geniş — dereceleri değişir, el-Arnaût tarafından incelenmiştir"
+  ],
+  "hadith/Muwatta' Malik": [
+   "Günümüze ulaşan en eski hadis ve fıkıh derlemesi. Mâlikî mezhebinin temelidir. Medine uygulamasını yansıtır.",
+   "Son derece sahih — en eskisi"
+  ],
+  "hadith/Riyad as-Salihin": [
+   "Ahlak, ibadet ve davranış üzerine konulara göre düzenlenmiş sahih hadisler. Manevi eğitim için en sevilen eserdir.",
+   "Sahih ve anlaşılır — çok önerilir"
+  ],
+  "hadith/Bulugh al-Maram": [
+   "Derecesi ve kaynağı açıkça belirtilmiş hüküm hadisleri derlemesi. Fıkhı delilleriyle öğrenmek için başvuru eseri.",
+   "Büyük âlim İbn Hacer'in incelemesi"
+  ],
+  "hadith/Al-Adab al-Mufrad": [
+   "Buhârî'nin özellikle görgü, toplumsal davranış ve Müslümanın günlük ahlakı üzerine derlemesi.",
+   "Sahih — İmam Buhârî'nin eseri"
+  ],
+  "hadith/Nukhbat al-Fikr": [
+   "Hadis ilmi (Mustalah) için başvuru kitabı: sahihlik dereceleri nasıl belirlenir, kontrol edilir ve anlaşılır.",
+   "Yöntem için temel başvuru"
+  ],
+  "hadith/Irwa al-Ghalil": [
+   "Hadislerin modern incelemesi; sahihlik hükmü açıkça verilir. el-Elbânî çağımızın en büyük muhaddisidir.",
+   "Çağdaş inceleme için başvuru"
+  ],
+  "hadith/Sahih Ibn Khuzayma": [
+   "Titizlikle sahih sayılmış hadislerin derlemesi; seçimdeki sıkılığıyla tanınır. Yazarının lakabı “imamların imamı”dır.",
+   "Çok sahih - yüksek ölçüt"
+  ],
+  "hadith/Sahih Ibn Hibban": [
+   "İman ve amel konularına göre benzersiz bir yöntemle düzenlenmiş geniş sahih hadis derlemesi.",
+   "Sahih - kabul görmüş başvuru"
+  ],
+  "hadith/Mustadrak al-Hakim": [
+   "Buhârî ve Müslim'in şartlarına göre sahih olan ama onların almadığı hadislerin derlemesi. İncelemelerle karşılaştırılmalıdır.",
+   "Sahih; her hadis ayrıca kontrol edilmeli"
+  ],
+  "hadith/Sunan al-Kubra (al-Bayhaqi)": [
+   "Şâfiî mezhebini destekleyen hüküm hadislerinin çok büyük derlemesi; isnadlarıyla iyi belgelenmiştir.",
+   "Hadis fıkhında temel başvuru"
+  ],
+  "hadith/Sunan ad-Darimi": [
+   "Hadislerin ve sahâbe sözlerinin eski bir derlemesi; niteliğiyle altı temel kitaba yakındır.",
+   "Çok güvenilir - eski"
+  ],
+  "hadith/Musannaf Abd ar-Razzaq": [
+   "En eski derlemelerden biri; hadisleri, sahâbe ve tâbiîn görüşlerini isnadlarıyla içerir.",
+   "Eski ve birincil kaynak"
+  ],
+  "hadith/Musannaf Ibn Abi Shayba": [
+   "Hadislerin ve fıkhî rivayetlerin konulara göre düzenlenmiş geniş, eski derlemesi; karşılaştırmalı fıkıh için vazgeçilmezdir.",
+   "Temel birincil kaynak"
+  ],
+  "hadith/Al-Arba'in an-Nawawiyya": [
+   "İslam'ın temellerini özetleyen, bütün dünyada ezberlenen 40 (42) hadis. Her hadis bir direktir.",
+   "Sahih - evrensel başvuru"
+  ],
+  "fiqh/Al-Hidaya (Hanafite)": [
+   "Dünyada en yaygın mezhep olan Hanefî mezhebinin başvuru kitabı (Türkiye, Orta Asya, Hint alt kıtası).",
+   "Hanefî mezhebinin direği"
+  ],
+  "fiqh/Al-Mudawwana (Malikite)": [
+   "Mâlikî mezhebinin kurucu eseri; Kuzey ve Batı Afrika'da yaygındır. İmam Mâlik'in görüşlerini toplar.",
+   "Mâlikî mezhebinin temeli"
+  ],
+  "fiqh/Al-Umm (Shafi'ite)": [
+   "Fıkıh usulünün kurucusu İmam Şâfiî'nin başlıca eseri. Mezhep Mısır'da ve Güneydoğu Asya'da yaygındır.",
+   "Şâfiî mezhebinin temeli"
+  ],
+  "fiqh/Al-Mughni (Hanbalite)": [
+   "10 ciltlik karşılaştırmalı fıkıh ansiklopedisi. Hanbelî görüşünü VE diğer mezheplerin görüşlerini delilleriyle sunar. Mezhep Arabistan'da yaygındır.",
+   "Karşılaştırmalı fıkhın başyapıtı"
+  ],
+  "fiqh/Al-Majmu' (Shafi'ite)": [
+   "23 ciltlik geniş fıkıh şerhi; mezhep karşılaştırmalı ayrıntılı Şâfiî fıkhı için başvuru.",
+   "Temel fıkıh ansiklopedisi"
+  ],
+  "fiqh/Bidayat al-Mujtahid (Malikite)": [
+   "Mezheplerin NEDEN ayrıştığını delillere inerek açıklayan karşılaştırmalı fıkıh eseri. Görüş ayrılıklarını anlamak için çok iyidir.",
+   "Karşılaştırmalı fıkıhta başvuru"
+  ],
+  "fiqh/Majmu' al-Fatawa": [
+   "İbn Teymiyye'nin inanç, fıkıh, maneviyat ve reddiye gibi her konudaki fetva ve araştırmalarının 37 ciltlik derlemesi.",
+   "Anıtsal başvuru eseri"
+  ],
+  "fiqh/Al-Muhalla": [
+   "Kıyas yapmadan yalnızca Kur'an ve Sünnetin zahirine göre hüküm veren Zâhirî mezhebinin fıkhı.",
+   "Zâhirî yaklaşımının başvurusu"
+  ],
+  "fiqh/I'lam al-Muwaqqi'in": [
+   "Fetvanın esasları ve İslam hükümlerinin ardındaki hikmet üzerine bir eser. Hükmün durumlara nasıl uyarlandığını açıklar.",
+   "Fıkıh usulünde başvuru"
+  ],
+  "fiqh/Al-Mabsut (as-Sarakhsi)": [
+   "30 ciltlik Hanefî fıkhı ansiklopedisi; mezhebin eksiksiz başvurusu.",
+   "Hanefî mezhebinin büyük başvurusu"
+  ],
+  "fiqh/Al-Risala (Ibn Abi Zayd)": [
+   "Mâlikî fıkhının ve inancın açık bir özeti; Kuzey Afrika'da okutulan temel metin.",
+   "Mâlikî temel metni"
+  ],
+  "fiqh/Minhaj at-Talibin (an-Nawawi)": [
+   "Şâfiî fıkhının başvuru kitabı; mezhebin öğretiminin temelidir.",
+   "Şâfiî mezhebinin direği"
+  ],
+  "fiqh/Zad al-Mustaqni": [
+   "Hanbelî fıkhının kısa el kitabı; medreselerde çok okutulmuş ve şerh edilmiştir.",
+   "Hanbelî başvurusu"
+  ],
+  "fiqh/Al-Ashbah wa an-Naza'ir": [
+   "Hüküm çıkarmaya yön veren genel fıkıh kuralları (Kavâid) üzerine bir eser.",
+   "Fıkıh kuralları için başvuru"
+  ],
+  "aqida/Kitab at-Tawhid": [
+   "Allah'ın birliği (Tevhid) ve onu bozan şeyler üzerine temel bir eser. Her noktayı Kur'an ve Sünnetle destekler.",
+   "Tevhid konusunda başvuru"
+  ],
+  "aqida/Al-Aqida al-Wasitiyya": [
+   "Selef-i sâlihînin yoluna göre Allah, isimleri ve sıfatları hakkındaki Sünnî inancın açık ve kısa anlatımı.",
+   "Sünnî inancın klasiği"
+  ],
+  "aqida/Al-Aqida at-Tahawiyya": [
+   "Yüzyıllar boyunca âlimlerin büyük çoğunluğunun kabul ettiği Sünnî inanç özeti. Her yerde okutulan başvuru metni.",
+   "Âlimlerin neredeyse tam görüş birliği"
+  ],
+  "aqida/As-Sanusiyya": [
+   "Kuzey ve Batı Afrika'da çok yaygın, Eş'arî ekolünün inanç metni. Allah'ın sıfatlarını akıl ve vahiyle ele alır.",
+   "Eş'arî ekolünün başvurusu"
+  ],
+  "aqida/Lum'at al-I'tiqad": [
+   "Allah'ın isim ve sıfatları konusunda Hanbelî/Eserî inancı üzerine kısa ve açık bir risale.",
+   "Kısa ve sahih"
+  ],
+  "aqida/Sharh Usul al-I'tiqad": [
+   "Sünnî inancın esaslarını sahâbe ve tâbiîn sözleriyle ve isnadlarıyla destekleyen geniş derleme.",
+   "İsnadlı, belgeli başvuru"
+  ],
+  "aqida/Al-Ibana (al-Ash'ari)": [
+   "Eş'arî ekolünün kurucusunun Selef yoluna dönerek yazdığı Sünnî inanç metni.",
+   "İnanç konusunda temel eser"
+  ],
+  "aqida/As-Sunna (Abdullah ibn Ahmad)": [
+   "Sünnî inancı sahâbe ve tâbiîn sözleriyle ve isnadlarıyla belgeleyen derleme.",
+   "İsnadlarıyla belgeli"
+  ],
+  "aqida/Sharh as-Sunna (al-Barbahari)": [
+   "Sünnetin esaslarını anlatan ve bidatlere karşı uyaran Hanbelî inanç metni.",
+   "Eserî başvurusu"
+  ],
+  "aqida/At-Tawhid (Ibn Khuzayma)": [
+   "Allah'ın birliği ve sıfatları üzerine, Kur'an'a ve sahih Sünnete dayanan önemli eser.",
+   "Sıfatlar tevhidinde başvuru"
+  ],
+  "akhlaq/Al-Adab al-Mufrad": [
+   "Davranış, ana babaya saygı, komşuya iyilik, öfkeyi yenmek ve benzeri konularda hadis derlemesi.",
+   "Sahih — Buhârî'nin eseri"
+  ],
+  "akhlaq/Ihya' Ulum ad-Din": [
+   "Maneviyat ve nefsi arındırma üzerine bir başyapıt. Dıştaki ibadeti içteki ihlasa bağlar. Bazı zayıf hadisler nedeniyle dikkatle okunmalıdır.",
+   "Büyük klasik — bazı hadisleri kontrol edin"
+  ],
+  "akhlaq/Makarim al-Akhlaq": [
+   "Peygamber'in ﷺ tamamlamak için geldiği güzel ahlak üzerine hadis derlemesi.",
+   "Ahlak üzerine konulu derleme"
+  ],
+  "akhlaq/Kitab az-Zuhd": [
+   "Dünyaya bağlanmama ve takva üzerine, Peygamber ﷺ ve sahâbeden örneklerle bir derleme.",
+   "Sahih — İmam Ahmed'in eseri"
+  ],
+  "akhlaq/Riyad as-Salihin (Akhlaq)": [
+   "Nevevî'nin ünlü sahih hadis derlemesinden davranış ve ahlak bölümleri.",
+   "Sahih ve çok önerilir"
+  ],
+  "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
+   "Zâdü'l-Meâd'ın nebevî tıbba ayrılan bölümü: doğal ilaçlar, bal, çörek otu, temizlik, manevi şifa.",
+   "Nebevî tıpta başvuru"
+  ],
+  "tibb/Zad al-Ma'ad (Tome 4)": [
+   "Sağlık, beslenme, beden ve kalp hastalıklarının tedavisinde nebevî yol göstericiliğe ayrılmış cilt.",
+   "Sahih ve kapsamlı"
+  ],
+  "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
+   "Büyük tarihçi ez-Zehebî'nin sağlık hadislerini döneminin tıp bilgisiyle birleştiren eseri.",
+   "Tamamlayıcı tarih kaynağı"
+  ],
+  "isnad/Nukhbat al-Fikr": [
+   "Hadis ilminin temel kitabı: hadislerin sınıflandırılması (sahih, hasen, zayıf), kusur türleri, inceleme kuralları.",
+   "Yöntemde evrensel başvuru"
+  ],
+  "isnad/Muqaddimat Ibn as-Salah": [
+   "Hadis terminolojisinin (Mustalah) kurucu eseri. Sonraki bütün hadis ilimleri ona başvurur.",
+   "Hadis ilimlerinin temeli"
+  ],
+  "isnad/Tahdhib al-Kamal": [
+   "6 temel kitabın bütün râvilerini içeren 35 ciltlik biyografi sözlüğü. Her râvinin güvenilirliğini kontrol etmeyi sağlar.",
+   "Râviler için büyük ansiklopedi"
+  ],
+  "isnad/Mizan al-I'tidal": [
+   "Zayıf veya tartışmalı râvilerin eleştirel sözlüğü. Sorunlu hadisleri fark etmek için vazgeçilmez araç.",
+   "Râvi eleştirisinde başvuru"
+  ],
+  "isnad/Taqrib at-Tahdhib": [
+   "Her râvi hakkında kısa hüküm veren pratik özet (güvenilir, doğru sözlü, zayıf...). Araştırmacılar çok kullanır.",
+   "Hızlı kontrol aracı"
+  ],
+  "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
+   "Hadislerin aktarılması ve kabulüne dair kurallar ile güvenilir râvinin şartları üzerine temel eser.",
+   "Rivayet ilminin temeli"
+  ],
+  "isnad/Irwa al-Ghalil": [
+   "Binlerce hadisin ayrıntılı ve gerekçeli hükümle modern incelemesi.",
+   "Çağdaş inceleme için başvuru"
+  ],
+  "isnad/Tahqiq al-Arnaout": [
+   "Müsned-i Ahmed'in ve diğer büyük derlemelerin titiz incelemesi; her hadise açık hüküm verilir.",
+   "Önemli modern inceleme"
+  ],
+  "isnad/Silsilat al-Ahadith as-Sahiha": [
+   "Her birinin isnadı ve derecesi ayrıntılı açıklanan sahih hadisler derlemesi.",
+   "Sahih hadisler için çağdaş başvuru"
+  ]
+ }
+}

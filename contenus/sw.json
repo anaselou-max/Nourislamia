@@ -1,0 +1,779 @@
+{
+ "siecles": {
+  "8": "karne ya 8",
+  "9": "karne ya 9",
+  "10": "karne ya 10",
+  "11": "karne ya 11",
+  "12": "karne ya 12",
+  "13": "karne ya 13",
+  "14": "karne ya 14",
+  "15": "karne ya 15",
+  "16": "karne ya 16",
+  "18": "karne ya 18",
+  "20": "karne ya 20",
+  "20-21": "karne ya 20 na 21"
+ },
+ "degres": {
+  "bm": "Sahihi (imepokewa na Bukhari na Muslim)",
+  "sahih": "Sahihi",
+  "albani": "Sahihi (imesahihishwa na al-Albani)",
+  "mutawatir": "Mutawatir (imepokewa na wapokezi wengi mno)",
+  "tirmidhi": "Sahihi (hasan kwa at-Tirmidhi)",
+  "hasan": "Hasan (nzuri)"
+ },
+ "livres": {
+  "bukhari": "Sahih al-Bukhari",
+  "muslim": "Sahih Muslim",
+  "tirmidhi": "Jami' at-Tirmidhi",
+  "abudawud": "Sunan Abi Dawud",
+  "adab": "Al-Adab al-Mufrad",
+  "awsat": "Al-Mu'jam al-Awsat",
+  "kubra": "Sunan an-Nasa'i (Al-Kubra)"
+ },
+ "rubriques": {
+  "aqida": "Itikadi",
+  "akhlaq": "Tabia",
+  "fiqh": "Fiqhi",
+  "isnad": "Elimu ya hadithi",
+  "tibb": "Tiba ya Mtume",
+  "coran": "Kurani",
+  "sira": "Mtume ﷺ"
+ },
+ "mots": {
+  "prophete": "Mtume ﷺ",
+  "jibril": "Mtume ﷺ (hadithi ya Jibril)",
+  "compagnons": "Masahaba kadhaa (hadithi Mutawatir)",
+  "et": "{a} na {b}",
+  "m": "{x} (r.a.)",
+  "f": "{x} (r.a.)",
+  "d": "{x} (r.a.)",
+  "degre": "Daraja: {d}",
+  "mort": "{x} (alifariki {h}H / {g})",
+  "mortH": "{x} (alifariki {h}H)",
+  "mortG": "{x} (alifariki {g})",
+  "numero": "{x} na. {n}",
+  "introduction": "{x} (dibaji)",
+  "exemple": "Mfano — {t}",
+  "cite": "“{t}”",
+  "verset": "Sura {s} ({r})"
+ },
+ "noms": {
+  "Sira Ibn Hicham": "Sira ya Ibn Hisham",
+  "Ibn Hicham": "Ibn Hisham",
+  "Sira Ibn Kathir (Al-Bidaya)": "Sira ya Ibn Kathir (Al-Bidaya)",
+  "Le Nectar Cacheté (Rahiq al-Makhtum)": "Ar-Rahiq al-Makhtum",
+  "Al-Bidaya wa an-Nihaya (partie Prophètes)": "Al-Bidaya wa an-Nihaya (sehemu ya Manabii)",
+  "Tafsir Ibn Kathir (versets des Prophètes)": "Tafsir Ibn Kathir (aya za Manabii)",
+  "Al-Hidaya (Hanafite)": "Al-Hidaya (Hanafi)",
+  "Al-Mudawwana (Malikite)": "Al-Mudawwana (Maliki)",
+  "Al-Umm (Shafi'ite)": "Al-Umm (Shafi'i)",
+  "Al-Mughni (Hanbalite)": "Al-Mughni (Hanbali)",
+  "Al-Majmu' (Shafi'ite)": "Al-Majmu' (Shafi'i)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid (Maliki)",
+  "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (Juzuu ya 4)",
+  "Al-Mahalli et as-Suyuti": "Al-Mahalli na as-Suyuti",
+  "Ibn Rushd / Averroès": "Ibn Rushd / Averroes"
+ },
+ "hadiths": [
+  [
+   "Nia (Niyyah)",
+   "Hakika matendo huzingatiwa kwa nia, na kila mtu atapata kile alichokinuia."
+  ],
+  [
+   "Nguzo za Uislamu",
+   "Uislamu umejengwa juu ya mambo matano: kushuhudia kwamba hakuna mungu ila Allah na kwamba Muhammad ni Mtume wa Allah, kusimamisha swala, kutoa zaka, kuhiji na kufunga Ramadhani."
+  ],
+  [
+   "Nguzo za imani (Iman)",
+   "(Imani ni) kumwamini Allah, malaika Wake, vitabu Vyake, mitume Wake na siku ya mwisho, na kuamini kadari, ya heri na ya shari yake."
+  ],
+  [
+   "Ihsani: kufanya kwa ubora (Ihsan)",
+   "(Ihsani ni) kumwabudu Allah kana kwamba unamwona; na ikiwa humwoni, basi hakika Yeye anakuona."
+  ],
+  [
+   "Maneno mema",
+   "Anayemwamini Allah na siku ya mwisho, na aseme mema au anyamaze."
+  ],
+  [
+   "Kumpendelea ndugu yake",
+   "Hataamini mmoja wenu (imani kamili) mpaka ampendelee ndugu yake kile anachojipendelea mwenyewe."
+  ],
+  [
+   "Nguvu ya kweli (kuzuia hasira)",
+   "Mwenye nguvu si yule anayewaangusha watu katika mieleka; mwenye nguvu ni yule anayejizuia wakati wa hasira."
+  ],
+  [
+   "Kuwatendea wema wazazi",
+   "Na adhalilike, kisha na adhalilike, kisha na adhalilike aliyewakuta wazazi wake katika uzee, mmoja wao au wote wawili, kisha asiingie peponi (kwa kuwatendea wema)."
+  ],
+  [
+   "Malipo ya funga ya Ramadhani",
+   "Anayefunga Ramadhani kwa imani na kwa kutarajia malipo, husamehewa dhambi zake zilizotangulia."
+  ],
+  [
+   "Swala, ya kwanza kuhesabiwa",
+   "Jambo la kwanza ambalo mja atahesabiwa siku ya Kiyama ni swala."
+  ],
+  [
+   "Usafi, nusu ya imani",
+   "Usafi ni nusu ya imani."
+  ],
+  [
+   "Fadhila za kutafuta elimu",
+   "Anayefuata njia akitafuta elimu, Allah humrahisishia kwa hiyo njia ya kwenda peponi."
+  ],
+  [
+   "Dini ni nyepesi",
+   "Hakika dini ni nyepesi. Hakuna anayejikazia katika dini ila itamshinda."
+  ],
+  [
+   "Huruma kwa viumbe",
+   "Wenye huruma huhurumiwa na Mwingi wa Rehema. Wahurumieni walio ardhini, atakuhurumieni aliye mbinguni."
+  ],
+  [
+   "Fadhila za Kurani",
+   "Mbora wenu ni yule anayejifunza Kurani na kuifundisha."
+  ],
+  [
+   "Hakuna imani bila kumpenda Mtume ﷺ",
+   "Hataamini mmoja wenu (imani kamili) mpaka niwe mpendwa zaidi kwake kuliko baba yake, mtoto wake na watu wote."
+  ],
+  [
+   "Kukamilisha tabia njema",
+   "Hakika nimetumwa ili kukamilisha tabia njema."
+  ],
+  [
+   "Habat soda (tiba)",
+   "Hakika katika habat soda (al-Habba as-Sawda) mna ponyo la kila ugonjwa, isipokuwa mauti (as-Sam)."
+  ],
+  [
+   "Kila ugonjwa una dawa",
+   "Allah hakuteremsha ugonjwa wowote ila ameteremsha pia ponyo lake."
+  ],
+  [
+   "Fadhila za La ilaha illa Allah",
+   "Ambaye maneno yake ya mwisho ni “La ilaha illa Allah” ataingia peponi."
+  ],
+  [
+   "Dua ya aliyedhulumiwa",
+   "Ogopa dua ya aliyedhulumiwa, kwani hakuna kizuizi kati yake na Allah."
+  ],
+  [
+   "Allah hushuka katika theluthi ya mwisho ya usiku",
+   "Mola wetu, Mwenye baraka na Aliyetukuka, hushuka kila usiku hadi mbingu ya dunia inapobaki theluthi ya mwisho ya usiku."
+  ],
+  [
+   "Majina 99 ya Allah",
+   "Hakika Allah ana majina tisini na tisa, mia moja kasoro moja; atakayeyahesabu (kuyajua na kuyafanyia kazi) ataingia peponi."
+  ],
+  [
+   "Msamaha wa Hija",
+   "Anayehiji kwa ajili ya Allah bila kusema machafu wala kutenda maovu, hurudi (safi) kama siku aliyozaliwa na mama yake."
+  ],
+  [
+   "Kumzulia uongo Mtume ﷺ",
+   "Anayenizulia uongo kwa makusudi, na ajiandalie makazi yake motoni."
+  ],
+  [
+   "Kufikisha kwa usahihi",
+   "Allah aung'arishe uso wa mtu aliyesikia hadithi kutoka kwetu, akaihifadhi mpaka akaifikisha."
+  ],
+  [
+   "Kula kwa kiasi",
+   "Mwanadamu hajajaza chombo kibaya zaidi kuliko tumbo. Yamtosha mwana wa Adamu matonge machache ya kunyoosha mgongo wake."
+  ],
+  [
+   "Tabasamu ni sadaka",
+   "Kutabasamu kwako mbele ya ndugu yako ni sadaka kwako."
+  ],
+  [
+   "Mbora wa watu",
+   "Mbora wa watu ni yule anayewanufaisha zaidi watu."
+  ],
+  [
+   "Jirani",
+   "Jibril hakuacha kuniusia kuhusu jirani mpaka nikadhani kwamba atamfanya kuwa mrithi."
+  ],
+  [
+   "Ayyam al-Bidh (siku 3 nyeupe)",
+   "Kufunga siku tatu kila mwezi ni kama kufunga milele (siku moja ni sawa na kumi)."
+  ],
+  [
+   "Ashura",
+   "Funga ya siku ya Ashura: natarajia kwa Allah kwamba itafuta (dhambi za) mwaka uliotangulia."
+  ],
+  [
+   "Maji ya bahari",
+   "Kuhusu bahari: maji yake ni yenye kutoharisha, na mfu wake ni halali."
+  ],
+  [
+   "Kurani itaombea",
+   "Someni Kurani, kwani itakuja siku ya Kiyama kuwaombea wasomaji wake."
+  ],
+  [
+   "Ayat al-Kursi",
+   "Anayesoma Ayat al-Kursi baada ya kila swala ya faradhi, hakuna kinachomzuia kuingia peponi ila mauti."
+  ]
+ ],
+ "sujets": {
+  "tawhid": {
+   "titre": "Tauhidi — upweke wa Allah",
+   "intro": "Tauhidi ni msingi wa Uislamu: kuamini upweke kamili wa Allah. Wanachuoni wameigawa katika sehemu tatu zinazokamilishana, zote zikiwa na ushahidi katika Kurani.",
+   "s": [
+    [
+     "1. Tauhidi ya Rububiyya (Ubwana)",
+     "Kuamini kwamba Allah peke yake ndiye Muumba, Mmiliki na Mwendeshaji wa ulimwengu wote."
+    ],
+    [
+     "2. Tauhidi ya Uluhiyya (Ibada)",
+     "Kumwelekezea Allah peke yake ibada zote, bila mshirika yeyote. Hiyo ndiyo maana ya Shahada."
+    ],
+    [
+     "3. Tauhidi ya Asma wa Sifat (Majina na Sifa)",
+     "Kuthibitisha majina na sifa za Allah kama alivyozieleza, bila kuzipotosha wala kuzifananisha."
+    ]
+   ],
+   "hadith": "Haki ya Allah juu ya waja Wake ni kwamba wamwabudu na wasimshirikishe na chochote."
+  },
+  "iman": {
+   "titre": "Nguzo 6 za imani (Iman)",
+   "intro": "Imani katika Uislamu imejengwa juu ya nguzo sita, ambazo Mtume ﷺ mwenyewe alizieleza katika hadithi mashuhuri ya Jibril (a.s.).",
+   "s": [
+    [
+     "1. Kumwamini Allah",
+     "Kuwepo Kwake, ubwana Wake, upweke Wake na sifa Zake kamilifu."
+    ],
+    [
+     "2. Kuamini malaika Wake",
+     "Viumbe wa nuru walioumbwa kumwabudu na kutekeleza amri Zake."
+    ],
+    [
+     "3. Kuamini vitabu Vyake",
+     "Taurati, Injili, Zaburi, na Kurani inayovithibitisha na kufuta (hukumu zake)."
+    ],
+    [
+     "4. Kuamini mitume Wake",
+     "Kuanzia Adam hadi Muhammad ﷺ, wa mwisho wa manabii."
+    ],
+    [
+     "5. Kuamini siku ya mwisho",
+     "Ufufuo, hesabu, pepo na moto."
+    ],
+    [
+     "6. Kuamini kadari (Qadar)",
+     "Heri na shari, vyote vinatoka kwa Allah kwa hekima Yake."
+    ]
+   ],
+   "hadith": "(Imani ni) kumwamini Allah, malaika Wake, vitabu Vyake, mitume Wake na siku ya mwisho, na kuamini kadari, ya heri na ya shari yake."
+  },
+  "chahada": {
+   "titre": "Shahada — ushuhuda wa imani",
+   "intro": "Shahada (“Ash-hadu an la ilaha illa Allah wa ash-hadu anna Muhammadan rasul Allah”) ni nguzo ya kwanza ya Uislamu na ufunguo wa kuingia katika dini hii.",
+   "s": [
+    [
+     "Maana yake",
+     "Kushuhudia kwamba hakuna mungu anayestahili kuabudiwa ila Allah, na kwamba Muhammad ﷺ ni Mtume Wake."
+    ],
+    [
+     "Masharti yake",
+     "Elimu, yakini, kukubali, kutii, ikhlasi, ukweli na upendo. Shahada haisemwi tu, huishiwa."
+    ],
+    [
+     "Inachotaka",
+     "Kumwabudu Allah peke yake, kumfuata Mtume ﷺ na kukataa kila kinachoabudiwa badala ya Allah."
+    ]
+   ],
+   "hadith": "Ambaye maneno yake ya mwisho ni “La ilaha illa Allah” ataingia peponi."
+  },
+  "asma": {
+   "titre": "Majina 99 ya Allah",
+   "intro": "Allah ana majina mazuri zaidi (Al-Asma al-Husna). Mtume ﷺ alifundisha kwamba ni 99, na kwamba kuyajua na kuyafanyia kazi hupeleka peponi.",
+   "s": [
+    [
+     "Amri ya kumwomba kwayo",
+     "Allah anatuamuru tumwombe kwa majina Yake."
+    ],
+    [
+     "Mifano michache",
+     "Ar-Rahman (Mwingi wa rehema), Ar-Rahim (Mwenye kurehemu), Al-Malik (Mfalme), Al-Quddus (Mtakatifu), As-Salam (Mwenye amani), Al-Ghafur (Mwingi wa kusamehe), Ar-Razzaq (Mwenye kuruzuku), Al-Basit (Mwenye kukunjua)."
+    ]
+   ],
+   "hadith": "Allah ana majina 99, mia moja kasoro moja; atakayeyahesabu (kuyajua na kuyafanyia kazi) ataingia peponi."
+  },
+  "salat": {
+   "titre": "Swala — vipindi vitano",
+   "intro": "Swala ni nguzo ya pili ya Uislamu na tendo la kwanza ambalo mja atahesabiwa. Swala tano ni faradhi kila siku.",
+   "s": [
+    [
+     "Swala 5",
+     "Alfajiri (mapambazuko, rakaa 2), Adhuhuri (mchana, 4), Alasiri (jioni, 4), Magharibi (machweo, 3), Isha (usiku, 4)."
+    ],
+    [
+     "Msingi wake",
+     "Mtume ﷺ alisema: “Swalini kama mlivyoniona nikiswali.” Swala huanza kwa takbira (Allahu Akbar), husomwa Al-Fatiha, kuna rukuu na sujudu, na humalizika kwa tashahudi na salamu."
+    ]
+   ],
+   "hadith": "Jambo la kwanza ambalo mja atahesabiwa siku ya Kiyama ni swala."
+  },
+  "zakat": {
+   "titre": "Zaka — sadaka ya faradhi",
+   "intro": "Zaka ni nguzo ya tatu ya Uislamu: sehemu maalumu ya mali inayotolewa kila mwaka kwa wanaostahiki. Hutakasa mali na nafsi.",
+   "s": [
+    [
+     "Nisabu (kiwango cha chini)",
+     "Zaka huwa faradhi mali inapofikia nisabu: sawa na gramu 85 za dhahabu (au gramu 595 za fedha), iliyomilikiwa mwaka mzima wa Hijria."
+    ],
+    [
+     "Kiasi",
+     "2.5% ya dhahabu, fedha na pesa taslimu zilizohifadhiwa mwaka mmoja. Kuna viwango tofauti kwa mifugo na mazao."
+    ],
+    [
+     "Makundi 8 ya wanaostahiki",
+     "Mafukara, masikini, wakusanyaji wa zaka, wanaotiwa nguvu nyoyo zao, kuwakomboa watumwa, wenye madeni, njia ya Allah, na msafiri (Sura At-Tawba 9:60)."
+    ]
+   ],
+   "hadith": "Uislamu umejengwa juu ya mambo matano... na kutoa zaka."
+  },
+  "sawm": {
+   "titre": "Saumu — funga ya Ramadhani",
+   "intro": "Funga ya mwezi wa Ramadhani ni nguzo ya nne ya Uislamu: kujizuia na kula, kunywa na tendo la ndoa, kuanzia alfajiri hadi machweo.",
+   "s": [
+    [
+     "Faradhi yake",
+     "Funga ya Ramadhani ni faradhi kwa kila Mwislamu aliyebaleghe na mwenye uwezo."
+    ],
+    [
+     "Yanayobatilisha funga",
+     "Kula au kunywa kwa makusudi, tendo la ndoa mchana, kujitapisha kwa makusudi, na hedhi. Kusahau hakubatilishi funga."
+    ],
+    [
+     "Malipo",
+     "Funga ni ibada iliyotengwa kwa ajili ya Allah, Naye huilipa bila kikomo."
+    ]
+   ],
+   "hadith": "Anayefunga Ramadhani kwa imani na kwa kutarajia malipo, husamehewa dhambi zake zilizotangulia."
+  },
+  "hajj": {
+   "titre": "Hija — safari ya kwenda Makka",
+   "intro": "Hija ni nguzo ya tano ya Uislamu: safari ya kwenda Makka, faradhi mara moja maishani kwa mwenye uwezo wa mwili na mali.",
+   "s": [
+    [
+     "Faradhi yake",
+     "Hija ni wajibu kwa Allah kwa mwenye uwezo wa kuifikia."
+    ],
+    [
+     "Ibada kuu",
+     "Ihram (hali takatifu), tawafu (mizunguko 7 kuzunguka Kaaba), sai (kati ya Safa na Marwa), kusimama Arafa (nguzo kubwa zaidi), Muzdalifa, kurusha mawe jamarati, na kuchinja."
+    ],
+    [
+     "Malipo",
+     "Hija iliyokubaliwa haina malipo ila pepo, na hufuta dhambi."
+    ]
+   ],
+   "hadith": "Anayehiji kwa ajili ya Allah bila kusema machafu wala kutenda maovu, hurudi (safi) kama siku aliyozaliwa na mama yake."
+  },
+  "wudu": {
+   "titre": "Udhu — kujitoharisha",
+   "intro": "Udhu ni usafi unaotakiwa kabla ya swala. Allah ameuamuru katika Kurani na Mtume ﷺ alionyesha hatua zake.",
+   "s": [
+    [
+     "Amri ya Kurani",
+     "Allah ameeleza viungo vya mwili vya kuosha."
+    ],
+    [
+     "Hatua kwa mujibu wa Sunna",
+     "1) Nia. 2) Bismillah. 3) Kuosha mikono mara 3. 4) Kusukutua kinywa na kusafisha pua mara 3. 5) Kuosha uso mara 3. 6) Kuosha mikono hadi viwiko mara 3. 7) Kupaka maji kichwa na masikio. 8) Kuosha miguu hadi vifundoni mara 3."
+    ]
+   ],
+   "hadith": "Allah hakubali swala ya mmoja wenu akitengukwa na udhu mpaka atawadhe."
+  },
+  "dhikr": {
+   "titre": "Dhikri za asubuhi na jioni",
+   "intro": "Dhikri za asubuhi na jioni ni kinga na chanzo cha baraka, alizofundisha Mtume ﷺ za kuanza na kumaliza siku.",
+   "s": [
+    [
+     "Amri",
+     "Allah anaamuru kumkumbuka asubuhi na jioni."
+    ],
+    [
+     "Ayat al-Kursi",
+     "Anayeisoma asubuhi hulindwa hadi jioni, na anayeisoma jioni hulindwa hadi asubuhi."
+    ],
+    [
+     "Sura 3 za mwisho",
+     "Al-Ikhlas, Al-Falaq na An-Nas, zikisomwa mara 3 asubuhi na jioni, hulinda dhidi ya kila baya."
+    ]
+   ],
+   "hadith": "Anayesema “Subhana Allah wa bihamdihi” mara mia moja asubuhi na jioni, hakuna atakayekuja (siku ya Kiyama) na kilicho bora zaidi."
+  },
+  "dua": {
+   "titre": "Dua — kumwomba Allah",
+   "intro": "Dua ni moyo wa ibada: kumwelekea Allah moja kwa moja na kumwomba. Ina masharti ya kukubaliwa na nyakati maalumu.",
+   "s": [
+    [
+     "Allah hujibu",
+     "Allah ameahidi kumjibu anayemwomba."
+    ],
+    [
+     "Masharti",
+     "Ikhlasi, yakini ya kujibiwa, moyo uliopo, kula halali, kutokuwa na haraka, na kuanza kwa kumsifu Allah na kumswalia Mtume ﷺ."
+    ],
+    [
+     "Nyakati zenye baraka",
+     "Theluthi ya mwisho ya usiku, kati ya adhana na iqama, katika sujudu, siku ya Ijumaa, wakati wa funga, na siku ya Arafa."
+    ]
+   ],
+   "hadith": "Mola wetu hushuka hadi mbingu ya dunia inapobaki theluthi ya mwisho ya usiku na kusema: Ni nani anayeniomba nimjibu?"
+  },
+  "prophet": {
+   "titre": "Mtume Muhammad ﷺ",
+   "intro": "Muhammad ﷺ (571-632) ni wa mwisho wa manabii, aliyetumwa kuwa rehema kwa walimwengu. Maisha na tabia yake ni mfano kamili kwa kila Mwislamu.",
+   "s": [
+    [
+     "Ujumbe wake",
+     "Alitumwa kuwa rehema kwa wanadamu wote."
+    ],
+    [
+     "Tabia yake",
+     "Aisha (r.a.) alieleza kwamba tabia yake ilikuwa Kurani. Alikuwa mkarimu, mpole na mkweli zaidi kuliko watu wote."
+    ],
+    [
+     "Kumfuata",
+     "Kumtii Mtume ﷺ kumefungamana na upendo wa Allah na msamaha Wake."
+    ]
+   ],
+   "hadith": "Hakika nimetumwa ili kukamilisha tabia njema."
+  }
+ },
+ "sources": {
+  "coran/Tafsir Ibn Kathir": [
+   "Mojawapo ya tafsiri sahihi na zinazoheshimiwa zaidi. Hufafanua Kurani kwa Kurani, kisha kwa Sunna, kisha kwa kauli za Masahaba. Hukataa visa vya Israiliyat visivyoaminika.",
+   "Rejea kuu — hutumiwa na wanachuoni duniani kote"
+  ],
+  "coran/Tafsir at-Tabari": [
+   "Tafsiri kamili kongwe zaidi iliyohifadhiwa. Hukusanya tafsiri za Masahaba na Tabiina pamoja na isnadi zao. Msingi wa tafsiri zote za baadaye.",
+   "Ya msingi — mama wa tafsiri"
+  ],
+  "coran/Tafsir al-Qurtubi": [
+   "Tafsiri inayozingatia hukumu (Ahkam) zinazotolewa katika Kurani. Ina maelezo mengi ya fiqhi, pamoja na maoni ya madhehebu 4.",
+   "Rejea ya fiqhi ya Kurani"
+  ],
+  "coran/Tafsir as-Sa'di": [
+   "Tafsiri ya kisasa, iliyo wazi na rahisi. Hueleza maana ya jumla ya aya bila kupotea katika maelezo. Inafaa sana kuelewa mafunzo ya vitendo.",
+   "Inapendekezwa sana kwa masomo ya leo"
+  ],
+  "coran/Riwayat Hafs": [
+   "Kisomo (Qiraa) cha Kurani kilichoenea zaidi katika ulimwengu wa Kiislamu leo, kilichopokewa kutoka kwa imam Asim kupitia Hafs. Ndicho kilicho katika misahafu mingi iliyochapishwa.",
+   "Upokezi wa Mutawatir (wapokezi wengi mno) — sahihi kabisa"
+  ],
+  "coran/Riwayat Warsh": [
+   "Kisomo kilichoenea Afrika Kaskazini na Magharibi, kilichopokewa kutoka kwa imam Nafi kupitia Warsh. Hutofautiana na Hafs katika baadhi ya matamshi, bila kubadilisha maana.",
+   "Upokezi wa Mutawatir — sahihi kabisa"
+  ],
+  "coran/Tafsir al-Baghawi": [
+   "Tafsiri ya mapokezi (bil-ma'thur), iliyo wazi na ya kuaminika, inayopendwa kwa uwiano na umakini wake.",
+   "Rejea ya kale ya kuaminika"
+  ],
+  "coran/Tafsir al-Jalalayn": [
+   "Tafsiri fupi na rahisi, hutumiwa sana kujifunza haraka maana ya aya.",
+   "Fupi na iliyoenea"
+  ],
+  "coran/Asbab an-Nuzul (al-Wahidi)": [
+   "Kitabu cha rejea kuhusu sababu za kushuka kwa aya, muhimu kuelewa muktadha.",
+   "Rejea ya sababu za kushuka"
+  ],
+  "coran/Ahkam al-Quran (al-Jassas)": [
+   "Tafsiri ya aya za hukumu kwa madhehebu ya Hanafi, pamoja na namna ya kutoa hukumu.",
+   "Rejea ya kisheria ya Hanafi"
+  ],
+  "sira/Sira Ibn Hicham": [
+   "Wasifu kamili kongwe zaidi wa Mtume ﷺ uliohifadhiwa, uliotegemea kazi ya Ibn Ishaq. Chanzo cha msingi cha sira zote za baadaye.",
+   "Rejea ya msingi ya kihistoria"
+  ],
+  "sira/Sira Ibn Kathir (Al-Bidaya)": [
+   "Sira makini inayotenganisha simulizi sahihi na dhaifu. Ni sehemu ya historia yake kubwa, Al-Bidaya wa an-Nihaya.",
+   "Ya kuaminika sana — vyanzo vimechujwa kwa umakini"
+  ],
+  "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
+   "Sira ya kisasa iliyoshinda tuzo, iliyo wazi na yenye mpangilio mzuri. Ilipata tuzo ya Jumuiya ya Ulimwengu wa Kiislamu. Inafaa sana kujua maisha ya Mtume ﷺ.",
+   "Inapendekezwa kwa wote — ya kisasa na rahisi"
+  ],
+  "sira/Zad al-Ma'ad": [
+   "Huchunguza uongofu wa Mtume ﷺ katika nyanja zote: ibada, tiba, mahusiano, vita. Si sira tu bali ni mwongozo wa maisha ya Mtume.",
+   "Kazi bora inayotambuliwa na wanachuoni wote"
+  ],
+  "sira/Ash-Shifa": [
+   "Kitabu kuhusu sifa, tabia na haki za Mtume ﷺ. Kazi mashuhuri kuhusu upendo na heshima kwa Mtume wa Allah.",
+   "Kazi ya kale inayoheshimiwa katika ulimwengu wa Kiislamu"
+  ],
+  "sira/Al-Bidaya wa an-Nihaya": [
+   "Ensaiklopidia kubwa ya historia: kuanzia kuumbwa kwa ulimwengu hadi mwisho wa zama, pamoja na maisha ya Mtume ﷺ na historia ya makhalifa.",
+   "Rejea kuu ya kihistoria"
+  ],
+  "sira/Ash-Shama'il al-Muhammadiyya": [
+   "Maelezo ya kina kuhusu umbo, tabia na mazoea ya kila siku ya Mtume ﷺ. Mkusanyiko wa hadithi sahihi kumhusu.",
+   "Sahihi — cha mwanahadithi mkubwa Tirmidhi"
+  ],
+  "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
+   "Visa vya manabii vilivyotolewa TU katika Kurani na hadithi sahihi. Ibn Kathir hukataa vikali visa vya kubuni vya Israiliyat.",
+   "Rejea ya kuaminika ZAIDI — huepuka visa vya uongo"
+  ],
+  "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
+   "Sehemu ya ensaiklopidia yake ya historia kuhusu manabii waliotangulia Uislamu, pamoja na uchambuzi wa vyanzo.",
+   "Makini na iliyothibitishwa"
+  ],
+  "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
+   "Maelezo ya aya za Kurani zinazosimulia manabii (Musa, Ibrahim, Isa...), pamoja na muktadha na mafunzo.",
+   "Tafsiri sahihi ya visa vya Kurani"
+  ],
+  "hadith/Sahih al-Bukhari": [
+   "Kitabu sahihi zaidi baada ya Kurani. Al-Bukhari alichagua takriban hadithi 7,275 kati ya 600,000, kwa vigezo vikali zaidi katika historia.",
+   "Daraja ya juu zaidi ya usahihi — sahihi kabisa"
+  ],
+  "hadith/Sahih Muslim": [
+   "Mkusanyiko wa pili kwa usahihi. Unajulikana kwa mpangilio wake mzuri na ubora wa isnadi zake.",
+   "Sahihi kabisa — rejea ya pili baada ya Bukhari"
+  ],
+  "hadith/Sunan Abi Dawud": [
+   "Mkusanyiko unaozingatia hadithi za hukumu (Ahkam). Muhimu kwa fiqhi. Una hadithi sahihi na hasan.",
+   "Kimojawapo cha vitabu 6 vikuu (Kutub as-Sittah)"
+  ],
+  "hadith/Jami' at-Tirmidhi": [
+   "Cha kipekee kwa maelezo yake kuhusu daraja ya kila hadithi na maoni ya madhehebu. Hutaja Sahihi, Hasan au Dhaifu.",
+   "Kitabu kikuu — cha thamani kwa daraja za hadithi"
+  ],
+  "hadith/Sunan an-Nasa'i": [
+   "Kinajulikana kwa ukali wa kuchuja wapokezi. Ndicho kikali zaidi kati ya Sunan baada ya vitabu viwili vya Sahih.",
+   "Kitabu kikuu — makini sana"
+  ],
+  "hadith/Sunan Ibn Majah": [
+   "Cha sita kati ya vitabu vikuu. Kina hadithi zisizopatikana kwingine, zenye daraja tofauti zinazohitaji kuhakikiwa.",
+   "Kitabu kikuu — kilinganishwe na vyanzo vingine"
+  ],
+  "hadith/Musnad Ahmad": [
+   "Mkusanyiko mkubwa sana wa hadithi zaidi ya 27,000, uliopangwa kwa Sahaba aliyepokea. Hazina kwa watafiti.",
+   "Mpana — daraja tofauti, zimehakikiwa na al-Arna'ut"
+  ],
+  "hadith/Muwatta' Malik": [
+   "Mkusanyiko kongwe zaidi wa hadithi na fiqhi uliohifadhiwa. Msingi wa madhehebu ya Maliki. Huakisi matendo ya watu wa Madina.",
+   "Sahihi mno — kongwe zaidi"
+  ],
+  "hadith/Riyad as-Salihin": [
+   "Mkusanyiko wa hadithi sahihi kwa mada kuhusu tabia, ibada na maadili. Maarufu zaidi kwa malezi ya kiroho.",
+   "Sahihi na rahisi — unapendekezwa sana"
+  ],
+  "hadith/Bulugh al-Maram": [
+   "Mkusanyiko wa hadithi za hukumu unaotaja wazi daraja na chanzo. Rejea ya kujifunza fiqhi kwa ushahidi.",
+   "Imehakikiwa na mwanachuoni mkubwa Ibn Hajar"
+  ],
+  "hadith/Al-Adab al-Mufrad": [
+   "Mkusanyiko wa Bukhari mahususi kuhusu adabu, mwenendo wa kijamii na maadili ya Mwislamu ya kila siku.",
+   "Sahihi — cha imam al-Bukhari"
+  ],
+  "hadith/Nukhbat al-Fikr": [
+   "Kitabu cha rejea cha elimu ya hadithi (Mustalah): namna ya kupanga, kuhakiki na kuelewa daraja za usahihi.",
+   "Rejea kuu ya mbinu"
+  ],
+  "hadith/Irwa al-Ghalil": [
+   "Uhakiki wa kisasa wa hadithi pamoja na hukumu wazi ya usahihi. Al-Albani ndiye mwanahadithi mkubwa zaidi wa zama hizi.",
+   "Rejea ya uhakiki wa kisasa"
+  ],
+  "hadith/Sahih Ibn Khuzayma": [
+   "Mkusanyiko wa hadithi zilizosahihishwa kwa umakini, unaojulikana kwa ukali wa uteuzi. Mwandishi hupewa jina la imam wa maimamu.",
+   "Sahihi sana - vigezo vya juu"
+  ],
+  "hadith/Sahih Ibn Hibban": [
+   "Mkusanyiko mpana wa hadithi sahihi uliopangwa kwa njia ya kipekee kwa mada za imani na matendo.",
+   "Sahihi - rejea inayotambuliwa"
+  ],
+  "hadith/Mustadrak al-Hakim": [
+   "Mkusanyiko wa hadithi zilizo sahihi kwa masharti ya Bukhari na Muslim ambazo hawakuzijumuisha. Zilinganishwe na uhakiki.",
+   "Sahihi, ihakikiwe moja moja"
+  ],
+  "hadith/Sunan al-Kubra (al-Bayhaqi)": [
+   "Mkusanyiko mkubwa sana wa hadithi za hukumu unaounga mkono madhehebu ya Shafi'i, wenye isnadi nyingi.",
+   "Rejea kuu ya fiqhi ya hadithi"
+  ],
+  "hadith/Sunan ad-Darimi": [
+   "Mkusanyiko wa kale wa hadithi na kauli za Masahaba, unaokaribia vitabu sita vikuu kwa ubora.",
+   "Wa kuaminika sana - wa kale"
+  ],
+  "hadith/Musannaf Abd ar-Razzaq": [
+   "Mojawapo ya mikusanyiko ya kale zaidi, yenye hadithi na maoni ya Masahaba na Tabiina pamoja na isnadi.",
+   "Chanzo cha msingi cha kale"
+  ],
+  "hadith/Musannaf Ibn Abi Shayba": [
+   "Mkusanyiko mpana wa kale wa hadithi na mapokezi ya kisheria uliopangwa kwa mada, muhimu kwa fiqhi linganishi.",
+   "Chanzo kikuu cha msingi"
+  ],
+  "hadith/Al-Arba'in an-Nawawiyya": [
+   "Hadithi 40 (42) zinazofupisha misingi ya Uislamu, huhifadhiwa duniani kote. Kila hadithi ni nguzo.",
+   "Sahihi - rejea ya ulimwengu mzima"
+  ],
+  "fiqh/Al-Hidaya (Hanafite)": [
+   "Kitabu cha rejea cha madhehebu ya Hanafi, yaliyoenea zaidi duniani (Uturuki, Asia ya Kati, bara dogo la India).",
+   "Nguzo ya madhehebu ya Hanafi"
+  ],
+  "fiqh/Al-Mudawwana (Malikite)": [
+   "Kitabu cha msingi cha madhehebu ya Maliki, yaliyoenea Afrika Kaskazini na Magharibi. Hukusanya maoni ya imam Malik.",
+   "Msingi wa madhehebu ya Maliki"
+  ],
+  "fiqh/Al-Umm (Shafi'ite)": [
+   "Kazi kuu ya imam ash-Shafi'i, mwanzilishi wa mbinu za kisheria (Usul al-Fiqh). Madhehebu yaliyoenea Misri na Asia ya Kusini-Mashariki.",
+   "Msingi wa madhehebu ya Shafi'i"
+  ],
+  "fiqh/Al-Mughni (Hanbalite)": [
+   "Ensaiklopidia ya fiqhi linganishi ya juzuu 10. Hutoa maoni ya Hanbali NA ya madhehebu mengine pamoja na ushahidi wao. Madhehebu yaliyoenea Arabuni.",
+   "Kazi bora ya fiqhi linganishi"
+  ],
+  "fiqh/Al-Majmu' (Shafi'ite)": [
+   "Ufafanuzi mpana wa kisheria wa juzuu 23, rejea ya fiqhi ya Shafi'i kwa kina na ulinganisho wa madhehebu.",
+   "Ensaiklopidia kuu ya kisheria"
+  ],
+  "fiqh/Bidayat al-Mujtahid (Malikite)": [
+   "Kitabu cha fiqhi linganishi kinachoeleza KWA NINI madhehebu hutofautiana, kwa kurejea kwenye ushahidi. Bora sana kuelewa hitilafu.",
+   "Rejea ya fiqhi linganishi"
+  ],
+  "fiqh/Majmu' al-Fatawa": [
+   "Mkusanyiko wa juzuu 37 wa fatwa na utafiti wa Ibn Taymiyya katika mada zote: itikadi, fiqhi, kiroho, majibu.",
+   "Rejea kubwa mno"
+  ],
+  "fiqh/Al-Muhalla": [
+   "Fiqhi ya madhehebu ya Dhahiri, yanayohukumu kwa maana ya wazi ya Kurani na Sunna tu, bila kulinganisha (qiyas).",
+   "Rejea ya mtazamo wa Dhahiri"
+  ],
+  "fiqh/I'lam al-Muwaqqi'in": [
+   "Kitabu kuhusu misingi ya fatwa na hekima ya sheria za Kiislamu. Hueleza namna sheria inavyoendana na hali.",
+   "Rejea ya mbinu za kisheria"
+  ],
+  "fiqh/Al-Mabsut (as-Sarakhsi)": [
+   "Ensaiklopidia ya fiqhi ya Hanafi ya juzuu 30, rejea kamili ya madhehebu.",
+   "Rejea kubwa ya Hanafi"
+  ],
+  "fiqh/Al-Risala (Ibn Abi Zayd)": [
+   "Muhtasari wazi wa fiqhi ya Maliki na itikadi, matini ya msingi inayofundishwa Afrika Kaskazini.",
+   "Matini ya msingi ya Maliki"
+  ],
+  "fiqh/Minhaj at-Talibin (an-Nawawi)": [
+   "Kitabu cha rejea cha fiqhi ya Shafi'i, msingi wa mafunzo ya madhehebu.",
+   "Nguzo ya Shafi'i"
+  ],
+  "fiqh/Zad al-Mustaqni": [
+   "Kitabu kifupi cha fiqhi ya Hanbali, kinachosomwa na kufafanuliwa sana.",
+   "Rejea ya Hanbali"
+  ],
+  "fiqh/Al-Ashbah wa an-Naza'ir": [
+   "Kitabu kuhusu kanuni za jumla za fiqhi (Qawa'id) zinazoongoza utoaji wa hukumu.",
+   "Rejea ya kanuni za kisheria"
+  ],
+  "aqida/Kitab at-Tawhid": [
+   "Kitabu cha msingi kuhusu upweke wa Allah (Tauhidi) na yanayouvunja. Kila jambo lina ushahidi wa Kurani na Sunna.",
+   "Rejea ya Tauhidi"
+  ],
+  "aqida/Al-Aqida al-Wasitiyya": [
+   "Maelezo wazi na mafupi ya itikadi ya Sunni kuhusu Allah, majina na sifa Zake, kwa njia ya wema waliotangulia.",
+   "Kazi mashuhuri ya itikadi ya Sunni"
+  ],
+  "aqida/Al-Aqida at-Tahawiyya": [
+   "Muhtasari wa itikadi ya Sunni uliokubaliwa na wanachuoni wengi mno kwa karne nyingi. Matini ya rejea inayofundishwa kila mahali.",
+   "Karibu makubaliano ya wanachuoni wote"
+  ],
+  "aqida/As-Sanusiyya": [
+   "Kitabu cha itikadi cha mkondo wa Ash'ari, kilichoenea sana Afrika Kaskazini na Magharibi. Hujadili sifa za Allah kwa akili na wahyi.",
+   "Rejea ya mkondo wa Ash'ari"
+  ],
+  "aqida/Lum'at al-I'tiqad": [
+   "Kitabu kidogo na wazi kuhusu itikadi ya Hanbali/Athari katika majina na sifa za Allah.",
+   "Kifupi na sahihi"
+  ],
+  "aqida/Sharh Usul al-I'tiqad": [
+   "Mkusanyiko mpana wa misingi ya itikadi ya Sunni unaoungwa mkono na kauli za Masahaba na Tabiina pamoja na isnadi.",
+   "Rejea yenye ushahidi na isnadi"
+  ],
+  "aqida/Al-Ibana (al-Ash'ari)": [
+   "Maelezo ya itikadi ya Sunni ya mwanzilishi wa mkondo wa Ash'ari, akirejea kwenye njia ya Salaf.",
+   "Cha msingi katika itikadi"
+  ],
+  "aqida/As-Sunna (Abdullah ibn Ahmad)": [
+   "Mkusanyiko unaoeleza itikadi ya Sunni kwa kauli za Masahaba na Tabiina pamoja na isnadi.",
+   "Una ushahidi na isnadi"
+  ],
+  "aqida/Sharh as-Sunna (al-Barbahari)": [
+   "Kitabu cha itikadi ya Hanbali kinachoeleza mambo ya Sunna na kutahadharisha dhidi ya bidaa.",
+   "Rejea ya Athari"
+  ],
+  "aqida/At-Tawhid (Ibn Khuzayma)": [
+   "Kitabu kikuu kuhusu upweke wa Allah na sifa Zake, kikitegemea Kurani na Sunna sahihi.",
+   "Rejea ya Tauhidi ya sifa"
+  ],
+  "akhlaq/Al-Adab al-Mufrad": [
+   "Mkusanyiko wa hadithi kuhusu mwenendo, kuwaheshimu wazazi, wema kwa jirani, kuzuia hasira, n.k.",
+   "Sahihi — cha al-Bukhari"
+  ],
+  "akhlaq/Ihya' Ulum ad-Din": [
+   "Kazi bora kuhusu kiroho na kutakasa nafsi. Huunganisha ibada ya nje na ikhlasi ya ndani. Kisomwe kwa umakini kwa sababu ya baadhi ya hadithi dhaifu.",
+   "Kazi kuu ya kale — hakiki baadhi ya hadithi"
+  ],
+  "akhlaq/Makarim al-Akhlaq": [
+   "Mkusanyiko wa hadithi kuhusu tabia njema ambazo Mtume ﷺ alikuja kuzikamilisha.",
+   "Mkusanyiko wa mada ya maadili"
+  ],
+  "akhlaq/Kitab az-Zuhd": [
+   "Mkusanyiko kuhusu kutojishughulisha na dunia na uchamungu, kwa mifano ya Mtume ﷺ na Masahaba.",
+   "Sahihi — cha imam Ahmad"
+  ],
+  "akhlaq/Riyad as-Salihin (Akhlaq)": [
+   "Sura za mwenendo na maadili kutoka katika mkusanyiko mashuhuri wa hadithi sahihi wa an-Nawawi.",
+   "Sahihi na inapendekezwa sana"
+  ],
+  "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
+   "Sehemu ya Zad al-Ma'ad kuhusu tiba ya Mtume: dawa za asili, asali, habat soda, usafi, uponyaji wa kiroho.",
+   "Rejea ya tiba ya Mtume"
+  ],
+  "tibb/Zad al-Ma'ad (Tome 4)": [
+   "Juzuu ya uongofu wa Mtume katika afya, lishe na matibabu ya maradhi ya mwili na moyo.",
+   "Sahihi na kamili"
+  ],
+  "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
+   "Kitabu cha mwanahistoria mkubwa adh-Dhahabi kinachounganisha hadithi za afya na elimu ya tiba ya zama zake.",
+   "Rejea ya ziada ya kihistoria"
+  ],
+  "isnad/Nukhbat al-Fikr": [
+   "Kitabu cha msingi cha elimu ya hadithi: aina za hadithi (Sahihi, Hasan, Dhaifu), aina za kasoro, kanuni za uhakiki.",
+   "Rejea ya mbinu ya ulimwengu mzima"
+  ],
+  "isnad/Muqaddimat Ibn as-Salah": [
+   "Kitabu cha mwanzo cha istilahi za hadithi (Mustalah). Elimu zote za hadithi zilizofuata hurejea kwacho.",
+   "Msingi wa elimu za hadithi"
+  ],
+  "isnad/Tahdhib al-Kamal": [
+   "Kamusi ya wasifu ya juzuu 35 ya wapokezi wote wa vitabu 6 vikuu. Husaidia kuhakiki uaminifu wa kila mpokezi.",
+   "Ensaiklopidia kuu ya wapokezi"
+  ],
+  "isnad/Mizan al-I'tidal": [
+   "Kamusi ya uhakiki ya wapokezi dhaifu au wenye utata. Zana muhimu ya kugundua hadithi zenye matatizo.",
+   "Rejea ya uhakiki wa wapokezi"
+  ],
+  "isnad/Taqrib at-Tahdhib": [
+   "Muhtasari wa vitendo wenye hukumu fupi kwa kila mpokezi (mwaminifu, mkweli, dhaifu...). Hutumiwa sana na watafiti.",
+   "Zana ya uhakiki wa haraka"
+  ],
+  "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
+   "Kitabu cha msingi kuhusu kanuni za kupokea na kukubali hadithi, na masharti ya mpokezi mwaminifu.",
+   "Msingi wa elimu ya mapokezi"
+  ],
+  "isnad/Irwa al-Ghalil": [
+   "Uhakiki wa kisasa wa maelfu ya hadithi wenye hukumu ya kina na yenye hoja.",
+   "Rejea ya uhakiki wa kisasa"
+  ],
+  "isnad/Tahqiq al-Arnaout": [
+   "Uhakiki makini wa Musnad Ahmad na mikusanyiko mingine mikubwa, wenye hukumu wazi kwa kila hadithi.",
+   "Uhakiki mkuu wa kisasa"
+  ],
+  "isnad/Silsilat al-Ahadith as-Sahiha": [
+   "Mkusanyiko wa hadithi sahihi wenye maelezo ya kina ya isnadi na daraja ya kila moja.",
+   "Rejea ya kisasa ya hadithi sahihi"
+  ]
+ }
+}
