@@ -9,6 +9,8 @@ import { LANGUES as CODES } from '../api/_langues.js';
 const chemin = f => new URL('../' + f, import.meta.url), lire = f => readFileSync(chemin(f), 'utf8'), rites = n => JSON.parse(lire(`assets/rites/${n}.json`));
 const LANGUES = CODES.filter(l => existsSync(chemin(`assets/rites/${l}.json`))), T = Object.fromEntries(LANGUES.map(l => [l, rites(l)])), plan = rites('plan'), src = rites('sources'), coran = JSON.parse(lire('assets/coran/index.json'));
 const etapes = Object.entries(plan).flatMap(([g, l]) => l.map((p, i) => ({ g, i, p, ou: g + '/' + p.id }))), jetons = s => (s.match(/\{\w\}/g) || []).sort().join();
+// L'ourdou et le persan se lisent en lettres arabes : la parole n'y est pas transcrite
+const SANS_SON = ['ur', 'fa'];
 const forme = (o, p = '') => (typeof o === 'string' ? [`${p} ${o.trim() ? jetons(o) : 'VIDE'}`] : Object.entries(o).flatMap(([k, v]) => forme(v, `${p}/${k}`)));
 
 test('toutes les langues disent la même chose, sans texte oublié', () => {
@@ -16,8 +18,10 @@ test('toutes les langues disent la même chose, sans texte oublié', () => {
     const { sens, paroles, sourates, ...t } = T[l], { sens: s, paroles: q, sourates: _, ...fr } = T.fr;
     // En arabe, un verset est nommé par sa sourate, et il n'y a pas de traducteur à citer
     if (l === 'ar') { assert.deepEqual([jetons(t.ui.verset), jetons(t.ui.traduction)], ['{a},{s}', '']); assert.deepEqual(sourates, Object.fromEntries(Object.keys(src.versets).map(v => +v.split(':')[0]).map(n => [n, coran.sourates[n - 1].n[0]]))); t.ui = { ...t.ui, verset: fr.ui.verset, traduction: fr.ui.traduction }; }
-    assert.deepEqual(forme(t), forme(fr), l); assert.deepEqual(forme(T[l]).filter(x => x.endsWith('VIDE')), ['/lieux/verslamecque/1 VIDE', '/lieux/versmina/1 VIDE'], l);     // deux directions, sans fiche
-    if (l === 'ar') assert.deepEqual([sens, paroles], [undefined, undefined]); else { assert.deepEqual(forme(sens), forme(s), l); assert.deepEqual(forme(paroles), forme(q), l); }
+    assert.deepEqual(forme(t), forme(fr), l); assert.deepEqual(forme({ ...T[l], paroles: {} }).filter(x => x.endsWith('VIDE')), ['/lieux/verslamecque/1 VIDE', '/lieux/versmina/1 VIDE'], l);     // deux directions, sans fiche
+    if (l === 'ar') { assert.deepEqual([sens, paroles], [undefined, undefined]); continue; }
+    assert.deepEqual(forme(sens), forme(s), l); assert.deepEqual(Object.keys(paroles), Object.keys(q), l);
+    for (const [k, [son, dit]] of Object.entries(paroles)) { const n = src.paroles[k].split('\n').length; assert.deepEqual([son.split('\n').length, dit.split('\n').length], [son ? n : 1, n], `${l} ${k}`); assert.ok(dit.trim() && !!son === !SANS_SON.includes(l), `${l} ${k}`); }
   }
 });
 test('huit étapes pour la Omra, neuf pour le Hajj ; chaque geste a au moins une source', () => {
@@ -49,6 +53,17 @@ test('les versets et leurs traductions sont ceux du Coran du site', () => {
   for (const [k, v] of Object.entries(src.versets)) {
     const i = rang(...k.split(':').map(Number)); assert.equal(v.ar, arabe[i], k);
     for (const l of Object.keys(trad)) { const x = trad[l][i]; assert.equal(v[l], (Array.isArray(x) ? x[0] : x).replace(/\[\d+\]/g, '').trim().replace(l === 'es' ? /^\d+[.,] / : /^$/, ''), `${k} ${l}`); }
+  }
+});
+test('un verset dit pendant un rite est cité mot pour mot dans l\'édition publiée ; sans édition, il est demandé au lecteur du Coran', () => {
+  const DITS = { coins: '2:201', maqam: '2:125', safa: '2:158' }, net = x => x.normalize('NFC').replace(/\[[\d০-৯۰-۹٠-٩]+\]/g, '').replace(/\s+/g, ' ').trim();
+  const rang = (s, a) => { let n = a - 1; for (let i = 1; i < s; i++) n += sourate(i).versets; return n; };
+  for (const l of LANGUES.filter(l => l !== 'ar')) {
+    const blocs = coran.traductions[l] && readdirSync(chemin('assets/coran/' + l)).sort().flatMap(f => JSON.parse(lire(`assets/coran/${l}/${f}`))).flat();
+    for (const [k, v] of Object.entries(DITS)) {
+      const dit = T[l].paroles[k][1].split('\n')[0]; if (!blocs) { assert.equal(dit, `[[${v}]]`, l); continue; }
+      const x = blocs[rang(...v.split(':').map(Number))], sens = net(Array.isArray(x) ? x[0] : x); assert.ok(sens.includes(net(dit)) || sens.includes(net(dit).replace(/[.।。۔]$/, '')), `${l} ${v} : ${dit}\n${sens}`);
+    }
   }
 });
 test('chaque vue a son image de secours, et chaque lieu son nom', () => {

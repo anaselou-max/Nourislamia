@@ -215,7 +215,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     dessinerCompte();
     $('.cr-ou strong').textContent = t.guides[guide].titre; $('.cr-ou span').textContent = dire(u.etape, { n: n + 1, m: plan[guide].length });
     $('.hj-bas [data-cr=precedente]').innerHTML = `${fleche(rtl)}<span>${esc(n ? u.precedente : u.guides)}</span>`; $('.hj-bas [data-cr=suivante]').innerHTML = `<span>${esc(fin ? u.terminer : u.suivante)}</span>${fin ? '' : fleche(!rtl)}`;
-    remonter(); R.classList.remove('change'); regarder(); $('.hj-page h2').focus({ preventScroll: true });
+    remonter(); R.classList.remove('change'); regarder(); editions(); $('.hj-page h2').focus({ preventScroll: true });
   }
   const suivante = () => { if (rang < plan[guide].length - 1) etape(rang + 1); else { noter({ [guide]: 0, c: Object.fromEntries(Object.entries(garder.c || {}).filter(([k]) => !k.startsWith(guide + '/'))) }); seuil(); } };
   const precedente = () => (rang ? etape(rang - 1) : seuil());
@@ -235,13 +235,16 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     return `<span class="hj-sources">${[...m].map(([r, k]) => `<button class="hj-source" data-cr="source" data-k="${k}">${esc(r)}</button>`).join('')}</span>`;
   }
   const revoir = l => (l ? `<button class="hj-voir" data-cr="voir" data-g="${l[0]}" data-n="${l[1]}">${lier(esc(dire(u.voir, { t: fiche(...l).t })))}</button>` : '');
+  // Le sens d'un verset vient toujours d'une édition publiée : « [[2:158]] » demande au lecteur du Coran celle qu'il montre
+  const edition = k => `<div class="hj-edition" data-verset="${k}"><p class="hj-sens">${esc(mots.attente)}</p></div>`;
+  const leSens = s => { const [, k] = /^\[\[(\d+:\d+)\]\]$/.exec(s) || []; return k ? edition(k) : `<p class="hj-sens">${lier(esc(s))}</p>`; };
   function contenu(g, n) {
     const p = plan[g][n], x = fiche(g, n), section = (titre, h, c = '') => `<section${c}><h3>${lier(esc(titre))}</h3>${h}</section>`;
     let h = section(p.evite ? u.evite : u.fais, p.evite ? `<ul class="hj-gestes evite">${x.g.map((s, i) => `<li>${ICONES.non}<p>${texte(s)}</p>${puces(p.g[i])}</li>`).join('')}</ul>` : `<ol class="hj-gestes">${x.g.map((s, i) => `<li><p>${texte(s)}</p>${revoir(p.voir?.[i])}${puces(p.g[i])}</li>`).join('')}</ol>`);
     if (p.lieux) h += section(u.lequel, `<ul class="hj-choix">${p.lieux.map(k => `<li><button data-cr="venir" data-k="${k}" aria-pressed="${garder.m === k}"><b>${esc(t.lieux[k][0])}</b><small>${esc(t.lieux[k][1])}</small></button></li>`).join('')}</ul>`);
     if (x.d?.length) h += section(u.dis, x.d.map((moment, i) => {
       const [k, s] = p.d[i], [son, sens] = (t.paroles?.[k] || []).map(y => y.split('\n'));
-      return `<div class="hj-parole"><p class="hj-moment">${texte(moment)}</p>${src.paroles[k].split('\n').map((l, j) => `<p class="hj-ar" lang="ar" dir="rtl">${esc(l)}</p>${son ? `<p class="hj-son">${lier(esc(son[j]))}</p><p class="hj-sens">${lier(esc(sens[j]))}</p>` : ''}`).join('')}${puces([s])}</div>`;
+      return `<div class="hj-parole"><p class="hj-moment">${texte(moment)}</p>${src.paroles[k].split('\n').map((l, j) => `<p class="hj-ar" lang="ar" dir="rtl">${esc(l)}</p>${son?.[j] ? `<p class="hj-son">${lier(esc(son[j]))}</p>` : ''}${sens ? leSens(sens[j]) : ''}`).join('')}${puces([s])}</div>`;
     }).join(''));
     if (x.n.length) h += section(u.savoir, `<ul class="hj-notes">${x.n.map((s, i) => `<li><p>${texte(s)}</p>${revoir(p.voir_n?.[i])}${Array.isArray(p.n[i]) ? puces(p.n[i]) : `<span class="hj-avis">${esc(u[p.n[i]])}</span>`}</li>`).join('')}</ul>`);
     return h;
@@ -296,12 +299,12 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   const etapes = () => [t.guides[guide].titre, `<ol class="hj-etapes">${plan[guide].map((_, i) => `<li class="${i < rang ? 'fait' : i === rang ? 'ici' : ''}"><button data-cr="etape" data-n="${i}"${i === rang ? ' aria-current="step"' : ''}><span class="cr-n">${chiffre(i + 1)}</span><span class="cr-noms"><b>${lier(esc(fiche(guide, i).t))}</b><small>${lier(esc(fiche(guide, i).q))}</small></span></button></li>`).join('')}</ol><button class="cr-discret" data-cr="guides">${esc(u.guides)}</button>`];
   const lieu = k => [t.lieux[k][0], `<p class="hj-mot">${texte(t.lieux[k][1])}</p>`];
   const rappel = (g, n) => [fiche(g, n).t, contenu(g, +n)];
-  const extrait = k => (src.versets[k] ? `<p class="hj-ar coran" lang="ar" dir="rtl">${esc(src.versets[k].ar)}</p>${arabe ? '' : src.versets[k][langue] ? `<p class="hj-sens">${lier(esc(src.versets[k][langue]))}</p>` : `<div class="hj-edition" data-verset="${k}"><p class="hj-sens">${esc(mots.attente)}</p></div>`}` : `<p class="hj-ar" lang="ar" dir="rtl">${esc(src.hadiths[k].ar)}</p>${arabe ? '' : `<p class="hj-sens">${lier(esc(t.sens[k]))}</p>`}`);
+  const extrait = k => (src.versets[k] ? `<p class="hj-ar coran" lang="ar" dir="rtl">${esc(src.versets[k].ar)}</p>${arabe ? '' : src.versets[k][langue] ? `<p class="hj-sens">${lier(esc(src.versets[k][langue]))}</p>` : edition(k)}` : `<p class="hj-ar" lang="ar" dir="rtl">${esc(src.hadiths[k].ar)}</p>${arabe ? '' : `<p class="hj-sens">${lier(esc(t.sens[k]))}</p>`}`);
   // Sens d'un verset dans une langue absente de sources.json : l'édition publiée que montre le lecteur du Coran, avec son nom
   async function editions() {
-    for (const z of R.querySelectorAll('.hj-edition')) try {
+    for (const z of R.querySelectorAll('.hj-edition[data-verset]')) try {
       const m = await import('./coran.js'), p = await m.passage(z.dataset.verset, langue); if (fini || !z.isConnected) return;
-      z.innerHTML = m.sens(p, { langue, L }); placerPanneau();
+      z.removeAttribute('data-verset'); z.innerHTML = m.sens(p, { langue, L }); if (pile.length) placerPanneau();
     } catch (e) { console.error('[rites]', e); if (z.isConnected) z.innerHTML = `<p class="cr-credit">${esc(mots.panne)}</p>`; }
   }
   function source(cles) {
