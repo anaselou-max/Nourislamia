@@ -86,6 +86,10 @@
     return { lat, lng, name: gps ? `📍 ${lat}, ${lng}` : String(l.name || '').slice(0, 200), tz: l.tz || null };
   }
 
+  // Le dossier parent n'est cité que s'il existe : un appareil resté sur l'ancienne version,
+  // qui ne le connaît pas, ne peut donc pas l'effacer en ligne
+  const rangee = (name, parent) => (parent ? { name, parent_id: parent } : { name });
+
   function snapshot() {
     const s = { settings: {
       lang: localStorage.getItem(K.lang) || 'fr',
@@ -95,7 +99,7 @@
     }, recents: {}, folders: {}, items: {} };
     lsGet('nour_recents', []).forEach(r => { s.recents[r.id] = { q: r.q.slice(0, 20000), t: r.t }; });
     lsGet('nour_folders', []).forEach(f => {
-      s.folders[f.id] = { name: f.name.slice(0, 500) };
+      s.folders[f.id] = rangee(f.name.slice(0, 500), f.parent);
       (f.items || []).forEach(i => { s.items[i.id] = { folder_id: f.id, q: i.q.slice(0, 20000) }; });
     });
     return s;
@@ -124,10 +128,14 @@
     const remove = async (kind, ids) => {
       for (const c of chunks(ids, 100)) ok(await sb.from(TB[kind]).delete().eq('user_id', uid).in('id', c));
     };
-    await upsert('folders', d.folders.up);
+    // Deux envois séparés : dans un envoi mélangé, un parent absent serait enregistré comme vide
+    const sous = id => !!local.folders[id].parent_id;
+    await upsert('folders', d.folders.up.filter(id => !sous(id)));
+    await upsert('folders', d.folders.up.filter(sous));
     // Le dossier d'un élément ajouté a pu être supprimé sur un autre appareil : on s'assure qu'il existe
     const parents = [...new Set(d.items.up.map(id => local.items[id].folder_id))].filter(id => !d.folders.up.includes(id));
-    await upsert('folders', parents, { ignoreDuplicates: true });
+    await upsert('folders', parents.filter(id => !sous(id)), { ignoreDuplicates: true });
+    await upsert('folders', parents.filter(sous), { ignoreDuplicates: true });
     await upsert('items', d.items.up);
     await upsert('recents', d.recents.up);
     await remove('items', d.items.del);
@@ -150,7 +158,7 @@
     const st = ok(await sb.from(TB.settings).select('*').eq('user_id', user.id).maybeSingle());
     if (!st) ok(await sb.from(TB.settings).upsert(Object.assign({ user_id: user.id }, local.settings), { onConflict: 'user_id' }));
     const out = { settings: st ? { lang: st.lang, method: st.method, asr: st.asr, loc: cloudLoc(st.loc) } : local.settings, recents: {}, folders: {}, items: {} };
-    (await readAll('folders')).forEach(r => { out.folders[r.id] = { name: r.name }; });
+    (await readAll('folders')).forEach(r => { out.folders[r.id] = rangee(r.name, r.parent_id); });
     (await readAll('items')).forEach(r => { if (out.folders[r.folder_id]) out.items[r.id] = { folder_id: r.folder_id, q: r.q }; });
     (await readAll('recents')).forEach(r => { out.recents[r.id] = { q: r.q, t: Number(r.t) }; });
     return out;
@@ -158,12 +166,11 @@
 
   const stamp = id => Number(String(id).slice(1)) || 0;
   function apply(c) {
-    const open = {}; lsGet('nour_folders', []).forEach(f => { open[f.id] = f.open; });
     const seen = new Set();
     const recents = Object.keys(c.recents).map(id => ({ id, q: c.recents[id].q, t: c.recents[id].t }))
       .sort((a, b) => b.t - a.t).filter(r => !seen.has(r.q) && seen.add(r.q)).slice(0, 40);
     const byNew = (a, b) => stamp(b.id) - stamp(a.id);
-    const folders = Object.keys(c.folders).map(id => ({ id, name: c.folders[id].name, open: open[id] === undefined ? false : open[id], items: [] })).sort(byNew);
+    const folders = Object.keys(c.folders).map(id => ({ id, name: c.folders[id].name, parent: c.folders[id].parent_id || null, items: [] })).sort(byNew);
     const map = {}; folders.forEach(f => { map[f.id] = f; });
     Object.keys(c.items).forEach(id => map[c.items[id].folder_id].items.push({ id, q: c.items[id].q }));
     folders.forEach(f => f.items.sort(byNew));

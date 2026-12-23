@@ -55,13 +55,10 @@
   <div class="s-label" id="tDomLabel">Domaines</div>
   <div class="cat-wrap" id="catWrap"></div>
 
-  <div class="s-label s-label-row" id="tFoldersLabel">
-    <span>Dossiers</span>
-    <button class="s-add-btn" data-action="newFolder" title="Nouveau dossier">+</button>
-  </div>
+  <div class="s-label" id="tFoldersLabel">Mes dossiers</div>
   <div class="folders-wrap" id="foldersWrap"></div>
 
-  <div class="s-label" id="tRecentLabel">Récents</div>
+  <div class="s-label" id="tRecentLabel">Recherches récentes</div>
   <div class="recents-wrap" id="recentsWrap"></div>
 
   <button class="acc-btn" id="accBtn" type="button" hidden>
@@ -277,7 +274,7 @@ function render(){
   const th=$('tHadiths'); if(th) th.textContent = L.tHadiths;
   const tq=$('tQibla'); if(tq) tq.textContent = L.tQibla;
   renderCats(); renderMini(); renderCaps(); renderSugs();
-  renderSidebarLabels(); renderFolders(); renderRecents();
+  if(window.renderFolders){renderFolders();renderRecents()} // bibliotheque.js
 }
 
 // ── CATÉGORIES ────────────────────────────────────
@@ -1105,6 +1102,7 @@ function addAI(text,usage){
         <button class="m-act" data-action="copyMsg" data-arg="${enc}">📋 ${L.copy}</button>
         <button class="m-act" data-action="shareMsg" data-arg="${enc}">↗ ${L.share}</button>
 ${pdfBtn()}
+${boutonRanger()}
         <div class="m-meta">${usage?`${usage.input_tokens||0}+${usage.output_tokens||0} ${L.tok} · `:''}${time}</div>
       </div>
     </div>`;
@@ -1140,6 +1138,7 @@ function finalizeAI(bubble, text, usage){
     <button class="m-act" data-action="copyMsg" data-arg="${enc}">📋 ${L.copy}</button>
     <button class="m-act" data-action="shareMsg" data-arg="${enc}">↗ ${L.share}</button>
 ${pdfBtn()}
+${boutonRanger()}
     <div class="m-meta">${usage?`${usage.input_tokens||0}+${usage.output_tokens||0} ${L.tok} · `:''}${time}</div>`;
   inner.appendChild(acts);
   scrollBot();
@@ -1282,12 +1281,16 @@ function shareMsg(enc){
   if(navigator.share)navigator.share({title:'Nour Islamia',text:text.slice(0,300)+'...'}).catch(()=>{});
   else navigator.clipboard.writeText(text).then(()=>toast(L.copied));
 }
+// Question à laquelle répond la bulle qui contient ce bouton
+function questionDe(btn){
+  let u=btn.closest('.m-ai').previousElementSibling;
+  while(u&&!u.classList.contains('m-user')) u=u.previousElementSibling;
+  return u?u.dataset.q:'';
+}
 // PDF d'une réponse et de sa question (gabarit : export.js et export.css, fabrication : api/pdf.js)
 function pdfMsg(btn){
-  const ai=btn.closest('.m-ai'), copie=ai.querySelector('[data-action="copyMsg"]');
-  let u=ai.previousElementSibling;
-  while(u&&!u.classList.contains('m-user')) u=u.previousElementSibling;
-  nourPdf({btn,question:u?u.dataset.q:'',reponse:decodeURIComponent(copie.dataset.arg),L,lang:APP.lang,toast,entetes:apiHeaders});
+  const copie=btn.closest('.m-ai').querySelector('[data-action="copyMsg"]');
+  nourPdf({btn,question:questionDe(btn),reponse:decodeURIComponent(copie.dataset.arg),L,lang:APP.lang,toast,entetes:apiHeaders});
 }
 
 // ── NAV ───────────────────────────────────────────
@@ -1352,6 +1355,7 @@ document.addEventListener('click', function(e){
     case 'activateQibla': activateQibla(); break;
     case 'clearQ':       clearQ(); break;
     case 'pdfMsg':       pdfMsg(el); break;
+    case 'rangerMsg':    rangerQuestion(questionDe(el)); break;
     case 'copyMsg':      copyMsg(el, arg); break;
     case 'shareMsg':     shareMsg(arg); break;
     case 'askCat':       askCat(arg); break;
@@ -1363,12 +1367,6 @@ document.addEventListener('click', function(e){
     case 'activateCompass': activateCompass(); break;
     case 'menuHadiths':  menuHadiths(); break;
     case 'menuPrayer':   menuPrayer(); break;
-    case 'newFolder':    newFolder(); break;
-    case 'toggleFolder': toggleFolder(arg); break;
-    case 'folderMenu':   folderMenu(arg); break;
-    case 'removeFromFolder': removeFromFolder(arg); break;
-    case 'reopenSearch': reopenSearch(arg); break;
-    case 'saveToFolder': saveToFolder(arg); break;
     case 'prayerSetCity': prayerSetCity(arg); break;
     case 'prayerGeo':    prayerGeo(); break;
   }
@@ -1886,16 +1884,6 @@ function saveStore(){
   localStorage.setItem('nour_folders', JSON.stringify(STORE.folders));
   nourTouch();
 }
-// Libellés multilingues
-const FOLDER_LABELS = {
-  fr:{folders:'Dossiers',recent:'Récents',newFolder:'Nouveau dossier',rename:'Renommer',delete:'Supprimer',addTo:'Ajouter à un dossier',folderName:'Nom du dossier',noFolder:'Aucun dossier',empty:'Aucune recherche',menu:'Options',save:'Enregistrer',cancel:'Annuler',moveHere:'Déplacer ici',newFolderName:'Mon dossier'},
-  en:{folders:'Folders',recent:'Recent',newFolder:'New folder',rename:'Rename',delete:'Delete',addTo:'Add to folder',folderName:'Folder name',noFolder:'No folder',empty:'No searches',menu:'Options',save:'Save',cancel:'Cancel',moveHere:'Move here',newFolderName:'My folder'},
-  ar:{folders:'المجلدات',recent:'الأخيرة',newFolder:'مجلد جديد',rename:'إعادة تسمية',delete:'حذف',addTo:'أضف إلى مجلد',folderName:'اسم المجلد',noFolder:'لا مجلد',empty:'لا بحث',menu:'خيارات',save:'حفظ',cancel:'إلغاء',moveHere:'انقل هنا',newFolderName:'مجلدي'},
-  es:{folders:'Carpetas',recent:'Recientes',newFolder:'Nueva carpeta',rename:'Renombrar',delete:'Eliminar',addTo:'Añadir a carpeta',folderName:'Nombre de carpeta',noFolder:'Sin carpeta',empty:'Sin búsquedas',menu:'Opciones',save:'Guardar',cancel:'Cancelar',moveHere:'Mover aquí',newFolderName:'Mi carpeta'},
-  pt:{folders:'Pastas',recent:'Recentes',newFolder:'Nova pasta',rename:'Renomear',delete:'Excluir',addTo:'Adicionar à pasta',folderName:'Nome da pasta',noFolder:'Sem pasta',empty:'Sem buscas',menu:'Opções',save:'Salvar',cancel:'Cancelar',moveHere:'Mover aqui',newFolderName:'Minha pasta'},
-};
-function _fl(){ return FOLDER_LABELS[APP.lang] || FOLDER_LABELS.fr; }
-
 // Enregistrer une recherche dans les récents
 function addRecent(question){
   if(!question || !question.trim()) return;
@@ -1908,114 +1896,7 @@ function addRecent(question){
   renderRecents();
 }
 
-// ── DOSSIERS ──
-function renderFolders(){
-  const wrap = $('foldersWrap'); if(!wrap) return;
-  const fl = _fl();
-  if(STORE.folders.length === 0){ wrap.innerHTML = ''; return; }
-  wrap.innerHTML = STORE.folders.map(f => `
-    <div class="folder-item" data-fid="${f.id}">
-      <button class="folder-head" data-action="toggleFolder" data-arg="${f.id}">
-        <span class="folder-ico">${f.open?'📂':'📁'}</span>
-        <span class="folder-name">${esc(f.name)}</span>
-        <span class="folder-count">${f.items.length}</span>
-      </button>
-      <button class="folder-menu-btn" data-action="folderMenu" data-arg="${f.id}">⋯</button>
-      ${f.open ? `<div class="folder-items">${
-        f.items.length ? f.items.map(it=>`
-          <button class="recent-item sub" data-action="reopenSearch" data-arg="${encodeURIComponent(it.q)}">
-            <span class="recent-q">${esc(it.q)}</span>
-            <span class="recent-rm" data-action="removeFromFolder" data-arg="${f.id}|${it.id}">×</span>
-          </button>`).join('')
-        : `<div class="folder-empty">${fl.empty}</div>`
-      }</div>` : ''}
-    </div>`).join('');
-}
-function newFolder(){
-  const fl = _fl();
-  const name = prompt(fl.folderName, fl.newFolderName);
-  if(!name || !name.trim()) return;
-  STORE.folders.unshift({ id:'f'+Date.now(), name:name.trim(), open:true, items:[] });
-  saveStore();
-  renderFolders();
-}
-function toggleFolder(fid){
-  const f = STORE.folders.find(x=>x.id===fid); if(!f) return;
-  f.open = !f.open; saveStore(); renderFolders();
-}
-function folderMenu(fid){
-  const f = STORE.folders.find(x=>x.id===fid); if(!f) return;
-  const fl = _fl();
-  const choice = prompt(`${f.name}\n\n1 = ${fl.rename}\n2 = ${fl.delete}`, '1');
-  if(choice === '1'){
-    const nn = prompt(fl.folderName, f.name);
-    if(nn && nn.trim()){ f.name = nn.trim(); saveStore(); renderFolders(); }
-  } else if(choice === '2'){
-    if(confirm(fl.delete + ' « ' + f.name + ' » ?')){
-      STORE.folders = STORE.folders.filter(x=>x.id!==fid);
-      saveStore(); renderFolders();
-    }
-  }
-}
-function removeFromFolder(arg){
-  const [fid, itid] = arg.split('|');
-  const f = STORE.folders.find(x=>x.id===fid); if(!f) return;
-  f.items = f.items.filter(it=>it.id!==itid);
-  saveStore(); renderFolders();
-}
-
-// ── RÉCENTS ──
-function renderRecents(){
-  const wrap = $('recentsWrap'); if(!wrap) return;
-  const fl = _fl();
-  if(STORE.recents.length === 0){ wrap.innerHTML = `<div class="folder-empty">${fl.empty}</div>`; return; }
-  wrap.innerHTML = STORE.recents.map(r=>`
-    <div class="recent-row">
-      <button class="recent-item" data-action="reopenSearch" data-arg="${encodeURIComponent(r.q)}">
-        <span class="recent-ico">🔍</span>
-        <span class="recent-q">${esc(r.q)}</span>
-      </button>
-      <button class="recent-save" data-action="saveToFolder" data-arg="${encodeURIComponent(r.q)}" title="${fl.addTo}">☆</button>
-    </div>`).join('');
-}
-function reopenSearch(encQ){
-  const q = decodeURIComponent(encQ);
-  closeSidebar();
-  qi.value = q;
-  qi.focus();
-}
-function saveToFolder(encQ){
-  const q = decodeURIComponent(encQ);
-  const fl = _fl();
-  if(STORE.folders.length === 0){
-    // Pas de dossier → en créer un
-    const name = prompt(fl.folderName, fl.newFolderName);
-    if(!name || !name.trim()) return;
-    STORE.folders.unshift({ id:'f'+Date.now(), name:name.trim(), open:true, items:[] });
-  }
-  // Choisir le dossier
-  let target;
-  if(STORE.folders.length === 1){ target = STORE.folders[0]; }
-  else {
-    const list = STORE.folders.map((f,i)=>`${i+1} = ${f.name}`).join('\n');
-    const choice = prompt(fl.addTo + '\n\n' + list, '1');
-    const idx = parseInt(choice)-1;
-    if(isNaN(idx) || idx<0 || idx>=STORE.folders.length) return;
-    target = STORE.folders[idx];
-  }
-  if(target.items.some(it=>it.q===q)) { saveStore(); renderFolders(); return; }
-  target.items.unshift({ id:'i'+Date.now(), q:q });
-  target.open = true;
-  saveStore();
-  renderFolders();
-}
-function renderSidebarLabels(){
-  const fl = _fl();
-  const a = $('tFoldersLabel'); if(a) a.querySelector('span').textContent = fl.folders;
-  const b = $('tRecentLabel'); if(b) b.textContent = fl.recent;
-}
-
-
+// Affichage et rangement : bibliotheque.js
 
 // ═══════════════════════════════════════════════════
 //   BOUSSOLE INTERACTIVE (orientation réelle du téléphone)
@@ -2121,9 +2002,10 @@ function stopCompass(){
 }
 
 
-Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuHadiths,menuPrayer,newFolder,toggleFolder,folderMenu,removeFromFolder,reopenSearch,saveToFolder,prayerSetCity,prayerGeo});
+Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuHadiths,menuPrayer,prayerSetCity,prayerGeo});
 setLang(APP.lang);qi.focus();
 </script>
+<script src="bibliotheque.js" defer></script>
 <script src="/account.js" defer></script>
 <script src="theme.js" defer></script>
 <script src="export.js" defer></script>
