@@ -11,6 +11,7 @@
 /* Même latin, sans l'arabe : dans les textes de lecture, l'arabe passe alors en naskh */
 @font-face{font-family:'Readex Latin';font-weight:160 700;font-display:swap;src:url(assets/fonts/readex-pro-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB}
 @font-face{font-family:'Readex Latin';font-weight:160 700;font-display:swap;src:url(assets/fonts/readex-pro-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;font-display:swap;src:url(assets/fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Naskh';font-weight:400;font-display:swap;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Naskh';font-weight:700;font-display:swap;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-700-normal.woff2) format('woff2')}
 
@@ -158,7 +159,8 @@ body .acc-btn:hover{background:var(--pearl)}
 .stage-3d.on{opacity:1}
 .stage-text{position:relative;z-index:1;padding:4px 20px 0}
 .stage-text>*{max-width:720px;margin-inline:auto}
-.w-brand{font:600 clamp(2.4rem,11vw,4.2rem)/1.05 var(--kufi);word-spacing:.08em;color:var(--ink)}
+/* Réservé au grand titre de l'accueil : la taille suit l'écran, et aussi le réglage de texte de l'appareil */
+.w-brand{font:normal 600 clamp(2.75rem,1rem + 10.4vw,5.25rem)/1.05 'Cormorant Garamond',Georgia,serif;letter-spacing:normal;color:#243F37;margin-bottom:12px}
 .w-ar{font-family:var(--read);font-size:1.05rem;line-height:1.9;color:var(--ink-2);margin-top:4px}
 .w-bismillah{font-family:var(--naskh);font-size:1.4rem;line-height:2.15;color:var(--accent)}
 
