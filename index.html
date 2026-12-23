@@ -279,11 +279,11 @@ function render(){
 
 // ── CATÉGORIES ────────────────────────────────────
 const MENU_LABELS = {
-  fr:{sources:'Toutes les sources',hadiths:'35 Hadiths',qibla:'Qibla · Horaires'},
-  en:{sources:'All sources',hadiths:'35 Hadiths',qibla:'Qibla · Prayer times'},
-  ar:{sources:'جميع المصادر',hadiths:'35 حديثاً',qibla:'القبلة · المواقيت'},
-  es:{sources:'Todas las fuentes',hadiths:'35 Hadices',qibla:'Qibla · Horarios'},
-  pt:{sources:'Todas as fontes',hadiths:'35 Hadices',qibla:'Qibla · Horários'},
+  fr:{sources:'Toutes les sources',coran:'Le Coran',hadiths:'35 Hadiths',qibla:'Qibla · Horaires'},
+  en:{sources:'All sources',coran:'The Quran',hadiths:'35 Hadiths',qibla:'Qibla · Prayer times'},
+  ar:{sources:'جميع المصادر',coran:'القرآن الكريم',hadiths:'35 حديثاً',qibla:'القبلة · المواقيت'},
+  es:{sources:'Todas las fuentes',coran:'El Corán',hadiths:'35 Hadices',qibla:'Qibla · Horarios'},
+  pt:{sources:'Todas as fontes',coran:'O Alcorão',hadiths:'35 Hadices',qibla:'Qibla · Horários'},
 };
 function renderCats(){
   const m = MENU_LABELS[APP.lang] || MENU_LABELS.fr;
@@ -292,6 +292,11 @@ function renderCats(){
       <span class="cat-ico">🌟</span>
       <span>${m.sources}</span>
       <span class="cat-count">82</span>
+    </button>
+    <button class="cat-btn" data-action="menuCoran">
+      <span class="cat-ico">📖</span>
+      <span>${m.coran}</span>
+      <span class="cat-count">114</span>
     </button>
     <button class="cat-btn" data-action="menuHadiths">
       <span class="cat-ico">📜</span>
@@ -305,6 +310,14 @@ function renderCats(){
   setTimeout(updateScrollHint, 100);
 }
 function menuHadiths(){ closeSidebar(); showHadiths(); }
+// Le lecteur du Coran (coran.js) n'est chargé qu'à la demande
+const moduleCoran = () => import('./coran.js');
+function menuCoran(){
+  closeSidebar();
+  moduleCoran().then(m => m.ouvrirCoran({ langue: APP.lang })).catch(() => toast(CORAN_PANNE[APP.lang] || CORAN_PANNE.fr));
+}
+const CORAN_PANNE = {fr:'Le Coran n\'a pas pu s\'ouvrir. Vérifie ta connexion, puis réessaie.',en:'The Quran could not be opened. Check your connection, then try again.',ar:'تعذّر فتح المصحف. تحقق من الاتصال ثم أعد المحاولة.',es:'No se pudo abrir el Corán. Comprueba tu conexión e inténtalo de nuevo.',pt:'Não foi possível abrir o Alcorão. Verifique sua conexão e tente novamente.'};
+$('catWrap').addEventListener('pointerover', e => { if(e.target.closest('[data-action=menuCoran]')) moduleCoran().then(m => m.preparer()).catch(() => {}); });
 function menuPrayer(){ closeSidebar(); showPrayer(); }
 function updateScrollHint(){
   const cw = $('catWrap'), hint = $('scrollHint');
@@ -1365,6 +1378,7 @@ document.addEventListener('click', function(e){
     case 'askTopic':     askTopic(arg); break;
     case 'showPrayer':   showPrayer(); break;
     case 'activateCompass': activateCompass(); break;
+    case 'menuCoran':    menuCoran(); break;
     case 'menuHadiths':  menuHadiths(); break;
     case 'menuPrayer':   menuPrayer(); break;
     case 'prayerSetCity': prayerSetCity(arg); break;
@@ -2002,7 +2016,7 @@ function stopCompass(){
 }
 
 
-Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuHadiths,menuPrayer,prayerSetCity,prayerGeo});
+Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuCoran,menuHadiths,menuPrayer,prayerSetCity,prayerGeo});
 setLang(APP.lang);qi.focus();
 </script>
 <script src="bibliotheque.js" defer></script>
