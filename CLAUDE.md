@@ -15,7 +15,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
 - Base : projet Supabase `nour-islamia`. Migrations 001 à 004 appliquées.
-- Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran.
+- Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Les questions sont enregistrées, pas les réponses : rouvrir une recherche remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
 - Un sous-dossier ne contient que des recherches : un seul niveau, par choix de simplicité.
@@ -27,6 +27,12 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Traductions : QuranEnc.com, éditions et versions dans `assets/coran/LISEZMOI.md`. Le site n'offre plus celle de Hamidullah : le français est de Rachid Maach. Relancer `node outils/coran/traductions.mjs` de temps en temps, c'est demandé par QuranEnc.
 - Explication des savants : l'IA ne travaille que si le lecteur la demande, ne rapporte que les tafsirs reçus et cite chaque passage. Elle est gardée dans `nour_savants` : écrite et payée une fois par sourate et par langue. La clé de l'IA n'existe que chez Vercel : un vrai essai se fait sur le site en ligne.
 - Une page se tourne en glissant de gauche à droite, comme un livre arabe.
+
+## Hajj et Omra
+- Souhait : dans la colonne du Coran, deux guides expliqués (la Omra, le Hajj), « simple, classe, élégant et glamour », avec une maquette 3D des lieux saints : quoi faire, où, quand, comment et quoi dire, selon la Sunna la plus authentique.
+- Chaque geste porte sa source : Coran, Bukhari, Muslim, ou un hadith jugé authentique ou bon par un savant nommé. Sans texte direct, écrire « Avis des savants » ou « Conseil pratique ». Ne jamais présenter un avis comme une preuve.
+- Les textes arabes des hadiths sont découpés par un outil, jamais tapés. Leur sens et les explications ont été rédigés pour le site : une relecture par une personne de science reste souhaitable.
+- La maquette est stylisée mais juste : sens du tawaf, angles de la Kaaba, as-Safa et al-Marwa, La Mecque à gauche et Mina à droite devant al-Aqaba.
 
 ## Direction artistique
 - Page d'accueil simple et fluide, jamais chargée : la basmala, le hadith et le second champ de question ont été retirés à la demande. Le seul champ est celui du bas, toujours visible.

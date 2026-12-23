@@ -83,11 +83,12 @@ let prets = null;
 // Police, sommaire et moteur du livre. Peut être appelé en avance, dès que le doigt approche du bouton.
 export function preparer() {
   return prets ||= (async () => {
-    const police = new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`), style = document.createElement('link');
-    style.rel = 'stylesheet'; style.href = new URL('coran.css', BASE);
+    const police = new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`), url = new URL('coran.css', BASE).href;
+    let style = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); const prete = !!style?.sheet;      // le guide du Hajj a pu la charger avant
+    if (!style) { style = document.createElement('link'); style.rel = 'stylesheet'; style.href = url; document.head.append(style); }
     const [, ix] = await Promise.all([
       police.load().then(f => document.fonts.add(f)), lire('index.json'),
-      new Promise((ok, non) => { style.onload = ok; style.onerror = () => { style.remove(); non(new Error('coran.css')); }; document.head.append(style); })
+      prete || new Promise((ok, non) => { style.addEventListener('load', ok); style.addEventListener('error', () => { style.remove(); non(new Error('coran.css')); }); })
     ]);
     index = ix; let n = 0; debuts = ix.sourates.map(s => (n += s.v) - s.v);
   })().catch(e => { prets = null; throw e; });
