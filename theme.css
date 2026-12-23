@@ -92,10 +92,6 @@ button{cursor:pointer}
 .logo-text .sub{font-family:var(--read);font-size:.8125rem;line-height:1.7;color:var(--ink-2)}
 .btn-new{width:100%;min-height:48px;padding:10px 16px;border-radius:var(--r);font-size:.92rem;font-weight:500;display:flex;align-items:center;justify-content:center;gap:10px}
 .s-label{font-size:.82rem;font-weight:500;color:var(--ink-2);padding:18px 16px 6px}
-.lang-row{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:0 12px 4px}
-.lang-btn{min-height:44px;font-size:.8125rem;font-weight:450;color:var(--ink-2);background:none;border:1px solid transparent;border-radius:var(--r);white-space:nowrap}
-.lang-btn:hover{background:var(--stone)}
-.lang-btn.on{color:var(--ink);font-weight:600;border-color:var(--accent);background:var(--pearl)}
 .cat-wrap{flex:1 0 auto;padding:0 8px 8px}
 .cat-btn{width:100%;min-height:46px;padding:8px 10px;background:none;border:0;border-radius:var(--r);display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:400;color:var(--ink);text-align:start}
 .cat-btn:hover{background:var(--pearl)}
@@ -190,6 +186,31 @@ body .acc-btn:hover{background:var(--pearl)}
 .topbar-brand{display:flex;align-items:center;gap:10px;min-width:0}
 .topbar .marque{height:34px;min-width:0}
 .tb-sep{display:none}
+
+/* Choix de la langue */
+.langue{position:relative;flex-shrink:0;margin-inline-start:auto}
+.topbar:has(.langue.open){z-index:20}
+.langue.open::before{content:"";position:fixed;inset:0}      /* toucher à côté ferme le menu, sans rien ouvrir dessous */
+.lg-btn{position:relative;min-height:44px;padding:0 10px 0 12px;display:flex;align-items:center;gap:8px;background:none;border:1px solid transparent;border-radius:var(--r);color:var(--ink);font-size:.92rem;font-weight:500;white-space:nowrap;transition:background .15s,border-color .15s}
+[dir="rtl"] .lg-btn{padding:0 12px 0 10px}
+.lg-btn:hover{background:var(--stone)}
+.langue.open .lg-btn{background:var(--surface);border-color:var(--line-2)}
+.langue svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.lg-globe{width:20px;height:20px;color:var(--accent);stroke-width:1.5}
+.lg-fleche{width:16px;height:16px;color:var(--ink-2);stroke-width:2;transition:transform .2s}
+.langue.open .lg-fleche{transform:rotate(180deg)}
+.lg-court{display:none}
+.lg-menu{position:absolute;inset-inline-end:0;top:calc(100% + 8px);width:248px;max-width:calc(100vw - 16px);max-height:calc(100vh - var(--bar) - 20px);max-height:calc(100dvh - var(--bar) - 20px);overflow-y:auto;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r2);box-shadow:var(--lift);transform-origin:top right;opacity:0;visibility:hidden;transform:translateY(-6px) scale(.98);transition:opacity .16s,transform .2s cubic-bezier(.2,.8,.2,1),visibility 0s .2s}
+[dir="rtl"] .lg-menu{transform-origin:top left}
+.langue.open .lg-menu{opacity:1;visibility:visible;transform:none;transition:opacity .16s,transform .2s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.lg-choix{width:100%;min-height:48px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:none;border:0;border-radius:var(--r);color:var(--ink);text-align:start}
+.lg-choix:hover{background:var(--pearl)}
+.lg-choix:focus-visible{outline-offset:-3px;border-radius:var(--r)}
+.lg-choix[aria-checked=true]{background:var(--stone);font-weight:600}
+.lg-choix svg{width:20px;height:20px;color:var(--accent);stroke-width:2.2}
+.lg-nom{font-size:1rem}
+.lg-trad{display:inline-block;font-size:.85rem;color:var(--ink-2)}
+.lg-trad::first-letter{text-transform:uppercase}
 
 /* ═══ ACCUEIL ═══════════════════════════════════ */
 .msgs-wrap{flex:1;scroll-padding-block:12px;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth}
@@ -467,6 +488,8 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
   .menu-btn{display:grid}
   .topbar,[dir="rtl"] .topbar{padding:0 4px}
   .mini-cats{display:none}
+  .lg-long{display:none}.lg-court{display:inline}
+  .lg-btn{gap:6px}
   .input-zone{padding:10px 12px calc(8px + env(safe-area-inset-bottom))}
   /* Les écrans intérieurs deviennent de vraies pages */
   .overlay{padding:0}
@@ -492,4 +515,5 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 @media(forced-colors:active){.e-ico::before{background:CanvasText}}
 @media(max-width:350px){
   .topbar,.topbar-brand{gap:5px}
+  .lg-globe{display:none}.lg-btn,[dir="rtl"] .lg-btn{padding:0 6px;gap:3px}
 }
