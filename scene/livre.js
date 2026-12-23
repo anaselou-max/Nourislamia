@@ -166,7 +166,7 @@ const PIERRE = /* glsl */`
     SORTIE(c)
   }`;
 
-export function creerLivre(toile, { peindre, H, double = false, pixels = 2, conserver = false, surChange = () => {}, surRepos = () => {} }) {
+export function creerLivre(toile, { peindre, H, page: premiere = 1, double = false, pixels = 2, conserver = false, surChange = () => {}, surRepos = () => {} }) {
   const rendu = new WebGLRenderer({ canvas: toile, antialias: true, powerPreference: 'high-performance', failIfMajorPerformanceCaveat: !conserver, preserveDrawingBuffer: conserver });
   rendu.toneMapping = NoToneMapping;
   rendu.setPixelRatio(pixels);
@@ -198,7 +198,8 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   }
   const page = n => (n >= 1 && n <= 604 ? image(n) : image('garde'));
   const gauche = i => (double ? 2 * i : i), droite = i => (double ? 2 * i - 1 : i - 1);          // Mushaf : pages impaires à droite
-  const derniere = double ? 302 : 604;
+  const derniere = double ? 302 : 604, feuilleDe = p => borne(double ? Math.ceil(p / 2) : p, 1, derniere);
+  const avant = i => [i - 3, i - 2, i - 1].filter(x => x > 0);                                 // les vraies feuilles qui précèdent : elles défilent à l'ouverture et dans les sauts
 
   // ── Matières et objets ──
   const commun = { lumiere: { value: LUMIERE }, reflet: { value: new Vector2() }, vif: { value: .3 } };
@@ -243,10 +244,13 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
 
   // ── État ──
   // Feuilles entre « d » (dernière posée à droite) et « g » (première posée à gauche) : celles qui sont en l'air
-  let g = 1, d = 1, air = [], ouvert = 0, geste = null, scenario = null, incline = 0, vitesseIncline = 0;
+  let g = feuilleDe(premiere), d = g, air = [], ouvert = 0, geste = null, scenario = null, incline = 0, vitesseIncline = 0;
   let largeurVue = 1, hauteurVue = 1, marges = { haut: 0, bas: 0, gauche: 0, droite: 0, mini: 0 }, decale = 0, decaleCible = 0, eclat = 0, eclatCible = 0;
   const pointeur = new Vector2(), pointeurCible = new Vector2();
-  const position = () => d + air.filter(f => f.sens > 0).length;
+  function position() {                                    // la page qui sera lue une fois les feuilles posées ; un lot de feuilles qui défilent n'a qu'une arrivée
+    const lot = air.find(f => f.sens > 0 && f.arrivee), seules = air.filter(f => f.sens > 0 && !f.arrivee).length;
+    return (lot ? lot.arrivee : d) + seules;
+  }
   let annonce = 0;
   const dire = () => { const p = position(); if (p !== annonce) { annonce = p; surChange(p); } };
 
@@ -265,14 +269,14 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   function envoler(i, sens, options = {}) {
     const libre = vols.find(v => !v.objet.visible); if (!libre) return null;
     const u = libre.objet.material.uniforms;
-    u.recto.value = page(options.page || gauche(i)); u.double2.value = double ? 1 : 0; if (double) u.verso.value = page(options.dos || droite(i + 1));
+    u.recto.value = page(options.page ?? gauche(i)); u.double2.value = double ? 1 : 0; if (double) u.verso.value = page(options.dos ?? droite(i + 1));
     libre.objet.visible = true;
     return { i, sens, v: libre, b: sens > 0 ? 0 : double ? PI : 2.3, w: 0, c: 0, t: 0, ordre: 0, tenu: false, main: -.7, ...options };
   }
   // Une feuille part vers la droite (page suivante) ou revient ; si une autre est encore en l'air, c'est elle qui fait demi-tour
   function lever(sens, options) {
     const r = air.filter(f => f.sens === -sens).sort((a, b) => sens * (a.i - b.i))[0];
-    if (r) { r.sens = sens; r.invite = null; dire(); return r; }
+    if (r) { r.sens = sens; r.invite = null; return r; }
     if (sens > 0 ? g >= derniere : d <= 1) return null;
     const f = envoler(sens > 0 ? g : d - 1, sens, options); if (!f) return null;
     air.push(f); sens > 0 ? g++ : d--;
@@ -296,6 +300,7 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   }
   const vers = (x, but, dt, k) => x + (but - x) * (1 - Math.exp(-dt * k));
   function avancerFeuille(f, dt) {
+    if (f.repos) return;
     if (f.attente > 0) { f.attente -= dt; return; }
     if (f.invite != null) {                                // la page se soulève d'elle-même, puis retombe : elle montre qu'elle se tourne
       const t = (f.invite += dt) / 1.7; if (t >= 1) { f.invite = null; f.w = 0; return; }
@@ -319,7 +324,7 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
     if (scenario) { bouge = scenario.avance(dt) !== false; }
     for (const f of air) avancerFeuille(f, dt);
     air.sort((a, b) => a.i - b.i || a.ordre - b.ordre);
-    for (let k = 1; k < air.length; k++) if (air[k].b > air[k - 1].b - .05 && !(air[k - 1].attente > 0)) { air[k].b = Math.max(0, air[k - 1].b - .05); air[k].w = Math.min(air[k].w, air[k - 1].w); }
+    for (let k = 1; k < air.length; k++) if (air[k].b > air[k - 1].b - .05 && !(air[k - 1].attente > 0) && !air[k - 1].repos) { air[k].b = Math.max(0, air[k - 1].b - .05); air[k].w = Math.min(air[k].w, air[k - 1].w); }
     for (const f of [...air]) {
       f.b = borne(f.b, 0, PI);
       if (!f.tenu && f.invite == null && ((f.sens > 0 && f.b > PI - .012 && air[0] === f) || (f.sens < 0 && f.b < .012 && air[air.length - 1] === f))) atterrir(f);
@@ -381,7 +386,8 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   }
   function calculer() {
     viser(pose); camera.updateMatrixWorld();
-    air.forEach((f, k) => f.v.poser(f.b, f.c, f.t, h, .0016 * (1 + k)));
+    // À gauche, la prochaine feuille à tourner est sur le dessus ; à droite, c'est la dernière tournée
+    air.forEach((f, k) => f.v.poser(f.b, f.c, f.t, h, .0016 * mel(air.length - k, 1 + k, lisse(f.b / PI))));
     ombrer();
     fixeG.objet.material.uniforms.eclat.value = fixeD.objet.material.uniforms.eclat.value = eclat;
     commun.reflet.value.set(pointeur.x * .30 + incline * .16 + (scenario?.reflet || 0), pointeur.y * .22);
@@ -408,8 +414,8 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   // Les pages voisines sont dessinées quand le livre est au repos, jamais pendant un mouvement
   let attente = 0;
   function preparer() {
-    clearTimeout(attente); if (ouvert < 1) return;
-    const p = position(), liste = double ? [gauche(p + 1), droite(p + 1), droite(p - 1), gauche(p - 1)] : [p + 1, p - 1, p + 2];
+    clearTimeout(attente); const p = position();
+    const liste = ouvert >= 1 ? (double ? [gauche(p + 1), droite(p + 1), droite(p - 1), gauche(p - 1)] : [p + 1, p - 1, p + 2]) : avant(p).flatMap(i => (double ? [gauche(i), droite(i)] : [i])).concat(double ? droite(p) : []);
     const suite = () => { if (mort || air.length || scenario) return; const n = liste.find(n => n >= 1 && n <= 604 && !images.get(n)?.pret); if (n) { image(n); if (images.get(n).pret) attente = setTimeout(suite, 60); } else trier(); };
     attente = setTimeout(suite, 90);
   }
@@ -426,7 +432,6 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   }
   function couvrir(a, sous = 0) { couverture.rotation.y = a; couverture.position.z = -sous; dos.position.z = -EPAIS / 2 - sous * 2; }       // 0 : fermé ; pi : ouvert, sous les pages de droite
   function poserOuvert() { ouvert = 1; scenario = null; volet.rotation.y = 0; decor(); caler(); dire(); preparer(); reveiller(); }
-  const feuilleDe = p => borne(double ? Math.ceil(p / 2) : p, 1, derniere);
   function montrer(p) { for (const f of air) f.v.objet.visible = false; air = []; g = d = feuilleDe(p); annonce = 0; poserOuvert(); }     // sans animation
 
   // Arrivée du livre fermé : la vue se pose et la lumière glisse une fois sur l'or
@@ -435,33 +440,31 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
     scenario = { reflet: 0, avance(dt) {
       t += dt; const k = 1 - (1 - borne(t / 1.6, 0, 1)) ** 3; this.reflet = -1.1 * (1 - k);
       Object.assign(pose, { x: but.x, y: but.y, dist: but.dist * mel(1.32, 1, k), tangage: mel(.30, but.tangage, k), lacet: mel(-.62, but.lacet, k) });
-      if (t >= 1.6) scenario = null;
+      if (t >= 1.6) { scenario = null; preparer(); }
     } };
     scenario.avance(0); reveiller();
   }
-  // Ouverture : la couverture bascule, quelques feuilles suivent, la vue descend sur la page
+  // Ouverture : la couverture bascule, la page de garde et les pages précédentes suivent, la vue descend sur la page
   function amorcer(p) {
     if (scenario?.ouverture) return scenario;
     g = d = feuilleDe(p); annonce = 0; decor();
-    const debut = { ...pose, reflet: scenario?.reflet || 0 }, DUREE = 2.5, mur = Math.asin(borne(EPAIS + PLAT, 0, 1)), lances = []; let finir;
+    const debut = { ...pose, reflet: scenario?.reflet || 0 }, DUREE = 2.5, mur = Math.asin(borne(EPAIS + PLAT, 0, 1)); let finir;
+    const prete = (n, sinon) => (images.get(n)?.pret ? n : sinon), suivent = avant(g), feuilles = [{ page: 0, dos: prete(droite(suivent[0] || g), droite(g)) }, ...suivent.map(i => ({ page: prete(gauche(i), gauche(g)), dos: prete(droite(i + 1), droite(g)) }))].map((x, n, l) => envoler(g, 1, { ...x, repos: true, i: g - l.length + n, ordre: n, arrivee: g, vif: 1, main: n % 2 ? .5 : -.6 })).filter(Boolean);
+    for (const f of air) f.v.objet.visible = false; air = [...feuilles];                   // elles attendent sous la couverture
     const s = scenario = {
       ouverture: true, t: 0, mode: 'avance', cible: 0, reflet: 0, droite: false, fin: new Promise(r => { finir = r; }),
       avance(dt) {
         if (this.mode === 'doigt') this.t = vers(this.t, this.cible, dt, 14); else this.t += this.mode === 'avance' ? dt : -dt * 1.5;
         const t = Math.max(0, this.t);
-        if (this.mode === 'recule' && t <= 0) { scenario = null; ouvert = 0; couvrir(0); finir(false); return; }
+        if (this.mode === 'recule' && t <= 0) { scenario = null; ouvert = 0; couvrir(0); for (const f of air) f.v.objet.visible = false; air = []; finir(false); return; }
         const but = lecture(), k = douce((t - .15) / (DUREE - .25)), q = lisse((t - .05) / 1.25);
         couvrir(mel(0, PI + mur * (1 - douce((t - 1.3) / 1.1)), q * q * (3 - 2 * q) * .35 + q * .65), .034 * lisse((t - 1.2) / .8));
         volet.rotation.y = Math.max(0, couverture.rotation.y - PI);
         ouvert = borne((t - .1) / (DUREE - .3), 0, .999);
         pose.x = mel(debut.x, but.x, k); pose.y = mel(debut.y, but.y, k); pose.dist = mel(debut.dist, but.dist, k) * (1 + .10 * Math.sin(PI * k));
         pose.tangage = mel(debut.tangage, 0, k); pose.lacet = mel(debut.lacet, 0, k); this.reflet = (debut.reflet + .5 * Math.sin(t * 1.4)) * (1 - k);
-        for (let n = lances.length; n < 5 && t > .62 + n * .13; n++) {
-          const f = envoler(g, 1, { page: gauche(g), dos: droite(g), vif: 1.05, main: n % 2 ? .5 : -.6 });
-          if (f) { f.ordre = n; f.i = g - 5 + n; f.arrivee = d; f.w = 1.2; air.push(f); }
-          lances.push(f);
-        }
-        if (!this.droite && lances[0] && !air.includes(lances[0])) { this.droite = true; decor(); }
+        feuilles.forEach((f, n) => { if (f.repos && t > .62 + n * .15) { f.repos = false; f.w = 1.2; } });
+        if (!this.droite && !air.includes(feuilles[0])) { this.droite = true; decor(); }
         if (t >= DUREE && !air.length) { poserOuvert(); finir(true); }
       }
     };
@@ -475,12 +478,14 @@ export function creerLivre(toile, { peindre, H, double = false, pixels = 2, cons
   function aller(p) {
     const i = feuilleDe(p), ici = position(); if (i === ici || scenario || ouvert < 1) return;
     for (const f of air) f.v.objet.visible = false; air = []; g = d = ici;
-    const sens = i > ici ? 1 : -1, n = Math.min(5, Math.abs(i - ici)), lot = [];
-    if (n === 1) { tourner(sens); return; }
-    for (let k = 0; k < n; k++) {
-      const f = envoler(k, sens, { page: gauche(sens > 0 ? (k ? i : ici) : i), dos: droite(sens > 0 ? i : (k ? i : ici)), vif: 1.15, main: k % 2 ? .5 : -.5, attente: k * .085, ordre: k, arrivee: i }); if (!f) break;
+    const sens = i > ici ? 1 : -1, lot = [];
+    if (Math.abs(i - ici) === 1) { tourner(sens); return; }
+    // En avant : la page lue, puis celles qui précèdent l'arrivée. En arrière : celles qui la suivent, puis elle.
+    const feuilles = sens > 0 ? [ici, ...avant(i).filter(x => x > ici)] : [i + 3, i + 2, i + 1, i].filter(x => x < ici);
+    feuilles.forEach((x, k) => {
+      const f = envoler(k, sens, { page: gauche(x), dos: droite(x + 1), vif: 1.15, main: k % 2 ? .5 : -.5, attente: k * .1, ordre: k, arrivee: i }); if (!f) return;
       f.i = sens > 0 ? k : -k; lot.push(f);
-    }
+    });
     air = lot; if (sens > 0) g = i; else d = i;
     decor(); annonce = i; surChange(i); reveiller();
   }
