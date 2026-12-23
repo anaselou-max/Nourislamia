@@ -41,3 +41,10 @@ test('PDF : demandes invalides ou venues d’ailleurs refusées',async()=>{
   assert.equal(await appel({origin:'https://nour.test',host:'nour.test','content-type':'application/json'}),401);
   delete process.env.SUPABASE_URL;delete process.env.SUPABASE_PUBLISHABLE_KEY;
 });
+
+test('le logo écrit dans la page est celui du fichier officiel', async () => {
+  const { readFile } = await import('node:fs/promises'), lire = f => readFile(new URL('../' + f, import.meta.url), 'utf8');
+  const [page, svg] = await Promise.all([lire('index.html'), lire('assets/marque/nour-islamia-entete.svg')]);
+  assert.equal(page.match(/<symbol id="marque"[^>]*>(.*?)<\/symbol>/s)[1], svg.trim().replace(/^<svg [^>]*>|<\/svg>$/g, ''));
+  assert.equal(page.split('<use href="#marque"/>').length, 3);
+});
