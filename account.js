@@ -74,6 +74,7 @@
       if (k.startsWith('nour_') && !k.startsWith('nour_trad_') && k !== K.auth) localStorage.removeItem(k);
     });
     STORE.recents = []; STORE.folders = [];
+    if (window.oublierAnnulation) oublierAnnulation();
     APP_PRAYER.method = 'MWL'; APP_PRAYER.asr = 'standard'; APP_PRAYER.loc = null;
     renderRecents(); renderFolders();
   }
