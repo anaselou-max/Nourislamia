@@ -127,7 +127,7 @@ function corps(txt,rtl){
 }
 
 const sansPicto = s => s.replace(/^[^\p{L}\p{N}]+/u,'');
-function nourDocument({hist,L,lang,date,iso,css,entete,rosace}){
+function nourDocument({hist,L,lang,date,iso,css,entete,rosace,imprime=true}){
   const rtl=L.dir==='rtl'; let n=0;
   const blocs=hist.map(m=>{
     if(m.role!=='user') return `<section class="reponse"><p class="etiquette">${esc(sansPicto(L.expAnswer||'Réponse authentifiée'))}</p>${corps(m.content,rtl)}</section>`;
@@ -139,13 +139,13 @@ function nourDocument({hist,L,lang,date,iso,css,entete,rosace}){
 <main>${blocs}</main>
 <footer class="pied"><img src="${rosace}" alt="" width="512" height="512"><p><strong>Nour Islamia</strong> — ${esc(L.expFooter||'Sources authentiques avec chaînes de transmission vérifiables')}</p><p>${esc(sansPicto(L.expVerify||'Chaque réponse provient de sources authentiques (Coran, Sunna, savants reconnus) avec Isnad vérifiable.'))}</p></footer>
 </div>
-<script>
+${imprime?`<script>
 // Imprime une fois le logo et les polices réellement chargés (4 s au plus)
 window.onload=function(){
   var prets=Promise.all([document.fonts?document.fonts.ready:0].concat([].map.call(document.images,function(i){return i.decode?i.decode().catch(function(){}):0})));
   Promise.race([prets,new Promise(function(r){setTimeout(r,4000)})]).then(function(){setTimeout(function(){window.print()},600)});
 };
-<\/script></body></html>`;
+<\/script>`:''}</body></html>`;
 }
 
 // Logo, styles et polices sont embarqués dans le document : il s'affiche, s'imprime et s'enregistre sans réseau.
@@ -169,9 +169,11 @@ async function charge(){
 function prepare(){ return promesse||(promesse=charge().catch(e=>{promesse=null;throw e})); }
 const parLiens=()=>({css:`<link rel="stylesheet" href="${adresse('export.css')}">`,entete:adresse(MARQUE.entete),rosace:adresse(MARQUE.rosace)});
 
+function dateLongue(lang,d){ return d.toLocaleDateString({ar:'ar',en:'en-GB',es:'es-ES',pt:'pt-BR'}[lang]||'fr-FR',{day:'numeric',month:'long',year:'numeric'}); }
+
 function nourExport({hist,L,lang,toast}){
-  const d=new Date(), loc={ar:'ar',en:'en-GB',es:'es-ES',pt:'pt-BR'}[lang]||'fr-FR';
-  const base={hist:hist.slice(),L,lang,iso:d.toISOString().slice(0,10),date:d.toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'})};
+  const d=new Date();
+  const base={hist:hist.slice(),L,lang,iso:d.toISOString().slice(0,10),date:dateLongue(lang,d)};
   const w=window.open('','_blank'); // tout de suite, sinon le navigateur bloque la fenêtre
   const montre=res=>{
     const doc=nourDocument({...base,...res});
@@ -191,5 +193,37 @@ function nourExport({hist,L,lang,toast}){
   Promise.race([prepare(),new Promise((_,ko)=>setTimeout(ko,6000))]).catch(parLiens).then(montre);
 }
 nourExport.prepare=()=>{prepare().catch(()=>{})};
-Object.assign(globalThis,{nourExport,nourDocument});
+
+// Nom du fichier : « Nour Islamia - début de la question.pdf »
+function nomPdf(q){
+  const t=q.replace(/[\\/:*?"<>|\u0000-\u001f]+/g,' ').replace(/\s+/g,' ').trim();
+  return 'Nour Islamia - '+(t.length>60?t.slice(0,60).replace(/\s+\S*$/,''):t||'réponse')+'.pdf';
+}
+// Bouton « PDF » d'une réponse : le serveur fabrique le fichier, le navigateur l'enregistre.
+// En cas de panne, le toucher suivant ouvre le document, à enregistrer depuis la fenêtre d'impression.
+async function nourPdf({btn,question,reponse,L,lang,toast,entetes}){
+  if(btn.disabled) return;
+  const hist=[{role:'user',content:question},{role:'assistant',content:reponse}];
+  if(btn.dataset.secours){ delete btn.dataset.secours; return nourExport({hist,L,lang,toast}); }
+  btn.disabled=true;btn.classList.add('charge');btn.setAttribute('aria-busy','true');toast(L.pdfPrep);
+  let message=L.pdfPanne;
+  try{
+    const r=await fetch('/api/pdf',{method:'POST',headers:await entetes(),signal:AbortSignal.timeout?AbortSignal.timeout(60000):undefined,
+      body:JSON.stringify({lang,question,reponse,jour:new Date().toLocaleDateString('en-CA')})});
+    if(!r.ok||!/^application\/pdf/.test(r.headers.get('content-type')||'')){
+      const e=await r.json().catch(()=>({}));
+      if(r.status===401||r.status===429){message='';toast((e.error&&e.error.message)||L.pdfPanne);return}
+      throw new Error('HTTP '+r.status);
+    }
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([await r.blob()],{type:'application/pdf'}));
+    a.download=nomPdf(question);document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+    toast(L.pdfPret);
+  }catch(e){
+    btn.dataset.secours='1';prepare().catch(()=>{});
+    if(message) toast(message);
+  }finally{btn.disabled=false;btn.classList.remove('charge');btn.removeAttribute('aria-busy')}
+}
+Object.assign(globalThis,{nourExport,nourDocument,nourPdf,nourDate:dateLongue});
 })();

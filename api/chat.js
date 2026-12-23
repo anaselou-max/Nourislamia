@@ -2,6 +2,7 @@
 // La clé API et les consignes restent sur le serveur. Chaque demande est contrôlée puis comptée avant d'être payée.
 import { consignes, LANGUES } from './_consignes.js';
 import { regles, prendre, rendre } from './_quota.js';
+import { origineAdmise, compte } from './_acces.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
@@ -12,14 +13,6 @@ const TEXTES = {
   es: { compte: 'Crea una cuenta gratuita o inicia sesión para hacer tu pregunta.', mois: 'Has usado tus preguntas gratuitas del mes. Vuelven el día 1 del próximo mes.', origine: 'Solicitud rechazada.', forme: 'Solicitud no válida.', long: 'Tu pregunta es demasiado larga. Acórtala.', minute: 'Demasiadas preguntas seguidas. Inténtalo de nuevo en un minuto.', jour: 'Has alcanzado el límite de hoy. Vuelve mañana.', total: 'El servicio ha alcanzado su límite de hoy. Vuelve mañana.', panne: 'El servicio no está disponible en este momento. Inténtalo más tarde.' },
   pt: { compte: 'Crie uma conta gratuita ou entre para fazer sua pergunta.', mois: 'Você usou suas perguntas gratuitas do mês. Elas voltam no dia 1º do próximo mês.', origine: 'Pedido recusado.', forme: 'Pedido inválido.', long: 'Sua pergunta é longa demais. Encurte-a.', minute: 'Muitas perguntas seguidas. Tente novamente em um minuto.', jour: 'Você atingiu o limite de hoje. Volte amanhã.', total: 'O serviço atingiu o limite de hoje. Volte amanhã.', panne: 'O serviço está indisponível no momento. Tente mais tarde.' }
 };
-
-// Seules les pages du site peuvent appeler le relais (ALLOWED_ORIGINS : adresses en plus, séparées par des virgules)
-function origineAdmise(req) {
-  const origine = req.headers.origin;
-  if (!origine) return false;
-  if ((process.env.ALLOWED_ORIGINS || '').split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean).includes(origine)) return true;
-  try { return new URL(origine).host === (req.headers['x-forwarded-host'] || req.headers.host); } catch (e) { return false; }
-}
 
 // Renvoie { messages } ou { erreur }. Ne garde que le rôle et le texte.
 export function controler(body) {
@@ -38,22 +31,6 @@ export function controler(body) {
   let total = propres.reduce((s, m) => s + m.content.length, 0);
   while (propres.length > 1 && (total > MAX_TOTAL || propres[0].role !== 'user')) total -= propres.shift().content.length;
   return { messages: propres };
-}
-
-// Demande à Supabase à qui appartient le jeton.
-// Renvoie { actif: false } si les comptes ne sont pas configurés, sinon { actif, email } ou { actif, panne }.
-async function compte(req) {
-  const jeton = /^Bearer ([\w.-]{20,4096})$/.exec(req.headers.authorization || '');
-  const url = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
-  const cle = (process.env.SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_ANON_KEY || '').trim();
-  if (!url || !cle) return { actif: false };
-  if (!jeton) return { actif: true };
-  try {
-    const r = await fetch(url + '/auth/v1/user', { headers: { apikey: cle, Authorization: 'Bearer ' + jeton[1] }, signal: AbortSignal.timeout(3000) });
-    if (r.status >= 500) return { actif: true, panne: true };
-    const u = r.ok ? await r.json() : {};
-    return { actif: true, email: u.email_confirmed_at ? u.email : undefined };
-  } catch (e) { return { actif: true, panne: true }; }
 }
 
 export default async function handler(req, res) {

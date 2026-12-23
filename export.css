@@ -6,13 +6,15 @@
 @font-face{font-family:'Readex Pro';font-weight:160 700;font-display:swap;src:url(assets/fonts/readex-pro-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F}
 @font-face{font-family:'Naskh';font-weight:400;font-display:swap;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Naskh';font-weight:700;font-display:swap;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-700-normal.woff2) format('woff2')}
+/* Flèches ← → des chaînes de transmission, dessinées pour le site */
+@font-face{font-family:'Nour Fleches';font-display:swap;src:url(assets/fonts/nour-fleches.woff2) format('woff2')}
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --noir:#111413;--encre:#202B2A;--encre-2:#536460;--eucalyptus:#658E77;--filet:rgba(101,142,119,.38);
-  --serif:'Source Serif 4','Naskh',Georgia,serif;
-  --ui:'Readex Pro','Naskh',system-ui,sans-serif;
-  --naskh:'Naskh','Amiri','Noto Naskh Arabic',serif;
+  --serif:'Source Serif 4','Naskh','Nour Fleches',Georgia,serif;
+  --ui:'Readex Pro','Naskh','Nour Fleches',system-ui,sans-serif;
+  --naskh:'Naskh','Nour Fleches','Amiri','Noto Naskh Arabic',serif;
 }
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{background:#fff;color:var(--encre);font:400 1.125rem/1.72 var(--serif);font-optical-sizing:auto;overflow-wrap:break-word;text-rendering:optimizeLegibility}
@@ -87,7 +89,7 @@ th{font-weight:500;color:var(--noir);border-bottom-color:var(--eucalyptus)}
 .pied p+p{margin-top:4px}
 
 /* Réponse en arabe : naskh partout, interligne plus ample */
-[lang=ar] body{font-family:var(--naskh);line-height:2;--ui:'Naskh','Readex Pro',sans-serif}
+[lang=ar] body{font-family:var(--naskh);line-height:2;--ui:'Naskh','Readex Pro','Nour Fleches',sans-serif}
 [lang=ar] h2,[lang=ar] h3,[lang=ar] h4,[lang=ar] h5{font-family:var(--naskh);font-weight:700;letter-spacing:0;line-height:1.7}
 [lang=ar] .q{font-weight:700}
 [lang=ar] .ref,[lang=ar] table{font-size:1rem;line-height:1.9;font-weight:400}

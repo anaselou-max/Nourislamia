@@ -24,6 +24,12 @@ function hacher(texte) {
 // supprimer puis recréer son compte ne remet pas le compteur à zéro.
 export function regles({ mode, ip, email }, date = new Date()) {
   const qui = email ? 'u:' + hacher(email.toLowerCase()) : 'v:' + hacher(reseau(ip));
+  // Les PDF ont leurs propres compteurs : ils n'entament ni les questions du mois, ni la limite du jour
+  if (mode === 'pdf') return [
+    { nom: 'minute', cle: 'pdfmin:' + qui, max: nombre('LIMIT_PDF_MINUTE', 6), duree: MINUTE },
+    { nom: 'jour', cle: 'pdf:' + qui, max: nombre('LIMIT_PDF_DAY', 60), duree: JOUR },
+    { nom: 'total', cle: 'pdftotal', max: nombre('LIMIT_PDF_TOTAL_DAY', 500), duree: JOUR }
+  ];
   const principale = mode === 'translate' ? { nom: 'jour', cle: 'translate:' + qui, max: nombre('LIMIT_TRANSLATE_DAY', 60), duree: JOUR }
     : email ? { nom: 'mois', cle: 'chat:' + qui + ':' + date.toISOString().slice(0, 7), max: nombre('LIMIT_ACCOUNT_MONTH', 40), duree: 0 }
     : { nom: 'jour', cle: 'chat:' + qui, max: nombre('LIMIT_GUEST_DAY', 15), duree: JOUR };

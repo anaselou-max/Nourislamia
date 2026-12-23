@@ -29,3 +29,15 @@ test('rien de ce qui est exporté ne devient du code',()=>{
 test('entrées incomplètes : pas de blocage',()=>{
   for(const t of ['','> ','- ','- a\n---\nb','- a\n\n---','* * *','|','# ','- a\n   suite\n     - b\n   - c']) doc(t);
 });
+
+const { controler, default: pdf } = await import('../api/pdf.js');
+test('PDF : demandes invalides ou venues d’ailleurs refusées',async()=>{
+  const ok={lang:'fr',question:'q',reponse:'r'};
+  assert.ok(controler(ok));
+  for(const b of [null,{...ok,lang:'constructor'},{...ok,reponse:' '},{...ok,question:1},{...ok,reponse:'a'.repeat(80001)}]) assert.ok(!controler(b));
+  const appel=async headers=>{let s;const r={setHeader(){},status(n){s=n;return r},json(){}};await pdf({method:'POST',headers,body:ok},r);return s};
+  assert.equal(await appel({origin:'https://ailleurs.test',host:'nour.test','content-type':'application/json'}),403);
+  process.env.SUPABASE_URL='https://x.test';process.env.SUPABASE_PUBLISHABLE_KEY='k';
+  assert.equal(await appel({origin:'https://nour.test',host:'nour.test','content-type':'application/json'}),401);
+  delete process.env.SUPABASE_URL;delete process.env.SUPABASE_PUBLISHABLE_KEY;
+});
