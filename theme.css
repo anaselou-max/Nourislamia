@@ -149,6 +149,13 @@ button{cursor:pointer}
 .b-fil button{min-height:44px;background:none;border:0;color:var(--accent);font-weight:450}
 .b-fil span{overflow-wrap:anywhere}
 .b-danger{color:var(--error)}
+.s-tete{display:flex;align-items:flex-end;justify-content:space-between;padding-inline-end:8px;flex-shrink:0}
+.s-tete .s-label{padding-inline-end:0}
+.s-tete .b-act{font-size:.82rem;padding:0 8px;margin-bottom:-7px;white-space:nowrap}
+.b-tete{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.b-tete .b-act{margin-inline-end:-10px}
+.b-oubliee{min-height:56px;justify-content:space-between;padding-inline-start:10px;font-size:.92rem;color:var(--ink-2)}
+.bib .b-oubliee{padding-inline-start:0;font-size:1rem}
 .b-sous{padding-inline-start:28px}
 .b-citee{margin-top:18px;font-size:1.05rem;line-height:1.55;color:var(--ink);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .b-form{margin-top:20px;display:grid;gap:8px}
