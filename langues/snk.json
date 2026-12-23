@@ -1,0 +1,43 @@
+{
+ "langL": "Xanne",
+ "langChercher": "Xannen muuru",
+ "menu": {
+  "sources": "Kitaabun su",
+  "coran": "Quraana"
+ },
+ "subT": "عِلْم — tuwaaxu",
+ "wAr": "عِلْم — tuwaaxu",
+ "cats": {
+  "toutes": "Kitaabun su"
+ },
+ "minis": [
+  "Su",
+  "Quraana",
+  "Sira",
+  "Prophètes",
+  "Hadith",
+  "Fiqh",
+  "Aqida",
+  "Médecine",
+  "Isnad"
+ ],
+ "aiName": "Nour Islamia",
+ "priere": {
+  "title": "Sallin waxitinu"
+ },
+ "villes": {
+  "mecque": "Makka",
+  "medine": "Madiina"
+ },
+ "compte": {
+  "back": "Yille"
+ },
+ "biblio": {
+  "creer": "Dabari"
+ },
+ "coran": {
+  "titre": "Quraana",
+  "ouvrir": "Quraanan wuñi",
+  "va": "Telle"
+ }
+}
