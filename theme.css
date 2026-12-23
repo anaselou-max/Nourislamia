@@ -73,11 +73,11 @@ button{cursor:pointer}
 .modal-title,.sug-label,#modalBody .sug-sec,.m-ai-name{word-spacing:var(--gap)}
 
 /* Boutons d'action : la seule surface verte pleine */
-.btn-new,.send-btn,.hero-send,.ask-cat-btn,.qibla-btn,.qibla-activate-btn,.loc-btn,.m-continue{
+.btn-new,.send-btn,.ask-cat-btn,.qibla-btn,.qibla-activate-btn,.loc-btn,.m-continue{
   background:var(--accent);color:var(--on-accent);border:0;--ico-c:var(--on-accent);transition:background .15s
 }
-.btn-new:hover,.send-btn:hover:not(:disabled),.hero-send:hover,.ask-cat-btn:hover,.qibla-btn:hover,.qibla-activate-btn:hover,.loc-btn:hover{background:var(--accent-d)}
-.btn-new:active,.send-btn:active:not(:disabled),.hero-send:active,.ask-cat-btn:active,.qibla-btn:active,.qibla-activate-btn:active,.loc-btn:active{background:var(--ink)}
+.btn-new:hover,.send-btn:hover:not(:disabled),.ask-cat-btn:hover,.qibla-btn:hover,.qibla-activate-btn:hover,.loc-btn:hover{background:var(--accent-d)}
+.btn-new:active,.send-btn:active:not(:disabled),.ask-cat-btn:active,.qibla-btn:active,.qibla-activate-btn:active,.loc-btn:active{background:var(--ink)}
 
 .nour-logo{width:100%;height:100%;background:url(assets/marque/nour-islamia-rosace.svg) center/contain no-repeat}
 .marque{display:block;width:auto;max-width:100%;object-fit:contain}
@@ -216,13 +216,9 @@ body .acc-btn:hover{background:var(--pearl)}
 .verify-pill{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:.92rem;font-weight:450;color:var(--accent)}
 .vp-ico{display:flex}
 
-.hero-search{display:flex;align-items:flex-end;gap:8px;margin-top:22px;padding:6px 6px 6px 18px;background:var(--surface);border:2px solid var(--ink);border-radius:16px}
-[dir="rtl"] .hero-search{padding:6px 18px 6px 6px}
-.hero-search:focus-within,.input-wrap:focus-within #qi{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-ring)}
-.hero-search textarea{flex:1;min-width:0;border:0;outline:0;resize:none;background:none;font-size:1rem;line-height:1.5;padding:12px 0;max-height:120px}
+.input-wrap:focus-within #qi{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-ring)}
 textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
-.hero-send{width:48px;height:48px;flex-shrink:0;border-radius:11px;display:grid;place-items:center}
-[dir="rtl"] .hero-send svg,[dir="rtl"] .send-btn svg{transform:scaleX(-1)}
+[dir="rtl"] .send-btn svg{transform:scaleX(-1)}
 
 /* Les domaines forment un seul panneau, comme les mailles d'un même châssis */
 .caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.6rem),1fr));gap:1px;background:var(--line-2);border:1px solid var(--line-2);border-radius:var(--r2);overflow:hidden;margin-bottom:40px}
@@ -305,7 +301,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 [dir="rtl"] #qi:placeholder-shown{padding-left:12px}
 .clr-btn{position:absolute;inset-inline-end:4px;bottom:5px;width:44px;height:44px;background:none;border:0;font-size:1rem;color:var(--ink-2);visibility:hidden}
 #qi:placeholder-shown{padding-inline-end:12px}
-#qi::placeholder,.hero-search textarea::placeholder{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#qi::placeholder{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #qi:not(:placeholder-shown)~.clr-btn{visibility:visible}
 .send-btn{width:54px;height:54px;flex-shrink:0;border-radius:var(--r2);display:grid;place-items:center}
 .send-btn svg{width:21px;height:21px}

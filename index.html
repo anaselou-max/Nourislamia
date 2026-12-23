@@ -104,12 +104,6 @@
           <span class="vp-ico">🔍</span>
           <span id="tVerify">Chaque réponse est vérifiable par toi-même</span>
         </div>
-        <div class="hero-search">
-          <textarea id="heroQi" rows="1" placeholder="Pose ta question sur l'Islam..."></textarea>
-          <button class="hero-send" data-action="heroSend" aria-label="Envoyer">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          </button>
-        </div>
       </div>
       <div class="caps" id="capsGrid"></div>
       <div class="sug-label" id="tSugLabel">Par où commencer</div>
@@ -268,7 +262,6 @@ function render(){
   const mc=$('tMClose'); if(mc) mc.textContent = L.mClose;
   const wAr=$('tWAr'); if(wAr) wAr.textContent = L.wAr;
   const sub=$('tSub'); if(sub) sub.textContent = L.subT;
-  const hq=$('heroQi'); if(hq) hq.placeholder = L.ph;
   const th=$('tHadiths'); if(th) th.textContent = L.tHadiths;
   const tq=$('tQibla'); if(tq) tq.textContent = L.tQibla;
   renderCats(); renderMini(); renderCaps(); renderSugs();
@@ -1248,16 +1241,6 @@ async function send(){
   APP.busy=false;sendBtn.disabled=false;qi.focus();
 }
 
-// Envoi depuis la barre de recherche principale (accueil)
-function heroSend(){
-  const hq = $('heroQi');
-  const q = hq.value.trim();
-  if(!q || APP.busy) return;
-  qi.value = q;
-  hq.value = '';
-  resizeQi();
-  send();
-}
 
 // ── NOTIFICATIONS : prévenir quand la réponse est prête ──
 function requestNotifPermission(){
@@ -1334,12 +1317,6 @@ function clearQ(){qi.value='';qi.style.height='auto';qi.focus()}
 qi.addEventListener('input',resizeQi);
 // Rendre la zone de saisie visible quand le clavier s'ouvre (mobile)
 qi.addEventListener('focus',()=>{setTimeout(()=>{qi.scrollIntoView({block:'nearest',behavior:'smooth'});},300);});
-// Barre de recherche principale : Enter pour envoyer, auto-resize
-const heroQi = $('heroQi');
-if(heroQi){
-  heroQi.addEventListener('input',()=>{heroQi.style.height='auto';heroQi.style.height=Math.min(heroQi.scrollHeight,120)+'px';});
-  heroQi.addEventListener('keydown',(e)=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();heroSend();}});
-}
 qi.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}});
 
 // ── GESTIONNAIRE DÉLÉGUÉ GLOBAL (résiste à Google Translate) ──
@@ -1360,7 +1337,6 @@ document.addEventListener('click', function(e){
     case 'newChat':      newChat(); break;
     case 'send':         send(); break;
     case 'continueMsg':  continueMsg(); break;
-    case 'heroSend':     heroSend(); break;
     case 'showHadiths':  showHadiths(); break;
     case 'showQibla':    showQibla(); break;
     case 'activateQibla': activateQibla(); break;
@@ -2014,7 +1990,7 @@ function stopCompass(){
 }
 
 
-Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuCoran,menuHadiths,menuPrayer,prayerSetCity,prayerGeo});
+Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuCoran,menuHadiths,menuPrayer,prayerSetCity,prayerGeo});
 setLang(APP.lang);qi.focus();
 </script>
 <script src="bibliotheque.js" defer></script>
