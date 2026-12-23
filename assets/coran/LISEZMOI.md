@@ -12,7 +12,7 @@
 | pt | Helmi Nasr (Rowwad Translation Center) | `portuguese_nasr` |
 | ar | At-Tafsir Al-Muyassar (Complexe du Roi Fahd), une explication simple | `arabic_moyassar` |
 
-À l'écran seulement : le numéro que l'édition espagnole écrit devant chaque verset passe dans le médaillon, et un commentaire arabe commun à plusieurs versets est écrit une seule fois, avec tous leurs numéros.
+À l'écran seulement : le numéro que l'édition espagnole écrit devant chaque verset passe dans le médaillon, et un commentaire arabe commun à plusieurs versets est écrit une seule fois, avec tous leurs numéros. Un signe comme « ! » ou « : » ne passe jamais seul à la ligne. Les mots, eux, ne changent pas.
 
 ## Contrôles
 - 114 sourates, 6 236 versets, 604 pages de 15 lignes, 30 parties ; chaque page commence et finit avec un verset.

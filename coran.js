@@ -40,6 +40,7 @@ const TXT = {
 const LANGUES = { fr: 'Français', en: 'English', ar: 'العربية', es: 'Español', pt: 'Português' }, RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const lier = s => s.replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?])/g, '\u00a0');                      // la ponctuation ne passe jamais seule à la ligne ; les mots restent les mêmes
 const dire = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => v[k]);
 const borne = (x, a, b) => Math.min(b, Math.max(a, x));
 const nombre = i => String(i).padStart(2, '0');
@@ -396,9 +397,9 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
         // Le tafsir arabe explique parfois plusieurs versets d'un coup et répète alors son texte : il est écrit une seule fois, avec tous les numéros
         const groupe = l === 'ar'; if (groupe && i && textes[i - 1] === x) return;
         const r = debut + i, s = sourateDe(r), num = r - debuts[s - 1] + 1, [texte, note] = Array.isArray(x) ? x : [x]; let w = r; if (groupe) while (textes[w - debut + 1] === x) w++;
-        const au = num + w - r, lu = esc(texte).replace(/^(\d+)[.,] /, (m, c) => (+c === num ? '' : m));                 // l'édition espagnole écrit le numéro du verset : il est dans le médaillon
+        const au = num + w - r, lu = lier(esc(texte)).replace(/^(\d+)[.,] /, (m, c) => (+c === num ? '' : m));                 // l'édition espagnole écrit le numéro du verset : il est dans le médaillon
         if (num === 1 || (!i && !k)) h += `<h3>${esc(l === 'ar' ? 'سورة ' + nom(s)[0] : nom(s)[1])}${l !== 'ar' ? `<small>${esc(nom(s)[RANG_NOM[l]])}</small>` : ''}</h3>`;
-        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: w > r ? num + '-' + au : num }))}">${num}${w > r ? '<i></i>' + au : ''}</button><div><p>${lu}</p>${note ? `<details class="cr-note"><summary>${esc(t.note)}</summary>${esc(note).replace(/\n/g, '<br>')}</details>` : ''}</div></article>`;
+        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: w > r ? num + '-' + au : num }))}">${num}${w > r ? '<i></i>' + au : ''}</button><div><p>${lu}</p>${note ? `<details class="cr-note"><summary>${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}</details>` : ''}</div></article>`;
       });
     });
     corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensLecture}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: info.nom }))}<br>${dire(esc(t.source), { s: dire(esc(t.edition), { s: `<a href="https://quranenc.com/${langue}/browse/${info.cle}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
@@ -475,7 +476,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   }
   const lieu = c => (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
   function rendre({ blocs: l, sources, fini: complet }) {
-    E.citations = []; const ligne = x => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '').replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?])/g, '\u00a0');
+    E.citations = []; const ligne = x => lier(esc(x)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
     let h = '', para = '';
     const pousser = () => {
       let p = para.trim(); para = ''; const titre = p.match(/^#{1,4} (.*)/);
@@ -497,7 +498,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     const ouverte = b.nextElementSibling?.matches('.cr-citation') && b.nextElementSibling; R.querySelectorAll('.cr-citation').forEach(e => e.remove());
     citee = ouverte ? -1 : [...R.querySelectorAll('.cr-ref')].indexOf(b); if (ouverte) return;
     const c = E.citations[+b.dataset.k], x = document.createElement('span'), s = E.sources[c.s]; x.className = 'cr-citation';
-    const passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p); return `<span dir="${ar ? 'rtl' : 'ltr'}"${ar ? ' lang="ar"' : ''}>${esc(p)}</span>`; };           // un tafsir anglais cite aussi l'arabe
+    const passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p); return `<span dir="${ar ? 'rtl' : 'ltr'}"${ar ? ' lang="ar"' : ''}>${lier(esc(p))}</span>`; };           // un tafsir anglais cite aussi l'arabe
     x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(s.nom)}, ${esc(lieu(c))}</b>${c.x.split('\n').map(passage).join('')}`; b.after(x);
   }
 
