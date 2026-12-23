@@ -36,7 +36,7 @@ const versets = b => (b.a === b.b ? b.a : b.a + '-' + b.b);
 export function demande(n, langue, documents) {
   const s = sourate(n);
   return {
-    model: 'claude-sonnet-5-6', max_tokens: 16000, stream: true, output_config: { effort: 'medium' }, system: consignesSavants(langue, s.versets),
+    model: 'claude-sonnet-5-6', max_tokens: 16000, stream: true, fallbacks: 'default', output_config: { effort: 'medium' }, system: consignesSavants(langue, s.versets),
     messages: [{ role: 'user', content: [
       ...documents.map(d => ({
         type: 'document', title: d.nom, ...(d.extraits && { context: 'Extraits : ce tafsir est trop long pour être donné en entier.' }), citations: { enabled: true },
@@ -95,7 +95,7 @@ export default async function handler(req, res) {
     const { documents, complet } = await reunir(n, langue);
     if (!documents.length) { await rembourser(); return refuser(502, 'sources'); }
     const upstream = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01' },
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },      // fallbacks : si le modèle refuse à tort une sourate, un autre la reprend
       body: JSON.stringify(demande(n, langue, documents)), signal: arret.signal
     });
     if (!upstream.ok) {
@@ -107,15 +107,16 @@ export default async function handler(req, res) {
     res.setHeader('Content-Type', 'application/x-ndjson; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
     const sources = documents.map(({ nom, source, version, rtl, extraits }) => ({ nom, source, version, rtl, extraits })), blocs = []; let bloc = null, motif = '';
+    const clore = () => { if (!bloc) return; for (const c of bloc.c) dire({ c }); dire({ clos: 1 }); blocs.push(bloc); bloc = null; };
     dire({ sources });
     for await (const e of evenements(upstream.body)) {
       if (e.type === 'error') throw new Error('flux ' + (e.error && e.error.type));
       if (e.type === 'message_delta') motif = e.delta.stop_reason || motif;
-      if (e.type === 'content_block_start') bloc = e.content_block.type === 'text' ? { t: '', c: [] } : null;      // la réflexion de l'IA n'est pas transmise
+      if (e.type === 'content_block_start') { clore(); bloc = e.content_block.type === 'text' ? { t: '', c: [] } : null; }      // la réflexion de l'IA n'est pas transmise
       if (!bloc) continue;
       if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') { bloc.t += e.delta.text; dire({ t: e.delta.text }); }
       if (e.type === 'content_block_delta' && e.delta.type === 'citations_delta') { const c = citation(e.delta.citation, documents); if (c) bloc.c.push(c); }
-      if (e.type === 'content_block_stop') { for (const c of bloc.c) dire({ c }); dire({ clos: 1 }); blocs.push(bloc); bloc = null; }
+      if (e.type === 'content_block_stop') clore();
     }
     // Refusée, coupée ou sans aucune source : cette explication n'est ni validée ni gardée
     if (motif !== 'end_turn' || !blocs.some(b => b.c.length)) throw new Error('réponse écartée (' + (motif === 'end_turn' ? 'sans citation' : motif) + ')');

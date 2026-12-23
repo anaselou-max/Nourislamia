@@ -65,10 +65,13 @@ function lire(chemin, empreinte) {
   })().catch(e => { memoire.delete(chemin); throw e; }));
   return memoire.get(chemin);
 }
+// Le site a peut-être été mis à jour depuis l'ouverture : les empreintes sont relues, une seule fois pour toutes les pages demandées ensemble
+let relecture = null;
+const relire = () => relecture ||= (memoire.delete('index.json'), lire('index.json')).then(ix => { index = ix; }).finally(() => { relecture = null; });
 const blocs = new Map();                                   // blocs déjà arrivés, lisibles sans attendre
 async function bloc(dossier, page) {
-  const i = Math.ceil(page / PAR_BLOC), cle = dossier + '/' + nombre(i);
-  if (!blocs.has(cle)) blocs.set(cle, await lire(cle + '.json', index.empreintes[dossier]?.[i - 1]));
+  const i = Math.ceil(page / PAR_BLOC), cle = dossier + '/' + nombre(i), chercher = () => lire(cle + '.json', index.empreintes[dossier]?.[i - 1]);
+  if (!blocs.has(cle)) blocs.set(cle, await chercher().catch(e => { if (!e.altere) throw e; return relire().then(chercher); }));
   return blocs.get(cle);
 }
 const arrivee = (dossier, page) => blocs.get(dossier + '/' + nombre(Math.ceil(page / PAR_BLOC)))?.[(page - 1) % PAR_BLOC];
@@ -264,7 +267,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   function tournee() {
     const v = visibles(); page = v[0]; noter({ p: page }); if (v.every(n => arrivee('texte', n))) voisins(page); else assurer(page).catch(() => {});
     if (choisi >= 0) { choisi = -1; livre.eclairer(0, null); }
-    enHaut(); $('.cr-geste').classList.remove('vu'); situer(); if (vue === 'traduire') traduction(); else if (vue === 'savants') { const s = sourates(); if (!s.includes(E.savant)) savants(s[0]); }
+    enHaut(); $('.cr-geste').classList.remove('vu'); situer(); if (vue === 'traduire') traduction(); else if (vue === 'savants') { $('.cr-chips')?.remove(); $('.cr-corps').insertAdjacentHTML('afterbegin', puces(E.savant)); }
   }
   const sourates = () => { const v = visibles(), a = sourateDe(premierDe(v[0])), b = sourateDe(premierDe(v[v.length - 1] + 1) - 1); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
   function situer() {
@@ -446,15 +449,25 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   }
 
   // ── Explication des savants ──
-  let arretSavants = null;
+  let arretSavants = null, citee = -1;                     // citee : rang du numéro dont le passage est ouvert
+  // Les autres sourates de la page, à toucher : l'IA ne travaille que sur demande, jamais parce qu'on tourne la page
+  function puces(s) {
+    const l = [...new Set([s, ...sourates()])].sort((a, b) => a - b);
+    return l.length > 1 ? `<div class="cr-chips">${l.map(i => `<button data-cr="expliquer" data-s="${i}" aria-pressed="${i === s}">${esc(rtl ? nom(i)[0] : nom(i)[1])}</button>`).join('')}</div>` : '';
+  }
   async function savants(s) {
-    const corps = $('.cr-corps'), chips = sourates(), autres = chips.length > 1 && chips.includes(s) ? `<div class="cr-chips">${chips.map(i => `<button data-cr="expliquer" data-s="${i}" aria-pressed="${i === s}">${esc(rtl ? nom(i)[0] : nom(i)[1])}</button>`).join('')}</div>` : '';
-    arretSavants?.abort(); const arret = arretSavants = new AbortController(); E.savant = s; corps.scrollTop = 0;
+    const corps = $('.cr-corps'), autres = sourates().includes(s) ? puces(s) : '';
+    arretSavants?.abort(); const arret = arretSavants = new AbortController(); E.savant = s; citee = -1; corps.scrollTop = 0;
     $('#crTitre').textContent = t.savants;
     corps.innerHTML = `${autres}<h3>${esc(rtl ? 'سورة ' + nom(s)[0] : nom(s)[1])}<small>${esc(rtl ? dire(t.versets, { n: index.sourates[s - 1].v }) : sens(s) + ', ' + dire(t.versets, { n: index.sourates[s - 1].v }))}</small></h3><p class="cr-attente" role="status">${esc(t.lecture)}</p><div class="cr-savants" lang="${langue}"></div>`;
     const zone = $('.cr-savants');
     try {
-      await expliquer({ s, langue, signal: arret.signal, sur: d => { if (vue === 'savants' && E.savant === s && !fini) { $('.cr-attente')?.remove(); zone.innerHTML = rendre(d); } } });
+      await expliquer({ s, langue, signal: arret.signal, sur: d => {
+        if (vue !== 'savants' || E.savant !== s || fini) return;
+        const numeros = () => [...zone.querySelectorAll('.cr-ref')], f = numeros().indexOf(document.activeElement);
+        $('.cr-attente')?.remove(); zone.innerHTML = rendre(d); const l = numeros();      // la suite s'écrit sans refermer le passage que le lecteur a ouvert
+        if (l[citee]) citer(l[citee]); l[f]?.focus({ preventScroll: true });
+      } });
     } catch (e) {
       if (arret.signal.aborted || fini) return; console.error('[coran]', e); $('.cr-attente')?.remove();
       zone.innerHTML = `<div class="cr-avis"><p>${esc(e.dit || t.panne)}</p><button class="cr-plein" data-cr="encoresavants">${esc(t.encore)}</button></div>`;
@@ -462,18 +475,27 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   }
   const lieu = c => (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
   function rendre({ blocs: l, sources, fini: complet }) {
-    E.citations = []; const ligne = x => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    E.citations = []; const ligne = x => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '').replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?])/g, '\u00a0');
     let h = '', para = '';
-    const pousser = () => { const p = para.trim(); if (p) h += p.startsWith('## ') ? `<h4>${p.slice(3)}</h4>` : `<p>${p.replace(/\n/g, '<br>')}</p>`; para = ''; };
+    const pousser = () => {
+      let p = para.trim(); para = ''; const titre = p.match(/^#{1,4} (.*)/);
+      if (titre) { h += `<h4>${titre[1]}</h4>`; p = p.slice(titre[0].length).trim(); }
+      if (p) h += `<p>${p.replace(/\n/g, '<br>')}</p>`;
+    };
     for (const b of l) {
-      const morceaux = b.t.split(/\n{2,}|\n(?=## )/); morceaux.forEach((m, i) => { if (i) pousser(); para += ligne(m); });
-      for (const c of b.c || []) { let k = E.citations.findIndex(x => x.s === c.s && x.a === c.a && x.b === c.b); if (k < 0) k = E.citations.push(c) - 1; para = para.replace(/\s+$/, '') + `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(sources[c.s].nom + ', ' + lieu(c))}">${k + 1}</button> `; }
+      const morceaux = b.t.split(/\n{2,}|\n(?=#{1,4} )/); morceaux.forEach((m, i) => { if (i) pousser(); para += (/<\/button>(<\/span>)?$/.test(para) && /^[\p{L}\p{N}«“(]/u.test(m) ? ' ' : '') + ligne(m); });
+      for (const c of b.c || []) {
+        let k = E.citations.findIndex(x => x.s === c.s && x.a === c.a && x.b === c.b); if (k < 0) k = E.citations.push(c) - 1;
+        const numero = `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(sources[c.s].nom + ', ' + lieu(c))}">${k + 1}</button>`, avant = para.replace(/\s+$/, ''), mot = avant.match(/[^\s<>]+$/);
+        para = mot ? avant.slice(0, mot.index) + `<span class="cr-lie">${mot[0]}${numero}</span>` : avant + numero;      // le numéro ne quitte pas le dernier mot de sa phrase
+      }
     }
     pousser(); E.sources = sources;
     return h + (complet ? `<div class="cr-credit"><p>${esc(t.methode)}</p><p><b>${esc(t.references)}</b></p><ul>${sources.map(x => `<li>${esc(x.nom)}${x.extraits ? ' (' + esc(t.extraits) + ')' : ''}<br><small>${esc(x.version ? dire(t.edition, { s: x.source, v: x.version }) : x.source)}</small></li>`).join('')}</ul></div>` : '');
   }
   function citer(b) {
-    const ouverte = b.nextElementSibling?.matches('.cr-citation') && b.nextElementSibling; R.querySelectorAll('.cr-citation').forEach(e => e.remove()); if (ouverte) return;
+    const ouverte = b.nextElementSibling?.matches('.cr-citation') && b.nextElementSibling; R.querySelectorAll('.cr-citation').forEach(e => e.remove());
+    citee = ouverte ? -1 : [...R.querySelectorAll('.cr-ref')].indexOf(b); if (ouverte) return;
     const c = E.citations[+b.dataset.k], x = document.createElement('span'), s = E.sources[c.s]; x.className = 'cr-citation';
     const passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p); return `<span dir="${ar ? 'rtl' : 'ltr'}"${ar ? ' lang="ar"' : ''}>${esc(p)}</span>`; };           // un tafsir anglais cite aussi l'arabe
     x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(s.nom)}, ${esc(lieu(c))}</b>${c.x.split('\n').map(passage).join('')}`; b.after(x);

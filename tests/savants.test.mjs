@@ -55,12 +55,20 @@ test('l\'explication arrive au fil de l\'écriture, avec les passages exacts des
 });
 test('l\'IA reçoit les tafsirs comme documents à citer, et des consignes fermées', async () => {
   await appeler('?sourate=113&langue=ar&system=PIRATE'); const [{ o }] = vers('anthropic'), b = JSON.parse(o.body), docs = b.messages[0].content.slice(0, -1);
-  assert.equal(b.model, 'claude-sonnet-5-6'); assert.deepEqual(b.output_config, { effort: 'medium' }); assert.ok(b.stream); assert.equal(b.temperature, undefined); assert.equal(b.thinking, undefined);
+  assert.equal(b.model, 'claude-sonnet-5-6'); assert.deepEqual(b.output_config, { effort: 'medium' }); assert.ok(b.stream); assert.equal(b.fallbacks, 'default'); assert.equal(o.headers['anthropic-beta'], 'server-side-fallback-2026-07-01'); assert.equal(b.temperature, undefined); assert.equal(b.thinking, undefined);
   assert.equal(docs.length, SOURCES.ar.length); assert.ok(docs.every(d => d.citations.enabled === true && d.source.type === 'content'));
   assert.equal(docs[0].title, 'المختصر في التفسير'); assert.equal(docs[0].source.content[2].text, '[3] Sens du verset 3.');
   assert.match(b.system, /rien d'autre/); assert.match(b.system, /أجب باللغة العربية/); assert.ok(!o.body.includes('PIRATE'));
   assert.equal(b.messages[0].content.at(-1).text, 'Explique la sourate 113, Al-Falaq, 5 versets.');
   assert.equal(demande(2, 'fr', []).system.includes('cinq ou six parties'), true);
+});
+test('un autre modèle prend la suite au milieu de la réponse : le texte se poursuit, rien ne se perd', async () => {
+  const relais = [{ type: 'content_block_start', index: 3, content_block: { type: 'fallback', from: { model: 'a' }, to: { model: 'b' } } }, { type: 'content_block_stop', index: 3 }];
+  for (const debut of [REPONSE, REPONSE.slice(0, -1)]) {       // le bloc en cours est fermé avant le relais, ou non
+    ia = () => flux([...debut, ...relais, ...bloc(4, ' Fin.', [1, 0, 1]), ...fin()]); const { lignes: l } = await appeler('?sourate=112&langue=pt');
+    assert.equal(l.filter(x => x.t).map(x => x.t).join(''), 'La sourate affirme l’unicité d’Allah.\n\n## Suite\nفقرة ثانية. Fin.');
+    assert.equal(l.filter(x => x.clos).length, 3); assert.equal(l.filter(x => x.c).length, 3); assert.deepEqual(l.at(-1), { fin: 1 });
+  }
 });
 test('une explication déjà écrite est rendue telle quelle, sans payer l\'IA', async () => {
   avecBase(); table = () => J([{ corps: '{"sources":[]}\n{"fin":1}\n' }]);
