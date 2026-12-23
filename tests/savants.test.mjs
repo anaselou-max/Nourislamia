@@ -161,5 +161,9 @@ test('chaque numéro ouvre le passage qui appuie sa phrase', async () => {
   assert.deepEqual(numeros, [[0], [], [1], [0], [2], [3, 4]]);                    // même tafsir et même verset, mais un autre passage : un autre numéro
   assert.deepEqual(lus, [['passage d’Ibn Abbas'], [], ['passage de Mujahid'], ['passage d’Ibn Abbas'], ['un\ndeux'], ['un', 'un']]);
   assert.deepEqual(citations.map(x => [x.s, x.a, x.b]), [[3, 2, 2], [3, 2, 2], [3, 2, 2], [3, 4, 4], [1, 4, 4]]);
+  const nom = numeroter([{ t: 'سألوا رسول الله', c: [c('نص')] }, { t: ' ﷺ عن نسب ربه', c: [] }, { t: '\n\nثم', c: [] }]);      // la formule reste avec le nom du Prophète, le numéro vient après
+  assert.deepEqual(nom.textes, ['سألوا رسول الله ﷺ', ' عن نسب ربه', '\n\nثم']); assert.deepEqual(nom.numeros, [[0], [], []]);
+  const suite = numeroter([{ t: 'de juifs', c: [c('a')] }, { t: '.\n\n## Titre', c: [] }, { t: 'les pieux', c: [c('b')] }, { t: ' (3 à 5). Puis', c: [] }, { t: 'Son égal', c: [c('d')] }, { t: ' : ni semblable', c: [] }, { t: 'سؤدده', c: [c('e')] }, { t: '، أي في سيادته', c: [] }, { t: 'puis', c: [c('f')] }, { t: ' « Allah »', c: [] }]);
+  assert.deepEqual(suite.textes, ['de juifs.', '\n\n## Titre', 'les pieux (3 à 5).', ' Puis', 'Son égal :', ' ni semblable', 'سؤدده،', ' أي في سيادته', 'puis', ' « Allah »']);      // la ponctuation aussi : ouvert, le passage ne la laisse pas seule en dessous
   assert.equal(blocs[4].c[0].x, 'un');                                           // la réponse reçue n'est pas modifiée : elle est relue à chaque morceau
 });

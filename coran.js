@@ -40,7 +40,7 @@ const TXT = {
 const LANGUES = { fr: 'Français', en: 'English', ar: 'العربية', es: 'Español', pt: 'Português' }, RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const lier = s => s.replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?])/g, '\u00a0');                      // la ponctuation ne passe jamais seule à la ligne ; les mots restent les mêmes
+const lier = s => s.replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?ﷺ])/g, '\u00a0');                      // la ponctuation ne passe jamais seule à la ligne ; les mots restent les mêmes
 const dire = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => v[k]);
 const borne = (x, a, b) => Math.min(b, Math.max(a, x));
 const nombre = i => String(i).padStart(2, '0');
@@ -474,19 +474,19 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
       zone.innerHTML = `<div class="cr-avis"><p>${esc(e.dit || t.panne)}</p><button class="cr-plein" data-cr="encoresavants">${esc(t.encore)}</button></div>`;
     }
   }
-  const lieu = c => (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
+  const lieu = (c, sources) => sources[c.s].nom + (rtl ? '، ' : ', ') + (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
   function rendre({ blocs: l, sources, fini: complet }) {
-    const { citations, numeros } = numeroter(l), ligne = x => lier(esc(x)).replace(/(\p{L})'/gu, '$1’').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
+    const { textes, citations, numeros } = numeroter(l), ligne = x => lier(esc(x)).replace(/(\p{L})'/gu, '$1’').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
     let h = '', para = '';
     const pousser = () => {
       let p = para.trim(); para = ''; const titre = p.match(/^#{1,4} (.*)/);
       if (titre) { h += `<h4>${titre[1]}</h4>`; p = p.slice(titre[0].length).trim(); }
       if (p) h += `<p>${p.replace(/\n/g, '<br>')}</p>`;
     };
-    l.forEach((b, i) => {
-      const morceaux = b.t.split(/\n{2,}|\n(?=#{1,4} )/); morceaux.forEach((m, i) => { if (i) pousser(); para += (/<\/button>(<\/span>)?$/.test(para) && /^[\p{L}\p{N}«“(]/u.test(m) ? ' ' : '') + ligne(m); });
-      for (const k of numeros[i]) {
-        const c = citations[k], numero = `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(sources[c.s].nom + ', ' + lieu(c))}">${k + 1}</button>`, avant = para.replace(/\s+$/, ''), mot = avant.match(/[^\s<>]+$/);
+    numeros.forEach((n, i) => {
+      const morceaux = textes[i].split(/\n{2,}|\n(?=#{1,4} )/); morceaux.forEach((m, j) => { if (j) pousser(); para += (/<\/button>(<\/span>)?$/.test(para) && /^[\p{L}\p{N}«“(]/u.test(m) ? ' ' : '') + ligne(m); });
+      for (const k of n) {
+        const c = citations[k], numero = `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(lieu(c, sources))}">${k + 1}</button>`, avant = para.replace(/\s+$/, ''), mot = avant.match(/[^\s<>]+$/);
         para = mot ? avant.slice(0, mot.index) + `<span class="cr-lie">${mot[0]}${numero}</span>` : avant + numero;      // le numéro ne quitte pas le dernier mot de sa phrase
       }
     });
@@ -496,9 +496,9 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   function citer(b) {
     const ouverte = b.nextElementSibling?.matches('.cr-citation') && b.nextElementSibling; R.querySelectorAll('.cr-citation').forEach(e => e.remove());
     citee = ouverte ? -1 : [...R.querySelectorAll('.cr-ref')].indexOf(b); if (ouverte) return;
-    const c = E.citations[+b.dataset.k], x = document.createElement('span'), s = E.sources[c.s]; x.className = 'cr-citation';
+    const c = E.citations[+b.dataset.k], x = document.createElement('span'); x.className = 'cr-citation';
     const passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p); return `<span dir="${ar ? 'rtl' : 'ltr'}"${ar ? ' lang="ar"' : ''}>${lier(esc(p))}</span>`; };           // un tafsir anglais cite aussi l'arabe
-    x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(s.nom)}, ${esc(lieu(c))}</b>${c.x.split('\n').map(passage).join('')}`; b.after(x);
+    x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(lieu(c, E.sources))}</b>${c.x.split('\n').map(passage).join('')}`; b.after(x);
   }
 
   E.creer = null;
@@ -522,7 +522,9 @@ export function numeroter(blocs) {
     }
     return lieux.map(({ l, ...c }) => { c.x = l.join('\n'); const k = citations.findIndex(y => ensemble(y, c) && y.x === c.x); return k < 0 ? citations.push(c) - 1 : k; });
   });
-  return { citations, numeros };
+  const textes = blocs.map(b => b.t);                                           // le numéro vient après « ﷺ », le numéro du verset et la ponctuation
+  textes.forEach((x, i) => { const f = i && x.match(/^(?:[ \u00a0]?(?:ﷺ|\([^()]{1,24}\)|[.,;:!?…»”)\]،؛؟]+))+/); if (f) { textes[i - 1] += f[0]; textes[i] = x.slice(f[0].length); } });
+  return { textes, citations, numeros };
 }
 
 // L'explication arrive d'un bloc si elle est déjà connue, sinon au fil de l'écriture (une ligne JSON par morceau)
