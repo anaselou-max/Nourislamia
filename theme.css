@@ -81,16 +81,18 @@
   /* Frise d'étoiles et de croix, tirée du moucharabieh */
   --frieze:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M16 8 13.660 10.340V13.660H10.340L8 16 5.660 13.660H2.340V10.340L0 8 2.340 5.660V2.340H5.660L8 0 10.340 2.340H13.660V5.660Z' fill='none' stroke='%2332665C' stroke-width='1.100'/%3E%3Ccircle cx='8' cy='8' r='1.300' fill='%2332665C'/%3E%3C/svg%3E");
 }
-/* Chaque écriture a sa police et son interligne, dans l'interface comme dans une réponse ou une traduction isolée */
-:lang(ar){--read:'Readex Latin','Naskh','Readex Pro',system-ui,sans-serif;--haut:1.85}
-:lang(ur){--ui:'Readex Latin','Vazirmatn',system-ui,sans-serif;--kufi:'Reem Kufi','Vazirmatn',sans-serif;--read:'Readex Latin','Nastaliq','Vazirmatn',serif;--haut:2.35}
-:lang(fa){--ui:'Readex Latin','Vazirmatn',system-ui,sans-serif;--kufi:'Reem Kufi','Vazirmatn',sans-serif;--read:var(--ui);--haut:2}
-:lang(bn),:lang(hi){--ui:'Readex Pro','Anek',system-ui,sans-serif;--kufi:var(--ui);--read:'Readex Latin','Anek','Naskh',system-ui,sans-serif;--haut:1.8}
-:lang(ru),:lang(ha),:lang(bm),:lang(snk){--ui:'Onest','Readex Pro',system-ui,sans-serif;--kufi:var(--ui);--read:'Onest','Naskh',system-ui,sans-serif;--haut:1.8}
-:lang(zh-Hans){--ui:'Readex Latin',var(--hans);--kufi:var(--ui);--read:'Readex Latin','Naskh',var(--hans);--haut:1.9}
-:lang(zh-Hant){--ui:'Readex Latin',var(--hant);--kufi:var(--ui);--read:'Readex Latin','Naskh',var(--hant);--haut:1.9}
+/* Chaque écriture a sa police et son interligne, dans l'interface comme dans une réponse ou une traduction isolée.
+   Le coufique des titres écrit de la même façon les « ہ » et « ھ » de l'ourdou : il est réservé au latin et à l'arabe */
+:is(:lang(fr),:lang(en),:lang(es),:lang(pt),:lang(id),:lang(ms),:lang(sw),:lang(tr),:lang(de),:lang(nl),:lang(it)){--ui:'Readex Pro',system-ui,sans-serif;--kufi:'Reem Kufi','Readex Pro',sans-serif;--gap:.14em;--read:'Readex Latin','Naskh','Readex Pro',system-ui,sans-serif;--haut:1.85}
+:lang(ar){--ui:'Readex Pro',system-ui,sans-serif;--kufi:'Reem Kufi','Readex Pro',sans-serif;--gap:.14em;--read:'Readex Latin','Naskh','Readex Pro',system-ui,sans-serif;--haut:1.85}
+:lang(ur){--ui:'Readex Latin','Vazirmatn',system-ui,sans-serif;--kufi:var(--ui);--gap:0em;--read:'Readex Latin','Nastaliq','Vazirmatn',serif;--haut:2.35}
+:lang(fa){--ui:'Readex Latin','Vazirmatn',system-ui,sans-serif;--kufi:var(--ui);--gap:0em;--read:var(--ui);--haut:2}
+:lang(bn),:lang(hi){--ui:'Readex Pro','Anek',system-ui,sans-serif;--kufi:var(--ui);--gap:0em;--read:'Readex Latin','Anek','Naskh',system-ui,sans-serif;--haut:1.8}
+:lang(ru),:lang(ha),:lang(bm),:lang(snk){--ui:'Onest','Readex Pro',system-ui,sans-serif;--kufi:var(--ui);--gap:0em;--read:'Onest','Naskh',system-ui,sans-serif;--haut:1.8}
+:lang(zh-Hans){--ui:'Readex Latin',var(--hans);--kufi:var(--ui);--gap:0em;--read:'Readex Latin','Naskh',var(--hans);--haut:1.9}
+:lang(zh-Hant){--ui:'Readex Latin',var(--hant);--kufi:var(--ui);--gap:0em;--read:'Readex Latin','Naskh',var(--hant);--haut:1.9}
 :lang(nqo){--ui:'NKo','Noto Sans NKo',system-ui,sans-serif;--read:var(--ui);--haut:2}
-:lang(ur) :is(.m-ai-b,.m-user-b,.detail-text,.detail-trad,.cat-intro,.hadiths-intro,.src-card-desc,.verset-sens),:is(.m-ai-b,.m-user-b,.detail-text,.detail-trad,.cat-intro,.hadiths-intro,.src-card-desc,.verset-sens):lang(ur){font-size:1.12rem}
+:is(.m-ai-b,.m-user-b,.detail-text,.detail-trad,.cat-intro,.hadiths-intro,.src-card-desc,.verset-sens):lang(ur){font-size:1.12rem}
 html,body{height:100vh;height:100dvh;overflow:hidden}
 /* Première visite dans une autre langue que le français : la page n'apparaît qu'avec ses textes, sans clignoter */
 .attente body{visibility:hidden}
@@ -528,7 +530,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 #accOverlay .acc .lnk{font-family:var(--ui);font-weight:500;font-size:.95rem;min-height:48px}
 #accOverlay .acc-note{font-size:.92rem}
 
-.toast{position:fixed;z-index:300;bottom:116px;left:50%;max-width:calc(100vw - 32px);transform:translate(-50%,8px);padding:12px 18px;border-radius:var(--r);background:var(--ink);color:var(--on-ink);font-size:.92rem;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s;pointer-events:none}
+.toast{position:fixed;z-index:300;bottom:116px;left:50%;width:max-content;max-width:min(calc(100vw - 32px),34rem);transform:translate(-50%,8px);padding:12px 18px;border-radius:var(--r);background:var(--ink);color:var(--on-ink);font-size:.92rem;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s;pointer-events:none}
 .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .2s,transform .2s,visibility 0s}
 .s-overlay{display:none;position:fixed;inset:0;background:var(--veil);z-index:49}
 .s-overlay.open{display:block}

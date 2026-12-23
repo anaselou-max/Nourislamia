@@ -1,0 +1,731 @@
+{
+ "ui": {
+  "titre": "Hadj en oemra",
+  "sous": "Stap voor stap, volgens de Koran en de authentieke Soenna",
+  "commencer": "Beginnen",
+  "reprendre": "Verder bij stap {n}",
+  "guides": "De twee gidsen",
+  "liste": "Stappen",
+  "etape": "Stap {n} van {m}",
+  "suivante": "Volgende stap",
+  "precedente": "Vorige stap",
+  "terminer": "Voltooien",
+  "masquer": "Verbergen",
+  "retour": "Terug",
+  "taille": "Vergroten of verkleinen",
+  "ou": "Waar",
+  "quand": "Wanneer",
+  "fais": "Wat je doet",
+  "evite": "Wat je vermijdt",
+  "dis": "Wat je zegt",
+  "savoir": "Goed om te weten",
+  "lequel": "Welke is jouw miqat?",
+  "avis": "Mening van de geleerden",
+  "pratique": "Praktisch advies",
+  "voir": "‘{t}’ opnieuw bekijken",
+  "source": "Bronnen",
+  "sens": "Betekenis",
+  "hadith": "{l} {n}",
+  "verset": "Koran {v}",
+  "sahih": "Authentieke hadith (sahih)",
+  "hasan": "Goede hadith (hasan)",
+  "selon": "{d}, volgens {p}",
+  "traduit": "Betekenis uit het Arabisch vertaald voor Nour Islamia. De Arabische tekst blijft leidend.",
+  "traduction": "Vertaling van de betekenis: {t}.",
+  "ouvrir": "Controleren op sunnah.com",
+  "tour": "Draai het model met je vinger",
+  "echelle": "Vereenvoudigd model, niet op schaal",
+  "maquette": "Reliëfmodel van de heilige plaatsen",
+  "annuler": "Ongedaan maken",
+  "recommencer": "Opnieuw beginnen",
+  "sur": "{n} van 7",
+  "sources": "Waar komen deze teksten vandaan?",
+  "qui": [
+   "Man",
+   "Vrouw"
+  ],
+  "methode": [
+   "Bij elke handeling staat de bron: een vers uit de Koran of een hadith. Tik erop om de Arabische tekst en de betekenis te lezen.",
+   "De hadiths komen van al-Boekhari en Moeslim, en uit vier andere boeken wanneer een hadithgeleerde ze als authentiek of goed heeft beoordeeld.",
+   "Wat niet op een directe tekst rust, is aangegeven: ‘Mening van de geleerden’ of ‘Praktisch advies’.",
+   "Vraag voor je persoonlijke situatie een geleerde."
+  ]
+ },
+ "livres": {
+  "bukhari": "Al-Boekhari",
+  "muslim": "Moeslim",
+  "nasai": "An-Nasa'i",
+  "abudawud": "Aboe Dawoed",
+  "tirmidhi": "At-Tirmidhi",
+  "ibnmajah": "Ibn Madja"
+ },
+ "juges": {
+  "Al-Albani": "Al-Albani",
+  "Darussalam": "de uitgave Darussalam"
+ },
+ "compteurs": {
+  "tours": [
+   "Je zeven ronden",
+   "Ronde voltooid",
+   "Zeven ronden: je tawaf is compleet."
+  ],
+  "say": [
+   "Je zeven tochten",
+   "Tocht voltooid",
+   "Zeven tochten: je sa'i is compleet."
+  ],
+  "sughra": [
+   "Kleine djamra",
+   "Steentje geworpen",
+   "Zeven steentjes. Loop een stukje verder en roep Allah aan."
+  ],
+  "wusta": [
+   "Middelste djamra",
+   "Steentje geworpen",
+   "Zeven steentjes. Loop een stukje verder en roep Allah aan."
+  ],
+  "aqaba": [
+   "Al-Aqaba",
+   "Steentje geworpen",
+   "Zeven steentjes. Loop verder zonder te blijven staan."
+  ]
+ },
+ "lieux": {
+  "hulayfa": [
+   "Dhoel-Hoelayfa",
+   "Voor wie uit Medina komt."
+  ],
+  "juhfa": [
+   "Al-Djoehfa",
+   "Voor wie uit Sham (Syrië) of Egypte komt."
+  ],
+  "irq": [
+   "Dhatu Irq",
+   "Voor wie uit Irak komt."
+  ],
+  "qarn": [
+   "Qarn al-Manazil",
+   "Voor wie uit de Nadjd komt."
+  ],
+  "yalamlam": [
+   "Yalamlam",
+   "Voor wie uit Jemen komt."
+  ],
+  "kaaba": [
+   "De Kaaba",
+   "Het huis van Allah, waarnaar alle moslims zich in het gebed richten."
+  ],
+  "safa": [
+   "As-Safa",
+   "De heuvel waar de sa'i begint."
+  ],
+  "marwa": [
+   "Al-Marwa",
+   "De heuvel waar de zevende tocht eindigt."
+  ],
+  "pierre": [
+   "De Zwarte Steen",
+   "Op de oostelijke hoek van de Kaaba. Elke ronde begint en eindigt hier."
+  ],
+  "yemenite": [
+   "De Jemenitische hoek",
+   "De laatste hoek vóór de Zwarte Steen. Je raakt hem aan met de hand."
+  ],
+  "hijr": [
+   "De Hidjr",
+   "De ruimte achter de halfronde muur. Hij hoort bij de Kaaba: loop er buitenom."
+  ],
+  "porte": [
+   "De deur van de Kaaba",
+   "Vlak bij de Zwarte Steen, ruim twee meter boven de grond."
+  ],
+  "maqamlieu": [
+   "Maqam Ibrahim",
+   "De steen waarop Ibrahim stond toen hij de Kaaba bouwde, onder een kleine glazen koepel."
+  ],
+  "zamzam": [
+   "Zamzam",
+   "De bron die ontsprong voor Hadjar en Isma'il. Het water is overal in de moskee te vinden."
+  ],
+  "reperes": [
+   "De groene tekens",
+   "Ze markeren de bodem van de oude vallei. Mannen versnellen daar hun pas."
+  ],
+  "mecque": [
+   "Mekka",
+   "Hier verricht je de oemra, en later de tawaf al-ifada en de afscheidstawaf."
+  ],
+  "mina": [
+   "Mina",
+   "De vallei van de tenten: op de 8e, daarna van de 10e tot de 13e."
+  ],
+  "muzdalifa": [
+   "Moezdalifa",
+   "De overnachting van de 9e op de 10e."
+  ],
+  "arafat": [
+   "Arafat",
+   "De vlakte van de 9e, het hart van de hadj."
+  ],
+  "tentes": [
+   "De tenten van Mina",
+   "Hier slapen de pelgrims. Onthoud het nummer van je kamp."
+  ],
+  "rahma": [
+   "Djabal ar-Rahma",
+   "De heuvel van de barmhartigheid. Hem beklimmen wordt niet gevraagd."
+  ],
+  "namira": [
+   "Namira-moskee",
+   "Hier wordt de preek gehouden. Een deel ervan ligt buiten Arafat."
+  ],
+  "limites": [
+   "Grens van Arafat",
+   "Aangegeven met borden. Blijf erbinnen."
+  ],
+  "machar": [
+   "Al-Mash'ar al-Haram",
+   "Waar de Profeet ﷺ stond om Allah aan te roepen."
+  ],
+  "aqaba": [
+   "Al-Aqaba",
+   "De grote djamra, het dichtst bij Mekka."
+  ],
+  "wusta": [
+   "Middelste djamra",
+   "De tweede van de drie."
+  ],
+  "sughra": [
+   "Kleine djamra",
+   "De eerste, het verst van Mekka."
+  ],
+  "verslamecque": [
+   "Mekka, aan je linkerhand",
+   ""
+  ],
+  "versmina": [
+   "Mina, aan je rechterhand",
+   ""
+  ]
+ },
+ "paroles": {
+  "omra": [
+   "Labbayka 'oemratan",
+   "Hier ben ik tot Uw dienst, voor een oemra."
+  ],
+  "condition": [
+   "Allahoemma mahilli haythoe habastani",
+   "O Allah, ik beëindig mijn ihram op de plaats waar U mij tegenhoudt."
+  ],
+  "talbiya": [
+   "Labbayka Allahoemma labbayk, labbayka la sharika laka labbayk, innal-hamda wan-ni'mata laka wal-moelk, la sharika lak",
+   "Hier ben ik tot Uw dienst, o Allah, hier ben ik. Hier ben ik, U hebt geen deelgenoot, hier ben ik. Voorwaar, de lof, de gunst en de heerschappij behoren U toe. U hebt geen deelgenoot."
+  ],
+  "entrer": [
+   "Allahoemmaftah li abwaba rahmatik",
+   "O Allah, open voor mij de poorten van Uw barmhartigheid."
+  ],
+  "sortir": [
+   "Allahoemma inni as'aloeka min fadlik",
+   "O Allah, ik vraag U van Uw gunst."
+  ],
+  "takbir": [
+   "Allahoe akbar",
+   "Allah is groter dan alles."
+  ],
+  "coins": [
+   "Rabbana atina fid-doenya hasanatan wa fil-akhirati hasanatan wa qina 'adhaban-nar",
+   "Onze Heer, schenk ons de goede (gunsten) in dit leven en de goede (gunsten) in het hiernamaals, en bescherm ons tegen de kwellingen van het vuur."
+  ],
+  "maqam": [
+   "Wattakhidhoe min maqami Ibrahima moesalla",
+   "neem voor jouw (mensen) de plek van Ibraahiem als een gebedsplaats"
+  ],
+  "safa": [
+   "Innas-Safa wal-Marwata min sha'a'irillah.\nAbda'oe bima bada'allahoe bih",
+   "Waarlijk! As-Safa en Al-Marwa zijn symbolen van Allah.\nIk begin met wat Allah als eerste noemt."
+  ],
+  "dhikr": [
+   "La ilaha illallahoe wahdahoe la sharika lah, lahoel-moelkoe wa lahoel-hamdoe wa hoewa 'ala koelli shay'in qadir. La ilaha illallahoe wahdah, andjaza wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+   "Er is geen god dan Allah, de Enige, Hij heeft geen deelgenoot. Hem behoort de heerschappij, Hem komt de lof toe, en Hij heeft macht over alles. Er is geen god dan Allah, de Enige. Hij is Zijn belofte nagekomen, heeft Zijn dienaar geholpen en heeft alleen de bondgenoten verslagen."
+  ],
+  "hajj": [
+   "Labbayka Allahoemma labbayka bil-hadj",
+   "Hier ben ik tot Uw dienst, o Allah, hier ben ik voor de hadj."
+  ],
+  "arafat": [
+   "La ilaha illallah, wahdahoe la sharika lah, lahoel-moelkoe wa lahoel-hamd, wa hoewa 'ala koelli shay'in qadir",
+   "Er is geen god dan Allah, de Enige, Hij heeft geen deelgenoot. Hem behoort de heerschappij, Hem komt de lof toe, en Hij heeft macht over alles."
+  ],
+  "egorger": [
+   "Bismillahi wallahoe akbar",
+   "In de naam van Allah, en Allah is groter dan alles."
+  ],
+  "retour": [
+   "La ilaha illallahoe wahdahoe la sharika lah, lahoel-moelkoe wa lahoel-hamdoe wa hoewa 'ala koelli shay'in qadir. Ayiboena ta'iboena 'abidoena sadjidoena li Rabbina hamidoen, sadaqallahoe wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+   "Er is geen god dan Allah, de Enige, Hij heeft geen deelgenoot. Hem behoort de heerschappij, Hem komt de lof toe, en Hij heeft macht over alles. Wij keren terug, berouwvol, aanbiddend, neerknielend en onze Heer lovend. Allah is Zijn belofte nagekomen, heeft Zijn dienaar geholpen en heeft alleen de bondgenoten verslagen."
+  ]
+ },
+ "guides": {
+  "omra": {
+   "titre": "De oemra",
+   "sous": "8 stappen, in enkele uren",
+   "fin": "Moge Allah je oemra aanvaarden.",
+   "etapes": [
+    {
+     "t": "Je voorbereiden bij de miqat",
+     "ou": "Bij de miqat op je route: de grens die je niet zonder ihram overschrijdt.",
+     "q": "Het hele jaar, voordat je in ihram gaat.",
+     "g": [
+      "Doe het voor Allah alleen: de intentie zit in het hart.",
+      "Zoek uit welke miqat op je route ligt. Woon je tussen de miqat en Mekka, begin dan vanaf je huis.",
+      "Neem de grote wassing (ghusl). Ook een vrouw die ongesteld is of nabloedt na een bevalling doet dit.",
+      "Man: parfumeer je lichaam als je wilt, vóór de ihram en niet erna. Parfumeer de ihramdoeken niet.",
+      "Man: knoop de izar om je middel, leg de rida over je schouders, draag sandalen en laat je hoofd onbedekt.",
+      "Vrouw: houd je gewone, ruime kleding aan, zonder nikab en zonder handschoenen."
+     ],
+     "n": [
+      "Met het vliegtuig? Neem de ghusl en kleed je om vóór vertrek. De miqat wordt aan boord aangekondigd: ga op dat moment in ihram.",
+      "Een oemra in de ramadan heeft dezelfde beloning als een hadj.",
+      "Van de ene oemra tot de volgende worden de zonden ertussen uitgewist.",
+      "Ben je al in Mekka? Verlaat het heilige gebied om in ihram te gaan, bijvoorbeeld bij at-Tan'im."
+     ]
+    },
+    {
+     "t": "In ihram gaan",
+     "ou": "Bij de miqat, niet erna.",
+     "q": "Wanneer je op weg gaat naar Mekka.",
+     "g": [
+      "Maak in je hart de intentie voor de oemra en spreek die bij het vertrek hardop uit.",
+      "Begin meteen met de talbiya en herhaal haar de hele weg.",
+      "Man: verhef je stem.",
+      "Vrees je ziekte of een belemmering? Voeg de voorwaarde hieronder toe."
+     ],
+     "d": [
+      "Bij het ingaan van de ihram",
+      "Alleen als je een belemmering vreest",
+      "Meteen daarna, en dan de hele weg"
+     ],
+     "n": [
+      "Is het tijd voor het gebed, bid dan eerst: de Profeet ﷺ bad het middaggebed en begon daarna met de talbiya.",
+      "Twee rak'a speciaal voor de ihram: de geleerden verschillen van mening.",
+      "Vrouwen zeggen de talbiya zacht.",
+      "Ook een vrouw die ongesteld is gaat in ihram, en wacht met de tawaf tot zij rein is."
+     ]
+    },
+    {
+     "t": "De verboden van de ihram",
+     "ou": "Overal, zodra je in ihram bent.",
+     "q": "Tot het knippen van het haar.",
+     "g": [
+      "Echtelijke gemeenschap, zonden en ruzie.",
+      "Trouwen, iemand uithuwelijken of een huwelijksaanzoek doen.",
+      "Haar knippen of scheren. De geleerden voegen lichaamshaar en nagels toe.",
+      "Parfum gebruiken, op je lichaam of op je kleding.",
+      "Jagen.",
+      "Man: je hoofd bedekken, een hemd, een broek of leren sokken dragen.",
+      "Vrouw: een nikab of handschoenen dragen."
+     ],
+     "n": [
+      "Vergeten of niet geweten? Trek het kledingstuk uit, was het parfum af en ga verder.",
+      "Moet je je hoofd scheren vanwege hoofdpijn of ziekte? Vast drie dagen, voed zes behoeftigen of offer een schaap.",
+      "Je wassen, ook je hoofd, en schuilen voor de zon is toegestaan."
+     ]
+    },
+    {
+     "t": "De Heilige Moskee binnengaan",
+     "ou": "In Mekka, via elke poort die je wilt.",
+     "q": "Zodra je aankomt, overdag of 's nachts.",
+     "g": [
+      "Neem als je kunt de ghusl voordat je Mekka binnengaat.",
+      "Verricht de woedoe: de Profeet ﷺ begon daarmee en verrichtte daarna de tawaf.",
+      "Ga binnen met je rechtervoet en zeg de smeekbede.",
+      "Stop met de talbiya en ga rechtstreeks naar de tawaf."
+     ],
+     "d": [
+      "Bij het binnengaan van de moskee"
+     ],
+     "n": [
+      "Stoppen met de talbiya bij het binnengaan van het heilige gebied of bij het begin van de tawaf: beide meningen bestaan.",
+      "Er is geen bijzondere tekst overgeleverd voor bij de Kaaba. Roep Allah aan met je eigen woorden."
+     ]
+    },
+    {
+     "t": "De tawaf",
+     "ou": "Rond de Kaaba.",
+     "q": "Zodra je binnen bent, met woedoe.",
+     "g": [
+      "Man: haal de rida onder je rechteroksel door en leg hem over je linkerschouder.",
+      "Zeg met je gezicht naar de Zwarte Steen ‘Allahoe akbar’. Kus hem of raak hem aan; lukt dat niet, wijs er dan van een afstand naar.",
+      "Loop met de Kaaba links van je zeven ronden, elk van de Zwarte Steen tot de Zwarte Steen.",
+      "Man: versnel je pas in de eerste drie ronden en loop daarna gewoon.",
+      "Loop buiten de Hidjr om, de halfronde muur: hij hoort bij de Kaaba.",
+      "Raak de Jemenitische hoek aan met je hand, als je kunt.",
+      "Zeg tussen deze hoek en de Zwarte Steen ‘Rabbana atina…’.",
+      "Roep Allah de rest van de tijd aan met je eigen woorden en zeg alleen wat goed is."
+     ],
+     "d": [
+      "Telkens wanneer je langs de Zwarte Steen komt",
+      "Tussen de Jemenitische hoek en de Zwarte Steen"
+     ],
+     "n": [
+      "Is het druk? Wijs met je hand en duw niemand: de Zwarte Steen kussen is niet verplicht.",
+      "Ziek of erg moe? Een rolstoel is toegestaan.",
+      "Twijfel je over het aantal ronden? Houd het kleinste aantal aan.",
+      "Begint het gebed? Bid en ga daarna verder waar je was gebleven.",
+      "Vrouwen houden hun schouders bedekt en versnellen niet."
+     ]
+    },
+    {
+     "t": "De maqam Ibrahim en Zamzam",
+     "ou": "Achter de maqam Ibrahim, of ergens anders in de moskee.",
+     "q": "Meteen na de zevende ronde.",
+     "g": [
+      "Bedek je beide schouders weer.",
+      "Loop naar de maqam Ibrahim terwijl je het vers ervan reciteert.",
+      "Zorg dat hij tussen jou en de Kaaba ligt en bid twee rak'a: al-Kafiroen, daarna al-Ikhlas.",
+      "Geen plaats? Bid verder weg, zelfs buiten de moskee.",
+      "Drink Zamzam-water.",
+      "Raak als je kunt de Zwarte Steen nog eens aan en ga dan naar as-Safa."
+     ],
+     "d": [
+      "Op weg naar de maqam Ibrahim"
+     ],
+     "n": []
+    },
+    {
+     "t": "De sa'i",
+     "ou": "Tussen as-Safa en al-Marwa, naast de moskee.",
+     "q": "Meteen na Zamzam.",
+     "g": [
+      "Reciteer het vers als je as-Safa nadert en zeg dan: ‘Ik begin met wat Allah als eerste noemt.’",
+      "Ga omhoog tot je de Kaaba ziet, richt je ernaar en hef je handen.",
+      "Zeg ‘Allahoe akbar’ en daarna de woorden hieronder, drie keer. Roep Allah ertussen aan met je eigen woorden.",
+      "Loop naar al-Marwa. Man: versnel tussen de twee groene tekens.",
+      "Doe op al-Marwa hetzelfde als op as-Safa.",
+      "De heenweg telt voor één, de terugweg voor twee. De zevende tocht eindigt op al-Marwa."
+     ],
+     "d": [
+      "Als je as-Safa nadert",
+      "Op as-Safa en op al-Marwa, drie keer"
+     ],
+     "n": [
+      "Het is de weg van Hadjar: zij liep hem zeven keer, op zoek naar hulp voor haar zoon Isma'il.",
+      "De woedoe hebben is hier aanbevolen, maar volgens de meeste geleerden niet verplicht.",
+      "Vrouwen lopen gewoon, ook tussen de twee tekens."
+     ]
+    },
+    {
+     "t": "Het haar knippen",
+     "ou": "Bij een kapper dicht bij al-Marwa, of waar je verblijft.",
+     "q": "Na de zevende tocht.",
+     "g": [
+      "Man: scheer je hoofd, dat is beter, of knip al je haar kort.",
+      "Begin aan de rechterkant.",
+      "Vrouw: knip alleen een stukje van je haar.",
+      "Je oemra is compleet: de ihram is voorbij, alles is weer toegestaan."
+     ],
+     "d": [
+      "Bij het verlaten van de moskee"
+     ],
+     "n": [
+      "Volgt je hadj meteen daarna? Knip alleen en bewaar het scheren voor de 10e.",
+      "Voor vrouwen is de lengte van een vingertop genoeg."
+     ]
+    }
+   ]
+  },
+  "hajj": {
+   "titre": "De hadj",
+   "sous": "9 stappen, van 8 tot 13 dhoel-hidja",
+   "fin": "Moge Allah je hadj aanvaarden.",
+   "etapes": [
+    {
+     "t": "Vóór het vertrek",
+     "ou": "Thuis, daarna in Mekka.",
+     "q": "Vóór 8 dhoel-hidja.",
+     "g": [
+      "Ga na of je ertoe in staat bent: de hadj is één keer in het leven verplicht.",
+      "Vertrek voor Allah alleen, met genoeg middelen voor de hele reis.",
+      "Kies de hadj tamattu': oemra, daarna hadj. Dat vroeg de Profeet ﷺ aan zijn metgezellen die zonder offerdier waren gekomen.",
+      "Verricht de oemra, knip je haar en blijf tot de 8e buiten ihram."
+     ],
+     "n": [
+      "Er zijn nog twee vormen: qiran, oemra en hadj in één ihram, en ifrad, alleen de hadj.",
+      "Een vrouw reist met een mahram. Reizen met een veilige groep: de geleerden verschillen van mening.",
+      "Een officiële vergunning is verplicht. Meld je aan via het officiële kanaal van je land.",
+      "Wie de hadj verricht zonder echtelijke gemeenschap en zonder zonde, keert terug als op de dag van zijn geboorte."
+     ]
+    },
+    {
+     "t": "De 8e, in Mina",
+     "ou": "In de vallei van Mina, vlak bij Mekka.",
+     "q": "Op 8 dhoel-hidja, vóór de middag.",
+     "g": [
+      "Neem waar je verblijft de ghusl en trek de ihramkleding weer aan.",
+      "Maak de intentie voor de hadj, spreek die uit en begin opnieuw met de talbiya.",
+      "Ga naar Mina en bid daar de vijf gebeden: dhuhr, 'asr, maghrib, 'isha en daarna fadjr.",
+      "Verkort de gebeden van vier rak'a tot twee rak'a.",
+      "Breng de nacht door in Mina en wacht op zonsopgang."
+     ],
+     "d": [
+      "Bij het ingaan van de ihram",
+      "Meteen daarna, en dan tot de steniging op de 10e"
+     ],
+     "n": [
+      "De verboden van de ihram gelden weer.",
+      "In Mina wordt elk gebed op zijn eigen tijd verricht, zonder ze samen te voegen."
+     ]
+    },
+    {
+     "t": "De 9e, in Arafat",
+     "ou": "Op de vlakte van Arafat, binnen de borden.",
+     "q": "Op de 9e, tot zonsondergang.",
+     "g": [
+      "Vertrek na zonsopgang naar Arafat, met de talbiya of ‘Allahoe akbar’.",
+      "Luister na de middag naar de preek en bid daarna dhuhr en 'asr achter elkaar: één adhan, twee iqama's.",
+      "Richt je naar de qibla, hef je handen en roep Allah aan tot zonsondergang.",
+      "Blijf op de vlakte waar je wilt: de heuvel beklimmen wordt niet gevraagd.",
+      "Vertrek pas als de zon helemaal onder is."
+     ],
+     "d": [
+      "Vaak, tussen je eigen smeekbeden door"
+     ],
+     "n": [
+      "Geen hadj zonder Arafat. Het is genoeg om er vóór de dageraad van de 10e geweest te zijn om de hadj niet te missen.",
+      "Op geen enkele dag bevrijdt Allah meer mensen van het vuur.",
+      "De pelgrim vast die dag niet: de Profeet ﷺ dronk er melk.",
+      "Dhuhr en 'asr worden elk verkort tot twee rak'a.",
+      "Een deel van de Namira-moskee ligt buiten Arafat: volg de borden."
+     ]
+    },
+    {
+     "t": "De nacht in Moezdalifa",
+     "ou": "In Moezdalifa, tussen Arafat en Mina.",
+     "q": "Van zonsondergang tot de dageraad van de 10e.",
+     "g": [
+      "Verlaat Arafat rustig.",
+      "Bid na aankomst maghrib en dan 'isha samen: drie rak'a, daarna twee.",
+      "Slaap tot de dageraad en bid fadjr zodra die aanbreekt.",
+      "Richt je naar de qibla en roep Allah aan tot het helemaal licht is.",
+      "Raap zeven steentjes op, klein genoeg om met je vingertoppen te werpen.",
+      "Vertrek vóór zonsopgang naar Mina."
+     ],
+     "n": [
+      "Kwetsbare mensen mogen in de nacht vertrekken. De geleerden voegen hun begeleiders toe.",
+      "Heel Moezdalifa is een plaats om te verblijven.",
+      "Versnel een beetje in de vallei van Moehassir."
+     ]
+    },
+    {
+     "t": "De 10e, zeven steentjes",
+     "ou": "In Mina, bij de djamra al-Aqaba, het dichtst bij Mekka.",
+     "q": "Op de 10e, in de ochtend.",
+     "g": [
+      "Herhaal de talbiya tot de djamra en stop dan.",
+      "Ga zo staan dat Mekka links van je ligt en Mina rechts.",
+      "Werp zeven steentjes, één voor één, en zeg bij elk ‘Allahoe akbar’.",
+      "Loop verder zonder te blijven staan."
+     ],
+     "d": [
+      "Bij elk steentje"
+     ],
+     "n": [
+      "Vertraagd door de drukte? In de middag of 's nachts werpen is geen probleem.",
+      "Overdrijf niet: geen grote stenen en geen schoenen.",
+      "Op die dag alleen één djamra. De andere twee beginnen op de 11e.",
+      "Niet sterk genoeg om te werpen? Iemand anders kan voor je werpen, nadat hij zijn eigen steentjes heeft geworpen."
+     ]
+    },
+    {
+     "t": "De 10e, offer en haar",
+     "ou": "In Mina, of in het heilige gebied.",
+     "q": "Na de steniging.",
+     "g": [
+      "Offer een schaap, of een zevende deel van een kameel of een koe.",
+      "Zeg bij het slachten ‘Bismillah, Allahoe akbar’, of laat het slachten aan iemand anders over.",
+      "Eet ervan en geef mensen in nood te eten.",
+      "Man: scheer je hoofd, dat is beter, of knip al je haar kort. Vrouw: knip alleen een stukje.",
+      "Trek je gewone kleding weer aan: alles is weer toegestaan, behalve echtelijke gemeenschap."
+     ],
+     "d": [
+      "Bij het slachten"
+     ],
+     "n": [
+      "Heb je de middelen niet? Vast drie dagen tijdens de hadj en zeven na terugkeer.",
+      "Steentjes, offer, haar, tawaf: de volgorde veranderen is geen probleem.",
+      "Het offer is verplicht (wadjib) bij tamattu' en qiran, niet bij ifrad.",
+      "Het eenvoudigst koop je een offerbon bij de officiële instanties."
+     ]
+    },
+    {
+     "t": "De tawaf al-ifada",
+     "ou": "Bij de Kaaba, daarna tussen as-Safa en al-Marwa.",
+     "q": "Op de 10e, of in de dagen erna.",
+     "g": [
+      "Loop de zeven ronden zoals bij de oemra, in gewone pas.",
+      "Bid twee rak'a en drink Zamzam.",
+      "Verricht daarna de sa'i van de hadj.",
+      "De ihram is helemaal voorbij: alles is weer toegestaan.",
+      "Ga terug naar Mina om te slapen."
+     ],
+     "n": [
+      "Een vrouw die ongesteld is wacht tot zij rein is: zonder deze tawaf is de hadj niet compleet.",
+      "Heb je oemra en hadj in één ihram gecombineerd? Eén sa'i is genoeg, als je die al hebt verricht."
+     ]
+    },
+    {
+     "t": "De dagen in Mina",
+     "ou": "In Mina, bij de drie djamarat.",
+     "q": "Op de 11e en de 12e, en op de 13e als je blijft.",
+     "g": [
+      "Breng deze nachten door in Mina.",
+      "Wacht met werpen tot de zon het zenit voorbij is.",
+      "Werp zeven steentjes naar de kleine djamra, dan naar de middelste, dan naar al-Aqaba, en zeg bij elk ‘Allahoe akbar’.",
+      "Loop na de eerste twee een stukje verder, richt je naar de qibla en roep Allah lang aan. Loop na al-Aqaba verder.",
+      "Je kunt op de 12e vertrekken of tot de 13e blijven."
+     ],
+     "d": [
+      "Bij elk steentje"
+     ],
+     "n": [
+      "Om op de 12e te vertrekken, verlaat je Mina vóór zonsondergang.",
+      "Het zijn dagen van eten, drinken en Allah gedenken."
+     ]
+    },
+    {
+     "t": "De afscheidstawaf",
+     "ou": "Bij de Kaaba.",
+     "q": "Vlak voordat je Mekka verlaat.",
+     "g": [
+      "Loop de zeven ronden: laat je laatste handeling in Mekka bij de Kaaba zijn.",
+      "Bid twee rak'a en ga dan op weg."
+     ],
+     "d": [
+      "Op de terugweg, na drie keer ‘Allahoe akbar’"
+     ],
+     "n": [
+      "Een vrouw die ongesteld is, is ervan vrijgesteld.",
+      "De moskee van de Profeet ﷺ in Medina bezoeken is aanbevolen, maar hoort niet bij de hadj."
+     ]
+    }
+   ]
+  }
+ },
+ "sens": {
+  "intention": "De daden zijn slechts naar de intenties, en ieder mens krijgt slechts wat hij heeft beoogd.",
+  "pur": "Wie voor Allah de hadj verricht, zonder echtelijke gemeenschap en zonder zonde, keert terug als op de dag dat zijn moeder hem baarde.",
+  "expiation": "De ene oemra tot de volgende is een boetedoening voor wat ertussen ligt, en voor de aanvaarde hadj is er geen andere beloning dan het paradijs.",
+  "ramadan": "Een oemra in de ramadan staat gelijk aan een hadj, of aan een hadj met mij.",
+  "unefois": "‘O mensen, Allah heeft jullie de hadj verplicht gesteld, dus verricht de hadj.’ Een man vroeg: ‘Elk jaar, o Boodschapper van Allah?’ Hij zweeg totdat de man het drie keer had herhaald. Toen zei de Boodschapper van Allah ﷺ: ‘Als ik ja had gezegd, zou het verplicht zijn geworden, en jullie zouden er niet toe in staat zijn geweest.’",
+  "exemple": "Leer jullie riten, want ik weet het niet, misschien verricht ik na deze hadj geen hadj meer.",
+  "mahram": "‘Een vrouw moet alleen met een mahram reizen.’ … ‘En mijn vrouw wil de hadj verrichten.’ Hij zei: ‘Ga met haar mee.’",
+  "miqat": "De Profeet ﷺ stelde Dhoel-Hoelayfa vast voor de mensen van Medina, al-Djoehfa voor de mensen van Sham, Qarn al-Manazil voor de mensen van de Nadjd en Yalamlam voor de mensen van Jemen. Deze plaatsen gelden voor hen en voor anderen die er langskomen en de hadj en de oemra willen verrichten. Wie dichterbij woont, begint waar hij is, en de mensen van Mekka vanuit Mekka.",
+  "cinq": "De Boodschapper van Allah ﷺ stelde Dhoel-Hoelayfa vast voor de mensen van Medina, al-Djoehfa voor de mensen van Sham en Egypte, Dhatu Irq voor de mensen van Irak, Qarn voor de mensen van de Nadjd en Yalamlam voor de mensen van Jemen.",
+  "ghusl": "(Asma was net bevallen en liet vragen:) ‘Wat moet ik doen?’ Hij zei: ‘Was je, bind een doek om en ga in ihram.’",
+  "lave_regles": "(Tegen Aïsha, die ongesteld was:) ‘Dat is iets wat Allah voor de dochters van Adam heeft bepaald. Was je en ga dan in ihram voor de hadj.’",
+  "lave": "Hij zag dat de Profeet ﷺ zich uitkleedde voor de ihram en zich daarna waste.",
+  "parfum": "(Aïsha:) Ik parfumeerde de Boodschapper van Allah ﷺ voor zijn ihram, wanneer hij erin ging, en wanneer hij eruit kwam, voordat hij de rondgang om het Huis maakte.",
+  "izar": "De Profeet ﷺ vertrok uit Medina nadat hij zijn haar had gekamd en geolied en zijn izar en rida had aangetrokken, samen met zijn metgezellen.",
+  "habits": "Hij draagt geen hemd, geen tulband, geen broek, geen kapmantel en geen leren sokken. Alleen wie geen sandalen vindt, mag leren sokken dragen, en laat hij ze onder de enkels afsnijden. En draag geen kleding die met saffraan of wars in aanraking is gekomen.",
+  "niqab": "De vrouw in ihram draagt geen nikab en geen handschoenen.",
+  "monture": "De Profeet ﷺ begon met de talbiya toen zijn rijdier rechtop met hem stond.",
+  "priere": "De Boodschapper van Allah ﷺ bad het middaggebed in Dhoel-Hoelayfa … Toen besteeg hij zijn rijdier, en toen het hem op al-Bayda had gebracht, begon hij met de talbiya van de hadj.",
+  "formule": "Ik hoorde de Boodschapper van Allah ﷺ zeggen: ‘Hier ben ik tot Uw dienst, voor een oemra en een hadj.’",
+  "condition": "Verricht de hadj en stel een voorwaarde. Zeg: ‘O Allah, ik beëindig mijn ihram op de plaats waar U mij tegenhoudt.’",
+  "talbiya": "Hier ben ik tot Uw dienst, o Allah, hier ben ik. Hier ben ik, U hebt geen deelgenoot, hier ben ik. Voorwaar, de lof, de gunst en de heerschappij behoren U toe. U hebt geen deelgenoot.",
+  "voix": "Djibriel ﷺ kwam bij mij en droeg mij op mijn metgezellen en wie bij mij zijn te bevelen hun stem te verheffen bij de talbiya.",
+  "regles": "Doe alles wat de pelgrim doet, maar maak geen rondgang om het Huis totdat je rein bent.",
+  "mariage": "Wie in ihram is, trouwt niet, huwelijkt niemand uit en doet geen aanzoek.",
+  "tete": "(Over een man die in ihram stierf:) Parfumeer hem niet en bedek zijn hoofd niet, want hij zal op de Dag van de Opstanding worden opgewekt terwijl hij de talbiya zegt.",
+  "fidya": "‘Misschien heb je last van je luizen?’ Hij zei: ‘Ja, o Boodschapper van Allah.’ De Boodschapper van Allah ﷺ zei: ‘Scheer je hoofd en vast drie dagen, of voed zes behoeftigen, of offer een schaap.’",
+  "ignorance": "Was het parfum dat op je zit drie keer af, trek je gewaad uit en doe bij je oemra wat je bij je hadj doet.",
+  "laver": "(Aboe Ayyoeb laat zien hoe de Profeet ﷺ in ihram zijn hoofd waste:) Hij bewoog zijn handen over zijn hoofd, naar voren en naar achteren, en zei: ‘Zo heb ik het hem zien doen.’",
+  "ombre": "(Tijdens de steniging:) De ander hield zijn kleed boven het hoofd van de Boodschapper van Allah ﷺ om hem tegen de zon te beschermen.",
+  "arrivee": "Wanneer Ibn Oemar de grens van het heilige gebied bereikte, stopte hij met de talbiya. Hij bracht de nacht door in Dhi Toewa, bad daar het ochtendgebed en waste zich. Hij vertelde dat de profeet van Allah ﷺ dat deed.",
+  "droite": "De Profeet ﷺ hield ervan zo veel mogelijk rechts te beginnen in alles wat hij deed: bij de reiniging, het kammen van zijn haar en het aantrekken van zijn schoenen.",
+  "mosquee": "Wanneer iemand van jullie de moskee binnengaat, laat hij dan zeggen: ‘O Allah, open voor mij de poorten van Uw barmhartigheid.’ En wanneer hij naar buiten gaat, laat hij dan zeggen: ‘O Allah, ik vraag U van Uw gunst.’",
+  "ablutions": "Het eerste wat de Profeet ﷺ bij zijn aankomst deed, was de woedoe verrichten, en daarna de tawaf.",
+  "epaule": "De Boodschapper van Allah ﷺ en zijn metgezellen verrichtten de oemra vanaf al-Dji'rana. Zij liepen in snelle pas om het Huis, met hun omslagdoeken onder hun oksels door en over hun linkerschouder.",
+  "pierre": "(Oemar bij de Zwarte Steen:) Ik weet dat je een steen bent die geen kwaad doet en geen goed doet. Had ik de Profeet ﷺ je niet zien kussen, dan zou ik je niet kussen.",
+  "toucher": "Ik zag de Boodschapper van Allah ﷺ hem aanraken en kussen.",
+  "signe": "De Profeet ﷺ maakte de rondgang om het Huis op een kameel. Telkens als hij bij de hoek kwam, wees hij ernaar met iets wat hij bij zich had en zei hij ‘Allahoe akbar’.",
+  "depart": "Toen hij in Mekka aankwam, ging hij naar de Zwarte Steen en raakte die aan, en daarna liep hij naar rechts. Hij liep drie ronden in snelle pas en vier in gewone pas.",
+  "ramal": "Ik zag de Boodschapper van Allah ﷺ, toen hij in Mekka aankwam, de zwarte hoek aanraken aan het begin van de tawaf en daarna drie van de zeven ronden in snelle pas lopen.",
+  "coins": "Ik heb de Profeet ﷺ bij het Huis alleen de twee hoeken aan de kant van Jemen zien aanraken.",
+  "hijr": "Ik vroeg de Profeet ﷺ of deze muur bij het Huis hoort. Hij zei: ‘Ja.’",
+  "entrecoins": "Ik hoorde de Boodschapper van Allah ﷺ tussen de twee hoeken zeggen: ‘Onze Heer, schenk ons de goede (gunsten) in dit leven en de goede (gunsten) in het hiernamaals, en bescherm ons tegen de kwellingen van het vuur.’",
+  "parole": "De tawaf om het Huis is als het gebed, behalve dat jullie erbij praten. Wie erbij praat, laat hij alleen zeggen wat goed is.",
+  "porte": "(Oemm Salama:) Ik beklaagde mij bij de Boodschapper van Allah ﷺ dat ik ziek was. Hij zei: ‘Verricht de tawaf achter de mensen, op een rijdier.’",
+  "epaules": "Laat niemand van jullie in één enkel kledingstuk bidden zonder iets op zijn schouders.",
+  "maqam": "Daarna ging hij naar de maqam Ibrahim, vrede zij met hem, en reciteerde: ‘neem voor jouw (mensen) de plek van Ibraahiem als een gebedsplaats’ … Hij zorgde dat de maqam tussen hem en het Huis lag … In de twee rak'a reciteerde hij de soera's al-Ikhlas en al-Kafiroen.",
+  "sourates": "De Boodschapper van Allah ﷺ reciteerde in de twee rak'a van de tawaf de twee soera's van de oprechtheid: al-Kafiroen en al-Ikhlas.",
+  "dehors": "(Oemm Salama:) Zij bad niet totdat zij naar buiten was gegaan.",
+  "zamzam": "Het is gezegend. Het is voedsel dat verzadigt.",
+  "boire": "(Ibn Abbas:) Ik gaf de Boodschapper van Allah ﷺ Zamzam te drinken, en hij dronk het staand.",
+  "retour_pierre": "Daarna keerde hij terug naar de hoek en raakte die aan, en toen ging hij door de poort naar buiten, naar as-Safa.",
+  "safa": "Toen hij as-Safa naderde, reciteerde hij: ‘Waarlijk! As-Safa en Al-Marwa zijn symbolen van Allah.’ En hij zei: ‘Ik begin met wat Allah als eerste noemt.’ … Hij begon met as-Safa en klom erop tot hij het Huis zag. Hij richtte zich naar de qibla en verkondigde de eenheid en de grootheid van Allah.",
+  "safa_dhikr": "‘Er is geen god dan Allah, de Enige, Hij heeft geen deelgenoot. Hem behoort de heerschappij, Hem komt de lof toe, en Hij heeft macht over alles. Er is geen god dan Allah, de Enige. Hij is Zijn belofte nagekomen, heeft Zijn dienaar geholpen en heeft alleen de bondgenoten verslagen.’ … Daarna riep hij Allah ertussen aan, en hij zei dit drie keer.",
+  "mains": "Hij kwam bij as-Safa en klom erop tot hij het Huis zag. Hij hief zijn handen, prees Allah en vroeg wat hij wilde vragen.",
+  "vallee": "Daarna daalde hij af naar al-Marwa. Toen hij de bodem van de vallei bereikte, versnelde hij. Omhoog liep hij gewoon, tot hij al-Marwa bereikte, en daar deed hij hetzelfde als op as-Safa.",
+  "fin_marwa": "… tot zijn laatste tocht eindigde op al-Marwa.",
+  "sept": "Hij kwam bij as-Safa en legde zeven tochten af tussen as-Safa en al-Marwa.",
+  "hajar": "Zij deed dat zeven keer. Ibn Abbas zei dat de Profeet ﷺ zei: ‘Daarom lopen de mensen tussen die twee.’",
+  "raser": "‘O Allah, wees genadig voor wie hun hoofd scheren.’ Zij zeiden: ‘En voor wie knippen, o Boodschapper van Allah?’ Hij zei: ‘O Allah, wees genadig voor wie hun hoofd scheren.’ Zij zeiden: ‘En voor wie knippen, o Boodschapper van Allah?’ Hij zei: ‘En voor wie knippen.’",
+  "cote": "De Boodschapper van Allah ﷺ kwam in Mina aan, wierp de steentjes naar de djamra, keerde terug naar zijn verblijf en offerde. Toen zei hij tegen de barbier: ‘Neem’, en hij wees naar zijn rechterkant en daarna naar de linkerkant.",
+  "femmes": "Vrouwen hoeven hun hoofd niet te scheren; zij hoeven alleen te knippen.",
+  "levee": "Hij droeg zijn metgezellen op de rondgang om het Huis en tussen as-Safa en al-Marwa te maken en daarna uit de ihram te komen door te scheren of te knippen.",
+  "raccourcir": "Wie van jullie geen offerdier heeft meegebracht, laat hij de rondgang om het Huis maken en daarna tussen as-Safa en al-Marwa, zijn haar knippen en uit de ihram komen, en vervolgens in ihram gaan voor de hadj.",
+  "formes": "(Aïsha:) Sommigen van ons waren in ihram gegaan voor een oemra, anderen voor een hadj en een oemra, en weer anderen voor de hadj. De Boodschapper van Allah ﷺ ging in ihram voor de hadj. Wie dat voor de hadj had gedaan of beide combineerde, kwam pas op de offerdag uit de ihram.",
+  "tamattu": "Kom uit jullie ihram door de rondgang om het Huis en tussen as-Safa en al-Marwa te maken, knip jullie haar en blijf zo. En wanneer de 8e aanbreekt, ga dan in ihram voor de hadj en maak van datgene waarvoor jullie gekomen zijn een tamattu'.",
+  "mina": "Toen de 8e aanbrak, gingen zij naar Mina en gingen in ihram voor de hadj. De Boodschapper van Allah ﷺ reed erheen en bad daar dhuhr, 'asr, maghrib, 'isha en fadjr. Daarna wachtte hij even tot de zon opkwam.",
+  "labbayk_hajj": "Wij kwamen aan met de Boodschapper van Allah ﷺ en zeiden: ‘Hier ben ik tot Uw dienst, o Allah, hier ben ik voor de hadj.’",
+  "deux": "De Boodschapper van Allah ﷺ bad in Mina twee rak'a, evenals Aboe Bakr en Oemar, en Oethman aan het begin van zijn kalifaat.",
+  "chemin": "‘Wat deden jullie op deze dag met de Boodschapper van Allah ﷺ?’ Hij zei: ‘De een zei de talbiya en niemand keurde dat af, de ander zei de takbir en niemand keurde dat af.’",
+  "arafat": "Toen de zon het zenit voorbij was, liet hij al-Qaswa zadelen, kwam naar de bodem van de vallei en sprak de mensen toe … Daarna werden de adhan en de iqama uitgesproken en bad hij dhuhr. Toen opnieuw de iqama, en hij bad 'asr, zonder iets daartussen te bidden.",
+  "station": "Hij richtte zich naar de qibla en bleef staan tot de zon was ondergegaan, het geel een beetje was verdwenen en de zonneschijf weg was.",
+  "nombre": "De Boodschapper van Allah ﷺ voegde in Moezdalifa maghrib en 'isha samen, zonder gebed ertussen. Hij bad maghrib met drie rak'a en 'isha met twee rak'a.",
+  "tanim": "De Profeet ﷺ droeg hem op Aïsha achterop te nemen en haar de oemra te laten verrichten vanaf at-Tan'im.",
+  "bismillah": "En hij zei: ‘In de naam van Allah, en Allah is groter dan alles.’",
+  "toute": "Ik heb hier gestaan, en heel Arafat is een plaats om te staan. Ik heb hier gestaan, en heel Moezdalifa is een plaats om te staan.",
+  "leve": "Ik zat in Arafat achterop bij de Profeet ﷺ. Hij hief zijn handen om Allah aan te roepen.",
+  "coeur": "De hadj is Arafat. Wie de nacht van Arafat haalt vóór de dageraad van de nacht van Moezdalifa, zijn hadj is compleet.",
+  "jeune": "Op de dag van Arafat verschilden de mensen bij haar van mening of de Profeet ﷺ vastte. Sommigen zeiden dat hij vastte, anderen dat hij niet vastte. Toen stuurde zij hem een kom melk terwijl hij op zijn kameel zat, en hij dronk die op.",
+  "affranchi": "Op geen enkele dag bevrijdt Allah meer dienaren van het vuur dan op de dag van Arafat.",
+  "dhikr": "Wie op één dag honderd keer zegt: ‘Er is geen god dan Allah, de Enige, Hij heeft geen deelgenoot. Hem behoort de heerschappij, Hem komt de lof toe, en Hij heeft macht over alles.’, krijgt een beloning gelijk aan het vrijlaten van tien slaven.",
+  "calme": "O mensen, blijf kalm, want goedheid ligt niet in haast.",
+  "muzdalifa": "Toen hij in Moezdalifa aankwam, bad hij daar maghrib en 'isha met één adhan en twee iqama's, zonder iets daartussen te bidden … Daarna ging de Boodschapper van Allah ﷺ liggen tot de dageraad, en hij bad fadjr toen de ochtend hem duidelijk werd, met één adhan en één iqama.",
+  "machar": "Hij kwam bij al-Mash'ar al-Haram en richtte zich naar de qibla. Hij riep Allah aan, verkondigde Zijn grootheid en Zijn eenheid en bleef staan tot het helemaal licht was. Daarna vertrok hij vóór zonsopgang.",
+  "avant_soleil": "De Profeet ﷺ handelde anders dan zij en vertrok vóór zonsopgang.",
+  "faibles": "Abdoellah ibn Oemar stuurde de zwakken van zijn familie vooruit. Zij verbleven 's nachts in Moezdalifa bij al-Mash'ar al-Haram en gedachten Allah zoveel zij konden … De Boodschapper van Allah ﷺ heeft hun dat toegestaan.",
+  "cailloux": "‘Werp steentjes zoals deze.’ Toen zei hij: ‘O mensen, hoed je voor overdrijving in de godsdienst.’",
+  "muhassir": "Toen hij de bodem van de vallei van Moehassir bereikte, liet hij zijn rijdier iets sneller lopen.",
+  "jusqua": "De Profeet ﷺ liet al-Fadl achterop zitten, en al-Fadl vertelde dat hij de talbiya bleef zeggen totdat hij de steentjes naar de djamra wierp.",
+  "place": "Hij verrichtte de hadj met Ibn Mas'oed en zag hem zeven steentjes naar de grote djamra werpen, met het Huis links van hem en Mina rechts. Daarna zei hij: ‘Dit is de plaats waar hij stond aan wie soera al-Baqara is neergezonden.’",
+  "takbir": "Hij kwam bij de djamra bij de boom en wierp er zeven steentjes naar, waarbij hij bij elk de takbir zei: kleine steentjes, zoals je ze met je vingertoppen werpt.",
+  "sans_arret": "Daarna wierp hij steentjes naar de djamra al-Aqaba vanaf de bodem van de vallei, zonder erbij te blijven staan.",
+  "soir": "‘Ik heb geworpen nadat het avond was geworden.’ Hij zei: ‘Geen probleem.’",
+  "heure": "De Boodschapper van Allah ﷺ wierp de steentjes naar de djamra op de offerdag in de ochtend. Op de dagen daarna, nadat de zon het zenit voorbij was.",
+  "sept_part": "Wij offerden met de Boodschapper van Allah ﷺ in het jaar van al-Hoedaybiya, de kameel voor zeven en de koe voor zeven.",
+  "egorger": "De Profeet ﷺ offerde twee gehoornde, wit met zwarte rammen. Hij slachtte ze met zijn eigen hand, zei ‘Bismillah’ en ‘Allahoe akbar’ en zette zijn voet op de zijkant van hun nek.",
+  "deleguer": "Daarna gaf hij de rest aan Ali, die ze slachtte. Hij liet hem delen in zijn offer.",
+  "manger": "‘Eet en neem voorraad mee.’ Toen aten wij en namen wij voorraad mee.",
+  "mouton": "(Ibn Abbas over het offer bij de tamattu':) Een schaap is genoeg.",
+  "ordre": "‘Ik wist het niet, ik heb mijn hoofd geschoren voordat ik offerde.’ Hij zei: ‘Offer, geen probleem.’ Een ander kwam en zei: ‘Ik wist het niet, ik heb geofferd voordat ik wierp.’ Hij zei: ‘Werp, geen probleem.’ Op die dag antwoordde hij over alles wat eerder of later was gedaan: ‘Doe het, geen probleem.’",
+  "ifada": "Daarna reed de Boodschapper van Allah ﷺ naar het Huis en bad hij dhuhr in Mekka.",
+  "sansramal": "De Profeet ﷺ versnelde zijn pas niet in de zeven ronden van de tawaf al-ifada.",
+  "saihajj": "(Ibn Abbas:) Toen wij de riten hadden voltooid, kwamen wij en verrichtten wij de tawaf om het Huis en tussen as-Safa en al-Marwa, en onze hadj was compleet.",
+  "unsai": "Wie de hadj en de oemra hadden gecombineerd, verrichtten maar één tawaf (tussen as-Safa en al-Marwa).",
+  "levee2": "Hij slachtte op de offerdag zijn offerdieren, ging naar het Huis en verrichtte de tawaf. Daarna werd alles wat vanwege de ihram verboden was, weer toegestaan.",
+  "safiyya": "(Safiyya) werd ongesteld. Ik vertelde het aan de Boodschapper van Allah ﷺ, en hij vroeg: ‘Zal zij ons ophouden?’ Men zei: ‘Zij heeft de tawaf al-ifada al verricht.’ Hij zei: ‘Dan niet.’",
+  "seau": "Hij kwam bij de zonen van Abd al-Moettalib, die Zamzam uitdeelden … Zij gaven hem een emmer, en hij dronk eruit.",
+  "nuits": "Al-Abbas ibn Abd al-Moettalib vroeg de Boodschapper van Allah ﷺ toestemming om de nachten van Mina in Mekka door te brengen, omdat hij de pelgrims van water voorzag, en hij gaf hem toestemming.",
+  "zenith": "Wij wachtten op de tijd, en wanneer de zon het zenit voorbij was, wierpen wij.",
+  "trois": "Hij wierp zeven steentjes naar de dichtstbijzijnde djamra en zei na elk de takbir. Daarna liep hij verder tot hij op vlak terrein kwam, stond lang met zijn gezicht naar de qibla, riep Allah aan en hief zijn handen. Vervolgens wierp hij naar de middelste, ging links naar vlak terrein, stond lang met zijn gezicht naar de qibla, riep Allah aan en hief zijn handen. Daarna wierp hij naar de djamra al-Aqaba vanaf de bodem van de vallei, zonder erbij te blijven staan, en ging weg. Hij zei: ‘Zo heb ik het de Profeet ﷺ zien doen.’",
+  "jours": "De dagen van tashriq zijn dagen van eten en drinken.",
+  "adieu": "Laat niemand vertrekken totdat zijn laatste handeling bij het Huis is geweest.",
+  "dispense": "De mensen kregen de opdracht dat hun laatste handeling bij het Huis zou zijn, maar voor de vrouw die ongesteld is werd het verlicht.",
+  "medine": "Men gaat alleen op reis naar drie moskeeën: de Heilige Moskee, de moskee van de Boodschapper ﷺ en de al-Aqsa-moskee.",
+  "retour": "Wanneer de Boodschapper van Allah ﷺ terugkeerde van een veldtocht, een hadj of een oemra, zei hij op elke hoogte drie keer ‘Allahoe akbar’, en daarna zei hij: ‘Er is geen god dan Allah, de Enige, Hij heeft geen deelgenoot. Hem behoort de heerschappij, Hem komt de lof toe, en Hij heeft macht over alles. Wij keren terug, berouwvol, aanbiddend, neerknielend en onze Heer lovend. Allah is Zijn belofte nagekomen, heeft Zijn dienaar geholpen en heeft alleen de bondgenoten verslagen.’"
+ }
+}

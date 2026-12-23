@@ -22,20 +22,20 @@ export function couper(t, max, c) {
 // ── MOTS COMMUNS ── noms propres, siècles, degrés, livres : dans la langue, sinon dans la première langue de secours complète
 async function outils(langue) {
   const c = N.disponible('mots', langue), [K, T] = await Promise.all([lire('contenus/commun.json'), lire(`contenus/${c}.json`)]), M = T.mots, noms = T.noms || {}, rtl = N.rtl(c);
-  const dire = (t, v) => N.dire(c, t, v), nom = x => noms[x] || x, virgule = rtl ? '، ' : c.startsWith('zh') ? '、' : ', ';
+  const dire = (t, v) => N.dire(c, t, v), ch = x => N.chiffres(c, x), nom = x => noms[x] || x, virgule = rtl ? '، ' : c.startsWith('zh') ? '、' : ', ';
   const personne = x => {
     let n = '', q = '', livre = ''; x = x.replace(/ n°(\S+)$/, (_, a) => (n = a, '')).replace(/\|(\w)$/, (_, a) => (q = a, '')).replace(/\[(\w+)\]$/, (_, a) => (livre = a, ''));
-    let s = nom(x); if (livre) s += ` (${T.livres[livre]})`; if (n) s = dire(M.numero, { x: s, n }); return q ? dire(M[q], { x: s }) : s;
+    let s = nom(x); if (livre) s += ` (${T.livres[livre]})`; if (n) s = dire(M.numero, { x: s, n: ch(n) }); return q ? dire(M[q], { x: s }) : s;
   };
   const maillon = m => (m === '@' ? M.prophete : m === '@jibril' ? M.jibril : m === '#' ? M.compagnons : m === '…' ? '...'
     : m.includes('+') ? dire(M.et, { a: personne(m.split('+')[0]), b: personne(m.split('+')[1]) }) : m.split(',').map(personne).join(virgule));
-  const livre = ([b, n]) => (n === 'intro' ? dire(M.introduction, { x: T.livres[b] }) : n ? dire(M.numero, { x: T.livres[b], n: String(n) }) : T.livres[b]);
+  const livre = ([b, n]) => (n === 'intro' ? dire(M.introduction, { x: T.livres[b] }) : n ? dire(M.numero, { x: T.livres[b], n: ch(n) }) : T.livres[b]);
   const fleche = rtl ? ' → ' : ' ← ';                    // la flèche pointe toujours vers celui qui a consigné le hadith
   return {
     c, K, T, M, nom, dire, rtl, fleche, livre,
     chaine: t => t.map(maillon).join(fleche),
     refs: (l, lien = true) => l.map(r => (lien && SITE[r[0]] && r[1] && r[1] !== 'intro' ? `<a href="https://sunnah.com/${r[0]}:${K.liens[r[0] + ':' + r[1]] || r[1]}" target="_blank" rel="noopener">${esc(livre(r))}</a>` : esc(livre(r)))).join(virgule),
-    auteur: s => (s[2] && s[3] ? dire(M.mort, { x: nom(s[1]), h: String(s[2]), g: String(s[3]) }) : s[2] ? dire(M.mortH, { x: nom(s[1]), h: String(s[2]) }) : s[3] ? dire(M.mortG, { x: nom(s[1]), g: String(s[3]) }) : nom(s[1])),
+    auteur: s => (s[2] && s[3] ? dire(M.mort, { x: nom(s[1]), h: ch(s[2]), g: ch(s[3]) }) : s[2] ? dire(M.mortH, { x: nom(s[1]), h: ch(s[2]) }) : s[3] ? dire(M.mortG, { x: nom(s[1]), g: ch(s[3]) }) : nom(s[1])),
     degre: d => dire(M.degre, { d: T.degres[d].split(/ ?[(（]/)[0] }), cite: t => dire(M.cite, { t: esc(t) })
   };
 }
