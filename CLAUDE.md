@@ -37,6 +37,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 ## Direction artistique
 - Page d'accueil simple et fluide, jamais chargée : la basmala, le hadith et le second champ de question ont été retirés à la demande. Le seul champ est celui du bas, toujours visible.
 - Les titres de thèmes de l'accueil sont grands et sans icône, pour se distinguer des questions qui, elles, ont une icône.
+- La langue se choisit par un bouton en haut de la page, à l'opposé du menu, jamais dans la colonne. Pas de drapeaux : chaque langue est écrite dans sa langue, avec son nom traduit à côté.
 - Calme, éditoriale, céramique et calcaire. Couleurs dans `:root` de `theme.css`.
 - Zones tactiles de 44 px minimum. Cinq langues : fr, en, ar (droite à gauche), es, pt. Tout nouveau texte existe dans les cinq.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
