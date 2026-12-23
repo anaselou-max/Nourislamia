@@ -151,3 +151,15 @@ test('les noms et les nombres de versets sont ceux du lecteur', async () => {
   const { sourates } = JSON.parse(await readFile(new URL('../assets/coran/index.json', import.meta.url)));
   sourates.forEach((s, i) => { const x = sourate(i + 1); assert.equal(x.nom, s.n[1]); assert.equal(x.versets, s.v); });
 });
+
+test('chaque numéro ouvre le passage qui appuie sa phrase', async () => {
+  const { numeroter } = await import('../coran.js');
+  const c = (x, a = 2, s = 3) => ({ s, a, b: a, x }), blocs = [
+    { t: 'Ibn Abbas dit', c: [c('passage d’Ibn Abbas')] }, { t: 'sans source', c: [] }, { t: 'Mujahid dit', c: [c('passage de Mujahid')] },
+    { t: 'encore Ibn Abbas', c: [c('passage d’Ibn Abbas')] }, { t: 'deux passages du même endroit', c: [c('un'), c('deux'), c('un')] }, { t: 'deux savants', c: [c('un', 4), c('un', 4, 1)] }];
+  const { citations, numeros } = numeroter(blocs), lus = numeros.map(l => l.map(k => citations[k].x));
+  assert.deepEqual(numeros, [[0], [], [1], [0], [2], [3, 4]]);                    // même tafsir et même verset, mais un autre passage : un autre numéro
+  assert.deepEqual(lus, [['passage d’Ibn Abbas'], [], ['passage de Mujahid'], ['passage d’Ibn Abbas'], ['un\ndeux'], ['un', 'un']]);
+  assert.deepEqual(citations.map(x => [x.s, x.a, x.b]), [[3, 2, 2], [3, 2, 2], [3, 2, 2], [3, 4, 4], [1, 4, 4]]);
+  assert.equal(blocs[4].c[0].x, 'un');                                           // la réponse reçue n'est pas modifiée : elle est relue à chaque morceau
+});

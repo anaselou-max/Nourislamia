@@ -476,22 +476,21 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   }
   const lieu = c => (c.a === c.b ? dire(t.verset, { a: c.a }) : dire(t.deverset, { a: c.a, b: c.b }));
   function rendre({ blocs: l, sources, fini: complet }) {
-    E.citations = []; const ligne = x => lier(esc(x)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
+    const { citations, numeros } = numeroter(l), ligne = x => lier(esc(x)).replace(/(\p{L})'/gu, '$1’').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*\*/g, '');
     let h = '', para = '';
     const pousser = () => {
       let p = para.trim(); para = ''; const titre = p.match(/^#{1,4} (.*)/);
       if (titre) { h += `<h4>${titre[1]}</h4>`; p = p.slice(titre[0].length).trim(); }
       if (p) h += `<p>${p.replace(/\n/g, '<br>')}</p>`;
     };
-    for (const b of l) {
+    l.forEach((b, i) => {
       const morceaux = b.t.split(/\n{2,}|\n(?=#{1,4} )/); morceaux.forEach((m, i) => { if (i) pousser(); para += (/<\/button>(<\/span>)?$/.test(para) && /^[\p{L}\p{N}«“(]/u.test(m) ? ' ' : '') + ligne(m); });
-      for (const c of b.c || []) {
-        let k = E.citations.findIndex(x => x.s === c.s && x.a === c.a && x.b === c.b); if (k < 0) k = E.citations.push(c) - 1;
-        const numero = `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(sources[c.s].nom + ', ' + lieu(c))}">${k + 1}</button>`, avant = para.replace(/\s+$/, ''), mot = avant.match(/[^\s<>]+$/);
+      for (const k of numeros[i]) {
+        const c = citations[k], numero = `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(sources[c.s].nom + ', ' + lieu(c))}">${k + 1}</button>`, avant = para.replace(/\s+$/, ''), mot = avant.match(/[^\s<>]+$/);
         para = mot ? avant.slice(0, mot.index) + `<span class="cr-lie">${mot[0]}${numero}</span>` : avant + numero;      // le numéro ne quitte pas le dernier mot de sa phrase
       }
-    }
-    pousser(); E.sources = sources;
+    });
+    pousser(); E.sources = sources; E.citations = citations;
     return h + (complet ? `<div class="cr-credit"><p>${esc(t.methode)}</p><p><b>${esc(t.references)}</b></p><ul>${sources.map(x => `<li>${esc(x.nom)}${x.extraits ? ' (' + esc(t.extraits) + ')' : ''}<br><small>${esc(x.version ? dire(t.edition, { s: x.source, v: x.version }) : x.source)}</small></li>`).join('')}</ul></div>` : '');
   }
   function citer(b) {
@@ -511,6 +510,20 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
 // Recherche sans accents ni signes, dans toutes les langues ; chiffres arabes acceptés
 const chiffresLatins = s => s.replace(/[٠-٩]/g, c => c.charCodeAt(0) - 0x660);
 const simple = s => chiffresLatins(s).normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g, '').replace(/[\u0622\u0623\u0625\u0671]/g, '\u0627').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+
+// Un numéro ouvre exactement le passage qui appuie sa phrase. Sur une même phrase, les passages d'un même endroit se lisent sous un seul numéro
+export function numeroter(blocs) {
+  const citations = [], ensemble = (x, c) => x.s === c.s && x.a === c.a && x.b === c.b;
+  const numeros = blocs.map(b => {
+    const lieux = [];
+    for (const { s, a, b: fin, x } of b.c || []) {
+      const c = { s, a, b: fin, l: [x] }, deja = lieux.find(y => ensemble(y, c));
+      if (!deja) lieux.push(c); else if (!deja.l.includes(x)) deja.l.push(x);
+    }
+    return lieux.map(({ l, ...c }) => { c.x = l.join('\n'); const k = citations.findIndex(y => ensemble(y, c) && y.x === c.x); return k < 0 ? citations.push(c) - 1 : k; });
+  });
+  return { citations, numeros };
+}
 
 // L'explication arrive d'un bloc si elle est déjà connue, sinon au fil de l'écriture (une ligne JSON par morceau)
 async function expliquer({ s, langue, signal, sur }) {
