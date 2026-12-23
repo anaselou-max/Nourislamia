@@ -449,7 +449,11 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
 
   // ── DÉMARRAGE ─────────────────────────────────────
-  window.NourAccount = { touch: () => { drawStatus(); touch(); } };
+  window.NourAccount = {
+    touch: () => { drawStatus(); touch(); },
+    // Jeton de connexion, pour que le serveur applique le quota du compte ; null sans compte
+    token: async () => (sb && user ? ((await sb.auth.getSession()).data.session || {}).access_token || null : null)
+  };
   (async function start() {
     const bye = sessionStorage.getItem('nour_msg');
     if (bye) { sessionStorage.removeItem('nour_msg'); toast(bye); }
