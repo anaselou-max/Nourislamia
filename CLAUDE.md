@@ -28,6 +28,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Une page se tourne en glissant de gauche à droite, comme un livre arabe.
 
 ## Direction artistique
+- Page d'accueil simple et fluide, jamais chargée : la basmala et le hadith ont été retirés à la demande.
 - Calme, éditoriale, céramique et calcaire. Couleurs dans `:root` de `theme.css`.
 - Zones tactiles de 44 px minimum. Cinq langues : fr, en, ar (droite à gauche), es, pt. Tout nouveau texte existe dans les cinq.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
