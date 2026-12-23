@@ -6,7 +6,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 ## Façon de travailler attendue
 - Réponds en français, avec « tu », très court et sans jargon. Une seule question au maximum, seulement si c'est vraiment ambigu.
 - Sois autonome : cherche dans le code et l'historique git avant de demander. Fais tous les tests toi-même.
-- Pour un changement visible : montre un aperçu en image, puis attends l'accord avant de fusionner et de mettre en ligne.
+- Pour un changement visible : montre un aperçu en image et une version d'essai privée de l'app, à ouvrir sur son téléphone, puis attends l'accord avant de fusionner et de mettre en ligne.
 - Demande aussi l'accord avant de modifier la base en ligne ou de supprimer des données.
 - Préserve à la lettre les textes, les diacritiques arabes, les références et les parcours existants.
 - Les clés passent uniquement par un formulaire sécurisé, jamais par la conversation.
