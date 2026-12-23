@@ -34,6 +34,7 @@
 .hj-guide+.hj-guide{border-top:1px solid var(--line)}
 .hj-guide span{flex:1;display:grid;gap:3px}
 .hj-guide b{font:500 23px/1.25 var(--kufi)}
+.hj[dir=ltr] .hj-guide b,.hj[dir=ltr] .cr-ou strong{word-spacing:.14em}
 .hj-guide small{font-size:14.5px;line-height:1.4;color:var(--ink-2)}
 .hj-guide svg{color:var(--dore)}
 .hj-guide i{position:absolute;inset:auto 0 0;height:3px;background:var(--or-fil);transform:scaleX(var(--p));transform-origin:left}
