@@ -8,6 +8,13 @@ export function origineAdmise(req) {
   try { return new URL(origine).host === (req.headers['x-forwarded-host'] || req.headers.host); } catch (e) { return false; }
 }
 
+// Une simple lecture (GET) n'a pas d'en-tête Origin : le navigateur dit lui-même si elle vient du site
+export function lectureAdmise(req) {
+  if (req.headers.origin) return origineAdmise(req);
+  if (req.headers['sec-fetch-site']) return req.headers['sec-fetch-site'] === 'same-origin';
+  try { return new URL(req.headers.referer).host === (req.headers['x-forwarded-host'] || req.headers.host); } catch (e) { return false; }
+}
+
 // Demande à Supabase à qui appartient le jeton.
 // Renvoie { actif: false } si les comptes ne sont pas configurés, sinon { actif, email } ou { actif, panne }.
 export async function compte(req) {

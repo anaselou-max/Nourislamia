@@ -30,6 +30,12 @@ export function regles({ mode, ip, email }, date = new Date()) {
     { nom: 'jour', cle: 'pdf:' + qui, max: nombre('LIMIT_PDF_DAY', 60), duree: JOUR },
     { nom: 'total', cle: 'pdftotal', max: nombre('LIMIT_PDF_TOTAL_DAY', 500), duree: JOUR }
   ];
+  // Explications des savants : seules celles qui restent à écrire sont comptées
+  if (mode === 'savants') return [
+    { nom: 'minute', cle: 'savmin:' + qui, max: nombre('LIMIT_SAVANTS_MINUTE', 5), duree: MINUTE },
+    { nom: 'jour', cle: 'sav:' + qui, max: nombre('LIMIT_SAVANTS_DAY', 30), duree: JOUR },
+    { nom: 'total', cle: 'savtotal', max: nombre('LIMIT_SAVANTS_TOTAL_DAY', 120), duree: JOUR }
+  ];
   const principale = mode === 'translate' ? { nom: 'jour', cle: 'translate:' + qui, max: nombre('LIMIT_TRANSLATE_DAY', 60), duree: JOUR }
     : email ? { nom: 'mois', cle: 'chat:' + qui + ':' + date.toISOString().slice(0, 7), max: nombre('LIMIT_ACCOUNT_MONTH', 40), duree: 0 }
     : { nom: 'jour', cle: 'chat:' + qui, max: nombre('LIMIT_GUEST_DAY', 15), duree: JOUR };
@@ -53,28 +59,29 @@ export function prendreEnMemoire(liste, maintenant = Date.now()) {
   return null;
 }
 
-async function base(fonction, liste) {
+// Appelle la base avec la clé secrète du serveur : une lecture, ou une écriture si un corps est donné
+export async function base(chemin, { corps, headers: plus } = {}) {
   const url = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
   const cle = (process.env.SUPABASE_SECRET_KEY || '').trim();
   if (!url || !cle) throw new Error('SUPABASE_URL ou SUPABASE_SECRET_KEY absente');
-  const headers = { 'Content-Type': 'application/json', apikey: cle };
+  const headers = { 'Content-Type': 'application/json', apikey: cle, ...plus };
   if (!cle.startsWith('sb_')) headers.Authorization = 'Bearer ' + cle;      // ancienne clé service_role
-  const r = await fetch(url + '/rest/v1/rpc/' + fonction, {
-    method: 'POST', headers, body: JSON.stringify({ p_rules: liste }), signal: AbortSignal.timeout(3000)
+  const r = await fetch(url + '/rest/v1/' + chemin, {
+    method: corps ? 'POST' : 'GET', headers, body: corps && JSON.stringify(corps), signal: AbortSignal.timeout(3000)
   });
   if (!r.ok) throw new Error('HTTP ' + r.status);
-  return r.status === 204 ? null : r.json();
+  return r.status === 201 || r.status === 204 ? null : r.json();
 }
 
 // Renvoie null si la demande passe, sinon le nom de la limite atteinte.
 // strict : si le compte partagé est impossible, on refuse (« panne ») au lieu de compter localement.
 export async function prendre(liste, strict) {
-  try { return await base('nour_quota_take', liste); }
+  try { return await base('rpc/nour_quota_take', { corps: { p_rules: liste } }); }
   catch (e) { console.error('[quota] compte partagé impossible :', e.message); }
   return strict ? 'panne' : prendreEnMemoire(liste);
 }
 
 // La réponse n'est jamais arrivée : la question est rendue
 export async function rendre(liste) {
-  await base('nour_quota_give', liste).catch(e => console.error('[quota] question non rendue :', e.message));
+  await base('rpc/nour_quota_give', { corps: { p_rules: liste } }).catch(e => console.error('[quota] question non rendue :', e.message));
 }

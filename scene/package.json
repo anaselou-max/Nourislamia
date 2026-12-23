@@ -1,10 +1,10 @@
 {
   "name": "nourislamia-scene",
   "private": true,
-  "description": "Source de la scène 3D d'accueil. Résultat livré : ../assets/moucharabieh.js",
+  "description": "Sources 3D : scène d'accueil et livre du Coran. Résultat livré : ../assets/moucharabieh.js, livre.js et trois.js (bibliothèque commune aux deux)",
   "type": "module",
   "scripts": {
-    "build": "esbuild moucharabieh.js --bundle --format=esm --minify --target=es2020 --legal-comments=eof --outfile=../assets/moucharabieh.js"
+    "build": "esbuild moucharabieh.js livre.js --bundle --splitting --chunk-names=trois --format=esm --minify --target=es2020 --legal-comments=eof --outdir=../assets"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

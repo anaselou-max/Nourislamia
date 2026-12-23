@@ -14,11 +14,18 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001, 002 et 003 appliquées.
-- Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers.
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 004 appliquées.
+- Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran.
 - Les questions sont enregistrées, pas les réponses : rouvrir une recherche remet la question dans le champ.
 - Un sous-dossier ne contient que des recherches : un seul niveau, par choix de simplicité.
 - Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus.
+
+## Le Coran
+- Souhait : un livre qui donne envie de lire, qui s'ouvre et se tourne en 3D, sobre et élégant ; à chaque page « Traduire la page », à chaque sourate « Explication des savants ». Entrée du menu à côté de Qibla.
+- Texte : mushaf de Médine (Hafs), 604 pages, contrôlé lettre par lettre. Ne jamais modifier `assets/coran/` à la main.
+- Traductions : QuranEnc.com, éditions et versions dans `assets/coran/LISEZMOI.md`. Le site n'offre plus celle de Hamidullah : le français est de Rachid Maach. Relancer `node outils/coran/traductions.mjs` de temps en temps, c'est demandé par QuranEnc.
+- Explication des savants : l'IA ne travaille que si le lecteur la demande, ne rapporte que les tafsirs reçus et cite chaque passage. Elle est gardée dans `nour_savants` : écrite et payée une fois par sourate et par langue. La clé de l'IA n'existe que chez Vercel : un vrai essai se fait sur le site en ligne.
+- Une page se tourne en glissant de gauche à droite, comme un livre arabe.
 
 ## Direction artistique
 - Calme, éditoriale, céramique et calcaire. Couleurs dans `:root` de `theme.css`.
