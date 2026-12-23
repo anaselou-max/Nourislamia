@@ -15,3 +15,8 @@ Sans ces réglages, l'app fonctionne normalement et le bouton « Mon compte » r
 - `account.js` : écran de compte et synchronisation (dossiers, recherches, langue, réglages de prière).
 - `api/config.js` : transmet l'adresse et la clé publique ; refuse une clé secrète.
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
+
+## Apparence
+- `theme.css` : couleurs, polices, mise en page. `theme.js` : icônes et chargement de la scène d'accueil.
+- `assets/moucharabieh.js` : scène 3D compilée (Three.js r188). Source dans `scene/` : `npm install && npm run build`.
+- `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra ou la lumière change.

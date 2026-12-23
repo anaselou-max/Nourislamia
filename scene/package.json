@@ -1,0 +1,13 @@
+{
+  "name": "nourislamia-scene",
+  "private": true,
+  "description": "Source de la scène 3D d'accueil. Résultat livré : ../assets/moucharabieh.js",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild moucharabieh.js --bundle --format=esm --minify --target=es2020 --legal-comments=eof --outfile=../assets/moucharabieh.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}
