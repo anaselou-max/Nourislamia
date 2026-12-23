@@ -160,9 +160,10 @@ body .acc-btn:hover{background:var(--pearl)}
 .stage-text>*{max-width:720px;margin-inline:auto}
 .w-brand{font:600 clamp(2.4rem,11vw,4.2rem)/1.05 var(--kufi);word-spacing:.08em;color:var(--ink)}
 .w-ar{font-family:var(--read);font-size:1.05rem;line-height:1.9;color:var(--ink-2);margin-top:4px}
-.w-bismillah{font-family:var(--naskh);font-size:1.4rem;line-height:2;color:var(--accent)}
+.w-bismillah{font-family:var(--naskh);font-size:1.4rem;line-height:2.15;color:var(--accent)}
 
-.sheet{position:relative;z-index:2;background:var(--pearl);padding:4px 20px 48px}
+/* Sans fond : il recouvrirait les signes placés sous la dernière ligne arabe */
+.sheet{position:relative;z-index:2;padding:4px 20px 48px}
 .sheet>*{max-width:720px;margin-inline:auto}
 .w-center{padding-bottom:36px}
 .w-hadith{font-family:var(--naskh);font-size:clamp(1.15rem,5.7vw,1.5rem);line-height:2.1;text-wrap:balance}
