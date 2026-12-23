@@ -2,5 +2,14 @@
   "name": "iilm-islamic",
   "version": "1.0.0",
   "description": "iilm Islamic - Assistant islamique authentique",
-  "private": true
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@fontsource/noto-emoji": "^5.3.3",
+    "@sparticuz/chromium": "^158.0.1",
+    "puppeteer-core": "^26.3.0"
+  }
 }

@@ -31,4 +31,5 @@ Tests : `node --test`.
 - `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra ou la lumière change.
 - `assets/icones/*.webp` : formes en céramique (160 px). Six viennent de Recraft (coran, sira, anbiya, hadith, fiqh, aqida), les autres sont modélisées en 3D pour NourIslamia. `theme.js` associe chaque pictogramme à sa forme (`RELIEF`, `SUJET`).
 - `assets/marque/` : logo officiel (rosace #658E77, nom en noir), favicon, icônes de téléphone et image de partage. Le logo est aussi inclus dans l'export (`exportChat`).
-- `export.js` / `export.css` : document ouvert par « Exporter » (écran, impression A4, PDF). Le texte est repris mot pour mot ; logo, styles et polices y sont embarqués.
+- `export.js` / `export.css` : document PDF d'une réponse (bouton « PDF » sous chaque réponse). Le texte est repris mot pour mot ; logo, styles et polices y sont embarqués.
+- `api/pdf.js` : fabrique ce PDF avec Chromium (compte exigé, compteurs `LIMIT_PDF_*` séparés des questions). Dépendances dans `package.json`.

@@ -132,13 +132,10 @@ body .acc-btn:hover{background:var(--pearl)}
 [dir="rtl"] .topbar{padding:0 16px 0 8px}
 .menu-btn{display:none;width:48px;height:48px;flex-shrink:0;place-items:center;background:none;border:0;border-radius:var(--r);color:var(--ink)}
 .menu-btn svg{width:22px;height:22px}
-.menu-btn:hover,.tb-btn:hover{background:var(--stone)}
+.menu-btn:hover{background:var(--stone)}
 .topbar-brand{display:flex;align-items:center;gap:10px;min-width:0}
 .topbar .marque{height:34px;min-width:0}
 .tb-sep{display:none}
-.topbar-r{margin-inline-start:auto;display:flex;gap:6px;flex-shrink:0}
-.tb-btn{min-height:44px;padding:0 12px;background:none;border:0;border-radius:var(--r);font-size:.86rem;font-weight:450;color:var(--ink-2);display:flex;align-items:center;gap:8px;white-space:nowrap}
-.tb-btn svg{width:16px;height:16px}
 
 /* ═══ ACCUEIL ═══════════════════════════════════ */
 .msgs-wrap{flex:1;scroll-padding-block:12px;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth}
@@ -235,6 +232,10 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .m-act{min-height:44px;padding:0 10px;background:none;border:0;border-radius:var(--r);font-size:.86rem;font-weight:450;color:var(--ink-2)}
 .m-act:hover{background:var(--stone)}
 .m-act.ok{color:var(--accent)}
+.m-pdf{display:inline-flex;align-items:center;gap:6px;color:var(--accent)}
+.m-pdf.charge{opacity:.55;cursor:progress}
+.m-pdf.charge svg{animation:pdf 1s ease-in-out infinite alternate}
+@keyframes pdf{to{transform:translateY(3px)}}
 .m-act.m-continue{color:var(--on-accent);padding:0 16px;margin-inline-start:10px}
 .m-meta{margin-inline-start:auto;font-size:.8125rem;color:var(--ink-2)}
 .m-load{min-height:32px}
@@ -442,5 +443,4 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 @media(forced-colors:active){.e-ico::before{background:CanvasText}}
 @media(max-width:350px){
   .topbar,.topbar-brand{gap:5px}
-  .tb-btn{padding:0 8px}
 }

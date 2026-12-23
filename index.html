@@ -84,12 +84,6 @@
       <img class="marque" src="assets/marque/nour-islamia-entete.svg" alt="Nour Islamia" width="1356" height="240">
     </div>
     <div class="tb-sep"></div>
-    <div class="topbar-r">
-      <button class="tb-btn" data-action="exportChat">
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-        <span id="tExp">Exporter</span>
-      </button>
-    </div>
   </div>
 
   <div class="msgs-wrap" id="msgsWrap">
@@ -180,7 +174,7 @@ const SOURCE_DB = {"coran":[{"n":"Tafsir Ibn Kathir","a":"Ibn Kathir (m. 774H / 
 // TRADUCTIONS — 5 LANGUES COMPLÈTES
 // ══════════════════════════════════════════════════
 const T = {
-fr:{dir:'ltr',new:'Nouvelle conversation',langL:'Langue',dom:'Domaines',status:'82 sources authentiques',src:'82 Sources',exp:'Exporter',ph:'Pose ta question sur l\'Islam...',hint:'↵ Envoyer · ⇧↵ Saut de ligne',sugLabel:'Par où commencer',mTitle:'📚 Les 73 Sources Intégrées',mClose:'✕ Fermer',mDesc:'Sources validées par le consensus des grands savants islamiques sur 14 siècles.',aiName:'Nour Islamia',badge:'Vérifiable — Isnad complet',copy:'Copier',continue:'Continuer la réponse',copied:'Copié ✓',share:'Partager',exc:'échanges',tok:'tokens',exported:'Exporté',noConv:'Aucune conversation',allSrc:'🌟 Toutes les sources',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Chaque réponse est vérifiable par toi-même',
+fr:{dir:'ltr',pdfDl:'Télécharger en PDF',pdfPrep:'Préparation du PDF…',pdfPret:'PDF téléchargé',pdfPanne:'PDF indisponible. Touche encore le bouton pour ouvrir le document.',new:'Nouvelle conversation',langL:'Langue',dom:'Domaines',status:'82 sources authentiques',src:'82 Sources',exp:'Exporter',ph:'Pose ta question sur l\'Islam...',hint:'↵ Envoyer · ⇧↵ Saut de ligne',sugLabel:'Par où commencer',mTitle:'📚 Les 73 Sources Intégrées',mClose:'✕ Fermer',mDesc:'Sources validées par le consensus des grands savants islamiques sur 14 siècles.',aiName:'Nour Islamia',badge:'Vérifiable — Isnad complet',copy:'Copier',continue:'Continuer la réponse',copied:'Copié ✓',share:'Partager',exc:'échanges',tok:'tokens',exported:'Exporté',noConv:'Aucune conversation',allSrc:'🌟 Toutes les sources',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Chaque réponse est vérifiable par toi-même',
 desc:'Pose ta question sur l\'Islam. <strong>Nour</strong> répond avec les sources exactes, les degrés d\'authenticité et les <strong>chaînes de transmission complètes</strong> — que tu peux vérifier toi-même.',
 cats:{'':'🌟 Toutes les sources',coran:'📖 Coran & Tafsir',sira:'🕌 Sira du Prophète ﷺ',anbiya:'⭐ Les 25 Prophètes',hadith:'📜 Hadiths & Sunna',fiqh:'⚖️ Fiqh & Jurisprudence',aqida:'🌙 Aqida & Croyance',akhlaq:'💎 Akhlaq & Comportement',tibb:'🌿 Médecine Prophétique',isnad:'🔗 Isnad & Authenticité'},
 minis:['Tout','📖 Coran','🕌 Sira','⭐ Prophètes','📜 Hadith','⚖️ Fiqh','🌙 Aqida','🌿 Médecine','🔗 Isnad'],
@@ -191,7 +185,7 @@ lang:'Réponds en français clair et académique.',
 clickDetail:'👆 Cliquer pour le détail complet + Isnad',dPresentation:'📖 Présentation',dMethod:'🔍 Méthode & Authenticité',dChain:'Chaîne de transmission (Isnad)',dProof:'📜 Preuve prophétique',translating:'Traduction en cours...',dSearch:'💡 Ce que tu peux y chercher',dAskAI:'🤖 Approfondir avec l\'IA',dAskPrefix:'Parle-moi en détail du livre ',dAskSuffix:' avec des exemples de hadiths et leurs chaînes de transmission.',askCatBtn:'💬 Poser une question sur ce domaine',
 catDetailDesc:'Voici les sources authentiques que l\'IA utilise pour ce domaine. Clique en bas pour poser ta question.',
 catIntros:{coran:'📖 <strong>Coran & Tafsir</strong> — Les exégèses qui expliquent le sens des versets, leurs circonstances de révélation et leurs enseignements.',sira:'🕌 <strong>Sira</strong> — La biographie authentique du Prophète ﷺ, de sa naissance à sa mort.',anbiya:'⭐ <strong>Les Prophètes</strong> — Les récits authentiques tirés uniquement d\'Ibn Kathir, sans légendes.',hadith:'📜 <strong>Hadiths</strong> — Les paroles et actes du Prophète ﷺ, avec leurs chaînes de transmission vérifiables.',fiqh:'⚖️ <strong>Fiqh</strong> — La jurisprudence des 4 écoles avec leurs preuves.',aqida:'🌙 <strong>Aqida</strong> — Les fondements de la croyance islamique.',akhlaq:'💎 <strong>Akhlaq</strong> — Le comportement et l\'éthique selon la Sunna.',tibb:'🌿 <strong>Médecine Prophétique</strong> — Les remèdes et conseils de santé du Prophète ﷺ.',isnad:'🔗 <strong>Isnad</strong> — La science de vérification des chaînes de transmission.'}},
-en:{dir:'ltr',new:'New conversation',langL:'Language',dom:'Domains',status:'82 authentic sources',src:'82 Sources',exp:'Export',ph:'Ask your question about Islam...',hint:'↵ Send · ⇧↵ New line',sugLabel:'Where to begin',mTitle:'📚 The 73 Integrated Sources',mClose:'✕ Close',mDesc:'Sources validated by consensus of the greatest Islamic scholars over 14 centuries.',aiName:'Nour Islamia',badge:'Verifiable — Full Isnad',copy:'Copy',continue:'Continue answer',copied:'Copied ✓',share:'Share',exc:'exchanges',tok:'tokens',exported:'Exported',noConv:'No conversation',allSrc:'🌟 All sources',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Every answer is verifiable by yourself',
+en:{dir:'ltr',pdfDl:'Download as PDF',pdfPrep:'Preparing the PDF…',pdfPret:'PDF downloaded',pdfPanne:'PDF unavailable. Tap the button again to open the document.',new:'New conversation',langL:'Language',dom:'Domains',status:'82 authentic sources',src:'82 Sources',exp:'Export',ph:'Ask your question about Islam...',hint:'↵ Send · ⇧↵ New line',sugLabel:'Where to begin',mTitle:'📚 The 73 Integrated Sources',mClose:'✕ Close',mDesc:'Sources validated by consensus of the greatest Islamic scholars over 14 centuries.',aiName:'Nour Islamia',badge:'Verifiable — Full Isnad',copy:'Copy',continue:'Continue answer',copied:'Copied ✓',share:'Share',exc:'exchanges',tok:'tokens',exported:'Exported',noConv:'No conversation',allSrc:'🌟 All sources',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Every answer is verifiable by yourself',
 desc:'Ask your question about Islam. <strong>Nour</strong> answers with exact sources, authenticity degrees and <strong>complete transmission chains</strong> — that you can verify yourself.',
 cats:{'':'🌟 All sources',coran:'📖 Quran & Tafsir',sira:'🕌 Sira of the Prophet ﷺ',anbiya:'⭐ The 25 Prophets',hadith:'📜 Hadiths & Sunnah',fiqh:'⚖️ Fiqh & Jurisprudence',aqida:'🌙 Aqida & Belief',akhlaq:'💎 Akhlaq & Character',tibb:'🌿 Prophetic Medicine',isnad:'🔗 Isnad & Authenticity'},
 minis:['All','📖 Quran','🕌 Sira','⭐ Prophets','📜 Hadith','⚖️ Fiqh','🌙 Aqida','🌿 Medicine','🔗 Isnad'],
@@ -202,7 +196,7 @@ lang:'Answer in clear and academic English.',
 clickDetail:'👆 Click for full detail + Isnad',dPresentation:'📖 Presentation',dMethod:'🔍 Method & Authenticity',dChain:'Transmission chain (Isnad)',dProof:'📜 Prophetic proof',translating:'Translating...',dSearch:'💡 What you can look for',dAskAI:'🤖 Go deeper with AI',dAskPrefix:'Tell me in detail about the book ',dAskSuffix:' with examples of hadiths and their transmission chains.',askCatBtn:'💬 Ask a question about this field',
 catDetailDesc:'Here are the authentic sources the AI uses for this field. Click below to ask your question.',
 catIntros:{coran:'📖 <strong>Quran & Tafsir</strong> — The exegeses explaining the meaning of verses.',sira:'🕌 <strong>Sira</strong> — The authentic biography of the Prophet ﷺ.',anbiya:'⭐ <strong>The Prophets</strong> — Authentic accounts from Ibn Kathir only.',hadith:'📜 <strong>Hadiths</strong> — The sayings of the Prophet ﷺ with verifiable chains.',fiqh:'⚖️ <strong>Fiqh</strong> — Jurisprudence of the 4 schools with proofs.',aqida:'🌙 <strong>Aqida</strong> — The foundations of Islamic belief.',akhlaq:'💎 <strong>Akhlaq</strong> — Character and ethics according to the Sunnah.',tibb:'🌿 <strong>Prophetic Medicine</strong> — Remedies and health advice.',isnad:'🔗 <strong>Isnad</strong> — The science of verifying transmission chains.'}},
-ar:{dir:'rtl',new:'محادثة جديدة',langL:'اللغة',dom:'المجالات',status:'٧٣ مصدراً أصيلاً',src:'٧٣ مصدراً',exp:'تصدير',ph:'اطرح سؤالك عن الإسلام...',hint:'↵ إرسال · ⇧↵ سطر جديد',sugLabel:'من أين تبدأ',mTitle:'📚 المصادر الـ٧٣ المدمجة',mClose:'✕ إغلاق',mDesc:'مصادر موثقة بإجماع أكابر علماء الإسلام عبر ١٤ قرناً.',aiName:'علم الإسلامي',badge:'قابل للتحقق — إسناد كامل',copy:'نسخ',continue:'أكمل الإجابة',copied:'تم النسخ ✓',share:'مشاركة',exc:'محادثات',tok:'رمز',exported:'تم التصدير',noConv:'لا توجد محادثة',allSrc:'🌟 جميع المصادر',hRef:'سنن ابن ماجه، رقم ٢٢٤ — صحيح — أنس بن مالك (رضي الله عنه)',verify:'كل إجابة يمكنك التحقق منها بنفسك',
+ar:{dir:'rtl',pdfDl:'تنزيل بصيغة PDF',pdfPrep:'جارٍ تحضير ملف PDF…',pdfPret:'تم تنزيل ملف PDF',pdfPanne:'تعذّر إنشاء ملف PDF. اضغط الزر مجدداً لفتح المستند.',new:'محادثة جديدة',langL:'اللغة',dom:'المجالات',status:'٧٣ مصدراً أصيلاً',src:'٧٣ مصدراً',exp:'تصدير',ph:'اطرح سؤالك عن الإسلام...',hint:'↵ إرسال · ⇧↵ سطر جديد',sugLabel:'من أين تبدأ',mTitle:'📚 المصادر الـ٧٣ المدمجة',mClose:'✕ إغلاق',mDesc:'مصادر موثقة بإجماع أكابر علماء الإسلام عبر ١٤ قرناً.',aiName:'علم الإسلامي',badge:'قابل للتحقق — إسناد كامل',copy:'نسخ',continue:'أكمل الإجابة',copied:'تم النسخ ✓',share:'مشاركة',exc:'محادثات',tok:'رمز',exported:'تم التصدير',noConv:'لا توجد محادثة',allSrc:'🌟 جميع المصادر',hRef:'سنن ابن ماجه، رقم ٢٢٤ — صحيح — أنس بن مالك (رضي الله عنه)',verify:'كل إجابة يمكنك التحقق منها بنفسك',
 desc:'اطرح سؤالك عن الإسلام. يجيب <strong>علم</strong> بالمصادر الدقيقة ودرجات الصحة و<strong>سلاسل الإسناد الكاملة</strong> — التي يمكنك التحقق منها بنفسك.',
 cats:{'':'🌟 جميع المصادر',coran:'📖 القرآن والتفسير',sira:'🕌 السيرة النبوية',anbiya:'⭐ الأنبياء الخمسة والعشرون',hadith:'📜 الحديث والسنة',fiqh:'⚖️ الفقه والأحكام',aqida:'🌙 العقيدة',akhlaq:'💎 الأخلاق والآداب',tibb:'🌿 الطب النبوي',isnad:'🔗 الإسناد والتصحيح'},
 minis:['الكل','📖 القرآن','🕌 السيرة','⭐ الأنبياء','📜 الحديث','⚖️ الفقه','🌙 العقيدة','🌿 الطب','🔗 الإسناد'],
@@ -213,7 +207,7 @@ lang:'أجب باللغة العربية الفصيحة الواضحة.',
 clickDetail:'👆 اضغط للتفاصيل الكاملة + الإسناد',dPresentation:'📖 التعريف',dMethod:'🔍 المنهج والصحة',dChain:'سلسلة الإسناد',dProof:'📜 الدليل النبوي',translating:'جارٍ الترجمة...',dSearch:'💡 ما يمكنك البحث عنه',dAskAI:'🤖 التعمق مع الذكاء الاصطناعي',dAskPrefix:'حدثني بالتفصيل عن كتاب ',dAskSuffix:' مع أمثلة من الأحاديث وأسانيدها.',askCatBtn:'💬 اطرح سؤالاً في هذا المجال',
 catDetailDesc:'هذه هي المصادر الأصيلة التي يستخدمها الذكاء الاصطناعي لهذا المجال. اضغط بالأسفل لطرح سؤالك.',
 catIntros:{coran:'📖 <strong>القرآن والتفسير</strong> — كتب التفسير التي تشرح معاني الآيات.',sira:'🕌 <strong>السيرة</strong> — السيرة النبوية الصحيحة.',anbiya:'⭐ <strong>الأنبياء</strong> — القصص الصحيحة من ابن كثير فقط.',hadith:'📜 <strong>الحديث</strong> — أقوال النبي ﷺ بأسانيدها القابلة للتحقق.',fiqh:'⚖️ <strong>الفقه</strong> — فقه المذاهب الأربعة بأدلتها.',aqida:'🌙 <strong>العقيدة</strong> — أصول العقيدة الإسلامية.',akhlaq:'💎 <strong>الأخلاق</strong> — الأخلاق والآداب وفق السنة.',tibb:'🌿 <strong>الطب النبوي</strong> — العلاجات ونصائح الصحة.',isnad:'🔗 <strong>الإسناد</strong> — علم التحقق من سلاسل الرواية.'}},
-es:{dir:'ltr',new:'Nueva conversación',langL:'Idioma',dom:'Dominios',status:'82 fuentes auténticas',src:'82 Fuentes',exp:'Exportar',ph:'Haz tu pregunta sobre el Islam...',hint:'↵ Enviar · ⇧↵ Nueva línea',sugLabel:'Por dónde empezar',mTitle:'📚 Las 73 Fuentes Integradas',mClose:'✕ Cerrar',mDesc:'Fuentes validadas por consenso de los grandes sabios islámicos durante 14 siglos.',aiName:'Nour Islamia',badge:'Verificable — Isnad completo',copy:'Copiar',continue:'Continuar respuesta',copied:'Copiado ✓',share:'Compartir',exc:'intercambios',tok:'tokens',exported:'Exportado',noConv:'Sin conversación',allSrc:'🌟 Todas las fuentes',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Cada respuesta es verificable por ti mismo',
+es:{dir:'ltr',pdfDl:'Descargar en PDF',pdfPrep:'Preparando el PDF…',pdfPret:'PDF descargado',pdfPanne:'PDF no disponible. Toca el botón otra vez para abrir el documento.',new:'Nueva conversación',langL:'Idioma',dom:'Dominios',status:'82 fuentes auténticas',src:'82 Fuentes',exp:'Exportar',ph:'Haz tu pregunta sobre el Islam...',hint:'↵ Enviar · ⇧↵ Nueva línea',sugLabel:'Por dónde empezar',mTitle:'📚 Las 73 Fuentes Integradas',mClose:'✕ Cerrar',mDesc:'Fuentes validadas por consenso de los grandes sabios islámicos durante 14 siglos.',aiName:'Nour Islamia',badge:'Verificable — Isnad completo',copy:'Copiar',continue:'Continuar respuesta',copied:'Copiado ✓',share:'Compartir',exc:'intercambios',tok:'tokens',exported:'Exportado',noConv:'Sin conversación',allSrc:'🌟 Todas las fuentes',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Cada respuesta es verificable por ti mismo',
 desc:'Haz tu pregunta sobre el Islam. <strong>Nour</strong> responde con fuentes exactas, grados de autenticidad y <strong>cadenas de transmisión completas</strong> — que puedes verificar tú mismo.',
 cats:{'':'🌟 Todas las fuentes',coran:'📖 Corán & Tafsir',sira:'🕌 Sira del Profeta ﷺ',anbiya:'⭐ Los 25 Profetas',hadith:'📜 Hadiths & Sunna',fiqh:'⚖️ Fiqh & Jurisprudencia',aqida:'🌙 Aqida & Creencia',akhlaq:'💎 Akhlaq & Comportamiento',tibb:'🌿 Medicina Profética',isnad:'🔗 Isnad & Autenticidad'},
 minis:['Todo','📖 Corán','🕌 Sira','⭐ Profetas','📜 Hadith','⚖️ Fiqh','🌙 Aqida','🌿 Medicina','🔗 Isnad'],
@@ -224,7 +218,7 @@ lang:'Responde en español claro y académico.',
 clickDetail:'👆 Clic para el detalle completo + Isnad',dPresentation:'📖 Presentación',dMethod:'🔍 Método y Autenticidad',dChain:'Cadena de transmisión (Isnad)',dProof:'📜 Prueba profética',translating:'Traduciendo...',dSearch:'💡 Lo que puedes buscar',dAskAI:'🤖 Profundizar con la IA',dAskPrefix:'Háblame en detalle del libro ',dAskSuffix:' con ejemplos de hadices y sus cadenas de transmisión.',askCatBtn:'💬 Hacer una pregunta sobre este campo',
 catDetailDesc:'Estas son las fuentes auténticas que usa la IA para este campo. Haz clic abajo para preguntar.',
 catIntros:{coran:'📖 <strong>Corán & Tafsir</strong> — Las exégesis que explican el sentido de los versículos.',sira:'🕌 <strong>Sira</strong> — La biografía auténtica del Profeta ﷺ.',anbiya:'⭐ <strong>Los Profetas</strong> — Relatos auténticos solo de Ibn Kathir.',hadith:'📜 <strong>Hadices</strong> — Los dichos del Profeta ﷺ con cadenas verificables.',fiqh:'⚖️ <strong>Fiqh</strong> — Jurisprudencia de las 4 escuelas con pruebas.',aqida:'🌙 <strong>Aqida</strong> — Los fundamentos de la creencia islámica.',akhlaq:'💎 <strong>Akhlaq</strong> — El comportamiento según la Sunna.',tibb:'🌿 <strong>Medicina Profética</strong> — Remedios y consejos de salud.',isnad:'🔗 <strong>Isnad</strong> — La ciencia de verificación de cadenas.'}},
-pt:{dir:'ltr',new:'Nova conversa',langL:'Idioma',dom:'Domínios',status:'82 fontes autênticas',src:'82 Fontes',exp:'Exportar',ph:'Faça sua pergunta sobre o Islã...',hint:'↵ Enviar · ⇧↵ Nova linha',sugLabel:'Por onde começar',mTitle:'📚 As 73 Fontes Integradas',mClose:'✕ Fechar',mDesc:'Fontes validadas por consenso dos maiores sábios islâmicos durante 14 séculos.',aiName:'Nour Islamia',badge:'Verificável — Isnad completo',copy:'Copiar',continue:'Continuar resposta',copied:'Copiado ✓',share:'Compartilhar',exc:'trocas',tok:'tokens',exported:'Exportado',noConv:'Nenhuma conversa',allSrc:'🌟 Todas as fontes',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Cada resposta é verificável por você mesmo',
+pt:{dir:'ltr',pdfDl:'Baixar em PDF',pdfPrep:'Preparando o PDF…',pdfPret:'PDF baixado',pdfPanne:'PDF indisponível. Toque no botão de novo para abrir o documento.',new:'Nova conversa',langL:'Idioma',dom:'Domínios',status:'82 fontes autênticas',src:'82 Fontes',exp:'Exportar',ph:'Faça sua pergunta sobre o Islã...',hint:'↵ Enviar · ⇧↵ Nova linha',sugLabel:'Por onde começar',mTitle:'📚 As 73 Fontes Integradas',mClose:'✕ Fechar',mDesc:'Fontes validadas por consenso dos maiores sábios islâmicos durante 14 séculos.',aiName:'Nour Islamia',badge:'Verificável — Isnad completo',copy:'Copiar',continue:'Continuar resposta',copied:'Copiado ✓',share:'Compartilhar',exc:'trocas',tok:'tokens',exported:'Exportado',noConv:'Nenhuma conversa',allSrc:'🌟 Todas as fontes',hRef:'Sunan Ibn Majah, n° 224 — Sahih — Anas ibn Malik (ra)',verify:'Cada resposta é verificável por você mesmo',
 desc:'Faça sua pergunta sobre o Islã. <strong>Nour</strong> responde com fontes exatas, graus de autenticidade e <strong>cadeias de transmissão completas</strong> — que você pode verificar por si mesmo.',
 cats:{'':'🌟 Todas as fontes',coran:'📖 Alcorão & Tafsir',sira:'🕌 Sira do Profeta ﷺ',anbiya:'⭐ Os 25 Profetas',hadith:'📜 Hadiths & Sunnah',fiqh:'⚖️ Fiqh & Jurisprudência',aqida:'🌙 Aqida & Crença',akhlaq:'💎 Akhlaq & Comportamento',tibb:'🌿 Medicina Profética',isnad:'🔗 Isnad & Autenticidade'},
 minis:['Tudo','📖 Alcorão','🕌 Sira','⭐ Profetas','📜 Hadith','⚖️ Fiqh','🌙 Aqida','🌿 Medicina','🔗 Isnad'],
@@ -269,7 +263,6 @@ function render(){
   $('tDomLabel').textContent = L.dom;
   $('tStatus').textContent = L.status;
   { const e=$('tSrc'); if(e) e.textContent = L.src; }
-  $('tExp').textContent = L.exp;
   { const e=$('tbCat'); if(e) e.textContent = L.cats[APP.cat]||L.allSrc; }
   qi.placeholder = L.ph;
   $('tHint').textContent = L.hint;
@@ -1092,7 +1085,7 @@ function showMsgs(){welcome.style.display='none';msgs.style.display='flex'}
 function scrollBot(){requestAnimationFrame(()=>{msgsWrap.scrollTop=msgsWrap.scrollHeight})}
 function addUser(text){
   showMsgs();
-  const d=document.createElement('div');d.className='m-user';
+  const d=document.createElement('div');d.className='m-user';d.dataset.q=text;
   d.innerHTML=`<div class="m-user-b">${esc(text).replace(/\n/g,'<br>')}</div>`;
   msgs.appendChild(d);scrollBot();
 }
@@ -1111,6 +1104,7 @@ function addAI(text,usage){
       <div class="m-acts">
         <button class="m-act" data-action="copyMsg" data-arg="${enc}">📋 ${L.copy}</button>
         <button class="m-act" data-action="shareMsg" data-arg="${enc}">↗ ${L.share}</button>
+${pdfBtn()}
         <div class="m-meta">${usage?`${usage.input_tokens||0}+${usage.output_tokens||0} ${L.tok} · `:''}${time}</div>
       </div>
     </div>`;
@@ -1145,9 +1139,14 @@ function finalizeAI(bubble, text, usage){
     ${truncated?`<button class="m-act m-continue" data-action="continueMsg">↓ ${L.continue||'Continuer la réponse'}</button>`:''}
     <button class="m-act" data-action="copyMsg" data-arg="${enc}">📋 ${L.copy}</button>
     <button class="m-act" data-action="shareMsg" data-arg="${enc}">↗ ${L.share}</button>
+${pdfBtn()}
     <div class="m-meta">${usage?`${usage.input_tokens||0}+${usage.output_tokens||0} ${L.tok} · `:''}${time}</div>`;
   inner.appendChild(acts);
   scrollBot();
+}
+// Icône de téléchargement, sous chaque réponse
+function pdfBtn(){
+  return `<button class="m-act m-pdf" data-action="pdfMsg" title="${L.pdfDl}" aria-label="${L.pdfDl}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>PDF</button>`;
 }
 function continueMsg(){
   // Demander à l'IA de continuer là où elle s'est arrêtée
@@ -1178,7 +1177,6 @@ async function send(){
   requestNotifPermission();
   addUser(q);
   addRecent(q);
-  if(window.nourExport)nourExport.prepare();
   APP.hist.push({role:'user',content:APP.cat?`[${L.cats[APP.cat]}]\n\n${q}`:q});
   if(APP.hist.length>12)APP.hist=APP.hist.slice(-12);
   clearQ();addLoader();
@@ -1284,9 +1282,12 @@ function shareMsg(enc){
   if(navigator.share)navigator.share({title:'Nour Islamia',text:text.slice(0,300)+'...'}).catch(()=>{});
   else navigator.clipboard.writeText(text).then(()=>toast(L.copied));
 }
-function exportChat(){
-  if(!APP.hist.length){toast(L.noConv);return}
-  nourExport({hist:APP.hist,L,lang:APP.lang,toast}); // gabarit : export.js, styles : export.css
+// PDF d'une réponse et de sa question (gabarit : export.js et export.css, fabrication : api/pdf.js)
+function pdfMsg(btn){
+  const ai=btn.closest('.m-ai'), copie=ai.querySelector('[data-action="copyMsg"]');
+  let u=ai.previousElementSibling;
+  while(u&&!u.classList.contains('m-user')) u=u.previousElementSibling;
+  nourPdf({btn,question:u?u.dataset.q:'',reponse:decodeURIComponent(copie.dataset.arg),L,lang:APP.lang,toast,entetes:apiHeaders});
 }
 
 // ── NAV ───────────────────────────────────────────
@@ -1350,7 +1351,7 @@ document.addEventListener('click', function(e){
     case 'showQibla':    showQibla(); break;
     case 'activateQibla': activateQibla(); break;
     case 'clearQ':       clearQ(); break;
-    case 'exportChat':   exportChat(); break;
+    case 'pdfMsg':       pdfMsg(el); break;
     case 'copyMsg':      copyMsg(el, arg); break;
     case 'shareMsg':     shareMsg(arg); break;
     case 'askCat':       askCat(arg); break;
@@ -2120,7 +2121,7 @@ function stopCompass(){
 }
 
 
-Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,exportChat,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuHadiths,menuPrayer,newFolder,toggleFolder,folderMenu,removeFromFolder,reopenSearch,saveToFolder,prayerSetCity,prayerGeo});
+Object.assign(window,{setLang,selCat,askQ,openModal,closeModal,openSidebar,closeSidebar,newChat,send,clearQ,pdfMsg,copyMsg,shareMsg,continueMsg,closeModalOut,showCatDetail,showAllSources,askCat,showSourceDetail,askSource,showTopic,askTopic,heroSend,requestNotifPermission,notifyDone,renderSourceDetail,renderTopicDetail,translateAndRender,renderCatDetail,translateCards,showPrayer,geocodeCity,searchCityLocal,fetchPrayerTimes,fetchQibla,activateCompass,stopCompass,updateCompass,menuHadiths,menuPrayer,newFolder,toggleFolder,folderMenu,removeFromFolder,reopenSearch,saveToFolder,prayerSetCity,prayerGeo});
 setLang(APP.lang);qi.focus();
 </script>
 <script src="/account.js" defer></script>

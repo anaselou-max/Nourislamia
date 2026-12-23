@@ -1,5 +1,11 @@
 {
   "version": 2,
+  "functions": {
+    "api/pdf.js": {
+      "maxDuration": 60,
+      "includeFiles": "{export.css,assets/fonts/*.woff2,assets/marque/*.svg,node_modules/@sparticuz/chromium/bin/**,node_modules/@fontsource/noto-emoji/files/*-400-normal.woff2,node_modules/@fontsource/noto-emoji/400.css}"
+    }
+  },
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
     { "source": "/favicon.ico", "destination": "/assets/marque/icones/favicon.ico" }
