@@ -83,7 +83,9 @@ export default async function handler(req, res) {
     if (limite === 'minute') res.setHeader('Retry-After', '60');
     return refuser(limite === 'total' ? 503 : 429, limite);
   }
-  const rembourser = () => (process.env.SUPABASE_SECRET_KEY ? rendre(liste) : null);
+  // Une fois l'IA lancée, la demande est payée : le lecteur la retrouve, mais elle reste comptée dans la limite du service
+  let payee = false;
+  const rembourser = () => (process.env.SUPABASE_SECRET_KEY ? rendre(payee ? liste.filter(r => r.nom === 'jour') : liste) : null);
 
   // Page fermée : si l'explication peut être gardée, elle est terminée pour le prochain lecteur ; sinon on arrête
   const arret = new AbortController(); let ferme = false;
@@ -101,9 +103,10 @@ export default async function handler(req, res) {
       console.error('[savants] Anthropic', upstream.status, d.error && d.error.type);
       await rembourser(); return refuser(503, 'panne');
     }
+    payee = true;
     res.setHeader('Content-Type', 'application/x-ndjson; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
-    const sources = documents.map(({ nom, source, rtl, extraits }) => ({ nom, source, rtl, extraits })), blocs = []; let bloc = null, motif = '';
+    const sources = documents.map(({ nom, source, version, rtl, extraits }) => ({ nom, source, version, rtl, extraits })), blocs = []; let bloc = null, motif = '';
     dire({ sources });
     for await (const e of evenements(upstream.body)) {
       if (e.type === 'error') throw new Error('flux ' + (e.error && e.error.type));

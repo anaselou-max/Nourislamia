@@ -49,11 +49,11 @@ test('les fichiers livrés portent les empreintes que le lecteur contrôle', () 
   for (const [dossier, l] of Object.entries(index.empreintes)) { assert.equal(l.length, 31); l.forEach((h, i) => assert.equal(sha(lire(bloc(dossier, i))), h, bloc(dossier, i))); }
 });
 test('chaque traduction suit les pages : un texte par verset, avec son auteur et sa version', () => {
-  const langues = Object.keys(index.traductions); assert.deepEqual(langues.sort(), Object.keys(index.empreintes).filter(x => x !== 'texte').sort());
+  const langues = Object.keys(index.traductions); assert.deepEqual(langues, ['fr', 'en', 'ar', 'es', 'pt']); assert.deepEqual([...langues].sort(), Object.keys(index.empreintes).filter(x => x !== 'texte').sort());
   for (const g of langues) {
     const l = Array.from({ length: 31 }, (_, i) => json(bloc(g, i))).flat(); assert.equal(l.length, 604);
     l.forEach((p, i) => { assert.equal(p.length, (premiers[i + 1] ?? 6236) - premiers[i], `${g}, page ${i + 1}`); for (const v of p) assert.ok((Array.isArray(v) ? v[0] : v).trim(), `${g}, page ${i + 1}`); });
-    assert.ok(index.traductions[g].nom && index.traductions[g].source, g);
+    const { nom, cle, version } = index.traductions[g]; assert.ok(nom && /^[a-z_]+$/.test(cle) && /^\d+(\.\d+)+$/.test(version), g);
   }
 });
 test('le lecteur parle les cinq langues, sans texte oublié', () => {

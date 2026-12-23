@@ -19,6 +19,7 @@ const REPONSE = [{ type: 'message_start', message: {} }, { type: 'content_block_
   { type: 'content_block_delta', index: 0, delta: { type: 'signature_delta', signature: 'x' } }, { type: 'content_block_stop', index: 0 }, ...bloc(1, 'La sourate affirme l’unicité d’Allah.', [0, 0, 2], [1, 0, 1]), ...bloc(2, '\n\n## Suite\nفقرة ثانية.')];
 globalThis.fetch = async (url, o = {}) => {
   url = String(url); appels.push({ url, o }); const s = +url.match(/\/(\d+)(?:\?|$)/)?.[1];
+  if (url.startsWith('https://quranenc.com/api/v1/translations/updates')) return J({ version: '1.0.0' });
   if (url.startsWith('https://quranenc.com/')) return enc(s, url);
   if (url.startsWith('https://api.quran.com/')) return com(s, url);
   if (url.startsWith('https://api.anthropic.com/')) return ia(o);
@@ -45,7 +46,8 @@ async function appeler(chemin, h = {}, method = 'GET', surEcrit) {
 
 test('l\'explication arrive au fil de l\'écriture, avec les passages exacts des savants', async () => {
   const r = await appeler('?sourate=112&langue=fr'), l = r.lignes;
-  assert.deepEqual(l[0].sources.map(s => s.nom), ['Al-Mukhtasar fi at-Tafsir', 'Tafsir Ibn Kathir', 'Tafsir As-Sa’di', 'Tafsir At-Tabari', 'Tafsir Al-Qurtubi']);
+  assert.deepEqual(l[0].sources.map(s => s.nom), ['Al-Mukhtasar fi at-Tafsir', 'Tafsir Ibn Kathir', 'Tafsir As-Sa’di', 'Tafsir At-Tabari', 'Tafsir Al-Baghawi']);
+  assert.deepEqual(l[0].sources.map(s => s.version), ['1.0.0', undefined, undefined, undefined, undefined]);
   assert.equal(l.filter(x => x.t).map(x => x.t).join(''), 'La sourate affirme l’unicité d’Allah.\n\n## Suite\nفقرة ثانية.');
   assert.deepEqual(l.filter(x => x.c).map(x => x.c), [{ s: 0, a: 1, b: 2, x: 'Sens du verset 1.\nSens du verset 2.' }, { s: 1, a: 1, b: 1, x: 'عنوان 1' }]);
   assert.deepEqual(l.at(-1), { fin: 1 }); assert.ok(r.fini); assert.equal(l.filter(x => x.clos).length, 2);
@@ -73,7 +75,7 @@ test('une explication terminée est gardée, puis servie de mémoire', async () 
   assert.equal(joindre(corps.trim().split('\n').map(x => JSON.parse(x))), joindre(r.lignes)); assert.ok(corps.endsWith('{"fin":1}\n'));
   appels = []; assert.equal((await appeler('?sourate=114&langue=fr')).corps, corps); assert.equal(appels.length, 0);
 });
-test('sans la table, tout marche ; un tafsir muet n\'empêche rien mais l\'explication n\'est pas gardée', async () => {
+test('sans la table, tout marche ; un site muet n\'empêche rien mais l\'explication n\'est pas gardée', async () => {
   avecBase(); table = () => J({}, 404); let r = await appeler('?sourate=108&langue=es'); assert.deepEqual(r.lignes.at(-1), { fin: 1 }); assert.equal(vers('nour_savants').length, 1);
   table = () => J([]); com = (s, u) => (u.includes('tabari') ? J({}, 500) : J({ tafsirs: [{ verse_key: s + ':1', text: 'نص' }] })); appels = [];
   r = await appeler('?sourate=109&langue=es'); assert.equal(r.lignes[0].sources.length, 4); assert.deepEqual(r.lignes.at(-1), { fin: 1 }); assert.equal(vers('nour_savants').length, 1);
@@ -81,13 +83,14 @@ test('sans la table, tout marche ; un tafsir muet n\'empêche rien mais l\'expli
   assert.equal(r.code, 502); assert.equal(r.data.error.type, 'sources'); assert.equal(vers('anthropic').length, 0); assert.equal(vers('quota_give').length, 1);
 });
 test('réponse refusée, coupée, sans citation ou interrompue : message clair, rien n\'est gardé, la demande est rendue', async () => {
-  avecBase();
+  avecBase(); const rendues = () => vers('quota_give').map(a => JSON.parse(a.o.body).p_rules.map(r => r.nom));
   for (const f of [() => flux([...REPONSE, ...fin('refusal')]), () => flux([...REPONSE, ...fin('max_tokens')]), () => flux([...bloc(0, 'Sans source.'), ...fin()]), () => flux([...REPONSE, { type: 'error', error: { type: 'overloaded_error' } }]), () => flux(REPONSE), () => flux([...REPONSE, ...fin()], 900)]) {
     ia = f; appels = []; const r = await appeler('?sourate=111&langue=pt');
-    assert.match(r.lignes.at(-1).erreur, /não pôde ser concluída/); assert.ok(r.fini); assert.ok(!r.lignes.some(x => x.fin)); assert.equal(vers('nour_savants').length, 1); assert.equal(vers('quota_give').length, 1);
+    assert.match(r.lignes.at(-1).erreur, /não pôde ser concluída/); assert.ok(r.fini); assert.ok(!r.lignes.some(x => x.fin)); assert.equal(vers('nour_savants').length, 1); assert.deepEqual(rendues(), [['jour']]);      // l'IA a travaillé : la limite du service garde le compte
   }
+  appels = [];
   ia = () => J({ error: { type: 'overloaded_error', message: 'détail interne' } }, 529); const r = await appeler('?sourate=111&langue=pt');
-  assert.equal(r.code, 503); assert.ok(!JSON.stringify(r.data).includes('interne'));
+  assert.equal(r.code, 503); assert.ok(!JSON.stringify(r.data).includes('interne')); assert.deepEqual(rendues(), [['minute', 'jour', 'total']]);
   ia = () => { throw new Error('réseau'); }; assert.equal((await appeler('?sourate=111&langue=pt')).code, 502);
 });
 test('demandes étrangères au site ou mal formées : refusées sans rien dépenser', async () => {
@@ -121,11 +124,20 @@ test('un tafsir trop long donne des extraits répartis dans la sourate, dans l\'
 test('les plus longues sourates restent dans la limite de lecture, dans les cinq langues', async () => {
   enc = s => J({ result: Array.from({ length: sourate(s).versets }, (_, i) => ({ aya: String(i + 1), translation: 'Le sens du verset est expliqué ici. '.repeat(12) })) });
   com = s => J({ tafsirs: Array.from({ length: sourate(s).versets }, (_, i) => ({ verse_key: `${s}:${i + 1}`, text: `<p>${'قال المفسر كلاما طويلا. '.repeat(90)}</p>` })) });
-  for (const g of LANGUES) { const { documents, complet } = await reunir(2, g), t = documents.reduce((s, d) => s + d.blocs.reduce((x, b) => x + b.x.length / (d.rtl ? 2 : 3.5), 0), 0); assert.ok(complet && t <= 60000, g + ' ' + t); assert.ok(documents.every(d => d.blocs.length > 5)); }
+  for (const g of LANGUES) { const { documents, complet } = await reunir(2, g), t = documents.reduce((s, d) => s + d.blocs.reduce((x, b) => x + b.x.length / (d.rtl ? 2 : 3.5), 0), 0); assert.ok(complet && t <= 72000, g + ' ' + t); assert.ok(documents.every(d => d.blocs.length > 5)); }
 });
 test('un commentaire commun à plusieurs versets garde leurs numéros ; toutes les pages sont lues', async () => {
   com = (s, u) => (u.includes('&page=2') ? J({ tafsirs: [{ verse_key: s + ':4', text: '<p>ب</p>' }], pagination: { next_page: null } }) : J({ tafsirs: [{ verse_key: s + ':1', text: '<p>ا</p>' }, { verse_key: s + ':2', text: '' }, { verse_key: s + ':3', text: null }], pagination: { next_page: 2 } }));
   const { documents } = await reunir(112, 'fr'); assert.deepEqual(documents[1].blocs, [{ a: 1, b: 3, x: 'ا' }, { a: 4, b: 4, x: 'ب' }]);
+});
+test('un savant qui n\'a rien écrit sur la sourate n\'empêche pas de garder l\'explication ; une réponse vide, si', async () => {
+  com = (s, u) => J({ tafsirs: Array.from({ length: sourate(s).versets }, (_, i) => ({ verse_key: `${s}:${i + 1}`, text: u.includes('en-') || i ? '' : '<p>نص</p>' })) });
+  let r = await reunir(105, 'en'); assert.ok(r.complet); assert.equal(r.documents.length, SOURCES.en.length - 1); assert.ok(!r.documents.some(d => d.nom === 'Tafsir Ibn Kathir'));
+  const plein = com; com = (s, u) => (u.includes('baghawi') ? J({ tafsirs: [] }) : plein(s, u)); r = await reunir(105, 'en'); assert.ok(!r.complet && r.documents.length);
+  com = plein; enc = () => J({ result: [] }); assert.ok(!(await reunir(105, 'fr')).complet);
+});
+test('chaque langue a cinq savants ou plus, et des noms écrits dans son alphabet', () => {
+  for (const g of LANGUES) { const noms = SOURCES[g].map(s => (g === 'ar' ? s.arabe : s.nom)); assert.ok(noms.length >= 5 && new Set(noms).size === noms.length, g); assert.ok(noms.every(n => /[\u0600-\u06ff]/.test(n) === (g === 'ar')), g); }
 });
 test('les noms et les nombres de versets sont ceux du lecteur', async () => {
   const { sourates } = JSON.parse(await readFile(new URL('../assets/coran/index.json', import.meta.url)));

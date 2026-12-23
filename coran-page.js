@@ -230,15 +230,15 @@ function papier(ctx, H) {
   ctx.fillStyle = PAPIER; ctx.fillRect(0, 0, LARGEUR, H);
   ctx.fillStyle = ctx.createPattern(grain, 'repeat'); ctx.fillRect(0, 0, LARGEUR, H);
 }
-// infos : { nom (sourate en cours), juz, versets (de la sourate), sourate(numéro) → { nom, versets } } ; surligne : rang d'un verset à éclairer
-export function dessiner(ctx, m, infos, echelle, surligne = -1) {
+// infos : { nom (sourate en cours), juz, versets (de la sourate), sourate(numéro) → { nom, versets } } ; surligne : [premier, dernier] rang des versets à éclairer
+export function dessiner(ctx, m, infos, echelle, surligne) {
   const { H } = m;
   ctx.setTransform(echelle, 0, 0, echelle, 0, 0);
   ctx.textBaseline = 'alphabetic'; ctx.direction = 'rtl'; ctx.lineJoin = 'miter';
   papier(ctx, H);
   if (m.ouverture) enluminure(ctx, H, m.bandeaux[0], infos.sourate(m.page), infos.savants);
   else { cadre(ctx, H, { page: m.page, ...infos }); for (const b of m.bandeaux) bandeau(ctx, b, infos.sourate(b.s), infos.savants); }
-  if (surligne >= 0) eclairer(ctx, m, surligne);
+  if (surligne) eclairer(ctx, m, surligne);
   const police = m.corps + 'px ' + POLICE;
   ctx.font = police;
   const r = ctx.measureText('۝'), centre = (r.actualBoundingBoxAscent - r.actualBoundingBoxDescent) / 2, haut = (r.actualBoundingBoxAscent + r.actualBoundingBoxDescent) / 2;
@@ -259,18 +259,18 @@ export function dessiner(ctx, m, infos, echelle, surligne = -1) {
   }
 }
 // Place d'un verset sur la page : une bande par ligne, les lignes entières étant réunies (trois bandes au plus)
-export function bandes(m, v) {
+export function bandes(m, v, w = v) {
   const l = [];
-  for (const t of m.mots) if (t.v === v) {
+  for (const t of m.mots) if (t.v >= v && t.v <= w) {
     const b = l[l.length - 1];
     if (b && b.h === t.y) { b.g = Math.min(b.g, t.x - t.w - 7); b.d = Math.max(b.d, t.x + 7); } else l.push({ g: t.x - t.w - 7, d: t.x + 7, h: t.y, b: t.y + t.h });
   }
   if (l.length > 3) l.splice(1, l.length - 2, { g: Math.min(...l.slice(1, -1).map(b => b.g)), d: Math.max(...l.slice(1, -1).map(b => b.d)), h: l[1].h, b: l[l.length - 2].b });
   return l;
 }
-function eclairer(ctx, m, v) {
+function eclairer(ctx, m, [v, w]) {
   ctx.fillStyle = '#F5E3AE';
-  for (const b of bandes(m, v)) { ctx.beginPath(); ctx.roundRect(b.g, b.h + m.corps * .08, b.d - b.g, b.b - b.h - m.corps * .16, 12); ctx.fill(); }
+  for (const b of bandes(m, v, w)) { ctx.beginPath(); ctx.roundRect(b.g, b.h + m.corps * .08, b.d - b.g, b.b - b.h - m.corps * .16, 12); ctx.fill(); }
 }
 
 // Quel verset, ou quel titre de sourate, se trouve sous ce point de la page ?

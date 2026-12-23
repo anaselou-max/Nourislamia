@@ -10,31 +10,31 @@ const TXT = {
     traduire: 'Traduire la page', masquer: 'Masquer', savants: 'Explication des savants', etiquette: 'Savants', suivante: 'Page suivante', precedente: 'Page précédente', geste: 'Glisse vers la droite pour tourner la page',
     chercher: 'Chercher une sourate', aller: 'Aller à la page', va: 'Aller', rien: 'Aucune sourate ne porte ce nom.', versets: '{n} versets', langue: 'Langue de la traduction', taille: 'Agrandir ou réduire',
     attente: 'Chargement…', panne: 'Le chargement a échoué. Vérifie ta connexion, puis réessaie.', altere: 'Cette page ne correspond pas au texte vérifié. Elle n\'est donc pas affichée.', encore: 'Réessayer',
-    sens: 'Traduction du sens des versets par {t}. Elle ne remplace pas le texte arabe.', source: 'Source : {s}', montrer: 'Verset {n}, montrer sur la page', note: 'Note du traducteur', manque: 'La traduction arrive bientôt dans cette langue.',
+    sens: 'Traduction du sens des versets par {t}. Elle ne remplace pas le texte arabe.', simple: 'Explication simple des versets : At-Tafsir Al-Muyassar, Complexe du Roi Fahd. Elle ne remplace pas le texte du Coran.', source: 'Source : {s}', edition: '{s}, version {v}', montrer: 'Verset {n}, montrer sur la page', note: 'Note du traducteur',
     lecture: 'L\'IA lit les tafsirs de la sourate…', methode: 'Synthèse écrite par une IA à partir des tafsirs ci-dessous. Chaque numéro ouvre le passage du savant.', references: 'Tafsirs lus', extraits: 'extraits', credit: 'Texte et police du Complexe du Roi Fahd pour l\'impression du Saint Coran, Médine. Lecture de Hafs, contrôlée lettre par lettre.', verset: 'verset {a}', deverset: 'versets {a} à {b}' },
   en: { fermer: 'Close', sourates: 'Surahs', titre: 'The Quran', sous: 'Madinah Mushaf, 604 pages', ouvrir: 'Open the Quran', reprendre: 'Continue on page {p}', debut: 'Go back to the first page', abrege: 'p.\u00a0{p}', page: 'Page {p}', pages: 'Pages {a} and {b}',
     traduire: 'Translate the page', masquer: 'Hide', savants: 'Scholars\' explanation', etiquette: 'Scholars', suivante: 'Next page', precedente: 'Previous page', geste: 'Swipe right to turn the page',
     chercher: 'Search for a surah', aller: 'Go to page', va: 'Go', rien: 'No surah has that name.', versets: '{n} verses', langue: 'Translation language', taille: 'Enlarge or reduce',
     attente: 'Loading…', panne: 'Loading failed. Check your connection, then try again.', altere: 'This page does not match the verified text, so it is not shown.', encore: 'Try again',
-    sens: 'Translation of the meaning of the verses by {t}. It does not replace the Arabic text.', source: 'Source: {s}', montrer: 'Verse {n}, show on the page', note: 'Translator\'s note', manque: 'The translation is coming soon in this language.',
+    sens: 'Translation of the meaning of the verses by {t}. It does not replace the Arabic text.', simple: 'Plain explanation of the verses: At-Tafsir Al-Muyassar, King Fahd Complex. It does not replace the text of the Quran.', source: 'Source: {s}', edition: '{s}, version {v}', montrer: 'Verse {n}, show on the page', note: 'Translator\'s note',
     lecture: 'The AI is reading the tafsirs of the surah…', methode: 'Summary written by an AI from the tafsirs below. Each number opens the scholar\'s passage.', references: 'Tafsirs read', extraits: 'excerpts', credit: 'Text and typeface by the King Fahd Complex for the Printing of the Holy Quran, Madinah. Hafs reading, checked letter by letter.', verset: 'verse {a}', deverset: 'verses {a} to {b}' },
   ar: { fermer: 'إغلاق', sourates: 'السور', titre: 'القرآن الكريم', sous: 'مصحف المدينة، 604 صفحات', ouvrir: 'افتح المصحف', reprendre: 'تابع من الصفحة {p}', debut: 'العودة إلى الصفحة الأولى', abrege: 'ص\u00a0{p}', page: 'الصفحة {p}', pages: 'الصفحتان {a} و{b}',
-    traduire: 'ترجمة الصفحة', masquer: 'إخفاء', savants: 'تفسير العلماء', etiquette: 'التفسير', suivante: 'الصفحة التالية', precedente: 'الصفحة السابقة', geste: 'اسحب إلى اليمين لقلب الصفحة',
+    traduire: 'معاني الصفحة', masquer: 'إخفاء', savants: 'تفسير العلماء', etiquette: 'التفسير', suivante: 'الصفحة التالية', precedente: 'الصفحة السابقة', geste: 'اسحب إلى اليمين لقلب الصفحة',
     chercher: 'ابحث عن سورة', aller: 'اذهب إلى الصفحة', va: 'اذهب', rien: 'لا توجد سورة بهذا الاسم.', versets: 'عدد الآيات: {n}', langue: 'لغة الترجمة', taille: 'تكبير أو تصغير',
     attente: 'جارٍ التحميل…', panne: 'تعذّر التحميل. تحقق من الاتصال ثم أعد المحاولة.', altere: 'هذه الصفحة لا تطابق النص الموثّق، لذلك لم تُعرض.', encore: 'أعد المحاولة',
-    sens: 'ترجمة معاني الآيات: {t}. وهي لا تغني عن النص العربي.', source: 'المصدر: {s}', montrer: 'الآية {n}، أظهرها في الصفحة', note: 'حاشية المترجم', manque: 'ستتوفر الترجمة بهذه اللغة قريبًا.',
+    sens: 'ترجمة معاني الآيات: {t}. وهي لا تغني عن النص العربي.', simple: 'التفسير الميسر، مجمع الملك فهد لطباعة المصحف الشريف. وهو لا يغني عن نص القرآن.', source: 'المصدر: {s}', edition: '{s}، الإصدار {v}', montrer: 'الآية {n}، أظهرها في الصفحة', note: 'حاشية المترجم',
     lecture: 'يقرأ الذكاء الاصطناعي تفاسير السورة…', methode: 'ملخص كتبه الذكاء الاصطناعي من التفاسير المذكورة أدناه. كل رقم يفتح نص المفسّر.', references: 'التفاسير المقروءة', extraits: 'مقتطفات', credit: 'النص والخط من مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة. رواية حفص، وقد روجع النص حرفًا حرفًا.', verset: 'الآية {a}', deverset: 'الآيات {a} إلى {b}' },
   es: { fermer: 'Cerrar', sourates: 'Suras', titre: 'El Corán', sous: 'Mushaf de Medina, 604 páginas', ouvrir: 'Abrir el Corán', reprendre: 'Seguir en la página {p}', debut: 'Volver a la primera página', abrege: 'p.\u00a0{p}', page: 'Página {p}', pages: 'Páginas {a} y {b}',
     traduire: 'Traducir la página', masquer: 'Ocultar', savants: 'Explicación de los sabios', etiquette: 'Sabios', suivante: 'Página siguiente', precedente: 'Página anterior', geste: 'Desliza a la derecha para pasar la página',
     chercher: 'Buscar una sura', aller: 'Ir a la página', va: 'Ir', rien: 'Ninguna sura lleva ese nombre.', versets: '{n} versículos', langue: 'Idioma de la traducción', taille: 'Ampliar o reducir',
     attente: 'Cargando…', panne: 'La carga ha fallado. Comprueba tu conexión e inténtalo de nuevo.', altere: 'Esta página no coincide con el texto verificado, por eso no se muestra.', encore: 'Reintentar',
-    sens: 'Traducción del sentido de los versículos por {t}. No sustituye al texto árabe.', source: 'Fuente: {s}', montrer: 'Versículo {n}, mostrar en la página', note: 'Nota del traductor', manque: 'La traducción llegará pronto en este idioma.',
+    sens: 'Traducción del sentido de los versículos por {t}. No sustituye al texto árabe.', simple: 'Explicación sencilla de los versículos: At-Tafsir Al-Muyassar, Complejo del Rey Fahd. No sustituye al texto del Corán.', source: 'Fuente: {s}', edition: '{s}, versión {v}', montrer: 'Versículo {n}, mostrar en la página', note: 'Nota del traductor',
     lecture: 'La IA lee los tafsires de la sura…', methode: 'Síntesis escrita por una IA a partir de los tafsires de abajo. Cada número abre el pasaje del sabio.', references: 'Tafsires leídos', extraits: 'extractos', credit: 'Texto y tipografía del Complejo Rey Fahd para la Impresión del Sagrado Corán, Medina. Lectura de Hafs, comprobada letra por letra.', verset: 'versículo {a}', deverset: 'versículos {a} a {b}' },
   pt: { fermer: 'Fechar', sourates: 'Suratas', titre: 'O Alcorão', sous: 'Mushaf de Medina, 604 páginas', ouvrir: 'Abrir o Alcorão', reprendre: 'Continuar na página {p}', debut: 'Voltar à primeira página', abrege: 'p.\u00a0{p}', page: 'Página {p}', pages: 'Páginas {a} e {b}',
     traduire: 'Traduzir a página', masquer: 'Ocultar', savants: 'Explicação dos sábios', etiquette: 'Sábios', suivante: 'Próxima página', precedente: 'Página anterior', geste: 'Deslize para a direita para virar a página',
     chercher: 'Buscar uma surata', aller: 'Ir para a página', va: 'Ir', rien: 'Nenhuma surata tem esse nome.', versets: '{n} versículos', langue: 'Idioma da tradução', taille: 'Ampliar ou reduzir',
     attente: 'Carregando…', panne: 'O carregamento falhou. Verifique sua conexão e tente novamente.', altere: 'Esta página não corresponde ao texto verificado, por isso não é exibida.', encore: 'Tentar novamente',
-    sens: 'Tradução do sentido dos versículos por {t}. Ela não substitui o texto árabe.', source: 'Fonte: {s}', montrer: 'Versículo {n}, mostrar na página', note: 'Nota do tradutor', manque: 'A tradução chega em breve neste idioma.',
+    sens: 'Tradução do sentido dos versículos por {t}. Ela não substitui o texto árabe.', simple: 'Explicação simples dos versículos: At-Tafsir Al-Muyassar, Complexo do Rei Fahd. Ela não substitui o texto do Alcorão.', source: 'Fonte: {s}', edition: '{s}, versão {v}', montrer: 'Versículo {n}, mostrar na página', note: 'Nota do tradutor',
     lecture: 'A IA está lendo os tafsires da surata…', methode: 'Síntese escrita por uma IA a partir dos tafsires abaixo. Cada número abre o trecho do sábio.', references: 'Tafsires lidos', extraits: 'trechos', credit: 'Texto e fonte do Complexo Rei Fahd para a Impressão do Sagrado Alcorão, Medina. Leitura de Hafs, conferida letra por letra.', verset: 'versículo {a}', deverset: 'versículos {a} a {b}' }
 };
 const LANGUES = { fr: 'Français', en: 'English', ar: 'العربية', es: 'Español', pt: 'Português' }, RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };
@@ -55,7 +55,7 @@ const memoire = new Map();
 let index = null, debuts = [];
 function lire(chemin, empreinte) {
   if (!memoire.has(chemin)) memoire.set(chemin, (async () => {
-    const r = await fetch(new URL('assets/coran/' + chemin, BASE)); if (!r.ok) throw new Error('HTTP ' + r.status);
+    const r = await fetch(new URL('assets/coran/' + chemin + (empreinte ? '?v=' + empreinte.slice(0, 12) : ''), BASE)); if (!r.ok) throw new Error('HTTP ' + r.status);      // ?v= : gardé un an par le navigateur (vercel.json)
     const o = await r.arrayBuffer();
     if (empreinte && globalThis.crypto?.subtle) {
       const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', o))].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -102,7 +102,7 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
   };
   const montrerPage = (cle, x, y, a) => {
     const k = u * pixels / 1000, w = Math.round(1000 * k), h = Math.round(H * k); if (page.width !== w || page.height !== h) { page.width = w; page.height = h; }
-    peindre(pc, cle, k, clair?.page === cle ? clair.verset : -1); ctx.drawImage(page, x, y, a.l, a.h);
+    peindre(pc, cle, k, clair?.page === cle && clair.versets); ctx.drawImage(page, x, y, a.l, a.h);
   };
   function tracer() {
     ctx.setTransform(pixels, 0, 0, pixels, 0, 0); ctx.fillStyle = '#D5DCD5'; ctx.fillRect(0, 0, l, ht);
@@ -117,7 +117,7 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
     plat: true, arriver() { tracer(); }, async ouvrir(n) { poser(de(n)); return true; }, entrouvrir() {}, relacher: vite => false, montrer: n => poser(de(n)), aller: n => poser(de(n)), tourner: s => poser(p + s), inviter: () => false,
     saisir(x) { x0 = x; }, glisser(x) { if (x0 !== null) x0 = { d: x0.d ?? x0, x }; }, lacher() { const g = x0; x0 = null; if (g?.x !== undefined && Math.abs(g.x - g.d) > 40) poser(p + Math.sign(g.x - g.d)); },
     point(x, y) { const a = place(), X = (x - a.x) / a.l, Y = (y - a.y) / a.l * 1000; if (X < 0 || Y < 0 || Y > H || X > (double ? 2 : 1)) return null; return double ? { page: pages()[X < 1 ? 1 : 0], x: X % 1 * 1000, y: Y } : { page: p, x: X * 1000, y: Y }; },
-    eclairer(n, b, v) { clair = b ? { page: n, verset: v } : null; tracer(); }, regarder() {}, repeindre: tracer, pages,
+    eclairer(n, b, v) { clair = b ? { page: n, versets: v } : null; tracer(); }, regarder() {}, repeindre: tracer, pages,
     decaler(px, libre) { place(); decale = borne(px, -debord, libre ? ht : debord); tracer(); },
     redimensionner(a, b, c) { l = a; ht = b; m = c; toile.width = a * pixels; toile.height = b * pixels; place(); decale = borne(decale, -debord, ht); tracer(); },
     get occupe() { return false; }, get ouvert() { return ouvert; }, get echelle() { place(); return u; }, get debord() { place(); return debord; }, get decalage() { return decale; }, dispose() {}
@@ -212,7 +212,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     m = composer(ctx, { page: n, lignes, premier, fin: suite === 6236 || debuts.includes(suite) }, format.H); m.premier = premier; m.dernier = suite - 1;
     mises.set(n, m); return m;
   }
-  function peindre(ctx, cle, k, eclaire = -1) {
+  function peindre(ctx, cle, k, eclaire) {
     if (cle === 'couverture') return reliure(ctx, format.H, k);
     if (cle === 'relief') return reliure(ctx, format.H, k, true);
     if (cle === 'garde') return garde(ctx, format.H, k);
@@ -377,7 +377,6 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
   async function traduction() {
     const v = visibles(), l = langueTrad(), corps = $('.cr-corps'), info = index.traductions[l];
     $('#crTitre').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
-    if (!info) { corps.innerHTML = `<p class="cr-avis">${esc(t.manque)}</p>`; return; }
     if (!$('.cr-outils select')) {
       $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><select>${langues().map(k => `<option value="${k}"${k === l ? ' selected' : ''}>${LANGUES[k]}</option>`).join('')}</select></label>`;
       $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); traduction(); };
@@ -391,23 +390,27 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     v.forEach((n, k) => {
       const textes = arrivee(l, n), debut = premierDe(n);
       textes.forEach((x, i) => {
-        const r = debut + i, s = sourateDe(r), num = r - debuts[s - 1] + 1, [texte, note] = Array.isArray(x) ? x : [x];
+        // Le tafsir arabe explique parfois plusieurs versets d'un coup et répète alors son texte : il est écrit une seule fois, avec tous les numéros
+        const groupe = l === 'ar'; if (groupe && i && textes[i - 1] === x) return;
+        const r = debut + i, s = sourateDe(r), num = r - debuts[s - 1] + 1, [texte, note] = Array.isArray(x) ? x : [x]; let w = r; if (groupe) while (textes[w - debut + 1] === x) w++;
+        const au = num + w - r, lu = esc(texte).replace(/^(\d+)[.,] /, (m, c) => (+c === num ? '' : m));                 // l'édition espagnole écrit le numéro du verset : il est dans le médaillon
         if (num === 1 || (!i && !k)) h += `<h3>${esc(l === 'ar' ? 'سورة ' + nom(s)[0] : nom(s)[1])}${l !== 'ar' ? `<small>${esc(nom(s)[RANG_NOM[l]])}</small>` : ''}</h3>`;
-        h += `<article class="cr-v" data-v="${r}"><button class="cr-n" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: num }))}">${num}</button><div><p>${esc(texte)}</p>${note ? `<details class="cr-note"><summary>${esc(t.note)}</summary>${esc(note).replace(/\n/g, '<br>')}</details>` : ''}</div></article>`;
+        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: w > r ? num + '-' + au : num }))}">${num}${w > r ? '<i></i>' + au : ''}</button><div><p>${lu}</p>${note ? `<details class="cr-note"><summary>${esc(t.note)}</summary>${esc(note).replace(/\n/g, '<br>')}</details>` : ''}</div></article>`;
       });
     });
-    corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensLecture}">${h}</div><p class="cr-credit">${esc(dire(t.sens, { t: info.nom }))}<br>${esc(dire(t.source, { s: info.source + (info.version ? ' ' + info.version : '') }))}</p>`;
+    corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensLecture}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: info.nom }))}<br>${dire(esc(t.source), { s: dire(esc(t.edition), { s: `<a href="https://quranenc.com/${langue}/browse/${info.cle}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
     corps.scrollTop = 0; const p = premierDe(v[0]), fin = premierDe(v[v.length - 1] + 1);
     choisir(choisi >= p && choisi < fin ? choisi : p, choisi > p && choisi < fin);
   }
+  const article = r => [...R.querySelectorAll('.cr-v')].find(a => r >= +a.dataset.v && r <= +a.dataset.w), plage = r => { const a = article(r); return a ? [+a.dataset.v, +a.dataset.w] : [r, r]; };
   // Le verset lu dans la traduction s'éclaire sur la page arabe
   function choisir(r, defiler) {
     const p = visibles().find(n => r >= premierDe(n) && r < premierDe(n + 1)), m = mises.get(p); if (!p || !m) return;
     choisi = r;
     if (vue !== 'traduire') { if (vue === 'savants' && !format.cote) return; panneau('traduire'); return; }
-    R.querySelectorAll('.cr-v.on').forEach(e => e.classList.remove('on')); const a = $(`.cr-v[data-v="${r}"]`); a?.classList.add('on');
+    R.querySelectorAll('.cr-v.on').forEach(e => e.classList.remove('on')); const a = article(r), l = plage(r); a?.classList.add('on');
     if (a && defiler) { const c = $('.cr-corps'); muet = performance.now() + 700; c.scrollTo({ top: a.offsetTop - (c.clientHeight - cache) * .12, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
-    livre.eclairer(p, bandes(m, r), r); recentrer();
+    livre.eclairer(p, bandes(m, ...l), l); recentrer();
   }
   let muet = 0, trame = 0;
   function suivreLecture() {
@@ -415,7 +418,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     trame = requestAnimationFrame(() => {
       trame = 0; const c = $('.cr-corps'), max = c.scrollHeight - c.clientHeight, vu = c.clientHeight - cache; if (vue !== 'traduire' || max < 4) return;
       const ligne = c.scrollTop + vu * borne(.12 + .8 * (c.scrollTop / max), 0, 1), l = [...c.querySelectorAll('.cr-v')], a = l.find(e => e.offsetTop + e.offsetHeight > ligne) || l[l.length - 1];
-      if (a && +a.dataset.v !== choisi) choisir(+a.dataset.v, false);
+      if (a && a !== article(choisi)) choisir(+a.dataset.v, false);
     });
   }
   // Sur téléphone, la page glisse pour garder le verset choisi au-dessus du panneau
@@ -424,7 +427,7 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
     if (haut) return; viserVerset(format.hb, format.hb + (format.h - format.hb) * BAS);
   }
   function viserVerset(a, b) {
-    const m = mises.get(visibles().find(n => choisi >= premierDe(n) && choisi < premierDe(n + 1))), z = m && bandes(m, choisi); if (!z?.length) return;
+    const m = mises.get(visibles().find(n => choisi >= premierDe(n) && choisi < premierDe(n + 1))), z = m && bandes(m, ...plage(choisi)); if (!z?.length) return;
     const u = livre.echelle / 1000, milieu = (z[0].h + z[z.length - 1].b) / 2, haute = Math.min(milieu, z[0].h + (b - a) / u / 2), base = format.hb + (format.h - format.hb - format.bb) / 2 + (haute - format.H / 2) * u;
     const libre = b < format.h - format.bb - 2, basPage = format.hb + (format.h - format.hb - format.bb) / 2 + format.H / 2 * u;
     livre.decaler(borne(base - (a + b) / 2, -livre.debord, Math.max(livre.debord, basPage - b + 14)), libre);
@@ -467,12 +470,13 @@ export async function ouvrirCoran({ langue = 'fr', toast = () => {} }) {
       for (const c of b.c || []) { let k = E.citations.findIndex(x => x.s === c.s && x.a === c.a && x.b === c.b); if (k < 0) k = E.citations.push(c) - 1; para = para.replace(/\s+$/, '') + `<button class="cr-ref" data-cr="citation" data-k="${k}" aria-label="${esc(sources[c.s].nom + ', ' + lieu(c))}">${k + 1}</button> `; }
     }
     pousser(); E.sources = sources;
-    return h + (complet ? `<div class="cr-credit"><p>${esc(t.methode)}</p><p><b>${esc(t.references)}</b></p><ul>${sources.map(x => `<li>${esc(x.nom)}${x.extraits ? ' (' + esc(t.extraits) + ')' : ''}<br><small>${esc(x.source)}</small></li>`).join('')}</ul></div>` : '');
+    return h + (complet ? `<div class="cr-credit"><p>${esc(t.methode)}</p><p><b>${esc(t.references)}</b></p><ul>${sources.map(x => `<li>${esc(x.nom)}${x.extraits ? ' (' + esc(t.extraits) + ')' : ''}<br><small>${esc(x.version ? dire(t.edition, { s: x.source, v: x.version }) : x.source)}</small></li>`).join('')}</ul></div>` : '');
   }
   function citer(b) {
     const ouverte = b.nextElementSibling?.matches('.cr-citation') && b.nextElementSibling; R.querySelectorAll('.cr-citation').forEach(e => e.remove()); if (ouverte) return;
-    const c = E.citations[+b.dataset.k], x = document.createElement('span'), s = E.sources[c.s]; x.className = 'cr-citation'; x.dir = s.rtl ? 'rtl' : 'ltr'; if (s.rtl) x.lang = 'ar';
-    x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(s.nom)}, ${esc(lieu(c))}</b>${esc(c.x)}`; b.after(x);
+    const c = E.citations[+b.dataset.k], x = document.createElement('span'), s = E.sources[c.s]; x.className = 'cr-citation';
+    const passage = p => { const ar = /^[^\p{L}]*[\u0600-\u06ff]/u.test(p); return `<span dir="${ar ? 'rtl' : 'ltr'}"${ar ? ' lang="ar"' : ''}>${esc(p)}</span>`; };           // un tafsir anglais cite aussi l'arabe
+    x.innerHTML = `<b dir="${rtl ? 'rtl' : 'ltr'}">${esc(s.nom)}, ${esc(lieu(c))}</b>${c.x.split('\n').map(passage).join('')}`; b.after(x);
   }
 
   E.creer = null;

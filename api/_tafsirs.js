@@ -11,10 +11,11 @@ async function json(adresse) {
   if (!r.ok) throw new Error(new URL(adresse).host + ' ' + r.status);
   return r.json();
 }
-// Un passage explique les versets a à b
+// Un passage explique les versets a à b. QuranEnc demande que la version de l'édition soit citée avec elle.
 const quranenc = (cle, nom, arabe, rtl = false) => ({ nom, arabe, rtl, site: 'QuranEnc.com', async lire(n) {
-  const { result } = await json(`https://quranenc.com/api/v1/translation/sura/${cle}/${n}`);
-  return result.map(v => ({ a: +v.aya, b: +v.aya, texte: v.translation }));
+  const [{ result }, { version }] = await Promise.all([json(`https://quranenc.com/api/v1/translation/sura/${cle}/${n}`), json('https://quranenc.com/api/v1/translations/updates?key=' + cle)]);
+  if (!result.length) throw new Error('réponse vide');
+  return { version, passages: result.map(v => ({ a: +v.aya, b: +v.aya, texte: v.translation })) };
 } });
 const qurancom = (cle, nom, arabe, rtl = true) => ({ nom, arabe, rtl, site: 'Quran.com', async lire(n) {
   const l = [];
@@ -23,8 +24,9 @@ const qurancom = (cle, nom, arabe, rtl = true) => ({ nom, arabe, rtl, site: 'Qur
     for (const t of d.tafsirs) { const a = +t.verse_key.split(':')[1]; l.push({ a, b: a, texte: t.text }); }
     page = d.pagination && d.pagination.next_page;
   }
-  // Un même commentaire couvre parfois plusieurs versets : les suivants arrivent vides
-  return l.reduce((r, p) => { if ((p.texte || '').trim()) r.push(p); else if (r.length) r[r.length - 1].b = p.b; return r; }, []);
+  if (!l.length) throw new Error('réponse vide');
+  // Un même commentaire couvre parfois plusieurs versets : les suivants arrivent vides. Tous vides : ce savant n'a rien ici sur cette sourate.
+  return { passages: l.reduce((r, p) => { if ((p.texte || '').trim()) r.push(p); else if (r.length) r[r.length - 1].b = p.b; return r; }, []) };
 } });
 
 const MUKHTASAR = ['Al-Mukhtasar fi at-Tafsir', 'المختصر في التفسير'];
@@ -32,16 +34,16 @@ const IBN_KATHIR = ['Tafsir Ibn Kathir', 'تفسير ابن كثير'];
 const CLASSIQUES = [
   qurancom('ar-tafseer-al-saddi', 'Tafsir As-Sa’di', 'تفسير السعدي'),
   qurancom('ar-tafsir-al-tabari', 'Tafsir At-Tabari', 'تفسير الطبري'),
-  qurancom('ar-tafseer-al-qurtubi', 'Tafsir Al-Qurtubi', 'تفسير القرطبي')
+  qurancom('ar-tafsir-al-baghawi', 'Tafsir Al-Baghawi', 'تفسير البغوي')
 ];
 const ARABES = [qurancom('ar-tafsir-ibn-kathir', ...IBN_KATHIR), ...CLASSIQUES];
-// D'abord un tafsir concis dans la langue du lecteur, puis les grands classiques
+// D'abord un tafsir concis, lu en entier, puis les grands classiques. QuranEnc n'a pas Al-Mukhtasar en anglais ni en portugais : c'est l'arabe, ou l'espagnol, qui est lu.
 export const SOURCES = {
   fr: [quranenc('french_mokhtasar', ...MUKHTASAR), ...ARABES],
-  en: [quranenc('english_mokhtasar', ...MUKHTASAR), qurancom('en-tafisr-ibn-kathir', ...IBN_KATHIR, false), ...CLASSIQUES],
+  en: [quranenc('arabic_mokhtasar', ...MUKHTASAR, true), qurancom('en-tafisr-ibn-kathir', ...IBN_KATHIR, false), ...CLASSIQUES],
   ar: [quranenc('arabic_mokhtasar', ...MUKHTASAR, true), quranenc('arabic_moyassar', 'At-Tafsir Al-Muyassar', 'التفسير الميسر', true), ...ARABES],
   es: [quranenc('spanish_mokhtasar', ...MUKHTASAR), ...ARABES],
-  pt: [quranenc('portuguese_mokhtasar', ...MUKHTASAR), ...ARABES]
+  pt: [quranenc('spanish_mokhtasar', ...MUKHTASAR), ...ARABES]
 };
 
 // ── COMMENT LES DÉCOUPER ──────────────────────────
@@ -65,7 +67,7 @@ export function decouper(html) {
 
 // L'arabe compte à peu près deux fois plus que le français pour l'IA, à longueur égale
 const poids = (s, rtl) => s.length / (rtl ? 2 : 3.5);
-const TOTAL = 60000, CONCIS = 34000, PART = 700;
+const TOTAL = 72000, CONCIS = 46000, PART = 700;
 // Ordre qui se répartit dans toute la sourate : le début, le milieu, les quarts…
 function* repartis(n) {
   const vus = new Set([0]); yield 0;
@@ -85,16 +87,16 @@ export function choisir(passages, rtl, budget) {
   return { blocs: pris.flat(), poids: budget - reste, extraits: true };
 }
 
-// Réunit les tafsirs d'une sourate. complet : tous ont répondu.
+// Réunit les tafsirs d'une sourate. complet : toutes les sources ont répondu.
 export async function reunir(n, langue) {
-  const lus = (await Promise.all(SOURCES[langue].map(async s => {
-    try { const p = await s.lire(n); if (!p.length) throw new Error(s.site + ' vide'); return { s, p }; }
+  const repondu = (await Promise.all(SOURCES[langue].map(async s => {
+    try { return { s, ...await s.lire(n) }; }
     catch (e) { console.error('[savants]', s.nom, e.message); return null; }
-  }))).filter(Boolean);
+  }))).filter(Boolean), lus = repondu.filter(r => r.passages.length);
   let reste = TOTAL; const documents = [];
-  lus.forEach(({ s, p }, i) => {
-    const c = choisir(p, s.rtl, i ? reste / (lus.length - i) : Math.min(CONCIS, reste)); reste -= c.poids;
-    if (c.blocs.length) documents.push({ nom: langue === 'ar' ? s.arabe : s.nom, source: s.site, rtl: s.rtl, extraits: c.extraits, blocs: c.blocs });
+  lus.forEach(({ s, passages, version }, i) => {
+    const c = choisir(passages, s.rtl, i ? reste / (lus.length - i) : Math.min(CONCIS, reste)); reste -= c.poids;
+    if (c.blocs.length) documents.push({ nom: langue === 'ar' ? s.arabe : s.nom, source: s.site, version, rtl: s.rtl, extraits: c.extraits, blocs: c.blocs });
   });
-  return { documents, complet: documents.length === SOURCES[langue].length };
+  return { documents, complet: repondu.length === SOURCES[langue].length };
 }

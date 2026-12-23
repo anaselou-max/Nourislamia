@@ -6,6 +6,10 @@
       "includeFiles": "{export.css,assets/fonts/*.woff2,assets/marque/*.svg,node_modules/@sparticuz/chromium/bin/**,node_modules/@fontsource/noto-emoji/files/*-400-normal.woff2,node_modules/@fontsource/noto-emoji/400.css}"
     }
   },
+  "headers": [
+    { "source": "/assets/coran/(texte|fr|en|ar|es|pt)/(.*)", "has": [{ "type": "query", "key": "v" }], "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/assets/coran/UthmanicHafs-v-3.0.ttf", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+  ],
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
     { "source": "/favicon.ico", "destination": "/assets/marque/icones/favicon.ico" }
