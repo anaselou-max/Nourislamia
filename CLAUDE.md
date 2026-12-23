@@ -18,7 +18,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran.
 - Les questions sont enregistrées, pas les réponses : rouvrir une recherche remet la question dans le champ.
 - Un sous-dossier ne contient que des recherches : un seul niveau, par choix de simplicité.
-- Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus.
+- Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus. Celui de l'en-tête est écrit dans `index.html` pour s'afficher même si le réseau coupe. Polices et logo restent 30 jours dans le navigateur : si un de ces fichiers change, change aussi son nom.
 
 ## Le Coran
 - Souhait : un livre qui donne envie de lire, qui s'ouvre et se tourne en 3D, sobre et élégant ; à chaque page « Traduire la page », à chaque sourate « Explication des savants ». Entrée du menu à côté de Qibla.
