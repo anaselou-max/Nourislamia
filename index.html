@@ -1161,6 +1161,7 @@ async function send(){
   const q=qi.value.trim();
   if(!q||APP.busy)return;
   APP.busy=true;sendBtn.disabled=true;
+  if(window.NourAccount&&await NourAccount.needed().catch(()=>false)){APP.busy=false;sendBtn.disabled=false;return;}
   requestNotifPermission();
   addUser(q);
   addRecent(q);

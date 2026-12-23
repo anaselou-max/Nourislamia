@@ -1,16 +1,16 @@
 // api/chat.js — Relais sécurisé vers l'IA de Nour Islamia.
 // La clé API et les consignes restent sur le serveur. Chaque demande est contrôlée puis comptée avant d'être payée.
 import { consignes, LANGUES } from './_consignes.js';
-import { regles, prendre } from './_quota.js';
+import { regles, prendre, rendre } from './_quota.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
 const TEXTES = {
-  fr: { origine: 'Demande refusée.', forme: 'Demande invalide.', long: 'Ta question est trop longue. Raccourcis-la.', minute: 'Trop de questions à la suite. Réessaie dans une minute.', jour: 'Tu as atteint la limite du jour. Reviens demain.', total: 'Le service a atteint sa limite du jour. Reviens demain.', panne: 'Le service est indisponible pour le moment. Réessaie plus tard.' },
-  en: { origine: 'Request refused.', forme: 'Invalid request.', long: 'Your question is too long. Please shorten it.', minute: 'Too many questions in a row. Try again in a minute.', jour: 'You have reached today\'s limit. Come back tomorrow.', total: 'The service has reached today\'s limit. Come back tomorrow.', panne: 'The service is unavailable right now. Try again later.' },
-  ar: { origine: 'تم رفض الطلب.', forme: 'طلب غير صالح.', long: 'سؤالك طويل جداً. يرجى اختصاره.', minute: 'أسئلة كثيرة متتالية. حاول مجدداً بعد دقيقة.', jour: 'لقد بلغت حد اليوم. عد غداً.', total: 'بلغت الخدمة حد اليوم. عد غداً.', panne: 'الخدمة غير متاحة حالياً. حاول لاحقاً.' },
-  es: { origine: 'Solicitud rechazada.', forme: 'Solicitud no válida.', long: 'Tu pregunta es demasiado larga. Acórtala.', minute: 'Demasiadas preguntas seguidas. Inténtalo de nuevo en un minuto.', jour: 'Has alcanzado el límite de hoy. Vuelve mañana.', total: 'El servicio ha alcanzado su límite de hoy. Vuelve mañana.', panne: 'El servicio no está disponible en este momento. Inténtalo más tarde.' },
-  pt: { origine: 'Pedido recusado.', forme: 'Pedido inválido.', long: 'Sua pergunta é longa demais. Encurte-a.', minute: 'Muitas perguntas seguidas. Tente novamente em um minuto.', jour: 'Você atingiu o limite de hoje. Volte amanhã.', total: 'O serviço atingiu o limite de hoje. Volte amanhã.', panne: 'O serviço está indisponível no momento. Tente mais tarde.' }
+  fr: { compte: 'Crée un compte gratuit ou connecte-toi pour poser ta question.', mois: 'Tu as utilisé tes questions gratuites du mois. Elles reviennent le 1er du mois prochain.', origine: 'Demande refusée.', forme: 'Demande invalide.', long: 'Ta question est trop longue. Raccourcis-la.', minute: 'Trop de questions à la suite. Réessaie dans une minute.', jour: 'Tu as atteint la limite du jour. Reviens demain.', total: 'Le service a atteint sa limite du jour. Reviens demain.', panne: 'Le service est indisponible pour le moment. Réessaie plus tard.' },
+  en: { compte: 'Create a free account or sign in to ask your question.', mois: 'You have used your free questions for this month. They come back on the 1st of next month.', origine: 'Request refused.', forme: 'Invalid request.', long: 'Your question is too long. Please shorten it.', minute: 'Too many questions in a row. Try again in a minute.', jour: 'You have reached today\'s limit. Come back tomorrow.', total: 'The service has reached today\'s limit. Come back tomorrow.', panne: 'The service is unavailable right now. Try again later.' },
+  ar: { compte: 'أنشئ حسابًا مجانيًا أو سجّل الدخول لطرح سؤالك.', mois: 'لقد استعملت أسئلتك المجانية لهذا الشهر. ستتجدد في أول الشهر القادم.', origine: 'تم رفض الطلب.', forme: 'طلب غير صالح.', long: 'سؤالك طويل جداً. يرجى اختصاره.', minute: 'أسئلة كثيرة متتالية. حاول مجدداً بعد دقيقة.', jour: 'لقد بلغت حد اليوم. عد غداً.', total: 'بلغت الخدمة حد اليوم. عد غداً.', panne: 'الخدمة غير متاحة حالياً. حاول لاحقاً.' },
+  es: { compte: 'Crea una cuenta gratuita o inicia sesión para hacer tu pregunta.', mois: 'Has usado tus preguntas gratuitas del mes. Vuelven el día 1 del próximo mes.', origine: 'Solicitud rechazada.', forme: 'Solicitud no válida.', long: 'Tu pregunta es demasiado larga. Acórtala.', minute: 'Demasiadas preguntas seguidas. Inténtalo de nuevo en un minuto.', jour: 'Has alcanzado el límite de hoy. Vuelve mañana.', total: 'El servicio ha alcanzado su límite de hoy. Vuelve mañana.', panne: 'El servicio no está disponible en este momento. Inténtalo más tarde.' },
+  pt: { compte: 'Crie uma conta gratuita ou entre para fazer sua pergunta.', mois: 'Você usou suas perguntas gratuitas do mês. Elas voltam no dia 1º do próximo mês.', origine: 'Pedido recusado.', forme: 'Pedido inválido.', long: 'Sua pergunta é longa demais. Encurte-a.', minute: 'Muitas perguntas seguidas. Tente novamente em um minuto.', jour: 'Você atingiu o limite de hoje. Volte amanhã.', total: 'O serviço atingiu o limite de hoje. Volte amanhã.', panne: 'O serviço está indisponível no momento. Tente mais tarde.' }
 };
 
 // Seules les pages du site peuvent appeler le relais (ALLOWED_ORIGINS : adresses en plus, séparées par des virgules)
@@ -40,16 +40,20 @@ export function controler(body) {
   return { messages: propres };
 }
 
-// Demande à Supabase à qui appartient le jeton. Jeton absent ou faux : simple visiteur.
+// Demande à Supabase à qui appartient le jeton.
+// Renvoie { actif: false } si les comptes ne sont pas configurés, sinon { actif, email } ou { actif, panne }.
 async function compte(req) {
   const jeton = /^Bearer ([\w.-]{20,4096})$/.exec(req.headers.authorization || '');
   const url = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
   const cle = (process.env.SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_ANON_KEY || '').trim();
-  if (!jeton || !url || !cle) return null;
+  if (!url || !cle) return { actif: false };
+  if (!jeton) return { actif: true };
   try {
     const r = await fetch(url + '/auth/v1/user', { headers: { apikey: cle, Authorization: 'Bearer ' + jeton[1] }, signal: AbortSignal.timeout(3000) });
-    return r.ok ? (await r.json()).id || null : null;
-  } catch (e) { return null; }
+    if (r.status >= 500) return { actif: true, panne: true };
+    const u = r.ok ? await r.json() : {};
+    return { actif: true, email: u.email_confirmed_at ? u.email : undefined };
+  } catch (e) { return { actif: true, panne: true }; }
 }
 
 export default async function handler(req, res) {
@@ -71,10 +75,15 @@ export default async function handler(req, res) {
   if (!KEY) { console.error('[chat] ANTHROPIC_API_KEY absente'); return refuser(500, 'panne'); }
 
   const ip = req.headers['x-vercel-forwarded-for'] || req.headers['x-real-ip'] || (req.socket && req.socket.remoteAddress);
-  const limite = await prendre(regles({ mode: body.mode, ip, userId: await compte(req) }));
+  const { actif, email, panne } = await compte(req);
+  const question = body.mode === 'chat';
+  if (question && panne) return refuser(503, 'panne');
+  if (question && actif && !email) return refuser(401, 'compte');            // les questions demandent un compte
+  const liste = regles({ mode: body.mode, ip, email });
+  const limite = await prendre(liste, question && actif);
   if (limite) {
     if (limite === 'minute') res.setHeader('Retry-After', '60');
-    return refuser(limite === 'total' ? 503 : 429, limite);
+    return refuser(limite === 'total' || limite === 'panne' ? 503 : 429, limite);
   }
 
   // Page fermée : on arrête aussi la génération, pour ne pas payer une réponse que personne ne lira
@@ -90,6 +99,7 @@ export default async function handler(req, res) {
     if (!upstream.ok) {
       const d = await upstream.json().catch(() => ({}));
       console.error('[chat] Anthropic', upstream.status, d.error && d.error.type);      // le détail reste dans les journaux
+      if (actif) await rendre(liste);
       return refuser(503, 'panne');
     }
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
@@ -100,6 +110,8 @@ export default async function handler(req, res) {
   } catch (e) {
     if (arret.signal.aborted) return;
     console.error('[chat]', e.message);
-    if (!res.headersSent) refuser(502, 'panne'); else res.end();
+    if (res.headersSent) return res.end();
+    if (actif) await rendre(liste);
+    refuser(502, 'panne');
   }
 }

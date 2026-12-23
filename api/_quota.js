@@ -1,5 +1,5 @@
 // api/_quota.js — Compte les demandes. Avec la clé secrète Supabase, le compte est partagé par tous les serveurs.
-// Sans elle (ou si la base ne répond pas), chaque serveur compte seul : protection partielle seulement.
+// Sans elle, les questions des comptes sont refusées ; le reste est compté par chaque serveur (protection partielle).
 import { createHmac } from 'node:crypto';
 
 const JOUR = 86400, MINUTE = 60;
@@ -14,20 +14,22 @@ export function reseau(ip) {
   return tout.slice(0, 4).map(x => x.replace(/^0+(?=.)/, '')).join(':');
 }
 
-// L'adresse n'est jamais enregistrée : seulement une empreinte
-function empreinte(ip) {
+// Ni l'adresse ni l'email ne sont enregistrés : seulement une empreinte
+function hacher(texte) {
   const sel = process.env.SUPABASE_SECRET_KEY || process.env.ANTHROPIC_API_KEY || '';
-  return createHmac('sha256', sel).update(reseau(ip)).digest('hex').slice(0, 32);
+  return createHmac('sha256', sel).update(texte).digest('hex').slice(0, 32);
 }
 
-export function regles({ mode, ip, userId }) {
-  const qui = userId ? 'u:' + userId : 'v:' + empreinte(ip);
-  const parJour = mode === 'translate'
-    ? nombre('LIMIT_TRANSLATE_DAY', 60)
-    : userId ? nombre('LIMIT_ACCOUNT_DAY', 40) : nombre('LIMIT_GUEST_DAY', 15);
+// Avec un compte : tant de questions par mois civil (UTC). Le compte est tenu par email, sous forme d'empreinte :
+// supprimer puis recréer son compte ne remet pas le compteur à zéro.
+export function regles({ mode, ip, email }, date = new Date()) {
+  const qui = email ? 'u:' + hacher(email.toLowerCase()) : 'v:' + hacher(reseau(ip));
+  const principale = mode === 'translate' ? { nom: 'jour', cle: 'translate:' + qui, max: nombre('LIMIT_TRANSLATE_DAY', 60), duree: JOUR }
+    : email ? { nom: 'mois', cle: 'chat:' + qui + ':' + date.toISOString().slice(0, 7), max: nombre('LIMIT_ACCOUNT_MONTH', 40), duree: 0 }
+    : { nom: 'jour', cle: 'chat:' + qui, max: nombre('LIMIT_GUEST_DAY', 15), duree: JOUR };
   return [
     { nom: 'minute', cle: 'min:' + qui, max: nombre('LIMIT_MINUTE', 6), duree: MINUTE },
-    { nom: 'jour', cle: mode + ':' + qui, max: parJour, duree: JOUR },
+    principale,
     { nom: 'total', cle: 'total', max: nombre('LIMIT_TOTAL_DAY', 500), duree: JOUR }
   ];
 }
@@ -36,8 +38,8 @@ const memoire = new Map();
 export function prendreEnMemoire(liste, maintenant = Date.now()) {
   if (memoire.size > 5000) for (const [k, v] of memoire) if (v.fin <= maintenant) memoire.delete(k);
   const cases = liste.map(r => {
-    const debut = Math.floor(maintenant / 1000 / r.duree) * r.duree, id = r.cle + '@' + debut;
-    return { r, id, v: memoire.get(id) || { n: 0, fin: (debut + r.duree) * 1000 } };
+    const duree = r.duree || 32 * JOUR, debut = r.duree ? Math.floor(maintenant / 1000 / duree) * duree : 0, id = r.cle + '@' + debut;
+    return { r, id, v: memoire.get(id) || { n: 0, fin: r.duree ? (debut + duree) * 1000 : maintenant + duree * 1000 } };
   });
   const plein = cases.find(c => c.v.n >= c.r.max);
   if (plein) return plein.r.nom;
@@ -45,21 +47,28 @@ export function prendreEnMemoire(liste, maintenant = Date.now()) {
   return null;
 }
 
-let averti = false;
-// Renvoie null si la demande passe, sinon le nom de la limite atteinte
-export async function prendre(liste) {
+async function base(fonction, liste) {
   const url = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
   const cle = (process.env.SUPABASE_SECRET_KEY || '').trim();
-  if (url && cle) {
-    try {
-      const headers = { 'Content-Type': 'application/json', apikey: cle };
-      if (!cle.startsWith('sb_')) headers.Authorization = 'Bearer ' + cle;      // ancienne clé service_role
-      const r = await fetch(url + '/rest/v1/rpc/nour_quota_take', {
-        method: 'POST', headers, body: JSON.stringify({ p_rules: liste }), signal: AbortSignal.timeout(3000)
-      });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return await r.json();
-    } catch (e) { console.error('[quota] base injoignable, comptage local :', e.message); }
-  } else if (!averti) { averti = true; console.warn('[quota] SUPABASE_SECRET_KEY absente : comptage local, protection partielle'); }
-  return prendreEnMemoire(liste);
+  if (!url || !cle) throw new Error('SUPABASE_URL ou SUPABASE_SECRET_KEY absente');
+  const headers = { 'Content-Type': 'application/json', apikey: cle };
+  if (!cle.startsWith('sb_')) headers.Authorization = 'Bearer ' + cle;      // ancienne clé service_role
+  const r = await fetch(url + '/rest/v1/rpc/' + fonction, {
+    method: 'POST', headers, body: JSON.stringify({ p_rules: liste }), signal: AbortSignal.timeout(3000)
+  });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.status === 204 ? null : r.json();
+}
+
+// Renvoie null si la demande passe, sinon le nom de la limite atteinte.
+// strict : si le compte partagé est impossible, on refuse (« panne ») au lieu de compter localement.
+export async function prendre(liste, strict) {
+  try { return await base('nour_quota_take', liste); }
+  catch (e) { console.error('[quota] compte partagé impossible :', e.message); }
+  return strict ? 'panne' : prendreEnMemoire(liste);
+}
+
+// La réponse n'est jamais arrivée : la question est rendue
+export async function rendre(liste) {
+  await base('nour_quota_give', liste).catch(e => console.error('[quota] question non rendue :', e.message));
 }

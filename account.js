@@ -1,5 +1,6 @@
 // account.js — Comptes NourIslamia et synchronisation Supabase.
-// L'app marche sans compte : si Supabase est absent ou en panne, seul le bouton « Mon compte » est touché.
+// Le compte gratuit sert à poser des questions. Le reste de l'app marche sans compte.
+// Si Supabase n'est pas configuré, le bouton « Mon compte » reste caché et les questions restent ouvertes.
 // Le téléphone reste la copie de travail ; le compte en est la sauvegarde partagée.
 (function () {
   'use strict';
@@ -13,46 +14,46 @@
 
   // ── TEXTES ────────────────────────────────────────
   const TXT = {
-    fr: { acc:'Mon compte', out:'Non connecté', close:'✕ Fermer', login:'Se connecter', signup:'Créer un compte', email:'Email', pw:'Mot de passe', pw2:'Confirme le mot de passe', pwNew:'Nouveau mot de passe', forgot:'Mot de passe oublié ?', back:'Retour', sendReset:'Recevoir le lien', savePw:'Enregistrer', show:'Afficher le mot de passe',
-      intro:'Retrouve tes dossiers, tes recherches et tes réglages de prière sur tous tes appareils. L\'app reste utilisable sans compte.',
+    fr: { need:'Inscris-toi gratuitement pour envoyer ta question. Elle reste écrite dans le champ.', code:'Code reçu par email', verify:'Valider', eCode:'Code incorrect ou expiré. Vérifie-le ou demande un nouvel email.', opt:'Facultatif :', acc:'Mon compte', out:'Non connecté', close:'✕ Fermer', login:'Se connecter', signup:'Créer un compte', email:'Email', pw:'Mot de passe', pw2:'Confirme le mot de passe', pwNew:'Nouveau mot de passe', forgot:'Mot de passe oublié ?', back:'Retour', sendReset:'Recevoir le lien', savePw:'Enregistrer', show:'Afficher le mot de passe',
+      intro:'Crée ton compte gratuit pour poser tes questions : 40 par mois. Tu peux aussi y retrouver tes dossiers, tes recherches et tes réglages de prière sur tous tes appareils.',
       consent:'J\'accepte que mes recherches, dossiers et réglages soient enregistrés en ligne dans mon compte. Ils peuvent révéler mes convictions religieuses. Je peux tout supprimer à tout moment.',
       merge:'Les données de ce téléphone seront ajoutées à ton compte.', consentNeed:'Coche la case d\'accord pour continuer.', consentBtn:'Activer la sauvegarde',
-      pwShort:'8 caractères minimum.', pwDiff:'Les deux mots de passe sont différents.', checkMail:'Compte presque prêt : ouvre l\'email envoyé à {e} et touche le lien. Regarde aussi dans les spams.', resetSent:'Si un compte existe pour {e}, un lien vient d\'être envoyé. Regarde aussi dans les spams.', pwSaved:'Mot de passe enregistré.',
+      pwShort:'8 caractères minimum.', pwDiff:'Les deux mots de passe sont différents.', checkMail:'Un code vient d\'être envoyé à {e}. Saisis-le ici. Regarde aussi dans les spams.', resetSent:'Si un compte existe pour {e}, un lien vient d\'être envoyé. Regarde aussi dans les spams.', pwSaved:'Mot de passe enregistré.',
       synced:'Sauvegardé', syncing:'Sauvegarde…', syncErr:'Sauvegarde en attente', syncOff:'Sauvegarde désactivée', syncNow:'Sauvegarder maintenant', logout:'Se déconnecter', logoutNote:'La déconnexion retire tes recherches et dossiers de ce téléphone. Ils restent dans ton compte.', logoutLoss:'Des changements ne sont pas encore sauvegardés et seront perdus. Te déconnecter quand même ?',
       del:'Supprimer mon compte', delAsk:'Supprimer définitivement ton compte et toutes ses données, en ligne et sur ce téléphone ? C\'est irréversible.', delDone:'Compte supprimé.', resend:'Renvoyer l\'email', resent:'Email renvoyé.',
-      eCred:'Email ou mot de passe incorrect.', eConfirm:'Confirme d\'abord ton email avec le lien reçu.', eRate:'Trop de tentatives. Réessaie dans quelques minutes.', eMailRate:'Trop d\'emails envoyés. Réessaie dans une heure.', eWeak:'Mot de passe trop simple. Choisis-en un plus long.', eSame:'Choisis un mot de passe différent de l\'ancien.', eExists:'Un compte existe déjà avec cet email. Connecte-toi ou réinitialise le mot de passe.', eMail:'Adresse email refusée. Vérifie-la.', eNet:'Connexion impossible. Vérifie Internet et réessaie.', eLink:'Ce lien a expiré ou a déjà servi. Demande-en un nouveau.', eOther:'Une erreur est survenue. Réessaie.' },
-    en: { acc:'My account', out:'Not signed in', close:'✕ Close', login:'Sign in', signup:'Create an account', email:'Email', pw:'Password', pw2:'Confirm password', pwNew:'New password', forgot:'Forgot password?', back:'Back', sendReset:'Send me the link', savePw:'Save', show:'Show password',
-      intro:'Find your folders, searches and prayer settings on all your devices. The app still works without an account.',
+      eCred:'Email ou mot de passe incorrect.', eConfirm:'Confirme d\'abord ton email avec le code reçu.', eRate:'Trop de tentatives. Réessaie dans quelques minutes.', eMailRate:'Trop d\'emails envoyés. Réessaie dans une heure.', eWeak:'Mot de passe trop simple. Choisis-en un plus long.', eSame:'Choisis un mot de passe différent de l\'ancien.', eExists:'Un compte existe déjà avec cet email. Connecte-toi ou réinitialise le mot de passe.', eMail:'Adresse email refusée. Vérifie-la.', eNet:'Connexion impossible. Vérifie Internet et réessaie.', eLink:'Ce lien a expiré ou a déjà servi. Demande-en un nouveau.', eOther:'Une erreur est survenue. Réessaie.' },
+    en: { need:'Sign up for free to send your question. It stays in the text box.', code:'Code received by email', verify:'Confirm', eCode:'Wrong or expired code. Check it or ask for a new email.', opt:'Optional:', acc:'My account', out:'Not signed in', close:'✕ Close', login:'Sign in', signup:'Create an account', email:'Email', pw:'Password', pw2:'Confirm password', pwNew:'New password', forgot:'Forgot password?', back:'Back', sendReset:'Send me the link', savePw:'Save', show:'Show password',
+      intro:'Create your free account to ask your questions: 40 per month. You can also find your folders, searches and prayer settings on all your devices.',
       consent:'I agree that my searches, folders and settings are stored online in my account. They may reveal my religious beliefs. I can delete everything at any time.',
       merge:'The data on this phone will be added to your account.', consentNeed:'Tick the agreement box to continue.', consentBtn:'Turn on backup',
-      pwShort:'At least 8 characters.', pwDiff:'The two passwords do not match.', checkMail:'Almost done: open the email sent to {e} and tap the link. Check your spam folder too.', resetSent:'If an account exists for {e}, a link has just been sent. Check your spam folder too.', pwSaved:'Password saved.',
+      pwShort:'At least 8 characters.', pwDiff:'The two passwords do not match.', checkMail:'A code has just been sent to {e}. Enter it here. Check your spam folder too.', resetSent:'If an account exists for {e}, a link has just been sent. Check your spam folder too.', pwSaved:'Password saved.',
       synced:'Backed up', syncing:'Backing up…', syncErr:'Backup pending', syncOff:'Backup is off', syncNow:'Back up now', logout:'Sign out', logoutNote:'Signing out removes your searches and folders from this phone. They stay in your account.', logoutLoss:'Some changes are not backed up yet and will be lost. Sign out anyway?',
       del:'Delete my account', delAsk:'Permanently delete your account and all its data, online and on this phone? This cannot be undone.', delDone:'Account deleted.', resend:'Resend the email', resent:'Email sent again.',
-      eCred:'Wrong email or password.', eConfirm:'First confirm your email with the link you received.', eRate:'Too many attempts. Try again in a few minutes.', eMailRate:'Too many emails sent. Try again in an hour.', eWeak:'Password too weak. Choose a longer one.', eSame:'Choose a password different from the old one.', eExists:'An account already exists with this email. Sign in or reset the password.', eMail:'Email address rejected. Please check it.', eNet:'Cannot connect. Check your internet and try again.', eLink:'This link has expired or was already used. Request a new one.', eOther:'Something went wrong. Try again.' },
-    ar: { acc:'حسابي', out:'غير متصل', close:'✕ إغلاق', login:'تسجيل الدخول', signup:'إنشاء حساب', email:'البريد الإلكتروني', pw:'كلمة المرور', pw2:'تأكيد كلمة المرور', pwNew:'كلمة مرور جديدة', forgot:'نسيت كلمة المرور؟', back:'رجوع', sendReset:'إرسال الرابط', savePw:'حفظ', show:'إظهار كلمة المرور',
-      intro:'استعد مجلداتك وعمليات بحثك وإعدادات الصلاة على جميع أجهزتك. يبقى التطبيق متاحًا بدون حساب.',
+      eCred:'Wrong email or password.', eConfirm:'First confirm your email with the code you received.', eRate:'Too many attempts. Try again in a few minutes.', eMailRate:'Too many emails sent. Try again in an hour.', eWeak:'Password too weak. Choose a longer one.', eSame:'Choose a password different from the old one.', eExists:'An account already exists with this email. Sign in or reset the password.', eMail:'Email address rejected. Please check it.', eNet:'Cannot connect. Check your internet and try again.', eLink:'This link has expired or was already used. Request a new one.', eOther:'Something went wrong. Try again.' },
+    ar: { need:'سجّل مجانًا لإرسال سؤالك. سيبقى مكتوبًا في الخانة.', code:'الرمز المرسل بالبريد', verify:'تأكيد', eCode:'الرمز غير صحيح أو منتهي الصلاحية. تحقق منه أو اطلب رسالة جديدة.', opt:'اختياري:', acc:'حسابي', out:'غير متصل', close:'✕ إغلاق', login:'تسجيل الدخول', signup:'إنشاء حساب', email:'البريد الإلكتروني', pw:'كلمة المرور', pw2:'تأكيد كلمة المرور', pwNew:'كلمة مرور جديدة', forgot:'نسيت كلمة المرور؟', back:'رجوع', sendReset:'إرسال الرابط', savePw:'حفظ', show:'إظهار كلمة المرور',
+      intro:'أنشئ حسابك المجاني لطرح أسئلتك: 40 سؤالًا في الشهر. ويمكنك أيضًا استعادة مجلداتك وعمليات بحثك وإعدادات الصلاة على جميع أجهزتك.',
       consent:'أوافق على حفظ عمليات بحثي ومجلداتي وإعداداتي عبر الإنترنت في حسابي. قد تكشف عن معتقداتي الدينية. يمكنني حذف كل شيء في أي وقت.',
       merge:'ستُضاف بيانات هذا الهاتف إلى حسابك.', consentNeed:'ضع علامة على مربع الموافقة للمتابعة.', consentBtn:'تفعيل الحفظ',
-      pwShort:'8 أحرف على الأقل.', pwDiff:'كلمتا المرور غير متطابقتين.', checkMail:'اقترب الانتهاء: افتح الرسالة المرسلة إلى {e} واضغط على الرابط. تحقق أيضًا من البريد غير المرغوب فيه.', resetSent:'إذا كان هناك حساب لـ {e} فقد أُرسل رابط. تحقق أيضًا من البريد غير المرغوب فيه.', pwSaved:'تم حفظ كلمة المرور.',
+      pwShort:'8 أحرف على الأقل.', pwDiff:'كلمتا المرور غير متطابقتين.', checkMail:'أُرسل رمز إلى {e}. أدخله هنا. تحقق أيضًا من البريد غير المرغوب فيه.', resetSent:'إذا كان هناك حساب لـ {e} فقد أُرسل رابط. تحقق أيضًا من البريد غير المرغوب فيه.', pwSaved:'تم حفظ كلمة المرور.',
       synced:'تم الحفظ', syncing:'جارٍ الحفظ…', syncErr:'الحفظ قيد الانتظار', syncOff:'الحفظ معطّل', syncNow:'احفظ الآن', logout:'تسجيل الخروج', logoutNote:'تسجيل الخروج يزيل عمليات بحثك ومجلداتك من هذا الهاتف. وتبقى في حسابك.', logoutLoss:'بعض التغييرات لم تُحفظ بعد وستُفقد. هل تريد الخروج رغم ذلك؟',
       del:'حذف حسابي', delAsk:'هل تريد حذف حسابك وجميع بياناته نهائيًا، عبر الإنترنت وعلى هذا الهاتف؟ لا يمكن التراجع.', delDone:'تم حذف الحساب.', resend:'إعادة إرسال الرسالة', resent:'أُعيد إرسال الرسالة.',
-      eCred:'البريد أو كلمة المرور غير صحيحة.', eConfirm:'أكّد بريدك أولًا عبر الرابط المرسل.', eRate:'محاولات كثيرة. أعد المحاولة بعد دقائق.', eMailRate:'رسائل كثيرة. أعد المحاولة بعد ساعة.', eWeak:'كلمة المرور ضعيفة. اختر أطول منها.', eSame:'اختر كلمة مرور مختلفة عن القديمة.', eExists:'يوجد حساب بهذا البريد. سجّل الدخول أو أعد تعيين كلمة المرور.', eMail:'البريد مرفوض. تحقق منه.', eNet:'تعذّر الاتصال. تحقق من الإنترنت وأعد المحاولة.', eLink:'انتهت صلاحية الرابط أو استُخدم من قبل. اطلب رابطًا جديدًا.', eOther:'حدث خطأ. أعد المحاولة.' },
-    es: { acc:'Mi cuenta', out:'Sin conexión a cuenta', close:'✕ Cerrar', login:'Iniciar sesión', signup:'Crear una cuenta', email:'Correo', pw:'Contraseña', pw2:'Confirma la contraseña', pwNew:'Nueva contraseña', forgot:'¿Olvidaste la contraseña?', back:'Volver', sendReset:'Recibir el enlace', savePw:'Guardar', show:'Mostrar contraseña',
-      intro:'Recupera tus carpetas, búsquedas y ajustes de oración en todos tus dispositivos. La app funciona también sin cuenta.',
+      eCred:'البريد أو كلمة المرور غير صحيحة.', eConfirm:'أكّد بريدك أولًا بالرمز المرسل إليك.', eRate:'محاولات كثيرة. أعد المحاولة بعد دقائق.', eMailRate:'رسائل كثيرة. أعد المحاولة بعد ساعة.', eWeak:'كلمة المرور ضعيفة. اختر أطول منها.', eSame:'اختر كلمة مرور مختلفة عن القديمة.', eExists:'يوجد حساب بهذا البريد. سجّل الدخول أو أعد تعيين كلمة المرور.', eMail:'البريد مرفوض. تحقق منه.', eNet:'تعذّر الاتصال. تحقق من الإنترنت وأعد المحاولة.', eLink:'انتهت صلاحية الرابط أو استُخدم من قبل. اطلب رابطًا جديدًا.', eOther:'حدث خطأ. أعد المحاولة.' },
+    es: { need:'Regístrate gratis para enviar tu pregunta. Sigue escrita en el campo.', code:'Código recibido por correo', verify:'Validar', eCode:'Código incorrecto o caducado. Revísalo o pide un nuevo correo.', opt:'Opcional:', acc:'Mi cuenta', out:'Sin conexión a cuenta', close:'✕ Cerrar', login:'Iniciar sesión', signup:'Crear una cuenta', email:'Correo', pw:'Contraseña', pw2:'Confirma la contraseña', pwNew:'Nueva contraseña', forgot:'¿Olvidaste la contraseña?', back:'Volver', sendReset:'Recibir el enlace', savePw:'Guardar', show:'Mostrar contraseña',
+      intro:'Crea tu cuenta gratuita para hacer tus preguntas: 40 al mes. También puedes recuperar tus carpetas, búsquedas y ajustes de oración en todos tus dispositivos.',
       consent:'Acepto que mis búsquedas, carpetas y ajustes se guarden en línea en mi cuenta. Pueden revelar mis convicciones religiosas. Puedo borrarlo todo en cualquier momento.',
       merge:'Los datos de este teléfono se añadirán a tu cuenta.', consentNeed:'Marca la casilla de acuerdo para continuar.', consentBtn:'Activar la copia',
-      pwShort:'Mínimo 8 caracteres.', pwDiff:'Las contraseñas no coinciden.', checkMail:'Casi listo: abre el correo enviado a {e} y toca el enlace. Mira también en spam.', resetSent:'Si existe una cuenta para {e}, se ha enviado un enlace. Mira también en spam.', pwSaved:'Contraseña guardada.',
+      pwShort:'Mínimo 8 caracteres.', pwDiff:'Las contraseñas no coinciden.', checkMail:'Se ha enviado un código a {e}. Escríbelo aquí. Mira también en spam.', resetSent:'Si existe una cuenta para {e}, se ha enviado un enlace. Mira también en spam.', pwSaved:'Contraseña guardada.',
       synced:'Guardado', syncing:'Guardando…', syncErr:'Copia pendiente', syncOff:'Copia desactivada', syncNow:'Guardar ahora', logout:'Cerrar sesión', logoutNote:'Al cerrar sesión se quitan tus búsquedas y carpetas de este teléfono. Siguen en tu cuenta.', logoutLoss:'Hay cambios sin guardar que se perderán. ¿Cerrar sesión igualmente?',
       del:'Eliminar mi cuenta', delAsk:'¿Eliminar definitivamente tu cuenta y todos sus datos, en línea y en este teléfono? No se puede deshacer.', delDone:'Cuenta eliminada.', resend:'Reenviar el correo', resent:'Correo reenviado.',
-      eCred:'Correo o contraseña incorrectos.', eConfirm:'Confirma primero tu correo con el enlace recibido.', eRate:'Demasiados intentos. Prueba en unos minutos.', eMailRate:'Demasiados correos enviados. Prueba en una hora.', eWeak:'Contraseña muy débil. Elige una más larga.', eSame:'Elige una contraseña distinta de la anterior.', eExists:'Ya existe una cuenta con este correo. Inicia sesión o restablece la contraseña.', eMail:'Correo rechazado. Revísalo.', eNet:'Sin conexión. Revisa Internet e inténtalo de nuevo.', eLink:'El enlace ha caducado o ya se usó. Pide uno nuevo.', eOther:'Ha ocurrido un error. Inténtalo de nuevo.' },
-    pt: { acc:'Minha conta', out:'Não conectado', close:'✕ Fechar', login:'Entrar', signup:'Criar uma conta', email:'E-mail', pw:'Senha', pw2:'Confirme a senha', pwNew:'Nova senha', forgot:'Esqueceu a senha?', back:'Voltar', sendReset:'Receber o link', savePw:'Salvar', show:'Mostrar senha',
-      intro:'Encontre suas pastas, buscas e ajustes de oração em todos os seus aparelhos. O app continua funcionando sem conta.',
+      eCred:'Correo o contraseña incorrectos.', eConfirm:'Confirma primero tu correo con el código recibido.', eRate:'Demasiados intentos. Prueba en unos minutos.', eMailRate:'Demasiados correos enviados. Prueba en una hora.', eWeak:'Contraseña muy débil. Elige una más larga.', eSame:'Elige una contraseña distinta de la anterior.', eExists:'Ya existe una cuenta con este correo. Inicia sesión o restablece la contraseña.', eMail:'Correo rechazado. Revísalo.', eNet:'Sin conexión. Revisa Internet e inténtalo de nuevo.', eLink:'El enlace ha caducado o ya se usó. Pide uno nuevo.', eOther:'Ha ocurrido un error. Inténtalo de nuevo.' },
+    pt: { need:'Cadastre-se grátis para enviar sua pergunta. Ela continua escrita no campo.', code:'Código recebido por e-mail', verify:'Confirmar', eCode:'Código incorreto ou expirado. Verifique-o ou peça um novo e-mail.', opt:'Opcional:', acc:'Minha conta', out:'Não conectado', close:'✕ Fechar', login:'Entrar', signup:'Criar uma conta', email:'E-mail', pw:'Senha', pw2:'Confirme a senha', pwNew:'Nova senha', forgot:'Esqueceu a senha?', back:'Voltar', sendReset:'Receber o link', savePw:'Salvar', show:'Mostrar senha',
+      intro:'Crie sua conta gratuita para fazer suas perguntas: 40 por mês. Você também pode encontrar suas pastas, buscas e ajustes de oração em todos os seus aparelhos.',
       consent:'Aceito que minhas buscas, pastas e ajustes sejam salvos online na minha conta. Eles podem revelar minhas convicções religiosas. Posso apagar tudo a qualquer momento.',
       merge:'Os dados deste telefone serão adicionados à sua conta.', consentNeed:'Marque a caixa de acordo para continuar.', consentBtn:'Ativar o backup',
-      pwShort:'Mínimo de 8 caracteres.', pwDiff:'As senhas são diferentes.', checkMail:'Quase pronto: abra o e-mail enviado para {e} e toque no link. Veja também o spam.', resetSent:'Se existir uma conta para {e}, um link foi enviado. Veja também o spam.', pwSaved:'Senha salva.',
+      pwShort:'Mínimo de 8 caracteres.', pwDiff:'As senhas são diferentes.', checkMail:'Um código foi enviado para {e}. Digite-o aqui. Veja também o spam.', resetSent:'Se existir uma conta para {e}, um link foi enviado. Veja também o spam.', pwSaved:'Senha salva.',
       synced:'Salvo', syncing:'Salvando…', syncErr:'Backup pendente', syncOff:'Backup desativado', syncNow:'Salvar agora', logout:'Sair', logoutNote:'Ao sair, suas buscas e pastas são retiradas deste telefone. Elas continuam na sua conta.', logoutLoss:'Há alterações ainda não salvas que serão perdidas. Sair mesmo assim?',
       del:'Excluir minha conta', delAsk:'Excluir definitivamente sua conta e todos os dados, online e neste telefone? Não é possível desfazer.', delDone:'Conta excluída.', resend:'Reenviar o e-mail', resent:'E-mail reenviado.',
-      eCred:'E-mail ou senha incorretos.', eConfirm:'Confirme primeiro seu e-mail com o link recebido.', eRate:'Muitas tentativas. Tente em alguns minutos.', eMailRate:'Muitos e-mails enviados. Tente em uma hora.', eWeak:'Senha muito fraca. Escolha uma mais longa.', eSame:'Escolha uma senha diferente da antiga.', eExists:'Já existe uma conta com este e-mail. Entre ou redefina a senha.', eMail:'E-mail recusado. Verifique-o.', eNet:'Sem conexão. Verifique a internet e tente de novo.', eLink:'Este link expirou ou já foi usado. Peça um novo.', eOther:'Ocorreu um erro. Tente de novo.' }
+      eCred:'E-mail ou senha incorretos.', eConfirm:'Confirme primeiro seu e-mail com o código recebido.', eRate:'Muitas tentativas. Tente em alguns minutos.', eMailRate:'Muitos e-mails enviados. Tente em uma hora.', eWeak:'Senha muito fraca. Escolha uma mais longa.', eSame:'Escolha uma senha diferente da antiga.', eExists:'Já existe uma conta com este e-mail. Entre ou redefina a senha.', eMail:'E-mail recusado. Verifique-o.', eNet:'Sem conexão. Verifique a internet e tente de novo.', eLink:'Este link expirou ou já foi usado. Peça um novo.', eOther:'Ocorreu um erro. Tente de novo.' }
   };
   const tx = k => (TXT[APP.lang] || TXT.fr)[k] || TXT.fr[k];
 
@@ -287,10 +288,11 @@
     async signup(f) {
       if (f.pw.value.length < 8) throw { say: tx('pwShort') };
       if (f.pw.value !== f.pw2.value) throw { say: tx('pwDiff') };
-      if (!f.consent.checked) throw { say: tx('consentNeed') };
+      // La sauvegarde en ligne est un choix : on peut avoir un compte sans elle
+      const data = f.consent.checked ? { consent_at: new Date().toISOString() } : {};
       pendingEmail = f.email.value.trim();
       const d = ok(await sb.auth.signUp({ email: pendingEmail, password: f.pw.value,
-        options: { emailRedirectTo: home(), data: { consent_at: new Date().toISOString() } } }));
+        options: { emailRedirectTo: home(), data } }));
       if (d.user && d.user.identities && d.user.identities.length === 0) throw { say: tx('eExists') };
       if (!d.session) { view = 'mail'; note = { t: tx('checkMail').replace('{e}', pendingEmail) }; }
     },
@@ -310,9 +312,15 @@
       user = ok(await sb.auth.updateUser({ data: { consent_at: new Date().toISOString() } })).user;
       sync();
     },
+    async code(f) {
+      const token = f.code.value.replace(/\D/g, '');
+      if (token.length < 6) throw { say: tx('eCode') };
+      const { error } = await sb.auth.verifyOtp({ email: pendingEmail, token, type: 'email' });
+      if (error) throw /^(otp_|validation_)/.test(error.code || '') || error.status === 403 ? { say: tx('eCode') } : error;
+    },
     async resend() {
       ok(await sb.auth.resend({ type: 'signup', email: pendingEmail, options: { emailRedirectTo: home() } }));
-      note = { t: tx('resent') };
+      view = 'mail'; note = { t: tx('resent') };
     },
     async syncnow() { await sync(); },
     async logout() {
@@ -376,7 +384,7 @@
 
   const field = (name, label, type, ac, val) => `<label class="f">${label}<input name="${name}" type="${type}" autocomplete="${ac}" required value="${esc(val || '')}"${type === 'email' ? ' inputmode="email" autocapitalize="none" spellcheck="false" dir="ltr"' : ' dir="ltr"'}></label>`;
   const showPw = () => `<label class="c"><input type="checkbox" data-acc="showpw">${tx('show')}</label>`;
-  const consentBox = () => `<label class="c"><input type="checkbox" name="consent"><span>${tx('consent')}</span></label>`;
+  const consentBox = opt => `<label class="c"><input type="checkbox" name="consent"><span>${opt ? tx('opt') + ' ' : ''}${tx('consent')}</span></label>`;
   const hasLocal = () => STORE.recents.length > 0 || STORE.folders.length > 0;
   const mergeNote = () => (hasLocal() && !localStorage.getItem(K.owner) ? `<p>${tx('merge')}</p>` : '');
   const lnk = (act, label, bad) => `<button type="button" class="lnk${bad ? ' bad' : ''}" data-acc="${act}">${label}</button>`;
@@ -384,9 +392,9 @@
 
   const VIEWS = {
     login: () => `<p>${tx('intro')}</p>${mergeNote()}` + form('login', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'current-password') + showPw(), tx('login')) + lnk('v:forgot', tx('forgot')) + lnk('v:signup', tx('signup')),
-    signup: () => `<p>${tx('intro')}</p>${mergeNote()}` + form('signup', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'new-password') + field('pw2', tx('pw2'), 'password', 'new-password') + showPw() + consentBox(), tx('signup')) + lnk('v:login', tx('login')),
+    signup: () => `<p>${tx('intro')}</p>${mergeNote()}` + form('signup', field('email', tx('email'), 'email', 'username', pendingEmail) + field('pw', tx('pw'), 'password', 'new-password') + field('pw2', tx('pw2'), 'password', 'new-password') + showPw() + consentBox(true), tx('signup')) + lnk('v:login', tx('login')),
     forgot: () => form('forgot', field('email', tx('email'), 'email', 'username', pendingEmail), tx('sendReset')) + lnk('v:login', tx('back')),
-    mail: () => lnk('resend', tx('resend')) + lnk('v:login', tx('login')),
+    mail: () => form('code', `<label class="f">${tx('code')}<input name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="12" required dir="ltr"></label>`, tx('verify')) + lnk('resend', tx('resend')) + lnk('v:login', tx('login')),
     newpw: () => form('newpw', field('pw', tx('pwNew'), 'password', 'new-password') + field('pw2', tx('pw2'), 'password', 'new-password') + showPw(), tx('savePw')),
     account: () => `<p class="who">${esc(user.email || '')}</p><p id="accStatus"></p>` +
       (consented() ? `<button type="button" class="go" data-acc="syncnow">${tx('syncNow')}</button>` : `${mergeNote()}` + form('consent', consentBox(), tx('consentBtn'))) +
@@ -449,12 +457,25 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
 
   // ── DÉMARRAGE ─────────────────────────────────────
+  const session = async () => (await sb.auth.getSession()).data.session;
   window.NourAccount = {
     touch: () => { drawStatus(); touch(); },
-    // Jeton de connexion, pour que le serveur applique le quota du compte ; null sans compte
-    token: async () => (sb && user ? ((await sb.auth.getSession()).data.session || {}).access_token || null : null)
+    // Jeton de connexion, pour que le serveur applique la limite du compte ; null sans compte
+    token: async () => { const s = sb && await session(); return s ? s.access_token : null; },
+    // Vrai s'il faut d'abord un compte : l'écran d'inscription s'ouvre alors
+    async needed() {
+      await started;
+      if (!cfg || !cfg.enabled) return false;
+      if (localStorage.getItem(K.auth)) {
+        try { await loadSdk(); } catch (e) { return false; }           // hors ligne : le serveur répondra
+        if (await session()) return false;
+      }
+      if (view !== 'mail') { note = { t: tx('need') }; open('signup'); } else open('mail');
+      loadSdk().catch(() => {});
+      return true;
+    }
   };
-  (async function start() {
+  const started = (async function start() {
     const bye = sessionStorage.getItem('nour_msg');
     if (bye) { sessionStorage.removeItem('nour_msg'); toast(bye); }
     const hash = new URLSearchParams(location.hash.slice(1));

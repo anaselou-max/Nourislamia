@@ -73,18 +73,38 @@ test('IPv6 : même réseau, même visiteur', () => {
   assert.notEqual(reseau('2001:db8:1:2::1'), reseau('2001:db8:1:3::1'));
   assert.equal(reseau('::ffff:1.2.3.4'), '1.2.3.4');
 });
-test('avec Supabase : quota du compte vérifié, adresse jamais transmise', async () => {
-  Object.assign(process.env, { SUPABASE_URL: 'https://s.test', SUPABASE_SECRET_KEY: 'sb_secret_x', SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_x' });
-  let hit = null, valide = true;
-  repondre = u => u.includes('/auth/') ? (valide ? Response.json({ id: 'moi' }) : new Response('', { status: 401 })) : u.includes('/rpc/') ? Response.json(hit) : ia();
-  const h = { authorization: 'Bearer ' + 'a'.repeat(30), 'x-real-ip': '8.8.4.4' };
-  assert.ok((await appeler(Q, h)).fini);
-  let l = JSON.parse(appels.find(a => a.url.includes('/rpc/')).o.body).p_rules;
-  assert.equal(l[1].cle, 'chat:u:moi'); assert.equal(l[1].max, 40);
-  valide = false; appels = []; await appeler(Q, h);
-  const corps = appels.find(a => a.url.includes('/rpc/')).o.body; l = JSON.parse(corps).p_rules;
-  assert.match(l[1].cle, /^chat:v:[0-9a-f]{32}$/); assert.equal(l[1].max, 15); assert.ok(!corps.includes('8.8.4.4'));
-  hit = 'jour'; appels = []; assert.equal((await appeler(Q, h)).code, 429); assert.ok(!appels.some(a => a.url.includes('anthropic')));
+const avecBase = () => Object.assign(process.env, { SUPABASE_URL: 'https://s.test', SUPABASE_SECRET_KEY: 'sb_secret_x', SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_x' });
+const JETON = { authorization: 'Bearer ' + 'a'.repeat(30) };
+const rpc = nom => appels.filter(a => a.url.endsWith('/rpc/' + nom)).map(a => a.o.body);
+const payes = () => appels.filter(a => a.url.includes('anthropic')).length;
+test('avec un compte : 40 questions par mois, email jamais transmis', async () => {
+  avecBase();
+  let hit = null;
+  repondre = u => u.includes('/auth/') ? Response.json({ id: 'x', email: 'Moi@x.test', email_confirmed_at: '2026-01-01' }) : u.includes('/rpc/') ? Response.json(hit) : ia();
+  assert.ok((await appeler(Q, JETON)).fini);
+  const [corps] = rpc('nour_quota_take'), l = JSON.parse(corps).p_rules;
+  assert.match(l[1].cle, /^chat:u:[0-9a-f]{32}:\d{4}-\d\d$/); assert.equal(l[1].max, 40); assert.equal(l[1].duree, 0); assert.ok(!/moi@/i.test(corps));
+  hit = 'mois'; appels = []; const r = await appeler(Q, JETON);
+  assert.equal(r.code, 429); assert.match(r.data.error.message, /mois/); assert.equal(payes(), 0);
+});
+test('sans compte valide, une question est refusée ; la traduction reste ouverte', async () => {
+  avecBase();
+  let auth = () => new Response('{}', { status: 401 });
+  repondre = u => u.includes('/auth/') ? auth() : u.includes('/rpc/') ? Response.json(null) : ia();
+  assert.equal((await appeler(Q)).code, 401); assert.equal((await appeler(Q, JETON)).code, 401);
+  auth = () => Response.json({ id: 'x', email: 'a@x.test', email_confirmed_at: null }); assert.equal((await appeler(Q, JETON)).code, 401);
+  auth = () => new Response('', { status: 500 }); assert.equal((await appeler(Q, JETON)).code, 503);
+  assert.equal(payes(), 0);
+  assert.ok((await appeler({ mode: 'translate', lang: 'en', messages: Q.messages })).fini);
+});
+test('compteur injoignable : refus ; IA en panne : question rendue', async () => {
+  avecBase();
+  let compteur = () => new Response('', { status: 404 }), reponseIA = ia;
+  repondre = u => u.includes('/auth/') ? Response.json({ id: 'x', email: 'a@x.test', email_confirmed_at: '2026-01-01' }) : u.includes('/rpc/') ? compteur() : reponseIA();
+  assert.equal((await appeler(Q, JETON)).code, 503); assert.equal(payes(), 0);
+  compteur = () => Response.json(null); reponseIA = () => new Response('{}', { status: 529 }); appels = [];
+  assert.equal((await appeler(Q, JETON)).code, 503);
+  assert.deepEqual(rpc('nour_quota_give'), rpc('nour_quota_take')); assert.equal(rpc('nour_quota_give').length, 1);
 });
 test('une panne ne révèle rien', async () => {
   repondre = () => Response.json({ error: { type: 'authentication_error', message: 'cle-secrete invalide' } }, { status: 401 });
