@@ -47,11 +47,12 @@
     "🌸": "<path d='M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1'/><circle cx='12' cy='8' r='2'/><path d='M12 10v12'/><path d='M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5'/><path d='M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5'/>",
     "📂": "<path d='m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2'/>",
     "📁": "<path d='M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z'/>",
+    "⛺": "<path d='M3.5 21 14 3'/><path d='M20.5 21 10 3'/><path d='M15.5 21 12 15l-3.5 6'/><path d='M2 21h20'/>",
     "⚠": "<path d='m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3'/><path d='M12 9v4'/><path d='M12 17h.01'/>"
   };
   const TARGETS = '.cap-i,.sug-e,.cat-ico,.folder-ico,.vp-ico,#accBtn>span[aria-hidden],.sug-sec,.detail-label,.detail-hadith-title,.detail-isnad-label,.src-card-era,.src-card-more,.ask-cat-btn,.m-ai-badge,.m-act,.mc-btn,#modalTitle,.cat-intro,.qibla-block-title,.qibla-activate-btn,.qibla-btn,.loc-btn,.trad-loading,.prayer-empty,.m-err .m-av';
   // ── FORMES EN CÉRAMIQUE ── assets/icones/<nom>.webp ; les petites étiquettes gardent leur tracé, plus lisible
-  const RELIEF = { "📖": "coran", "🕌": "sira", "⭐": "anbiya", "📜": "hadith", "⚖": "fiqh", "🌙": "aqida", "💎": "diamant", "🌿": "feuille", "🔗": "chaine", "🌟": "khatam", "✨": "eclat", "☝": "doigt", "💧": "goutte", "📿": "perles", "🤲": "dua", "🕋": "kaaba", "📚": "livres", "🧭": "boussole", "👤": "personne", "📁": "dossier", "📂": "dossier" };
+  const RELIEF = { "📖": "coran", "🕌": "sira", "⭐": "anbiya", "📜": "hadith", "⚖": "fiqh", "🌙": "aqida", "💎": "diamant", "🌿": "feuille", "🔗": "chaine", "🌟": "khatam", "✨": "eclat", "☝": "doigt", "💧": "goutte", "📿": "perles", "🤲": "dua", "🕋": "kaaba", "⛺": "tawaf", "📚": "livres", "🧭": "boussole", "👤": "personne", "📁": "dossier", "📂": "dossier" };
   // Questions de l'accueil dont le pictogramme n'illustrait pas le sujet
   const SUJET = { salat: 'tapis', zakat: 'pieces', sawm: 'lanterne', hajj: 'kaaba', prophet: 'sira' };
   const EN_RELIEF = '.cap-i,.sug-e,.sug-sec,.cat-ico,.folder-ico,#accBtn>span,#modalTitle';
