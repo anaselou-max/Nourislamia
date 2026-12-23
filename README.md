@@ -17,6 +17,6 @@ Sans ces réglages, l'app fonctionne normalement et le bouton « Mon compte » r
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 
 ## Apparence
-- `theme.css` : couleurs, polices, mise en page. `theme.js` : icônes et chargement de la scène d'accueil.
-- `assets/moucharabieh.js` : scène 3D compilée (Three.js r188). Source dans `scene/` : `npm install && npm run build`.
+- `theme.css` : polices, mise en page et palette. Toutes les couleurs de l'interface se règlent dans `:root`, en haut du fichier. `theme.js` : icônes et chargement de la scène d'accueil.
+- `assets/moucharabieh.js` : relief de calcaire en 3D, compilé (Three.js r188). Source dans `scene/` : `npm install && npm run build`.
 - `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra ou la lumière change.

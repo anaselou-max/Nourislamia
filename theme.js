@@ -6,6 +6,11 @@
 
   // ── ICÔNES ── tracés Lucide (licence ISC) et tracés propres à NourIslamia
   const ICONS = {
+    "1️⃣": "<rect x='3' y='3' width='18' height='18' rx='5'/><path d='M10.2 9.3 12.4 8v8'/>",
+    "2️⃣": "<rect x='3' y='3' width='18' height='18' rx='5'/><path d='M9.8 9.8a2.2 2.2 0 1 1 3.9 1.4L9.8 16h4.5'/>",
+    "3️⃣": "<rect x='3' y='3' width='18' height='18' rx='5'/><path d='M9.8 8h4.4l-2.5 3.1a2.45 2.45 0 1 1-2.1 3.9'/>",
+    "4️⃣": "<rect x='3' y='3' width='18' height='18' rx='5'/><path d='M12.8 16V8l-3.6 5.4h5.4'/>",
+    "5️⃣": "<rect x='3' y='3' width='18' height='18' rx='5'/><path d='M14 8h-3.6l-.5 3.7a2.4 2.4 0 1 1-.3 3.4'/>",
     "🌟": "<path d='M22.00 12.00L19.07 14.93L19.07 19.07L14.93 19.07L12.00 22.00L9.07 19.07L4.93 19.07L4.93 14.93L2.00 12.00L4.93 9.07L4.93 4.93L9.07 4.93L12.00 2.00L14.93 4.93L19.07 4.93L19.07 9.07Z'/><circle cx='12' cy='12' r='2.6'/>",
     "✨": "<path d='M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z'/><path d='M20 2v4'/><path d='M22 4h-4'/><circle cx='4' cy='20' r='2'/>",
     "🤖": "<path d='M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z'/><path d='M20 2v4'/><path d='M22 4h-4'/><circle cx='4' cy='20' r='2'/>",
@@ -80,8 +85,33 @@
   const stage = document.getElementById('stage'), scroller = document.getElementById('msgsWrap');
   if (!stage || !scroller) return;
   const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = matchMedia('(min-aspect-ratio: 1/1)');
+  const still = stage.querySelector('.stage-still'), qi = document.getElementById('qi');
   const net = navigator.connection || {};
   const modest = () => calm.matches || net.saveData || /2g/.test(net.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
+
+  // À l'ouverture, aucune ligne ne doit être coupée par le champ fixe : si l'une l'est,
+  // le décor s'allonge juste assez pour la faire passer entière sous le pli.
+  let snapped = 0;
+  function snap() {
+    if (!stage.offsetHeight || (qi && qi.value)) return;
+    const box = scroller.getBoundingClientRect(), fold = box.height, range = document.createRange(), lines = [];
+    document.querySelectorAll('.stage-text>*,.w-hadith,.w-ref,.w-desc,.verify-pill,.cap-t,.cap-d').forEach(el => {
+      range.selectNodeContents(el);
+      for (const q of range.getClientRects()) if (q.width) lines.push([q.top - box.top + scroller.scrollTop - snapped, q.height]);
+    });
+    let push = 0;
+    for (let i = 0; i < 8; i++) {
+      const hit = lines.filter(([top, h]) => top + push < fold && top + push + h > fold).map(([top]) => fold - top);
+      if (!hit.length) break;
+      push = Math.ceil(Math.max(...hit)) + 1;
+    }
+    if (push > 90) push = 0;
+    if (push !== snapped) { snapped = push; stage.style.setProperty('--snap', push + 'px'); }
+  }
+  snap();
+  new ResizeObserver(snap).observe(scroller);
+  if (document.fonts) document.fonts.ready.then(snap);
+  new MutationObserver(snap).observe(document.getElementById('tDesc'), { childList: true });
 
   let view = null, canvas = null, now = 0, raf = 0, last = 0, slow = 0, ro = null;
   const goal = () => Math.min(1, Math.max(0, scroller.scrollTop / Math.max(1, stage.offsetHeight)));
@@ -106,7 +136,7 @@
   }
   function wake() { if (view && !raf) { last = 0; raf = requestAnimationFrame(tick); } }
   function fit() {
-    const w = stage.clientWidth, h = stage.clientHeight;
+    const w = still.clientWidth, h = still.clientHeight;
     if (view && w && h) { view.resize(w, h, wide.matches); view.render(now); }
   }
 
@@ -119,11 +149,11 @@
       canvas.addEventListener('webglcontextlost', stop);
       view = createScene(canvas, { pixelRatio: Math.min(devicePixelRatio || 1, 2) });
       now = goal();
-      stage.querySelector('.stage-still').after(canvas);
+      still.appendChild(canvas);
       fit();
       requestAnimationFrame(() => canvas && canvas.classList.add('on'));
       scroller.addEventListener('scroll', wake, { passive: true });
-      ro = new ResizeObserver(fit); ro.observe(stage);
+      ro = new ResizeObserver(fit); ro.observe(still);
     } catch (e) { stop(); }
   }
   calm.addEventListener('change', () => (calm.matches ? stop() : start()));
