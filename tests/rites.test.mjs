@@ -73,6 +73,9 @@ test('chaque vue a sa photographie, nette et légère, et chaque lieu son nom', 
     for (const [k, p] of Object.entries(r.lieux)) { assert.ok(T.fr.lieux[k], k); assert.ok(p.every(x => x > 0 && x < 1), `${v} ${k}`); }
   }
   for (const { p, ou } of etapes) { for (const k of p.lieux || []) assert.ok(VUES[p.vue].lieux[k] && VUES[p.vue].traces[k], `${ou} ${k}`); if (p.compteurs?.[0] === 'tours' || p.compteurs?.[0] === 'say') assert.ok(VUES[p.vue].traces[p.compteurs[0]], ou); }
+  // Chaque photographie a sa carte de profondeur, légère, et le relief est publié avec le site
+  for (const [v, r] of Object.entries(VUES)) assert.ok(statSync(chemin(`assets/rites/relief/${r.photo || v}.webp`)).size < 16e3, v);
+  assert.match(readFileSync(chemin('outils/deployer.py'), 'utf8'), /'relief\.js'/);
   // Sept tours en spirale, vers l'intérieur ; au premier plan on part vers la droite : la Kaaba reste à gauche
   for (const v of ['tawaf', 'ifada', 'adieu']) {
     const l = VUES[v].traces.tours, tour = (l.length - 1) / 7; assert.ok(l[6][0] > l[0][0], v);

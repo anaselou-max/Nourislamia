@@ -8,6 +8,9 @@
 .hj-photo.part{z-index:1}
 .hj-photo>div{position:absolute;transform-origin:50% 60%}
 .hj-photo :is(img,svg){position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block}
+.hj-photo .relief{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hj-scene{touch-action:pan-y}
+.hj.large .hj-scene{touch-action:none;cursor:grab}
 .hj-photo .leger{filter:blur(5px)}
 .hj-photo path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
 /* Tours, trajets, miqats : le vert reste le même partout, plus clair la nuit */

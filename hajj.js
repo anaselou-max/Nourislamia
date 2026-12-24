@@ -71,24 +71,72 @@ function image(n) {
   return o;
 }
 const apercus = () => { image('seuil'); Object.keys(VUES).forEach(n => image(fichier(n) + '-leger')); };
-function creerPhotos(zone, { calme, surImage, decrire }) {
+// ── RELIEF ── voir relief.js : le regard avance un peu à l'arrivée, puis suit le doigt et l'inclinaison du téléphone
+let moteur = null;                                         // le même pour toutes les photos ; false : l'appareil ne le permet pas
+const cartes = new Map(), carte = n => { if (!cartes.has(n)) { const i = new Image(); i.src = new URL(`assets/rites/relief/${n}.webp`, BASE).href; cartes.set(n, i.decode().then(() => i, () => { cartes.delete(n); throw new Error(n); })); } return cartes.get(n); };
+const lireMoteur = () => (moteur ??= import(new URL('relief.js', BASE).href).then(m => m.creerRelief(), () => null));
+const DORES = ['seuil', 'arrivee', 'tawaf', 'maqam', 'ifada', 'adieu'], REPOS = 14e3;      // sans geste, l'image se pose et l'appareil se repose
+function creerPhotos(zone, { calme, surImage, decrire, surRegard }) {
   let nom = '', couche = null, cadre = { x: 0, y: 0, l: 1, h: 1 }, course = 0;
+  let relief = null, actif = false, boucleId = 0, depart = 0, geste = 0, dernier = 0, finesse = 2, lent = 0, main = null; const cam = { x: 0, y: 0, z: 0 }, tire = { x: 0, y: 0 }, penche = { x: 0, y: 0, x0: null, y0: null }, vie = new AbortController();
+  const ici = (p, prof) => { if (!actif) return p; const [x, y] = relief.vers(p[0] / 1000, p[1] / 1000 / (VUES[nom].r || 1), cam, prof); return [au(x * 1000), au(y * 1000 * (VUES[nom].r || 1))]; };
+  function rendre(net) { const p = place(nom), d = Math.min(devicePixelRatio || 1, net ? 3 : finesse), l = Math.min(1500, Math.round(p.L * d)); relief.dessiner(cam, l, Math.round(l * p.H / p.L)); }
+  function regard(t) {
+    boucleId = 0; if (!actif || !couche?.isConnected) return; if (document.hidden) { dernier = 0; return; }
+    const dt = dernier ? Math.min(60, t - dernier) : 16, repos = !main && t - geste > REPOS; if (dernier && !repos) { lent = lent * .92 + (t - dernier) * .08; if (lent > 30) { if (finesse > 1.5) { finesse = 1.5; lent = 16; } else if (lent > 55 && !main) geste = Math.min(geste, t - REPOS); } } dernier = t;
+    depart ||= t; const age = (t - depart) / 1000, entree = 1 - (1 - borne(age / 4.5, 0, 1)) ** 3, vague = borne(age / 3, 0, 1) * (1 - borne((t - geste - REPOS + 5000) / 5000, 0, 1)), k = 1 - Math.exp(-dt / 130);
+    if (!main) { const m = Math.exp(-dt / 900); tire.x *= m; tire.y *= m; }
+    cam.x += ((tire.x + penche.x + Math.sin(age * .55) * .013 * vague) - cam.x) * k; cam.y += ((tire.y + penche.y + Math.sin(age * .41 + 1) * .006 * vague) - cam.y) * k; cam.z = .12 * entree;
+    const fige = repos && Math.abs(tire.x) + Math.abs(tire.y) < .0008 && Math.abs(cam.x - penche.x) + Math.abs(cam.y - penche.y) < .0012; rendre(fige); suivre(); if (fige) dernier = 0; else boucleId = requestAnimationFrame(regard);
+  }
+  const reveiller = () => { geste = performance.now(); if (actif && !boucleId) boucleId = requestAnimationFrame(regard); };
+  // Tout ce qui est posé sur la photo bouge avec elle : chemins, cailloux, noms
+  function suivre() { if (VUES[nom].traces || VUES[nom].jets) { couche.querySelectorAll('[data-t]').forEach(tracerTout); couche.querySelectorAll('[data-j]').forEach(g => { const p = VUES[nom].jets[g.dataset.j][2], q = ici(p); g.setAttribute('transform', `translate(${au(q[0] - p[0])} ${au(q[1] - p[1])})`); }); const c = couche.querySelector('#hjDevant path'); if (c) c.setAttribute('d', decoupe(VUES[nom])); } surRegard?.(); }
+  async function donnerRelief(n, c, photo) {
+    if (calme) return; const [m, p] = await Promise.all([lireMoteur(), carte(fichier(n))]).catch(() => []); if (!m || m.perdu || !p || c !== couche || !c.isConnected) return;
+    relief = m; m.charger(photo, p, VUES[n].vise || [.5, .5], DORES.includes(n)); Object.assign(cam, { x: 0, y: 0, z: 0 }); Object.assign(tire, { x: 0, y: 0 }); depart = 0; dernier = 0; actif = true; rendre();
+    const nette = c.querySelector('.nette'); if (nette) nette.after(m.toile); else c.firstChild.prepend(m.toile); reveiller();
+  }
+  const s = { signal: vie.signal };
+  zone.addEventListener('pointerdown', e => { if (!actif || e.target.closest('button')) return; main = { id: e.pointerId, x: e.clientX, y: e.clientY, x0: tire.x, y0: tire.y }; reveiller(); }, s);
+  addEventListener('pointermove', e => { if (!main || e.pointerId !== main.id) return; const doux = (v, m) => m * Math.tanh(v / m); tire.x = doux(main.x0 + (e.clientX - main.x) / cadre.l * .13, .05); tire.y = doux(main.y0 + (e.clientY - main.y) / cadre.l * .09, .027); reveiller(); }, s);
+  for (const n of ['pointerup', 'pointercancel']) addEventListener(n, e => { if (main?.id === e.pointerId) { main = null; reveiller(); } }, s);
+  // Téléphone penché : seulement là où le navigateur le donne sans rien demander
+  if (!calme && typeof DeviceOrientationEvent !== 'undefined' && !DeviceOrientationEvent.requestPermission) addEventListener('deviceorientation', e => {
+    if (e.gamma == null || !actif) return; const droit = !(screen.orientation?.angle % 180), g = droit ? e.gamma : e.beta, b = droit ? e.beta : e.gamma; penche.x0 ??= g; penche.y0 ??= b; penche.x0 += (g - penche.x0) * .01; penche.y0 += (b - penche.y0) * .01;
+    const x = borne((g - penche.x0) / 22, -1, 1) * .03, y = borne((b - penche.y0) / 22, -1, 1) * .016; if (Math.abs(x - penche.x) + Math.abs(y - penche.y) > .0015) { penche.x = x; penche.y = y; reveiller(); }
+  }, s);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) reveiller(); }, s);
   const place = n => { const { r = 1, vise = [.5, .5] } = VUES[n], l = cadre.l, h = cadre.y + cadre.h + 30, L = Math.max(l, h / r), H = L * r; return { l, h, L, H, x: borne(l / 2 - vise[0] * L, l - L, 0), y: borne(h / 2 - vise[1] * H, h - H, 0) }; };
   const poser = () => { const p = place(nom); couche.style.cssText = `left:${cadre.x}px;width:${p.l}px;height:${p.h}px;background:${VUES[nom].fond}`; couche.firstChild.style.cssText = `left:${p.x}px;top:${p.y}px;width:${p.L}px;height:${p.H}px`; };
   const chemin = k => couche?.querySelector(`[data-t="${k}"]`);
   const ligne = l => (l.length > 1 ? 'M' + l.map(p => p.join(' ')).join('L') : '');
+  // Le contour de la Kaaba : sa profondeur se lit un peu en dedans, pour ne pas prendre celle du sol
+  const decoupe = v => { const l = v.devant.split(' ').map(p => p.split(',').map(Number)), m = [0, 1].map(i => l.reduce((a, p) => a + p[i], 0) / l.length); return `M0 0H1000V${1000 * (v.r || 1)}H0ZM` + l.map(p => { if (!actif) return p; const q = p.map((x, i) => x + (m[i] - x) * .04), z = relief.vers(p[0] / 1000, p[1] / 1000 / (v.r || 1), cam, relief.profondeur(q[0] / 1000, q[1] / 1000 / (v.r || 1))); return [au(z[0] * 1000), au(z[1] * 1000 * (v.r || 1))]; }).map(p => p.join(' ')).join('L') + 'Z'; };
   function dessin(v) {
     if (!v.traces && !v.jets) return ''; const h = 1000 * (v.r || 1);
-    return `<svg viewBox="0 0 1000 ${h}" aria-hidden="true">${v.devant ? `<clipPath id="hjDevant"><path clip-rule="evenodd" d="M0 0H1000V${h}H0ZM${v.devant.replaceAll(' ', 'L')}Z"/></clipPath>` : ''}<g${v.devant ? ' clip-path="url(#hjDevant)"' : ''}>${Object.entries(v.traces || {}).map(([k, d]) => { const c = typeof d === 'string' ? d : ligne(d); return `<g data-t="${k}"><path class="bord" d="${c}"/><path class="fil" d="${c}"/><path class="halo"/><path class="vif"/><path class="queue"/><circle class="aura" r="24"/><circle class="perle" r="11"/></g>`; }).join('')}</g>${Object.entries(v.jets || {}).map(([k, [, , p, e]]) => `<g data-j="${k}"><path class="queue"/><circle class="onde" r="0"/>${Array.from({ length: 7 }, (_, i) => `<circle class="caillou" r="${au(5 + 6 * e)}" cx="${au(p[0] + (i - 3) * 30 * e)}" cy="${au(p[1] + (i % 2) * 8 * e)}"/>`).join('')}</g>`).join('')}</svg>`;
+    return `<svg viewBox="0 0 1000 ${h}" aria-hidden="true">${v.devant ? `<clipPath id="hjDevant"><path clip-rule="evenodd" d="${decoupe(v)}"/></clipPath>` : ''}<g${v.devant ? ' clip-path="url(#hjDevant)"' : ''}>${Object.entries(v.traces || {}).map(([k, d]) => { const c = typeof d === 'string' ? d : ligne(d); return `<g data-t="${k}"><path class="bord" d="${c}"/><path class="fil" d="${c}"/><path class="halo"/><path class="vif"/><path class="queue"/><circle class="aura" r="24"/><circle class="perle" r="11"/></g>`; }).join('')}</g>${Object.entries(v.jets || {}).map(([k, [, , p, e]]) => `<g data-j="${k}"><path class="queue"/><circle class="onde" r="0"/>${Array.from({ length: 7 }, (_, i) => `<circle class="caillou" r="${au(5 + 6 * e)}" cx="${au(p[0] + (i - 3) * 30 * e)}" cy="${au(p[1] + (i % 2) * 8 * e)}"/>`).join('')}</g>`).join('')}</svg>`;
   }
   const points = g => (g.points ||= (d => typeof d !== 'string' ? d : (f => { const T = f.getTotalLength(); return Array.from({ length: 91 }, (_, i) => { const p = f.getPointAtLength(T * i / 90); return [au(p.x), au(p.y)]; }); })(g.querySelector('.fil')))(VUES[nom].traces[g.dataset.t]));
-  const tracer = (g, i) => { const d = ligne(points(g).slice(0, Math.floor(i) + 1)); g.querySelector('.vif').setAttribute('d', d); g.querySelector('.halo').setAttribute('d', d); };
+  // Le chemin est peint au sol : sa profondeur suit la pente du sol, sans buter sur les personnes ni sur la Kaaba
+  function sol(l) {
+    const k = VUES[nom].r || 1, lue = l.map(p => relief.profondeur(p[0] / 1000, p[1] / 1000 / k)); if (l.length < 100) return lue.map((_, i) => { const v = lue.slice(Math.max(0, i - 6), i + 7); return v.reduce((a, b) => a + b, 0) / v.length; });
+    const y0 = Math.min(...l.map(p => p[1])), h = Math.max(...l.map(p => p[1])) - y0, B = 12, bandes = Array.from({ length: B }, () => []); l.forEach((p, i) => bandes[Math.min(B - 1, Math.floor((p[1] - y0) / h * B))].push(lue[i]));
+    const m = bandes.map(b => b.sort((a, c) => a - c)[Math.floor(b.length * .4)]); for (let i = 1; i < B; i++) m[i] = Math.max(m[i] ?? 0, m[i - 1] ?? 0); const d = m.map((_, i) => ((m[i - 1] ?? 2 * m[0] - m[1]) + m[i] * 2 + (m[i + 1] ?? 2 * m[B - 1] - m[B - 2])) / 4);
+    return l.map(p => { const x = borne((p[1] - y0) / h * B - .5, 0, B - 1), i = Math.min(B - 2, Math.floor(x)); return d[i] + (d[i + 1] - d[i]) * (x - i); });
+  }
+  // g.la : jusqu'où le chemin est vert ; g.queue : la lumière qui court
+  function tracerTout(g) {
+    const z = actif ? (g.sol ||= sol(points(g))) : [], l = points(g).map((p, i) => ici(p, z[i])), mettre = (c, d) => g.querySelector(c).setAttribute('d', d), tout = ligne(l), vert = ligne(l.slice(0, Math.floor(g.la || 0) + 1)); mettre('.fil', tout); mettre('.bord', tout); mettre('.vif', vert); mettre('.halo', vert);
+    if (g.queue) { mettre('.queue', ligne(l.slice(g.queue[0], g.queue[1] + 1))); const p = l[g.queue[1]]; g.querySelectorAll('circle').forEach(c => { c.setAttribute('cx', p[0]); c.setAttribute('cy', p[1]); }); }
+  }
+  const tracer = (g, i) => { g.la = i; tracerTout(g); };
   const animer = (duree, dessine, fin) => { cancelAnimationFrame(course); let t0 = 0; const suite = t => { t0 ||= t; const x = borne((t - t0) / duree, 0, 1); dessine(x); if (x < 1 && couche?.isConnected) course = requestAnimationFrame(suite); else fin?.(); }; course = requestAnimationFrame(suite); };
-  const calmer = () => { cancelAnimationFrame(course); couche?.querySelectorAll('.court,.montre').forEach(g => { g.classList.remove('court', 'montre'); g.querySelectorAll('.caillou,.onde').forEach(c => { c.style.transform = ''; c.style.opacity = ''; }); g.querySelector('.queue').setAttribute('d', ''); }); };
+  const calmer = () => { cancelAnimationFrame(course); couche?.querySelectorAll('.court,.montre').forEach(g => { g.classList.remove('court', 'montre'); g.querySelectorAll('.caillou,.onde').forEach(c => { c.style.transform = ''; c.style.opacity = ''; }); g.queue = null; g.querySelector('.queue').setAttribute('d', ''); }); };
   // La lumière court du point a au point b : le chemin vert se dessine derrière elle
   function courir(g, a, b, duree, fin) {
-    calmer(); const l = points(g), perles = g.querySelectorAll('circle'), queue = g.querySelector('.queue'); g.classList.add('court');
-    animer(duree, x => { const k = a + (b - a) * (x < .5 ? 2 * x * x : 1 - 2 * (1 - x) ** 2), p = l[Math.round(k)]; tracer(g, k); queue.setAttribute('d', ligne(l.slice(Math.max(a, Math.round(k) - 16), Math.round(k) + 1))); perles.forEach(c => { c.setAttribute('cx', p[0]); c.setAttribute('cy', p[1]); }); }, () => { g.classList.remove('court'); fin?.(); });
+    calmer(); points(g); g.classList.add('court');
+    animer(duree, x => { const k = a + (b - a) * (x < .5 ? 2 * x * x : 1 - 2 * (1 - x) ** 2), n = Math.round(k); g.la = k; g.queue = [Math.max(a, n - 16), n]; if (!boucleId) tracerTout(g); }, () => { g.classList.remove('court'); g.queue = null; tracerTout(g); fin?.(); });
   }
   // Le caillou part de la main, frappe la stèle, puis retombe à son pied
   function lancer(g, n) {
@@ -101,22 +149,25 @@ function creerPhotos(zone, { calme, surImage, decrire }) {
     }, () => { c.style.transform = ''; onde.style.opacity = 0; g.classList.remove('court'); });
   }
   const o = {
-    lieux: [], get nom() { return nom; }, dispose() { cancelAnimationFrame(course); couche?.remove(); },
+    lieux: [], get nom() { return nom; }, dispose() { cancelAnimationFrame(course); cancelAnimationFrame(boucleId); actif = false; vie.abort(); relief?.toile.remove(); couche?.remove(); },
     // La bonne image est là dès l'appel : nette si elle est prête, sinon son aperçu, sinon la couleur du lieu. Jamais celle d'avant.
-    vue(n, { arrive } = {}) {
-      const v = VUES[n]; surImage(v); o.lieux = Object.keys(v.lieux); if (n === nom && couche) return poser();
+    vue(n) {
+      const v = VUES[n]; surImage(v); o.lieux = Object.keys(v.lieux); if (n === nom && couche) { poser(); if (actif) { rendre(true); reveiller(); } return; }
+      actif = false; main = null; cancelAnimationFrame(boucleId); boucleId = 0;
       const avant = couche, nette = image(fichier(n)), legere = image(fichier(n) + '-leger'); nom = n; couche = document.createElement('div'); couche.className = 'hj-photo'; couche.innerHTML = `<div>${dessin(v)}</div>`; const c = couche, plan = c.firstChild;
       const mettre = (x, classe, doux) => { const i = x.i.cloneNode(); i.className = classe; i.alt = ''; if (classe === 'leger') plan.prepend(i); else { const l = plan.querySelector('.leger'); if (l) l.after(i); else plan.prepend(i); } if (doux && !calme) i.animate([{ opacity: 0 }, { opacity: 1 }], 260); };
       if (nette.pret) mettre(nette, 'nette'); else {
         if (legere.pret) mettre(legere, 'leger'); else legere.fini.then(() => { if (nom === n && c === couche && !c.querySelector('.nette')) mettre(legere, 'leger', true); }, () => {});
         nette.fini.then(() => { if (c === couche) mettre(nette, 'nette', true); }, () => {});
       }
-      poser(); decrire(c); zone.prepend(c); if (avant) { if (calme) avant.remove(); else { avant.classList.add('part'); avant.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: 'forwards' }).finished.then(() => avant.remove(), () => avant.remove()); } }
-      if (arrive && !calme) plan.animate([{ transform: 'scale(1.07)' }, { transform: 'none' }], { duration: 5200, easing: 'cubic-bezier(.16,.7,.3,1)' });
+      poser(); decrire(c); zone.prepend(c); c.querySelectorAll('[data-t]').forEach(points); nette.fini.then(() => donnerRelief(n, c, nette.i), () => {}); if (avant) { if (calme) avant.remove(); else { avant.classList.add('part'); avant.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: 'forwards' }).finished.then(() => avant.remove(), () => avant.remove()); } }
+      
     },
-    prevoir(l) { const c = navigator.connection; if (c?.saveData || /2g/.test(c?.effectiveType)) return; image(fichier(nom)).fini.then(() => l.forEach(n => VUES[n] && image(fichier(n))), () => {}); },
-    redimensionner(l, h, c) { cadre = c; if (couche) poser(); },
+    prevoir(l) { const c = navigator.connection; if (c?.saveData || /2g/.test(c?.effectiveType)) return; image(fichier(nom)).fini.then(() => l.forEach(n => { if (VUES[n]) { image(fichier(n)); if (!calme) carte(fichier(n)).catch(() => {}); } }), () => {}); },
+    redimensionner(l, h, c) { cadre = c; if (couche) { poser(); if (actif) { rendre(true); reveiller(); } } },
     point(k) { const p = place(nom), [x, y] = VUES[nom].lieux[k]; return { x: cadre.x + p.x + x * p.L, y: p.y + y * p.H, haut: VUES[nom].dessus?.[k] && p.y + VUES[nom].dessus[k] * p.H }; },
+    // De combien le nom d'un lieu suit la photo, en pixels d'écran
+    ecart(k) { if (!actif) return [0, 0]; const p = place(nom), [x, y] = VUES[nom].lieux[k], q = relief.vers(x, y, cam); return [(q[0] - x) * p.L, (q[1] - y) * p.H]; },
     // Tours, trajets et cailloux : à chaque appui la lumière fait la partie suivante du chemin, qui reste verte
     compter(k, n, anime) {
       const j = couche?.querySelector(`[data-j="${k}"]`), g = chemin(k); if (!j && !g) return; anime &&= !calme && n > 0;
@@ -214,7 +265,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     mesurer(); maq.redimensionner(format.l, format.h, cadre()); if (noms.length) disposer(); if (pile.length) placerPanneau(); lecture();
   }
   function monter() {
-    maq?.dispose(); maq = creerPhotos($('.hj-scene'), { calme, surImage, decrire: z => { z.setAttribute('role', 'img'); z.setAttribute('aria-label', u.maquette); } });
+    maq?.dispose(); maq = creerPhotos($('.hj-scene'), { calme, surImage, surRegard: () => { for (const n of noms) if (!n.e.hidden) { const [x, y] = maq.ecart(n.k); const c = cadre(), g = debut(n, c, n.dx) + x; n.e.style.translate = `${x.toFixed(1)}px ${y.toFixed(1)}px`; n.e.firstChild.style.translate = `${(borne(g, c.x + 6, c.x + c.l - n.l - 6) - g).toFixed(1)}px`; } }, decrire: z => { z.setAttribute('role', 'img'); z.setAttribute('aria-label', u.maquette); } });
   }
   function surImage(v) { R.style.setProperty('--fond', v.fond); R.classList.toggle('nuit', !!v.nuit); if (teinte) teinte.content = v.fond; }
   // Tawaf puis sa'y dans la même étape : quand les sept tours sont faits, on passe à la galerie
