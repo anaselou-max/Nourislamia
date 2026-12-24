@@ -52,7 +52,8 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Chaque geste porte sa source : Coran, Bukhari, Muslim, ou un hadith jugé authentique ou bon par un savant nommé. Sans texte direct, écrire « Avis des savants » ou « Conseil pratique ». Ne jamais présenter un avis comme une preuve.
 - Les textes arabes des hadiths sont découpés par un outil, jamais tapés. Leur sens et les explications ont été rédigés pour le site : une relecture par une personne de science reste souhaitable.
 - Refonte visuelle du 24/12/2026 : la maquette 3D est remplacée par des photographies composées avec Higgsfield (`assets/rites/photos/LISEZMOI.md`). Seul le visuel a changé : textes, étapes, compteurs et navigation restent mot pour mot.
-- Le bon lieu apparaît en même temps que le titre, dans les deux sens. Pas de voyage de caméra. Chemins fins en or, vue aérienne seulement pour les miqats et le départ du Hajj.
+- Le bon lieu apparaît en même temps que le titre, dans les deux sens. Pas de voyage de caméra. Vue aérienne seulement pour les miqats et le départ du Hajj.
+- Effets demandés le 24/12/2026, « plus prononcés, comme la première version », en vert et non en jaune : le tawaf est une spirale de sept tours, « comme la coquille de l'escargot », du plus large au plus près, un tour par appui ; le sa'y, sept trajets côte à côte ; aux stèles, le caillou part, frappe et retombe. À l'arrivée, la lumière montre une fois tout le chemin.
 - Jamais de calligraphie inventée : les inscriptions de la Kaaba viennent de vraies photos (CC BY-SA 4.0, auteurs nommés dans « D'où viennent ces textes ? »). Une image refaite doit repasser par cette étape.
 - Rester juste : sens du tawaf, Pierre noire à l'angle de la porte, La Mecque à gauche et Mina à droite devant al-Aqaba, petite stèle la première.
 

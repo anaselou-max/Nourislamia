@@ -24,10 +24,24 @@ def appel(methode, chemin, corps=None, entetes={}, essais=4):
         time.sleep(2 ** essai)
 
 
-def envoyer(nom, octets):
-    sha = hashlib.sha1(octets).hexdigest()
-    appel('POST', '/v2/files', octets, {'Content-Type': 'application/octet-stream', 'x-vercel-digest': sha})
-    return {'file': nom, 'sha': sha, 'size': len(octets)}
+def envoyer(octets):
+    appel('POST', '/v2/files', octets, {'Content-Type': 'application/octet-stream', 'x-vercel-digest': hashlib.sha1(octets).hexdigest()})
+
+
+def creer(corps):
+    """Crée la publication, ou rend les empreintes des fichiers que Vercel n'a pas encore."""
+    r = urllib.request.Request('https://api.vercel.com/v13/deployments', data=json.dumps(corps).encode(), method='POST', headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json'})
+    try:
+        return json.load(urllib.request.urlopen(r, timeout=60)), []
+    except urllib.error.HTTPError as e:
+        texte = e.read()
+        try:
+            erreur = json.loads(texte).get('error', {})
+        except ValueError:
+            erreur = {}
+        if erreur.get('code') == 'missing_files':
+            return None, erreur['missing']
+        sys.exit(f'/v13/deployments {e.code} {texte[:500]}')
 
 
 def main():
@@ -43,12 +57,20 @@ def main():
         contenus['index.html'] = contenus['index.html'].replace(tete, tete + b'\n<meta name="nour-apercu" content="1">')
     if cible == 'verifier':
         return print(f'Accès Vercel correct, {len(contenus)} fichiers prêts, rien de publié.')
-    with concurrent.futures.ThreadPoolExecutor(8) as p:
-        fichiers = list(p.map(envoyer, contenus, contenus.values()))
+    par_sha = {hashlib.sha1(o).hexdigest(): o for o in contenus.values()}
+    fichiers = [{'file': n, 'sha': hashlib.sha1(o).hexdigest(), 'size': len(o)} for n, o in contenus.items()]
     corps = {'name': 'nimax', 'project': projet, 'files': fichiers}
     if cible == 'production':
         corps['target'] = 'production'
-    d = appel('POST', '/v13/deployments', json.dumps(corps).encode(), {'Content-Type': 'application/json'}, essais=1)
+    # Seuls les fichiers absents de Vercel sont envoyés : le nombre d'envois par jour est limité
+    d, manquants = creer(corps)
+    if manquants:
+        print(len(manquants), 'fichiers à envoyer')
+        with concurrent.futures.ThreadPoolExecutor(8) as p:
+            list(p.map(lambda sha: envoyer(par_sha[sha]), manquants))
+        d, manquants = creer(corps)
+        if manquants:
+            sys.exit(f'{len(manquants)} fichiers manquent encore chez Vercel')
     for _ in range(45):
         d = appel('GET', '/v13/deployments/' + d['id'])
         if d['readyState'] in ('READY', 'ERROR', 'CANCELED'):
