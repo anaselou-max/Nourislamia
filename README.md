@@ -32,7 +32,7 @@ Tests : `node --test`.
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 
 ## Les langues
-21 langues, 22 choix de lecture. Une langue passe en ligne seulement après une relecture humaine.
+21 langues, 22 choix de lecture. Une langue passe en ligne après une relecture humaine, ou sur décision du propriétaire notée dans `relectures.json`.
 
 - `langues.js` : la liste des langues, leur sens d'écriture, leurs langues de secours et leur état (`publiee`, `relecture`, `ebauche`). Les langues en attente n'apparaissent que dans la version d'essai, avec leur état écrit.
 - `langues/<code>.json` : textes de l'interface. `langues/glossaire.json` : mots religieux, partagés par l'interface, les réponses et les relecteurs.
@@ -42,7 +42,7 @@ Tests : `node --test`.
 - `docs/langues/etat.md` : état de chaque langue, écrit depuis les fichiers. `essais.json` : essais réellement faits. `relectures.json` : relectures humaines, par rôle, jamais par nom. `verification-citations.md` : citations à trancher.
 - `docs/langues/audit-2026-12-24.md` : dernier audit complet, avec des exemples avant et après. `points-a-trancher.md` et `bambara-soninke-a-relire.md` : ce qu'une personne doit décider.
 - `crowdin.yml` et `docs/langues/crowdin.md` : réglages Crowdin, sans clé. Rien n'est encore créé là-bas.
-- Publier une langue : noter la relecture dans `relectures.json`, passer son `etat` à `publiee`, appliquer `005_langues.sql`, puis mettre en ligne.
+- Publier une langue : noter la relecture ou la décision dans `relectures.json`, passer son `etat` à `publiee`, appliquer `005_langues.sql`, puis mettre en ligne.
 
 ## Le Coran
 - `coran.js` / `coran.css` : lecteur (livre, traduction de la page, sommaire, explication des savants), chargé seulement à l'ouverture. `coran-page.js` : dessin des pages.

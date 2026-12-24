@@ -14,7 +14,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 004 appliquées. `005_langues.sql` est prête : à appliquer seulement au moment de publier une langue de plus.
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 005 appliquées.
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
@@ -23,7 +23,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## Les langues
 - Souhait : 21 langues (22 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
-- Cinq langues sont en ligne. Quinze autres choix sont complets et deux sont des ébauches : ils restent dans la version d'essai, avec leur état écrit, tant qu'une relecture humaine n'est pas notée. Ne jamais annoncer prête une langue sans preuve.
+- Vingt choix de lecture sont en ligne (24/12/2026), dont quinze sur décision du propriétaire, sans relecture humaine : c'est noté dans `docs/langues/relectures.json`. Bambara et soninké, des ébauches, restent dans la version d'essai. Ne jamais dire qu'une personne a relu sans preuve.
 - Audit complet du 24/12/2026 (agent `audit-langues-nour`) : bilan dans `docs/langues/audit-2026-12-24.md`, ce qui reste à décider dans `points-a-trancher.md` et `bambara-soninke-a-relire.md`. C'était une relecture par IA : elle ne lève aucun statut.
 - Crowdin : connecté, aucun projet créé. Réglages prêts (`crowdin.yml`, `docs/langues/crowdin.md`). Créer le projet et envoyer des textes demandent l'accord ; aucune clé dans le dépôt.
 - Relire : `python3 outils/langues/classeurs.py <dossier>` fabrique un classeur par langue pour les relecteurs. Un classeur rempli ne va jamais dans le dépôt, il peut nommer quelqu'un.

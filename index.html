@@ -153,7 +153,7 @@
 // Script classique et module à la fois : tout passe par globalThis.NOUR_LANGUES.
 (() => {
   if (globalThis.NOUR_LANGUES) return;                        // déjà lu par la page
-  // etat : publiee = en ligne ; relecture = complète, attend un relecteur humain ; ebauche = partielle
+  // etat : publiee = en ligne (relecture humaine ou décision du propriétaire, voir docs/langues/relectures.json) ; relecture = complète, en attente ; ebauche = partielle
   // coran : édition proposée d'office dans le lecteur (dossier de assets/coran/), null = aucune édition publiée et autorisée
   // consulter : édition à lire sur QuranEnc.com, dont la reprise n'est pas encore autorisée
   // secours : langues affichées, dans l'ordre, quand un texte n'existe pas encore dans celle-ci
@@ -165,23 +165,23 @@
     ar: { nom: 'العربية', court: 'العربية', rtl: true, etat: 'publiee', coran: 'ar', secours: ['en'], loc: 'ar-u-nu-latn' },
     es: { nom: 'Español', etat: 'publiee', coran: 'es', secours: ['en'], loc: 'es-419' },
     pt: { nom: 'Português', etat: 'publiee', coran: 'pt', secours: ['es'], loc: 'pt-BR' },
-    id: { nom: 'Bahasa Indonesia', etat: 'relecture', coran: 'id', secours: ['ms', 'en'], loc: 'id-ID' },
-    ur: { nom: 'اردو', court: 'اردو', rtl: true, point: '۔', etat: 'relecture', coran: 'ur', secours: ['en'], loc: 'ur-PK-u-nu-latn' },
-    bn: { nom: 'বাংলা', court: 'বাংলা', point: '।', etat: 'relecture', coran: 'bn', secours: ['en'], loc: 'bn-BD', chiffres: 0x9e6, duree: '{h} ঘণ্টা {m} মিনিট|{m} মিনিট' },
-    ms: { nom: 'Bahasa Melayu', etat: 'relecture', coran: null, secours: ['id', 'en'], loc: 'ms-MY' },
-    ha: { nom: 'Hausa', etat: 'relecture', coran: 'ha', secours: ['en'], loc: 'ha-NG', duree: 'awa {h} da minti {m}|minti {m}', jour: '{j} ga {m}, {a}', mois: 'Janairu Faburairu Maris Afirilu Mayu Yuni Yuli Agusta Satumba Oktoba Nuwamba Disamba' },
-    hi: { nom: 'हिन्दी', court: 'हिन्दी', point: '।', etat: 'relecture', coran: 'hi', secours: ['en'], loc: 'hi-IN-u-nu-latn', duree: '{h} घंटे {m} मिनट|{m} मिनट' },
-    tr: { nom: 'Türkçe', etat: 'relecture', coran: 'tr', secours: ['en'], loc: 'tr-TR', duree: '{h} sa {m} dk|{m} dk' },
-    fa: { nom: 'فارسی', court: 'فارسی', rtl: true, etat: 'relecture', coran: 'fa', secours: ['en'], loc: 'fa-IR-u-ca-gregory', chiffres: 0x6f0, duree: '{h} ساعت و {m} دقیقه|{m} دقیقه' },
-    sw: { nom: 'Kiswahili', etat: 'relecture', coran: 'sw', secours: ['en'], loc: 'sw-TZ' },
+    id: { nom: 'Bahasa Indonesia', etat: 'publiee', coran: 'id', secours: ['ms', 'en'], loc: 'id-ID' },
+    ur: { nom: 'اردو', court: 'اردو', rtl: true, point: '۔', etat: 'publiee', coran: 'ur', secours: ['en'], loc: 'ur-PK-u-nu-latn' },
+    bn: { nom: 'বাংলা', court: 'বাংলা', point: '।', etat: 'publiee', coran: 'bn', secours: ['en'], loc: 'bn-BD', chiffres: 0x9e6, duree: '{h} ঘণ্টা {m} মিনিট|{m} মিনিট' },
+    ms: { nom: 'Bahasa Melayu', etat: 'publiee', coran: null, secours: ['id', 'en'], loc: 'ms-MY' },
+    ha: { nom: 'Hausa', etat: 'publiee', coran: 'ha', secours: ['en'], loc: 'ha-NG', duree: 'awa {h} da minti {m}|minti {m}', jour: '{j} ga {m}, {a}', mois: 'Janairu Faburairu Maris Afirilu Mayu Yuni Yuli Agusta Satumba Oktoba Nuwamba Disamba' },
+    hi: { nom: 'हिन्दी', court: 'हिन्दी', point: '।', etat: 'publiee', coran: 'hi', secours: ['en'], loc: 'hi-IN-u-nu-latn', duree: '{h} घंटे {m} मिनट|{m} मिनट' },
+    tr: { nom: 'Türkçe', etat: 'publiee', coran: 'tr', secours: ['en'], loc: 'tr-TR', duree: '{h} sa {m} dk|{m} dk' },
+    fa: { nom: 'فارسی', court: 'فارسی', rtl: true, etat: 'publiee', coran: 'fa', secours: ['en'], loc: 'fa-IR-u-ca-gregory', chiffres: 0x6f0, duree: '{h} ساعت و {m} دقیقه|{m} دقیقه' },
+    sw: { nom: 'Kiswahili', etat: 'publiee', coran: 'sw', secours: ['en'], loc: 'sw-TZ' },
     bm: { nom: 'Bamanankan', etat: 'ebauche', coran: null, secours: ['fr'], loc: 'fr-FR' },
     snk: { nom: 'Sooninkanxanne', etat: 'ebauche', coran: null, secours: ['fr'], loc: 'fr-FR' },
-    'zh-Hans': { nom: '简体中文', court: '简体', point: '。', etat: 'relecture', coran: 'zh-Hans', secours: ['en'], loc: 'zh-CN', duree: '{h} 小时 {m} 分钟|{m} 分钟' },
-    'zh-Hant': { nom: '繁體中文', court: '繁體', point: '。', etat: 'relecture', coran: null, secours: ['zh-Hans', 'en'], loc: 'zh-TW' },
-    ru: { nom: 'Русский', etat: 'relecture', coran: null, consulter: 'russian_rwwad', secours: ['en'], loc: 'ru-RU' },
-    de: { nom: 'Deutsch', etat: 'relecture', coran: 'de', secours: ['en'], loc: 'de-DE', duree: '{h} Std. {m} Min.|{m} Min.' },
-    nl: { nom: 'Nederlands', etat: 'relecture', coran: 'nl', secours: ['en'], loc: 'nl-NL', duree: '{h} uur {m} min|{m} min' },
-    it: { nom: 'Italiano', etat: 'relecture', coran: null, consulter: 'italian_rwwad', secours: ['en'], loc: 'it-IT' }
+    'zh-Hans': { nom: '简体中文', court: '简体', point: '。', etat: 'publiee', coran: 'zh-Hans', secours: ['en'], loc: 'zh-CN', duree: '{h} 小时 {m} 分钟|{m} 分钟' },
+    'zh-Hant': { nom: '繁體中文', court: '繁體', point: '。', etat: 'publiee', coran: null, secours: ['zh-Hans', 'en'], loc: 'zh-TW' },
+    ru: { nom: 'Русский', etat: 'publiee', coran: null, consulter: 'russian_rwwad', secours: ['en'], loc: 'ru-RU' },
+    de: { nom: 'Deutsch', etat: 'publiee', coran: 'de', secours: ['en'], loc: 'de-DE', duree: '{h} Std. {m} Min.|{m} Min.' },
+    nl: { nom: 'Nederlands', etat: 'publiee', coran: 'nl', secours: ['en'], loc: 'nl-NL', duree: '{h} uur {m} min|{m} min' },
+    it: { nom: 'Italiano', etat: 'publiee', coran: null, consulter: 'italian_rwwad', secours: ['en'], loc: 'it-IT' }
   };
   const CODES = Object.keys(LANGUES);
   // Écrit par outils/langues/construire.mjs : empreinte de chaque fichier et parties traduites. Ne pas modifier à la main.

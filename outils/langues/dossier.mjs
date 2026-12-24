@@ -17,7 +17,7 @@ const fr = json('langues/fr.json'), index = json('assets/coran/index.json'), glo
 const PLURIEL = /\.(zero|one|two|few|many|other)$/, cles = Object.keys(plat(fr));
 const jour = d => d.split('-').reverse().join('/'), essai = (cle, c) => essais.find(e => e.cle === cle && e.langues.includes(c));
 
-const LOTS = [['Langues déjà en ligne', ['fr', 'en', 'ar', 'es', 'pt']], ['Lot 1', ['id', 'ur', 'bn', 'ms']], ['Lot 2', ['ha', 'hi', 'tr', 'fa', 'sw']], ['Lot 3', ['bm', 'snk', 'zh-Hans', 'zh-Hant', 'ru', 'de', 'nl', 'it']]];
+const LOTS = [['Premières langues en ligne', ['fr', 'en', 'ar', 'es', 'pt']], ['Lot 1', ['id', 'ur', 'bn', 'ms']], ['Lot 2', ['ha', 'hi', 'tr', 'fa', 'sw']], ['Lot 3', ['bm', 'snk', 'zh-Hans', 'zh-Hant', 'ru', 'de', 'nl', 'it']]];
 const ETATS = { publiee: 'En ligne', relecture: 'Complète, attend un relecteur', ebauche: 'Ébauche' };
 const PARTIES = { mots: 'mots communs', hadiths: '35 hadiths', sujets: '12 thèmes', sources: '82 sources', fiches: '58 fiches de sources', rites: 'Hajj et Omra', sourates: '114 sourates' };
 const SANS_EDITION = {
@@ -34,7 +34,7 @@ function ligne(c) {
   const manque = Object.keys(PARTIES).filter(p => !parties.includes(p) && !(p === 'sourates' && l.etat === 'publiee')), e = l.coran && index.traductions[l.coran], r = relectures.filter(x => x.langue === c);
   return [`${fr.langues[c]} (${c})`, ETATS[l.etat], faits === cles.length ? `${faits}/${cles.length}` : `${faits}/${cles.length}, le reste en français`,
     manque.length ? (parties.length ? `Tout, sauf : ${manque.map(p => PARTIES[p]).join(', ')}` : 'En français') : 'Complets',
-    l.etat === 'ebauche' ? 'Consignes prudentes prêtes, non essayées' : l.etat === 'publiee' ? 'Déjà en service ; nouvelles consignes à essayer' : 'Consignes prêtes, vraie réponse de l’IA non essayée',
+    l.etat === 'ebauche' ? 'Consignes prudentes prêtes, non essayées' : l.etat === 'publiee' ? 'En service ; nouvelles consignes à essayer' : 'Consignes prêtes, vraie réponse de l’IA non essayée',
     e ? `${e.nom}, ${e.version}` : 'Pas d’édition autorisée (voir plus bas)',
     essai('pdf', c) ? `Fabriqué et ouvert le ${jour(essai('pdf', c).date)}` : 'Non fabriqué',
     r.length ? r.map(x => `${jour(x.date)}, ${x.relecteur} (${x.portee.join(', ')})`).join(' ; ') : l.etat === 'publiee' ? 'Aucune notée' : 'Aucune'];
@@ -43,7 +43,7 @@ const tableau = (tete, lignes) => [tete, tete.map(() => '---'), ...lignes].map(l
 
 const etat = `# État des langues
 
-Écrit par \`outils/langues/dossier.mjs\` : ne pas modifier à la main. Une langue n'est « en ligne » qu'après une relecture humaine notée dans \`relectures.json\`. Les cinq premières étaient en ligne avant cette règle. ${relectures.length ? '' : '**Aucune relecture humaine n\'a encore eu lieu** : les langues ajoutées restent dans la version d\'essai, avec leur état affiché.'}
+Écrit par \`outils/langues/dossier.mjs\` : ne pas modifier à la main. Une langue n'est « en ligne » qu'après une relecture humaine, ou une décision du propriétaire du site, notée dans \`relectures.json\`. Les cinq premières étaient en ligne avant cette règle. ${relectures.length ? '' : '**Aucune relecture humaine n\'a encore eu lieu** : quinze choix ont été mis en ligne le 24/12/2026 sur décision du propriétaire, sans attendre cette relecture. Le bambara et le soninké restent dans la version d\'essai.'}
 
 ${LOTS.map(([nom, l]) => `## ${nom}\n\n${tableau(['Langue', 'État', 'Interface', 'Contenus', 'Réponses de Nour', 'Coran : édition et version', 'PDF', 'Relecture humaine'], l.map(ligne))}`).join('\n\n')}
 

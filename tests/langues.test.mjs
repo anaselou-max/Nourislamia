@@ -27,9 +27,11 @@ test('aucun texte français, aucune balise et aucun pictogramme oubliés dans le
     assert.deepEqual(Object.keys(t.langues || {}).filter(x => !CODES.includes(x)), [], c);
   }
 });
-test('une langue n\'est publiée qu\'après une relecture humaine notée', () => {
+test('une langue n\'est publiée qu\'après une relecture humaine notée, ou une décision écrite du propriétaire', () => {
   const relues = new Set(json('docs/langues/relectures.json').relectures.filter(r => r.langue && r.date && r.relecteur).map(r => r.langue));
-  for (const c of CODES) if (N.publiee(c)) assert.ok(EN_LIGNE.includes(c) || relues.has(c), c + ' : aucune relecture notée dans docs/langues/relectures.json');
+  const decidees = new Set(json('docs/langues/relectures.json').decisions.filter(d => d.date && d.par).flatMap(d => d.langues));
+  for (const c of CODES) if (N.publiee(c)) assert.ok(EN_LIGNE.includes(c) || relues.has(c) || decidees.has(c), c + ' : aucune relecture ni décision notée dans docs/langues/relectures.json');
+  for (const c of ['bm', 'snk']) assert.ok(!N.publiee(c), c + ' : ébauche, hors ligne');
   assert.deepEqual(N.offertes(false), CODES.filter(N.publiee)); assert.deepEqual(N.offertes(true), CODES);
   assert.ok(!lire('index.html').includes('<meta name="nour-apercu"'), 'le repère de la version d\'essai ne doit jamais entrer dans le dépôt');
 });
