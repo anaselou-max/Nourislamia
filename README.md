@@ -55,6 +55,7 @@ Tests : `node --test`.
 - `hajj.js` / `hajj.css` : les deux guides, étape par étape, chargés seulement à l'ouverture. L'étape atteinte, le miqat choisi et les comptes de tours restent dans le navigateur (`nour_rites`).
 - `assets/rites/plan.json` : ordre des étapes, photographie et sources de chaque geste. `assets/rites/<langue>.json` : textes, de même forme dans chaque langue.
 - `assets/rites/sources.json` : hadiths et versets en arabe, écrits par `outils/rites/extraire.py`. Ne rien y modifier à la main. Les versets et leurs traductions viennent de `assets/coran/`.
+- `relief.js` et `assets/rites/relief/` : le relief des photographies des guides (WebGL, sans bibliothèque) et la profondeur de chacune.
 - `assets/rites/photos/` : une photographie par lieu, nette et en aperçu léger. Origine, licences et règles dans `LISEZMOI.md`. Les noms posés dessus et les chemins (tawaf, sa'y, miqats) sont réglés dans `VUES`, en haut de `hajj.js`.
 
 ## Apparence

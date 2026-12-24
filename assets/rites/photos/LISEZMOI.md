@@ -19,3 +19,6 @@ Elles ont guidé la composition des lieux (Wikimedia Commons, CC BY-SA 4.0 ; 3.0
 `Mas'aa2.jpg` (Tahir mq), `جبل الصفا في الحرم المكي.jpg` (M sh شراونة محمد), `Mina saudi.jpg`, `Jamaraat Bridge 2.jpg` et `Great Mosque of Mecca3.jpg` (saudipics), `Door of the Holy Kaaba and Maqam Ibrahim in the Grand Mosque, Makkah (2025).jpg` (Saudi Press Agency), `Maqam Ibrahim, Makkah.jpg` et `Hajr Ismail, Makkah.jpg` (معتز توفيق اغبارية), `AL Jamarat 26.JPG` (Aiman titi), `Ihrams for Ukra and Hajj.jpg` (Ashashyou).
 
 Les images de ce dossier sont modifiées et partagées sous la même licence, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les auteurs sont nommés dans l'app, sous « D'où viennent ces textes ? ».
+
+## Relief
+`assets/rites/relief/<photo>.webp` est la carte de profondeur de chaque image (clair : près ; sombre : loin), calculée par `outils/rites/relief.py` avec Depth Anything V2 Small (Apache 2.0). Elle reste elle aussi 30 jours dans le navigateur.
