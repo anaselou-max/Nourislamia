@@ -55,6 +55,9 @@
  "status": "{n} sumber sahih",
  "ph": "Tulis soalan anda...",
  "hint": "↵ Hantar · ⇧↵ Baris baharu",
+ "ouvrirMenu": "Buka menu",
+ "effacer": "Padam teks",
+ "envoyer": "Hantar",
  "cats": {
   "toutes": "Semua sumber",
   "coran": "Al-Quran & Tafsir",
@@ -188,7 +191,7 @@
  "sensNote": "Makna diterjemahkan untuk Nour Islamia. Teks Arab menjadi pegangan.",
  "chaineAbregee": "Sanad diringkaskan: tidak semua perawi disebut.",
  "hadithsTitle": "Hadis-hadis utama",
- "hadithsSub": "hadis sahih dengan sanad",
+ "hadithsSub": "{n} hadis sahih dengan sanad",
  "hadithsIntro": "Hadis-hadis utama yang sahih — teks Arab, terjemahan dan rantaian periwayatan (sanad). Terus dipaparkan.",
  "aiName": "Nour Islamia",
  "badge": "Boleh disemak — Sanad lengkap",
@@ -197,8 +200,13 @@
  "share": "Kongsi",
  "continue": "Sambung jawapan",
  "continuer": "Sambung jawapan anda tepat di tempat anda berhenti, tanpa mengulang apa-apa.",
- "exc": "perbualan",
- "tok": "token",
+ "exc": {
+  "one": "{n} perbualan",
+  "other": "{n} perbualan"
+ },
+ "tok": {
+  "other": "{n} token"
+ },
  "prete": "Jawapan anda sudah sedia",
  "lireVerset": "Baca dalam al-Quran, halaman {p}",
  "repGardee": "Jawapan disimpan pada peranti ini, {d}.",
@@ -381,6 +389,7 @@
   "creerRanger": "Cipta dan simpan di sini",
   "enregistrer": "Simpan",
   "annuler": "Batal",
+  "remettre": "Buat asal",
   "renommer": "Tukar nama",
   "supprimer": "Padam",
   "ranger": "Simpan",

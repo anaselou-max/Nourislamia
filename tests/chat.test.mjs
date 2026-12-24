@@ -70,6 +70,12 @@ test('l\'IA pose un repère à la place des versets, et chaque rubrique garde so
   assert.match(await consignes({ rubrique: 'fiqh' }), /hanafite, malikite, chafi'ite, hanbalite/); assert.ok(!(await consignes({})).includes('RUBRIQUE CHOISIE'));
   assert.match(await consignes({}), new RegExp(`UNIQUEMENT depuis ${Object.values(COMMUN.sources).flat().length} sources`));
 });
+test('la flèche d\'une chaîne pointe vers celui qui a consigné le hadith, comme sur les fiches, dans les deux sens de lecture', async () => {
+  for (const [lang, oui, non] of [['fr', '←', '→'], ['zh-Hant', '←', '→'], ['ar', '→', '←'], ['ur', '→', '←'], ['fa', '→', '←']]) for (const mode of ['chat', 'translate']) {
+    appels = []; await appeler({ ...Q, lang, mode }); const s = JSON.parse(appels[0].o.body).system, regle = s.split('\n').filter(l => /[←→]/.test(l) && !l.includes('Hors sources →')).join('\n');
+    if (mode === 'chat') assert.ok(regle.includes(`Imam ${oui} rapporteur ${oui} Compagnon`), lang); assert.ok(regle.includes(oui), lang + mode); if (mode === 'chat') assert.ok(!regle.includes(non), lang);
+  }
+});
 test('chaque langue a sa consigne et son glossaire ; une langue en attente n\'existe pas sur le site en ligne', async () => {
   for (const lang of CODES) {
     appels = []; await appeler({ ...Q, lang }); const s = JSON.parse(appels[0].o.body).system, terme = GLOSSAIRE.obligatoire[lang];

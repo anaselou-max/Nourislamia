@@ -65,6 +65,8 @@
 .hj-gestes>li{position:relative;padding:15px 0 16px;padding-inline-start:44px;border-top:1px solid var(--line);counter-increment:geste;font-size:16.5px;line-height:1.58}
 .hj-gestes>li:first-child{border-top:0}
 .hj-gestes>li::before{content:counter(geste);position:absolute;inset-inline-start:0;top:12px;width:30px;text-align:center;font:500 23px/1.35 var(--kufi);color:var(--accent)}
+.hj-gestes:lang(fa)>li::before{content:counter(geste,persian)}
+.hj-gestes:lang(bn)>li::before{content:counter(geste,bengali)}
 .hj-gestes.evite>li::before{content:none}
 .hj-gestes.evite svg{position:absolute;inset-inline-start:4px;top:16px;width:23px;height:23px;color:#9A4B3A}
 .hj-gestes p,.hj-notes p{text-wrap:pretty}

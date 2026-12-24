@@ -6,43 +6,43 @@
 
 | Langue | État | Interface | Contenus | Réponses de Nour | Coran : édition et version | PDF | Relecture humaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| français (fr) | En ligne | 405/405 | Complets | Déjà en service ; nouvelles consignes à essayer | Rachid Maach, 1.0.6 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
-| anglais (en) | En ligne | 405/405 | Complets | Déjà en service ; nouvelles consignes à essayer | Saheeh International (Noor International Center), 1.1.2 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
-| arabe (ar) | En ligne | 405/405 | Complets | Déjà en service ; nouvelles consignes à essayer | التفسير الميسر، مجمع الملك فهد لطباعة المصحف الشريف, 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
-| espagnol (es) | En ligne | 405/405 | Complets | Déjà en service ; nouvelles consignes à essayer | Muhammad Isa García, 1.0.3 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
-| portugais (pt) | En ligne | 405/405 | Complets | Déjà en service ; nouvelles consignes à essayer | Helmi Nasr (Rowwad Translation Center), 1.4.1 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
+| français (fr) | En ligne | 411/411 | Complets | Déjà en service ; nouvelles consignes à essayer | Rachid Maach, 1.0.6 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
+| anglais (en) | En ligne | 411/411 | Complets | Déjà en service ; nouvelles consignes à essayer | Saheeh International (Noor International Center), 1.1.2 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
+| arabe (ar) | En ligne | 411/411 | Complets | Déjà en service ; nouvelles consignes à essayer | التفسير الميسر، مجمع الملك فهد لطباعة المصحف الشريف, 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
+| espagnol (es) | En ligne | 411/411 | Complets | Déjà en service ; nouvelles consignes à essayer | Muhammad Isa García, 1.0.3 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
+| portugais (pt) | En ligne | 411/411 | Complets | Déjà en service ; nouvelles consignes à essayer | Helmi Nasr (Rowwad Translation Center), 1.4.1 | Fabriqué et ouvert le 24/12/2026 | Aucune notée |
 
 ## Lot 1
 
 | Langue | État | Interface | Contenus | Réponses de Nour | Coran : édition et version | PDF | Relecture humaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| indonésien (id) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Kementerian Agama Republik Indonesia (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| ourdou (ur) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Muhammad Ibrahim Junagarhi (Rowwad Translation Center), 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| bengali (bn) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.4 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| malais (ms) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| indonésien (id) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Kementerian Agama Republik Indonesia (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| ourdou (ur) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Muhammad Ibrahim Junagarhi (Rowwad Translation Center), 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| bengali (bn) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.4 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| malais (ms) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
 
 ## Lot 2
 
 | Langue | État | Interface | Contenus | Réponses de Nour | Coran : édition et version | PDF | Relecture humaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| haoussa (ha) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Abubakar Mahmud Gumi (Rowwad Translation Center), 1.2.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| hindi (hi) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Azizul Haq Al-Omari, 1.1.5 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| turc (tr) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Ali Özek et al. (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| persan (fa) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| swahili (sw) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.0.6 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| haoussa (ha) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Abubakar Mahmud Gumi (Rowwad Translation Center), 1.2.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| hindi (hi) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Azizul Haq Al-Omari, 1.1.5 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| turc (tr) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Ali Özek et al. (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| persan (fa) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| swahili (sw) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.0.6 | Fabriqué et ouvert le 24/12/2026 | Aucune |
 
 ## Lot 3
 
 | Langue | État | Interface | Contenus | Réponses de Nour | Coran : édition et version | PDF | Relecture humaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| bambara (bm) | Ébauche | 257/405, le reste en français | En français | Consignes prudentes prêtes, non essayées | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| soninké (snk) | Ébauche | 25/405, le reste en français | En français | Consignes prudentes prêtes, non essayées | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| chinois simplifié (zh-Hans) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Muhammad Makin (Ma Jian), Muhammad Sulaiman et al., 1.0.8 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| chinois traditionnel (zh-Hant) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| russe (ru) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| allemand (de) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Abdullah as-Samit (Frank Bubenheim), Nadim Elias, 1.1.6 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| néerlandais (nl) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Nederlands Islamitisch Centrum (Rowwad Translation Center), 2.0.10 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| italien (it) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| bambara (bm) | Ébauche | 257/411, le reste en français | En français | Consignes prudentes prêtes, non essayées | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| soninké (snk) | Ébauche | 25/411, le reste en français | En français | Consignes prudentes prêtes, non essayées | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| chinois simplifié (zh-Hans) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Muhammad Makin (Ma Jian), Muhammad Sulaiman et al., 1.0.8 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| chinois traditionnel (zh-Hant) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| russe (ru) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| allemand (de) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Abdullah as-Samit (Frank Bubenheim), Nadim Elias, 1.1.6 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| néerlandais (nl) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Nederlands Islamitisch Centrum (Rowwad Translation Center), 2.0.10 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| italien (it) | Complète, attend un relecteur | 411/411 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
 
 ## Langues sans édition du Coran
 

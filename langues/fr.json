@@ -55,6 +55,9 @@
  "status": "{n} sources authentiques",
  "ph": "Pose ta question sur l'Islam...",
  "hint": "↵ Envoyer · ⇧↵ Saut de ligne",
+ "ouvrirMenu": "Ouvrir le menu",
+ "effacer": "Effacer le texte",
+ "envoyer": "Envoyer",
  "cats": {
   "toutes": "Toutes les sources",
   "coran": "Coran & Tafsir",
@@ -188,7 +191,7 @@
  "sensNote": "Sens traduit pour Nour Islamia. Le texte arabe fait foi.",
  "chaineAbregee": "Chaîne abrégée : tous les rapporteurs ne sont pas cités.",
  "hadithsTitle": "Hadiths essentiels",
- "hadithsSub": "hadiths authentiques avec Isnad",
+ "hadithsSub": "{n} hadiths authentiques avec Isnad",
  "hadithsIntro": "Hadiths essentiels authentiques — texte arabe, traduction et chaîne de transmission (Isnad). Affichage instantané.",
  "aiName": "Nour Islamia",
  "badge": "Vérifiable — Isnad complet",
@@ -197,8 +200,14 @@
  "share": "Partager",
  "continue": "Continuer la réponse",
  "continuer": "Continue ta réponse exactement là où tu t'es arrêté, sans rien répéter.",
- "exc": "échanges",
- "tok": "tokens",
+ "exc": {
+  "one": "{n} échange",
+  "other": "{n} échanges"
+ },
+ "tok": {
+  "one": "{n} token",
+  "other": "{n} tokens"
+ },
  "prete": "Ta réponse est prête",
  "lireVerset": "Lire dans le Coran, page {p}",
  "repGardee": "Réponse gardée sur cet appareil, {d}.",
@@ -381,6 +390,7 @@
   "creerRanger": "Créer et ranger ici",
   "enregistrer": "Enregistrer",
   "annuler": "Annuler",
+  "remettre": "Annuler",
   "renommer": "Renommer",
   "supprimer": "Supprimer",
   "ranger": "Ranger",

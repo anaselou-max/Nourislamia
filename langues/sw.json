@@ -55,6 +55,9 @@
  "status": "Vyanzo {n} sahihi",
  "ph": "Andika swali lako...",
  "hint": "↵ Tuma · ⇧↵ Mstari mpya",
+ "ouvrirMenu": "Fungua menyu",
+ "effacer": "Futa maandishi",
+ "envoyer": "Tuma",
  "cats": {
   "toutes": "Vyanzo vyote",
   "coran": "Qur'ani na Tafsiri",
@@ -188,7 +191,7 @@
  "sensNote": "Maana imetafsiriwa kwa ajili ya Nour Islamia. Maandishi ya Kiarabu ndiyo ya kutegemewa.",
  "chaineAbregee": "Isnadi imefupishwa: si wapokezi wote waliotajwa.",
  "hadithsTitle": "Hadithi za msingi",
- "hadithsSub": "hadithi sahihi pamoja na isnadi",
+ "hadithsSub": "Hadithi {n} sahihi pamoja na isnadi",
  "hadithsIntro": "Hadithi sahihi za msingi — maandishi ya Kiarabu, tafsiri na mlolongo wa wapokezi (isnadi). Zinaonekana papo hapo.",
  "aiName": "Nour Islamia",
  "badge": "Inathibitishika — Isnadi kamili",
@@ -197,8 +200,13 @@
  "share": "Shiriki",
  "continue": "Endeleza jibu",
  "continuer": "Endeleza jibu lako pale pale ulipoishia, bila kurudia chochote.",
- "exc": "maswali na majibu",
- "tok": "tokeni",
+ "exc": {
+  "one": "swali na jibu {n}",
+  "other": "maswali na majibu {n}"
+ },
+ "tok": {
+  "other": "tokeni {n}"
+ },
  "prete": "Jibu lako liko tayari",
  "lireVerset": "Soma katika Qur'ani, ukurasa {p}",
  "repGardee": "Jibu limehifadhiwa kwenye kifaa hiki, {d}.",
@@ -381,6 +389,7 @@
   "creerRanger": "Unda na uweke hapa",
   "enregistrer": "Hifadhi",
   "annuler": "Ghairi",
+  "remettre": "Rejesha",
   "renommer": "Badilisha jina",
   "supprimer": "Futa",
   "ranger": "Weka kwenye folda",

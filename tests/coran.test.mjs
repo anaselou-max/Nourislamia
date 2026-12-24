@@ -86,6 +86,8 @@ test('un verset cité ailleurs vient du mushaf et d\'une édition nommée ; sans
     assert.match((await cite('1:1', 'en')).p.versets[0].sens, /^In the name of Allāh/); assert.match((await cite('2:1', 'en')).p.versets[0].sens, /^Alif, Lām, Meem/);
     const suite = await cite('94:5-6', 'fr'); assert.deepEqual(suite.p.versets.map(x => x.n), [5, 6]); assert.match(suite.t, /\(5\) .*\n> \(6\) /);
     const malais = await cite('2:255', 'ms'); assert.equal(malais.p.edition, 'id'); assert.match(malais.t, /malais.*indonésien/);
+    assert.match((await cite('2:255', 'fa')).t, /۲:۲۵۵\*\*/); assert.match((await cite('94:5-6', 'bn')).t, /৯৪:৫-৬\*\*/); assert.match(malais.t, / 2:255\*\*/);   // mêmes chiffres que sur la carte à l'écran
+    assert.ok(!/ [:;!?»]/.test(malais.t.split('\n').at(-1)), 'un deux-points ne passe jamais seul à la ligne');
     const arabe = await cite('2:255', 'ar'); assert.equal(arabe.t.split('\n').length, 3); assert.match(arabe.t, /سورة البقرة، 2:255/);
     for (const faux of ['2:287', '115:1', '0:1', '2:5-3', 'x']) await assert.rejects(passage(faux, 'fr'), faux);
     // Des lettres écrites sous leur forme liée dans l'édition ourdoue redeviennent des lettres ordinaires ; aucune autre ne change

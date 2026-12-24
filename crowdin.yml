@@ -1,0 +1,40 @@
+# Crowdin : textes du dépôt et langues. Aucun secret ici : le jeton et le numéro du projet viennent de l'environnement.
+# Mode d'emploi, coût et pièges : docs/langues/crowdin.md
+"project_id_env": "CROWDIN_PROJECT_ID"
+"api_token_env": "CROWDIN_PERSONAL_TOKEN"
+"base_path": "."
+"preserve_hierarchy": true
+
+"files": [
+  {
+    "source": "/langues/fr.json",
+    "translation": "/langues/%two_letters_code%.json",
+    "type": "json",
+    "skip_untranslated_strings": true,
+    "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant", "snk": "snk" } }
+  },
+  {
+    "source": "/contenus/fr.json",
+    "translation": "/contenus/%two_letters_code%.json",
+    "type": "json",
+    "skip_untranslated_strings": true,
+    "excluded_target_languages": ["bm", "snk"],
+    "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
+  },
+  {
+    "source": "/contenus/fiches/fr.json",
+    "translation": "/contenus/fiches/%two_letters_code%.json",
+    "type": "json",
+    "skip_untranslated_strings": true,
+    "excluded_target_languages": ["bm", "snk"],
+    "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
+  },
+  {
+    "source": "/assets/rites/fr.json",
+    "translation": "/assets/rites/%two_letters_code%.json",
+    "type": "json",
+    "skip_untranslated_strings": true,
+    "excluded_target_languages": ["bm", "snk"],
+    "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
+  }
+]

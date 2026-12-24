@@ -55,6 +55,9 @@
  "status": "{n} authentische Quellen",
  "ph": "Stelle deine Frage...",
  "hint": "↵ Senden · ⇧↵ Neue Zeile",
+ "ouvrirMenu": "Menü öffnen",
+ "effacer": "Text löschen",
+ "envoyer": "Senden",
  "cats": {
   "toutes": "Alle Quellen",
   "coran": "Koran & Tafsir",
@@ -188,7 +191,7 @@
  "sensNote": "Bedeutung für Nour Islamia übersetzt. Maßgeblich ist der arabische Text.",
  "chaineAbregee": "Gekürzter Isnad: Nicht alle Überlieferer sind genannt.",
  "hadithsTitle": "Grundlegende Hadithe",
- "hadithsSub": "authentische Hadithe mit Isnad",
+ "hadithsSub": "{n} authentische Hadithe mit Isnad",
  "hadithsIntro": "Die grundlegenden authentischen Hadithe — arabischer Text, Übersetzung und Überlieferungskette (Isnad). Sofort verfügbar.",
  "aiName": "Nour Islamia",
  "badge": "Nachprüfbar — vollständiger Isnad",
@@ -197,8 +200,13 @@
  "share": "Teilen",
  "continue": "Antwort fortsetzen",
  "continuer": "Setze deine Antwort genau dort fort, wo du aufgehört hast, ohne etwas zu wiederholen.",
- "exc": "Fragen und Antworten",
- "tok": "Token",
+ "exc": {
+  "one": "{n} Frage und Antwort",
+  "other": "{n} Fragen und Antworten"
+ },
+ "tok": {
+  "other": "{n} Token"
+ },
  "prete": "Deine Antwort ist fertig",
  "lireVerset": "Im Koran lesen, Seite {p}",
  "repGardee": "Antwort auf diesem Gerät gespeichert, {d}.",
@@ -381,6 +389,7 @@
   "creerRanger": "Erstellen und hier ablegen",
   "enregistrer": "Speichern",
   "annuler": "Abbrechen",
+  "remettre": "Rückgängig",
   "renommer": "Umbenennen",
   "supprimer": "Löschen",
   "ranger": "Ablegen",

@@ -55,6 +55,9 @@
  "status": "{n} güvenilir kaynak",
  "ph": "Sorunuzu yazın...",
  "hint": "↵ Gönder · ⇧↵ Yeni satır",
+ "ouvrirMenu": "Menüyü aç",
+ "effacer": "Metni temizle",
+ "envoyer": "Gönder",
  "cats": {
   "toutes": "Tüm kaynaklar",
   "coran": "Kur'an ve Tefsir",
@@ -188,7 +191,7 @@
  "sensNote": "Anlam, Nour Islamia için çevrilmiştir. Esas olan Arapça metindir.",
  "chaineAbregee": "Kısaltılmış isnad: bütün raviler anılmamıştır.",
  "hadithsTitle": "Temel hadisler",
- "hadithsSub": "isnadıyla sahih hadis",
+ "hadithsSub": "İsnadıyla {n} sahih hadis",
  "hadithsIntro": "Temel sahih hadisler — Arapça metin, çeviri ve rivayet zinciri (isnad). Hemen görüntülenir.",
  "aiName": "Nour Islamia",
  "badge": "Doğrulanabilir — Tam isnad",
@@ -197,8 +200,13 @@
  "share": "Paylaş",
  "continue": "Cevabı sürdür",
  "continuer": "Cevabına tam kaldığın yerden, hiçbir şeyi tekrarlamadan devam et.",
- "exc": "soru-cevap",
- "tok": "token",
+ "exc": {
+  "one": "{n} soru-cevap",
+  "other": "{n} soru-cevap"
+ },
+ "tok": {
+  "other": "{n} token"
+ },
  "prete": "Cevabınız hazır",
  "lireVerset": "Kur'an'da oku, sayfa {p}",
  "repGardee": "Cevap bu cihazda saklandı, {d}.",
@@ -381,6 +389,7 @@
   "creerRanger": "Oluştur ve buraya koy",
   "enregistrer": "Kaydet",
   "annuler": "Vazgeç",
+  "remettre": "Geri al",
   "renommer": "Yeniden adlandır",
   "supprimer": "Sil",
   "ranger": "Klasöre koy",

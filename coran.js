@@ -105,7 +105,7 @@ export async function passage(ref, langue) {
   });
   return { ...index.traductions[l], ref: `${s}:${a}${b > a ? '-' + b : ''}`, s, a, b, page, nom: nommer(s, langue).nom, versets, edition: l, auteur: auteur(l, langue) };
 }
-const lieuDe = (p, langue) => (langue === 'ar' ? `سورة ${p.nom}، ${p.ref}` : `${p.nom} ${p.ref}`);
+const lieuDe = (p, langue) => (langue === 'ar' ? `سورة ${p.nom}، ${p.ref}` : `${p.nom} ${N.chiffres(langue, p.ref)}`);
 // Le sens publié, avec la note du traducteur ; si la langue n'a pas d'édition autorisée, on dit laquelle est montrée
 function corpsDuSens(p, { langue, L }) {
   const attributs = `lang="${p.edition}" dir="${sensEdition(p.edition)}"`, notes = p.versets.filter(v => v.note), numero = v => (p.b > p.a ? `<b>${N.chiffres(p.edition, v.n)}</b>` : '');
@@ -128,7 +128,7 @@ export function citation(p, { langue, L }) {
     lignes.push(p.versets.map(v => (p.b > p.a ? `(${N.chiffres(p.edition, v.n)}) ` : '') + uni(v.sens)).join('\n'));
     for (const v of p.versets) if (v.note) lignes.push(`${L.coran.note}${N.deuxPoints(langue)}${uni(v.note)}`);
   }
-  lignes.push(`**${lieuDe(p, langue)}**${langue === 'ar' ? '' : ` · ${p.auteur}${N.virgule(langue)}${N.dire(langue, L.coran.edition, { s: 'QuranEnc.com', v: p.version })}${p.edition === langue ? '' : `${N.LANGUES[langue].point || '.'} ${N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit })}`}`}`);
+  lignes.push(`**${lieuDe(p, langue)}**${langue === 'ar' ? '' : ` · ${p.auteur}${N.virgule(langue)}${N.dire(langue, L.coran.edition, { s: 'QuranEnc.com', v: p.version })}${p.edition === langue ? '' : `${N.LANGUES[langue].point || '.'} ${lier(N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit }))}`}`}`);
   return lignes.flatMap((x, i) => (i ? [''] : []).concat(x.split('\n'))).map(x => (x ? '> ' + x : '>')).join('\n');
 }
 

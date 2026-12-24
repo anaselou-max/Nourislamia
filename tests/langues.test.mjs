@@ -58,7 +58,27 @@ test('dates, durées et ponctuation s\'écrivent dans la langue', () => {
   assert.equal(N.date('ha', j), '23 ga Disamba, 2026'); assert.equal(N.date('ur', j), '23 دسمبر، 2026'); assert.equal(N.date('fa', j), '۲۳ دسامبر ۲۰۲۶');
   assert.equal(N.duree('fa', 539), '۸ ساعت و ۵۹ دقیقه'); assert.equal(N.duree('tr', 45), '45 dk'); assert.equal(N.duree('fr', 539), '8h 59min');
   for (const c of CODES) { const d = N.LANGUES[c].duree; if (d) { const [a, b] = d.split('|'); assert.ok(/\{h\}.*\{m\}/.test(a) && /\{m\}/.test(b) && !b.includes('{h}'), c); } }
-  assert.deepEqual(['fr', 'ur', 'zh-Hans', 'de'].map(N.deuxPoints), ['\u00a0: ', ': ', '：', ': ']);
+  assert.deepEqual(['fr', 'bm', 'snk', 'ur', 'zh-Hans', 'de'].map(N.deuxPoints), ['\u00a0: ', '\u00a0: ', '\u00a0: ', ': ', '：', ': ']);   // bambara et soninké suivent l'usage du français
+  const fuseau = process.env.TZ; process.env.TZ = 'Africa/Nairobi'; try { assert.equal(N.date('bm', new Date(2026, 11, 24, 0, 30)), '24/12/2026'); } finally { if (fuseau === undefined) delete process.env.TZ; else process.env.TZ = fuseau; }   // la date du lecteur, pas celle de Londres
+});
+test('le compteur s\'accorde avec son nombre, avec les chiffres de la langue', () => {
+  for (const c of fichiers) { const { exc } = json(`langues/${c}.json`); if (exc) for (const x of Object.values(exc)) assert.ok(x.includes('{n}'), c); }
+  const dit = (c, n) => N.pluriel(c, json(`langues/${c}.json`).exc, n);
+  assert.deepEqual([dit('fr', 1), dit('fr', 2), dit('en', 1), dit('en', 2), dit('es', 1), dit('pt', 2)], ['1 échange', '2 échanges', '1 exchange', '2 exchanges', '1 intercambio', '2 trocas']);
+  const mots = (c, n, affiche) => N.pluriel(c, json(`langues/${c}.json`).tok, n, affiche);
+  assert.deepEqual([mots('fr', 1300), mots('ru', 1300), mots('ru', 1301), mots('ru', 1302), mots('ru', 400, '900+400'), mots('fa', 1300)], ['1\u202f300 tokens', '1\u00a0300 токенов', '1\u00a0301 токен', '1\u00a0302 токена', '900+400 токенов', '۱٬۳۰۰ توکن']);
+  assert.match(dit('fa', 3), /۳/); assert.match(dit('bn', 3), /৩/); for (const c of fichiers) if (json(`langues/${c}.json`).exc) assert.ok(!/[{}]/.test(dit(c, 5)), c);
+});
+test('un bouton sans mot visible porte un nom, dans chaque langue ; la fenêtre et les messages se présentent aussi', () => {
+  const page = lire('index.html'), html = page.slice(page.indexOf('<body'), page.indexOf('<!-- Registre des langues'));
+  for (const [tout, attributs, dedans] of html.matchAll(/<button([^>]*)>([\s\S]*?)<\/button>/g)) {
+    const mots = dedans.replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]*>/g, '').replace(/[^\p{L}]/gu, ''); assert.ok(mots || / id="t\w+"/.test(attributs) || /aria-label="[^"]+"/.test(attributs) || /<span id="t\w+"/.test(dedans), tout.slice(0, 120));
+  }
+  for (const k of ['ouvrirMenu', 'effacer', 'envoyer']) { assert.ok(new RegExp(`'aria-label', ?L\\.${k}\\)`).test(page), k); for (const c of fichiers) if (N.LANGUES[c].etat !== 'ebauche') assert.ok(json(`langues/${c}.json`)[k], c + ' ' + k); }
+  assert.match(html, /<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">/); assert.match(html, /<div class="toast" id="toast" role="status">/);
+});
+test('les numéros mis par la feuille de style suivent les chiffres de la langue', () => {
+  for (const c of CODES) if (N.LANGUES[c].chiffres) for (const f of ['hajj.css', 'export.css']) assert.match(lire(f), new RegExp(`:lang\\(${c}\\)[^{]*\\{[^}]*${{ fa: 'persian', bn: 'bengali' }[c]}`), f + ' ' + c);
 });
 test('les 114 sourates portent un nom et un sens dans chaque langue, dans son écriture', () => {
   const ECRITURE = { ur: 'Arabic', fa: 'Arabic', bn: 'Bengali', hi: 'Devanagari', ru: 'Cyrillic', 'zh-Hans': 'Han', 'zh-Hant': 'Han' };
@@ -66,6 +86,9 @@ test('les 114 sourates portent un nom et un sens dans chaque langue, dans son é
     const c = f.slice(0, -5), l = json('contenus/sourates/' + f); assert.equal(l.length, 114, c); assert.equal(new Set(l.map(x => x[0])).size, 114, c);
     for (const [nom, sens] of l) { assert.ok(new RegExp(`^[\\p{Script=${ECRITURE[c] || 'Latin'}}\\p{M}\\s()'\u200c-]+$`, 'u').test(nom), `${c} : ${nom}`); assert.ok(sens && sens === sens.trim() && !/[<>"]/.test(sens), `${c} : ${nom}`); }
   }
+});
+test('chaque texte a sa place dans le classeur des relecteurs', () => {
+  const places = lire('outils/langues/classeurs.py').match(/^ECRANS = \[([\s\S]*?)\]\n/m)[1].split(/[\s',()]+/); assert.deepEqual(Object.keys(json('langues/fr.json')).filter(k => !places.includes(k)), []);
 });
 test('le serveur reçoit les fichiers dont il a besoin', () => {
   const { functions } = json('vercel.json');

@@ -55,6 +55,9 @@
  "status": "{n} 部可靠典籍",
  "ph": "请输入您的问题...",
  "hint": "↵ 发送 · ⇧↵ 换行",
+ "ouvrirMenu": "打开菜单",
+ "effacer": "清除文字",
+ "envoyer": "发送",
  "cats": {
   "toutes": "全部典籍",
   "coran": "古兰经与经注",
@@ -188,7 +191,7 @@
  "sensNote": "译意由 Nour Islamia 提供。以阿拉伯语原文为准。",
  "chaineAbregee": "传述系统有省略：未列出全部传述人。",
  "hadithsTitle": "基本圣训",
- "hadithsSub": "可靠圣训，附传述系统",
+ "hadithsSub": "{n} 则可靠圣训，附传述系统",
  "hadithsIntro": "基本的可靠圣训 — 阿拉伯语原文、译文和传述系统（伊斯纳德）。即时查阅。",
  "aiName": "Nour Islamia",
  "badge": "可核实 — 完整传述系统",
@@ -197,8 +200,13 @@
  "share": "分享",
  "continue": "继续回答",
  "continuer": "请从刚才停下的地方继续回答，不要重复任何内容。",
- "exc": "问答",
- "tok": "token",
+ "exc": {
+  "one": "{n} 次问答",
+  "other": "{n} 次问答"
+ },
+ "tok": {
+  "other": "{n} token"
+ },
  "prete": "您的回答已准备好",
  "lireVerset": "在《古兰经》中阅读，第 {p} 页",
  "repGardee": "回答已保存在此设备上，{d}。",
@@ -381,6 +389,7 @@
   "creerRanger": "创建并放入此处",
   "enregistrer": "保存",
   "annuler": "取消",
+  "remettre": "撤销",
   "renommer": "重命名",
   "supprimer": "删除",
   "ranger": "放入文件夹",

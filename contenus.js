@@ -90,7 +90,7 @@ export async function hadiths({ langue, L }) {
   const [O, H] = await Promise.all([outils(langue), partie('hadiths', langue, L)]), par = {};
   O.K.hadiths.forEach((h, i) => (par[h.c] ||= []).push([h, H.d[i]]));
   return {
-    titre: L.hadithsTitle, desc: `${N.chiffres(langue, O.K.hadiths.length)} ${L.hadithsSub}`,
+    titre: L.hadithsTitle, desc: N.dire(langue, L.hadithsSub, { n: O.K.hadiths.length }),
     html: `<div class="hadiths-intro">${esc(L.hadithsIntro)}</div>${H.avis}` + Object.keys(par).map(id => `<div class="sug-sec" style="margin-top:16px">${EMO[id]} ${esc(O.T.rubriques[id])}</div>` + par[id].map(([h, [theme, sens]]) => `<div class="hadith-card">
       <div class="hadith-theme"${H.sens}>${esc(theme)}</div>${arabe(h.ar)}<div class="detail-trad"${H.sens}>${O.cite(sens)}</div>${boite(L, O.chaine(h.chaine), h.chaine.includes('…'))}
       <div class="hadith-foot"><span class="hadith-ref">${O.refs(h.ref)}</span><span class="hadith-degre">${esc(O.T.degres[h.d])}</span></div></div>`).join('')).join('') + `<p class="detail-note">${esc(L.sensNote)}</p>`

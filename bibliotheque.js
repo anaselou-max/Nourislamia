@@ -56,7 +56,7 @@ const ligneDossier = (f, detail) => `
 const ligneRecente = (r, detail) => {
   const d = ou(r.q);
   const actes = bouton('choisir', d.length ? 'vers' : 'plus', detail ? (d.length ? t().deplacer : t().ranger) : '', { c: detail ? 'b-act' : 'b-rond', q: r.q, nom: `${d.length ? t().deplacer : t().rangerDans} : ${r.q.slice(0, 80)}` }) +
-    bouton('oublier', 'corbeille', detail ? t().supprimer : '', { c: detail ? 'b-act b-danger' : 'b-rond b-danger', q: r.q, nom: `${t().supR} : ${r.q.slice(0, 80)}` });
+    bouton('oublier', 'corbeille', detail ? t().supprimer : '', { c: detail ? 'b-act b-danger' : 'b-rond b-danger', q: r.q, nom: t().supR + N.deuxPoints(APP.lang) + r.q.slice(0, 80) });
   return `<div class="${detail ? 'b-fiche' : 'b-ligne'}">
     <button type="button" class="b-question" data-b="relancer" data-q="${at(r.q)}"><span class="b-q">${esc(r.q)}</span>${d.length ? `<small>${ic('coche')}${esc(d.map(chemin).join(', '))}</small>` : ''}</button>
     ${detail ? `<div class="b-actes">${actes}</div>` : actes}
@@ -66,7 +66,7 @@ const ligneRecente = (r, detail) => {
 let oubliee = null, minuteur = 0;                         // { r, rang }
 const lignesRecentes = (max, detail) => {
   const l = STORE.recents.slice(0, max).map(x => ligneRecente(x, detail));
-  if (oubliee && oubliee.rang < max) l.splice(oubliee.rang, 0, `<div class="b-ligne b-oubliee"><span role="status">${t().supRok}</span><button type="button" class="b-act" data-b="remettre">${t().annuler}</button></div>`);
+  if (oubliee && oubliee.rang < max) l.splice(oubliee.rang, 0, `<div class="b-ligne b-oubliee"><span role="status">${t().supRok}</span><button type="button" class="b-act" data-b="remettre">${t().remettre}</button></div>`);
   return l.join('') || `<p class="b-vide">${t().vide}</p>`;
 };
 const boutonVider = () => (STORE.recents.length ? `<button type="button" class="b-act b-danger" data-b="vider">${t().toutSup}</button>` : '');

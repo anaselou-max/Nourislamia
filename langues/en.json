@@ -55,6 +55,9 @@
  "status": "{n} authentic sources",
  "ph": "Ask your question about Islam...",
  "hint": "↵ Send · ⇧↵ New line",
+ "ouvrirMenu": "Open the menu",
+ "effacer": "Clear the text",
+ "envoyer": "Send",
  "cats": {
   "toutes": "All sources",
   "coran": "Quran & Tafsir",
@@ -188,7 +191,7 @@
  "sensNote": "Meaning translated for Nour Islamia. The Arabic text prevails.",
  "chaineAbregee": "Abridged chain: not every narrator is named.",
  "hadithsTitle": "Essential Hadiths",
- "hadithsSub": "authentic hadiths with Isnad",
+ "hadithsSub": "{n} authentic hadiths with Isnad",
  "hadithsIntro": "Essential authentic hadiths — Arabic text, translation and chain of transmission (Isnad). Instant display.",
  "aiName": "Nour Islamia",
  "badge": "Verifiable — Full Isnad",
@@ -197,8 +200,14 @@
  "share": "Share",
  "continue": "Continue answer",
  "continuer": "Continue your answer exactly where you stopped, without repeating anything.",
- "exc": "exchanges",
- "tok": "tokens",
+ "exc": {
+  "one": "{n} exchange",
+  "other": "{n} exchanges"
+ },
+ "tok": {
+  "one": "{n} token",
+  "other": "{n} tokens"
+ },
  "prete": "Your answer is ready",
  "lireVerset": "Read in the Quran, page {p}",
  "repGardee": "Answer kept on this device, {d}.",
@@ -381,6 +390,7 @@
   "creerRanger": "Create and file here",
   "enregistrer": "Save",
   "annuler": "Cancel",
+  "remettre": "Undo",
   "renommer": "Rename",
   "supprimer": "Delete",
   "ranger": "File",

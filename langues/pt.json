@@ -55,6 +55,9 @@
  "status": "{n} fontes autênticas",
  "ph": "Faça sua pergunta sobre o Islã...",
  "hint": "↵ Enviar · ⇧↵ Nova linha",
+ "ouvrirMenu": "Abrir o menu",
+ "effacer": "Apagar o texto",
+ "envoyer": "Enviar",
  "cats": {
   "toutes": "Todas as fontes",
   "coran": "Alcorão & Tafsir",
@@ -81,7 +84,7 @@
  "caps": [
   [
    "Alcorão & Tafsir",
-   "{n} Tafsirs · Hafs + Warsh · Asbab an-Nuzul"
+   "{n} Tafsires · Hafs + Warsh · Asbab an-Nuzul"
   ],
   [
    "Sira do Profeta ﷺ",
@@ -113,7 +116,7 @@
   ],
   [
    "Isnad & Autenticidade",
-   "Cadeias · Narradores · Graus"
+   "Cadeias · Transmissores · Graus"
   ]
  ],
  "sec1": "Fundamentos da fé",
@@ -122,12 +125,12 @@
  "sugs": [
   "O que é o Tawhid? As 3 categorias com provas do Alcorão",
   "Os 6 pilares da fé (Iman) e suas provas autênticas",
-  "A Shahada — seu significado profundo e condições",
-  "Os 99 Nomes de Alá com suas provas alcorânicas",
+  "A Shahada — significado profundo, condições e exigências",
+  "Os 99 Nomes de Allah com suas provas alcorânicas",
   "A Shahada — o testemunho de fé, primeiro pilar do Islã",
   "A Salat — como rezar as 5 orações segundo a Sunnah",
-  "O Zakat — condições e nisab pelas 4 escolas",
-  "O Sawm — o que invalida o jejum com provas",
+  "O Zakat — condições, nisab e valores pelas 4 escolas",
+  "O Sawm — o que invalida o jejum, com provas autênticas",
   "O Hajj — ritos completos e suas condições",
   "O Wudu — passos completos segundo a Sunnah autêntica",
   "Dhikr da manhã e da tarde com Isnad completo",
@@ -186,9 +189,9 @@
  "dAsk": "Fale-me em detalhe sobre o livro {n} com exemplos de hadiths e suas cadeias de transmissão.",
  "translating": "Traduzindo...",
  "sensNote": "Sentido traduzido para o Nour Islamia. Prevalece o texto árabe.",
- "chaineAbregee": "Cadeia abreviada: nem todos os narradores são citados.",
+ "chaineAbregee": "Cadeia abreviada: nem todos os transmissores são citados.",
  "hadithsTitle": "Hadiths essenciais",
- "hadithsSub": "hadiths autênticos com Isnad",
+ "hadithsSub": "{n} hadiths autênticos com Isnad",
  "hadithsIntro": "Hadiths essenciais autênticos — texto árabe, tradução e cadeia de transmissão (Isnad). Exibição instantânea.",
  "aiName": "Nour Islamia",
  "badge": "Verificável — Isnad completo",
@@ -197,8 +200,14 @@
  "share": "Compartilhar",
  "continue": "Continuar resposta",
  "continuer": "Continue sua resposta exatamente onde parou, sem repetir nada.",
- "exc": "trocas",
- "tok": "tokens",
+ "exc": {
+  "one": "{n} troca",
+  "other": "{n} trocas"
+ },
+ "tok": {
+  "one": "{n} token",
+  "other": "{n} tokens"
+ },
  "prete": "Sua resposta está pronta",
  "lireVerset": "Ler no Alcorão, página {p}",
  "repGardee": "Resposta guardada neste aparelho, {d}.",
@@ -221,7 +230,7 @@
   "sunrise": "Nascer",
   "dhuhr": "Dhuhr",
   "asr": "Asr",
-  "maghrib": "Magrib",
+  "maghrib": "Maghrib",
   "isha": "Isha",
   "next": "Próxima oração",
   "in": "em {t}",
@@ -381,6 +390,7 @@
   "creerRanger": "Criar e guardar aqui",
   "enregistrer": "Salvar",
   "annuler": "Cancelar",
+  "remettre": "Desfazer",
   "renommer": "Renomear",
   "supprimer": "Excluir",
   "ranger": "Guardar",

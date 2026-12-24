@@ -55,6 +55,9 @@
  "status": "{n} fonti autentiche",
  "ph": "Scrivi la domanda...",
  "hint": "↵ Invia · ⇧↵ Nuova riga",
+ "ouvrirMenu": "Apri il menu",
+ "effacer": "Cancella il testo",
+ "envoyer": "Invia",
  "cats": {
   "toutes": "Tutte le fonti",
   "coran": "Corano & Tafsir",
@@ -188,7 +191,7 @@
  "sensNote": "Significato tradotto per Nour Islamia. Fa fede il testo arabo.",
  "chaineAbregee": "Isnad abbreviato: non tutti i trasmettitori sono menzionati.",
  "hadithsTitle": "Hadith fondamentali",
- "hadithsSub": "hadith autentici con isnad",
+ "hadithsSub": "{n} hadith autentici con isnad",
  "hadithsIntro": "Gli hadith autentici fondamentali — testo arabo, traduzione e catena di trasmissione (isnad). Consultazione immediata.",
  "aiName": "Nour Islamia",
  "badge": "Verificabile — isnad completo",
@@ -197,8 +200,13 @@
  "share": "Condividi",
  "continue": "Continua la risposta",
  "continuer": "Continua la tua risposta esattamente da dove ti eri fermato, senza ripetere nulla.",
- "exc": "domande e risposte",
- "tok": "token",
+ "exc": {
+  "one": "{n} domanda e risposta",
+  "other": "{n} domande e risposte"
+ },
+ "tok": {
+  "other": "{n} token"
+ },
  "prete": "La tua risposta è pronta",
  "lireVerset": "Leggi nel Corano, pagina {p}",
  "repGardee": "Risposta salvata su questo dispositivo, {d}.",
@@ -381,6 +389,7 @@
   "creerRanger": "Crea e riponi qui",
   "enregistrer": "Salva",
   "annuler": "Annulla",
+  "remettre": "Annulla",
   "renommer": "Rinomina",
   "supprimer": "Elimina",
   "ranger": "Riponi",

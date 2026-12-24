@@ -55,6 +55,9 @@
  "status": "{n} fuentes auténticas",
  "ph": "Haz tu pregunta sobre el Islam...",
  "hint": "↵ Enviar · ⇧↵ Nueva línea",
+ "ouvrirMenu": "Abrir el menú",
+ "effacer": "Borrar el texto",
+ "envoyer": "Enviar",
  "cats": {
   "toutes": "Todas las fuentes",
   "coran": "Corán & Tafsir",
@@ -81,7 +84,7 @@
  "caps": [
   [
    "Corán & Tafsir",
-   "{n} Tafsirs · Hafs + Warsh · Asbab an-Nuzul"
+   "{n} Tafsires · Hafs + Warsh · Asbab an-Nuzul"
   ],
   [
    "Sira del Profeta ﷺ",
@@ -113,7 +116,7 @@
   ],
   [
    "Isnad & Autenticidad",
-   "Cadenas · Narradores · Grados"
+   "Cadenas · Transmisores · Grados"
   ]
  ],
  "sec1": "Fundamentos de la fe",
@@ -122,12 +125,12 @@
  "sugs": [
   "¿Qué es el Tawhid? Las 3 categorías con pruebas coránicas",
   "Los 6 pilares de la fe (Iman) y sus pruebas auténticas",
-  "La Shahada — su significado profundo y condiciones",
-  "Los 99 Nombres de Alá con sus pruebas coránicas",
+  "La Shahada — significado profundo, condiciones y exigencias",
+  "Los 99 Nombres de Allah con sus pruebas coránicas",
   "La Shahada — el testimonio de fe, primer pilar del Islam",
   "La Salat — cómo rezar las 5 oraciones según la Sunna",
-  "El Zakat — condiciones y nisab según las 4 escuelas",
-  "El Sawm — lo que invalida el ayuno con pruebas",
+  "El Zakat — condiciones, nisab y cantidades según las 4 escuelas",
+  "El Sawm — lo que invalida el ayuno, con pruebas auténticas",
   "El Hajj — ritos completos y sus condiciones",
   "El Wudu — pasos completos según la Sunna auténtica",
   "Dhikr de mañana y tarde con Isnad completo",
@@ -188,7 +191,7 @@
  "sensNote": "Sentido traducido para Nour Islamia. Prevalece el texto árabe.",
  "chaineAbregee": "Cadena abreviada: no se citan todos los transmisores.",
  "hadithsTitle": "Hadices esenciales",
- "hadithsSub": "hadices auténticos con Isnad",
+ "hadithsSub": "{n} hadices auténticos con Isnad",
  "hadithsIntro": "Hadices esenciales auténticos — texto árabe, traducción y cadena de transmisión (Isnad). Visualización instantánea.",
  "aiName": "Nour Islamia",
  "badge": "Verificable — Isnad completo",
@@ -197,8 +200,14 @@
  "share": "Compartir",
  "continue": "Continuar respuesta",
  "continuer": "Continúa tu respuesta exactamente donde te detuviste, sin repetir nada.",
- "exc": "intercambios",
- "tok": "tokens",
+ "exc": {
+  "one": "{n} intercambio",
+  "other": "{n} intercambios"
+ },
+ "tok": {
+  "one": "{n} token",
+  "other": "{n} tokens"
+ },
  "prete": "Tu respuesta está lista",
  "lireVerset": "Leer en el Corán, página {p}",
  "repGardee": "Respuesta guardada en este dispositivo, {d}.",
@@ -221,7 +230,7 @@
   "sunrise": "Amanecer",
   "dhuhr": "Dhuhr",
   "asr": "Asr",
-  "maghrib": "Magrib",
+  "maghrib": "Maghrib",
   "isha": "Isha",
   "next": "Próxima oración",
   "in": "en {t}",
@@ -315,7 +324,7 @@
   "eCode": "Código incorrecto o caducado. Revísalo o pide un nuevo correo.",
   "opt": "Opcional:",
   "acc": "Mi cuenta",
-  "out": "Sin conexión a cuenta",
+  "out": "Sesión no iniciada",
   "login": "Iniciar sesión",
   "signup": "Crear una cuenta",
   "email": "Correo",
@@ -381,6 +390,7 @@
   "creerRanger": "Crear y guardar aquí",
   "enregistrer": "Guardar",
   "annuler": "Cancelar",
+  "remettre": "Deshacer",
   "renommer": "Renombrar",
   "supprimer": "Eliminar",
   "ranger": "Guardar",

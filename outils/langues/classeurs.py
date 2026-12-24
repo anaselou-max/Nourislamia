@@ -17,7 +17,7 @@ AVIS = ['Juste · OK', 'À corriger · Fix']
 
 # ——— où se trouve chaque texte : écran en français et en anglais
 ECRANS = [
-    ('Accueil · Home', 'new subT wAr desc verify sugLabel dom status ph hint minis caps sec1 sec2 sec3 sugs'),
+    ('Accueil · Home', 'new subT wAr desc verify sugLabel dom status ph hint ouvrirMenu effacer envoyer minis caps sec1 sec2 sec3 sugs'),
     ('Choix de la langue · Language menu', 'langL langChercher langRien langues etats avisEtat pasTraduit'),
     ('Menu et rubriques · Menu and topics', 'menu cats catIntros catDetailDesc askCatBtn clickDetail mTitle mDesc'),
     ('Fiche d’une source · Source sheet', 'dPresentation dMethod dChain dProof dSearch dAskAI dAsk translating sensNote chaineAbregee'),

@@ -94,6 +94,8 @@ h2,h3,h4,h5{font-family:var(--read);font-weight:600;text-wrap:balance}
 .sous{margin-top:1.4em!important}
 hr{border:0;border-top:1px solid var(--line-2);width:3.5rem;margin:1.8em auto!important}
 ul,ol{padding-inline-start:1.4em}
+ol:lang(fa){list-style-type:persian}
+ol:lang(bn){list-style-type:bengali}
 li+li{margin-top:.45em}
 li>ul,li>ol{margin-top:.45em}
 li::marker{color:var(--accent)}

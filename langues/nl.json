@@ -55,6 +55,9 @@
  "status": "{n} authentieke bronnen",
  "ph": "Stel je vraag...",
  "hint": "↵ Versturen · ⇧↵ Nieuwe regel",
+ "ouvrirMenu": "Menu openen",
+ "effacer": "Tekst wissen",
+ "envoyer": "Versturen",
  "cats": {
   "toutes": "Alle bronnen",
   "coran": "Koran & Tafsir",
@@ -188,7 +191,7 @@
  "sensNote": "Betekenis vertaald voor Nour Islamia. De Arabische tekst is bepalend.",
  "chaineAbregee": "Ingekorte isnad: niet alle overleveraars worden genoemd.",
  "hadithsTitle": "Fundamentele hadiths",
- "hadithsSub": "authentieke hadiths met isnad",
+ "hadithsSub": "{n} authentieke hadiths met isnad",
  "hadithsIntro": "De fundamentele authentieke hadiths — Arabische tekst, vertaling en overleveringsketen (isnad). Meteen zichtbaar.",
  "aiName": "Nour Islamia",
  "badge": "Zelf na te gaan — volledige isnad",
@@ -197,8 +200,14 @@
  "share": "Delen",
  "continue": "Antwoord voortzetten",
  "continuer": "Zet je antwoord voort precies waar je was gestopt, zonder iets te herhalen.",
- "exc": "vragen en antwoorden",
- "tok": "tokens",
+ "exc": {
+  "one": "{n} vraag en antwoord",
+  "other": "{n} vragen en antwoorden"
+ },
+ "tok": {
+  "one": "{n} token",
+  "other": "{n} tokens"
+ },
  "prete": "Je antwoord is klaar",
  "lireVerset": "Lezen in de Koran, pagina {p}",
  "repGardee": "Antwoord bewaard op dit toestel, {d}.",
@@ -381,6 +390,7 @@
   "creerRanger": "Maken en hier bewaren",
   "enregistrer": "Opslaan",
   "annuler": "Annuleren",
+  "remettre": "Ongedaan maken",
   "renommer": "Naam wijzigen",
   "supprimer": "Verwijderen",
   "ranger": "Bewaren",

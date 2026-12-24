@@ -35,7 +35,7 @@
   "yemenite": ["La esquina yemení", "La última esquina antes de la Piedra Negra. Se toca con la mano."],
   "hijr": ["El Hijr", "El espacio detrás del muro en arco. Forma parte de la Kaaba: pasa por fuera."],
   "porte": ["La puerta de la Kaaba", "Cerca de la Piedra Negra, a más de dos metros del suelo."],
-  "maqamlieu": ["La Estación de Ibrahim", "La piedra sobre la que Ibrahim construyó la Kaaba, bajo una pequeña cúpula de cristal."],
+  "maqamlieu": ["La Estación de Ibrahim", "La piedra donde Ibrahim se ponía de pie para construir la Kaaba, bajo una pequeña cúpula de cristal."],
   "zamzam": ["Zamzam", "El manantial que brotó para Hajar e Ismail. Su agua se sirve en toda la mezquita."],
   "reperes": ["Las marcas verdes", "Señalan el fondo del antiguo valle. El hombre acelera allí el paso."],
   "mecque": ["La Meca", "Allí haces tu Umrah, luego el tawaf al-ifada y el de despedida."],
@@ -103,7 +103,7 @@
   ] },
   "hajj": { "titre": "El Hajj", "sous": "9 pasos, del 8 al 13 de Dhul-Hijja", "fin": "Que Allah acepte tu Hajj.", "etapes": [
     { "t": "Antes de salir", "ou": "En tu casa y luego en La Meca.", "q": "Antes del 8 de Dhul-Hijja.",
-      "g": ["Comprueba que tienes los medios: el Hajj se debe una vez en la vida.", "Sal solo por Allah, con lo necesario para vivir durante el viaje.", "Elige el tamattu': una Umrah y luego el Hajj. El Profeta ﷺ lo pidió a los compañeros que no habían traído ofrenda.", "Haz tu Umrah, recorta tu cabello y quédate fuera del ihram hasta el día 8."],
+      "g": ["Comprueba que tienes los medios: el Hajj se debe una vez en la vida.", "Sal únicamente por Allah, con lo necesario para vivir durante el viaje.", "Elige el tamattu': una Umrah y luego el Hajj. El Profeta ﷺ lo pidió a los compañeros que no habían traído ofrenda.", "Haz tu Umrah, recorta tu cabello y quédate fuera del ihram hasta el día 8."],
       "n": ["Existen otras dos formas: el qiran, Umrah y Hajj en el mismo ihram, y el ifrad, el Hajj solo.", "La mujer viaja con un mahram. Ir con un grupo seguro: los sabios difieren.", "El permiso oficial es obligatorio. Reserva por la vía oficial de tu país.", "Quien hace el Hajj sin relaciones íntimas ni pecado vuelve como el día en que nació."] },
     { "t": "El día 8, en Mina", "ou": "En el valle de Mina, cerca de La Meca.", "q": "El 8 de Dhul-Hijja, antes del mediodía.",
       "g": ["Donde te alojas, lávate y vuelve a ponerte las prendas de ihram.", "Haz la intención del Hajj, dila y repite la talbiya.", "Ve a Mina y reza allí cinco oraciones: dhuhr, asr, maghrib, isha y luego fajr.", "Acorta a dos rak'as las de cuatro.", "Pasa la noche en Mina y espera a que salga el sol."],
@@ -134,7 +134,7 @@
     { "t": "El tawaf de despedida", "ou": "En la Kaaba.", "q": "Justo antes de salir de La Meca.",
       "g": ["Da siete vueltas: que la Kaaba sea tu último acto en La Meca.", "Reza dos rak'as y ponte en camino."],
       "d": ["En el camino de vuelta, después de tres «Allahu akbar»"],
-      "n": ["La mujer con la regla queda dispensada.", "Visitar la mezquita del Profeta ﷺ en Medina es recomendable, pero no forma parte del Hajj."] }
+      "n": ["La mujer con la regla queda dispensada.", "Visitar la mezquita del Profeta ﷺ en Medina está recomendado, pero no forma parte del Hajj."] }
   ] }
 },
 "sens": {
@@ -166,7 +166,7 @@
   "fidya": "«¿Quizá te hacen sufrir tus piojos?». Respondió: «Sí, Mensajero de Allah». El Mensajero de Allah ﷺ dijo: «Aféitate la cabeza, y ayuna tres días, o alimenta a seis pobres, o sacrifica un cordero».",
   "ignorance": "Lava tres veces el perfume que llevas, quítate la túnica y haz en tu Umrah lo que haces en tu Hajj.",
   "laver": "(Abu Ayyub muestra cómo el Profeta ﷺ se lavaba la cabeza en ihram:) Pasó las manos por su cabeza, hacia delante y hacia atrás, y dijo: «Así lo vi hacerlo».",
-  "ombre": "(Durante el lanzamiento de las piedrecitas:) El otro sostenía su vestido en alto sobre la cabeza del Mensajero de Allah ﷺ para resguardarlo del sol.",
+  "ombre": "(Durante el lanzamiento de las piedrecitas:) El otro sostenía su prenda en alto sobre la cabeza del Mensajero de Allah ﷺ para resguardarlo del sol.",
   "arrivee": "Cuando Ibn Umar entraba en los límites del territorio sagrado, dejaba la talbiya. Pasaba la noche en Dhu Tuwa, rezaba allí el alba y se lavaba. Contaba que el Profeta de Allah ﷺ hacía así.",
   "droite": "Al Profeta ﷺ le gustaba empezar por la derecha, tanto como podía, en todas las cosas: al purificarse, al peinarse y al calzarse.",
   "mosquee": "Cuando uno de ustedes entre en la mezquita, que diga: «Oh Allah, ábreme las puertas de Tu misericordia». Y cuando salga, que diga: «Oh Allah, Te pido de Tu favor».",
