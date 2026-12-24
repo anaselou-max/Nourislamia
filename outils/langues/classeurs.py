@@ -239,7 +239,7 @@ def classeur(c, sortie, captures, douteux):
         r += 2; ligne(r, {1: 'État aujourd’hui'}, bold=True, color=VERT); ligne(r, {2: datetime.date.today().strftime('%d/%m/%Y') + ', d’après docs/langues/etat.md'}, size=10, color=GRIS)
         for t, x in zip(('État', 'Interface', 'Contenus', 'Réponses de Nour', 'Édition du Coran', 'PDF', 'Relecture humaine'), [y.strip() for y in etat.strip('| ').split(' | ')][1:]): r += 1; cellule(a, r, 1, t, size=10, color=GRIS); cellule(a, r, 2, sans if sans and 'voir plus bas' in x else x, size=10)
     ordre = ['Lire d’abord', 'Écrans', 'Citations', 'Glossaire', 'Nuances', *ONGLETS]; w._sheets.sort(key=lambda f: ordre.index(f.title)); w.active = 0
-    for f in w: f.page_setup.orientation = 'landscape'; f.page_setup.fitToWidth = 1; f.page_setup.fitToHeight = 0; f.sheet_properties.pageSetUpPr.fitToPage = True; f.sheet_properties.tabColor = OR if f.title in ('Citations', 'Nuances', 'Glossaire') else SAUGE if f.title == 'Écrans' else VERT
+    for f in w: f.page_setup.orientation = 'landscape'; f.page_setup.fitToWidth = 1; f.page_setup.fitToHeight = 1 if f.title in ('Lire d’abord', 'Écrans') else 0; f.sheet_properties.pageSetUpPr.fitToPage = True; f.sheet_properties.tabColor = OR if f.title in ('Citations', 'Nuances', 'Glossaire') else SAUGE if f.title == 'Écrans' else VERT
     court = re.sub(r'[^a-z]+', '-', unicodedata.normalize('NFD', nom).encode('ascii', 'ignore').decode().lower()).strip('-')
     f = sortie / f'{"00" if fr else c}-{court}{"-et-citations" if fr else ""}.xlsx'; w.save(f); return f, len(l.lignes), len(nuances)
 
