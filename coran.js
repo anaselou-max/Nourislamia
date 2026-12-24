@@ -1,7 +1,7 @@
 // coran.js — Lecteur du Coran : le livre en volume, la traduction de la page et l'explication des savants.
 // Chargé seulement quand on ouvre le Coran. Le texte arabe est contrôlé (empreinte SHA-256) avant d'être affiché.
 import './langues.js';
-import { composer, dessiner, reliure, garde, toucher, bandes, POLICE, TITRE, COUV, PAPIER } from './coran-page.js';
+import { composer, dessiner, reliure, garde, toucher, bandes, POLICE, COUV, PAPIER } from './coran-page.js';
 
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_coran', PAGES = 604, PAR_BLOC = 20;
 const RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };           // colonnes de index.json ; les autres langues ont contenus/sourates/<langue>.json
@@ -53,10 +53,9 @@ const prets = {};
 const unefois = (cle, faire) => (prets[cle] ||= faire().catch(e => { delete prets[cle]; throw e; }));
 const donnees = () => unefois('index', async () => { index = await lire('index.json'); let n = 0; debuts = index.sourates.map(s => (n += s.v) - s.v); });
 const police = () => unefois('police', async () => document.fonts.add(await new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`).load()));
-// Le titre de la couverture attend sa police ; les matières du livre, elles, ne bloquent jamais l'ouverture
-const titre = () => unefois('titre', () => document.fonts.load(`700 40px ${TITRE}`, 'القرآن الكريم'));
+// Les matières photographiées du livre ne bloquent jamais l'ouverture
 const image = f => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = new URL('assets/livre/' + f, BASE).href; });
-const matieres = () => unefois('matieres', async () => { const [cuir, pierre] = await Promise.race([Promise.all(['cuir.webp', 'pierre.webp'].map(image)), new Promise(ok => setTimeout(ok, 6000, []))]); return { cuir, pierre }; });
+const matieres = () => unefois('matieres', async () => { const [plat, enduit, or, tranche] = await Promise.race([Promise.all(['plat.webp', 'enduit.webp', 'or.webp', 'tranche.webp'].map(image)), new Promise(ok => setTimeout(ok, 6000, []))]); return { plat, enduit, or, tranche }; });
 const style = () => unefois('style', async () => {
   const url = new URL('coran.css', BASE).href; let e = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); if (e?.sheet) return;      // le guide du Hajj a pu la charger avant
   if (!e) { e = document.createElement('link'); e.rel = 'stylesheet'; e.href = url; document.head.append(e); }
@@ -73,7 +72,7 @@ function nommer(i, langue) {
   return Array.isArray(l) ? { nom: l[i - 1][0], sens: l[i - 1][1] } : l === 'ar' ? { nom: n[0], sens: '' } : { nom: n[1], sens: n[RANG_NOM[l] || 2] };
 }
 // Police, sommaire et moteur du livre. Peut être appelé en avance, dès que le doigt approche du bouton.
-export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), style(), noms(langue), titre().catch(() => {}), matieres()]);
+export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), style(), noms(langue), matieres()]);
 
 // ── ÉDITIONS ── une édition publiée par langue ; le lecteur garde la main sur son choix
 const auteur = (l, langue) => (l === langue && index.traductions[l].local) || index.traductions[l].nom;
