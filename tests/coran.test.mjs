@@ -63,6 +63,16 @@ test('le lecteur ne demande aucun texte qui n\'existe pas', () => {
   const source = lire('coran.js').toString(), fr = json('langues/fr.json'), textes = { ...fr, ...fr.coran };
   for (const [, c] of source.matchAll(/\b(?:L\.coran|t)\.(\w+)/g)) if (!['nom', 'split', 'replace'].includes(c)) assert.ok(c in textes, 'coran.' + c);
 });
+test('un verset présenté dans une fiche ou un thème porte sa référence, donc son édition', () => {
+  // Orthographes coranique et courante ramenées aux seules consonnes : ni voyelles, ni lettres faibles
+  const os = x => x.replace(/[^\u0621-\u064A]/g, '').replace(/[ءآأؤإئاىويـ]/g, '').replace(/ة/g, 'ه');
+  const tout = versets.map(v => os(v.texte)).join('|'), { fiches, sujets } = json('contenus/commun.json'), oublis = [];
+  for (const [nom, f] of [...Object.entries(fiches), ...Object.entries(sujets)]) {
+    const cite = tout.includes(os(f.ar)); if (cite && !f.v && !f.chaine) oublis.push(nom);
+    if (f.v && !f.chaine) { const [s, a] = f.v.split(/[:-]/).map(Number); assert.ok(os(versets.find(v => v.s === s && v.a === a).texte).includes(os(f.ar)), nom + ' : ' + f.v); }
+  }
+  assert.deepEqual(oublis, []);
+});
 test('un verset cité ailleurs vient du mushaf et d\'une édition nommée ; sans édition dans la langue, on dit laquelle est montrée', async () => {
   globalThis.document ||= { fonts: { add() {} }, querySelectorAll: () => [], head: { append() {} } }; globalThis.FontFace ||= class { async load() { return this; } };
   const vrai = globalThis.fetch; globalThis.fetch = async u => { const f = decodeURIComponent(new URL(u).pathname).split('/Nourislamia/').pop().replace(/^.*?(assets|contenus|langues)\//, '$1/'); return new Response(lire(f)); };

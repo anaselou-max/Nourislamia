@@ -16,10 +16,10 @@
 
 | Langue | État | Interface | Contenus | Réponses de Nour | Coran : édition et version | PDF | Relecture humaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| indonésien (id) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Kementerian Agama Republik Indonesia (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| ourdou (ur) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Muhammad Ibrahim Junagarhi (Rowwad Translation Center), 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| bengali (bn) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.4 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| malais (ms) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| indonésien (id) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Kementerian Agama Republik Indonesia (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| ourdou (ur) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Muhammad Ibrahim Junagarhi (Rowwad Translation Center), 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| bengali (bn) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.4 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| malais (ms) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Pas d’édition autorisée (voir plus bas) | Fabriqué et ouvert le 24/12/2026 | Aucune |
 
 ## Lot 2
 
