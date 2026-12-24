@@ -81,15 +81,15 @@
  "caps": [
   [
    "Corán & Tafsir",
-   "4 Tafsirs · Hafs + Warsh"
+   "{n} Tafsirs · Hafs + Warsh · Asbab an-Nuzul"
   ],
   [
    "Sira del Profeta ﷺ",
-   "Ibn Hicham · Ibn Kathir"
+   "Ibn Hisham · Ibn Kathir · El Néctar Sellado"
   ],
   [
    "25 Profetas",
-   "Qisas al-Anbiya (Ibn Kathir)"
+   "Solo Qisas al-Anbiya (Ibn Kathir)"
   ],
   [
    "Hadices & Sunna",
@@ -137,19 +137,19 @@
  "catIntros": {
   "coran": [
    "Corán & Tafsir",
-   "Las exégesis que explican el sentido de los versículos."
+   "Las exégesis que explican el sentido de los versículos, sus circunstancias de revelación y sus enseñanzas."
   ],
   "sira": [
    "Sira",
-   "La biografía auténtica del Profeta ﷺ."
+   "La biografía auténtica del Profeta ﷺ, desde su nacimiento hasta su muerte."
   ],
   "anbiya": [
    "Los Profetas",
-   "Relatos auténticos solo de Ibn Kathir."
+   "Relatos auténticos solo de Ibn Kathir, sin leyendas."
   ],
   "hadith": [
    "Hadices",
-   "Los dichos del Profeta ﷺ con cadenas verificables."
+   "Los dichos y actos del Profeta ﷺ, con cadenas de transmisión verificables."
   ],
   "fiqh": [
    "Fiqh",
@@ -161,15 +161,15 @@
   ],
   "akhlaq": [
    "Akhlaq",
-   "El comportamiento según la Sunna."
+   "El comportamiento y la ética según la Sunna."
   ],
   "tibb": [
    "Medicina Profética",
-   "Remedios y consejos de salud."
+   "Remedios y consejos de salud del Profeta ﷺ."
   ],
   "isnad": [
    "Isnad",
-   "La ciencia de verificación de cadenas."
+   "La ciencia de verificación de las cadenas de transmisión."
   ]
  },
  "catDetailDesc": "Estas son las fuentes auténticas que usa la IA para este campo. Haz clic abajo para preguntar.",

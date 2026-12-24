@@ -85,7 +85,7 @@ export function construire() {
   const erreurs = [], manques = {}, fr = json('langues/fr.json'), commun = json('contenus/commun.json'), cfr = json('contenus/fr.json'), ffr = json('contenus/fiches/fr.json');
   // Tous les nombres annoncés dans l'app viennent d'ici : ils sont comptés dans le catalogue, jamais écrits à la main
   const rubriques = Object.fromEntries(Object.entries(commun.sources).map(([k, l]) => [k, l.length]));
-  const fichiers = { commun: empreinte('contenus/commun.json'), nombres: { sources: Object.values(rubriques).reduce((a, n) => a + n, 0), hadiths: commun.hadiths.length, ...rubriques } };
+  const fichiers = { commun: empreinte('contenus/commun.json'), nombres: { sources: Object.values(rubriques).reduce((a, n) => a + n, 0), hadiths: commun.hadiths.length, tafsirs: commun.sources.coran.filter(s => s[0].startsWith('Tafsir ')).length, ...rubriques } };
   for (const code of N.CODES) {
     const t = json(`langues/${code}.json`);
     if (!t) { if (N.publiee(code)) erreurs.push(`langues/${code}.json manque`); continue; }

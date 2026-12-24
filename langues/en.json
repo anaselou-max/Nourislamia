@@ -81,7 +81,7 @@
  "caps": [
   [
    "Quran & Tafsir",
-   "4 Tafsirs · Hafs + Warsh · Asbab an-Nuzul"
+   "{n} Tafsirs · Hafs + Warsh · Asbab an-Nuzul"
   ],
   [
    "Sira of the Prophet ﷺ",
@@ -137,19 +137,19 @@
  "catIntros": {
   "coran": [
    "Quran & Tafsir",
-   "The exegeses explaining the meaning of verses."
+   "The exegeses explaining the meaning of verses, their circumstances of revelation and their teachings."
   ],
   "sira": [
    "Sira",
-   "The authentic biography of the Prophet ﷺ."
+   "The authentic biography of the Prophet ﷺ, from his birth to his death."
   ],
   "anbiya": [
    "The Prophets",
-   "Authentic accounts from Ibn Kathir only."
+   "Authentic accounts from Ibn Kathir only, without legends."
   ],
   "hadith": [
    "Hadiths",
-   "The sayings of the Prophet ﷺ with verifiable chains."
+   "The sayings and deeds of the Prophet ﷺ, with verifiable chains of transmission."
   ],
   "fiqh": [
    "Fiqh",
@@ -165,7 +165,7 @@
   ],
   "tibb": [
    "Prophetic Medicine",
-   "Remedies and health advice."
+   "Remedies and health advice from the Prophet ﷺ."
   ],
   "isnad": [
    "Isnad",

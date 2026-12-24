@@ -50,8 +50,8 @@ test('la base admet exactement les langues du registre', () => {
 test('les noms propres du catalogue sont ceux des sources ; les nombres annoncés sont comptés', () => {
   const commun = json('contenus/commun.json'), tous = connus(commun), { nombres } = N.FICHIERS;
   for (const f of readdirSync(chemin('contenus')).filter(f => /\.json$/.test(f) && f !== 'commun.json')) for (const n of Object.keys(json('contenus/' + f).noms || {})) assert.ok(tous.has(n), f + ' ' + n);
-  assert.equal(nombres.sources, 82); assert.equal(nombres.hadiths, 35); assert.equal(CODES.length, 22);
-  for (const c of fichiers) { const t = json(`langues/${c}.json`); for (const k of ['status', 'mTitle']) if (t[k]) assert.ok(t[k].includes('{n}'), `${c} ${k}`); if (t.compte?.intro) assert.ok(t.compte.intro.includes('{n}'), c); }
+  assert.equal(nombres.sources, 82); assert.equal(nombres.hadiths, 35); assert.equal(nombres.tafsirs, 6); assert.equal(CODES.length, 22);
+  for (const c of fichiers) { const t = json(`langues/${c}.json`); for (const k of ['status', 'mTitle']) if (t[k]) assert.ok(t[k].includes('{n}'), `${c} ${k}`); if (t.compte?.intro) assert.ok(t.compte.intro.includes('{n}'), c); if (t.caps) assert.ok(t.caps[0][1].includes('{n}') && !/[\d٠-٩۰-۹০-৯]/.test(t.caps[0][1]), `${c} caps`); }
 });
 test('dates, durées et ponctuation s\'écrivent dans la langue', () => {
   const j = new Date(2026, 11, 23);
