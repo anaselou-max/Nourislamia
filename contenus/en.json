@@ -14,7 +14,7 @@
   "20-21": "20th-21st century"
  },
  "degres": {
-  "bm": "Sahih (authentic - reported by Bukhari and Muslim)",
+  "bm": "Sahih (authentic — reported by Bukhari and Muslim)",
   "sahih": "Sahih (authentic)",
   "albani": "Sahih (authenticated by al-Albani)",
   "mutawatir": "Mutawatir (mass transmission)",
@@ -76,7 +76,7 @@
  "hadiths": [
   [
    "The Intention (Niyya)",
-   "Actions are judged only by intentions, and everyone will have what they intended."
+   "Actions are judged only by intentions, and everyone will have only what they intended."
   ],
   [
    "The Pillars of Islam",
@@ -168,7 +168,7 @@
   ],
   [
    "The forgiveness of pilgrimage",
-   "Whoever performs pilgrimage for Allah without obscenity or disobedience returns (pure) as the day his mother bore him."
+   "Whoever performs pilgrimage for Allah without obscenity or disobedience returns (pure) as on the day his mother bore him."
   ],
   [
    "Lying about the Prophet ﷺ",
@@ -257,7 +257,7 @@
     ],
     [
      "5. Belief in the Last Day",
-     "The resurrection, the judgement, Paradise and Hell."
+     "The resurrection, the judgment, Paradise and Hell."
     ],
     [
      "6. Belief in destiny (Qadar)",
@@ -329,7 +329,7 @@
     ],
     [
      "The 8 recipients",
-     "The poor, the needy, those who collect it, those whose hearts are to be reconciled, the freeing of slaves, those in debt, the cause of Allah, and the traveller (Surah At-Tawba 9:60)."
+     "The poor, the needy, those who collect it, those whose hearts are to be reconciled, the freeing of slaves, those in debt, the cause of Allah, and the traveler (Surah At-Tawba 9:60)."
     ]
    ],
    "hadith": "Islam is built upon five pillars... and the payment of Zakat."
@@ -407,8 +407,8 @@
    "hadith": "Whoever says “Subhan Allah wa bi-hamdih” a hundred times in the morning and in the evening, no one will come on the Day of Resurrection with anything better."
   },
   "dua": {
-   "titre": "Du'a — invocation",
-   "intro": "Du'a (invocation) is the essence of worship: turning directly to Allah to ask of Him. It has conditions for being accepted, and special times.",
+   "titre": "Du'a — supplication",
+   "intro": "Du'a (supplication) is the essence of worship: turning directly to Allah to ask of Him. It has conditions for being accepted, and special times.",
    "s": [
     [
      "Allah answers",
@@ -567,12 +567,12 @@
    "Authenticated by the great Ibn Hajar"
   ],
   "hadith/Al-Adab al-Mufrad": [
-   "Collection of hadiths on behavior, respect for parents, kindness to neighbors, anger management, etc.",
+   "Bukhari's collection specifically on good manners, social behavior and everyday Muslim ethics.",
    "Authentic — by al-Bukhari"
   ],
   "hadith/Nukhbat al-Fikr": [
-   "Fundamental manual of hadith science: classification of hadiths (Sahih, Hasan, Da'if), types of defects, verification rules.",
-   "Universal methodological reference"
+   "Reference manual on the science of hadith (Mustalah): how to classify, verify and understand degrees of authenticity.",
+   "Major methodological reference"
   ],
   "hadith/Irwa al-Ghalil": [
    "Modern verification of thousands of hadiths with detailed and argued authenticity judgment.",
@@ -580,23 +580,23 @@
   ],
   "hadith/Sahih Ibn Khuzayma": [
    "Collection of rigorously authentic hadiths, renowned for its great selectivity. The author was nicknamed Imam of imams.",
-   "Very authentic - high standards"
+   "Very authentic — high standards"
   ],
   "hadith/Sahih Ibn Hibban": [
    "Vast collection of authentic hadiths organized according to a unique method by themes of faith and practice.",
-   "Authentic - recognized reference"
+   "Authentic — recognized reference"
   ],
   "hadith/Mustadrak al-Hakim": [
    "Collection of authentic hadiths according to the criteria of Bukhari and Muslim that they did not include. To cross-check with verifications.",
    "Authentic, to verify case by case"
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
-   "Immense collection of legal hadiths supporting the Shafi'i school, very documented with chains.",
+   "Immense collection of legal hadiths supporting the Shafi'i school, well documented with chains.",
    "Major reference in hadith Fiqh"
   ],
   "hadith/Sunan ad-Darimi": [
    "Ancient collection of hadiths and sayings of the Companions, close to the six canonical ones in quality.",
-   "Very reliable - ancient"
+   "Very reliable — ancient"
   ],
   "hadith/Musannaf Abd ar-Razzaq": [
    "One of the oldest collections, containing hadiths and opinions of the Companions and Successors with chains.",
@@ -608,7 +608,7 @@
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "The 40 (42) hadiths that summarize the foundations of Islam, memorized worldwide. Each hadith is a pillar.",
-   "Authentic - universal reference"
+   "Authentic — universal reference"
   ],
   "fiqh/Al-Hidaya (Hanafite)": [
    "The reference manual of the Hanafi school, the most widespread in the world (Turkey, Central Asia, Indian subcontinent).",
@@ -659,7 +659,7 @@
    "Shafi'i pillar"
   ],
   "fiqh/Zad al-Mustaqni": [
-   "Concise manual of Hanbali Fiqh, widely studied and commented in schools.",
+   "Concise manual of Hanbali Fiqh, widely studied and commented on in schools.",
    "Hanbali reference"
   ],
   "fiqh/Al-Ashbah wa an-Naza'ir": [
@@ -715,7 +715,7 @@
    "Major classic — verify some hadiths"
   ],
   "akhlaq/Makarim al-Akhlaq": [
-   "Collection of hadiths on the noble characters that the Prophet ﷺ came to perfect.",
+   "Collection of hadiths on the noble character that the Prophet ﷺ came to perfect.",
    "Thematic collection on ethics"
   ],
   "akhlaq/Kitab az-Zuhd": [
@@ -747,19 +747,19 @@
    "Foundation of hadith sciences"
   ],
   "isnad/Tahdhib al-Kamal": [
-   "Biographical dictionary in 35 volumes of all the narrators of the 6 canonical books. Allows verification of each reporter's reliability.",
+   "Biographical dictionary in 35 volumes of all the narrators of the 6 canonical books. Allows verification of each narrator's reliability.",
    "Major encyclopedia of narrators"
   ],
   "isnad/Mizan al-I'tidal": [
    "Critical dictionary of weak or contested narrators. Essential tool for detecting problematic hadiths.",
-   "Critical reference of reporters"
+   "Critical reference on narrators"
   ],
   "isnad/Taqrib at-Tahdhib": [
    "Practical summary giving concise judgment on each narrator (reliable, truthful, weak...). Widely used by researchers.",
    "Quick verification tool"
   ],
   "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
-   "Fundamental treatise on the rules of transmission and acceptance of hadiths, and the conditions of a reliable reporter.",
+   "Fundamental treatise on the rules of transmission and acceptance of hadiths, and the conditions of a reliable narrator.",
    "Foundation of transmission science"
   ],
   "isnad/Irwa al-Ghalil": [

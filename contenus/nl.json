@@ -17,7 +17,7 @@
   "bm": "Sahih (authentiek - overgeleverd door Boekhari en Moeslim)",
   "sahih": "Sahih",
   "albani": "Sahih (authentiek verklaard door al-Albani)",
-  "mutawatir": "Moetawatir (overgeleverd door zeer veel vertellers)",
+  "mutawatir": "Moetawatir (door zeer veel overleveraars doorgegeven)",
   "tirmidhi": "Sahih (hasan volgens at-Tirmidhi)",
   "hasan": "Hasan (goed)"
  },
@@ -32,7 +32,7 @@
  },
  "rubriques": {
   "aqida": "Geloofsleer",
-  "akhlaq": "Karakter",
+  "akhlaq": "Gedrag",
   "fiqh": "Fikh",
   "isnad": "Hadithwetenschap",
   "tibb": "Profetische geneeskunde",
@@ -42,7 +42,7 @@
  "mots": {
   "prophete": "Profeet ﷺ",
   "jibril": "Profeet ﷺ (hadith van Djibriel)",
-  "compagnons": "meerdere metgezellen (hadith moetawatir)",
+  "compagnons": "meerdere metgezellen (moetawatir-hadith)",
   "et": "{a} en {b}",
   "m": "{x} (r.a.)",
   "f": "{x} (r.a.)",
@@ -84,7 +84,7 @@
   "Tafsir al-Jalalayn": "Tafsir al-Djalalayn",
   "Al-Mahalli et as-Suyuti": "Al-Mahalli en as-Soeyoeti",
   "Asbab an-Nuzul (al-Wahidi)": "Asbab an-Noezoel (al-Wahidi)",
-  "Ahkam al-Quran (al-Jassas)": "Ahkam al-Koran (al-Djassas)",
+  "Ahkam al-Quran (al-Jassas)": "Ahkam al-Qoer'an (al-Djassas)",
   "Al-Jassas": "Al-Djassas",
   "Sira Ibn Hicham": "Sira van Ibn Hisham",
   "Ibn Hicham": "Ibn Hisham",
@@ -166,11 +166,11 @@
  "hadiths": [
   [
    "De intentie (niyya)",
-   "De daden zijn slechts naar de intenties, en ieder mens krijgt slechts wat hij heeft beoogd."
+   "De daden worden slechts naar de intenties beoordeeld, en ieder mens krijgt slechts wat hij heeft beoogd."
   ],
   [
    "De zuilen van de islam",
-   "De islam is gebouwd op vijf dingen: getuigen dat er geen god is dan Allah en dat Mohammed de boodschapper van Allah is, het gebed verrichten, de zakat geven, de hadj en het vasten in de ramadan."
+   "De islam is gebouwd op vijf dingen: getuigen dat er geen god is dan Allah en dat Mohammed de Boodschapper van Allah is, het gebed verrichten, de zakat geven, de hadj en het vasten in de ramadan."
   ],
   [
    "De zuilen van het geloof (iman)",
@@ -362,11 +362,11 @@
    "s": [
     [
      "De betekenis",
-     "Getuigen dat niemand het waard is aanbeden te worden behalve Allah, en dat Mohammed ﷺ Zijn boodschapper is."
+     "Getuigen dat niemand het waard is aanbeden te worden behalve Allah, en dat Mohammed ﷺ Zijn Boodschapper is."
     ],
     [
      "De voorwaarden",
-     "Kennis, zekerheid, aanvaarding, overgave, oprechtheid, waarachtigheid en liefde. Je spreekt haar niet alleen uit, je leeft haar."
+     "Kennis, zekerheid, aanvaarding, overgave, oprechtheid, waarachtigheid en liefde. Je spreekt haar niet alleen uit, je moet er ook naar leven."
     ],
     [
      "Wat ze vraagt",
@@ -396,7 +396,7 @@
    "s": [
     [
      "De 5 gebeden",
-     "Fadjr (dageraad, 2 rak'a), Dhohr (middag, 4), Asr (namiddag, 4), Maghrib (zonsondergang, 3), Isha (nacht, 4)."
+     "Fadjr (dageraad, 2 rak'a), Dhuhr (middag, 4), Asr (namiddag, 4), Maghrib (zonsondergang, 3), Isha (nacht, 4)."
     ],
     [
      "Het fundament",
@@ -430,7 +430,7 @@
    "s": [
     [
      "De verplichting",
-     "Het vasten in de ramadan is verplicht voor elke volwassen moslim die ertoe in staat is."
+     "Het vasten in de ramadan is verplicht voor elke moslim vanaf de puberteit die ertoe in staat is."
     ],
     [
      "Wat het vasten verbreekt",
@@ -453,7 +453,7 @@
     ],
     [
      "De belangrijkste riten",
-     "De ihram (gewijde staat), de tawaf (7 rondes om de Kaaba), de sa'i (tussen as-Safa en al-Marwa), het staan op Arafat (de grootste zuil), Moezdalifa, de steniging en het offer."
+     "De ihram (gewijde staat), de tawaf (7 ronden om de Kaaba), de sa'i (tussen as-Safa en al-Marwa), het staan op Arafat (de grootste zuil), Moezdalifa, het werpen van de steentjes en het offer."
     ],
     [
      "De beloning",
@@ -497,7 +497,7 @@
    "hadith": "Wie 's ochtends en 's avonds honderd keer ‘Soebhan Allah wa bihamdih’ zegt: niemand komt (op de Dag der Opstanding) met iets beters."
   },
   "dua": {
-   "titre": "Doea — Allah vragen",
+   "titre": "Doe'a — Allah vragen",
    "intro": "De smeekbede is het hart van de aanbidding: je rechtstreeks tot Allah wenden en Hem vragen. Ze heeft voorwaarden voor verhoring en bijzondere momenten.",
    "s": [
     [
@@ -517,7 +517,7 @@
   },
   "prophet": {
    "titre": "De Profeet Mohammed ﷺ",
-   "intro": "Mohammed ﷺ (571-632) is de laatste van de profeten, gezonden als barmhartigheid voor de werelden. Zijn leven en karakter zijn het volmaakte voorbeeld voor elke moslim.",
+   "intro": "Mohammed ﷺ (571–632) is de laatste van de profeten, gezonden als barmhartigheid voor de werelden. Zijn leven en karakter zijn het volmaakte voorbeeld voor elke moslim.",
    "s": [
     [
      "Zijn boodschap",
@@ -554,7 +554,7 @@
   ],
   "coran/Riwayat Hafs": [
    "De meest verspreide lezing (qira'a) van de Koran in de moslimwereld van nu, overgeleverd van imam Asim via Hafs. In deze lezing zijn de meeste gedrukte Korans gezet.",
-   "Moetawatir-overlevering (zeer veel vertellers) — volstrekt authentiek"
+   "Moetawatir-overlevering (zeer veel overleveraars) — volstrekt authentiek"
   ],
   "coran/Riwayat Warsh": [
    "Een lezing die verspreid is in Noord- en West-Afrika, overgeleverd van imam Nafi via Warsh. Verschilt van Hafs in enkele uitspraken, zonder ooit de betekenis te veranderen.",
@@ -585,7 +585,7 @@
    "Zeer betrouwbaar — kritische selectie van bronnen"
   ],
   "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
-   "Bekroonde moderne biografie, helder en goed opgebouwd. Winnaar van de prijs van de Moslim Wereldliga. Ideaal om het leven van de Profeet ﷺ te leren kennen.",
+   "Bekroonde moderne biografie, helder en goed opgebouwd. Winnaar van de prijs van de Islamitische Wereldliga. Ideaal om het leven van de Profeet ﷺ te leren kennen.",
    "Aanbevolen voor iedereen — modern en toegankelijk"
   ],
   "sira/Zad al-Ma'ad": [
@@ -749,7 +749,7 @@
    "Sjafiitische pijler"
   ],
   "fiqh/Zad al-Mustaqni": [
-   "Beknopt handboek van de hanbalitische fikh, veel bestudeerd en becommentarieerd.",
+   "Beknopt handboek van de hanbalitische fikh, op de scholen veel bestudeerd en becommentarieerd.",
    "Hanbalitisch naslagwerk"
   ],
   "fiqh/Al-Ashbah wa an-Naza'ir": [
@@ -801,7 +801,7 @@
    "Authentiek — door al-Boekhari"
   ],
   "akhlaq/Ihya' Ulum ad-Din": [
-   "Meesterwerk over spiritualiteit en het zuiveren van de ziel. Verbindt uiterlijke aanbidding met innerlijke oprechtheid. Met onderscheid te lezen vanwege enkele zwakke hadiths.",
+   "Meesterwerk over spiritualiteit en het zuiveren van de ziel. Verbindt uiterlijke aanbidding met innerlijke oprechtheid. Kritisch te lezen vanwege enkele zwakke hadiths.",
    "Grote klassieker — controleer sommige hadiths"
   ],
   "akhlaq/Makarim al-Akhlaq": [

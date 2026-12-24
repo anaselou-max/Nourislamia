@@ -14,7 +14,7 @@
   "20-21": "XXe-XXIe siècle"
  },
  "degres": {
-  "bm": "Sahih (authentique - rapporté par Bukhari et Muslim)",
+  "bm": "Sahih (authentique — rapporté par Bukhari et Muslim)",
   "sahih": "Sahih",
   "albani": "Sahih (authentifié par al-Albani)",
   "mutawatir": "Mutawatir (transmission massive)",
@@ -68,11 +68,11 @@
   ],
   [
    "Les piliers de la foi (Iman)",
-   "(La foi c'est) que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers, au Jour dernier, et que tu croies au destin, en son bien et son mal."
+   "(La foi, c'est) que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers, au Jour dernier, et que tu croies au destin, en son bien et son mal."
   ],
   [
-   "Le bon comportement (Ihsan)",
-   "(L'excellence c'est) que tu adores Allah comme si tu Le voyais, car si tu ne Le vois pas, Lui te voit."
+   "L'excellence (Ihsan)",
+   "(L'excellence, c'est) que tu adores Allah comme si tu Le voyais, car si tu ne Le vois pas, Lui te voit."
   ],
   [
    "La parole de bien",
@@ -237,7 +237,7 @@
     ],
     [
      "4. Croire en Ses messagers",
-     "De Adam à Muhammad ﷺ, le dernier des prophètes."
+     "D'Adam à Muhammad ﷺ, le dernier des prophètes."
     ],
     [
      "5. Croire au Jour dernier",
@@ -248,7 +248,7 @@
      "Le bon et le mauvais, tout vient d'Allah selon Sa sagesse."
     ]
    ],
-   "hadith": "(La foi c'est) que tu croies en Allah, Ses anges, Ses Livres, Ses messagers, au Jour dernier, et que tu croies au destin, en son bien et son mal."
+   "hadith": "(La foi, c'est) que tu croies en Allah, Ses anges, Ses Livres, Ses messagers, au Jour dernier, et que tu croies au destin, en son bien et son mal."
   },
   "chahada": {
    "titre": "La Chahada — l'attestation de foi",
@@ -260,7 +260,7 @@
     ],
     [
      "Ses conditions",
-     "La science, la certitude, l'acceptation, la soumission, la sincérité, la véracité et l'amour. Elle ne se limite pas à la prononcer, il faut la vivre."
+     "La science, la certitude, l'acceptation, la soumission, la sincérité, la véracité et l'amour. Il ne suffit pas de la prononcer, il faut la vivre."
     ],
     [
      "Ses exigences",
@@ -305,11 +305,11 @@
    "s": [
     [
      "Le nisab (seuil)",
-     "La Zakat est due quand la richesse atteint le nisab : l'équivalent de 85g d'or (ou 595g d'argent), conservé pendant une année lunaire complète."
+     "La Zakat est due quand la richesse atteint le nisab : l'équivalent de 85 g d'or (ou 595 g d'argent), conservé pendant une année lunaire complète."
     ],
     [
      "Le montant",
-     "2,5% sur l'or, l'argent et l'argent liquide épargné pendant un an. Des taux différents s'appliquent au bétail et aux récoltes."
+     "2,5 % sur l'or, l'argent et l'argent liquide épargné pendant un an. Des taux différents s'appliquent au bétail et aux récoltes."
     ],
     [
      "Les 8 bénéficiaires",
@@ -320,7 +320,7 @@
   },
   "sawm": {
    "titre": "Le Sawm — le jeûne du Ramadan",
-   "intro": "Le jeûne (Sawm) du mois de Ramadan est le quatrième pilier de l'Islam : s'abstenir de manger, boire et des rapports conjugaux, de l'aube au coucher du soleil.",
+   "intro": "Le jeûne (Sawm) du mois de Ramadan est le quatrième pilier de l'Islam : s'abstenir de manger, de boire et d'avoir des rapports conjugaux, de l'aube au coucher du soleil.",
    "s": [
     [
      "L'obligation",
@@ -448,11 +448,11 @@
   ],
   "coran/Riwayat Hafs": [
    "La lecture (Qira'a) du Coran la plus répandue dans le monde musulman aujourd'hui, transmise de l'imam Asim via Hafs. C'est celle qu'on trouve dans la majorité des Corans imprimés.",
-   "Transmission Mutawatir (par masse) — authentique absolu"
+   "Transmission Mutawatir (par masse) — absolument authentique"
   ],
   "coran/Riwayat Warsh": [
    "Lecture répandue en Afrique du Nord et de l'Ouest, transmise de l'imam Nafi via Warsh. Diffère de Hafs par certaines prononciations, sans jamais changer le sens.",
-   "Transmission Mutawatir — authentique absolu"
+   "Transmission Mutawatir — absolument authentique"
   ],
   "coran/Tafsir al-Baghawi": [
    "Exégèse par la transmission (bil-ma'thur), claire et fiable, très appréciée pour sa modération et sa rigueur.",
@@ -479,7 +479,7 @@
    "Très fiable — tri critique des sources"
   ],
   "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
-   "Biographie moderne primée, claire et bien organisée. A remporté le prix de la Ligue Islamique Mondiale. Idéale pour découvrir la vie du Prophète ﷺ.",
+   "Biographie moderne primée, claire et bien organisée. A remporté le prix de la Ligue islamique mondiale. Idéale pour découvrir la vie du Prophète ﷺ.",
    "Recommandée pour tous — moderne et accessible"
   ],
   "sira/Zad al-Ma'ad": [
@@ -527,7 +527,7 @@
    "Canonique — précieux pour le degré des hadiths"
   ],
   "hadith/Sunan an-Nasa'i": [
-   "Réputé pour la rigueur dans le tri des narrateurs. Le plus exigeant des Sunan après les deux Sahih.",
+   "Réputé pour la rigueur dans le tri des rapporteurs. Le plus exigeant des Sunan après les deux Sahih.",
    "Canonique — grande rigueur"
   ],
   "hadith/Sunan Ibn Majah": [
@@ -563,12 +563,12 @@
    "Vérification contemporaine de référence"
   ],
   "hadith/Sahih Ibn Khuzayma": [
-   "Recueil de hadiths rigoureusement authentiques, réputé pour sa grande exigence dans la sélection. L'auteur surnommé Imam des imams.",
-   "Très authentique - haute exigence"
+   "Recueil de hadiths rigoureusement authentiques, réputé pour sa grande exigence dans la sélection. L'auteur est surnommé Imam des imams.",
+   "Très authentique — haute exigence"
   ],
   "hadith/Sahih Ibn Hibban": [
    "Vaste recueil de hadiths authentiques organisé selon une méthode unique par thèmes de foi et de pratique.",
-   "Authentique - référence reconnue"
+   "Authentique — référence reconnue"
   ],
   "hadith/Mustadrak al-Hakim": [
    "Recueil des hadiths authentiques selon les critères de Bukhari et Muslim qu'ils n'ont pas inclus. À croiser avec les vérifications.",
@@ -580,7 +580,7 @@
   ],
   "hadith/Sunan ad-Darimi": [
    "Recueil ancien de hadiths et de paroles des Compagnons, proche des six canoniques par sa qualité.",
-   "Très fiable - ancien"
+   "Très fiable — ancien"
   ],
   "hadith/Musannaf Abd ar-Razzaq": [
    "L'un des plus anciens recueils, contenant hadiths et avis des Compagnons et Successeurs avec chaînes.",
@@ -592,7 +592,7 @@
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "Les 40 (42) hadiths qui résument les fondements de l'Islam, mémorisés dans le monde entier. Chaque hadith est un pilier.",
-   "Authentique - référence universelle"
+   "Authentique — référence universelle"
   ],
   "fiqh/Al-Hidaya (Hanafite)": [
    "Le manuel de référence de l'école Hanafite, la plus répandue au monde (Turquie, Asie centrale, sous-continent indien).",
@@ -660,7 +660,7 @@
   ],
   "aqida/Al-Aqida at-Tahawiyya": [
    "Résumé de la croyance sunnite accepté par la grande majorité des savants à travers les siècles. Texte de référence enseigné partout.",
-   "Consensus quasi-unanime des savants"
+   "Consensus quasi unanime des savants"
   ],
   "aqida/As-Sanusiyya": [
    "Traité de croyance de l'école Ash'arite, très répandu en Afrique du Nord et de l'Ouest. Aborde les attributs d'Allah par la raison et la révélation.",
@@ -707,7 +707,7 @@
    "Authentique — par l'imam Ahmad"
   ],
   "akhlaq/Riyad as-Salihin (Akhlaq)": [
-   "Les chapitres sur le comportement et l'éthique tirés du célèbre recueil de hadiths authentiques de an-Nawawi.",
+   "Les chapitres sur le comportement et l'éthique tirés du célèbre recueil de hadiths authentiques d'an-Nawawi.",
    "Authentique et très recommandé"
   ],
   "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
@@ -731,15 +731,15 @@
    "Fondement des sciences du hadith"
   ],
   "isnad/Tahdhib al-Kamal": [
-   "Dictionnaire biographique en 35 volumes de tous les narrateurs des 6 livres canoniques. Permet de vérifier la fiabilité de chaque rapporteur.",
-   "Encyclopédie majeure des narrateurs"
+   "Dictionnaire biographique en 35 volumes de tous les rapporteurs des 6 livres canoniques. Permet de vérifier la fiabilité de chaque rapporteur.",
+   "Encyclopédie majeure des rapporteurs"
   ],
   "isnad/Mizan al-I'tidal": [
-   "Dictionnaire critique des narrateurs faibles ou contestés. Outil essentiel pour détecter les hadiths problématiques.",
+   "Dictionnaire critique des rapporteurs faibles ou contestés. Outil essentiel pour détecter les hadiths problématiques.",
    "Référence critique des rapporteurs"
   ],
   "isnad/Taqrib at-Tahdhib": [
-   "Résumé pratique donnant le jugement concis sur chaque narrateur (fiable, véridique, faible...). Très utilisé par les chercheurs.",
+   "Résumé pratique donnant le jugement concis sur chaque rapporteur (fiable, véridique, faible...). Très utilisé par les chercheurs.",
    "Outil de vérification rapide"
   ],
   "isnad/Al-Kifaya fi Ilm ar-Riwaya": [

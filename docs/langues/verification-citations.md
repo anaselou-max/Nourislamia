@@ -40,6 +40,8 @@ Les 24 autres sont conformes à la référence indiquée.
 | Riwayat Warsh | Bukhari 4991, Umar, « أُنْزِلَ القُرْآنُ عَلَى سَبْعَةِ أَحْرُفٍ » | Bukhari 4991 est d'Ibn Abbas ; celui de Umar est 4992. La formule exacte est dans An-Nasa'i 940. |
 | Tahqiq al-Arnaout | Tirmidhi 2657 | La formule exacte est dans Ibn Majah 232 ; Tirmidhi 2657 dit « سَمِعَ مِنَّا شَيْئًا فَبَلَّغَهُ كَمَا سَمِعَ ». |
 | Al-Mudawwana | « الْمَدِينَةُ تَنْفِي خَبَثَهَا » | Le hadith dit « الْمَدِينَةُ كَالْكِيرِ تَنْفِي خَبَثَهَا » (Bukhari 1883, Muslim 1383). |
+| Zad al-Ma'ad | Le sens finit par « Mais j'interdis à ma communauté la cautérisation. » | Ces mots sont bien dans le hadith (Bukhari 5681), mais l'extrait arabe affiché s'arrête avant. Compléter l'arabe ou retirer la phrase, dans toutes les langues. |
+| Musnad Ahmad | Le sens donne le hadith entier : « … Soyez miséricordieux envers ceux qui sont sur terre… » | L'extrait arabe affiché n'en montre que le début. |
 | Bidayat al-Mujtahid | « وَاخْتِلَافُ أُمَّتِي رَحْمَةٌ » | Absent de tous les recueils de la base. Les spécialistes du hadith ne lui connaissent pas de chaîne établie : à ne pas présenter comme une parole prophétique. |
 
 ## Avis présentés comme un fait

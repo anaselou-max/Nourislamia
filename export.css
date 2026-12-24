@@ -93,7 +93,8 @@ h2,h3,h4,h5{font-family:var(--read);font-weight:600;text-wrap:balance}
 .reponse :is(h2,h3,h4,h5):lang(ur){line-height:2.1}
 .sous{margin-top:1.4em!important}
 hr{border:0;border-top:1px solid var(--line-2);width:3.5rem;margin:1.8em auto!important}
-ul,ol{padding-inline-start:1.4em}
+ul{padding-inline-start:1.4em}
+ol{padding-inline-start:2.3em} /* la place de deux chiffres : le PDF coupe ce qui dépasse du bord */
 ol:lang(fa){list-style-type:persian}
 ol:lang(bn){list-style-type:bengali}
 li+li{margin-top:.45em}

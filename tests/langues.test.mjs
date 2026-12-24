@@ -79,6 +79,8 @@ test('un bouton sans mot visible porte un nom, dans chaque langue ; la fenêtre 
 });
 test('les numéros mis par la feuille de style suivent les chiffres de la langue', () => {
   for (const c of CODES) if (N.LANGUES[c].chiffres) for (const f of ['hajj.css', 'export.css']) assert.match(lire(f), new RegExp(`:lang\\(${c}\\)[^{]*\\{[^}]*${{ fa: 'persian', bn: 'bengali' }[c]}`), f + ' ' + c);
+  // Dans le PDF, ce qui dépasse du bord est coupé : la marge d'une liste numérotée doit loger deux chiffres (« 10. »)
+  assert.ok(Number(lire('export.css').match(/^ol\{padding-inline-start:([\d.]+)em\}/m)?.[1]) >= 2.2, 'numéros coupés à partir de 10');
 });
 test('les 114 sourates portent un nom et un sens dans chaque langue, dans son écriture', () => {
   const ECRITURE = { ur: 'Arabic', fa: 'Arabic', bn: 'Bengali', hi: 'Devanagari', ru: 'Cyrillic', 'zh-Hans': 'Han', 'zh-Hant': 'Han' };

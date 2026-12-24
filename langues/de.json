@@ -67,7 +67,7 @@
   "fiqh": "Fiqh & Urteile",
   "aqida": "Aqida & Glaube",
   "akhlaq": "Akhlaq & Charakter",
-  "tibb": "Medizin des Propheten",
+  "tibb": "Prophetische Medizin",
   "isnad": "Isnad & Echtheit"
  },
  "minis": [
@@ -111,7 +111,7 @@
    "Ethik · Läuterung der Seele"
   ],
   [
-   "Medizin des Propheten",
+   "Prophetische Medizin",
    "Heilmittel · Hygiene · Heilung"
   ],
   [
@@ -127,14 +127,14 @@
   "Die 6 Säulen des Glaubens und ihre authentischen Belege",
   "Die Schahada — ihre tiefe Bedeutung, Bedingungen und Anforderungen",
   "Die 99 Namen Allahs mit Belegen aus dem Koran",
-  "Die Schahada — Glaubensbekenntnis, erste Säule des Islam",
+  "Die Schahada — Glaubenszeugnis, erste Säule des Islam",
   "Das Gebet — die 5 Gebete nach der Sunna verrichten",
   "Die Zakat — Bedingungen, Nisab und Höhe nach den 4 Rechtsschulen",
   "Das Fasten — was es ungültig macht, mit authentischen Belegen",
   "Der Haddsch — alle Riten und ihre Bedingungen",
   "Der Wudu — alle Schritte nach der authentischen Sunna",
   "Morgen- und Abend-Adhkar mit vollständigem Isnad",
-  "Wie man Dua macht — Bedingungen und gesegnete Zeiten",
+  "Wie man Du'a macht — Bedingungen und gesegnete Zeiten",
   "Wer ist der Prophet Muhammad ﷺ — sein Leben und sein Charakter"
  ],
  "catIntros": {
@@ -167,7 +167,7 @@
    "Verhalten und Ethik nach der Sunna."
   ],
   "tibb": [
-   "Medizin des Propheten",
+   "Prophetische Medizin",
    "Heilmittel und Gesundheitsratschläge des Propheten ﷺ."
   ],
   "isnad": [
@@ -252,7 +252,7 @@
    "Makkah": "Umm al-Qura (Saudi-Arabien)",
    "Karachi": "Karatschi (Pakistan)",
    "Tehran": "Teheran",
-   "Jafari": "Dschaʿfari (Schia)"
+   "Jafari": "Dscha'fari (schiitisch)"
   },
   "asrLabel": "Rechtsschule (Asr)",
   "standard": "Standard (Schafi'i)",
@@ -405,7 +405,7 @@
   "toutSup": "Alle löschen",
   "supR": "Suche löschen",
   "supRok": "Suche gelöscht",
-  "viderT": "Letzte Suchen leeren?",
+  "viderT": "Letzte Suchen löschen?",
   "viderD": "Gelöscht wird: {c}. Was du in einem Ordner abgelegt hast, bleibt dort.",
   "viderOk": "Letzte Suchen gelöscht",
   "existe": "Diesen Namen gibt es hier schon. Wähle einen anderen.",

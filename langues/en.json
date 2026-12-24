@@ -49,7 +49,7 @@
  "subT": "عِلْم — knowledge",
  "wAr": "عِلْم — authentic knowledge",
  "desc": "Ask your question about Islam. <strong>Nour</strong> answers with exact sources, authenticity degrees and <strong>complete transmission chains</strong> — that you can verify yourself.",
- "verify": "Every answer is verifiable by yourself",
+ "verify": "You can verify every answer yourself",
  "sugLabel": "Where to begin",
  "dom": "Domains",
  "status": "{n} authentic sources",
@@ -128,9 +128,9 @@
   "The Shahada — its deep meaning, conditions and requirements",
   "Allah's 99 Names with their Quranic proofs",
   "The Shahada — the testimony of faith, first pillar of Islam",
-  "The Salat — how to pray the 5 prayers according to the Sunnah",
-  "The Zakat — conditions, nisab and amounts for the 4 schools",
-  "The Sawm — what invalidates the fast with authentic proofs",
+  "Salat — how to pray the 5 prayers according to the Sunnah",
+  "Zakat — conditions, nisab and amounts for the 4 schools",
+  "Sawm — what invalidates the fast with authentic proofs",
   "The Hajj — complete rites and their conditions",
   "Wudu — complete steps according to the authentic Sunnah",
   "Morning and evening Dhikr with complete Isnad",
@@ -467,9 +467,9 @@
   "savSynthese": "Summary written by Nour, an AI",
   "savCitations": "Quotations from the works",
   "savEdition": "Verses numbered according to the Hafs reading (Madinah mushaf).",
-  "absente": "No published and authorised translation of the meaning of the verses is available here in {l}. Choose another edition.",
+  "absente": "No published and authorized translation of the meaning of the verses is available here in {l}. Choose another edition.",
   "consulter": "Read an edition in {l} on QuranEnc.com",
-  "remplace": "No authorised edition in {l} yet: meaning given in {m}."
+  "remplace": "No authorized edition in {l} yet: meaning given in {m}."
  },
  "rites": {
   "titre": "Hajj and Umrah"

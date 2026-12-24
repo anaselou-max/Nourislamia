@@ -28,7 +28,7 @@
   "it": "Italiaans"
  },
  "etats": {
-  "relecture": "Wacht op nazicht",
+  "relecture": "Wacht op controle",
   "ebauche": "Concept"
  },
  "avisEtat": "Deze vertaling is nog niet door een mens nagekeken. De Arabische tekst en de bronverwijzingen zijn bepalend.",
@@ -64,10 +64,10 @@
   "sira": "Sira van de Profeet ﷺ",
   "anbiya": "25 profeten",
   "hadith": "Hadith & Soenna",
-  "fiqh": "Fiqh & Regels",
+  "fiqh": "Fikh & Regels",
   "aqida": "Aqida & Geloof",
   "akhlaq": "Akhlaq & Gedrag",
-  "tibb": "Geneeskunde van de Profeet",
+  "tibb": "Profetische geneeskunde",
   "isnad": "Isnad & Authenticiteit"
  },
  "minis": [
@@ -76,7 +76,7 @@
   "Sira",
   "Profeten",
   "Hadith",
-  "Fiqh",
+  "Fikh",
   "Aqida",
   "Geneeskunde",
   "Isnad"
@@ -88,7 +88,7 @@
   ],
   [
    "Sira van de Profeet ﷺ",
-   "Ibn Hisham · Ibn Kathir · Ar-Rahiq al-Makhtum"
+   "Ibn Hisham · Ibn Kathir · Ar-Rahiq al-Makhtoem"
   ],
   [
    "25 profeten",
@@ -96,10 +96,10 @@
   ],
   [
    "Hadith & Soenna",
-   "Kutub as-Sitta · Volledige isnad, zelf na te gaan"
+   "Koetoeb as-Sitta · Volledige isnad, zelf na te gaan"
   ],
   [
-   "Fiqh van de 4 rechtsscholen",
+   "Fikh van de 4 rechtsscholen",
    "Hanafi · Maliki · Shafi'i · Hanbali"
   ],
   [
@@ -111,7 +111,7 @@
    "Ethiek · Zuivering van de ziel"
   ],
   [
-   "Geneeskunde van de Profeet",
+   "Profetische geneeskunde",
    "Geneesmiddelen · Hygiëne · Genezing"
   ],
   [
@@ -131,10 +131,10 @@
   "Het gebed — de 5 gebeden verrichten volgens de Soenna",
   "De zakat — voorwaarden, nisab en bedrag volgens de 4 rechtsscholen",
   "Het vasten — wat het ongeldig maakt, met authentieke bewijzen",
-  "De hadj — alle rituelen en hun voorwaarden",
+  "De hadj — alle riten en hun voorwaarden",
   "De woedoe — alle stappen volgens de authentieke Soenna",
   "Ochtend- en avondadhkar met volledige isnad",
-  "Hoe je doea doet — voorwaarden en gezegende momenten",
+  "Hoe je doe'a doet — voorwaarden en gezegende momenten",
   "Wie is de Profeet Mohammed ﷺ — zijn leven en zijn karakter"
  ],
  "catIntros": {
@@ -155,8 +155,8 @@
    "Woorden en daden van de Profeet ﷺ, met overleveringsketens die je kunt nagaan."
   ],
   "fiqh": [
-   "Fiqh",
-   "De fiqh van de 4 rechtsscholen, met hun bewijzen."
+   "Fikh",
+   "De fikh van de 4 rechtsscholen, met hun bewijzen."
   ],
   "aqida": [
    "Aqida",
@@ -167,7 +167,7 @@
    "Gedrag en ethiek volgens de Soenna."
   ],
   "tibb": [
-   "Geneeskunde van de Profeet",
+   "Profetische geneeskunde",
    "Geneesmiddelen en gezondheidsadviezen van de Profeet ﷺ."
   ],
   "isnad": [
@@ -179,8 +179,8 @@
  "askCatBtn": "Een vraag stellen over dit domein",
  "clickDetail": "Tik voor alle details en de isnad",
  "mTitle": "{n} gebruikte bronnen",
- "mDesc": "Bronnen die al 14 eeuwen door de grote geleerden van de islam worden erkend.",
- "dPresentation": "Voorstelling",
+ "mDesc": "Bronnen die al 14 eeuwen eensgezind door de grote geleerden van de islam worden erkend.",
+ "dPresentation": "Presentatie",
  "dMethod": "Methode & Authenticiteit",
  "dChain": "Overleveringsketen (isnad)",
  "dProof": "Bewijs uit de Soenna",
@@ -226,7 +226,7 @@
  "expVerify": "Elk antwoord komt uit authentieke bronnen (Koran, Soenna, erkende geleerden) met een isnad die je kunt nagaan.",
  "priere": {
   "title": "Gebedstijden",
-  "fajr": "Fajr",
+  "fajr": "Fadjr",
   "sunrise": "Zonsopgang",
   "dhuhr": "Dhuhr",
   "asr": "Asr",
@@ -406,7 +406,7 @@
   "toutSup": "Alles verwijderen",
   "supR": "Zoekopdracht verwijderen",
   "supRok": "Zoekopdracht verwijderd",
-  "viderT": "Recente zoekopdrachten leegmaken?",
+  "viderT": "Recente zoekopdrachten verwijderen?",
   "viderD": "Dit wordt verwijderd: {c}. Wat je in een map hebt bewaard, blijft daar.",
   "viderOk": "Recente zoekopdrachten verwijderd",
   "existe": "Deze naam bestaat hier al. Kies een andere.",
@@ -452,7 +452,7 @@
   "taille": "Vergroten of verkleinen",
   "altere": "Deze pagina komt niet overeen met de gecontroleerde tekst. Daarom wordt ze niet getoond.",
   "sens": "Vertaling van de betekenis van de verzen: {t}. Ze vervangt de Arabische tekst niet.",
-  "simple": "Eenvoudige uitleg van de verzen: At-Tafsir al-Muyassar, Koning Fahd-complex. Ze vervangt de tekst van de Koran niet.",
+  "simple": "Eenvoudige uitleg van de verzen: At-Tafsir al-Muyassar, Koning Fahd-complex. Deze uitleg vervangt de tekst van de Koran niet.",
   "source": "Bron: {s}",
   "edition": "{s}, versie {v}",
   "montrer": "Vers {n}, tonen op de pagina",
@@ -482,7 +482,7 @@
   "minute": "Te veel verzoeken na elkaar. Probeer het over een minuut opnieuw.",
   "jour": "Je hebt je daglimiet bereikt. Kom morgen terug.",
   "total": "De dienst heeft zijn daglimiet bereikt. Kom morgen terug.",
-  "long": "Je vraag is te lang. Maak ze korter.",
+  "long": "Je vraag is te lang. Maak die korter.",
   "panne": "De dienst is nu niet beschikbaar. Probeer het later opnieuw.",
   "pdfCompte": "Log in om de PDF te downloaden.",
   "pdfLimite": "Te veel PDF's na elkaar. Probeer het later opnieuw.",

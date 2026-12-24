@@ -75,7 +75,7 @@
   "Riwayat Warsh": "Riwayat Warsch",
   "Warsh": "Warsch",
   "Tafsir al-Jalalayn": "Tafsir al-Dschalalain",
-  "Ahkam al-Quran (al-Jassas)": "Ahkam al-Quran (al-Dschassas)",
+  "Ahkam al-Quran (al-Jassas)": "Ahkam al-Qur'an (al-Dschassas)",
   "Al-Jassas": "Al-Dschassas",
   "Ash-Shifa": "Asch-Schifa",
   "Ash-Shama'il al-Muhammadiyya": "Asch-Schama'il al-Muhammadiyya",
@@ -103,7 +103,24 @@
   "Mu'adh ibn Jabal": "Mu'adh ibn Dschabal",
   "Jabir": "Dschabir",
   "Abu Musa al-Ash'ari": "Abu Musa al-Asch'ari",
-  "al-A'mash": "al-A'masch"
+  "al-A'mash": "al-A'masch",
+  "Abu Hurayra": "Abu Huraira",
+  "Hafs ibn Sulayman": "Hafs ibn Sulaiman",
+  "Al-Hakim an-Naysaburi": "Al-Hakim an-Naisaburi",
+  "Abu Kurayb": "Abu Kuraib",
+  "Burayd": "Buraid",
+  "Sumayy": "Sumaiy",
+  "al-Humaydi": "al-Humaidi",
+  "al-Humaydi Abdullah ibn az-Zubayr": "al-Humaidi Abdullah ibn az-Zubair",
+  "Ubaydullah ibn Musa": "Ubaidullah ibn Musa",
+  "Ibn Khuzayma": "Ibn Khuzaima",
+  "Sahih Ibn Khuzayma": "Sahih Ibn Khuzaima",
+  "At-Tawhid (Ibn Khuzayma)": "At-Tawhid (Ibn Khuzaima)",
+  "Al-Bayhaqi": "Al-Baihaqi",
+  "Sunan al-Kubra (al-Bayhaqi)": "Sunan al-Kubra (al-Baihaqi)",
+  "Alqama ibn Waqqas al-Laythi": "Alqama ibn Waqqas al-Laithi",
+  "Muhammad ibn Ibrahim at-Taymi": "Muhammad ibn Ibrahim at-Taimi",
+  "Ibn Abi Zayd al-Qayrawani": "Ibn Abi Zaid al-Qairawani"
  },
  "hadiths": [
   [
@@ -308,7 +325,7 @@
     ],
     [
      "Ihre Bedingungen",
-     "Wissen, Gewissheit, Annahme, Ergebung, Aufrichtigkeit, Wahrhaftigkeit und Liebe. Man spricht sie nicht nur aus, man lebt sie."
+     "Wissen, Gewissheit, Annahme, Ergebung, Aufrichtigkeit, Wahrhaftigkeit und Liebe. Man spricht sie nicht nur aus, man muss sie auch leben."
     ],
     [
      "Was sie verlangt",
@@ -372,7 +389,7 @@
    "s": [
     [
      "Die Pflicht",
-     "Das Fasten im Ramadan ist für jeden erwachsenen Muslim Pflicht, der dazu in der Lage ist."
+     "Das Fasten im Ramadan ist für jeden Muslim ab der Pubertät Pflicht, der dazu in der Lage ist."
     ],
     [
      "Was das Fasten bricht",
@@ -406,7 +423,7 @@
   },
   "wudu": {
    "titre": "Wudu — die Waschung",
-   "intro": "Der Wudu ist die vorgeschriebene Reinigung vor dem Gebet. Allah hat ihn im Koran geboten, und der Prophet ﷺ hat gezeigt, wie er geht.",
+   "intro": "Der Wudu ist die vorgeschriebene Reinigung vor dem Gebet. Allah hat ihn im Koran geboten, und der Prophet ﷺ hat die einzelnen Schritte gezeigt.",
    "s": [
     [
      "Das Gebot des Korans",
@@ -433,13 +450,13 @@
     ],
     [
      "Die letzten 3 Suren",
-     "Al-Ichlas, al-Falaq und an-Nas, morgens und abends 3-mal gelesen, schützen vor allem Übel."
+     "Al-Ikhlas, al-Falaq und an-Nas, morgens und abends 3-mal gelesen, schützen vor allem Übel."
     ]
    ],
    "hadith": "Wer morgens und abends hundertmal „Subhan Allah wa bi-hamdih“ sagt, den übertrifft (am Tag der Auferstehung) niemand mit etwas Besserem."
   },
   "dua": {
-   "titre": "Dua — Allah bitten",
+   "titre": "Du'a — Allah bitten",
    "intro": "Das Bittgebet ist das Herz der Anbetung: sich direkt an Allah wenden und Ihn bitten. Es hat Bedingungen der Erhörung und besondere Zeiten.",
    "s": [
     [
@@ -459,7 +476,7 @@
   },
   "prophet": {
    "titre": "Der Prophet Muhammad ﷺ",
-   "intro": "Muhammad ﷺ (571-632) ist der letzte der Propheten, gesandt als Barmherzigkeit für die Welten. Sein Leben und sein Charakter sind das vollkommene Vorbild für jeden Muslim.",
+   "intro": "Muhammad ﷺ (571–632) ist der letzte der Propheten, gesandt als Barmherzigkeit für die Welten. Sein Leben und sein Charakter sind das vollkommene Vorbild für jeden Muslim.",
    "s": [
     [
      "Seine Botschaft",
@@ -691,7 +708,7 @@
    "Schafiitische Stütze"
   ],
   "fiqh/Zad al-Mustaqni": [
-   "Knappes Lehrbuch der hanbalitischen Rechtslehre, viel studiert und kommentiert.",
+   "Knappes Lehrbuch der hanbalitischen Rechtslehre, an den Schulen viel studiert und kommentiert.",
    "Hanbalitisches Standardwerk"
   ],
   "fiqh/Al-Ashbah wa an-Naza'ir": [
