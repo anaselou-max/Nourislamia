@@ -183,7 +183,11 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 #coran .cr-seuil h2{font:500 38px/1.15 var(--serif);letter-spacing:-.012em;word-spacing:0}
 #coran .cr-seuil .cr-plein{background:#103D35}
 #coran .cr-seuil .cr-plein:active{background:#0B2D27}
-#coran .cr-seuil{padding-top:14px;background:linear-gradient(rgba(var(--sol),0),rgba(var(--sol),.86) 30%)}
+#coran{--pierre:#E9E0D3;--sol:233,224,211}
+/* La pierre reste visible sous les commandes : un voile léger, juste assez pour lire */
+#coran:not(.large) .cr-seuil{padding-top:14px;background:linear-gradient(rgba(var(--sol),0),rgba(var(--sol),.42) 34%)}
+#coran .cr-seuil p{color:#37433F}
+#coran:not(.ouvert) .cr-haut{background:linear-gradient(rgba(var(--sol),.62),rgba(var(--sol),0))}
 /* Un dégradé, pas un aplat : sous une barre opaque, le navigateur cesse de peindre une bande du livre en haut */
 #coran:not(.large) .cr-bas{padding-top:46px;background:linear-gradient(rgba(var(--sol),.96),rgba(var(--sol),.985))}
 #coran:not(.large) .cr-fleche{top:auto;bottom:calc(var(--marge-b) + 66px);z-index:4;display:flex;align-items:center;gap:4px;width:auto;max-width:calc(50% - 8px);height:44px;margin:0;padding:0 10px;border:0;border-radius:var(--r);background:none;font-size:14px;color:#3B423C}
@@ -244,3 +248,5 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 }
 
 @media(prefers-reduced-motion:reduce){.cr,.cr *,.cr *::before{transition-duration:.01s!important;animation-duration:2.4s!important}}
+/* Sur ordinateur, le titre reste lisible devant les pores de la pierre */
+#coran.large.ouvert .cr-haut{background:linear-gradient(rgba(var(--sol),.9) 55%,rgba(var(--sol),0))}

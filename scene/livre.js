@@ -211,17 +211,33 @@ const LISERE = /* glsl */`
     SORTIE(mix(vec3(.72, .66, .54), vec3(.90, .85, .74), l) * mix(.94, .58, t) * (.88 + .12 * l))
   }`;
 
-// La table : une pierre calcaire mate. L'ombre est dense au contact, près du dos, puis se dissout.
+// La dalle : un travertin photographié, fixe, à l'échelle du livre (la photographie couvre 45 cm de pierre pour un livre de 20).
+// Son ombre suit ce qui est réellement au-dessus d'elle : le livre posé, la couverture qui pivote, la feuille en l'air.
+const DALLE = 2.25, ELAN = new Vector2(-LUMIERE.x / LUMIERE.z, -LUMIERE.y / LUMIERE.z);
 const PIERRE = /* glsl */`
-  uniform vec4 emprise; uniform sampler2D roche;
+  uniform vec4 emprise, volets[3]; uniform float demis[3]; uniform sampler2D roche; uniform vec2 elan;
   float boite(vec2 p, vec2 m, vec2 t) { vec2 v = abs(p - m) - t; return length(max(v, 0.)) + min(max(v.x, v.y), 0.); }
+  vec3 pan(vec2 u, float i, vec2 gx, vec2 gy) { return textureGrad(roche, vec2(u.x - .86 * i, u.y + .2 * mod(i, 2.)), gx, gy).rgb; }
+  vec3 dalle(vec2 u) {                                     // plus large que la photographie : deux pans décalés se fondent l'un dans l'autre, sans symétrie ni raccord visible
+    float i = floor(u.x / .86), b = 1. - smoothstep(0., .14, u.x - .86 * i); vec2 gx = dFdx(u), gy = dFdy(u);
+    vec3 c = pan(u, i, gx, gy); if (b > 0.) c = mix(c, pan(u, i - 1., gx, gy), b);
+    return pow(c, vec3(2.2));
+  }
+  float volet(vec2 p, vec4 q, float demi) {                // q : charnière et bord libre (x), puis leur hauteur au-dessus de la pierre
+    float a = q.x + elan.x * q.z, b = q.y + elan.x * q.w, s = abs(b - a) < .001 ? .5 : clamp((p.x - a) / (b - a), 0., 1.), z = mix(q.z, q.w, s), flou = .010 + .24 * z;
+    float x = smoothstep(min(a, b) - flou, min(a, b) + flou, p.x) * (1. - smoothstep(max(a, b) - flou, max(a, b) + flou, p.x));
+    return x * (1. - smoothstep(demi - flou, demi + flou, abs(p.y - elan.y * z))) * mix(.66, .34, clamp(z, 0., 1.));
+  }
   void main() {
-    vec2 p = vP.xy; vec3 c = pow(texture2D(roche, p * vec2(.40, .30) + vec2(.72, .5)).rgb, vec3(2.2)) * vec3(1.17, 1.155, 1.135);
-    vec2 m = (emprise.xy + emprise.zw) * .5, t = (emprise.zw - emprise.xy) * .5; float dos = smoothstep(emprise.x, emprise.z, p.x);
-    // La fenêtre est à gauche : l'ombre file à droite et un peu vers le bas, courte et dense au contact
-    float contact = max(boite(p, m + vec2(.010, -.010), t - .006), 0.), proche = max(boite(p, m + vec2(.050, -.030), t - .016), 0.), ample = max(boite(p, m + vec2(.14, -.09), t - .05), 0.);
-    float o = mix(.52, .74, dos) * exp(-contact / .013) + mix(.26, .52, dos) * exp(-proche / .040) + .20 * exp(-ample / .20);
-    c *= mix(vec3(1.), vec3(.115, .088, .066), clamp(o, 0., .94));
+    vec2 p = vP.xy; vec3 c = dalle(vec2(p.x + 1.60, (p.y + 1.22) * .75) / ${DALLE.toFixed(2)}) * vec3(1.07, 1.075, 1.085);
+    c *= 1.07 - .17 * smoothstep(-1.7, 1.9, dot(p - vec2(-.5, 0.), vec2(.66, -.60)));                              // la lumière vient du haut à gauche et faiblit doucement
+    vec2 m = (emprise.xy + emprise.zw) * .5, t = (emprise.zw - emprise.xy) * .5; float clair = 1.;
+    // Du contact au sommet du livre : l'ombre part fine et dense, puis s'étale vers la droite
+    for (int i = 0; i < 6; i++) { float z = (float(i) + .5) / 6. * 1.55 * ${(EPAIS + PLAT).toFixed(3)}, flou = .007 + .30 * z; clair *= 1. - .33 * (1. - .08 * float(i)) * (1. - smoothstep(-flou, flou, boite(p, m + elan * z, t))); }
+    float d = max(boite(p, m, t), 0.), abri = smoothstep(-.9, .5, dot(normalize(p - clamp(p, emprise.xy, emprise.zw) + vec2(1e-5)), normalize(elan)));
+    clair *= 1. - mix(.45, .88, abri) * exp(-d / .013);
+    for (int i = 0; i < 3; i++) if (demis[i] > 0.) clair *= 1. - volet(p, volets[i], demis[i]);
+    c *= mix(vec3(.135, .100, .072), vec3(1.), clamp(clair, 0., 1.));
     SORTIE(c)
   }`;
 
@@ -269,7 +285,7 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
     const t = img ? new Texture(img) : new DataTexture(new Uint8Array([...gris, 255]), 1, 1);
     Object.assign(t, { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, anisotropy: aniso, magFilter: LinearFilter, minFilter: img ? LinearMipmapLinearFilter : LinearFilter, generateMipmaps: !!img }); t.needsUpdate = true; return t;
   }
-  const peau = motif(matieres.plat, [38, 56, 45]), roche = motif(matieres.enduit, [219, 212, 201]), feuille = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]);
+  const peau = motif(matieres.plat, [38, 56, 45]), roche = motif(matieres.travertin, [222, 211, 196]), feuille = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]);
   const matiere = (fragment, uniforms, plus) => new ShaderMaterial({ vertexShader: SOMMET, fragmentShader: COMMUN + fragment, uniforms: { ...commun, ...uniforms }, ...plus });
   const papier = base => matiere(PAPIER, {
     recto: { value: vide }, verso: { value: vide }, ombre: { value: ombre }, double2: { value: 0 }, base: { value: base }, garde: { value: 0 }, largeur: { value: H / 1000 }, dore: { value: 1 },
@@ -277,7 +293,7 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
   }, { side: 2 });
   const h = H / 1000, livre = new Group(); scene.add(livre);
 
-  const uPierre = { emprise: { value: new Vector4(-1, -h / 2, 0, h / 2) }, roche: { value: roche } };
+  const uPierre = { emprise: { value: new Vector4(-1, -h / 2, 0, h / 2) }, roche: { value: roche }, elan: { value: ELAN }, volets: { value: [new Vector4(), new Vector4(), new Vector4()] }, demis: { value: [0, 0, 0] } };
   const table = new Mesh(new PlaneGeometry(14, 14), matiere(PIERRE, uPierre)); table.position.z = -EPAIS - PLAT - .001; scene.add(table);
 
   const fixeG = new Feuille(papier(1)), fixeD = new Feuille(papier(1));
@@ -478,7 +494,13 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
     commun.reflet.value.set(pointeur.x * .30 + incline * .16 + (scenario?.reflet || 0), pointeur.y * .22);
     commun.vif.value = .3 + .7 * incline;
     const o = lisse(ouvert), y = livre.scale.y = mel(HC / H, 1, douce(ouvert));                                    // fermé, le livre a les proportions du mushaf ; ouvert, la page prend toute la hauteur
-    uPierre.emprise.value.set(-L, -HT / 2 * y, mel(.036, double ? L : .1, o), HT / 2 * y);
+    uPierre.emprise.value.set(-L, -HT / 2 * y, mel(.07, double ? L : .07, o), HT / 2 * y);
+    const { volets, demis } = uPierre, a = couverture.rotation.y, sol = EPAIS + PLAT, leves = air.filter(f => f.b > .02 && f.v.points).sort((a, b) => Math.sin(b.b) - Math.sin(a.b));
+    demis.value[0] = a > .002 ? HT / 2 * y : 0; volets.value[0].set(0, -Math.cos(a) * L, sol, sol + Math.sin(a) * L);
+    for (let i = 0; i < 2; i++) {
+      const f = leves[i]; demis.value[i + 1] = f ? h / 2 * y : 0; if (!f) continue;
+      const P = f.v.points, k = ((NY >> 1) * (NX + 1) + NX) * 3; volets.value[i + 1].set(0, P[k], sol, sol + Math.max(0, P[k + 2]));
+    }
   }
   fixeG.poser(0, 0, 0, h, 0); fixeD.poser(PI, 0, 0, h, 0);
 
@@ -625,9 +647,13 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
     decaler(px, libre) { decaleCible = borne(px / echelleVue, -debord, libre ? h : debord); reveiller(); },
     repeindre() { for (const [k, i] of images) if (typeof k === 'number') i.pret = false; decor(); preparer(); reveiller(); },
     pages: () => (double ? [droite(position()), gauche(position())] : [position()]).filter(n => n >= 1 && n <= 604),
+    dalle(img) {                                           // la pierre en haute définition remplace son aperçu dès que le livre est au repos
+      if (mort) return; if (scenario || air.length || raf) return void setTimeout(() => this.dalle(img), 250);
+      const avant = uPierre.roche.value, t = motif(img); rendu.initTexture(t); uPierre.roche.value = t; avant.dispose(); if (!manuel) dessinerImage();
+    },
     get occupe() { return !!(scenario || air.some(f => !f.frole)); }, get ouvert() { return ouvert >= 1; }, get echelle() { return echelleVue; }, get debord() { return debord * echelleVue; }, get decalage() { return decale * echelleVue; },
     // Essais : avance image par image
     manuel(v = true) { manuel = v; }, pas(dt, image = true) { let b = false; for (let r = dt; r > 1e-5; r -= 1 / 120) b = avancer(Math.min(r, 1 / 120)) || b; if (image) dessinerImage(); return b; }, rendu,
-    dispose() { mort = true; cancelAnimationFrame(raf); clearTimeout(attente); for (const i of images.values()) i.t.dispose(); ombre.dispose(); for (const t of [peau, roche, feuille, papiers]) t.dispose(); scene.traverse(o => { o.geometry?.dispose(); o.material?.dispose?.(); }); rendu.dispose(); rendu.forceContextLoss(); }
+    dispose() { mort = true; cancelAnimationFrame(raf); clearTimeout(attente); for (const i of images.values()) i.t.dispose(); ombre.dispose(); for (const t of [peau, uPierre.roche.value, feuille, papiers]) t.dispose(); scene.traverse(o => { o.geometry?.dispose(); o.material?.dispose?.(); }); rendu.dispose(); rendu.forceContextLoss(); }
   };
 }
