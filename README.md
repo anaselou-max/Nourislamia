@@ -46,7 +46,7 @@ Tests : `node --test`.
 
 ## Le Coran
 - `coran.js` / `coran.css` : lecteur (livre, traduction de la page, sommaire, explication des savants), chargé seulement à l'ouverture. `coran-page.js` : dessin des pages.
-- `scene/livre.js` : le livre en 3D, compilé dans `assets/livre.js`. Sans 3D, ou si l'appareil demande moins d'animations, le même livre s'affiche à plat.
+- `scene/livre.js` : le livre en 3D, compilé dans `assets/livre.js`. Sans 3D, ou si l'appareil demande moins d'animations, le même livre s'affiche à plat. `assets/livre/` : photographies du cuir, du travertin, de l'or et de la tranche, facultatives.
 - `assets/coran/` : texte arabe, police et traductions, avec leurs sources et leurs contrôles dans `LISEZMOI.md`. Ne rien y modifier à la main : les empreintes de `index.json` feraient refuser la page.
 - `outils/coran/traductions.mjs` : reprend les nouvelles versions des traductions. QuranEnc demande de les suivre : à relancer de temps en temps.
 - `api/savants.js` : explication d'une sourate. `api/_tafsirs.js` va chercher les tafsirs, l'IA les résume et cite chaque passage. Elle est gardée dans la table `nour_savants`, donc écrite et payée une seule fois par sourate et par langue. Changer les consignes ou les sources : augmenter `VERSION`.
