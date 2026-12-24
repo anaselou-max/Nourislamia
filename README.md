@@ -53,13 +53,13 @@ Tests : `node --test`.
 
 ## Hajj et Omra
 - `hajj.js` / `hajj.css` : les deux guides, étape par étape, chargés seulement à l'ouverture. L'étape atteinte, le miqat choisi et les comptes de tours restent dans le navigateur (`nour_rites`).
-- `assets/rites/plan.json` : ordre des étapes, vue de la maquette et sources de chaque geste. `assets/rites/<langue>.json` : textes, de même forme dans chaque langue.
+- `assets/rites/plan.json` : ordre des étapes, photographie et sources de chaque geste. `assets/rites/<langue>.json` : textes, de même forme dans chaque langue.
 - `assets/rites/sources.json` : hadiths et versets en arabe, écrits par `outils/rites/extraire.py`. Ne rien y modifier à la main. Les versets et leurs traductions viennent de `assets/coran/`.
-- `scene/maquette.js` : la maquette des lieux saints en 3D, compilée dans `assets/maquette.js`. Sans 3D, le guide montre les images de `assets/rites/vues/` : si la maquette change, relancer `node outils/rites/vues.cjs`.
+- `assets/rites/photos/` : une photographie par lieu, nette et en aperçu léger. Origine, licences et règles dans `LISEZMOI.md`. Les noms posés dessus et les chemins (tawaf, sa'y, miqats) sont réglés dans `VUES`, en haut de `hajj.js`.
 
 ## Apparence
 - `theme.css` : polices, mise en page et palette. Toutes les couleurs de l'interface se règlent dans `:root`, en haut du fichier. `theme.js` : icônes et chargement de la scène d'accueil.
-- `assets/moucharabieh.js` : relief de calcaire en 3D, compilé (Three.js r188, dans `assets/trois.js`, partagé avec le livre et la maquette). Source dans `scene/` : `npm install && npm run build`.
+- `assets/moucharabieh.js` : relief de calcaire en 3D, compilé (Three.js r188, dans `assets/trois.js`, partagé avec le livre). Source dans `scene/` : `npm install && npm run build`.
 - `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra ou la lumière change.
 - `assets/icones/*.webp` : formes en céramique (160 px). Six viennent de Recraft (coran, sira, anbiya, hadith, fiqh, aqida), les autres sont modélisées en 3D pour NourIslamia. `theme.js` associe chaque pictogramme à sa forme (`RELIEF`, `SUJET`).
 - `assets/marque/` : logo officiel (rosace #658E77, nom en noir), favicon, icônes de téléphone et image de partage. Le logo est aussi dans le PDF.
