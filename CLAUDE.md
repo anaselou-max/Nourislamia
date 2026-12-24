@@ -16,10 +16,19 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
 - Base : projet Supabase `nour-islamia`. Migrations 001 à 004 appliquées.
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
-- Les questions sont enregistrées, pas les réponses : rouvrir une recherche remet la question dans le champ.
+- Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
 - Un sous-dossier ne contient que des recherches : un seul niveau, par choix de simplicité.
 - Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus. Celui de l'en-tête est écrit dans `index.html` pour s'afficher même si le réseau coupe. Polices et logo restent 30 jours dans le navigateur : si un de ces fichiers change, change aussi son nom.
+
+## Les langues
+- Souhait : 21 langues (22 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
+- Cinq langues sont en ligne. Les autres restent dans la version d'essai, avec leur état écrit, tant qu'une relecture humaine n'est pas notée : ne jamais annoncer prête une langue sans preuve.
+- Bambara et soninké sont des ébauches : seulement des mots relevés dans des textes publiés, le reste en français. Ne pas inventer un mot, surtout religieux.
+- Un verset ne s'affiche qu'avec une édition publiée et autorisée, son traducteur et sa version. S'il n'y en a pas, le dire et proposer une autre édition ; ne jamais convertir ni traduire soi-même.
+- L'IA pose seulement un repère `[[2:255]]` ; la page le remplace par le mushaf et l'édition.
+- Citations de hadiths à trancher avec une personne compétente : `docs/langues/verification-citations.md`. Ne rien corriger en silence.
+- Un seul modèle pour l'aperçu et le PDF : `export.js` et `export.css`.
 
 ## Le Coran
 - Souhait : un livre qui donne envie de lire, qui s'ouvre et se tourne en 3D, sobre et élégant ; à chaque page « Traduire la page », à chaque sourate « Explication des savants ». Entrée du menu à côté de Qibla.
@@ -39,7 +48,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Les titres de thèmes de l'accueil sont grands et sans icône, pour se distinguer des questions qui, elles, ont une icône.
 - La langue se choisit par un bouton en haut de la page, à l'opposé du menu, jamais dans la colonne. Pas de drapeaux : chaque langue est écrite dans sa langue, avec son nom traduit à côté.
 - Calme, éditoriale, céramique et calcaire. Couleurs dans `:root` de `theme.css`.
-- Zones tactiles de 44 px minimum. Cinq langues : fr, en, ar (droite à gauche), es, pt. Tout nouveau texte existe dans les cinq.
+- Zones tactiles de 44 px minimum. Arabe, ourdou et persan se lisent de droite à gauche. Tout nouveau texte existe dans toutes les langues complètes.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
 
 ## Vérifier et publier

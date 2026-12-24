@@ -33,6 +33,11 @@ test('une langue n\'est publiée qu\'après une relecture humaine notée', () =>
   assert.deepEqual(N.offertes(false), CODES.filter(N.publiee)); assert.deepEqual(N.offertes(true), CODES);
   assert.ok(!lire('index.html').includes('<meta name="nour-apercu"'), 'le repère de la version d\'essai ne doit jamais entrer dans le dépôt');
 });
+test('le dossier de suivi vient des fichiers, et chaque essai noté porte une date et des langues connues', async () => {
+  const { DOSSIER } = await import('../outils/langues/dossier.mjs');
+  for (const [f, attendu] of Object.entries(DOSSIER)) assert.equal(lire(f), attendu, f + ' : lancer node outils/langues/dossier.mjs');
+  for (const e of json('docs/langues/essais.json').essais) assert.ok(/^20\d\d-\d\d-\d\d$/.test(e.date) && e.quoi && e.langues.length && e.langues.every(c => CODES.includes(c)), e.cle);
+});
 test('le glossaire donne chaque terme religieux dans les 22 choix, sans confondre recommandé et obligatoire', () => {
   const g = json('langues/glossaire.json');
   for (const [k, t] of Object.entries(g)) for (const c of CODES) assert.ok((t[c] || '').trim(), `${k} ${c}`);
