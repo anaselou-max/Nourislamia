@@ -472,7 +472,7 @@ function verset(ref,langue){
   const cle = langue+' '+ref;
   if(!VERSETS.has(cle)){
     const v = {html:'',texte:''}; VERSETS.set(cle,v);
-    v.pret = Promise.all([moduleCoran(),textesDe(langue)]).then(async([m,l])=>{ const p = await m.passage(ref,langue); v.html = m.carte(p,{langue,L:l}); v.texte = m.citation(p,{langue,L:l}); })
+    v.pret = Promise.all([moduleCoran(),textesDe(langue)]).then(async([m,l])=>{ const p = await m.passage(ref,langue); v.html = m.carte(p,{langue,L:l}); v.texte = m.citation(p,{langue,L:l}); v.edition = p.edition; })
       .catch(()=>{ VERSETS.delete(cle); });
   }
   return VERSETS.get(cle);
@@ -484,10 +484,11 @@ function remplirVersets(zone){
     const v = VERSETS.get(b.dataset.langue+' '+b.dataset.ref); if(v&&v.html&&b.classList.contains('attend')){ b.classList.remove('attend'); b.innerHTML = v.html; }
   }));
 }
-// Le texte complet d'une réponse : les repères y deviennent des citations
-async function developper(brut,langue){
+// Le texte complet d'une réponse : les repères y deviennent des citations.
+// pdf : le document apprend aussi dans quelle langue est l'édition, quand ce n'est pas la sienne
+async function developper(brut,langue,pdf){
   const refs = [...new Set([...brut.matchAll(REPERE)].map(refDe))]; await Promise.all(refs.map(r=>verset(r,langue).pret));
-  return brut.replace(/^[ \t]*(?:>|[-•*])[ \t]*(?=\[\[)/gm,'').replace(REPERE,(...m)=>{ const v = VERSETS.get(langue+' '+refDe(m)); return '\n\n'+(v&&v.texte||`(${refDe(m)})`)+'\n\n'; }).replace(/\n{3,}/g,'\n\n').trim();
+  return brut.replace(/^[ \t]*(?:>|[-•*])[ \t]*(?=\[\[)/gm,'').replace(REPERE,(...m)=>{ const v = VERSETS.get(langue+' '+refDe(m)); const t = v&&v.texte||`(${refDe(m)})`; return '\n\n'+(pdf&&v&&v.texte&&v.edition!==langue?t.replace('﴾',`﴾{${v.edition}}`):t)+'\n\n'; }).replace(/\n{3,}/g,'\n\n').trim();
 }
 
 // ── MARKDOWN ──────────────────────────────────────
@@ -738,7 +739,7 @@ async function shareMsg(btn){
 // PDF d'une réponse et de sa question, dans la langue affichée (gabarit : export.js et export.css, fabrication : api/pdf.js)
 async function pdfMsg(btn){
   const b=bulleDe(btn), lang=langueDe(b);
-  nourPdf({btn,lang,question:b.q,reponse:developper(affichee(b),lang),origine:b.vue?b.l:'',date:b.t,L,textes:()=>textesDe(lang),toast,entetes:apiHeaders});
+  nourPdf({btn,lang,question:b.q,reponse:developper(affichee(b),lang,true),origine:b.vue?b.l:'',date:b.t,L,textes:()=>textesDe(lang),toast,entetes:apiHeaders});
 }
 
 // ── NAV ───────────────────────────────────────────

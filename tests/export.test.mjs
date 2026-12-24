@@ -47,6 +47,13 @@ test('dans les 22 langues, une preuve réunit le hadith, son sens, sa chaîne, s
     assert.match(h,/^\s*<div class="preuve"><blockquote>[\s\S]*<p class="ref">[\s\S]*<ul class="refs">(<li class="ref">(?:(?!<li)[\s\S])*<\/li>){3}<\/ul><\/div>\n<ul><li>(?:<bdi[^>]*>)?autre liste(?:<\/bdi>)?<\/li><\/ul>\n<p>/,l+p);
   }
 });
+test('verset : la langue de l’édition est notée quand elle diffère de celle du document, sans rien écrire à l’écran',()=>{
+  const cite=x=>`> ﴿ٱللَّهُ ٢٥٥﴾${x}\n>\n> 安拉，除他外绝无应受崇拜的。\n>\n> 注：说明\n>\n> **黃牛章 2:255** · 版本 1.0.8`, h=doc(cite('{zh-Hans}')), s=doc(cite(''));
+  assert.match(h,/<p class="trad" lang="zh-Hans" dir="auto">安拉/); assert.match(h,/<p class="note" lang="zh-Hans"/); assert.match(h,/lang="ar" dir="rtl">﴿ٱللَّهُ ٢٥٥﴾<\/p>/);
+  assert.doesNotMatch(h.match(/<main>[\s\S]*<\/main>/)[0].replace(/<[^>]*>/g,''),/zh-Hans|\{|\}/); assert.match(s,/<p class="trad" dir="auto">安拉/);
+  assert.deepEqual(nourParle('zh-Hant',cite('{zh-Hans}')),['zh-Hant','zh-Hans']);
+  assert.ok(nourPolices('/*ur*/@font-face{font-family:x;unicode-range:U+600-6FF}',{lang:nourParle('fr','﴿ا﴾{ur}'),texte:'ا'}));
+});
 test('seules les polices utiles entrent dans le PDF, et chaque écriture en a une',()=>{
   const css=lireFichier('export.css'), noms=(lang,texte)=>[...nourPolices(css,{lang,texte}).matchAll(/@font-face\{font-family:'([^']+)'/g)].map(m=>m[1]);
   assert.deepEqual([...new Set(noms('fr','Une question simple.'))],['Readex Latin','Reem Kufi']);

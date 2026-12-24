@@ -29,8 +29,9 @@ const PAQUETS = [
   [/\p{Script=Han}|[\u3000-\u303f\uff00-\uffef]/u, 'noto-sans-tc', ['400', '600'], 'zh-Hant'],
   [/\p{Extended_Pictographic}/u, 'noto-emoji', ['400']]
 ];
-async function polices(lang, texte) {
-  const l = [une('export.css', () => ecrit('export.css')).then(css => embarquer(nourPolices(css, { lang, texte }), '.'))];
+async function polices(lang, texte, reponse) {
+  const parle = nourParle(lang, reponse);
+  const l = [une('export.css', () => ecrit('export.css')).then(css => embarquer(nourPolices(css, { lang: parle, texte }), '.'))];
   for (const [lettres, paquet, graisses, seule] of PAQUETS) if ((!seule || seule === lang) && lettres.test(texte)) for (const g of graisses) {
     const dossier = 'node_modules/@fontsource/' + paquet;
     l.push(une(paquet + g, () => ecrit(join(dossier, g + '.css')).then(c => c.replace(/, url\([^)]*\.woff\) format\('woff'\)/g, '')))
@@ -64,7 +65,7 @@ export async function fabriquer({ lang, question, reponse, jour, origine = '' })
   const T = await textes(lang), d = /^20\d\d-\d\d-\d\d$/.test(jour) && !isNaN(new Date(jour)) ? new Date(jour + 'T12:00:00Z') : new Date();
   const gabarit = { hist: [{ role: 'user', content: question }, { role: 'assistant', content: reponse }], L: { ...T, dir: N.rtl(lang) ? 'rtl' : 'ltr' }, lang, note: nourNote(T, lang, origine), date: N.date(lang, d), iso: d.toISOString().slice(0, 10), imprime: false, css: '', entete: '', rosace: '' };
   const lettres = nourDocument(gabarit).replace(/<[^>]*>/g, '');                                       // le texte du document, libellés compris
-  const [css, entete, rosace] = await Promise.all([polices(lang, lettres), image('assets/marque/nour-islamia-entete.svg'), image('assets/marque/nour-islamia-rosace.svg')]);
+  const [css, entete, rosace] = await Promise.all([polices(lang, lettres, reponse), image('assets/marque/nour-islamia-entete.svg'), image('assets/marque/nour-islamia-rosace.svg')]);
   const html = nourDocument({ ...gabarit, css: `<style>${css}</style>`, entete, rosace });
   const b = await ouvrir(), contexte = await b.createBrowserContext();
   try {

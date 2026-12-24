@@ -101,10 +101,12 @@ function tableau(l,rtl){
   return `<div class="tab"><table><thead><tr>${t.map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${c.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 // Un verset cité par l'app (coran.js, « citation ») : le mushaf, le sens publié, la note du traducteur, puis la référence et l'édition
+// {xx} juste après le verset : la langue de l'édition, quand ce n'est pas celle du document
+const VERSET=/^\s*(﴿[^﴾]*﴾)(?:\{([a-z]{2,3}(?:-[A-Z][a-z]{3})?)\})?\s*$/;
 function verset(l,rtl){
-  const p=l.join('\n').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean), lieu=p.length>1&&/^\*\*/.test(p[p.length-1])?p.pop():'';
-  return `<blockquote class="verset"><p class="ar" lang="ar" dir="rtl">${esc(p[0])}</p>${p.slice(1).map((x,i)=>
-    `<p class="${i?'note':'trad'}" dir="auto">${sens(inline(x).replace(/\n/g,'<br>'),rtl).replace(/\[[\d٠-٩۰-۹০-৯०-९]+\]/g,'<sup>$&</sup>')}</p>`).join('')}${lieu?`<p class="lieu">${sens(inline(lieu),rtl)}</p>`:''}</blockquote>`;
+  const p=l.join('\n').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean), [,ar,edition]=p[0].match(VERSET), lieu=p.length>1&&/^\*\*/.test(p[p.length-1])?p.pop():'';
+  return `<blockquote class="verset"><p class="ar" lang="ar" dir="rtl">${esc(ar)}</p>${p.slice(1).map((x,i)=>
+    `<p class="${i?'note':'trad'}"${edition?` lang="${edition}"`:''} dir="auto">${sens(inline(x).replace(/\n/g,'<br>'),rtl).replace(/\[[\d٠-٩۰-۹০-৯०-९]+\]/g,'<sup>$&</sup>')}</p>`).join('')}${lieu?`<p class="lieu">${sens(inline(lieu),rtl)}</p>`:''}</blockquote>`;
 }
 function corps(txt,rtl,dedans){
   const L=txt.replace(/\r/g,'').split('\n'), out=[]; let i=0;
@@ -116,7 +118,7 @@ function corps(txt,rtl,dedans){
     if(TRAIT.test(x)){out.push('<hr>');i++;continue}
     if(CITATION.test(x)){
       const l=prend(y=>CITATION.test(y)).map(y=>y.replace(CITATION,''));
-      out.push(/^\s*﴿[^﴾]*﴾\s*$/.test(l[0])?verset(l,rtl):`<blockquote>${corps(l.join('\n'),rtl,true)}</blockquote>`);continue;
+      out.push(VERSET.test(l[0])?verset(l,rtl):`<blockquote>${corps(l.join('\n'),rtl,true)}</blockquote>`);continue;
     }
     if(TABLE.test(x)){out.push(tableau(prend(y=>TABLE.test(y)),rtl));continue}
     if(PUCE.test(x)){
@@ -179,14 +181,16 @@ window.onload=function(){
 }
 
 // ── POLICES UTILES ──
-// Ne garde que les polices dont le document a besoin : par ses lettres (unicode-range), par sa langue, ou parce qu'il cite un verset
+// Les langues d'un document : la sienne, puis celles des éditions citées
+const parle=(lang,texte)=>[lang,...[...texte.matchAll(/﴾\{([\w-]+)\}/g)].map(m=>m[1])];
+// Ne garde que les polices dont le document a besoin : par ses lettres (unicode-range), par ses langues, ou parce qu'il cite un verset
 function polices(css,{lang,texte}){
   const codes=new Set([...texte].map(c=>c.codePointAt(0)));
   // Le numéro de page est toujours en chiffres ; une espace seule ne justifie aucune police
   for(const c of '0123456789') codes.add(c.codePointAt(0));
   codes.delete(0x20); codes.delete(0xA0);
   return css.replace(/(?:\/\*([^*]*)\*\/)?@font-face\s*\{[^}]*\}/g,(bloc,si)=>{
-    if(si&&(si==='﴿'?!texte.includes('﴿'):!si.split(' ').includes(lang))) return '';
+    if(si&&(si==='﴿'?!texte.includes('﴿'):!si.split(' ').some(x=>[].concat(lang).includes(x)))) return '';
     const r=bloc.match(/unicode-range:\s*([^;}]+)/); if(!r) return bloc;
     const plages=r[1].split(',').map(x=>x.trim().slice(2).split('-').map(y=>parseInt(y,16)));
     for(const c of codes) if(plages.some(([a,b=a])=>c>=a&&c<=b)) return bloc;
@@ -202,7 +206,7 @@ const lus=new Map();                                         // fichiers déjà 
 const lireUne=(u,suite)=>{ if(!lus.has(u)) lus.set(u,fetch(adresse(u)).then(r=>{if(!r.ok) throw new Error(u);return suite(r)}).catch(e=>{lus.delete(u);throw e})); return lus.get(u); };
 const donnees=u=>lireUne(u,async r=>{ const b=await r.blob(); return new Promise((ok,ko)=>{const f=new FileReader();f.onload=()=>ok(f.result);f.onerror=ko;f.readAsDataURL(b)}); });
 async function embarquer(lang,texte){
-  let css=polices(await lireUne('export.css',r=>r.text()),{lang,texte});
+  let css=polices(await lireUne('export.css',r=>r.text()),{lang:parle(lang,texte),texte});
   const refs=[...new Set([...css.matchAll(/url\(([^)]+)\)/g)].map(m=>m[1]))];
   const [entete,rosace,...f]=await Promise.all([MARQUE.entete,MARQUE.rosace,...refs].map(donnees));
   refs.forEach((u,i)=>{css=css.split(`url(${u})`).join(`url(${f[i]})`)});
@@ -262,5 +266,5 @@ async function nourPdf(o){
     if(message) toast(message);
   }finally{btn.disabled=false;btn.classList.remove('charge');btn.removeAttribute('aria-busy')}
 }
-Object.assign(globalThis,{nourExport,nourDocument,nourPdf,nourPolices:polices,nourNote:noteDe});
+Object.assign(globalThis,{nourExport,nourDocument,nourPdf,nourPolices:polices,nourParle:parle,nourNote:noteDe});
 })();
