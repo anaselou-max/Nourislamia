@@ -40,7 +40,14 @@ export function consigne(ecart, avant = '') {
 // L'émail ivoire, dessiné ici lettre par lettre : graduations tous les 2°, chiffres tous les 10°, points cardinaux dans la langue
 // du lecteur et en arabe. Le même dessin sert à la version en volume et à la version photographique.
 const RAYON = .80, ARABE = ['الشمال', 'الشرق', 'الجنوب', 'الغرب'], ENCRE = '#17382F', VERT = '#0D4F3D', OR = '#94733F';
-export function dessinerCadran(n, { points, chiffres, police, langue = 'fr', fond = '#F4EDDC' }) {
+// Le repère de la Qibla : une goutte dorée, portée juste sous l'aiguille, qui encadre sa pointe d'or. Contours : le dehors ouvragé, puis l'ouverture.
+const larme = (y, r, pointe, bosses) => {                  // un cercle qui s'étire en pointe par deux courbes creuses, comme une flamme
+  const p = [], a0 = 58, bord = (a, s) => [s * Math.sin(a * RAD) * r, y + Math.cos(a * RAD) * r], fin = s => { const [x, h] = bord(a0, s), t = x - s * r * .62, u = h + r * .46; return k => [(1 - k) ** 2 * x + 2 * k * (1 - k) * t, (1 - k) ** 2 * h + 2 * k * (1 - k) * u + k * k * pointe]; };
+  for (let d = a0; d <= 360 - a0; d += 3) { const b = r + (bosses ? [142, 180, 218].reduce((s, c) => s + .032 * Math.max(0, 1 - Math.abs(d - c) / 10) ** 1.4, 0) : 0); p.push([Math.sin(d * RAD) * b, y + Math.cos(d * RAD) * b]); }
+  const g = fin(-1), h = fin(1); for (let k = 1; k <= 14; k++) p.push(g(k / 14)); for (let k = 13; k > 0; k--) p.push(h(k / 14)); return p;
+};
+export const GOUTTE = [larme(.500, .130, .745, true), larme(.527, .088, .668, false)];
+export function dessinerCadran(n, { points, chiffres, police, langue = 'fr', fond = '#F4EDDC', qibla = null }) {
   const faire = relief => {
     const c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d'); g.fillStyle = relief ? '#fff' : fond; g.fillRect(0, 0, n, n); g.translate(n / 2, n / 2); g.scale(n / 2 / RAYON, n / 2 / RAYON);
     const encre = relief ? '#000' : ENCRE, or = relief ? '#999' : OR, tourner = (a, f) => { g.save(); g.rotate(a * RAD); f(); g.restore(); };
@@ -51,13 +58,14 @@ export function dessinerCadran(n, { points, chiffres, police, langue = 'fr', fon
     for (const [pas, dec, l, w, b] of [[45, 22.5, .345, .034, .15], [90, 45, .47, .062, .16], [90, 0, .485, .060, .16]]) for (let k = 0; k < 360 / pas; k++) tourner(dec + k * pas, () => {
       for (const s of [-1, 1]) { g.beginPath(); g.moveTo(0, -l); g.lineTo(s * w, -b); g.lineTo(0, -b + .04); g.closePath(); g.fillStyle = relief ? (s < 0 ? '#ddd' : '#777') : s < 0 ? '#BFA068' : VERT; g.fill(); g.strokeStyle = or; g.lineWidth = .0035; g.stroke(); }
     });
+    const libre = (d, marge) => qibla === null || Math.abs(court(d - qibla)) > marge;                                          // un mot que la goutte couperait n'est pas écrit
     g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.direction = 'ltr'; g.fillStyle = encre;
     // Chaque mot tient dans sa place, quelle que soit l'écriture : sa taille suit sa largeur et sa hauteur réelles
     const mot = (t, x, y, taille, gras, large, haut) => { g.save(); g.translate(x, y); g.scale(.005, .005); let k = taille; const f = () => { g.font = `${gras} ${k * 200}px ${police}`; return g.measureText(t); }; let m = f(); k *= Math.min(1, large * 200 / m.width, haut * 200 / (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent)); m = f(); if (k >= taille * .34) g.fillText(t, 0, (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2); g.restore(); };
     const arabe = langue === 'ar', propres = points[0].length > 2 && /\p{Script=Arabic}/u.test(points[0]);
     for (let d = 0; d < 360; d += 10) tourner(d, () => { const q = d % 90 === 0; if (q && !arabe && !propres) return mot(points[d / 45], 0, -.691, .082, 700, .13, .066); mot(chiffres(d), 0, -.691, d % 30 ? .052 : .056, d % 30 ? 500 : 600, .108, .05); });
-    g.direction = 'rtl'; (propres ? [0, 2, 4, 6].map(i => points[i]) : ARABE).forEach((t, i) => mot(t, [0, .558, 0, -.558][i], [-.562, 0, .562, 0][i], .125, 700, i % 2 ? .155 : .25, .105)); g.direction = 'ltr';
-    if (!arabe && !propres) for (const i of [1, 3, 5, 7]) tourner(i * 45, () => mot(points[i], 0, -.555, .072, 600, .15, .06));
+    g.direction = 'rtl'; (propres ? [0, 2, 4, 6].map(i => points[i]) : ARABE).forEach((t, i) => libre(i * 90, i % 2 ? 24 : 30) && mot(t, [0, .558, 0, -.558][i], [-.562, 0, .562, 0][i], .125, 700, i % 2 ? .155 : .25, .105)); g.direction = 'ltr';
+    if (!arabe && !propres) for (const i of [1, 3, 5, 7]) if (libre(i * 45, 24)) tourner(i * 45, () => mot(points[i], 0, -.555, .072, 600, .15, .06));
     return c;
   };
   return { image: faire(false), relief: faire(true) };
@@ -80,8 +88,10 @@ const surLePlan = z => {                                   // place un dessin co
 };
 const PLANS = { cadran: surLePlan(0), aiguille: surLePlan(.14) };
 const lame = (p, c) => `<polygon points="${p}" fill="${c}"/>`;
+const LARME = GOUTTE.map(c => 'M' + c.map(([x, y]) => `${(x * 500).toFixed(1)} ${(-y * 500).toFixed(1)}`).join('L') + 'Z').join('');
 const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></canvas><i class="qb-couche" style="background-image:url(assets/boussole/kaaba.webp)"></i>
-  <svg class="qb-ombre" viewBox="-400 -400 800 800"><polygon points="0,-363 19,-210 31,-65 31,65 0,345 -31,65 -31,-65 -19,-210"/></svg>
+  <svg class="qb-ombre" viewBox="-400 -400 800 800"><path fill-rule="evenodd" d="${LARME}"/><polygon points="0,-363 19,-210 31,-65 31,65 0,345 -31,65 -31,-65 -19,-210"/></svg>
+  <svg class="qb-goutte" viewBox="-400 -400 800 800"><defs><linearGradient id="qbOr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9D5A2"/><stop offset="1" stop-color="#A07E43"/></linearGradient></defs><path fill="url(#qbOr)" stroke="#7F6130" stroke-width="1.5" fill-rule="evenodd" d="${LARME}"/></svg>
   <svg class="qb-aiguille" viewBox="-400 -400 800 800">${lame('0,-210 0,345 -31,65 -28,0 -31,-65 -19,-210', '#0B6248')}${lame('0,-210 0,345 31,65 28,0 31,-65 19,-210', '#06281E')}${lame('0,-363 0,-210 -19,-210', '#F0DCA6')}${lame('0,-363 0,-210 19,-210', '#B08A48')}</svg>
   <i class="qb-couche" style="background-image:url(assets/boussole/verre.webp)"></i>`;
 
@@ -92,12 +102,12 @@ export function creerBoussole(hote, { langue, L }) {
     <div class="qibla-live" id="qiblaLive" role="status" aria-live="polite"></div><div class="qibla-ecart"></div>
     <button class="qibla-activate-btn" type="button" id="qiblaActBtn">🧭 ${esc(b.activate)}</button>
     <div class="qibla-info"></div>`;
-  const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille'), ombre = $('.qb-ombre'), photo = $('.qb-plat');
-  let lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', arme = true, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false;
+  const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille'), ombre = $('.qb-ombre'), goutte = $('.qb-goutte'), photo = $('.qb-plat');
+  let graver = null, lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', arme = true, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false;
 
   const ecrire = (texte, genre = '', raison = '') => { live.innerHTML = esc(texte) + (raison ? `<span class="qibla-raison">${esc(raison)}</span>` : ''); live.className = 'qibla-live' + (genre ? ' ' + genre : ''); };
   function montrer() {                                     // le cadran tourne à l'inverse du téléphone ; le boîtier et son repère ne bougent jamais
-    const n = `rotate(${(lieu?.cap ?? 0) - affiche}deg)`; cadran.style.transform = `${PLANS.cadran} rotate(${-affiche}deg)`; aiguille.style.transform = `${PLANS.aiguille} ${n}`; ombre.style.transform = `${PLANS.cadran} translate(36px,38px) ${n}`; volume?.tourner(affiche);
+    const n = `rotate(${(lieu?.cap ?? 0) - affiche}deg)`; cadran.style.transform = `${PLANS.cadran} rotate(${-affiche}deg)`; goutte.style.transform = `${PLANS.aiguille} ${n}`; aiguille.style.transform = `${PLANS.aiguille} ${n}`; ombre.style.transform = `${PLANS.cadran} translate(36px,38px) ${n}`; volume?.tourner(affiche);
   }
   function aligner(oui) { scene.classList.toggle('ok', oui); volume?.aligner(oui); }
   function manuel(raison = '') {                           // nord en haut, relèvement calculé : à utiliser avec une autre boussole
@@ -106,7 +116,7 @@ export function creerBoussole(hote, { langue, L }) {
   }
   function placer(l) {
     lieu = l; const c = champ(l.lat, l.lng); declinaison = c.declinaison; faible = c.horizontale < 6000;                       // près des pôles magnétiques, aucune boussole n'est sûre
-    const deg = ch(Math.round(l.cap) % 360); scene.setAttribute('aria-label', `${p.qibla} ${deg}°`); volume?.viser(l.cap);
+    const deg = ch(Math.round(l.cap) % 360); scene.setAttribute('aria-label', `${p.qibla} ${deg}°`); volume?.viser(l.cap); graver?.();
     $('.qibla-info').innerHTML = `<div class="qibla-bearing">${isoler(deg + '°')} ${esc(p.points[Math.round(l.cap / 45) % 8])}</div><div class="qibla-nord">${esc(b.nordVrai)}</div><div class="qibla-ville">${esc(dire(b.ville, { v: l.ville }))}</div><div class="qibla-dist">${esc(p.dist)}${N.deuxPoints(langue)}${esc(N.nombre(langue, l.km, { style: 'unit', unit: 'kilometer' }))}</div>`;
     if (actif && !faible) montrer(); else if (actif) { arreter(); manuel(b.unavail); } else manuel();
   }
@@ -157,11 +167,12 @@ export function creerBoussole(hote, { langue, L }) {
 
   (async () => {
     const police = await polices(hote, p.points.join('') + ch('0123456789')); if (mort) return;
-    const options = { points: p.points, chiffres: ch, police, langue }, plat = dessinerCadran(1200, { ...options, fond: '#EFE6D3' }); cadran.getContext('2d').drawImage(plat.image, 0, 0);
+    const options = { points: p.points, chiffres: ch, police, langue }, dessin = (n, plus) => dessinerCadran(n, { ...options, qibla: lieu?.cap ?? null, ...plus });
+    graver = () => { cadran.getContext('2d').drawImage(dessin(1200, { fond: '#EFE6D3' }).image, 0, 0); volume?.graver(dessin(1536)); }; graver();
     if (navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
     try {
       const m = await import('./assets/boussole.js'); if (mort) return;
-      const v = m.creer($('.qb-volume'), { cadran: dessinerCadran(1536, options), pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
+      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
       volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned'); await v.pret; if (volume !== v) return;
       requestAnimationFrame(() => requestAnimationFrame(() => { if (volume !== v) return; scene.classList.add('volume'); if (!actif) v.entrer(); }));
     } catch (e) { volume?.dispose(); volume = null; }      // pas de 3D : la photographie est déjà là

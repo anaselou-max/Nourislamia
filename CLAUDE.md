@@ -49,6 +49,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## Qibla et horaires
 - Demande du 24/12/2026 : « une boussole de poche de haute horlogerie ». La seconde demande fixe le modèle : l'image Higgsfield choisie par le propriétaire. Anneau de suspension gravé, toujours visible en entier ; col ; boîtier épais en laiton champagne ; couronne émeraude ; longue aiguille émeraude à pointe d'or ; travertin crème d'un bord à l'autre. En version d'essai, pas encore validée ni mise en ligne.
+- La goutte dorée, gardée de l'image à sa demande, marque la Qibla : elle suit l'aiguille et encadre sa pointe. Un point cardinal qu'elle couvrirait n'est pas écrit.
 - Le haut du téléphone est l'anneau. Les informations restent sous la scène. Aucun chiffre ni mot n'est repris de l'image de référence, qui en contient de faux : tout est écrit par le code (« القبلة » et les quatre points cardinaux).
 - La version photographique (`outils/boussole/photo.mjs`) s'affiche d'abord et reste seule sans 3D : à refaire après chaque changement de `scene/boussole.js`. La prise de vue est réglée une seule fois, dans `VUE` de `boussole.js`.
 - La boussole passe avant les horaires. Le bouton d'activation se voit sans défiler à 360 px ; pendant le guidage, la consigne passe avant le bouton d'arrêt.

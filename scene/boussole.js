@@ -5,7 +5,7 @@
 import {
   AddEquation, BufferGeometry, CanvasTexture, CircleGeometry, Color, CustomBlending, DataTexture, DirectionalLight, DoubleSide, EquirectangularReflectionMapping, ExtrudeGeometry,
   Float32BufferAttribute, FloatType, Group, LatheGeometry, LinearFilter, LinearMipmapLinearFilter, LinearSRGBColorSpace, Mesh, MeshPhysicalMaterial, MeshStandardMaterial, MirroredRepeatWrapping,
-  NeutralToneMapping, NoBlending, OneFactor, OrthographicCamera, PCFShadowMap, PerspectiveCamera, PlaneGeometry, RepeatWrapping, RGBAFormat, RingGeometry, Scene, ShaderMaterial, Shape,
+  NeutralToneMapping, NoBlending, OneFactor, OrthographicCamera, Path, PCFShadowMap, PerspectiveCamera, PlaneGeometry, RepeatWrapping, RGBAFormat, RingGeometry, Scene, ShaderMaterial, Shape,
   SRGBColorSpace, TextureLoader, TorusGeometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget
 } from 'three';
 
@@ -112,7 +112,7 @@ function facade(A, B, C, D) {                                           // un pa
 }
 
 // vue : la prise de vue, définie dans boussole.js pour que la version photographique tombe exactement au même endroit
-export function creer(canvas, { cadran, pierre, vue: { fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE }, calme = false, conserver = false, echec }) {
+export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE }, calme = false, conserver = false, echec }) {
   const rendu = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance', failIfMajorPerformanceCaveat: !conserver, preserveDrawingBuffer: conserver });
   rendu.setClearColor(0, 0); rendu.toneMapping = NeutralToneMapping; rendu.toneMappingExposure = .86; rendu.shadowMap.enabled = true; rendu.shadowMap.type = PCFShadowMap;
   const fin = Math.min(8, rendu.capabilities.getMaxAnisotropy()), scene = new Scene(), cam = new PerspectiveCamera(FOV, 1, 1, 30), jetables = [], poses = [];
@@ -161,6 +161,17 @@ export function creer(canvas, { cadran, pierre, vue: { fov: FOV, pente: VUE, hau
   const x = .225, z0 = .028, z1 = .062, hc = .238, hs = .190, bs = -.150, bc = -.196, e = .010;
   pose(contour([[-x - e, hs + e * .6], [0, hc + e], [x + e, hs + e * .6], [x + e, bs - e * .6], [0, bc - e], [-x - e, bs - e * .6]], .001, .026), poli, kaaba, { porte: true, recoit: true });
   pose(facade([-x, hs, z0], [0, hc, z1], [0, bc, z1], [-x, bs, z0]), mPan(0), kaaba, { porte: true, recoit: true }); pose(facade([0, hc, z1], [x, hs, z0], [x, bs, z0], [0, bc, z1]), mPan(1), kaaba, { porte: true, recoit: true });
+
+  // ── Repère de la Qibla : une goutte dorée ajourée, portée juste sous l'aiguille, gravée dans son croissant ──
+  const repere = new Group(); mobile.add(repere);
+  if (larme) {
+    const [dehors, dedans] = larme.map(c => c.map(([x, y]) => new Vector2(x, y))), forme = new Shape(dehors); forme.holes.push(new Path(dedans));
+    const g = new ExtrudeGeometry(forme, { depth: .012, bevelEnabled: true, bevelThickness: .006, bevelSize: .004, bevelOffset: -.004, bevelSegments: 3 }), [c, d] = toile(512); d.fillStyle = '#fff'; d.fillRect(0, 0, 512, 512); d.lineWidth = 9; d.strokeStyle = '#444';
+    // la gravure suit le croissant : des perles et des volutes, plus petites vers la pointe
+    d.setTransform(1200, 0, 0, -1200, 256, 512 + 1200 * .32 - 20); d.lineWidth = .0055; for (let i = -5; i <= 5; i++) { const a = Math.PI + i * .27, r = .1225 - Math.abs(i) * .0014, t = .0205 - Math.abs(i) * .0022, y = .512 + Math.cos(a) * r; d.beginPath(); d.arc(Math.sin(a) * r, y, t, 0, 7); d.stroke(); d.beginPath(); d.arc(Math.sin(a) * r, y, t * .3, 0, 7); d.fillStyle = '#444'; d.fill(); }
+    const q = g.attributes.uv, w = g.attributes.position; for (let i = 0; i < q.count; i++) q.setXY(i, (w.getX(i) * 1200 + 256) / 512, (w.getY(i) * 1200 - 1200 * .32 + 20) / 512);
+    pose(g, garder(new MeshStandardMaterial({ map: garder(image(patine(c, 0xDCC08A, 0x7A5A2B), fin)), bumpMap: garder(donnees(c, fin)), bumpScale: 1.5, metalness: .8, roughness: .28 })), repere, { porte: true, recoit: true }).position.z = .084;
+  }
 
   // ── Aiguille : longue, taillée en deux versants, portée par le pivot bien au-dessus du cadran ──
   const aiguille = new Group(), PENTE = .5, HA = .118; aiguille.position.z = HA; mobile.add(aiguille);
@@ -231,7 +242,8 @@ export function creer(canvas, { cadran, pierre, vue: { fov: FOV, pente: VUE, hau
   return {
     pret: charger(pierre),
     tourner(cap) { mobile.rotation.z = cap * RAD; demander(); },
-    viser(qibla) { aiguille.rotation.z = -qibla * RAD; demander(); },
+    viser(qibla) { aiguille.rotation.z = repere.rotation.z = -qibla * RAD; demander(); },
+    graver(c) { email.map.image = c.image; email.bumpMap.image = c.relief; email.map.needsUpdate = email.bumpMap.needsUpdate = true; demander(); },
     aligner(oui) { okVoulu = oui ? 1 : 0; demander(); },
     incliner(x, y) { lx = borne(x, -1, 1); ly = borne(y, -1, 1); if (Math.abs(lx - bx) + Math.abs(ly - by) > .02) demander(); },
     explorer(dx, dy) { if (entree !== null) entree = null; tenu = true; azVoulu = borne(-dx * 26, -24, 24); elVoulu = borne(-dy * 18, -13, 16); demander(); },

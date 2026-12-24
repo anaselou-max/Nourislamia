@@ -1,6 +1,6 @@
 // La Qibla : relèvement, nord vrai, lecture des capteurs, guidage
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { champ } from '../magnetisme.js'; import { lireCap, consigne, court, tour, VUE } from '../boussole.js'; import { qibla } from '../priere.js';
+import { champ } from '../magnetisme.js'; import { lireCap, consigne, court, tour, VUE, GOUTTE } from '../boussole.js'; import { qibla } from '../priere.js';
 const proche = (a, b, e, m) => assert.ok(Math.abs(court(a - b)) <= e, `${m ?? ''} ${a} au lieu de ${b}`);
 
 test('déclinaison magnétique : valeurs de contrôle officielles du WMM2025', () => {
@@ -34,4 +34,8 @@ test('la version photographique est là, légère, et suit les mêmes réglages 
 test('les mots arabes du cadran et de la couronne sont exacts', async () => {
   const { readFile } = await import('node:fs/promises'), lire = f => readFile(new URL(f, import.meta.url), 'utf8'), b = await lire('../boussole.js'), s = await lire('../scene/boussole.js');
   assert.ok(b.includes("ARABE = ['الشمال', 'الشرق', 'الجنوب', 'الغرب']")); assert.deepEqual([...new Set(s.match(/'[\u0600-\u06FF]+'/g))], ["'القبلة'"]);
+});
+test('le repère de la Qibla est symétrique : sa pointe donne l’angle, sans décalage', () => {
+  for (const c of GOUTTE) { const haut = c.reduce((m, p) => p[1] > m[1] ? p : m); assert.ok(Math.abs(haut[0]) < 1e-9); assert.ok(Math.abs(Math.min(...c.map(p => p[0])) + Math.max(...c.map(p => p[0]))) < 1e-3); }
+  assert.ok(Math.max(...GOUTTE[0].map(p => p[1])) < .78, 'la pointe reste sur le cadran');
 });
