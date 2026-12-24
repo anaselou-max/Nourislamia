@@ -40,15 +40,51 @@ Les 24 autres sont conformes à la référence indiquée.
 | Riwayat Warsh | Bukhari 4991, Umar, « أُنْزِلَ القُرْآنُ عَلَى سَبْعَةِ أَحْرُفٍ » | Bukhari 4991 est d'Ibn Abbas ; celui de Umar est 4992. La formule exacte est dans An-Nasa'i 940. |
 | Tahqiq al-Arnaout | Tirmidhi 2657 | La formule exacte est dans Ibn Majah 232 ; Tirmidhi 2657 dit « سَمِعَ مِنَّا شَيْئًا فَبَلَّغَهُ كَمَا سَمِعَ ». |
 | Al-Mudawwana | « الْمَدِينَةُ تَنْفِي خَبَثَهَا » | Le hadith dit « الْمَدِينَةُ كَالْكِيرِ تَنْفِي خَبَثَهَا » (Bukhari 1883, Muslim 1383). |
-| Zad al-Ma'ad | Le sens finit par « Mais j'interdis à ma communauté la cautérisation. » | Ces mots sont bien dans le hadith (Bukhari 5681), mais l'extrait arabe affiché s'arrête avant. Compléter l'arabe ou retirer la phrase, dans toutes les langues. |
-| Musnad Ahmad | Le sens donne le hadith entier : « … Soyez miséricordieux envers ceux qui sont sur terre… » | L'extrait arabe affiché n'en montre que le début. |
 | Bidayat al-Mujtahid | « وَاخْتِلَافُ أُمَّتِي رَحْمَةٌ » | Absent de tous les recueils de la base. Les spécialistes du hadith ne lui connaissent pas de chaîne établie : à ne pas présenter comme une parole prophétique. |
+
+## Le sens dit plus que l'arabe affiché
+
+Vu à la relecture des 22 choix de lecture. Dans ces fiches, le lecteur ne voit en arabe que le début du texte traduit au-dessous. À décider une fois pour toutes les langues : compléter l'arabe, raccourcir le sens, ou marquer la coupure par « … ».
+
+| Fiche | Ce qui n'est pas dans l'arabe affiché |
+| --- | --- |
+| **Zad al-Ma'ad** (à traiter en premier) | « Mais j'interdis à ma communauté la cautérisation » : une interdiction, sans sa preuve sous les yeux. Les mots sont dans Bukhari 5681. |
+| **Silsilat al-Ahadith as-Sahiha** (à traiter en premier) | « Facilitez et n'imposez pas de difficultés » : ces mots sont d'un autre hadith (Bukhari 69), présentés ici sous Bukhari 39. |
+| Sahih Muslim | Le détail des cinq piliers. |
+| Muwatta' Malik | Tout le récit, sauf « un homme assoiffé ». |
+| Musnad Ahmad | « Soyez miséricordieux envers ceux qui sont sur terre… » |
+| Riwayat Warsh | « récitez donc ce qui vous en est facile » |
+| Ash-Shifa | « et l'ensemble des gens » |
+| Ash-Shama'il al-Muhammadiyya | « ni trop grand ni trop petit, son visage rayonnait comme la lune » |
+| At-Tibb an-Nabawi (adh-Dhahabi) | Les quelques bouchées et les trois tiers. |
+| Muqaddimat Ibn as-Salah, Nukhbat al-Fikr, Sira Ibn Hicham | La suite de la phrase, mêlée à une explication du site. |
+
+## Un même hadith, deux sens
+
+| Où | Affiché aujourd'hui | À décider |
+| --- | --- | --- |
+| Bukhari 1521, « فَلَمْ يَرْفُثْ » | « sans commettre d'obscénité » dans les 35 Hadiths et le thème du Hajj ; « sans rapports intimes » dans le guide du Hajj | Un seul sens de « rafath » pour les deux écrans, ou les deux ensemble. |
+| Hadith n° 14, « مَنْ فِي السَّمَاءِ » | En anglais, « above the heaven » dans la liste et « in the heaven » dans la fiche | Une seule formule : le choix touche à la croyance. |
+| Bukhari 1735, « بَعْدَ مَا أَمْسَيْتُ » | « le soir ». Quinze langues ajoutaient « la nuit » : elles sont ramenées au français et au hadith cité. | Dire si la nuit est comprise, et avec quelle source. |
+
+## Précisions à confirmer
+
+| Où | Affiché aujourd'hui | Remarque |
+| --- | --- | --- |
+| Riwayat Hafs, ligne de transmission | « Asim ← Hafs ← … jusqu'à nous » | Partout ailleurs « A ← B » veut dire « A rapporte de B » ; ici la fin de la ligne va dans l'autre sens. |
+| Riwayat Warsh | La lecture diffère « JAMAIS sur le sens » | Certaines variantes portent des sens différents mais complémentaires (مالك / ملك, 1:4). |
+| Thème des Noms d'Allah | Le Prophète ﷺ a enseigné « qu'ils sont au nombre de 99 » | Pour beaucoup de savants, le hadith promet le Paradis à qui en connaît 99, sans limiter leur nombre. |
+| Thème de la foi, en arabe | « الإيمان تصديق… » | Le hadith dit « أن تؤمن ». Reprendre ses mots éviterait une définition débattue. |
+| Bulugh al-Maram | « Authentifié par le grand Ibn Hajar » | Le livre signale lui-même des hadiths faibles ; l'arabe dit maintenant qu'il en indique les degrés. |
+| Ash-Shifa | Le Qadi Iyad, savant « d'Andalousie » | Il est de Ceuta. |
+| Nukhbat al-Fikr, texte arabe | « بِلَا عَدَدٍ مَعِينٍ » | Voyelles à vérifier sur une édition : on attend « مُعَيَّنٍ ». |
+| Naissance du Prophète ﷺ | 571 dans le thème, « vers 570 » dans la fiche | Une seule date. |
 
 ## Avis présentés comme un fait
 
 | Fiche | Affiché aujourd'hui | Ce que disent les recueils |
 | --- | --- | --- |
-| Irwa al-Ghalil | « le plus grand muhaddith contemporain » | C'est un avis, pas un fait établi. Même phrase dans toutes les langues. À garder, à attribuer ou à retirer. |
+| Irwa al-Ghalil | « le plus grand muhaddith contemporain » | C'est un avis, pas un fait établi. La fiche le dit dans toutes les langues ; la carte ne le dit pas en anglais, en arabe, en espagnol et en portugais. À garder, à attribuer ou à retirer. |
 
 ## Versets
 

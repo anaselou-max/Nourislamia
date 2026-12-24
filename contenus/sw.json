@@ -36,7 +36,7 @@
   "fiqh": "Fiqhi",
   "isnad": "Elimu ya hadithi",
   "tibb": "Tiba ya Mtume",
-  "coran": "Kurani",
+  "coran": "Qur'ani",
   "sira": "Mtume ﷺ"
  },
  "mots": {
@@ -77,7 +77,7 @@
  "hadiths": [
   [
    "Nia (Niyyah)",
-   "Hakika matendo huzingatiwa kwa nia, na kila mtu atapata kile alichokinuia."
+   "Hakika matendo huzingatiwa kwa nia, na kila mtu atapata kile tu alichokinuia."
   ],
   [
    "Nguzo za Uislamu",
@@ -132,8 +132,8 @@
    "Wenye huruma huhurumiwa na Mwingi wa Rehema. Wahurumieni walio ardhini, atakuhurumieni aliye mbinguni."
   ],
   [
-   "Fadhila za Kurani",
-   "Mbora wenu ni yule anayejifunza Kurani na kuifundisha."
+   "Fadhila za Qur'ani",
+   "Mbora wenu ni yule anayejifunza Qur'ani na kuifundisha."
   ],
   [
    "Hakuna imani bila kumpenda Mtume ﷺ",
@@ -208,8 +208,8 @@
    "Kuhusu bahari: maji yake ni yenye kutoharisha, na mfu wake ni halali."
   ],
   [
-   "Kurani itaombea",
-   "Someni Kurani, kwani itakuja siku ya Kiyama kuwaombea wasomaji wake."
+   "Qur'ani itaombea",
+   "Someni Qur'ani, kwani itakuja siku ya Kiyama kuwaombea wasomaji wake."
   ],
   [
    "Ayat al-Kursi",
@@ -219,7 +219,7 @@
  "sujets": {
   "tawhid": {
    "titre": "Tauhidi — upweke wa Allah",
-   "intro": "Tauhidi ni msingi wa Uislamu: kuamini upweke kamili wa Allah. Wanachuoni wameigawa katika sehemu tatu zinazokamilishana, zote zikiwa na ushahidi katika Kurani.",
+   "intro": "Tauhidi ni msingi wa Uislamu: kuamini upweke kamili wa Allah. Wanachuoni wameigawa katika sehemu tatu zinazokamilishana, zote zikiwa na ushahidi katika Qur'ani.",
    "s": [
     [
      "1. Tauhidi ya Rububiyya (Ubwana)",
@@ -250,7 +250,7 @@
     ],
     [
      "3. Kuamini vitabu Vyake",
-     "Taurati, Injili, Zaburi, na Kurani inayovithibitisha na kufuta (hukumu zake)."
+     "Taurati, Injili, Zaburi, na Qur'ani inayovithibitisha na kufuta (hukumu zake)."
     ],
     [
      "4. Kuamini mitume Wake",
@@ -277,7 +277,7 @@
     ],
     [
      "Masharti yake",
-     "Elimu, yakini, kukubali, kutii, ikhlasi, ukweli na upendo. Shahada haisemwi tu, huishiwa."
+     "Elimu, yakini, kukubali, kutii, ikhlasi, ukweli na upendo. Shahada haisemwi tu, ni lazima kuiishi."
     ],
     [
      "Inachotaka",
@@ -341,7 +341,7 @@
    "s": [
     [
      "Faradhi yake",
-     "Funga ya Ramadhani ni faradhi kwa kila Mwislamu aliyebaleghe na mwenye uwezo."
+     "Funga ya Ramadhani ni faradhi kwa kila Muislamu aliyebaleghe na mwenye uwezo."
     ],
     [
      "Yanayobatilisha funga",
@@ -375,10 +375,10 @@
   },
   "wudu": {
    "titre": "Udhu — kujitoharisha",
-   "intro": "Udhu ni usafi unaotakiwa kabla ya swala. Allah ameuamuru katika Kurani na Mtume ﷺ alionyesha hatua zake.",
+   "intro": "Udhu ni usafi wa faradhi kabla ya swala. Allah ameuamuru katika Qur'ani na Mtume ﷺ alionyesha hatua zake.",
    "s": [
     [
-     "Amri ya Kurani",
+     "Amri ya Qur'ani",
      "Allah ameeleza viungo vya mwili vya kuosha."
     ],
     [
@@ -428,7 +428,7 @@
   },
   "prophet": {
    "titre": "Mtume Muhammad ﷺ",
-   "intro": "Muhammad ﷺ (571-632) ni wa mwisho wa manabii, aliyetumwa kuwa rehema kwa walimwengu. Maisha na tabia yake ni mfano kamili kwa kila Mwislamu.",
+   "intro": "Muhammad ﷺ (571-632) ni wa mwisho wa manabii, aliyetumwa kuwa rehema kwa walimwengu. Maisha na tabia yake ni mfano kamili kwa kila Muislamu.",
    "s": [
     [
      "Ujumbe wake",
@@ -436,7 +436,7 @@
     ],
     [
      "Tabia yake",
-     "Aisha (r.a.) alieleza kwamba tabia yake ilikuwa Kurani. Alikuwa mkarimu, mpole na mkweli zaidi kuliko watu wote."
+     "Aisha (r.a.) alieleza kwamba tabia yake ilikuwa Qur'ani. Alikuwa mkarimu, mpole na mkweli zaidi kuliko watu wote."
     ],
     [
      "Kumfuata",
@@ -448,7 +448,7 @@
  },
  "sources": {
   "coran/Tafsir Ibn Kathir": [
-   "Mojawapo ya tafsiri sahihi na zinazoheshimiwa zaidi. Hufafanua Kurani kwa Kurani, kisha kwa Sunna, kisha kwa kauli za Masahaba. Hukataa visa vya Israiliyat visivyoaminika.",
+   "Mojawapo ya tafsiri sahihi na zinazoheshimiwa zaidi. Hufafanua Qur'ani kwa Qur'ani, kisha kwa Sunna, kisha kwa kauli za Masahaba. Hukataa visa vya Israiliyat visivyoaminika.",
    "Rejea kuu — hutumiwa na wanachuoni duniani kote"
   ],
   "coran/Tafsir at-Tabari": [
@@ -456,15 +456,15 @@
    "Ya msingi — mama wa tafsiri"
   ],
   "coran/Tafsir al-Qurtubi": [
-   "Tafsiri inayozingatia hukumu (Ahkam) zinazotolewa katika Kurani. Ina maelezo mengi ya fiqhi, pamoja na maoni ya madhehebu 4.",
-   "Rejea ya fiqhi ya Kurani"
+   "Tafsiri inayozingatia hukumu (Ahkam) zinazotolewa katika Qur'ani. Ina maelezo mengi ya fiqhi, pamoja na maoni ya madhehebu 4.",
+   "Rejea ya fiqhi ya Qur'ani"
   ],
   "coran/Tafsir as-Sa'di": [
    "Tafsiri ya kisasa, iliyo wazi na rahisi. Hueleza maana ya jumla ya aya bila kupotea katika maelezo. Inafaa sana kuelewa mafunzo ya vitendo.",
    "Inapendekezwa sana kwa masomo ya leo"
   ],
   "coran/Riwayat Hafs": [
-   "Kisomo (Qiraa) cha Kurani kilichoenea zaidi katika ulimwengu wa Kiislamu leo, kilichopokewa kutoka kwa imam Asim kupitia Hafs. Ndicho kilicho katika misahafu mingi iliyochapishwa.",
+   "Kisomo (Qiraa) cha Qur'ani kilichoenea zaidi katika ulimwengu wa Kiislamu leo, kilichopokewa kutoka kwa imam Asim kupitia Hafs. Ndicho kilicho katika misahafu mingi iliyochapishwa.",
    "Upokezi wa Mutawatir (wapokezi wengi mno) — sahihi kabisa"
   ],
   "coran/Riwayat Warsh": [
@@ -516,7 +516,7 @@
    "Sahihi — cha mwanahadithi mkubwa Tirmidhi"
   ],
   "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
-   "Visa vya manabii vilivyotolewa TU katika Kurani na hadithi sahihi. Ibn Kathir hukataa vikali visa vya kubuni vya Israiliyat.",
+   "Visa vya manabii vilivyotolewa TU katika Qur'ani na hadithi sahihi. Ibn Kathir hukataa vikali visa vya kubuni vya Israiliyat.",
    "Rejea ya kuaminika ZAIDI — huepuka visa vya uongo"
   ],
   "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
@@ -524,11 +524,11 @@
    "Makini na iliyothibitishwa"
   ],
   "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
-   "Maelezo ya aya za Kurani zinazosimulia manabii (Musa, Ibrahim, Isa...), pamoja na muktadha na mafunzo.",
-   "Tafsiri sahihi ya visa vya Kurani"
+   "Maelezo ya aya za Qur'ani zinazosimulia visa vya manabii (Musa, Ibrahim, Isa...), pamoja na muktadha na mafunzo.",
+   "Tafsiri sahihi ya visa vya Qur'ani"
   ],
   "hadith/Sahih al-Bukhari": [
-   "Kitabu sahihi zaidi baada ya Kurani. Al-Bukhari alichagua takriban hadithi 7,275 kati ya 600,000, kwa vigezo vikali zaidi katika historia.",
+   "Kitabu sahihi zaidi baada ya Qur'ani. Al-Bukhari alichagua takriban hadithi 7,275 kati ya 600,000, kwa vigezo vikali zaidi katika historia.",
    "Daraja ya juu zaidi ya usahihi — sahihi kabisa"
   ],
   "hadith/Sahih Muslim": [
@@ -568,7 +568,7 @@
    "Imehakikiwa na mwanachuoni mkubwa Ibn Hajar"
   ],
   "hadith/Al-Adab al-Mufrad": [
-   "Mkusanyiko wa Bukhari mahususi kuhusu adabu, mwenendo wa kijamii na maadili ya Mwislamu ya kila siku.",
+   "Mkusanyiko wa Bukhari mahususi kuhusu adabu, mwenendo wa kijamii na maadili ya Muislamu ya kila siku.",
    "Sahihi — cha imam al-Bukhari"
   ],
   "hadith/Nukhbat al-Fikr": [
@@ -640,7 +640,7 @@
    "Rejea kubwa mno"
   ],
   "fiqh/Al-Muhalla": [
-   "Fiqhi ya madhehebu ya Dhahiri, yanayohukumu kwa maana ya wazi ya Kurani na Sunna tu, bila kulinganisha (qiyas).",
+   "Fiqhi ya madhehebu ya Dhahiri, yanayohukumu kwa maana ya wazi ya Qur'ani na Sunna tu, bila kulinganisha (qiyas).",
    "Rejea ya mtazamo wa Dhahiri"
   ],
   "fiqh/I'lam al-Muwaqqi'in": [
@@ -668,7 +668,7 @@
    "Rejea ya kanuni za kisheria"
   ],
   "aqida/Kitab at-Tawhid": [
-   "Kitabu cha msingi kuhusu upweke wa Allah (Tauhidi) na yanayouvunja. Kila jambo lina ushahidi wa Kurani na Sunna.",
+   "Kitabu cha msingi kuhusu upweke wa Allah (Tauhidi) na yanayouvunja. Kila jambo lina ushahidi wa Qur'ani na Sunna.",
    "Rejea ya Tauhidi"
   ],
   "aqida/Al-Aqida al-Wasitiyya": [
@@ -704,7 +704,7 @@
    "Rejea ya Athari"
   ],
   "aqida/At-Tawhid (Ibn Khuzayma)": [
-   "Kitabu kikuu kuhusu upweke wa Allah na sifa Zake, kikitegemea Kurani na Sunna sahihi.",
+   "Kitabu kikuu kuhusu upweke wa Allah na sifa Zake, kikitegemea Qur'ani na Sunna sahihi.",
    "Rejea ya Tauhidi ya sifa"
   ],
   "akhlaq/Al-Adab al-Mufrad": [
@@ -724,7 +724,7 @@
    "Sahihi — cha imam Ahmad"
   ],
   "akhlaq/Riyad as-Salihin (Akhlaq)": [
-   "Sura za mwenendo na maadili kutoka katika mkusanyiko mashuhuri wa hadithi sahihi wa an-Nawawi.",
+   "Milango ya mwenendo na maadili kutoka katika mkusanyiko mashuhuri wa hadithi sahihi wa an-Nawawi.",
    "Sahihi na inapendekezwa sana"
   ],
   "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [

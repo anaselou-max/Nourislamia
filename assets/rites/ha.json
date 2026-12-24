@@ -45,7 +45,7 @@
    "Mace"
   ],
   "methode": [
-   "Kowane aiki yana ɗauke da madogararsa: aya ta Alƙur'ani ko hadisi. Taɓa ta don karanta rubutun Larabci da ma'anarsa.",
+   "Kowane aiki yana ɗauke da madogararsa: aya ta Alƙur'ani ko hadisi. Ku taɓa ta don karanta rubutun Larabci da ma'anarsa.",
    "Hadisan daga Bukhari da Muslim suke, da kuma wasu littattafai huɗu idan wani masanin hadisi ya ce su ingantattu ne ko hasan.",
    "Abin da bai dogara da rubutu kai tsaye ba an yi masa alama: “Ra'ayin malamai” ko “Shawara ta aiki”.",
    "Game da yanayinku na musamman, ku tambayi malami."
@@ -133,7 +133,7 @@
   ],
   "hijr": [
    "Hijr",
-   "Wurin da ke bayan bango mai lanƙwasa. Ɓangare ne na Ka'aba: ku bi ta wajensa."
+   "Wurin da ke bayan bango mai lanƙwasa. Ɓangare ne na Ka'aba: kada ku bi ta cikinsa."
   ],
   "porte": [
    "Ƙofar Ka'aba",
@@ -148,7 +148,7 @@
    "Maɓuɓɓugar da ta ɓullo domin Hajar da Isma'il. Ana samun ruwanta a ko'ina cikin masallaci."
   ],
   "reperes": [
-   "Alamomin kore",
+   "Korayen alamomi",
    "Suna nuna ƙasan tsohon kwari. Maza suna sauri a wurin."
   ],
   "mecque": [
@@ -177,7 +177,7 @@
   ],
   "namira": [
    "Masallacin Namira",
-   "A nan ake yin huɗuba. Wani ɓangare nasa yana wajen Arfa."
+   "A nan ake yin huɗuba. Wani ɓangare nasa ba ya cikin Arfa."
   ],
   "limites": [
    "Iyakar Arfa",
@@ -214,7 +214,7 @@
    "Ga ni gare Ka domin Umara."
   ],
   "condition": [
-   "Allahumma mahalli haisu habastani",
+   "Allahumma mahilli haisu habastani",
    "Ya Allah, wurin fitata daga ihrami shi ne inda Ka tsare ni."
   ],
   "talbiya": [
@@ -274,7 +274,7 @@
    "etapes": [
     {
      "t": "Shiryawa a miƙati",
-     "ou": "A miƙatin hanyarku: iyakar da ba a ketarewa ba tare da ihrami ba.",
+     "ou": "A miƙatin hanyarku: iyakar da ba a ƙetarewa ba tare da ihrami ba.",
      "q": "A duk shekara, kafin shiga ihrami.",
      "g": [
       "Ku yi domin Allah kaɗai: niyya tana cikin zuciya.",
@@ -286,14 +286,14 @@
      ],
      "n": [
       "Da jirgin sama? Ku yi wanka ku sa tufafi kafin tashi. Ana sanar da miƙati a cikin jirgi: ku yi niyya a lokacin.",
-      "Umara a Ramadan tana da lada daidai da ta Hajji.",
-      "Umara zuwa wata Umara tana shafe zunubai da ke tsakaninsu.",
+      "Umara a Ramadan tana da lada daidai da na Hajji.",
+      "Umara zuwa wata Umara tana shafe zunuban da ke tsakaninsu.",
       "Kun riga kun kasance a Makka? Ku fita daga yankin Harami don ɗaukar ihrami, misali a Tan'im."
      ]
     },
     {
      "t": "Shiga ihrami",
-     "ou": "A miƙati, ba bayan an ketare shi ba.",
+     "ou": "A miƙati, ba bayan an ƙetare shi ba.",
      "q": "Lokacin da kuka kama hanya zuwa Makka.",
      "g": [
       "Ku yi niyyar Umara a zuciya, sannan ku faɗe ta da murya lokacin tafiya.",
@@ -328,7 +328,7 @@
      ],
      "n": [
       "Kun manta ko ba ku sani ba? Ku cire tufar, ku wanke turaren, ku ci gaba.",
-      "Dole ta sa ku yi aski saboda ciwon kai ko rashin lafiya? Ku yi azumin kwana uku, ko ku ciyar da mabuƙata shida, ko ku yanka tunkiya.",
+      "Dole ta sa ku yi aski saboda wata cuta a kanku (kamar kwarkwata) ko rashin lafiya? Ku yi azumin kwana uku, ko ku ciyar da mabuƙata shida, ko ku yanka tunkiya.",
       "Wanka, har da kai, da kare kai daga rana halal ne."
      ]
     },
@@ -346,7 +346,7 @@
       "Lokacin shiga masallaci"
      ],
      "n": [
-      "Daina talbiyya lokacin shiga yankin Harami ko lokacin fara ɗawafi: akwai ra'ayoyin biyu.",
+      "Daina talbiyya lokacin shiga yankin Harami ko lokacin fara ɗawafi: akwai ra'ayoyi biyu.",
       "A gaban Ka'aba, babu wata magana ta musamman da ta tabbata. Ku roƙi Allah da kalmominku."
      ]
     },
@@ -359,7 +359,7 @@
       "Kuna fuskantar Baƙin Dutse, ku ce “Allahu akbar”. Ku sumbace shi ko ku shafa; idan ba haka ba, ku yi masa ishara daga nesa.",
       "Ku yi tafiya Ka'aba tana hagunku, ku yi kewaye bakwai, kowanne daga Baƙin Dutse zuwa Baƙin Dutse.",
       "Namiji: ku yi sauri a kewaye uku na farko, sannan ku yi tafiya ta yau da kullum.",
-      "Ku bi ta wajen Hijr, bango mai lanƙwasa: ɓangare ne na Ka'aba.",
+      "Ku bi ta bayan Hijr, bango mai lanƙwasa: ɓangare ne na Ka'aba.",
       "Ku shafa Kusurwar Yemen da hannu, idan za ku iya.",
       "Tsakanin wannan kusurwa da Baƙin Dutse, ku ce “Rabbana atina…”.",
       "Sauran lokacin, ku roƙi Allah da kalmominku, kuma ku faɗi alheri kawai."
@@ -369,8 +369,8 @@
       "Tsakanin Kusurwar Yemen da Baƙin Dutse"
      ],
      "n": [
-      "Akwai cunkoso? Ku yi ishara da hannu, kada ku tura kowa: sumbatar Baƙin Dutse ba wajibi ba ne.",
-      "Kuna rashin lafiya ko kun gaji sosai? An halatta kujera mai ƙafafu.",
+      "Akwai cunkoso? Ku yi ishara da hannu, kada ku tura kowa: sumbatar Baƙin Dutse ba wajibi ba ce.",
+      "Kuna rashin lafiya ko kun gaji sosai? An halatta keken guragu.",
       "Kuna shakka kan adadin kewaye? Ku ɗauki ƙaramin adadin.",
       "An tayar da salla? Ku yi salla, sannan ku ci gaba daga inda kuka tsaya.",
       "Mata suna rufe kafaɗunsu kuma ba sa sauri."
@@ -401,7 +401,7 @@
       "Yayin kusantar Safa, ku karanta ayar, sannan ku ce: “Ina farawa da abin da Allah Ya fara da shi.”",
       "Ku hau har ku ga Ka'aba, ku fuskance ta, ku ɗaga hannaye.",
       "Ku ce “Allahu akbar”, sannan maganar da ke ƙasa, sau uku. A tsakani, ku yi addu'a da kalmominku.",
-      "Ku yi tafiya zuwa Marwa. Namiji: ku yi sauri tsakanin alamomi biyu na kore.",
+      "Ku yi tafiya zuwa Marwa. Namiji: ku yi sauri tsakanin korayen alamomi biyu.",
       "A Marwa, ku yi kamar yadda kuka yi a Safa.",
       "Tafiya ɗaya ce, dawowa ta biyu ce. Ta bakwai tana ƙarewa a Marwa."
      ],
@@ -411,7 +411,7 @@
      ],
      "n": [
       "Wannan hanyar ta Hajar ce: ta bi ta sau bakwai tana neman taimako domin ɗanta Isma'il.",
-      "Kasancewa da alwala a nan mustahabbi ne, amma ba wajibi ba ne a wurin yawancin malamai.",
+      "Kasancewa da alwala a nan mustahabbi ce, amma ba wajibi ba ce a wurin yawancin malamai.",
       "Mata suna tafiya ta yau da kullum, har tsakanin alamomin biyu."
      ]
     },
@@ -486,17 +486,17 @@
       "Bayan tsakar rana, ku saurari huɗuba, sannan ku yi azahar da la'asar a jere: kiran salla ɗaya, iƙama biyu.",
       "Ku fuskanci alƙibla, ku ɗaga hannaye, ku roƙi Allah har zuwa faɗuwar rana.",
       "Ku tsaya inda kuke so a filin: ba a nemi a hau tudun ba.",
-      "Ku tafi sai bayan rana ta faɗi gaba ɗaya."
+      "Kada ku tafi sai bayan rana ta faɗi gaba ɗaya."
      ],
      "d": [
       "A kai a kai, tsakanin addu'o'inku"
      ],
      "n": [
-      "Babu Hajji ba tare da Arfa ba. Kasancewa a can kafin alfijir na ranar 10 ya isa kada Hajji ya kubuce.",
+      "Babu Hajji ba tare da Arfa ba. Kasancewa a can kafin alfijir na ranar 10 ta isa kada Hajji ya kubuce.",
       "Babu wata rana da Allah Yake 'yanta mutane daga Wuta fiye da ita.",
       "Mahajjaci ba ya azumi a ranar: Annabi ﷺ ya sha madara a can.",
       "Ana taƙaita azahar da la'asar zuwa raka'a biyu-biyu.",
-      "Wani ɓangare na Masallacin Namira yana wajen Arfa: ku bi alluna."
+      "Wani ɓangare na Masallacin Namira ba ya cikin Arfa: ku bi alluna."
      ]
     },
     {
@@ -531,7 +531,7 @@
       "Da kowane dutse"
      ],
      "n": [
-      "Kun makara saboda cunkoso? Yin jifa da yamma ko da dare ba matsala.",
+      "Kun makara saboda cunkoso? Yin jifa da yamma ba matsala.",
       "Kada ku wuce gona da iri: ba manyan duwatsu, ba takalma.",
       "A ranar, jamra ɗaya kawai. Sauran biyun suna farawa ranar 11.",
       "Ba ku da ƙarfin jifa? Wani zai iya yi muku, bayan ya jefa nasa."
@@ -615,12 +615,12 @@
  "sens": {
   "intention": "Ayyuka ba su ingantuwa sai da niyya, kuma kowane mutum yana da abin da ya yi niyya.",
   "pur": "Wanda ya yi Hajji domin Allah, ba saduwar aure ba zunubi, yakan koma kamar ranar da mahaifiyarsa ta haife shi.",
-  "expiation": "Umara zuwa wata Umara kaffara ce ga zunubai da ke tsakaninsu, kuma Hajji karɓaɓɓe ba shi da wani lada sai Aljanna.",
+  "expiation": "Umara zuwa wata Umara kaffara ce ga zunuban da ke tsakaninsu, kuma Hajji karɓaɓɓe ba shi da wani lada sai Aljanna.",
   "ramadan": "Umara a Ramadan tana daidai da Hajji, ko Hajji tare da ni.",
   "unefois": "“Ya ku mutane, Allah Ya farlanta muku Hajji, saboda haka ku yi Hajji.” Wani mutum ya tambaya: “Kowace shekara, ya Manzon Allah?” Ya yi shiru, har mutumin ya maimaita sau uku. Sannan Manzon Allah ﷺ ya ce: “Da na ce eh, da ya zama wajibi, kuma da ba za ku iya ba.”",
   "exemple": "Ku koyi ayyukan Hajjinku, domin ban sani ba, watakila ba zan ƙara yin Hajji ba bayan wannan Hajjin nawa.",
-  "mahram": "“Kada mace ta yi tafiya sai tare da muharrami.” … “Kuma matata tana son yin Hajji.” Ya ce: “Ku tafi tare da ita.”",
-  "miqat": "Annabi ﷺ ya kafa Dhul-Hulaifa domin mutanen Madina, Al-Juhfa domin mutanen Sham, Ƙarnul-Manazil domin mutanen Najd, da Yalamlam domin mutanen Yemen. Waɗannan wurare nasu ne, da na wasu da suke wucewa ta can da nufin Hajji da Umara. Wanda yake zaune kusa da haka yana farawa daga inda yake, mutanen Makka kuma daga Makka.",
+  "mahram": "“Kada mace ta yi tafiya sai tare da muharrami.” … “Kuma matata tana son yin Hajji.” Ya ce: “Ka tafi tare da ita.”",
+  "miqat": "Annabi ﷺ ya kafa Dhul-Hulaifa domin mutanen Madina, Al-Juhfa domin mutanen Sham, Ƙarnul-Manazil domin mutanen Najd, da Yalamlam domin mutanen Yemen. Waɗannan wurare nasu ne, da na wasu da suke wucewa ta can da nufin Hajji da Umara. Wanda wurin zamansa ya fi haka kusa yana farawa daga inda yake, mutanen Makka kuma daga Makka.",
   "cinq": "Manzon Allah ﷺ ya kafa Dhul-Hulaifa domin mutanen Madina, Al-Juhfa domin mutanen Sham da Masar, Dhatu Irƙ domin mutanen Iraƙi, Ƙarn domin mutanen Najd, da Yalamlam domin mutanen Yemen.",
   "ghusl": "(Asma'u ta haihu kenan, sai ta aika a tambaya:) “Me zan yi?” Ya ce: “Ki yi wanka, ki ɗaura ƙyalle, ki shiga ihrami.”",
   "lave_regles": "(Zuwa ga A'isha, wadda take haila:) “Wannan abu ne da Allah Ya rubuta wa 'ya'yan Adamu mata. Ki yi wanka, sannan ki shiga ihrami domin Hajji.”",
@@ -667,7 +667,7 @@
   "safa": "Da ya kusanci Safa, ya karanta: “Lalle ne Safã da Marwa suna daga wurãren ibãdar Allah” kuma ya ce: “Ina farawa da abin da Allah Ya fara da shi.” … Ya fara da Safa ya hau har ya ga Ɗaki. Ya fuskanci alƙibla, ya bayyana kaɗaitakar Allah da girmanSa.",
   "safa_dhikr": "“Babu abin bautawa da gaskiya sai Allah, Shi kaɗai, ba Shi da abokin tarayya. Mulki naSa ne, yabo naSa ne, kuma Shi Mai iko ne a kan komai. Babu abin bautawa da gaskiya sai Allah, Shi kaɗai. Ya cika alkawarinSa, Ya taimaki bawanSa, kuma Ya rinjayi ƙungiyoyi Shi kaɗai.” … Sannan ya yi addu'a a tsakani, ya faɗi haka sau uku.",
   "mains": "Ya zo Safa ya hau har ya ga Ɗaki. Ya ɗaga hannayensa, ya yabi Allah, ya roƙi abin da yake so.",
-  "vallee": "Sannan ya sauka zuwa Marwa. Da ya isa ƙasan kwari, ya yi sauri. Da hawa ta fara, ya yi tafiya har ya isa Marwa, ya yi a can kamar yadda ya yi a Safa.",
+  "vallee": "Sannan ya sauka zuwa Marwa. Da ya isa ƙasan kwari, ya yi sauri. Da hawa ya fara, ya yi tafiya har ya isa Marwa, ya yi a can kamar yadda ya yi a Safa.",
   "fin_marwa": "… har sai da tafiyarsa ta ƙarshe ta ƙare a Marwa.",
   "sept": "Ya zo Safa ya yi tafiya bakwai tsakanin Safa da Marwa.",
   "hajar": "Ta yi haka sau bakwai. Ibn Abbas ya ce Annabi ﷺ ya ce: “Shi ya sa mutane suke tafiya tsakanin waɗannan biyun.”",

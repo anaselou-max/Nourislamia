@@ -17,7 +17,7 @@
   "bm": "Ingantacce (Bukhari da Muslim suka ruwaito)",
   "sahih": "Ingantacce",
   "albani": "Ingantacce (al-Albani ya inganta shi)",
-  "mutawatir": "Mutawatir (maruwaita masu yawa ƙwarai suka ruwaito)",
+  "mutawatir": "Mutawatir (masu ruwaya da yawa ƙwarai suka ruwaito)",
   "tirmidhi": "Ingantacce (hasan a wurin at-Tirmidhi)",
   "hasan": "Hasan (mai kyau)"
  },
@@ -77,7 +77,7 @@
  "hadiths": [
   [
    "Niyya (Niyyah)",
-   "Ayyuka sai da niyya, kuma kowane mutum yana da abin da ya yi niyya."
+   "Ayyuka sai da niyya, kuma kowane mutum ba shi da komai sai abin da ya yi niyya."
   ],
   [
    "Rukunan Musulunci",
@@ -112,7 +112,7 @@
    "Wanda ya yi azumin Ramadan da imani da neman lada, an gafarta masa abin da ya gabata na zunubansa."
   ],
   [
-   "Salla, abin farko da za a yi hisabi",
+   "Salla, abin farko da za a yi hisabi a kansa",
    "Abin farko da za a yi wa bawa hisabi a kansa ranar Alƙiyama shi ne salla."
   ],
   [
@@ -181,7 +181,7 @@
   ],
   [
    "Cin abinci daidai",
-   "Mutum bai cika wata jaka da ta fi ciki sharri ba. Lomomi kaɗan da za su tsayar da bayansa sun ishi ɗan Adam."
+   "Mutum bai cika wani mazubi da ya fi ciki sharri ba. Lomomi kaɗan da za su tsayar da bayansa sun ishi ɗan Adam."
   ],
   [
    "Murmushi sadaka ne",
@@ -276,8 +276,8 @@
      "Shaida cewa babu wanda ya cancanci a bauta masa sai Allah, kuma Muhammadu ﷺ Manzonsa ne."
     ],
     [
-     "Sharuɗanta",
-     "Ilimi, yaƙini, karɓa, miƙa wuya, ikhlasi, gaskiya da so. Ba faɗa kawai ake yi ba, ana rayuwa da ita."
+     "Sharuɗɗanta",
+     "Ilimi, yaƙini, karɓa, miƙa wuya, ikhlasi, gaskiya da so. Ba faɗa kawai ake yi ba, dole a yi rayuwa da ita."
     ],
     [
      "Abin da take buƙata",
@@ -288,11 +288,11 @@
   },
   "asma": {
    "titre": "Sunayen Allah 99",
-   "intro": "Allah yana da mafi kyawun sunaye (Al-Asma'ul Husna). Annabi ﷺ ya koyar cewa 99 ne, kuma sanin su da aiki da su suna kai wa ga aljanna.",
+   "intro": "Allah yana da mafi kyawun sunaye (Al-Asma'ul Husna). Annabi ﷺ ya koyar cewa 99 ne, kuma saninsu da aiki da su suna kai wa ga aljanna.",
    "s": [
     [
      "Umarnin roƙonsa da su",
-     "Allah yana umartar mu da mu roƙe shi da sunayensa."
+     "Allah yana umartarmu da mu roƙe shi da sunayensa."
     ],
     [
      "Wasu misalai",
@@ -307,7 +307,7 @@
    "s": [
     [
      "Salloli 5",
-     "Asuba (ketowar alfijir, raka'a 2), Azahar (tsakar rana, 4), La'asar (yamma, 4), Magariba (faɗuwar rana, 3), Isha (dare, 4)."
+     "Asuba (ketowar alfijir, raka'a 2), Azahar (tsakar rana, 4), La'asar (yamma, 4), Magariba (faɗuwar rana, 3), Isha'i (dare, 4)."
     ],
     [
      "Asalin lamarin",
@@ -318,7 +318,7 @@
   },
   "zakat": {
    "titre": "Zakka — sadakar farilla",
-   "intro": "Zakka ita ce rukuni na uku na Musulunci: wani kaso na dukiya da ake bai wa masu haƙƙi kowace shekara. Tana tsarkake dukiya da rai.",
+   "intro": "Zakka ita ce rukuni na uku na Musulunci: wani ƙayyadadden kaso na dukiya da ake bai wa masu haƙƙi kowace shekara. Tana tsarkake dukiya da rai.",
    "s": [
     [
      "Nisabi (mafi ƙaranci)",
@@ -330,7 +330,7 @@
     ],
     [
      "Masu karɓa 8",
-     "Faƙirai, miskinai, masu karɓar zakka, waɗanda ake jan hankalin zukatansu, 'yanta bayi, masu bashi, hanyar Allah, da matafiyi (Sura At-Tawba 9:60)."
+     "Faƙirai, miskinai, masu karɓar zakka, waɗanda ake jan hankalin zukatansu, 'yanta bayi, masu bashi, hanyar Allah, da matafiyi (Sura At-Tauba 9:60)."
     ]
    ],
    "hadith": "An gina Musulunci a kan abubuwa biyar... da bayar da zakka."
@@ -375,7 +375,7 @@
   },
   "wudu": {
    "titre": "Alwala — tsarki",
-   "intro": "Alwala tsarki ne da ake buƙata kafin salla. Allah ya yi umarni da ita a Alƙur'ani, kuma Annabi ﷺ ya nuna matakanta.",
+   "intro": "Alwala tsarki ne da ya wajaba kafin salla. Allah ya yi umarni da ita a Alƙur'ani, kuma Annabi ﷺ ya nuna matakanta.",
    "s": [
     [
      "Umarnin Alƙur'ani",
@@ -409,14 +409,14 @@
   },
   "dua": {
    "titre": "Addu'a — roƙon Allah",
-   "intro": "Addu'a ita ce zuciyar ibada: fuskantar Allah kai tsaye domin a roƙe shi. Tana da sharuɗan karɓa da lokuta na musamman.",
+   "intro": "Addu'a ita ce zuciyar ibada: fuskantar Allah kai tsaye domin a roƙe shi. Tana da sharuɗɗan karɓa da lokuta na musamman.",
    "s": [
     [
      "Allah yana amsawa",
-     "Allah ya yi alƙawarin amsa wa wanda ya roƙe shi."
+     "Allah ya yi alkawarin amsa wa wanda ya roƙe shi."
     ],
     [
-     "Sharuɗa",
+     "Sharuɗɗa",
      "Ikhlasi, yaƙinin amsawa, zuciya mai hallara, cin halal, rashin gaggawa, da farawa da yabon Allah da salati ga Annabi ﷺ."
     ],
     [
@@ -439,7 +439,7 @@
      "Aisha (Allah ya yarda da ita) ta bayyana cewa ɗabi'unsa Alƙur'ani ne. Shi ne ya fi kowa kyauta, ya fi kowa tausayi, ya fi kowa gaskiya."
     ],
     [
-     "Bin sa",
+     "Binsa",
      "Yin biyayya ga Annabi ﷺ yana haɗe da ƙaunar Allah da gafararsa."
     ]
    ],
@@ -449,7 +449,7 @@
  "sources": {
   "coran/Tafsir Ibn Kathir": [
    "Ɗaya daga cikin tafsirai mafi inganci da daraja. Yana fassara Alƙur'ani da Alƙur'ani, sannan da Sunna, sannan da maganganun Sahabbai. Yana ƙin labaran Isra'iliyyat marasa inganci.",
-   "Babban madogara — malaman duniya duka suna amfani da shi"
+   "Babbar madogara — malaman duniya duka suna amfani da shi"
   ],
   "coran/Tafsir at-Tabari": [
    "Cikakken tafsiri mafi daɗewa da ya rage. Ya tattara fassarorin Sahabbai da Tabi'ai tare da isnadinsu. Tushen dukan tafsiran da suka biyo baya.",
@@ -465,7 +465,7 @@
   ],
   "coran/Riwayat Hafs": [
    "Karatun (Ƙira'a) Alƙur'ani da ya fi yaɗuwa a duniyar Musulmi a yau, wanda aka karɓo daga imam Asim ta hannun Hafs. Shi ne ake samu a yawancin Alƙur'anai da aka buga.",
-   "Ruwayar Mutawatir (maruwaita masu yawa ƙwarai) — cikakken inganci"
+   "Ruwayar Mutawatir (masu ruwaya da yawa ƙwarai) — cikakken inganci"
   ],
   "coran/Riwayat Warsh": [
    "Karatun da ya yaɗu a Arewacin Afirka da Afirka ta Yamma, wanda aka karɓo daga imam Nafi' ta hannun Warsh. Ya bambanta da Hafs a wasu furuci, ba tare da sauya ma'ana ba.",
@@ -473,7 +473,7 @@
   ],
   "coran/Tafsir al-Baghawi": [
    "Tafsirin ruwaya (bil-ma'thur), bayyananne kuma amintacce, ana son shi sosai saboda daidaitonsa da kulawarsa.",
-   "Amintaccen tsohon madogara"
+   "Amintacciyar tsohuwar madogara"
   ],
   "coran/Tafsir al-Jalalayn": [
    "Tafsiri gajere mai sauƙi, ana amfani da shi sosai domin koyon ma'anar ayoyi cikin sauri.",
@@ -489,14 +489,14 @@
   ],
   "sira/Sira Ibn Hicham": [
    "Cikakken tarihin Annabi ﷺ mafi daɗewa da ya rage, wanda ya dogara da aikin Ibn Ishaq. Tushen farko na dukan sira da suka biyo baya.",
-   "Muhimmin madogarar tarihi"
+   "Muhimmiyar madogarar tarihi"
   ],
   "sira/Sira Ibn Kathir (Al-Bidaya)": [
    "Sira mai kulawa wadda take bambanta ingantattun labarai da raunana. Wani ɓangare ne na babban littafin tarihinsa Al-Bidaya wa an-Nihaya.",
    "Amintacce sosai — an tace madogaran da kulawa"
   ],
   "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
-   "Sirar zamani wadda ta ci kyauta, bayyananniya kuma mai kyakkyawan tsari. Ta samu kyautar Ƙungiyar Duniyar Musulmi. Ta dace da sanin rayuwar Annabi ﷺ.",
+   "Sirar zamani wadda ta ci kyauta, bayyananniya kuma mai kyakkyawan tsari. Ta samu kyautar Ƙungiyar Musulmi ta Duniya. Ta dace da sanin rayuwar Annabi ﷺ.",
    "Ta dace da kowa — ta zamani mai sauƙi"
   ],
   "sira/Zad al-Ma'ad": [
@@ -509,7 +509,7 @@
   ],
   "sira/Al-Bidaya wa an-Nihaya": [
    "Babban kundin tarihi: tun daga halittar duniya har ƙarshen zamani, ya haɗa da rayuwar Annabi ﷺ da tarihin halifofi.",
-   "Babban madogarar tarihi"
+   "Babbar madogarar tarihi"
   ],
   "sira/Ash-Shama'il al-Muhammadiyya": [
    "Cikakken bayanin kamannin Annabi ﷺ, ɗabi'unsa da al'adunsa na yau da kullum. Tarin ingantattun hadisai game da shi.",
@@ -544,7 +544,7 @@
    "Babban littafi — mai amfani wajen sanin matsayin hadisai"
   ],
   "hadith/Sunan an-Nasa'i": [
-   "An san shi da tsauri wajen tace maruwaita. Shi ne mafi tsauri cikin littattafan Sunan bayan Sahihai biyu.",
+   "An san shi da tsauri wajen tace masu ruwaya. Shi ne mafi tsauri cikin littattafan Sunan bayan Sahihai biyu.",
    "Babban littafi — mai tsananin kulawa"
   ],
   "hadith/Sunan Ibn Majah": [
@@ -573,10 +573,10 @@
   ],
   "hadith/Nukhbat al-Fikr": [
    "Littafin madogara a ilimin hadisi (Mustalah): yadda ake rarrabawa, tantancewa da fahimtar matsayin inganci.",
-   "Babban madogarar hanyar bincike"
+   "Babbar madogarar hanyar bincike"
   ],
   "hadith/Irwa al-Ghalil": [
-   "Tantance hadisai na zamani tare da hukuncin inganci bayyananne. Al-Albani shi ne babban masanin hadisi na wannan zamani.",
+   "Tantancewar zamani ta hadisai tare da hukuncin inganci bayyananne. Al-Albani shi ne babban masanin hadisi na wannan zamani.",
    "Madogarar tantancewa ta zamani"
   ],
   "hadith/Sahih Ibn Khuzayma": [
@@ -588,12 +588,12 @@
    "Ingantacce - madogara da aka yarda da ita"
   ],
   "hadith/Mustadrak al-Hakim": [
-   "Tarin hadisan da suka inganta bisa sharuɗan Bukhari da Muslim amma ba su saka su ba. A kwatanta da tantancewa.",
+   "Tarin hadisan da suka inganta bisa sharuɗɗan Bukhari da Muslim amma ba su saka su ba. A kwatanta da tantancewa.",
    "Ingantacce, a duba kowanne daban"
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
    "Babban tarin hadisan hukunce-hukunce masu goyon bayan mazhabar Shafi'i, tare da isnadi da yawa.",
-   "Babban madogarar fiƙihun hadisi"
+   "Babbar madogarar fiƙihun hadisi"
   ],
   "hadith/Sunan ad-Darimi": [
    "Tsohon tarin hadisai da maganganun Sahabbai, ingancinsa ya yi kusa da manyan littattafai shida.",
@@ -649,7 +649,7 @@
   ],
   "fiqh/Al-Mabsut (as-Sarakhsi)": [
    "Kundin fiƙihun Hanafi mai mujalladi 30, cikakkiyar madogarar mazhabar.",
-   "Babban madogarar Hanafi"
+   "Babbar madogarar Hanafi"
   ],
   "fiqh/Al-Risala (Ibn Abi Zayd)": [
    "Taƙaitaccen bayanin fiƙihun Maliki da aƙida, littafin tushe da ake koyarwa a Arewacin Afirka.",
@@ -688,7 +688,7 @@
    "Gajere kuma ingantacce"
   ],
   "aqida/Sharh Usul al-I'tiqad": [
-   "Babban tarin tushen aƙidar Sunna mai goyon bayan maganganun Sahabbai da Tabi'ai tare da isnadi.",
+   "Babban tarin tushen aƙidar Sunna da aka ƙarfafa da maganganun Sahabbai da Tabi'ai tare da isnadi.",
    "Madogara mai hujja da isnadi"
   ],
   "aqida/Al-Ibana (al-Ash'ari)": [
@@ -748,28 +748,28 @@
    "Tushen ilimomin hadisi"
   ],
   "isnad/Tahdhib al-Kamal": [
-   "Kundin tarihin rayuwa mai mujalladi 35 na dukan maruwaitan manyan littattafai 6. Yana taimakawa wajen tantance amincin kowane maruwaici.",
-   "Babban kundin maruwaita"
+   "Kundin tarihin rayuwa mai mujalladi 35 na dukan masu ruwayar manyan littattafai 6. Yana taimakawa wajen tantance amincin kowane mai ruwaya.",
+   "Babban kundin masu ruwaya"
   ],
   "isnad/Mizan al-I'tidal": [
-   "Kundin sukar maruwaita masu rauni ko waɗanda ake saɓani a kansu. Muhimmin kayan aiki wajen gano hadisai masu matsala.",
-   "Madogarar sukar maruwaita"
+   "Kundin sukar masu ruwaya masu rauni ko waɗanda ake saɓani a kansu. Muhimmin kayan aiki wajen gano hadisai masu matsala.",
+   "Madogarar sukar masu ruwaya"
   ],
   "isnad/Taqrib at-Tahdhib": [
-   "Taƙaitaccen littafi mai ba da gajeren hukunci a kan kowane maruwaici (amintacce, mai gaskiya, mai rauni...). Masu bincike suna amfani da shi sosai.",
+   "Taƙaitaccen littafi mai ba da gajeren hukunci a kan kowane mai ruwaya (amintacce, mai gaskiya, mai rauni...). Masu bincike suna amfani da shi sosai.",
    "Kayan tantancewa cikin sauri"
   ],
   "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
-   "Muhimmin littafi a kan ƙa'idojin ruwaya da karɓar hadisai, da sharuɗan amintaccen maruwaici.",
+   "Muhimmin littafi a kan ƙa'idojin ruwaya da karɓar hadisai, da sharuɗɗan amintaccen mai ruwaya.",
    "Tushen ilimin ruwaya"
   ],
   "isnad/Irwa al-Ghalil": [
-   "Tantance dubban hadisai na zamani tare da cikakken hukunci mai hujja.",
+   "Tantancewar zamani ta dubban hadisai tare da cikakken hukunci mai hujja.",
    "Madogarar tantancewa ta zamani"
   ],
   "isnad/Tahqiq al-Arnaout": [
    "Tantance Musnad Ahmad da sauran manyan tari da kulawa, tare da hukunci bayyananne a kan kowane hadisi.",
-   "Babban tantancewa ta zamani"
+   "Babbar tantancewa ta zamani"
   ],
   "isnad/Silsilat al-Ahadith as-Sahiha": [
    "Tarin ingantattun hadisai tare da cikakken bayanin isnadi da matsayin kowanne.",

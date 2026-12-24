@@ -62,7 +62,7 @@
   "toutes": "Vyanzo vyote",
   "coran": "Qur'ani na Tafsiri",
   "sira": "Sira ya Mtume ﷺ",
-  "anbiya": "Mitume 25",
+  "anbiya": "Manabii 25",
   "hadith": "Hadithi na Sunna",
   "fiqh": "Fiqhi na Sheria",
   "aqida": "Akida na Imani",
@@ -74,7 +74,7 @@
   "Zote",
   "Qur'ani",
   "Sira",
-  "Mitume",
+  "Manabii",
   "Hadithi",
   "Fiqhi",
   "Akida",
@@ -91,7 +91,7 @@
    "Ibn Hisham · Ibn Kathir · Ar-Rahiq al-Makhtum"
   ],
   [
-   "Mitume 25",
+   "Manabii 25",
    "Qisas al-Anbiya (Ibn Kathir) pekee"
   ],
   [
@@ -147,7 +147,7 @@
    "Wasifu sahihi wa Mtume ﷺ, tangu kuzaliwa hadi kufariki kwake."
   ],
   "anbiya": [
-   "Mitume",
+   "Manabii",
    "Visa sahihi vilivyochukuliwa kwa Ibn Kathir pekee, bila hekaya."
   ],
   "hadith": [
@@ -179,7 +179,7 @@
  "askCatBtn": "Uliza swali kuhusu uwanja huu",
  "clickDetail": "Gusa upate maelezo kamili + isnadi",
  "mTitle": "Vyanzo {n} vinavyotumika",
- "mDesc": "Vyanzo vilivyokubaliwa na wanazuoni wakubwa wa Kiislamu kwa karne 14.",
+ "mDesc": "Vyanzo vilivyokubaliwa na wanachuoni wakubwa wa Kiislamu kwa karne 14.",
  "dPresentation": "Utangulizi",
  "dMethod": "Mbinu na Usahihi",
  "dChain": "Mlolongo wa wapokezi (Isnadi)",
@@ -222,7 +222,7 @@
  "expQuestion": "Swali",
  "expAnswer": "Jibu lenye vyanzo",
  "expFooter": "Vyanzo sahihi vyenye isnadi zinazothibitishika",
- "expVerify": "Kila jibu linatokana na vyanzo sahihi (Qur'ani, Sunna, wanazuoni wanaotambulika) pamoja na isnadi inayothibitishika.",
+ "expVerify": "Kila jibu linatokana na vyanzo sahihi (Qur'ani, Sunna, wanachuoni wanaotambulika) pamoja na isnadi inayothibitishika.",
  "priere": {
   "title": "Nyakati za swala",
   "fajr": "Alfajiri",
@@ -434,11 +434,11 @@
   "debut": "Rudi kwenye ukurasa wa kwanza",
   "abrege": "uk. {p}",
   "page": "Ukurasa {p}",
-  "pages": "Ukurasa {a} na {b}",
+  "pages": "Kurasa {a} na {b}",
   "traduire": "Tafsiri ukurasa",
   "masquer": "Ficha",
-  "savants": "Maelezo ya wanazuoni",
-  "etiquette": "Wanazuoni",
+  "savants": "Maelezo ya wanachuoni",
+  "etiquette": "Wanachuoni",
   "suivante": "Ukurasa unaofuata",
   "precedente": "Ukurasa uliotangulia",
   "geste": "Telezesha kulia ili kugeuza ukurasa",

@@ -1,7 +1,7 @@
 {
  "ui": {
   "titre": "Hija na Umra",
-  "sous": "Hatua kwa hatua, kulingana na Kurani na Sunna sahihi",
+  "sous": "Hatua kwa hatua, kulingana na Qur'ani na Sunna sahihi",
   "commencer": "Anza",
   "reprendre": "Endelea kutoka hatua ya {n}",
   "guides": "Miongozo miwili",
@@ -20,13 +20,13 @@
   "dis": "Unachosema",
   "savoir": "Mambo ya kujua",
   "lequel": "Miqati yako ni ipi?",
-  "avis": "Rai ya wanazuoni",
+  "avis": "Rai ya wanachuoni",
   "pratique": "Ushauri wa vitendo",
   "voir": "Tazama tena “{t}”",
   "source": "Vyanzo",
   "sens": "Maana",
   "hadith": "{l} {n}",
-  "verset": "Kurani {v}",
+  "verset": "Qur'ani {v}",
   "sahih": "Hadithi sahihi",
   "hasan": "Hadithi hasan",
   "selon": "{d}, kwa mujibu wa {p}",
@@ -45,16 +45,16 @@
    "Mwanamke"
   ],
   "methode": [
-   "Kila tendo linaonyesha chanzo chake: aya ya Kurani au hadithi. Kiguse usome matini ya Kiarabu na maana yake.",
+   "Kila tendo linaonyesha chanzo chake: aya ya Qur'ani au hadithi. Kiguse usome matini ya Kiarabu na maana yake.",
    "Hadithi zinatoka kwa Bukhari na Muslim, na katika vitabu vingine vinne pale mtaalamu wa hadithi alipozihesabu kuwa sahihi au hasan.",
-   "Lisilotegemea matini ya moja kwa moja limetiwa alama: “Rai ya wanazuoni” au “Ushauri wa vitendo”.",
+   "Lisilotegemea matini ya moja kwa moja limetiwa alama: “Rai ya wanachuoni” au “Ushauri wa vitendo”.",
    "Kwa hali yako mahususi, muulize mwanachuoni."
   ]
  },
  "livres": {
   "bukhari": "Bukhari",
   "muslim": "Muslim",
-  "nasai": "An-Nasai",
+  "nasai": "An-Nasa'i",
   "abudawud": "Abu Dawud",
   "tirmidhi": "At-Tirmidhi",
   "ibnmajah": "Ibn Majah"
@@ -169,7 +169,7 @@
   ],
   "tentes": [
    "Mahema ya Mina",
-   "Mahujaji hulala hapo. Kumbuka namba ya kambi yako."
+   "Mahujaji hulala hapo. Kumbuka nambari ya kambi yako."
   ],
   "rahma": [
    "Jabal ar-Rahma",
@@ -308,7 +308,7 @@
      ],
      "n": [
       "Ikiwa ni wakati wa swala, swali kwanza: Mtume ﷺ aliswali adhuhuri, kisha akaanza talbiya.",
-      "Rakaa mbili maalumu kwa ihram: wanazuoni wametofautiana.",
+      "Rakaa mbili maalumu kwa ihram: wanachuoni wametofautiana.",
       "Wanawake huleta talbiya kwa sauti ya chini.",
       "Mwanamke mwenye hedhi pia huingia katika ihram, na husubiri kutoharika kwa ajili ya tawafu."
      ]
@@ -320,7 +320,7 @@
      "g": [
       "Tendo la ndoa, dhambi na mabishano.",
       "Kuoa au kuolewa, kuozesha au kuposa.",
-      "Kukata au kunyoa nywele. Wanazuoni wanaongeza nywele za mwili na kucha.",
+      "Kukata au kunyoa nywele. Wanachuoni wanaongeza nywele za mwili na kucha.",
       "Kujipaka manukato, mwilini au kwenye nguo.",
       "Kuwinda.",
       "Mwanamume: kufunika kichwa, kuvaa kanzu, suruali au khufu.",
@@ -328,7 +328,7 @@
      ],
      "n": [
       "Ulisahau au hukujua? Vua nguo hiyo, osha manukato na uendelee.",
-      "Umelazimika kunyoa kwa sababu ya maumivu ya kichwa au ugonjwa? Funga siku tatu, au lisha maskini sita, au chinja kondoo.",
+      "Umelazimika kunyoa kwa sababu ya tatizo la kichwani (kama chawa) au ugonjwa? Funga siku tatu, au lisha maskini sita, au chinja kondoo.",
       "Kuoga, hata kichwa, na kujikinga na jua kunaruhusiwa."
      ]
     },
@@ -411,7 +411,7 @@
      ],
      "n": [
       "Njia hii ni ya Hajar: aliipita mara saba akitafuta msaada kwa ajili ya mwanawe Ismail.",
-      "Kuwa na udhu hapa kunapendekezwa, lakini si lazima kwa wanazuoni wengi.",
+      "Kuwa na udhu hapa kunapendekezwa, lakini si lazima kwa wanachuoni wengi.",
       "Wanawake hutembea kawaida, hata kati ya alama mbili."
      ]
     },
@@ -452,7 +452,7 @@
      ],
      "n": [
       "Kuna njia nyingine mbili: qiran, Umra na Hija katika ihram moja, na ifrad, Hija pekee.",
-      "Mwanamke husafiri na maharimu. Kwenda na kundi salama: wanazuoni wametofautiana.",
+      "Mwanamke husafiri na maharimu. Kwenda na kundi salama: wanachuoni wametofautiana.",
       "Kibali rasmi ni cha lazima. Jiandikishe kupitia njia rasmi ya nchi yako.",
       "Anayehiji bila tendo la ndoa wala dhambi, hurudi kama siku aliyozaliwa."
      ]
@@ -486,7 +486,7 @@
       "Baada ya adhuhuri, sikiliza hotuba, kisha swali adhuhuri na alasiri mfululizo: adhana moja, iqama mbili.",
       "Elekea kibla, inua mikono na umwombe Allah hadi jua lizame.",
       "Kaa popote upendapo katika uwanda: kupanda kilima hakujaamrishwa.",
-      "Ondoka baada tu ya jua kuzama kabisa."
+      "Usiondoke hadi jua lizame kabisa."
      ],
      "d": [
       "Mara kwa mara, kati ya dua zako mwenyewe"
@@ -512,7 +512,7 @@
       "Ondoka kwenda Mina kabla jua halijachomoza."
      ],
      "n": [
-      "Walio dhaifu wanaweza kuondoka usiku. Wanazuoni wanaongeza wanaowasindikiza.",
+      "Walio dhaifu wanaweza kuondoka usiku. Wanachuoni wanaongeza wanaowasindikiza.",
       "Muzdalifa yote ni mahali pa kusimama.",
       "Katika bonde la Muhassir, harakisha hatua kidogo."
      ]
@@ -531,7 +531,7 @@
       "Kwa kila kijiwe"
      ],
      "n": [
-      "Umechelewa kwa sababu ya msongamano? Kurusha mchana au usiku hakuna tatizo.",
+      "Umechelewa kwa sababu ya msongamano? Kurusha jioni hakuna tatizo.",
       "Usivuke mipaka: si mawe makubwa wala viatu.",
       "Siku hiyo ni jamarati moja tu. Mbili nyingine huanza tarehe 11.",
       "Huna nguvu za kurusha? Mtu mwingine anaweza kurusha kwa niaba yako, baada ya kurusha vyake."

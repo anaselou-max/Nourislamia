@@ -67,7 +67,7 @@
   "fiqh": "Fiƙihu da Hukunce-hukunce",
   "aqida": "Aƙida da Imani",
   "akhlaq": "Halaye da Ɗabi'u",
-  "tibb": "Likitancin Annabi",
+  "tibb": "Maganin Annabi",
   "isnad": "Isnadi da Inganci"
  },
  "minis": [
@@ -111,7 +111,7 @@
    "Kyawawan halaye · Tsarkake zuciya"
   ],
   [
-   "Likitancin Annabi",
+   "Maganin Annabi",
    "Magunguna · Tsafta · Waraka"
   ],
   [
@@ -133,7 +133,7 @@
   "Azumi — abubuwan da ke ɓata shi tare da ingantattun hujjoji",
   "Hajji — cikakkun ayyukansa da sharuɗɗansu",
   "Alwala — cikakkun matakanta bisa ingantacciyar Sunna",
-  "Zikirin safe da yamma tare da cikakken isnadi",
+  "Azkar na safe da yamma tare da cikakken isnadi",
   "Yadda ake yin addu'a — sharuɗɗa da lokuta masu albarka",
   "Wane ne Annabi Muhammadu ﷺ — rayuwarsa da halayensa"
  ],
@@ -167,7 +167,7 @@
    "Ɗabi'u da kyawawan halaye bisa Sunna."
   ],
   "tibb": [
-   "Likitancin Annabi",
+   "Maganin Annabi",
    "Magunguna da shawarwarin lafiya na Annabi ﷺ."
   ],
   "isnad": [
@@ -175,7 +175,7 @@
    "Ilimin tantance jerin masu ruwaya."
   ]
  },
- "catDetailDesc": "Ga ingantattun madogaran da AI ke amfani da su a wannan fanni. Ku danna ƙasa don yin tambayarku.",
+ "catDetailDesc": "Ga ingantattun madogaran da AI ke amfani da su a wannan fanni. Ku danna a ƙasa don yin tambayarku.",
  "askCatBtn": "Yi tambaya game da wannan fanni",
  "clickDetail": "Danna don cikakken bayani + isnadi",
  "mTitle": "Madogarai {n} da ake amfani da su",
@@ -230,14 +230,14 @@
   "dhuhr": "Azahar",
   "asr": "La'asar",
   "maghrib": "Magariba",
-  "isha": "Isha",
+  "isha": "Isha'i",
   "next": "Salla ta gaba",
   "in": "nan da {t}",
   "offline": "Ba intanet",
   "heure": "Lokacin wurin: {v}",
   "locPlaceholder": "Shigar da garinku...",
   "useGeo": "Wurin da nake",
-  "noLoc": "Zaɓi gari ko kunna wurin da kuke",
+  "noLoc": "Ku zaɓi gari ko ku kunna gano wuri",
   "searching": "Ana nema...",
   "notFound": "Ba a sami garin ba, ku sake gwadawa",
   "locating": "Ana gano wurin...",
@@ -272,7 +272,7 @@
   "activate": "Kunna kamfas",
   "active": "Ku juya a hankali…",
   "aligned": "Kun fuskanci Makka!",
-  "denied": "Ba da izinin amfani da kamfas",
+  "denied": "Ku ba da izinin amfani da kamfas",
   "unavail": "Babu kamfas a wannan na'ura",
   "https": "Kamfas yana buƙatar HTTPS (zai yi aiki idan shafin yana kan intanet)",
   "turn": "Bambanci: {n}°"
@@ -434,7 +434,7 @@
   "debut": "Koma shafin farko",
   "abrege": "sh. {p}",
   "page": "Shafi na {p}",
-  "pages": "Shafi na {a} da {b}",
+  "pages": "Shafuka na {a} da {b}",
   "traduire": "Fassara shafin",
   "masquer": "Ɓoye",
   "savants": "Bayanin malamai",
