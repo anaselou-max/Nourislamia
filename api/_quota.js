@@ -4,6 +4,8 @@ import { createHmac } from 'node:crypto';
 
 const JOUR = 86400, MINUTE = 60;
 const nombre = (nom, defaut) => { const n = parseInt(process.env[nom], 10); return n >= 0 ? n : defaut; };
+// Questions gratuites d'un compte par mois : la limite appliquée ici est aussi celle que l'écran d'inscription annonce
+export const questionsDuMois = () => nombre('LIMIT_ACCOUNT_MONTH', 40);
 
 // Une adresse IPv6 désigne un appareil : on compte par réseau (/64), sinon il suffirait d'en changer
 export function reseau(ip) {
@@ -37,7 +39,7 @@ export function regles({ mode, ip, email }, date = new Date()) {
     { nom: 'total', cle: 'savtotal', max: nombre('LIMIT_SAVANTS_TOTAL_DAY', 120), duree: JOUR }
   ];
   const principale = mode === 'translate' ? { nom: 'jour', cle: 'translate:' + qui, max: nombre('LIMIT_TRANSLATE_DAY', 60), duree: JOUR }
-    : email ? { nom: 'mois', cle: 'chat:' + qui + ':' + date.toISOString().slice(0, 7), max: nombre('LIMIT_ACCOUNT_MONTH', 40), duree: 0 }
+    : email ? { nom: 'mois', cle: 'chat:' + qui + ':' + date.toISOString().slice(0, 7), max: questionsDuMois(), duree: 0 }
     : { nom: 'jour', cle: 'chat:' + qui, max: nombre('LIMIT_GUEST_DAY', 15), duree: JOUR };
   return [
     { nom: 'minute', cle: 'min:' + qui, max: nombre('LIMIT_MINUTE', 6), duree: MINUTE },

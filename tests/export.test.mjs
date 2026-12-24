@@ -30,6 +30,42 @@ test('entrées incomplètes : pas de blocage',()=>{
   for(const t of ['','> ','- ','- a\n---\nb','- a\n\n---','* * *','|','# ','- a\n   suite\n     - b\n   - c']) doc(t);
 });
 
+const { readFileSync } = await import('node:fs'), lireFichier = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
+test('un verset cité garde sa carte : mushaf, sens, note, puis le lieu et l’édition',()=>{
+  const h=reponse(doc('Avant.\n\n> ﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٢٥٥﴾\n>\n> Allah ! Il n’est de divinité que Lui[1].\n>\n> Note du traducteur : [1] Une note.\n>\n> **Al-Baqarah 2:255** · Rachid Maach, QuranEnc.com, version 1.0.6\n\nAprès.'));
+  assert.match(h,/<div class="preuve"><blockquote class="verset"><p class="ar" lang="ar" dir="rtl">﴿ٱللَّهُ[^<]*﴾<\/p><p class="trad" dir="auto">[^<]*Lui<sup>\[1\]<\/sup>\.<\/p><p class="note" dir="auto">Note du traducteur : <sup>\[1\]<\/sup> Une note\.<\/p><p class="lieu"><strong>Al-Baqarah 2:255<\/strong> · Rachid Maach, QuranEnc\.com, version 1\.0\.6<\/p><\/blockquote><\/div>/);
+  assert.match(h,/<p>Avant\.<\/p>\n<div[\s\S]*<\/div>\n<p>Après\.<\/p>/);
+});
+test('de droite à gauche, une référence de verset garde l’ordre de ses chiffres',()=>{
+  for(const r of ['2:255','94:5-6','۲:۲۵۵']) assert.match(reponse(doc(`راجع (${r}).`,'rtl')),new RegExp(`<bdi dir="ltr">${r}</bdi>`));
+});
+test('dans les 22 langues, une preuve réunit le hadith, son sens, sa chaîne, son degré et sa référence',()=>{
+  const g=JSON.parse(lireFichier('langues/glossaire.json')); assert.equal(Object.keys(g.isnad).length,22);
+  for(const l of Object.keys(g.isnad)) for(const p of l.startsWith('zh')?['：']:[' :',':']){
+    const t=k=>g[k][l], md=`> «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى»\n\n**${t('sens_court')}${p}** x\n\n- **${t('isnad')}${p}** A ← B\n- **${t('degre')}${p}** C\n- **${t('reference')}${p}** D 1\n\n- autre liste\n\nFin.`;
+    const h=reponse(doc(md,['ar','ur','fa'].includes(l)?'rtl':'ltr'));
+    assert.match(h,/^\s*<div class="preuve"><blockquote>[\s\S]*<p class="ref">[\s\S]*<ul class="refs">(<li class="ref">(?:(?!<li)[\s\S])*<\/li>){3}<\/ul><\/div>\n<ul><li>(?:<bdi[^>]*>)?autre liste(?:<\/bdi>)?<\/li><\/ul>\n<p>/,l+p);
+  }
+});
+test('verset : la langue de l’édition est notée quand elle diffère de celle du document, sans rien écrire à l’écran',()=>{
+  const cite=x=>`> ﴿ٱللَّهُ ٢٥٥﴾${x}\n>\n> 安拉，除他外绝无应受崇拜的。\n>\n> 注：说明\n>\n> **黃牛章 2:255** · 版本 1.0.8`, h=doc(cite('{zh-Hans}')), s=doc(cite(''));
+  assert.match(h,/<p class="trad" lang="zh-Hans" dir="auto">安拉/); assert.match(h,/<p class="note" lang="zh-Hans"/); assert.match(h,/lang="ar" dir="rtl">﴿ٱللَّهُ ٢٥٥﴾<\/p>/);
+  assert.doesNotMatch(h.match(/<main>[\s\S]*<\/main>/)[0].replace(/<[^>]*>/g,''),/zh-Hans|\{|\}/); assert.match(s,/<p class="trad" dir="auto">安拉/);
+  assert.deepEqual(nourParle('zh-Hant',cite('{zh-Hans}')),['zh-Hant','zh-Hans']);
+  assert.ok(nourPolices('/*ur*/@font-face{font-family:x;unicode-range:U+600-6FF}',{lang:nourParle('fr','﴿ا﴾{ur}'),texte:'ا'}));
+});
+test('seules les polices utiles entrent dans le PDF, et chaque écriture en a une',()=>{
+  const css=lireFichier('export.css'), noms=(lang,texte)=>[...nourPolices(css,{lang,texte}).matchAll(/@font-face\{font-family:'([^']+)'/g)].map(m=>m[1]);
+  assert.deepEqual([...new Set(noms('fr','Une question simple.'))],['Readex Latin','Reem Kufi']);
+  for(const [l,t,f] of [['ar','سؤال','Readex Arabe'],['ur','سوال','Nastaliq'],['fa','پرسش','Vazirmatn'],['bn','প্রশ্ন','Anek'],['hi','प्रश्न','Anek'],['ru','вопрос','Onest'],['bm','ɲininkali','Onest'],['snk','ŋ','Onest'],['fr','ߒߞߏ','NKo'],['fr','﴿ٱللَّهُ﴾','Coran'],['fr','النية','Naskh'],['fr','A ← B','Nour Fleches']]) assert.ok(noms(l,t).includes(f),l+' '+f);
+  assert.ok(!noms('fr','سؤال').includes('Coran')&&!noms('fr','سؤال').includes('Nastaliq'));
+  for(const [,u] of css.matchAll(/url\(([^)]+)\)/g)) assert.ok(lireFichier(u).length,u);
+});
+test('une réponse traduite dit de quelle langue elle vient',()=>{
+  const L=JSON.parse(lireFichier('langues/en.json')), n=nourNote(L,'en','fr'); assert.match(n,/French/); assert.equal(nourNote(L,'en',''),'');
+  const h=nourDocument({hist:[{role:'user',content:'q'},{role:'assistant',content:'r'}],L:{...L,dir:'ltr'},lang:'en',date:'',iso:'',css:'',entete:'',rosace:'',note:n}); assert.ok(h.includes(`<p class="avis">${n}</p>`));
+});
+
 const { controler, default: pdf } = await import('../api/pdf.js');
 test('PDF : demandes invalides ou venues d’ailleurs refusées',async()=>{
   const ok={lang:'fr',question:'q',reponse:'r'};

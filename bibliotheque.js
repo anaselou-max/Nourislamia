@@ -7,15 +7,8 @@
 'use strict';
 const MENU_DOSSIERS = 6, MENU_RECENTES = 5, NOM_MAX = 60;
 
-const n2 = (un, des) => n => `${n} ${n > 1 ? des : un}`;
-const TXT = {
-  fr: { titre:'Mes recherches', desc:'Range tes questions par thème, dans des dossiers et des sous-dossiers.', dossiers:'Mes dossiers', recentes:'Recherches récentes', nouveau:'Nouveau dossier', nouveauSous:'Nouveau sous-dossier', unSous:'Sous-dossier', sous:'Sous-dossiers', dedans:'Recherches', tout:'Tout voir', nom:'Nom du dossier', nomSous:'Nom du sous-dossier', ex:'Ex. : Famille', exSous:'Ex. : Éducation', creer:'Créer', creerRanger:'Créer et ranger ici', enregistrer:'Enregistrer', annuler:'Annuler', renommer:'Renommer', supprimer:'Supprimer', ranger:'Ranger', rangerDans:'Ranger dans un dossier', choisir:'Choisis un dossier :', deplacer:'Déplacer', retirer:'Retirer', ici:'Rangée ici', range:'Rangée dans {d}', retiree:'Retirée du dossier', cree:'Dossier créé', supprime:'Dossier supprimé', toutSup:'Tout supprimer', supR:'Supprimer la recherche', supRok:'Recherche supprimée', viderT:'Vider les recherches récentes ?', viderD:'Seront supprimées : {c}. Celles que tu as rangées dans un dossier y restent.', viderOk:'Recherches récentes supprimées', existe:'Ce nom existe déjà ici. Choisis-en un autre.', vide:'Tes prochaines questions apparaîtront ici.', videDossier:'Aucune recherche ici pour le moment. Dans tes recherches récentes, touche « Ranger » pour en ajouter.', voirRecentes:'Voir mes recherches récentes', supTitre:'Supprimer « {d} » ?', supVide:'Ce dossier est vide.', supPlein:'Son contenu sera aussi supprimé : {c}.', relancer:'Touche Envoyer pour relancer la question.', nR:n2('recherche','recherches'), nS:n2('sous-dossier','sous-dossiers') },
-  en: { titre:'My searches', desc:'Sort your questions by theme, in folders and subfolders.', dossiers:'My folders', recentes:'Recent searches', nouveau:'New folder', nouveauSous:'New subfolder', unSous:'Subfolder', sous:'Subfolders', dedans:'Searches', tout:'See all', nom:'Folder name', nomSous:'Subfolder name', ex:'E.g. Family', exSous:'E.g. Education', creer:'Create', creerRanger:'Create and file here', enregistrer:'Save', annuler:'Cancel', renommer:'Rename', supprimer:'Delete', ranger:'File', rangerDans:'File in a folder', choisir:'Choose a folder:', deplacer:'Move', retirer:'Remove', ici:'Filed here', range:'Filed in {d}', retiree:'Removed from the folder', cree:'Folder created', supprime:'Folder deleted', toutSup:'Delete all', supR:'Delete the search', supRok:'Search deleted', viderT:'Clear recent searches?', viderD:'To be deleted: {c}. Those you filed in a folder stay there.', viderOk:'Recent searches deleted', existe:'This name already exists here. Choose another one.', vide:'Your next questions will appear here.', videDossier:'No searches here yet. In your recent searches, tap “File” to add some.', voirRecentes:'See my recent searches', supTitre:'Delete “{d}”?', supVide:'This folder is empty.', supPlein:'Its content will also be deleted: {c}.', relancer:'Tap Send to ask the question again.', nR:n2('search','searches'), nS:n2('subfolder','subfolders') },
-  ar: { titre:'عمليات بحثي', desc:'رتّب أسئلتك حسب الموضوع في مجلدات ومجلدات فرعية.', dossiers:'مجلداتي', recentes:'عمليات البحث الأخيرة', nouveau:'مجلد جديد', nouveauSous:'مجلد فرعي جديد', unSous:'مجلد فرعي', sous:'المجلدات الفرعية', dedans:'عمليات البحث', tout:'عرض الكل', nom:'اسم المجلد', nomSous:'اسم المجلد الفرعي', ex:'مثال: الأسرة', exSous:'مثال: التربية', creer:'إنشاء', creerRanger:'إنشاء وحفظ هنا', enregistrer:'حفظ', annuler:'إلغاء', renommer:'إعادة تسمية', supprimer:'حذف', ranger:'حفظ', rangerDans:'حفظ في مجلد', choisir:'اختر مجلداً:', deplacer:'نقل', retirer:'إزالة', ici:'محفوظ هنا', range:'حُفظ في {d}', retiree:'أُزيل من المجلد', cree:'تم إنشاء المجلد', supprime:'تم حذف المجلد', toutSup:'حذف الكل', supR:'حذف البحث', supRok:'تم حذف البحث', viderT:'هل تريد مسح عمليات البحث الأخيرة؟', viderD:'سيُحذف ما يلي: {c}. أما ما رتّبته في مجلد فيبقى فيه.', viderOk:'تم حذف عمليات البحث الأخيرة', existe:'هذا الاسم موجود هنا. اختر اسماً آخر.', vide:'ستظهر أسئلتك القادمة هنا.', videDossier:'لا توجد عمليات بحث هنا بعد. في عمليات البحث الأخيرة، اضغط «حفظ» لإضافتها.', voirRecentes:'عرض عمليات البحث الأخيرة', supTitre:'حذف «{d}»؟', supVide:'هذا المجلد فارغ.', supPlein:'سيُحذف محتواه أيضاً: {c}.', relancer:'اضغط إرسال لإعادة طرح السؤال.', nR:n => `عمليات البحث: ${n}`, nS:n => `المجلدات الفرعية: ${n}` },
-  es: { titre:'Mis búsquedas', desc:'Ordena tus preguntas por tema, en carpetas y subcarpetas.', dossiers:'Mis carpetas', recentes:'Búsquedas recientes', nouveau:'Nueva carpeta', nouveauSous:'Nueva subcarpeta', unSous:'Subcarpeta', sous:'Subcarpetas', dedans:'Búsquedas', tout:'Ver todo', nom:'Nombre de la carpeta', nomSous:'Nombre de la subcarpeta', ex:'Ej.: Familia', exSous:'Ej.: Educación', creer:'Crear', creerRanger:'Crear y guardar aquí', enregistrer:'Guardar', annuler:'Cancelar', renommer:'Renombrar', supprimer:'Eliminar', ranger:'Guardar', rangerDans:'Guardar en una carpeta', choisir:'Elige una carpeta:', deplacer:'Mover', retirer:'Quitar', ici:'Guardada aquí', range:'Guardada en {d}', retiree:'Quitada de la carpeta', cree:'Carpeta creada', supprime:'Carpeta eliminada', toutSup:'Eliminar todo', supR:'Eliminar la búsqueda', supRok:'Búsqueda eliminada', viderT:'¿Vaciar las búsquedas recientes?', viderD:'Se eliminarán: {c}. Las que guardaste en una carpeta se quedan allí.', viderOk:'Búsquedas recientes eliminadas', existe:'Este nombre ya existe aquí. Elige otro.', vide:'Tus próximas preguntas aparecerán aquí.', videDossier:'Aún no hay búsquedas aquí. En tus búsquedas recientes, toca «Guardar» para añadirlas.', voirRecentes:'Ver mis búsquedas recientes', supTitre:'¿Eliminar «{d}»?', supVide:'Esta carpeta está vacía.', supPlein:'También se eliminará su contenido: {c}.', relancer:'Toca Enviar para repetir la pregunta.', nR:n2('búsqueda','búsquedas'), nS:n2('subcarpeta','subcarpetas') },
-  pt: { titre:'Minhas buscas', desc:'Organize suas perguntas por tema, em pastas e subpastas.', dossiers:'Minhas pastas', recentes:'Buscas recentes', nouveau:'Nova pasta', nouveauSous:'Nova subpasta', unSous:'Subpasta', sous:'Subpastas', dedans:'Buscas', tout:'Ver tudo', nom:'Nome da pasta', nomSous:'Nome da subpasta', ex:'Ex.: Família', exSous:'Ex.: Educação', creer:'Criar', creerRanger:'Criar e guardar aqui', enregistrer:'Salvar', annuler:'Cancelar', renommer:'Renomear', supprimer:'Excluir', ranger:'Guardar', rangerDans:'Guardar em uma pasta', choisir:'Escolha uma pasta:', deplacer:'Mover', retirer:'Retirar', ici:'Guardada aqui', range:'Guardada em {d}', retiree:'Retirada da pasta', cree:'Pasta criada', supprime:'Pasta excluída', toutSup:'Excluir tudo', supR:'Excluir a busca', supRok:'Busca excluída', viderT:'Limpar as buscas recentes?', viderD:'Serão excluídas: {c}. As que você guardou em uma pasta continuam lá.', viderOk:'Buscas recentes excluídas', existe:'Este nome já existe aqui. Escolha outro.', vide:'Suas próximas perguntas aparecerão aqui.', videDossier:'Ainda não há buscas aqui. Nas buscas recentes, toque em “Guardar” para adicionar.', voirRecentes:'Ver minhas buscas recentes', supTitre:'Excluir “{d}”?', supVide:'Esta pasta está vazia.', supPlein:'O conteúdo também será excluído: {c}.', relancer:'Toque em Enviar para repetir a pergunta.', nR:n2('busca','buscas'), nS:n2('subpasta','subpastas') }
-};
-const t = () => TXT[APP.lang] || TXT.fr;
+// Textes : langues/<code>.json, partie « biblio »
+const N = NOUR_LANGUES, t = () => L.biblio, n = x => N.chiffres(APP.lang, x), nR = x => N.pluriel(APP.lang, t().nR, x), nS = x => N.pluriel(APP.lang, t().nS, x);
 
 // Tracés Lucide (licence ISC)
 const TRACES = {
@@ -40,7 +33,7 @@ const principaux = () => STORE.folders.filter(f => !parentDe(f));
 const enfants = f => STORE.folders.filter(x => parentDe(x) === f);
 const total = f => enfants(f).reduce((n, x) => n + x.items.length, f.items.length);
 const chemin = f => (parentDe(f) ? parentDe(f).name + ' › ' : '') + f.name;
-const contenu = f => [total(f) && t().nR(total(f)), enfants(f).length && t().nS(enfants(f).length)].filter(Boolean).join(' · ');
+const contenu = f => [total(f) && nR(total(f)), enfants(f).length && nS(enfants(f).length)].filter(Boolean).join(' · ');
 const ou = q => STORE.folders.filter(f => f.items.some(i => i.q === q));
 let dernier = 0;
 const neuf = lettre => lettre + (dernier = Math.max(Date.now(), dernier + 1));     // jamais deux fois le même
@@ -57,13 +50,13 @@ function ranger(q, f, de) {
 const ligneDossier = (f, detail) => `
   <button type="button" class="b-dossier" data-b="ouvrir" data-id="${at(f.id)}">
     <span class="folder-ico" aria-hidden="true">📁</span>
-    <span class="b-txt"><span class="b-nom">${esc(f.name)}</span>${detail ? `<small>${contenu(f) || t().nR(0)}</small>` : ''}</span>
-    ${detail ? '' : `<span class="folder-count">${total(f)}</span>`}${ic('suite')}
+    <span class="b-txt"><span class="b-nom">${esc(f.name)}</span>${detail ? `<small>${contenu(f) || nR(0)}</small>` : ''}</span>
+    ${detail ? '' : `<span class="folder-count">${n(total(f))}</span>`}${ic('suite')}
   </button>`;
 const ligneRecente = (r, detail) => {
   const d = ou(r.q);
   const actes = bouton('choisir', d.length ? 'vers' : 'plus', detail ? (d.length ? t().deplacer : t().ranger) : '', { c: detail ? 'b-act' : 'b-rond', q: r.q, nom: `${d.length ? t().deplacer : t().rangerDans} : ${r.q.slice(0, 80)}` }) +
-    bouton('oublier', 'corbeille', detail ? t().supprimer : '', { c: detail ? 'b-act b-danger' : 'b-rond b-danger', q: r.q, nom: `${t().supR} : ${r.q.slice(0, 80)}` });
+    bouton('oublier', 'corbeille', detail ? t().supprimer : '', { c: detail ? 'b-act b-danger' : 'b-rond b-danger', q: r.q, nom: t().supR + N.deuxPoints(APP.lang) + r.q.slice(0, 80) });
   return `<div class="${detail ? 'b-fiche' : 'b-ligne'}">
     <button type="button" class="b-question" data-b="relancer" data-q="${at(r.q)}"><span class="b-q">${esc(r.q)}</span>${d.length ? `<small>${ic('coche')}${esc(d.map(chemin).join(', '))}</small>` : ''}</button>
     ${detail ? `<div class="b-actes">${actes}</div>` : actes}
@@ -73,12 +66,12 @@ const ligneRecente = (r, detail) => {
 let oubliee = null, minuteur = 0;                         // { r, rang }
 const lignesRecentes = (max, detail) => {
   const l = STORE.recents.slice(0, max).map(x => ligneRecente(x, detail));
-  if (oubliee && oubliee.rang < max) l.splice(oubliee.rang, 0, `<div class="b-ligne b-oubliee"><span role="status">${t().supRok}</span><button type="button" class="b-act" data-b="remettre">${t().annuler}</button></div>`);
+  if (oubliee && oubliee.rang < max) l.splice(oubliee.rang, 0, `<div class="b-ligne b-oubliee"><span role="status">${t().supRok}</span><button type="button" class="b-act" data-b="remettre">${t().remettre}</button></div>`);
   return l.join('') || `<p class="b-vide">${t().vide}</p>`;
 };
 const boutonVider = () => (STORE.recents.length ? `<button type="button" class="b-act b-danger" data-b="vider">${t().toutSup}</button>` : '');
-function fermerAnnuler() { clearTimeout(minuteur); if (!oubliee) return; oubliee = null; renderRecents(); }
-const toutVoir = n => `<button type="button" class="b-tout" data-b="racine">${t().tout} (${n})${ic('suite')}</button>`;
+function fermerAnnuler() { clearTimeout(minuteur); if (!oubliee) return; oubliee = null; menageReponses(); renderRecents(); }
+const toutVoir = combien => `<button type="button" class="b-tout" data-b="racine">${t().tout} (${n(combien)})${ic('suite')}</button>`;
 
 function renderFolders() {
   const w = document.getElementById('foldersWrap'); if (!w) return;
@@ -150,7 +143,7 @@ const VUES = {
       <div class="b-form-b"><button type="button" class="b-plein b-rouge" data-b="supprimerOui" data-id="${at(f.id)}">${t().supprimer}</button><button type="button" class="b-act" data-b="ouvrir" data-id="${at(f.id)}">${t().annuler}</button></div></div>`];
   },
   vider() {
-    return ['📁 ' + t().recentes, '', `<div class="b-conf"><h3>${t().viderT}</h3><p>${t().viderD.replace('{c}', () => t().nR(STORE.recents.length))}</p>
+    return ['📁 ' + t().recentes, '', `<div class="b-conf"><h3>${t().viderT}</h3><p>${t().viderD.replace('{c}', () => nR(STORE.recents.length))}</p>
       <div class="b-form-b"><button type="button" class="b-plein b-rouge" data-b="viderOui">${t().toutSup}</button><button type="button" class="b-act" data-b="retour">${t().annuler}</button></div></div>`];
   }
 };
@@ -185,13 +178,13 @@ const FAIRE = {
     const p = parentDe(f), partis = new Set([f, ...enfants(f)]);
     STORE.folders = STORE.folders.filter(x => !partis.has(x));
     vue = p ? { v: 'dossier', id: p.id } : { v: 'racine' };
-    enregistrer(); aller(vue); toast(t().supprime);
+    enregistrer(); menageReponses(); aller(vue); toast(t().supprime);
   },
   ranger: id => {
     const f = dossier(id); if (!f) return;
     ranger(vue.q, f, vue.de && dossier(vue.de)); fini();
   },
-  retirer: (id, q) => { const f = dossier(id); if (!f) return; f.items = f.items.filter(i => i.q !== q); enregistrer(); toast(t().retiree); },
+  retirer: (id, q) => { const f = dossier(id); if (!f) return; f.items = f.items.filter(i => i.q !== q); enregistrer(); menageReponses(); toast(t().retiree); },
   oublier: (id, q, b) => {
     const rang = STORE.recents.findIndex(r => r.q === q); if (rang < 0) return;
     const ici = b.closest('#recentsWrap, .bib');
@@ -211,10 +204,11 @@ const FAIRE = {
   viderOui: () => {
     const r = vue.retour;
     oubliee = null; clearTimeout(minuteur); STORE.recents = []; vue = r;
-    enregistrer(); if (r) aller(r); else closeModal();
+    enregistrer(); menageReponses(); if (r) aller(r); else closeModal();
     toast(t().viderOk);
   },
-  relancer: (id, q) => { closeModal(); closeSidebar(); qi.value = q; resizeQi(); qi.focus(); toast(t().relancer); }
+  // La réponse gardée sur cet appareil se rouvre telle quelle ; sans elle, la question revient dans le champ
+  relancer: (id, q) => { closeModal(); closeSidebar(); if (rouvrir(q)) return; poser(q); toast(t().relancer); }
 };
 // Après un rangement : retour à l'écran d'où l'on venait
 function fini() {
@@ -242,7 +236,7 @@ document.addEventListener('click', e => {
 document.addEventListener('submit', e => { if (e.target.matches('.b-form')) { e.preventDefault(); valider(e.target); } });
 
 // Bouton « Ranger » sous chaque réponse
-const boutonRanger = () => `<button type="button" class="m-act m-pdf" data-action="rangerMsg" title="${t().rangerDans}" aria-label="${t().rangerDans}">${ic('plus')}${t().ranger}</button>`;
+const boutonRanger = () => `<button type="button" class="m-act m-pdf" data-action="rangerMsg" title="${at(t().rangerDans)}" aria-label="${at(t().rangerDans)}">${ic('plus')}${t().ranger}</button>`;
 
 Object.assign(window, { renderFolders, renderRecents, oublierAnnulation: fermerAnnuler, boutonRanger, rangerQuestion: q => FAIRE.choisir(null, q) });
 renderFolders(); renderRecents();

@@ -1,0 +1,731 @@
+{
+ "ui": {
+  "titre": "Haddsch und Umra",
+  "sous": "Schritt für Schritt, nach dem Koran und der authentischen Sunna",
+  "commencer": "Beginnen",
+  "reprendre": "Bei Schritt {n} fortfahren",
+  "guides": "Beide Anleitungen",
+  "liste": "Schritte",
+  "etape": "Schritt {n} von {m}",
+  "suivante": "Weiter",
+  "precedente": "Vorheriger",
+  "terminer": "Abschließen",
+  "masquer": "Ausblenden",
+  "retour": "Zurück",
+  "taille": "Vergrößern oder verkleinern",
+  "ou": "Wo",
+  "quand": "Wann",
+  "fais": "Was du tust",
+  "evite": "Was du vermeidest",
+  "dis": "Was du sagst",
+  "savoir": "Gut zu wissen",
+  "lequel": "Welches ist dein Miqat?",
+  "avis": "Ansicht der Gelehrten",
+  "pratique": "Praktischer Rat",
+  "voir": "„{t}“ noch einmal ansehen",
+  "source": "Quellen",
+  "sens": "Bedeutung",
+  "hadith": "{l} {n}",
+  "verset": "Koran {v}",
+  "sahih": "Authentischer Hadith (sahih)",
+  "hasan": "Guter Hadith (hasan)",
+  "selon": "{d}, laut {p}",
+  "traduit": "Bedeutung für Nour Islamia aus dem Arabischen übersetzt. Maßgeblich bleibt der arabische Text.",
+  "traduction": "Übersetzung der Bedeutung: {t}.",
+  "ouvrir": "Auf sunnah.com prüfen",
+  "tour": "Drehe das Modell mit dem Finger",
+  "echelle": "Vereinfachtes Modell, nicht maßstabsgetreu",
+  "maquette": "Reliefmodell der heiligen Stätten",
+  "annuler": "Rückgängig",
+  "recommencer": "Neu beginnen",
+  "sur": "{n} von 7",
+  "sources": "Woher stammen diese Texte?",
+  "qui": [
+   "Mann",
+   "Frau"
+  ],
+  "methode": [
+   "Jede Handlung nennt ihre Quelle: einen Vers des Korans oder einen Hadith. Tippe darauf, um den arabischen Text und seine Bedeutung zu lesen.",
+   "Die Hadithe stammen von al-Bukhari und Muslim sowie aus vier weiteren Büchern, wenn ein Hadithgelehrter sie als authentisch oder gut eingestuft hat.",
+   "Was sich nicht auf einen direkten Text stützt, ist gekennzeichnet: „Ansicht der Gelehrten“ oder „Praktischer Rat“.",
+   "Für deine persönliche Situation frage einen Gelehrten."
+  ]
+ },
+ "livres": {
+  "bukhari": "Al-Bukhari",
+  "muslim": "Muslim",
+  "nasai": "An-Nasa'i",
+  "abudawud": "Abu Dawud",
+  "tirmidhi": "At-Tirmidhi",
+  "ibnmajah": "Ibn Madscha"
+ },
+ "juges": {
+  "Al-Albani": "Al-Albani",
+  "Darussalam": "der Ausgabe Darussalam"
+ },
+ "compteurs": {
+  "tours": [
+   "Deine sieben Runden",
+   "Runde beendet",
+   "Sieben Runden: Dein Tawaf ist vollständig."
+  ],
+  "say": [
+   "Deine sieben Wege",
+   "Weg beendet",
+   "Sieben Wege: Dein Sa'i ist vollständig."
+  ],
+  "sughra": [
+   "Kleine Dschamra",
+   "Kieselstein geworfen",
+   "Sieben Kieselsteine. Geh ein Stück weiter und bitte Allah."
+  ],
+  "wusta": [
+   "Mittlere Dschamra",
+   "Kieselstein geworfen",
+   "Sieben Kieselsteine. Geh ein Stück weiter und bitte Allah."
+  ],
+  "aqaba": [
+   "Al-Aqaba",
+   "Kieselstein geworfen",
+   "Sieben Kieselsteine. Geh weiter, ohne stehen zu bleiben."
+  ]
+ },
+ "lieux": {
+  "hulayfa": [
+   "Dhul-Hulaifa",
+   "Für alle, die aus Medina kommen."
+  ],
+  "juhfa": [
+   "Al-Dschuhfa",
+   "Für alle, die aus Syrien (Scham) oder Ägypten kommen."
+  ],
+  "irq": [
+   "Dhatu Irq",
+   "Für alle, die aus dem Irak kommen."
+  ],
+  "qarn": [
+   "Qarn al-Manazil",
+   "Für alle, die aus dem Nadschd kommen."
+  ],
+  "yalamlam": [
+   "Yalamlam",
+   "Für alle, die aus dem Jemen kommen."
+  ],
+  "kaaba": [
+   "Die Kaaba",
+   "Das Haus Allahs, zu dem sich alle Muslime im Gebet wenden."
+  ],
+  "safa": [
+   "As-Safa",
+   "Der Hügel, an dem der Sa'i beginnt."
+  ],
+  "marwa": [
+   "Al-Marwa",
+   "Der Hügel, an dem der siebte Weg endet."
+  ],
+  "pierre": [
+   "Der Schwarze Stein",
+   "An der Ostecke der Kaaba. Jede Runde beginnt und endet hier."
+  ],
+  "yemenite": [
+   "Die jemenitische Ecke",
+   "Die letzte Ecke vor dem Schwarzen Stein. Man berührt sie mit der Hand."
+  ],
+  "hijr": [
+   "Der Hidschr",
+   "Der Bereich hinter der halbrunden Mauer. Er gehört zur Kaaba: Geh außen herum."
+  ],
+  "porte": [
+   "Die Tür der Kaaba",
+   "Nahe beim Schwarzen Stein, mehr als zwei Meter über dem Boden."
+  ],
+  "maqamlieu": [
+   "Maqam Ibrahim",
+   "Der Stein, auf dem Ibrahim stand, als er die Kaaba baute, unter einer kleinen Glaskuppel."
+  ],
+  "zamzam": [
+   "Zamzam",
+   "Die Quelle, die für Hadschar und Isma'il entsprang. Ihr Wasser gibt es überall in der Moschee."
+  ],
+  "reperes": [
+   "Die grünen Zeichen",
+   "Sie markieren den Grund des alten Tals. Männer beschleunigen dort den Schritt."
+  ],
+  "mecque": [
+   "Mekka",
+   "Hier vollziehst du die Umra, später den Tawaf al-Ifada und den Abschieds-Tawaf."
+  ],
+  "mina": [
+   "Mina",
+   "Das Tal der Zelte: am 8., dann vom 10. bis zum 13."
+  ],
+  "muzdalifa": [
+   "Muzdalifa",
+   "Der Halt in der Nacht vom 9. auf den 10."
+  ],
+  "arafat": [
+   "Arafat",
+   "Die Ebene des 9. Tages, das Herz des Haddsch."
+  ],
+  "tentes": [
+   "Die Zelte von Mina",
+   "Dort schlafen die Pilger. Merke dir die Nummer deines Lagers."
+  ],
+  "rahma": [
+   "Dschabal ar-Rahma",
+   "Der Hügel der Barmherzigkeit. Ihn zu besteigen ist nicht verlangt."
+  ],
+  "namira": [
+   "Namira-Moschee",
+   "Dort wird die Predigt gehalten. Ein Teil von ihr liegt außerhalb von Arafat."
+  ],
+  "limites": [
+   "Grenze von Arafat",
+   "Mit Schildern markiert. Bleibe innerhalb."
+  ],
+  "machar": [
+   "Al-Masch'ar al-Haram",
+   "Dort stand der Prophet ﷺ, um Allah zu bitten."
+  ],
+  "aqaba": [
+   "Al-Aqaba",
+   "Die große Dschamra, Mekka am nächsten."
+  ],
+  "wusta": [
+   "Mittlere Dschamra",
+   "Die zweite der drei."
+  ],
+  "sughra": [
+   "Kleine Dschamra",
+   "Die erste, am weitesten von Mekka entfernt."
+  ],
+  "verslamecque": [
+   "Mekka, zu deiner Linken",
+   ""
+  ],
+  "versmina": [
+   "Mina, zu deiner Rechten",
+   ""
+  ]
+ },
+ "paroles": {
+  "omra": [
+   "Labbaika 'umratan",
+   "Hier bin ich zu Deinen Diensten, für eine Umra."
+  ],
+  "condition": [
+   "Allahumma mahilli haithu habastani",
+   "O Allah, mein Ort der Lösung aus dem Ihram ist dort, wo Du mich aufhältst."
+  ],
+  "talbiya": [
+   "Labbaika Allahumma labbaik, labbaika la scharika laka labbaik, innal-hamda wan-ni'mata laka wal-mulk, la scharika lak",
+   "Hier bin ich zu Deinen Diensten, o Allah, hier bin ich. Hier bin ich, Du hast keinen Teilhaber, hier bin ich. Wahrlich, das Lob, die Gnade und die Herrschaft gehören Dir. Du hast keinen Teilhaber."
+  ],
+  "entrer": [
+   "Allahummaftah li abwaba rahmatik",
+   "O Allah, öffne mir die Tore Deiner Barmherzigkeit."
+  ],
+  "sortir": [
+   "Allahumma inni as'aluka min fadlik",
+   "O Allah, ich bitte Dich um etwas von Deiner Huld."
+  ],
+  "takbir": [
+   "Allahu akbar",
+   "Allah ist größer als alles."
+  ],
+  "coins": [
+   "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina 'adhaban-nar",
+   "Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes, und bewahre uns vor der Strafe des (Höllen)feuers!"
+  ],
+  "maqam": [
+   "Wattakhidhu min maqami Ibrahima musalla",
+   "Nehmt Ibrahims Standort als Gebetsplatz!"
+  ],
+  "safa": [
+   "Innas-Safa wal-Marwata min scha'a'irillah.\nAbda'u bima bada'allahu bih",
+   "Gewiß, as-Safa und al-Marwa gehören zu den (Orten der) Kulthandlungen Allahs.\nIch beginne mit dem, womit Allah begonnen hat."
+  ],
+  "dhikr": [
+   "La ilaha illallahu wahdahu la scharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli schai'in qadir. La ilaha illallahu wahdah, andschaza wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+   "Es gibt keine Gottheit außer Allah, dem Einzigen, Er hat keinen Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat zu allem die Macht. Es gibt keine Gottheit außer Allah, dem Einzigen. Er hat Sein Versprechen erfüllt, Seinem Diener geholfen und als Einziger die Verbündeten besiegt."
+  ],
+  "hajj": [
+   "Labbaika Allahumma labbaika bil-haddsch",
+   "Hier bin ich zu Deinen Diensten, o Allah, hier bin ich für den Haddsch."
+  ],
+  "arafat": [
+   "La ilaha illallah, wahdahu la scharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli schai'in qadir",
+   "Es gibt keine Gottheit außer Allah, dem Einzigen, Er hat keinen Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat zu allem die Macht."
+  ],
+  "egorger": [
+   "Bismillahi wallahu akbar",
+   "Im Namen Allahs, und Allah ist größer als alles."
+  ],
+  "retour": [
+   "La ilaha illallahu wahdahu la scharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli schai'in qadir. Ayibuna ta'ibuna 'abiduna sadschiduna li Rabbina hamidun, sadaqallahu wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+   "Es gibt keine Gottheit außer Allah, dem Einzigen, Er hat keinen Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat zu allem die Macht. Wir kehren zurück, reuig, anbetend, uns niederwerfend und unseren Herrn lobend. Allah hat Sein Versprechen erfüllt, Seinem Diener geholfen und als Einziger die Verbündeten besiegt."
+  ]
+ },
+ "guides": {
+  "omra": {
+   "titre": "Die Umra",
+   "sous": "8 Schritte, in wenigen Stunden",
+   "fin": "Möge Allah deine Umra annehmen.",
+   "etapes": [
+    {
+     "t": "Sich am Miqat vorbereiten",
+     "ou": "Am Miqat auf deinem Weg: der Grenze, die man nicht ohne Ihram überschreitet.",
+     "q": "Das ganze Jahr über, bevor du in den Ihram eintrittst.",
+     "g": [
+      "Tu es für Allah allein: Die Absicht ist im Herzen.",
+      "Finde das Miqat auf deinem Weg heraus. Wohnst du zwischen dem Miqat und Mekka, beginne von zu Hause aus.",
+      "Nimm die Ganzkörperwaschung (Ghusl) vor. Auch eine Frau mit Menstruation oder Wochenfluss nimmt sie vor.",
+      "Mann: Parfümiere deinen Körper, wenn du möchtest, vor dem Ihram und nicht danach. Parfümiere die Ihram-Tücher nicht.",
+      "Mann: Binde den Izar um die Hüfte, lege den Rida über die Schultern, trage Sandalen und lass den Kopf unbedeckt.",
+      "Frau: Behalte deine gewohnte weite Kleidung an, ohne Niqab und Handschuhe."
+     ],
+     "n": [
+      "Mit dem Flugzeug? Nimm den Ghusl vor und zieh dich vor dem Abflug um. Das Miqat wird im Flugzeug angesagt: Tritt in diesem Moment in den Ihram ein.",
+      "Eine Umra im Ramadan hat denselben Lohn wie ein Haddsch.",
+      "Von einer Umra zur nächsten werden die Sünden dazwischen getilgt.",
+      "Bist du schon in Mekka? Verlasse den heiligen Bezirk, um in den Ihram einzutreten, zum Beispiel nach at-Tan'im."
+     ]
+    },
+    {
+     "t": "In den Ihram eintreten",
+     "ou": "Am Miqat, nicht erst dahinter.",
+     "q": "Wenn du dich auf den Weg nach Mekka machst.",
+     "g": [
+      "Fasse im Herzen die Absicht zur Umra und sprich sie beim Aufbruch laut aus.",
+      "Beginne sofort mit der Talbiya und wiederhole sie auf dem ganzen Weg.",
+      "Mann: Erhebe die Stimme.",
+      "Befürchtest du eine Krankheit oder ein Hindernis? Füge die Bedingung unten hinzu."
+     ],
+     "d": [
+      "Beim Eintritt in den Ihram",
+      "Nur wenn du ein Hindernis befürchtest",
+      "Unmittelbar danach, dann auf dem ganzen Weg"
+     ],
+     "n": [
+      "Ist es Gebetszeit, bete zuerst: Der Prophet ﷺ betete das Mittagsgebet und begann dann mit der Talbiya.",
+      "Zwei Rak'a eigens für den Ihram: Die Gelehrten sind verschiedener Ansicht.",
+      "Frauen sprechen die Talbiya leise.",
+      "Auch eine Frau mit Menstruation tritt in den Ihram ein und wartet mit dem Tawaf, bis sie rein ist."
+     ]
+    },
+    {
+     "t": "Die Verbote des Ihram",
+     "ou": "Überall, sobald du in den Ihram eingetreten bist.",
+     "q": "Bis zum Kürzen der Haare.",
+     "g": [
+      "Eheliche Beziehungen, Sünden und Streit.",
+      "Heiraten, jemanden verheiraten oder um die Hand anhalten.",
+      "Haare schneiden oder rasieren. Die Gelehrten ergänzen Körperhaare und Nägel.",
+      "Parfüm auftragen, auf dem Körper oder der Kleidung.",
+      "Jagen.",
+      "Mann: den Kopf bedecken, ein Hemd, eine Hose oder Ledersocken tragen.",
+      "Frau: Niqab oder Handschuhe tragen."
+     ],
+     "n": [
+      "Vergessen oder nicht gewusst? Zieh das Kleidungsstück aus, wasche das Parfüm ab und mach weiter.",
+      "Musst du dich wegen eines Leidens am Kopf oder einer Krankheit rasieren? Faste drei Tage, speise sechs Bedürftige oder opfere ein Schaf.",
+      "Sich zu waschen, auch den Kopf, und sich vor der Sonne zu schützen ist erlaubt."
+     ]
+    },
+    {
+     "t": "Die Heilige Moschee betreten",
+     "ou": "In Mekka, durch jedes beliebige Tor.",
+     "q": "Sobald du ankommst, bei Tag oder Nacht.",
+     "g": [
+      "Wenn du kannst, nimm vor dem Betreten Mekkas den Ghusl vor.",
+      "Verrichte den Wudu: Der Prophet ﷺ begann damit und vollzog dann den Tawaf.",
+      "Tritt mit dem rechten Fuß ein und sprich dabei das Bittgebet.",
+      "Beende die Talbiya und geh direkt zum Tawaf."
+     ],
+     "d": [
+      "Beim Betreten der Moschee"
+     ],
+     "n": [
+      "Die Talbiya beim Betreten des heiligen Bezirks oder erst zu Beginn des Tawaf beenden: Beide Ansichten gibt es.",
+      "Vor der Kaaba ist kein besonderer Wortlaut belegt. Bitte Allah mit deinen eigenen Worten."
+     ]
+    },
+    {
+     "t": "Der Tawaf",
+     "ou": "Rund um die Kaaba.",
+     "q": "Sobald du eintrittst, im Zustand des Wudu.",
+     "g": [
+      "Mann: Führe den Rida unter der rechten Achsel hindurch und lege ihn über die linke Schulter.",
+      "Dem Schwarzen Stein zugewandt sagst du „Allahu akbar“. Küsse oder berühre ihn; sonst zeige aus der Ferne auf ihn.",
+      "Geh mit der Kaaba zu deiner Linken sieben Runden, jede vom Schwarzen Stein bis zum Schwarzen Stein.",
+      "Mann: Beschleunige in den ersten drei Runden den Schritt, danach geh normal.",
+      "Geh außen um den Hidschr, die halbrunde Mauer, herum: Er gehört zur Kaaba.",
+      "Berühre die jemenitische Ecke mit der Hand, wenn du kannst.",
+      "Zwischen dieser Ecke und dem Schwarzen Stein sagst du „Rabbana atina…“.",
+      "In der übrigen Zeit bitte Allah mit deinen eigenen Worten und sprich nur Gutes."
+     ],
+     "d": [
+      "Jedes Mal, wenn du am Schwarzen Stein vorbeikommst",
+      "Zwischen der jemenitischen Ecke und dem Schwarzen Stein"
+     ],
+     "n": [
+      "Ist es voll? Zeige mit der Hand auf ihn und dränge niemanden: Den Schwarzen Stein zu küssen ist nicht verpflichtend.",
+      "Krank oder sehr müde? Ein Rollstuhl ist erlaubt.",
+      "Unsicher bei der Zahl der Runden? Nimm die kleinere Zahl.",
+      "Das Gebet beginnt? Bete und mach dann dort weiter, wo du aufgehört hast.",
+      "Frauen lassen die Schultern bedeckt und beschleunigen nicht."
+     ]
+    },
+    {
+     "t": "Der Maqam Ibrahim und Zamzam",
+     "ou": "Hinter dem Maqam Ibrahim oder an einer anderen Stelle der Moschee.",
+     "q": "Gleich nach der siebten Runde.",
+     "g": [
+      "Bedecke wieder beide Schultern.",
+      "Geh zum Maqam Ibrahim und sprich dabei seinen Vers.",
+      "Stell dich so, dass er zwischen dir und der Kaaba liegt, und bete zwei Rak'a: al-Kafirun, dann al-Ikhlas.",
+      "Kein Platz? Bete weiter entfernt, sogar außerhalb der Moschee.",
+      "Trink Zamzam-Wasser.",
+      "Kehre zurück und berühre den Schwarzen Stein, wenn du kannst, dann geh nach as-Safa."
+     ],
+     "d": [
+      "Auf dem Weg zum Maqam Ibrahim"
+     ],
+     "n": []
+    },
+    {
+     "t": "Der Sa'i",
+     "ou": "Zwischen as-Safa und al-Marwa, neben der Moschee.",
+     "q": "Gleich nach Zamzam.",
+     "g": [
+      "Wenn du dich as-Safa näherst, sprich den Vers und sage dann: „Ich beginne mit dem, womit Allah begonnen hat.“",
+      "Steig hinauf, bis du die Kaaba siehst, wende dich ihr zu und hebe die Hände.",
+      "Sage „Allahu akbar“ und dann die Worte unten, dreimal. Bitte Allah dazwischen mit deinen eigenen Worten.",
+      "Geh in Richtung al-Marwa. Mann: Beschleunige zwischen den beiden grünen Zeichen.",
+      "Mach auf al-Marwa dasselbe wie auf as-Safa.",
+      "Der Hinweg zählt eins, der Rückweg zwei. Der siebte Weg endet auf al-Marwa."
+     ],
+     "d": [
+      "Wenn du dich as-Safa näherst",
+      "Auf as-Safa und auf al-Marwa, dreimal"
+     ],
+     "n": [
+      "Es ist der Weg von Hadschar: Sie ging ihn siebenmal, auf der Suche nach Hilfe für ihren Sohn Isma'il.",
+      "Hier den Wudu zu haben ist empfohlen, aber nach den meisten Gelehrten nicht verpflichtend.",
+      "Frauen gehen normal, auch zwischen den beiden Zeichen."
+     ]
+    },
+    {
+     "t": "Die Haare kürzen",
+     "ou": "Bei einem Friseur nahe al-Marwa oder in deiner Unterkunft.",
+     "q": "Nach dem siebten Weg.",
+     "g": [
+      "Mann: Rasiere den Kopf, das ist besser, oder kürze alle Haare.",
+      "Beginne auf der rechten Seite.",
+      "Frau: Kürze die Haare nur.",
+      "Deine Umra ist vollständig: Der Ihram ist beendet, alles ist wieder erlaubt."
+     ],
+     "d": [
+      "Beim Verlassen der Moschee"
+     ],
+     "n": [
+      "Folgt direkt dein Haddsch? Kürze nur und heb dir das Rasieren für den 10. auf.",
+      "Für Frauen genügt die Länge einer Fingerspitze."
+     ]
+    }
+   ]
+  },
+  "hajj": {
+   "titre": "Der Haddsch",
+   "sous": "9 Schritte, vom 8. bis zum 13. Dhul-Hiddscha",
+   "fin": "Möge Allah deinen Haddsch annehmen.",
+   "etapes": [
+    {
+     "t": "Vor der Abreise",
+     "ou": "Zu Hause, dann in Mekka.",
+     "q": "Vor dem 8. Dhul-Hiddscha.",
+     "g": [
+      "Vergewissere dich, dass du dazu in der Lage bist: Der Haddsch ist einmal im Leben Pflicht.",
+      "Reise für Allah allein, mit genug Mitteln für die ganze Reise.",
+      "Wähle den Haddsch at-Tamattu': Umra, dann Haddsch. Darum bat der Prophet ﷺ seine Gefährten, die ohne Opfertier gekommen waren.",
+      "Vollziehe die Umra, kürze die Haare und bleib bis zum 8. ohne Ihram."
+     ],
+     "n": [
+      "Es gibt zwei weitere Formen: Qiran, Umra und Haddsch in einem Ihram, und Ifrad, der Haddsch allein.",
+      "Eine Frau reist mit einem Mahram. Mit einer sicheren Gruppe reisen: Die Gelehrten sind verschiedener Ansicht.",
+      "Eine offizielle Genehmigung ist Pflicht. Melde dich über den offiziellen Weg deines Landes an.",
+      "Wer den Haddsch ohne eheliche Beziehungen und ohne Sünde vollzieht, kehrt zurück wie am Tag seiner Geburt."
+     ]
+    },
+    {
+     "t": "Der 8., in Mina",
+     "ou": "Im Tal von Mina, nahe Mekka.",
+     "q": "Am 8. Dhul-Hiddscha, vor Mittag.",
+     "g": [
+      "Nimm in deiner Unterkunft den Ghusl vor und zieh wieder die Ihram-Kleidung an.",
+      "Fasse die Absicht zum Haddsch, sprich sie aus und beginne wieder mit der Talbiya.",
+      "Geh nach Mina und bete dort die fünf Gebete: Dhuhr, 'Asr, Maghrib, 'Ischa, dann Fadschr.",
+      "Kürze die Gebete mit vier Rak'a auf zwei Rak'a.",
+      "Verbringe die Nacht in Mina und warte den Sonnenaufgang ab."
+     ],
+     "d": [
+      "Beim Eintritt in den Ihram",
+      "Unmittelbar danach, dann bis zum Steinewerfen am 10."
+     ],
+     "n": [
+      "Die Verbote des Ihram gelten wieder.",
+      "In Mina wird jedes Gebet zu seiner Zeit verrichtet, ohne sie zusammenzulegen."
+     ]
+    },
+    {
+     "t": "Der 9., in Arafat",
+     "ou": "In der Ebene von Arafat, innerhalb der Schilder.",
+     "q": "Am 9., bis zum Sonnenuntergang.",
+     "g": [
+      "Brich bei Sonnenaufgang nach Arafat auf, mit der Talbiya oder „Allahu akbar“.",
+      "Höre nach Mittag die Predigt und bete dann Dhuhr und 'Asr hintereinander: ein Adhan, zwei Iqama.",
+      "Wende dich zur Qibla, hebe die Hände und bitte Allah bis zum Sonnenuntergang.",
+      "Bleib in der Ebene, wo du möchtest: Den Hügel zu besteigen ist nicht verlangt.",
+      "Brich erst auf, wenn die Sonne ganz untergegangen ist."
+     ],
+     "d": [
+      "Oft, zwischen deinen eigenen Bittgebeten"
+     ],
+     "n": [
+      "Ohne Arafat kein Haddsch. Es genügt, vor der Morgendämmerung des 10. dort gewesen zu sein, um den Haddsch nicht zu verpassen.",
+      "An keinem Tag befreit Allah mehr Menschen aus dem Feuer.",
+      "Der Pilger fastet an diesem Tag nicht: Der Prophet ﷺ trank dort Milch.",
+      "Dhuhr und 'Asr werden auf je zwei Rak'a gekürzt.",
+      "Ein Teil der Namira-Moschee liegt außerhalb von Arafat: Folge den Schildern."
+     ]
+    },
+    {
+     "t": "Die Nacht in Muzdalifa",
+     "ou": "In Muzdalifa, zwischen Arafat und Mina.",
+     "q": "Vom Sonnenuntergang bis zur Morgendämmerung des 10.",
+     "g": [
+      "Verlasse Arafat in Ruhe.",
+      "Bete nach der Ankunft Maghrib und dann 'Ischa zusammen: drei Rak'a, dann zwei.",
+      "Schlaf bis zur Morgendämmerung und bete Fadschr, sobald sie anbricht.",
+      "Wende dich zur Qibla und bitte Allah, bis es ganz hell ist.",
+      "Sammle sieben Kieselsteine, klein genug, um sie mit den Fingerspitzen zu werfen.",
+      "Brich vor Sonnenaufgang nach Mina auf."
+     ],
+     "n": [
+      "Schwache dürfen in der Nacht aufbrechen. Die Gelehrten ergänzen ihre Begleiter.",
+      "Ganz Muzdalifa ist ein Ort des Verweilens.",
+      "Geh im Tal von Muhassir etwas schneller."
+     ]
+    },
+    {
+     "t": "Der 10., sieben Kieselsteine",
+     "ou": "In Mina, vor der Dschamra al-Aqaba, Mekka am nächsten.",
+     "q": "Am 10., am Vormittag.",
+     "g": [
+      "Wiederhole die Talbiya bis zur Dschamra, dann höre auf.",
+      "Stell dich so, dass Mekka links und Mina rechts von dir liegt.",
+      "Wirf sieben Kieselsteine, einen nach dem anderen, und sage bei jedem „Allahu akbar“.",
+      "Geh weiter, ohne stehen zu bleiben."
+     ],
+     "d": [
+      "Bei jedem Kieselstein"
+     ],
+     "n": [
+      "Wegen des Gedränges verspätet? Am Abend zu werfen ist kein Problem.",
+      "Übertreibe nicht: weder große Steine noch Schuhe.",
+      "An diesem Tag nur eine Dschamra. Die beiden anderen beginnen am 11.",
+      "Fehlt dir die Kraft zum Werfen? Jemand anderes kann für dich werfen, nachdem er seine eigenen Steine geworfen hat."
+     ]
+    },
+    {
+     "t": "Der 10., Opfer und Haare",
+     "ou": "In Mina oder im heiligen Bezirk.",
+     "q": "Nach dem Steinewerfen.",
+     "g": [
+      "Opfere ein Schaf oder ein Siebtel eines Kamels oder einer Kuh.",
+      "Sage beim Schlachten „Bismillah, Allahu akbar“ oder überlass das Schlachten jemand anderem.",
+      "Iss davon und speise Bedürftige.",
+      "Mann: Rasiere den Kopf, das ist besser, oder kürze alle Haare. Frau: Kürze sie nur.",
+      "Zieh wieder deine Kleidung an: Alles ist wieder erlaubt, außer ehelichen Beziehungen."
+     ],
+     "d": [
+      "Beim Schlachten"
+     ],
+     "n": [
+      "Fehlen dir die Mittel? Faste drei Tage während des Haddsch und sieben nach der Rückkehr.",
+      "Steine, Opfer, Haare, Tawaf: Die Reihenfolge zu ändern ist kein Problem.",
+      "Das Opfer ist bei Tamattu' und Qiran Pflicht (wadschib), nicht bei Ifrad.",
+      "Am einfachsten kaufst du einen Opfergutschein bei den offiziellen Stellen."
+     ]
+    },
+    {
+     "t": "Der Tawaf al-Ifada",
+     "ou": "An der Kaaba, dann zwischen as-Safa und al-Marwa.",
+     "q": "Am 10. oder an den folgenden Tagen.",
+     "g": [
+      "Geh die sieben Runden wie bei der Umra, in normalem Schritt.",
+      "Bete zwei Rak'a und trink Zamzam.",
+      "Vollziehe dann den Sa'i des Haddsch.",
+      "Der Ihram ist ganz beendet: Alles ist wieder erlaubt.",
+      "Kehre zum Schlafen nach Mina zurück."
+     ],
+     "n": [
+      "Eine Frau mit Menstruation wartet, bis sie rein ist: Ohne diesen Tawaf ist der Haddsch nicht vollständig.",
+      "Hast du Umra und Haddsch in einem Ihram verbunden? Ein einziger Sa'i genügt, wenn er schon vollzogen ist."
+     ]
+    },
+    {
+     "t": "Die Tage in Mina",
+     "ou": "In Mina, vor den drei Dschamarat.",
+     "q": "Am 11. und 12., und am 13., wenn du bleibst.",
+     "g": [
+      "Verbringe diese Nächte in Mina.",
+      "Warte mit dem Werfen, bis die Sonne den Zenit überschritten hat.",
+      "Wirf sieben Kieselsteine auf die kleine Dschamra, dann auf die mittlere, dann auf al-Aqaba, und sage bei jedem „Allahu akbar“.",
+      "Geh nach den ersten beiden ein Stück weiter, wende dich zur Qibla und bitte Allah lange. Nach al-Aqaba geh weiter.",
+      "Du kannst am 12. abreisen oder bis zum 13. bleiben."
+     ],
+     "d": [
+      "Bei jedem Kieselstein"
+     ],
+     "n": [
+      "Um am 12. abzureisen, verlasse Mina vor Sonnenuntergang.",
+      "Es sind Tage des Essens, des Trinkens und des Gedenkens an Allah."
+     ]
+    },
+    {
+     "t": "Der Abschieds-Tawaf",
+     "ou": "An der Kaaba.",
+     "q": "Unmittelbar bevor du Mekka verlässt.",
+     "g": [
+      "Geh die sieben Runden: Deine letzte Handlung in Mekka soll an der Kaaba sein.",
+      "Bete zwei Rak'a und brich dann auf."
+     ],
+     "d": [
+      "Auf dem Rückweg, nach dreimal „Allahu akbar“"
+     ],
+     "n": [
+      "Eine Frau mit Menstruation ist davon befreit.",
+      "Der Besuch der Moschee des Propheten ﷺ in Medina ist empfohlen, gehört aber nicht zum Haddsch."
+     ]
+    }
+   ]
+  }
+ },
+ "sens": {
+  "intention": "Die Taten sind nur nach den Absichten zu bewerten, und jedem Menschen kommt nur das zu, was er beabsichtigt hat.",
+  "pur": "Wer für Allah den Haddsch vollzieht, ohne eheliche Beziehungen und ohne Sünde, kehrt zurück wie an dem Tag, an dem ihn seine Mutter geboren hat.",
+  "expiation": "Eine Umra bis zur nächsten ist eine Sühne für das, was dazwischen liegt, und für den angenommenen Haddsch gibt es keinen anderen Lohn als das Paradies.",
+  "ramadan": "Eine Umra im Ramadan kommt einem Haddsch gleich, oder einem Haddsch mit mir.",
+  "unefois": "„O ihr Menschen, Allah hat euch den Haddsch zur Pflicht gemacht, so vollzieht den Haddsch.“ Ein Mann fragte: „Jedes Jahr, o Gesandter Allahs?“ Er schwieg, bis der Mann es dreimal wiederholt hatte. Dann sagte der Gesandte Allahs ﷺ: „Hätte ich Ja gesagt, wäre es zur Pflicht geworden, und ihr hättet es nicht vermocht.“",
+  "exemple": "Lernt eure Riten, denn ich weiß nicht, vielleicht werde ich nach diesem Haddsch keinen Haddsch mehr vollziehen.",
+  "mahram": "„Eine Frau soll nur mit einem Mahram reisen.“ … „Und meine Frau möchte den Haddsch vollziehen.“ Er sagte: „Zieh mit ihr.“",
+  "miqat": "Der Prophet ﷺ legte Dhul-Hulaifa für die Leute von Medina fest, al-Dschuhfa für die Leute von Syrien (Scham), Qarn al-Manazil für die Leute des Nadschd und Yalamlam für die Leute des Jemen. Diese Orte gelten für sie und für andere, die dort vorbeikommen und den Haddsch und die Umra beabsichtigen. Wer näher wohnt, beginnt dort, wo er ist, und die Leute von Mekka von Mekka aus.",
+  "cinq": "Der Gesandte Allahs ﷺ legte Dhul-Hulaifa für die Leute von Medina fest, al-Dschuhfa für die Leute von Syrien (Scham) und Ägypten, Dhatu Irq für die Leute des Irak, Qarn für die Leute des Nadschd und Yalamlam für die Leute des Jemen.",
+  "ghusl": "(Asma hatte gerade ein Kind geboren und ließ fragen:) „Was soll ich tun?“ Er sagte: „Wasche dich, binde ein Tuch um und tritt in den Ihram ein.“",
+  "lave_regles": "(Zu Aischa, die ihre Menstruation hatte:) „Das ist etwas, das Allah den Töchtern Adams bestimmt hat. Wasche dich und tritt dann für den Haddsch in den Ihram ein.“",
+  "lave": "Er sah, wie der Prophet ﷺ für den Ihram seine Kleidung ablegte und sich dann wusch.",
+  "parfum": "(Aischa:) Ich parfümierte den Gesandten Allahs ﷺ für seinen Ihram, wenn er in ihn eintrat, und wenn er ihn beendete, bevor er das Haus umrundete.",
+  "izar": "Der Prophet ﷺ brach mit seinen Gefährten von Medina auf, nachdem er sein Haar gekämmt, geölt und seinen Izar und seinen Rida angelegt hatte.",
+  "habits": "Er trägt weder Hemd noch Turban noch Hose noch Kapuzenmantel noch Ledersocken. Nur wer keine Sandalen findet, darf Ledersocken tragen, und er soll sie unterhalb der Knöchel abschneiden. Und tragt keine Kleidung, die mit Safran oder Wars in Berührung gekommen ist.",
+  "niqab": "Die Frau im Ihram trägt weder Niqab noch Handschuhe.",
+  "monture": "Der Prophet ﷺ begann mit der Talbiya, als sein Reittier mit ihm aufrecht stand.",
+  "priere": "Der Gesandte Allahs ﷺ betete das Mittagsgebet in Dhul-Hulaifa … Dann bestieg er sein Reittier, und als es ihn auf al-Baida emporgetragen hatte, begann er mit der Talbiya des Haddsch.",
+  "formule": "Ich hörte den Gesandten Allahs ﷺ sagen: „Hier bin ich zu Deinen Diensten, für eine Umra und einen Haddsch.“",
+  "condition": "Vollziehe den Haddsch und stelle eine Bedingung. Sage: „O Allah, mein Ort der Lösung aus dem Ihram ist dort, wo Du mich aufhältst.“",
+  "talbiya": "Hier bin ich zu Deinen Diensten, o Allah, hier bin ich. Hier bin ich, Du hast keinen Teilhaber, hier bin ich. Wahrlich, das Lob, die Gnade und die Herrschaft gehören Dir. Du hast keinen Teilhaber.",
+  "voix": "Dschibril ﷺ kam zu mir und befahl mir, meinen Gefährten und denen, die mit mir sind, zu befehlen, ihre Stimmen bei der Talbiya zu erheben.",
+  "regles": "Tu alles, was der Pilger tut, nur umrunde das Haus nicht, bis du rein bist.",
+  "mariage": "Wer im Ihram ist, heiratet nicht, verheiratet niemanden und hält um niemandes Hand an.",
+  "tete": "(Über einen Mann, der im Ihram starb:) Parfümiert ihn nicht und bedeckt seinen Kopf nicht, denn er wird am Tag der Auferstehung auferweckt, während er die Talbiya spricht.",
+  "fidya": "„Vielleicht plagen dich deine Läuse?“ Er sagte: „Ja, o Gesandter Allahs.“ Der Gesandte Allahs ﷺ sagte: „Rasiere deinen Kopf und faste drei Tage, oder speise sechs Bedürftige, oder opfere ein Schaf.“",
+  "ignorance": "Wasche das Parfüm, das an dir ist, dreimal ab, leg dein Gewand ab und tu bei deiner Umra, was du bei deinem Haddsch tust.",
+  "laver": "(Abu Ayyub zeigt, wie der Prophet ﷺ im Ihram seinen Kopf wusch:) Er strich mit den Händen über den Kopf nach vorn und nach hinten und sagte: „So habe ich ihn es tun sehen.“",
+  "ombre": "(Während des Steinewerfens:) Der andere hielt sein Gewand über den Kopf des Gesandten Allahs ﷺ, um ihn vor der Sonne zu schützen.",
+  "arrivee": "Wenn Ibn Umar die Grenze des heiligen Bezirks erreichte, beendete er die Talbiya. Er verbrachte die Nacht in Dhi Tuwa, betete dort das Morgengebet und wusch sich. Er berichtete, dass der Prophet Allahs ﷺ dies tat.",
+  "droite": "Der Prophet ﷺ liebte es, bei allem, was er tat, so weit wie möglich mit der rechten Seite zu beginnen: beim Reinigen, beim Kämmen und beim Anziehen der Schuhe.",
+  "mosquee": "Wenn einer von euch die Moschee betritt, soll er sagen: „O Allah, öffne mir die Tore Deiner Barmherzigkeit.“ Und wenn er hinausgeht, soll er sagen: „O Allah, ich bitte Dich um etwas von Deiner Huld.“",
+  "ablutions": "Das Erste, was der Prophet ﷺ bei seiner Ankunft tat, war der Wudu, dann der Tawaf.",
+  "epaule": "Der Gesandte Allahs ﷺ und seine Gefährten vollzogen die Umra von al-Dschi'rana aus. Sie umrundeten das Haus mit schnellem Schritt, ihre Überwürfe unter den Achseln hindurchgeführt und über die linke Schulter gelegt.",
+  "pierre": "(Umar vor dem Schwarzen Stein:) Ich weiß, dass du ein Stein bist, der weder schadet noch nützt. Hätte ich nicht gesehen, wie der Prophet ﷺ dich küsste, ich würde dich nicht küssen.",
+  "toucher": "Ich sah, wie der Gesandte Allahs ﷺ ihn berührte und küsste.",
+  "signe": "Der Prophet ﷺ umrundete das Haus auf einem Kamel. Jedes Mal, wenn er zur Ecke kam, zeigte er mit etwas, das er bei sich hatte, auf sie und sagte „Allahu akbar“.",
+  "depart": "Als er in Mekka ankam, ging er zum Schwarzen Stein und berührte ihn, dann ging er nach rechts. Er beschleunigte in drei Runden den Schritt und ging vier Runden normal.",
+  "ramal": "Ich sah, wie der Gesandte Allahs ﷺ, als er in Mekka ankam, zu Beginn des Tawaf die schwarze Ecke berührte und dann in drei von sieben Runden den Schritt beschleunigte.",
+  "coins": "Ich habe den Propheten ﷺ am Haus nur die beiden Ecken auf der Seite des Jemen berühren sehen.",
+  "hijr": "Ich fragte den Propheten ﷺ, ob diese Mauer zum Haus gehört. Er sagte: „Ja.“",
+  "entrecoins": "Ich hörte den Gesandten Allahs ﷺ zwischen den beiden Ecken sagen: „Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes, und bewahre uns vor der Strafe des (Höllen)feuers!“",
+  "parole": "Der Tawaf um das Haus ist wie das Gebet, nur dass ihr dabei sprecht. Wer dabei spricht, soll nur Gutes sprechen.",
+  "porte": "(Umm Salama:) Ich klagte dem Gesandten Allahs ﷺ, dass ich krank war. Er sagte: „Vollziehe den Tawaf hinter den Leuten, auf einem Reittier.“",
+  "epaules": "Keiner von euch soll in einem einzigen Gewand beten, ohne dass etwas auf seinen Schultern liegt.",
+  "maqam": "Dann ging er zum Maqam Ibrahim, Friede sei auf ihm, und sprach: „Nehmt Ibrahims Standort als Gebetsplatz!“ … Er stellte sich so, dass der Maqam zwischen ihm und dem Haus lag … In den beiden Rak'a rezitierte er die Suren al-Ikhlas und al-Kafirun.",
+  "sourates": "Der Gesandte Allahs ﷺ rezitierte in den beiden Rak'a des Tawaf die beiden Suren der Aufrichtigkeit: al-Kafirun und al-Ikhlas.",
+  "dehors": "(Umm Salama:) Sie betete nicht, bis sie hinausgegangen war.",
+  "zamzam": "Es ist gesegnet. Es ist eine Speise, die sättigt.",
+  "boire": "(Ibn Abbas:) Ich gab dem Gesandten Allahs ﷺ Zamzam zu trinken, und er trank es im Stehen.",
+  "retour_pierre": "Dann kehrte er zur Ecke zurück und berührte sie, dann ging er durch das Tor nach as-Safa hinaus.",
+  "safa": "Als er sich as-Safa näherte, rezitierte er: „Gewiß, as-Safa und al-Marwa gehören zu den (Orten der) Kulthandlungen Allahs.“ Und er sagte: „Ich beginne mit dem, womit Allah begonnen hat.“ … Er begann mit as-Safa und stieg hinauf, bis er das Haus sah. Er wandte sich zur Qibla und verkündete die Einzigkeit Allahs und Seine Größe.",
+  "safa_dhikr": "„Es gibt keine Gottheit außer Allah, dem Einzigen, Er hat keinen Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat zu allem die Macht. Es gibt keine Gottheit außer Allah, dem Einzigen. Er hat Sein Versprechen erfüllt, Seinem Diener geholfen und als Einziger die Verbündeten besiegt.“ … Dann bat er dazwischen und sagte dies dreimal.",
+  "mains": "Er kam nach as-Safa und stieg hinauf, bis er das Haus sah. Er hob die Hände, lobte Allah und bat, worum er bitten wollte.",
+  "vallee": "Dann stieg er in Richtung al-Marwa hinab. Als er den Talgrund erreichte, beschleunigte er. Bergauf ging er normal, bis er al-Marwa erreichte, und dort tat er dasselbe wie auf as-Safa.",
+  "fin_marwa": "… bis sein letzter Weg auf al-Marwa endete.",
+  "sept": "Er kam nach as-Safa und ging siebenmal zwischen as-Safa und al-Marwa.",
+  "hajar": "Sie tat dies siebenmal. Ibn Abbas sagte, dass der Prophet ﷺ sagte: „Deshalb gehen die Menschen zwischen den beiden.“",
+  "raser": "„O Allah, erbarme Dich derer, die sich den Kopf rasieren.“ Sie sagten: „Und derer, die kürzen, o Gesandter Allahs?“ Er sagte: „O Allah, erbarme Dich derer, die sich den Kopf rasieren.“ Sie sagten: „Und derer, die kürzen, o Gesandter Allahs?“ Er sagte: „Und derer, die kürzen.“",
+  "cote": "Der Gesandte Allahs ﷺ kam nach Mina, bewarf die Dschamra, kehrte dann zu seinem Lager zurück und opferte. Dann sagte er zum Barbier: „Nimm“, und zeigte auf seine rechte Seite, dann auf die linke.",
+  "femmes": "Frauen müssen den Kopf nicht rasieren; sie müssen nur kürzen.",
+  "levee": "Er befahl seinen Gefährten, das Haus zu umrunden und zwischen as-Safa und al-Marwa zu gehen und dann den Ihram zu beenden, indem sie rasieren oder kürzen.",
+  "raccourcir": "Wer von euch kein Opfertier mitgebracht hat, umrunde das Haus, dann as-Safa und al-Marwa, kürze die Haare und beende den Ihram. Danach trete er für den Haddsch in den Ihram ein.",
+  "formes": "(Aischa:) Einige von uns waren für eine Umra in den Ihram eingetreten, andere für einen Haddsch und eine Umra, wieder andere für den Haddsch. Der Gesandte Allahs ﷺ trat für den Haddsch ein. Wer für den Haddsch eingetreten war oder beides verband, beendete den Ihram erst am Opfertag.",
+  "tamattu": "Beendet euren Ihram, indem ihr das Haus umrundet und zwischen as-Safa und al-Marwa geht, kürzt eure Haare und bleibt so. Wenn dann der 8. kommt, tretet für den Haddsch in den Ihram ein und macht aus dem, womit ihr gekommen seid, einen Tamattu'.",
+  "mina": "Als der 8. kam, zogen sie nach Mina und traten für den Haddsch in den Ihram ein. Der Gesandte Allahs ﷺ ritt und betete dort Dhuhr, 'Asr, Maghrib, 'Ischa und Fadschr. Dann wartete er ein wenig, bis die Sonne aufging.",
+  "labbayk_hajj": "Wir kamen mit dem Gesandten Allahs ﷺ und sagten: „Hier bin ich zu Deinen Diensten, o Allah, hier bin ich für den Haddsch.“",
+  "deux": "Der Gesandte Allahs ﷺ betete in Mina zwei Rak'a, ebenso Abu Bakr und Umar, und Uthman zu Beginn seines Kalifats.",
+  "chemin": "„Was habt ihr an diesem Tag mit dem Gesandten Allahs ﷺ getan?“ Er sagte: „Der eine sprach die Talbiya, und niemand tadelte ihn, der andere sprach den Takbir, und niemand tadelte ihn.“",
+  "arafat": "Als die Sonne den Zenit überschritten hatte, ließ er al-Qaswa satteln, kam zum Talgrund und predigte den Menschen … Dann wurden Adhan und Iqama gesprochen, und er betete Dhuhr. Dann wieder die Iqama, und er betete 'Asr, ohne dazwischen etwas zu beten.",
+  "station": "Er wandte sich zur Qibla und blieb stehen, bis die Sonne untergegangen war, das Gelb ein wenig schwand und die Sonnenscheibe verschwunden war.",
+  "nombre": "Der Gesandte Allahs ﷺ legte in Muzdalifa Maghrib und 'Ischa zusammen, ohne ein Gebet dazwischen. Er betete Maghrib mit drei Rak'a und 'Ischa mit zwei Rak'a.",
+  "tanim": "Der Prophet ﷺ befahl ihm, Aischa hinter sich aufsitzen zu lassen und mit ihr die Umra von at-Tan'im aus zu vollziehen.",
+  "bismillah": "Und er sagte: „Im Namen Allahs, und Allah ist größer als alles.“",
+  "toute": "Ich habe hier gestanden, und ganz Arafat ist ein Ort des Verweilens. Ich habe hier gestanden, und ganz Muzdalifa ist ein Ort des Verweilens.",
+  "leve": "Ich saß in Arafat hinter dem Propheten ﷺ auf seinem Reittier. Er hob die Hände, um zu bitten.",
+  "coeur": "Der Haddsch ist Arafat. Wer die Nacht von Arafat vor der Morgendämmerung der Nacht von Muzdalifa erreicht, dessen Haddsch ist vollständig.",
+  "jeune": "Am Tag von Arafat waren die Leute bei ihr verschiedener Meinung, ob der Prophet ﷺ faste. Einige sagten, er faste, andere, er faste nicht. Da ließ sie ihm eine Schale Milch bringen, während er auf seinem Kamel saß, und er trank sie.",
+  "affranchi": "An keinem Tag befreit Allah mehr Diener aus dem Feuer als am Tag von Arafat.",
+  "dhikr": "Wer an einem Tag hundertmal sagt: „Es gibt keine Gottheit außer Allah, dem Einzigen, Er hat keinen Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat zu allem die Macht“, erhält einen Lohn wie für die Befreiung von zehn Sklaven.",
+  "calme": "O ihr Menschen, bewahrt Ruhe, denn Güte liegt nicht in der Eile.",
+  "muzdalifa": "In Muzdalifa angekommen, betete er dort Maghrib und 'Ischa mit einem Adhan und zwei Iqama, ohne dazwischen etwas zu beten … Dann legte sich der Gesandte Allahs ﷺ bis zur Morgendämmerung hin und betete Fadschr, als ihm der Morgen klar wurde, mit einem Adhan und einer Iqama.",
+  "machar": "Er kam zu al-Masch'ar al-Haram und wandte sich zur Qibla. Er bat Allah, verkündete Seine Größe und Seine Einzigkeit und blieb stehen, bis es ganz hell war. Dann brach er vor Sonnenaufgang auf.",
+  "avant_soleil": "Der Prophet ﷺ handelte anders als sie und brach vor Sonnenaufgang auf.",
+  "faibles": "Abdullah ibn Umar schickte die Schwachen seiner Familie voraus. Sie verweilten nachts in Muzdalifa bei al-Masch'ar al-Haram und gedachten Allahs, so viel sie wollten … Der Gesandte Allahs ﷺ hat ihnen dies erlaubt.",
+  "cailloux": "„Werft solche wie diese.“ Dann sagte er: „O ihr Menschen, hütet euch vor der Übertreibung in der Religion.“",
+  "muhassir": "Als er den Grund des Tals von Muhassir erreichte, trieb er sein Reittier etwas an.",
+  "jusqua": "Der Prophet ﷺ ließ al-Fadl hinter sich aufsitzen, und al-Fadl berichtete, dass er nicht aufhörte, die Talbiya zu sprechen, bis er die Dschamra bewarf.",
+  "place": "Er vollzog den Haddsch mit Ibn Mas'ud und sah, wie er die große Dschamra mit sieben Kieselsteinen bewarf, das Haus zu seiner Linken und Mina zu seiner Rechten. Dann sagte er: „Hier stand der, auf den die Sure al-Baqara herabgesandt wurde.“",
+  "takbir": "Er kam zur Dschamra beim Baum und bewarf sie mit sieben Kieselsteinen, wobei er bei jedem den Takbir sprach: kleine Steine, wie man sie mit den Fingerspitzen wirft.",
+  "sans_arret": "Dann bewarf er die Dschamra al-Aqaba vom Talgrund aus, ohne bei ihr stehen zu bleiben.",
+  "soir": "„Ich habe geworfen, nachdem es Abend geworden war.“ Er sagte: „Kein Problem.“",
+  "heure": "Der Gesandte Allahs ﷺ bewarf die Dschamra am Opfertag am Vormittag. An den Tagen danach, nachdem die Sonne den Zenit überschritten hatte.",
+  "sept_part": "Wir opferten mit dem Gesandten Allahs ﷺ im Jahr von al-Hudaibiya das Kamel für sieben und die Kuh für sieben.",
+  "egorger": "Der Prophet ﷺ opferte zwei gehörnte, schwarz-weiße Widder. Er schlachtete sie mit eigener Hand, sagte „Bismillah“ und „Allahu akbar“ und setzte seinen Fuß auf die Seite ihres Halses.",
+  "deleguer": "Dann gab er Ali die übrigen, und er schlachtete sie. Er beteiligte ihn an seinem Opfer.",
+  "manger": "„Esst und nehmt Vorräte mit.“ Da aßen wir und nahmen Vorräte mit.",
+  "mouton": "(Ibn Abbas über das Opfer beim Tamattu':) Ein Schaf genügt.",
+  "ordre": "„Ich wusste es nicht, ich habe mich vor dem Opfern rasiert.“ Er sagte: „Opfere, kein Problem.“ Ein anderer kam und sagte: „Ich wusste es nicht, ich habe vor dem Werfen geopfert.“ Er sagte: „Wirf, kein Problem.“ An jenem Tag antwortete er bei allem, was vorgezogen oder verschoben worden war: „Tu es, kein Problem.“",
+  "ifada": "Dann ritt der Gesandte Allahs ﷺ zum Haus und betete Dhuhr in Mekka.",
+  "sansramal": "Der Prophet ﷺ beschleunigte in den sieben Runden des Tawaf al-Ifada nicht den Schritt.",
+  "saihajj": "(Ibn Abbas:) Als wir die Riten beendet hatten, kamen wir und vollzogen den Tawaf um das Haus und zwischen as-Safa und al-Marwa, und unser Haddsch war vollständig.",
+  "unsai": "Diejenigen aber, die Haddsch und Umra verbunden hatten, vollzogen nur einen Tawaf (zwischen as-Safa und al-Marwa).",
+  "levee2": "Er schlachtete am Opfertag seine Opfertiere, ging zum Haus und vollzog den Tawaf. Dann wurde alles, was wegen des Ihram verboten war, wieder erlaubt.",
+  "safiyya": "(Safiyya) bekam ihre Menstruation. Ich sagte es dem Gesandten Allahs ﷺ, und er fragte: „Wird sie uns aufhalten?“ Man sagte: „Sie hat den Tawaf al-Ifada schon vollzogen.“ Er sagte: „Dann nicht.“",
+  "seau": "Er kam zu den Söhnen Abd al-Muttalibs, die Zamzam ausschenkten … Sie reichten ihm einen Eimer, und er trank daraus.",
+  "nuits": "Al-Abbas ibn Abd al-Muttalib bat den Gesandten Allahs ﷺ um Erlaubnis, die Nächte von Mina in Mekka zu verbringen, weil er die Pilger mit Wasser versorgte, und er erlaubte es ihm.",
+  "zenith": "Wir warteten die Zeit ab, und wenn die Sonne den Zenit überschritten hatte, warfen wir.",
+  "trois": "Er bewarf die nächstgelegene Dschamra mit sieben Kieselsteinen und sprach nach jedem den Takbir. Dann ging er weiter, bis er auf ebenes Gelände kam, stand lange zur Qibla gewandt, bat und hob die Hände. Dann bewarf er die mittlere, ging links auf ebenes Gelände, stand lange zur Qibla gewandt, bat und hob die Hände. Dann bewarf er die Dschamra al-Aqaba vom Talgrund aus, ohne bei ihr stehen zu bleiben, und ging. Er sagte: „So habe ich es den Propheten ﷺ tun sehen.“",
+  "jours": "Die Taschriq-Tage sind Tage des Essens und Trinkens.",
+  "adieu": "Niemand soll aufbrechen, bis seine letzte Handlung am Haus war.",
+  "dispense": "Den Menschen wurde befohlen, dass ihre letzte Handlung am Haus sein soll, aber der Frau mit Menstruation wurde es erleichtert.",
+  "medine": "Man bricht nur zu drei Moscheen auf: zur Heiligen Moschee, zur Moschee des Gesandten ﷺ und zur al-Aqsa-Moschee.",
+  "retour": "Wenn der Gesandte Allahs ﷺ von einem Feldzug, einem Haddsch oder einer Umra zurückkehrte, sagte er auf jeder Anhöhe dreimal „Allahu akbar“, dann sprach er: „Es gibt keine Gottheit außer Allah, dem Einzigen, Er hat keinen Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat zu allem die Macht. Wir kehren zurück, reuig, anbetend, uns niederwerfend und unseren Herrn lobend. Allah hat Sein Versprechen erfüllt, Seinem Diener geholfen und als Einziger die Verbündeten besiegt.“"
+ }
+}

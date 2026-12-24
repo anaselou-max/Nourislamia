@@ -4,15 +4,36 @@
 - **Police** `UthmanicHafs-v-3.0.ttf` : Complexe du Roi Fahd pour l'impression du Saint Coran. Usage et distribution libres ; vente et modification interdites. Le fichier est livré tel quel.
 - **Traductions** : QuranEnc.com, reprises sans modification, avec leurs notes. Le nom du traducteur, la source et la version sont dans `index.json` et affichés sous chaque traduction, comme le demande QuranEnc.
 
-| Langue | Édition | Clé QuranEnc |
-| --- | --- | --- |
-| fr | Rachid Maach | `french_rashid` |
-| en | Saheeh International (Noor International Center) | `english_saheeh` |
-| es | Muhammad Isa García | `spanish_garcia` |
-| pt | Helmi Nasr (Rowwad Translation Center) | `portuguese_nasr` |
-| ar | At-Tafsir Al-Muyassar (Complexe du Roi Fahd), une explication simple | `arabic_moyassar` |
+| Dossier | Langue | Édition | Clé QuranEnc | Version |
+| --- | --- | --- | --- | --- |
+| `fr` | français | Rachid Maach | `french_rashid` | 1.0.6 |
+| `en` | anglais | Saheeh International (Noor International Center) | `english_saheeh` | 1.1.2 |
+| `ar` | arabe | At-Tafsir Al-Muyassar (Complexe du Roi Fahd), une explication simple | `arabic_moyassar` | 1.0.1 |
+| `es` | espagnol | Muhammad Isa García | `spanish_garcia` | 1.0.3 |
+| `pt` | portugais | Helmi Nasr (Rowwad Translation Center) | `portuguese_nasr` | 1.4.1 |
+| `id` | indonésien | Kementerian Agama Republik Indonesia (Rowwad Translation Center) | `indonesian_affairs` | 1.0.1 |
+| `ur` | ourdou | Muhammad Ibrahim Junagarhi (Rowwad Translation Center) | `urdu_junagarhi` | 1.1.3 |
+| `bn` | bengali | Rowwad Translation Center | `bengali_rwwad` | 1.1.4 |
+| `ha` | haoussa | Abubakar Mahmud Gumi (Rowwad Translation Center) | `hausa_gummi` | 1.2.3 |
+| `hi` | hindi | Azizul Haq Al-Omari | `hindi_omari` | 1.1.5 |
+| `tr` | turc | Ali Özek et al. (Rowwad Translation Center) | `turkish_shahin` | 1.0.1 |
+| `fa` | persan | Rowwad Translation Center | `persian_ih` | 1.1.3 |
+| `sw` | swahili | Rowwad Translation Center | `swahili_rwwad` | 1.0.6 |
+| `nqo` | bambara en écriture n’ko | Baba Mamadi Jani | `ankobambara_dayyan` | 1.0.5 |
+| `zh-Hans` | chinois simplifié | Muhammad Makin (Ma Jian), Muhammad Sulaiman et al. | `chinese_suliman` | 1.0.8 |
+| `de` | allemand | Abdullah as-Samit (Frank Bubenheim), Nadim Elias | `german_bubenheim` | 1.1.6 |
+| `nl` | néerlandais | Nederlands Islamitisch Centrum (Rowwad Translation Center) | `dutch_center` | 2.0.10 |
 
-À l'écran seulement : le numéro que l'édition espagnole écrit devant chaque verset passe dans le médaillon, et un commentaire arabe commun à plusieurs versets est écrit une seule fois, avec tous leurs numéros. Un signe comme « ! » ou « : » ne passe jamais seul à la ligne. Les mots, eux, ne changent pas.
+## Droits
+QuranEnc autorise la reprise gratuite de ces éditions, à l'écran, au partage et dans un document, à cinq conditions que le site respecte : ne rien modifier, nommer le traducteur et QuranEnc.com, écrire le numéro de version, suivre les nouvelles versions, ne rien vendre autour du texte. Seules les éditions que QuranEnc propose elle-même au téléchargement sont reprises.
+
+- **Consultation seulement** (éditions lisibles sur QuranEnc sans téléchargement proposé, donc droits non établis) : russe `russian_rwwad` et `russian_aboadel`, italien `italian_rwwad`. Le lecteur l'explique, donne le lien et laisse choisir une autre édition.
+- **Malais** : aucune édition sur QuranEnc. La traduction officielle de Malaisie demande un accord écrit du ministère de l'Intérieur (KDN).
+- **Bambara** : aucune édition en écriture latine ; l'édition en n'ko est proposée à part.
+- **Soninké** : la traduction complète de Muhammad Diakho (Albouraq, ISBN 9791022504898) est un livre vendu, sans licence ouverte connue. Il faut l'accord écrit de l'éditeur.
+- **Chinois traditionnel** : aucune édition. Une conversion automatique de l'édition simplifiée ne serait pas une édition : elle n'est jamais proposée.
+
+À l'écran seulement : le numéro que l'édition espagnole écrit devant chaque verset passe dans le médaillon, et un commentaire arabe commun à plusieurs versets est écrit une seule fois, avec tous leurs numéros. Un signe comme « ! » ou « : » ne passe jamais seul à la ligne. L'édition ourdoue écrit certaines lettres sous leur forme déjà liée (« ﻻ », « ﻇ ») : elles sont affichées avec les lettres ordinaires, pour être lues, copiées et cherchées comme les autres. Les mots, eux, ne changent pas.
 
 ## Contrôles
 - 114 sourates, 6 236 versets, 604 pages de 15 lignes, 30 parties ; chaque page commence et finit avec un verset.

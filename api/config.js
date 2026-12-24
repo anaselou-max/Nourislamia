@@ -1,5 +1,7 @@
-// api/config.js — Donne à la page l'adresse et la clé PUBLIQUE de Supabase.
+// api/config.js — Donne à la page l'adresse et la clé PUBLIQUE de Supabase, et le nombre de questions gratuites du mois.
 // Refuse d'envoyer une clé secrète, même si elle a été mise par erreur dans Vercel.
+
+import { questionsDuMois } from './_quota.js';
 
 function isSecret(key) {
   if (key.startsWith('sb_secret_')) return true;
@@ -16,5 +18,5 @@ export default function handler(req, res) {
   if (!url || !key) { res.status(200).json({ enabled: false, reason: 'missing' }); return; }
   if (!/^https:\/\/[a-z0-9.-]+$/i.test(url)) { res.status(200).json({ enabled: false, reason: 'bad_url' }); return; }
   if (isSecret(key)) { res.status(200).json({ enabled: false, reason: 'secret_key_refused' }); return; }
-  res.status(200).json({ enabled: true, url, key });
+  res.status(200).json({ enabled: true, url, key, questions: questionsDuMois() });
 }

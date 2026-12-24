@@ -14,12 +14,26 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 004 appliquées.
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 005 appliquées.
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
-- Les questions sont enregistrées, pas les réponses : rouvrir une recherche remet la question dans le champ.
+- Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
 - Un sous-dossier ne contient que des recherches : un seul niveau, par choix de simplicité.
 - Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus. Celui de l'en-tête est écrit dans `index.html` pour s'afficher même si le réseau coupe. Polices et logo restent 30 jours dans le navigateur : si un de ces fichiers change, change aussi son nom.
+
+## Les langues
+- Souhait : 21 langues (22 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
+- Vingt choix de lecture sont en ligne (24/12/2026), dont quinze sur décision du propriétaire, sans relecture humaine : c'est noté dans `docs/langues/relectures.json`. Bambara et soninké, des ébauches, restent dans la version d'essai. Ne jamais dire qu'une personne a relu sans preuve.
+- Audit complet du 24/12/2026 (agent `audit-langues-nour`) : bilan dans `docs/langues/audit-2026-12-24.md`, ce qui reste à décider dans `points-a-trancher.md` et `bambara-soninke-a-relire.md`. C'était une relecture par IA : elle ne lève aucun statut.
+- Crowdin : connecté, aucun projet créé. Réglages prêts (`crowdin.yml`, `docs/langues/crowdin.md`). Créer le projet et envoyer des textes demandent l'accord ; aucune clé dans le dépôt.
+- Relire : `python3 outils/langues/classeurs.py <dossier>` fabrique un classeur par langue pour les relecteurs. Un classeur rempli ne va jamais dans le dépôt, il peut nommer quelqu'un.
+- Espagnol d'Amérique latine (« ustedes »), portugais du Brésil, néerlandais standard.
+- Aucun nombre annoncé n'est écrit dans un texte : `{n}` est compté dans le catalogue (82 sources, 6 tafsirs, 35 hadiths…) ou lu dans les réglages du serveur (40 questions).
+- Bambara et soninké sont des ébauches : seulement des mots relevés dans des textes publiés, le reste en français. Ne pas inventer un mot, surtout religieux.
+- Un verset ne s'affiche qu'avec une édition publiée et autorisée, son traducteur et sa version. S'il n'y en a pas, le dire et proposer une autre édition ; ne jamais convertir ni traduire soi-même.
+- L'IA pose seulement un repère `[[2:255]]` ; la page le remplace par le mushaf et l'édition.
+- Citations de hadiths à trancher avec une personne compétente : `docs/langues/verification-citations.md`. Ne rien corriger en silence.
+- Un seul modèle pour l'aperçu et le PDF : `export.js` et `export.css`.
 
 ## Le Coran
 - Souhait : un livre qui donne envie de lire, qui s'ouvre et se tourne en 3D, sobre et élégant ; à chaque page « Traduire la page », à chaque sourate « Explication des savants ». Entrée du menu à côté de Qibla.
@@ -35,19 +49,21 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - La maquette est stylisée mais juste : sens du tawaf, angles de la Kaaba, as-Safa et al-Marwa, La Mecque à gauche et Mina à droite devant al-Aqaba.
 
 ## Direction artistique
+- Les neuf thèmes de l'accueil : deux colonnes sur téléphone, trois fois trois au-delà. Ni mot coupé ni case vide, dans aucune langue.
 - Page d'accueil simple et fluide, jamais chargée : la basmala, le hadith et le second champ de question ont été retirés à la demande. Le seul champ est celui du bas, toujours visible.
 - Les titres de thèmes de l'accueil sont grands et sans icône, pour se distinguer des questions qui, elles, ont une icône.
 - La langue se choisit par un bouton en haut de la page, à l'opposé du menu, jamais dans la colonne. Pas de drapeaux : chaque langue est écrite dans sa langue, avec son nom traduit à côté.
 - Calme, éditoriale, céramique et calcaire. Couleurs dans `:root` de `theme.css`.
-- Zones tactiles de 44 px minimum. Cinq langues : fr, en, ar (droite à gauche), es, pt. Tout nouveau texte existe dans les cinq.
+- Zones tactiles de 44 px minimum. Arabe, ourdou et persan se lisent de droite à gauche. Tout nouveau texte existe dans toutes les langues complètes.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
 
 ## Vérifier et publier
 1. `node --test`, puis contrôle dans un navigateur à 320, 360 et 390 px, sur ordinateur et en arabe.
-2. Une migration Supabase s'applique avant la mise en ligne du code qui l'utilise.
-3. Après accord et fusion dans `main` : `python3 outils/deployer.py production`. Le script publie la branche `main`, pas les fichiers en cours.
-4. Tout nouveau fichier servi par le site doit être ajouté à `FICHIERS` dans ce script.
-5. Contrôler le site en ligne après chaque publication.
+2. Version d'essai : `python3 outils/deployer.py preview <branche>`. Elle s'ouvre avec le compte Vercel du projet et montre toutes les langues. Les comptes y sont coupés : une question (à la vraie IA) et un PDF passent sans compte.
+3. Une migration Supabase s'applique avant la mise en ligne du code qui l'utilise.
+4. Après accord et fusion dans `main` : `python3 outils/deployer.py production`. Le script publie la branche `main`, pas les fichiers en cours.
+5. Tout nouveau fichier servi par le site doit être ajouté à `FICHIERS` dans ce script.
+6. Contrôler le site en ligne après chaque publication.
 
 ## Tenir cette mémoire à jour
 À la fin de chaque chantier, mets à jour ce fichier dans la même branche : ce qui est fait, les décisions prises, les préférences exprimées. Remplace ce qui est périmé, reste court.

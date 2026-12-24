@@ -1,0 +1,331 @@
+{
+ "new": "Baro kura",
+ "langL": "Kan",
+ "langChercher": "Kan dɔ ɲini",
+ "langRien": "Kan si ma sɔrɔ.",
+ "langues": {
+  "fr": "tubabukan (faransikan)",
+  "en": "angilɛkan",
+  "ar": "larabukan",
+  "es": "esipaɲolkan",
+  "pt": "pɔritigalikan",
+  "id": "ɛndonezikan",
+  "ur": "urudukan",
+  "bn": "bɛngalikan",
+  "ms": "malɛzikan",
+  "ha": "awusakan",
+  "hi": "inidikan",
+  "tr": "turikikan",
+  "fa": "perisanikan",
+  "sw": "swahili",
+  "bm": "bamanankan",
+  "snk": "marakakan",
+  "zh-Hans": "siniwakan (简体)",
+  "zh-Hant": "siniwakan (繁體)",
+  "ru": "irisikan",
+  "de": "alimaɲikan",
+  "nl": "olandekan",
+  "it": "italikan"
+ },
+ "etats": {
+  "relecture": "Sɛgɛsɛgɛli ma kɛ",
+  "ebauche": "A ma dafa"
+ },
+ "fermer": "A datugu",
+ "attente": "A bɛ ka na…",
+ "encore": "Segin a kan",
+ "menu": {
+  "sources": "Kitabuw bɛɛ",
+  "coran": "Kuranɛ",
+  "rites": "Hiji · Umra",
+  "hadiths": "Hadisi {n}",
+  "qibla": "Qibla · Seli waatiw"
+ },
+ "subT": "عِلْم — dɔnniya",
+ "wAr": "عِلْم — dɔnniya",
+ "sugLabel": "Daminɛ yɔrɔ",
+ "dom": "Dɔnniya bolofaraw",
+ "status": "Kitabu sɛgɛsɛgɛlen {n}",
+ "ph": "I ka ɲininkali kɛ silamɛya kan...",
+ "cats": {
+  "toutes": "Kitabuw bɛɛ",
+  "coran": "Kuranɛ & Tafsiri",
+  "sira": "Kira ﷺ ka ɲɛnamaya",
+  "anbiya": "Kira 25",
+  "hadith": "Hadisiw & Sunna",
+  "fiqh": "Fiqh & Sariya",
+  "aqida": "Aqida & Limaniya",
+  "akhlaq": "Akhlaq & Jogo",
+  "tibb": "Kira ka furakɛli",
+  "isnad": "Isnad & Sɛgɛsɛgɛli"
+ },
+ "minis": [
+  "Bɛɛ",
+  "Kuranɛ",
+  "Sira",
+  "Kiraw",
+  "Hadisi",
+  "Fiqh",
+  "Aqida",
+  "Furakɛli",
+  "Isnad"
+ ],
+ "caps": [
+  [
+   "Kuranɛ & Tafsiri",
+   "Tafsiri {n} · Hafs + Warsh · Asbab an-Nuzul"
+  ],
+  [
+   "Kira ﷺ ka ɲɛnamaya",
+   "Ibn Hicham · Ibn Kathir · Nectar Cacheté"
+  ],
+  [
+   "Kira 25",
+   "Qisas al-Anbiya (Ibn Kathir) dɔrɔn"
+  ],
+  [
+   "Hadisiw & Sunna",
+   "Kutub as-Sittah · Isnad dafalen"
+  ],
+  [
+   "Fiqh · Madhhab 4",
+   "Hanafi · Maliki · Shafi'i · Hanbali"
+  ],
+  [
+   "Aqida & Limaniya",
+   "Tawhid · Noms et Attributs · Foi"
+  ],
+  [
+   "Akhlaq & Jogo",
+   "Jogoɲumanya · Ni saniyali"
+  ],
+  [
+   "Kira ka furakɛli",
+   "Furaw · Saniya · Kɛnɛya"
+  ],
+  [
+   "Isnad & Sɛgɛsɛgɛli",
+   "Chaînes · Rapporteurs · Degrés"
+  ]
+ ],
+ "sec1": "Limaniya bajuw",
+ "sec2": "Silamɛya jɔsen duuru",
+ "sec3": "Don o don walew",
+ "sugs": [
+  "Tawhid ye mun ye ? A suguya 3 n'u daliluw Kuranɛ kɔnɔ",
+  "Limaniya (Iman) jɔsen 6 n'u daliluw",
+  "Shahada — a kɔrɔ, a saratiw ani a bɛ min ɲini mɔgɔ fɛ",
+  "Ala tɔgɔ 99 n'u daliluw Kuranɛ kɔnɔ",
+  "Shahada — seereyakuma, silamɛya jɔsen fɔlɔ",
+  "Seli — seli duuru kɛcogo ka kɛɲɛ ni Sunna ye",
+  "Jaka — a saratiw, nisab ani hakɛw madhhab 4 fɛ",
+  "Sun — min bɛ sun tiɲɛ, n'a daliluw",
+  "Hiji — a walew bɛɛ n'u saratiw",
+  "Seliji — a kɛcogo bɛɛ ka kɛɲɛ ni Sunna ye",
+  "Sɔgɔma ni wula zikiriw n'u Isnad dafalen",
+  "Dugawu kɛcogo — a saratiw n'a waati ɲumanw",
+  "Kira Muhammad ﷺ ye jɔn ye ? — a ka ɲɛnamaya n'a jogo"
+ ],
+ "catIntros": {
+  "coran": [
+   "Kuranɛ & Tafsiri",
+   "Tafsiriw bɛ ayaw kɔrɔ ɲɛfɔ, u jiginni sababuw ani u bɛ min kalan an na."
+  ],
+  "sira": [
+   "Sira",
+   "Kira ﷺ ka ɲɛnamaya, k'a ta a bange la ka taa a bila a faatuli la."
+  ],
+  "anbiya": [
+   "Kiraw",
+   "Kiraw ka kibaruyaw, bɔlen Ibn Kathir dɔrɔn ka kitabu la, nsiirin t'a la."
+  ],
+  "hadith": [
+   "Hadisiw",
+   "Kira ﷺ ka kumaw n'a ka walew, n'u Isnad ye."
+  ],
+  "fiqh": [
+   "Fiqh",
+   "Madhhab 4 ka sariyaw n'u daliluw."
+  ],
+  "aqida": [
+   "Aqida",
+   "Silamɛya limaniya bajuw."
+  ],
+  "akhlaq": [
+   "Akhlaq",
+   "Jogo ɲuman ka kɛɲɛ ni Sunna ye."
+  ],
+  "tibb": [
+   "Kira ka furakɛli",
+   "Kira ﷺ ka furaw n'a ka kɛnɛya laadilikanw."
+  ],
+  "isnad": [
+   "Isnad",
+   "Hadisiw lasebagaw sɛgɛsɛgɛli dɔnniya."
+  ]
+ },
+ "askCatBtn": "Ɲininkali kɛ nin ko in kan",
+ "dPresentation": "Ɲɛfɔli",
+ "dSearch": "I bɛ se ka min ɲini yen",
+ "translating": "Bayɛlɛmali bɛ senna...",
+ "aiName": "Nour Islamia",
+ "share": "A ci mɔgɔ wɛrɛ ma",
+ "continue": "Taa a fɛ ni jaabi ye",
+ "prete": "I ka jaabi labɛnna",
+ "lireVerset": "A kalan Kuranɛ kɔnɔ, ɲɛ {p}",
+ "repGardee": "Jaabi marala nin minɛn in kɔnɔ, {d}.",
+ "repReposer": "Ɲininkali kɛ tugun",
+ "repTraduire": "A bayɛlɛma {l} na",
+ "repOriginal": "A sɛbɛn fɔlɔ laje",
+ "pdfDl": "PDF lajigin",
+ "pdfPrep": "PDF bɛ ka labɛn…",
+ "pdfPret": "PDF lajiginna",
+ "expQuestion": "Ɲininkali",
+ "expAnswer": "Jaabi",
+ "priere": {
+  "title": "Seli waatiw",
+  "fajr": "Fajiri",
+  "sunrise": "Tile bɔ",
+  "dhuhr": "Selifana",
+  "asr": "Laansara",
+  "maghrib": "Fitiri",
+  "isha": "Saafo",
+  "next": "Seli nata",
+  "in": "a tɔ ye {t} ye",
+  "offline": "Ɛntɛrinɛti tɛ yen",
+  "heure": "Sigida waati : {v}",
+  "locPlaceholder": "I ka dugu tɔgɔ sɛbɛn...",
+  "useGeo": "N bɛ yɔrɔ min",
+  "noLoc": "Dugu dɔ sugandi walima i sigiyɔrɔ jira",
+  "searching": "Ɲinini bɛ senna...",
+  "notFound": "Dugu in ma sɔrɔ, segin a kan",
+  "locating": "Yɔrɔ ɲinini bɛ senna...",
+  "geoFail": "I bɛ yɔrɔ min, o ma sɔrɔ. I ka dugu tɔgɔ sɛbɛn.",
+  "qibla": "Qibla",
+  "dist": "Kaaba janya",
+  "method": "Jateli cogo",
+  "asrLabel": "Madhhab (Laansara)"
+ },
+ "boussole": {
+  "active": "I munumunu dɔɔnin dɔɔnin…",
+  "aligned": "I ɲɛsinna Maka ma !"
+ },
+ "villes": {
+  "mecque": "Maka",
+  "medine": "Madina"
+ },
+ "compte": {
+  "acc": "N ka kɔnti",
+  "out": "I ma don",
+  "login": "Don",
+  "signup": "Kɔnti dilan",
+  "email": "Imɛli",
+  "pw": "Gundo daɲɛ",
+  "pw2": "Gundo daɲɛ sɛbɛn tugun",
+  "pwNew": "Gundo daɲɛ kura",
+  "forgot": "I ɲinɛna gundo daɲɛ kɔ wa ?",
+  "back": "Segin",
+  "savePw": "A mara",
+  "show": "Gundo daɲɛ jira",
+  "pwDiff": "Gundo daɲɛ fila tɛ kelen ye.",
+  "pwSaved": "Gundo daɲɛ marala.",
+  "synced": "A marala",
+  "syncing": "A bɛ ka mara…",
+  "syncNow": "A mara sisan",
+  "logout": "Bɔ",
+  "del": "N ka kɔnti jɔsi",
+  "delDone": "Kɔnti jɔsira.",
+  "resend": "Imɛli ci tugun",
+  "resent": "Imɛli cira tugun.",
+  "eNet": "Ɛntɛrinɛti ma sɔrɔ. A sɛgɛsɛgɛ, ka segin a kan.",
+  "eOther": "Fili dɔ donna. Segin a kan."
+ },
+ "biblio": {
+  "titre": "N ka ɲininiw",
+  "dossiers": "N ka dosiyew",
+  "recentes": "Ɲinini kuraw",
+  "nouveau": "Dosiye kura",
+  "nouveauSous": "Dosiyeden kura",
+  "unSous": "Dosiyeden",
+  "sous": "Dosiyedenw",
+  "dedans": "Ɲininiw",
+  "tout": "Bɛɛ laje",
+  "nom": "Dosiye tɔgɔ",
+  "nomSous": "Dosiyeden tɔgɔ",
+  "ex": "Misali la : Denbaya",
+  "exSous": "Misali la : Ladamuni",
+  "creer": "A dilan",
+  "creerRanger": "A dilan k'a mara yan",
+  "enregistrer": "A mara",
+  "annuler": "A dabila",
+  "renommer": "Tɔgɔ falen",
+  "supprimer": "A jɔsi",
+  "ranger": "A don dosiye kɔnɔ",
+  "rangerDans": "A don dosiye dɔ kɔnɔ",
+  "choisir": "Dosiye dɔ sugandi :",
+  "deplacer": "A bila yɔrɔ wɛrɛ",
+  "retirer": "A bɔ yen",
+  "ici": "A bɛ yan",
+  "range": "A donna {d} kɔnɔ",
+  "retiree": "A bɔra dosiye kɔnɔ",
+  "cree": "Dosiye dilanna",
+  "supprime": "Dosiye jɔsira",
+  "toutSup": "Bɛɛ jɔsi",
+  "supR": "Ɲinini jɔsi",
+  "supRok": "Ɲinini jɔsira",
+  "viderT": "Ɲinini kuraw bɛɛ jɔsi wa ?",
+  "viderD": "Minnu bɛna jɔsi : {c}. Minnu maralen bɛ dosiye kɔnɔ, olu bɛ to yen.",
+  "viderOk": "Ɲinini kuraw jɔsira",
+  "existe": "Nin tɔgɔ in bɛ yan kaban. Tɔgɔ wɛrɛ sugandi.",
+  "vide": "I ka ɲininkali nataw bɛna ye yan.",
+  "videDossier": "Ɲinini si tɛ yan fɔlɔ. I ka ɲinini kuraw la, « A don dosiye kɔnɔ » digi walasa ka dɔ fara nin kan.",
+  "voirRecentes": "N ka ɲinini kuraw laje",
+  "supTitre": "« {d} » jɔsi wa ?",
+  "supVide": "Dosiye in lankolon don.",
+  "supPlein": "A kɔnɔfɛnw fana bɛna jɔsi : {c}.",
+  "nR": {
+   "one": "ɲinini {n}",
+   "other": "ɲinini {n}"
+  },
+  "nS": {
+   "one": "dosiyeden {n}",
+   "other": "dosiyeden {n}"
+  }
+ },
+ "coran": {
+  "sourates": "Suraw",
+  "titre": "Kuranɛ",
+  "sous": "Madina Mushafu, ɲɛ 604",
+  "ouvrir": "Kuranɛ dayɛlɛ",
+  "reprendre": "Taa a fɛ ɲɛ {p} la",
+  "debut": "Segin ɲɛ fɔlɔ la",
+  "abrege": "ɲɛ {p}",
+  "page": "Ɲɛ {p}",
+  "pages": "Ɲɛ {a} ni {b}",
+  "traduire": "Ɲɛ bayɛlɛma",
+  "masquer": "A dogo",
+  "savants": "Dɔnnikɛlaw ka ɲɛfɔli",
+  "etiquette": "Dɔnnikɛlaw",
+  "suivante": "Ɲɛ nata",
+  "precedente": "Ɲɛ tɛmɛnen",
+  "chercher": "Sura dɔ ɲini",
+  "aller": "Taa ɲɛ dɔ la",
+  "va": "Taa",
+  "rien": "Sura si ma sɔrɔ nin tɔgɔ la.",
+  "versets": "aya {n}",
+  "langue": "Bayɛlɛmali kan",
+  "taille": "A bonya walima k'a dɔgɔya",
+  "source": "Bɔyɔrɔ : {s}",
+  "edition": "{s}, version {v}",
+  "montrer": "Aya {n}, a jira ɲɛ kan",
+  "note": "Bayɛlɛmabaga ka ɲɛfɔli",
+  "verset": "aya {a}",
+  "deverset": "aya {a} ka taa {b}"
+ },
+ "rites": {
+  "titre": "Hiji ni Umra"
+ },
+ "serveur": {
+  "pdfCompte": "Don i ka kɔnti la walasa ka PDF lajigin."
+ }
+}

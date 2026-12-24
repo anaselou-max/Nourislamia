@@ -1,0 +1,847 @@
+{
+ "siecles": {
+  "8": "abad ke-8",
+  "9": "abad ke-9",
+  "10": "abad ke-10",
+  "11": "abad ke-11",
+  "12": "abad ke-12",
+  "13": "abad ke-13",
+  "14": "abad ke-14",
+  "15": "abad ke-15",
+  "16": "abad ke-16",
+  "18": "abad ke-18",
+  "20": "abad ke-20",
+  "20-21": "abad ke-20 hingga ke-21"
+ },
+ "degres": {
+  "bm": "Sahih (autentik - diriwayatkan oleh Bukhari dan Muslim)",
+  "sahih": "Sahih",
+  "albani": "Sahih (disahihkan oleh al-Albani)",
+  "mutawatir": "Mutawatir (diriwayatkan oleh sangat banyak perawi)",
+  "tirmidhi": "Sahih (hasan menurut at-Tirmidzi)",
+  "hasan": "Hasan (baik)"
+ },
+ "livres": {
+  "bukhari": "Sahih al-Bukhari",
+  "muslim": "Sahih Muslim",
+  "tirmidhi": "Jami' at-Tirmidzi",
+  "abudawud": "Sunan Abi Dawud",
+  "adab": "Al-Adab al-Mufrad",
+  "awsat": "Al-Mu'jam al-Ausath",
+  "kubra": "Sunan an-Nasa'i (Al-Kubra)"
+ },
+ "rubriques": {
+  "aqida": "Akidah",
+  "akhlaq": "Akhlak",
+  "fiqh": "Fikih",
+  "isnad": "Ilmu hadis",
+  "tibb": "Pengobatan Nabawi",
+  "coran": "Al-Qur'an",
+  "sira": "Nabi ﷺ"
+ },
+ "mots": {
+  "prophete": "Nabi ﷺ",
+  "jibril": "Nabi ﷺ (hadis Jibril)",
+  "compagnons": "sejumlah Sahabat (hadis Mutawatir)",
+  "et": "{a} dan {b}",
+  "m": "{x} (ra.)",
+  "f": "{x} (ra.)",
+  "d": "{x} (ra.)",
+  "degre": "Derajat: {d}",
+  "mort": "{x} (w. {h} H / {g})",
+  "mortH": "{x} (w. {h} H)",
+  "mortG": "{x} (w. {g})",
+  "numero": "{x} no. {n}",
+  "introduction": "{x} (mukadimah)",
+  "exemple": "Contoh — {t}",
+  "cite": "“{t}”",
+  "verset": "Surah {s} ({r})"
+ },
+ "noms": {
+  "Sira Ibn Hicham": "Sirah Ibnu Hisyam",
+  "Ibn Hicham": "Ibnu Hisyam",
+  "Ibn Kathir": "Ibnu Katsir",
+  "Tafsir Ibn Kathir": "Tafsir Ibnu Katsir",
+  "Sira Ibn Kathir (Al-Bidaya)": "Sirah Ibnu Katsir (Al-Bidayah)",
+  "Qisas al-Anbiya (Ibn Kathir)": "Qashash al-Anbiya (Ibnu Katsir)",
+  "Le Nectar Cacheté (Rahiq al-Makhtum)": "Ar-Rahiq al-Makhtum",
+  "Al-Bidaya wa an-Nihaya (partie Prophètes)": "Al-Bidayah wa an-Nihayah (bagian Para Nabi)",
+  "Tafsir Ibn Kathir (versets des Prophètes)": "Tafsir Ibnu Katsir (ayat-ayat tentang Para Nabi)",
+  "Al-Hidaya (Hanafite)": "Al-Hidayah (Hanafi)",
+  "Al-Mudawwana (Malikite)": "Al-Mudawwanah (Maliki)",
+  "Al-Umm (Shafi'ite)": "Al-Umm (Syafi'i)",
+  "Al-Mughni (Hanbalite)": "Al-Mughni (Hanbali)",
+  "Al-Majmu' (Shafi'ite)": "Al-Majmu' (Syafi'i)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid (Maliki)",
+  "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (Jilid 4)",
+  "Al-Mahalli et as-Suyuti": "Al-Mahalli dan as-Suyuthi",
+  "Ibn Rushd / Averroès": "Ibnu Rusyd / Averroes",
+  "Tafsir at-Tabari": "Tafsir ath-Thabari",
+  "Muhammad ibn Jarir at-Tabari": "Muhammad bin Jarir ath-Thabari",
+  "Tafsir al-Qurtubi": "Tafsir al-Qurthubi",
+  "Al-Qurtubi": "Al-Qurthubi",
+  "Hafs ibn Sulayman": "Hafs bin Sulaiman",
+  "Riwayat Warsh": "Riwayat Warsy",
+  "Warsh": "Warsy",
+  "Jami' at-Tirmidhi": "Jami' at-Tirmidzi",
+  "At-Tirmidhi": "At-Tirmidzi",
+  "Tirmidhi": "At-Tirmidzi",
+  "Sunan Ibn Majah": "Sunan Ibnu Majah",
+  "Ibn Majah": "Ibnu Majah",
+  "Imam Ahmad ibn Hanbal": "Imam Ahmad bin Hanbal",
+  "Muwatta' Malik": "Muwaththa' Malik",
+  "Ibn Hajar al-Asqalani": "Ibnu Hajar al-Asqalani",
+  "Riyad as-Salihin": "Riyadh ash-Shalihin",
+  "Riyad as-Salihin (Akhlaq)": "Riyadh ash-Shalihin (Akhlak)",
+  "Sahih Ibn Khuzayma": "Sahih Ibnu Khuzaimah",
+  "Ibn Khuzayma": "Ibnu Khuzaimah",
+  "Sahih Ibn Hibban": "Sahih Ibnu Hibban",
+  "Ibn Hibban": "Ibnu Hibban",
+  "Musannaf Ibn Abi Shayba": "Mushannaf Ibnu Abi Syaibah",
+  "Ibn Abi Shayba": "Ibnu Abi Syaibah",
+  "Musannaf Abd ar-Razzaq": "Mushannaf Abdur Razzaq",
+  "Imam ash-Shafi'i": "Imam asy-Syafi'i",
+  "Ibn Qudama": "Ibnu Qudamah",
+  "Ibn Taymiyya": "Ibnu Taimiyah",
+  "Ibn Hazm": "Ibnu Hazm",
+  "Muhammad ibn Abd al-Wahhab": "Muhammad bin Abdul Wahhab",
+  "Al-Aqida al-Wasitiyya": "Al-Aqidah al-Wasithiyyah",
+  "Al-Aqida at-Tahawiyya": "Al-Aqidah ath-Thahawiyyah",
+  "Imam at-Tahawi": "Imam ath-Thahawi",
+  "Abu al-Hasan al-Ash'ari": "Abu al-Hasan al-Asy'ari",
+  "Al-Ibana (al-Ash'ari)": "Al-Ibanah (al-Asy'ari)",
+  "At-Tawhid (Ibn Khuzayma)": "At-Tauhid (Ibnu Khuzaimah)",
+  "Kitab at-Tawhid": "Kitab at-Tauhid",
+  "At-Tabarani": "Ath-Thabarani",
+  "At-Tibb an-Nabawi (Ibn Qayyim)": "Ath-Thibb an-Nabawi (Ibnul Qayyim)",
+  "At-Tibb an-Nabawi (adh-Dhahabi)": "Ath-Thibb an-Nabawi (adz-Dzahabi)",
+  "Adh-Dhahabi": "Adz-Dzahabi",
+  "Ibn al-Qayyim": "Ibnul Qayyim",
+  "Umar ibn al-Khattab": "Umar bin al-Khaththab",
+  "Ibn Umar": "Ibnu Umar",
+  "Abu Hurayra": "Abu Hurairah",
+  "Anas ibn Malik": "Anas bin Malik",
+  "Abu Malik al-Ash'ari": "Abu Malik al-Asy'ari",
+  "Abdullah ibn Amr": "Abdullah bin Amr",
+  "Uthman ibn Affan": "Utsman bin Affan",
+  "Mu'adh ibn Jabal": "Mu'adz bin Jabal",
+  "Ibn Abbas": "Ibnu Abbas",
+  "Ibn Mas'ud": "Ibnu Mas'ud",
+  "al-Miqdam ibn Ma'dikarib": "al-Miqdam bin Ma'dikarib",
+  "Abu Dharr": "Abu Dzar",
+  "Abu Qatada": "Abu Qatadah",
+  "Abu Umama": "Abu Umamah",
+  "Abu Musa al-Ash'ari": "Abu Musa al-Asy'ari",
+  "Yahya ibn Sa'id": "Yahya bin Sa'id",
+  "Yahya ibn Sa'id al-Ansari": "Yahya bin Sa'id al-Anshari",
+  "Muhammad ibn Ibrahim": "Muhammad bin Ibrahim",
+  "Muhammad ibn Ibrahim at-Taymi": "Muhammad bin Ibrahim at-Taimi",
+  "Alqama ibn Waqqas": "Alqamah bin Waqqash",
+  "Alqama ibn Waqqas al-Laythi": "Alqamah bin Waqqash al-Laitsi",
+  "Ubaydullah ibn Musa": "Ubaidullah bin Musa",
+  "Handhala": "Hanzhalah",
+  "Ikrima": "Ikrimah"
+ },
+ "hadiths": [
+  [
+   "Niat (Niyyah)",
+   "Sesungguhnya setiap amal bergantung pada niatnya, dan setiap orang hanya mendapatkan apa yang ia niatkan."
+  ],
+  [
+   "Rukun Islam",
+   "Islam dibangun di atas lima perkara: persaksian bahwa tidak ada ilah selain Allah dan bahwa Muhammad adalah utusan Allah, mendirikan salat, menunaikan zakat, haji, dan puasa Ramadan."
+  ],
+  [
+   "Rukun iman",
+   "(Iman adalah) engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan engkau beriman kepada takdir, yang baik maupun yang buruk."
+  ],
+  [
+   "Berbuat sebaik-baiknya (Ihsan)",
+   "(Ihsan adalah) engkau beribadah kepada Allah seakan-akan engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu."
+  ],
+  [
+   "Perkataan yang baik",
+   "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam."
+  ],
+  [
+   "Mencintai untuk saudaranya",
+   "Tidak beriman (dengan sempurna) salah seorang dari kalian sampai ia mencintai untuk saudaranya apa yang ia cintai untuk dirinya sendiri."
+  ],
+  [
+   "Kekuatan sejati (menahan marah)",
+   "Orang kuat bukanlah yang menang bergulat; orang kuat adalah yang mampu menguasai dirinya ketika marah."
+  ],
+  [
+   "Berbakti kepada orang tua",
+   "Celakalah, kemudian celakalah, kemudian celakalah orang yang mendapati kedua orang tuanya di usia lanjut, salah satunya atau keduanya, tetapi ia tidak masuk surga (dengan berbakti kepada mereka)."
+  ],
+  [
+   "Pahala puasa Ramadan",
+   "Barang siapa berpuasa Ramadan karena iman dan mengharap pahala, diampuni dosa-dosanya yang telah lalu."
+  ],
+  [
+   "Salat, yang pertama dihisab",
+   "Yang pertama kali dihisab dari seorang hamba pada hari Kiamat adalah salat."
+  ],
+  [
+   "Bersuci, separuh iman",
+   "Bersuci adalah separuh dari iman."
+  ],
+  [
+   "Keutamaan menuntut ilmu",
+   "Barang siapa menempuh jalan untuk mencari ilmu, Allah memudahkan baginya dengan itu jalan menuju surga."
+  ],
+  [
+   "Agama itu mudah",
+   "Sesungguhnya agama itu mudah. Tidaklah seseorang mempersulit agama, melainkan ia akan dikalahkannya."
+  ],
+  [
+   "Kasih sayang kepada makhluk",
+   "Orang-orang yang penyayang disayangi oleh Yang Maha Pengasih. Sayangilah yang ada di bumi, niscaya Yang di langit menyayangi kalian."
+  ],
+  [
+   "Keutamaan Al-Qur'an",
+   "Sebaik-baik kalian adalah orang yang mempelajari Al-Qur'an dan mengajarkannya."
+  ],
+  [
+   "Tidak beriman tanpa mencintai Nabi ﷺ",
+   "Tidak beriman (dengan sempurna) salah seorang dari kalian sampai aku lebih ia cintai daripada ayahnya, anaknya, dan seluruh manusia."
+  ],
+  [
+   "Menyempurnakan akhlak mulia",
+   "Sesungguhnya aku diutus hanya untuk menyempurnakan akhlak yang mulia."
+  ],
+  [
+   "Jintan hitam (pengobatan)",
+   "Sesungguhnya pada jintan hitam (Habbah Sauda) terdapat obat bagi segala penyakit, kecuali kematian (as-Sam)."
+  ],
+  [
+   "Setiap penyakit ada obatnya",
+   "Allah tidak menurunkan suatu penyakit melainkan Dia menurunkan pula obatnya."
+  ],
+  [
+   "Keutamaan La ilaha illa Allah",
+   "Barang siapa ucapan terakhirnya “La ilaha illa Allah”, ia masuk surga."
+  ],
+  [
+   "Doa orang yang terzalimi",
+   "Takutlah akan doa orang yang terzalimi, karena tidak ada penghalang antara doa itu dan Allah."
+  ],
+  [
+   "Allah turun pada sepertiga malam terakhir",
+   "Rabb kita, Mahasuci dan Mahatinggi, turun setiap malam ke langit dunia ketika tersisa sepertiga malam terakhir."
+  ],
+  [
+   "99 Nama Allah",
+   "Sesungguhnya Allah memiliki sembilan puluh sembilan nama, seratus kurang satu; barang siapa menghitungnya (mengenal dan mengamalkannya), ia masuk surga."
+  ],
+  [
+   "Ampunan haji",
+   "Barang siapa berhaji karena Allah tanpa berkata kotor dan tanpa berbuat fasik, ia kembali (bersih) seperti hari ketika ibunya melahirkannya."
+  ],
+  [
+   "Berdusta atas nama Nabi ﷺ",
+   "Barang siapa sengaja berdusta atas namaku, hendaklah ia menempati tempat duduknya di neraka."
+  ],
+  [
+   "Menyampaikan dengan tepat",
+   "Semoga Allah menjadikan berseri wajah orang yang mendengar sebuah hadis dari kami, lalu menghafalnya hingga menyampaikannya."
+  ],
+  [
+   "Makan secukupnya",
+   "Tidaklah anak Adam mengisi wadah yang lebih buruk daripada perutnya. Cukuplah baginya beberapa suap untuk menegakkan punggungnya."
+  ],
+  [
+   "Senyum adalah sedekah",
+   "Senyummu di hadapan saudaramu adalah sedekah bagimu."
+  ],
+  [
+   "Sebaik-baik manusia",
+   "Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia."
+  ],
+  [
+   "Tetangga",
+   "Jibril terus berwasiat kepadaku tentang tetangga, sampai aku mengira ia akan menjadikannya ahli waris."
+  ],
+  [
+   "Ayyam al-Bidh (3 hari putih)",
+   "Puasa tiga hari setiap bulan adalah seperti puasa sepanjang masa (satu hari bernilai sepuluh)."
+  ],
+  [
+   "Asyura",
+   "Puasa hari Asyura, aku berharap kepada Allah agar menghapus (dosa) tahun sebelumnya."
+  ],
+  [
+   "Air laut",
+   "Tentang laut: airnya suci dan menyucikan, dan bangkainya halal (dimakan)."
+  ],
+  [
+   "Al-Qur'an akan memberi syafaat",
+   "Bacalah Al-Qur'an, karena ia akan datang pada hari Kiamat sebagai pemberi syafaat bagi para pembacanya."
+  ],
+  [
+   "Ayat Kursi",
+   "Barang siapa membaca Ayat Kursi setiap selesai salat wajib, tidak ada yang menghalanginya masuk surga selain kematian."
+  ]
+ ],
+ "sujets": {
+  "tawhid": {
+   "titre": "Tauhid — keesaan Allah",
+   "intro": "Tauhid adalah dasar Islam: meyakini keesaan Allah secara mutlak. Para ulama membaginya menjadi tiga bagian yang saling melengkapi, semuanya didukung oleh Al-Qur'an.",
+   "s": [
+    [
+     "1. Tauhid ar-Rububiyyah (Ketuhanan)",
+     "Meyakini bahwa hanya Allah Pencipta, Pemilik, dan Pengatur seluruh alam semesta."
+    ],
+    [
+     "2. Tauhid al-Uluhiyyah (Peribadatan)",
+     "Mempersembahkan ibadah hanya kepada Allah, tanpa sekutu apa pun. Itulah makna Syahadat."
+    ],
+    [
+     "3. Tauhid al-Asma wa ash-Shifat (Nama dan Sifat)",
+     "Menetapkan nama dan sifat Allah sebagaimana Dia menerangkannya, tanpa menyelewengkan dan tanpa menyerupakan."
+    ]
+   ],
+   "hadith": "Hak Allah atas hamba-hamba-Nya adalah mereka beribadah kepada-Nya dan tidak menyekutukan-Nya dengan sesuatu pun."
+  },
+  "iman": {
+   "titre": "6 rukun iman",
+   "intro": "Iman dalam Islam berdiri di atas enam rukun, yang dijelaskan sendiri oleh Nabi ﷺ dalam hadis Jibril (as.) yang terkenal.",
+   "s": [
+    [
+     "1. Iman kepada Allah",
+     "Kepada keberadaan-Nya, ketuhanan-Nya, keesaan-Nya, dan sifat-sifat-Nya yang sempurna."
+    ],
+    [
+     "2. Iman kepada malaikat-malaikat-Nya",
+     "Makhluk dari cahaya yang diciptakan untuk beribadah kepada-Nya dan melaksanakan perintah-Nya."
+    ],
+    [
+     "3. Iman kepada kitab-kitab-Nya",
+     "Taurat, Injil, Zabur, dan Al-Qur'an yang membenarkan dan menghapus (hukum) kitab-kitab itu."
+    ],
+    [
+     "4. Iman kepada rasul-rasul-Nya",
+     "Dari Adam hingga Muhammad ﷺ, penutup para nabi."
+    ],
+    [
+     "5. Iman kepada hari akhir",
+     "Kebangkitan, hisab, surga, dan neraka."
+    ],
+    [
+     "6. Iman kepada takdir (Qadar)",
+     "Yang baik dan yang buruk, semuanya dari Allah menurut hikmah-Nya."
+    ]
+   ],
+   "hadith": "(Iman adalah) engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan engkau beriman kepada takdir, yang baik maupun yang buruk."
+  },
+  "chahada": {
+   "titre": "Syahadat — persaksian iman",
+   "intro": "Syahadat (“Ash-hadu an la ilaha illa Allah wa ash-hadu anna Muhammadan rasul Allah”) adalah rukun Islam pertama dan kunci untuk masuk ke dalam agama ini.",
+   "s": [
+    [
+     "Maknanya",
+     "Bersaksi bahwa tidak ada ilah yang berhak disembah selain Allah, dan bahwa Muhammad ﷺ adalah utusan-Nya."
+    ],
+    [
+     "Syarat-syaratnya",
+     "Ilmu, yakin, menerima, tunduk, ikhlas, jujur, dan cinta. Syahadat tidak cukup diucapkan, tetapi harus dijalani."
+    ],
+    [
+     "Tuntutannya",
+     "Beribadah hanya kepada Allah, mengikuti Nabi ﷺ, dan menolak segala yang disembah selain Allah."
+    ]
+   ],
+   "hadith": "Barang siapa ucapan terakhirnya “La ilaha illa Allah”, ia masuk surga."
+  },
+  "asma": {
+   "titre": "99 Nama Allah",
+   "intro": "Allah memiliki nama-nama yang paling indah (Al-Asma al-Husna). Nabi ﷺ mengajarkan bahwa jumlahnya 99, dan bahwa mengenal serta mengamalkannya mengantarkan ke surga.",
+   "s": [
+    [
+     "Perintah berdoa dengan nama-nama itu",
+     "Allah memerintahkan kita berdoa kepada-Nya dengan menyebut nama-nama-Nya."
+    ],
+    [
+     "Beberapa contoh",
+     "Ar-Rahman (Yang Maha Pengasih), Ar-Rahim (Yang Maha Penyayang), Al-Malik (Yang Maha Merajai), Al-Quddus (Yang Mahasuci), As-Salam (Yang Maha Memberi Keselamatan), Al-Ghafur (Yang Maha Pengampun), Ar-Razzaq (Yang Maha Pemberi Rezeki), Al-Basit (Yang Maha Melapangkan Rezeki)."
+    ]
+   ],
+   "hadith": "Allah memiliki 99 nama, seratus kurang satu; barang siapa menghitungnya (mengenal dan mengamalkannya), ia masuk surga."
+  },
+  "salat": {
+   "titre": "Salat — lima waktu",
+   "intro": "Salat adalah rukun Islam kedua dan amal pertama yang akan dihisab dari seorang hamba. Lima salat diwajibkan setiap hari.",
+   "s": [
+    [
+     "5 salat",
+     "Subuh (fajar, 2 rakaat), Zuhur (tengah hari, 4), Asar (sore, 4), Magrib (matahari terbenam, 3), Isya (malam, 4)."
+    ],
+    [
+     "Prinsipnya",
+     "Nabi ﷺ bersabda: “Salatlah sebagaimana kalian melihatku salat.” Dimulai dengan takbir (Allahu Akbar), membaca Al-Fatihah, rukuk, sujud, lalu diakhiri dengan tasyahud dan salam."
+    ]
+   ],
+   "hadith": "Yang pertama kali dihisab dari seorang hamba pada hari Kiamat adalah salat."
+  },
+  "zakat": {
+   "titre": "Zakat — sedekah wajib",
+   "intro": "Zakat adalah rukun Islam ketiga: bagian tertentu dari harta yang diberikan setiap tahun kepada yang berhak. Zakat menyucikan harta dan jiwa.",
+   "s": [
+    [
+     "Nisab (batas minimal)",
+     "Zakat wajib ketika harta mencapai nisab: setara 85 g emas (atau 595 g perak), yang dimiliki selama satu tahun Hijriah penuh."
+    ],
+    [
+     "Besarnya",
+     "2,5% dari emas, perak, dan uang tunai yang disimpan selama satu tahun. Kadar yang berbeda berlaku untuk ternak dan hasil panen."
+    ],
+    [
+     "8 golongan penerima",
+     "Orang fakir, orang miskin, amil, orang yang dilunakkan hatinya, pembebasan budak, orang yang berutang, jalan Allah, dan musafir (Surah At-Taubah 9:60)."
+    ]
+   ],
+   "hadith": "Islam dibangun di atas lima perkara... dan menunaikan zakat."
+  },
+  "sawm": {
+   "titre": "Puasa — puasa Ramadan",
+   "intro": "Puasa bulan Ramadan adalah rukun Islam keempat: menahan diri dari makan, minum, dan hubungan suami istri, dari fajar hingga matahari terbenam.",
+   "s": [
+    [
+     "Kewajibannya",
+     "Puasa Ramadan diwajibkan atas setiap muslim yang balig dan mampu."
+    ],
+    [
+     "Yang membatalkan puasa",
+     "Makan atau minum dengan sengaja, hubungan suami istri pada siang hari, muntah dengan sengaja, dan haid. Lupa tidak membatalkan puasa."
+    ],
+    [
+     "Pahalanya",
+     "Puasa adalah amal yang dikhususkan bagi Allah, dan Dia membalasnya tanpa batas."
+    ]
+   ],
+   "hadith": "Barang siapa berpuasa Ramadan karena iman dan mengharap pahala, diampuni dosa-dosanya yang telah lalu."
+  },
+  "hajj": {
+   "titre": "Haji — ziarah ke Makkah",
+   "intro": "Haji adalah rukun Islam kelima: ziarah ke Makkah, wajib sekali seumur hidup bagi yang mampu secara fisik dan harta.",
+   "s": [
+    [
+     "Kewajibannya",
+     "Haji adalah kewajiban kepada Allah bagi yang mampu melaksanakannya."
+    ],
+    [
+     "Manasik utama",
+     "Ihram (niat memasuki ibadah haji), tawaf (7 putaran mengelilingi Ka'bah), sa'i (antara Safa dan Marwah), wukuf di Arafah (rukun terbesar), Muzdalifah, melontar jumrah, dan penyembelihan."
+    ],
+    [
+     "Pahalanya",
+     "Haji yang diterima tidak ada balasannya selain surga, dan menghapus dosa-dosa."
+    ]
+   ],
+   "hadith": "Barang siapa berhaji karena Allah tanpa berkata kotor dan tanpa berbuat fasik, ia kembali (bersih) seperti hari ketika ibunya melahirkannya."
+  },
+  "wudu": {
+   "titre": "Wudu — bersuci",
+   "intro": "Wudu adalah bersuci yang wajib sebelum salat. Allah memerintahkannya dalam Al-Qur'an dan Nabi ﷺ mencontohkan langkah-langkahnya.",
+   "s": [
+    [
+     "Perintah Al-Qur'an",
+     "Allah menjelaskan anggota badan yang harus dibasuh."
+    ],
+    [
+     "Langkah-langkah menurut Sunnah",
+     "1) Niat. 2) Bismillah. 3) Membasuh tangan 3 kali. 4) Berkumur dan membersihkan hidung 3 kali. 5) Membasuh wajah 3 kali. 6) Membasuh lengan sampai siku 3 kali. 7) Mengusap kepala dan telinga. 8) Membasuh kaki sampai mata kaki 3 kali."
+    ]
+   ],
+   "hadith": "Allah tidak menerima salat salah seorang dari kalian apabila ia berhadas, sampai ia berwudu."
+  },
+  "dhikr": {
+   "titre": "Zikir pagi dan petang",
+   "intro": "Zikir pagi dan petang adalah perlindungan dan sumber keberkahan, diajarkan oleh Nabi ﷺ untuk mengawali dan mengakhiri hari.",
+   "s": [
+    [
+     "Perintahnya",
+     "Allah memerintahkan untuk mengingat-Nya pagi dan petang."
+    ],
+    [
+     "Ayat Kursi",
+     "Siapa yang membacanya pada pagi hari dilindungi sampai petang, dan sebaliknya."
+    ],
+    [
+     "3 surah terakhir",
+     "Al-Ikhlas, Al-Falaq, dan An-Nas, dibaca 3 kali pagi dan petang, melindungi dari segala keburukan."
+    ]
+   ],
+   "hadith": "Barang siapa mengucapkan “Subhan Allah wa bi-hamdih” seratus kali pada pagi dan petang, tidak seorang pun datang (pada hari Kiamat) dengan yang lebih baik darinya."
+  },
+  "dua": {
+   "titre": "Doa — memohon kepada Allah",
+   "intro": "Doa adalah inti ibadah: menghadap langsung kepada Allah untuk memohon kepada-Nya. Doa memiliki syarat-syarat dikabulkan dan waktu-waktu yang utama.",
+   "s": [
+    [
+     "Allah mengabulkan",
+     "Allah berjanji mengabulkan doa orang yang berdoa kepada-Nya."
+    ],
+    [
+     "Syarat-syaratnya",
+     "Ikhlas, yakin akan dikabulkan, hati yang hadir, mengonsumsi yang halal, tidak tergesa-gesa, serta mengawali dengan pujian kepada Allah dan selawat atas Nabi ﷺ."
+    ],
+    [
+     "Waktu-waktu yang diberkahi",
+     "Sepertiga malam terakhir, antara azan dan ikamah, ketika sujud, hari Jumat, ketika berpuasa, dan hari Arafah."
+    ]
+   ],
+   "hadith": "Rabb kita turun ke langit dunia ketika tersisa sepertiga malam terakhir dan berfirman: Siapa yang berdoa kepada-Ku, niscaya Aku kabulkan?"
+  },
+  "prophet": {
+   "titre": "Nabi Muhammad ﷺ",
+   "intro": "Muhammad ﷺ (571-632) adalah penutup para nabi, diutus sebagai rahmat bagi seluruh alam. Hidup dan akhlaknya adalah teladan sempurna bagi setiap muslim.",
+   "s": [
+    [
+     "Risalahnya",
+     "Beliau diutus sebagai rahmat bagi seluruh umat manusia."
+    ],
+    [
+     "Akhlaknya",
+     "Aisyah (ra.) menggambarkan bahwa akhlak beliau adalah Al-Qur'an. Beliau adalah manusia yang paling dermawan, paling lembut, dan paling jujur."
+    ],
+    [
+     "Mengikuti beliau",
+     "Ketaatan kepada Nabi ﷺ terkait dengan cinta Allah dan ampunan-Nya."
+    ]
+   ],
+   "hadith": "Sesungguhnya aku diutus hanya untuk menyempurnakan akhlak yang mulia."
+  }
+ },
+ "sources": {
+  "coran/Tafsir Ibn Kathir": [
+   "Salah satu tafsir yang paling autentik dan dihormati. Menafsirkan Al-Qur'an dengan Al-Qur'an, lalu dengan Sunnah, lalu dengan perkataan para Sahabat. Menolak kisah Israiliyat yang tidak dapat dipercaya.",
+   "Rujukan utama — dipakai para ulama di seluruh dunia"
+  ],
+  "coran/Tafsir at-Tabari": [
+   "Tafsir lengkap tertua yang masih ada. Menghimpun penafsiran para Sahabat dan Tabiin beserta sanadnya. Dasar semua tafsir sesudahnya.",
+   "Mendasar — induk segala tafsir"
+  ],
+  "coran/Tafsir al-Qurtubi": [
+   "Tafsir yang berfokus pada hukum-hukum (Ahkam) yang diambil dari Al-Qur'an. Sangat rinci dalam fikih, dengan pendapat 4 mazhab.",
+   "Rujukan fikih Al-Qur'an"
+  ],
+  "coran/Tafsir as-Sa'di": [
+   "Tafsir modern yang jelas dan mudah dipahami. Menjelaskan makna umum ayat tanpa tenggelam dalam rincian. Cocok untuk memahami pelajaran praktis.",
+   "Sangat direkomendasikan untuk belajar masa kini"
+  ],
+  "coran/Riwayat Hafs": [
+   "Bacaan (Qira'ah) Al-Qur'an yang paling tersebar di dunia Islam saat ini, diriwayatkan dari imam Asim melalui Hafs. Inilah yang terdapat dalam sebagian besar mushaf cetak.",
+   "Riwayat Mutawatir (sangat banyak perawi) — autentik mutlak"
+  ],
+  "coran/Riwayat Warsh": [
+   "Bacaan yang tersebar di Afrika Utara dan Barat, diriwayatkan dari imam Nafi' melalui Warsy. Berbeda dari Hafs dalam beberapa pelafalan, tanpa pernah mengubah makna.",
+   "Riwayat Mutawatir — autentik mutlak"
+  ],
+  "coran/Tafsir al-Baghawi": [
+   "Tafsir berdasarkan riwayat (bil-ma'tsur), jelas dan tepercaya, sangat dihargai karena keseimbangan dan ketelitiannya.",
+   "Rujukan klasik yang tepercaya"
+  ],
+  "coran/Tafsir al-Jalalayn": [
+   "Tafsir ringkas dan mudah, banyak dipakai untuk mempelajari makna ayat dengan cepat.",
+   "Ringkas dan tersebar luas"
+  ],
+  "coran/Asbab an-Nuzul (al-Wahidi)": [
+   "Karya rujukan tentang sebab turunnya ayat, penting untuk memahami konteksnya.",
+   "Rujukan tentang sebab turunnya wahyu"
+  ],
+  "coran/Ahkam al-Quran (al-Jassas)": [
+   "Tafsir ayat-ayat hukum menurut mazhab Hanafi, disertai penarikan hukumnya.",
+   "Rujukan hukum mazhab Hanafi"
+  ],
+  "sira/Sira Ibn Hicham": [
+   "Biografi lengkap tertua Nabi ﷺ yang masih ada, berdasarkan karya Ibnu Ishaq. Sumber pertama semua biografi sesudahnya.",
+   "Rujukan sejarah yang mendasar"
+  ],
+  "sira/Sira Ibn Kathir (Al-Bidaya)": [
+   "Biografi yang teliti dan membedakan riwayat sahih dari yang lemah. Bagian dari karya sejarah besarnya, Al-Bidaya wa an-Nihaya.",
+   "Sangat tepercaya — sumber disaring secara kritis"
+  ],
+  "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
+   "Biografi modern pemenang penghargaan, jelas dan tersusun rapi. Meraih hadiah Liga Dunia Islam. Cocok untuk mengenal kehidupan Nabi ﷺ.",
+   "Dianjurkan untuk semua — modern dan mudah"
+  ],
+  "sira/Zad al-Ma'ad": [
+   "Mempelajari petunjuk Nabi ﷺ di semua bidang: ibadah, pengobatan, pergaulan, perang. Bukan sekadar biografi, tetapi panduan hidup menurut Nabi.",
+   "Mahakarya yang diakui semua ulama"
+  ],
+  "sira/Ash-Shifa": [
+   "Karya tentang sifat, akhlak, dan hak-hak Nabi ﷺ. Sebuah karya klasik tentang cinta dan hormat kepada Rasulullah.",
+   "Karya klasik yang dimuliakan di dunia Islam"
+  ],
+  "sira/Al-Bidaya wa an-Nihaya": [
+   "Ensiklopedia sejarah yang besar: dari penciptaan alam hingga akhir zaman, termasuk kehidupan Nabi ﷺ dan sejarah para khalifah.",
+   "Rujukan sejarah utama"
+  ],
+  "sira/Ash-Shama'il al-Muhammadiyya": [
+   "Gambaran rinci tentang rupa, akhlak, dan kebiasaan harian Nabi ﷺ. Kumpulan hadis sahih tentang diri beliau.",
+   "Autentik — oleh ahli hadis besar at-Tirmidzi"
+  ],
+  "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
+   "Kisah para nabi yang diambil HANYA dari Al-Qur'an dan hadis sahih. Ibnu Katsir dengan tegas menolak kisah Israiliyat yang dibuat-buat.",
+   "Rujukan UTAMA yang tepercaya — terhindar dari kisah palsu"
+  ],
+  "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
+   "Bagian dari ensiklopedia sejarahnya tentang para nabi sebelum Islam, dengan analisis kritis atas sumbernya.",
+   "Teliti dan telah diverifikasi"
+  ],
+  "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
+   "Penjelasan ayat-ayat Al-Qur'an yang mengisahkan para nabi (Musa, Ibrahim, Isa...), beserta konteks dan pelajarannya.",
+   "Penafsiran autentik atas kisah-kisah Al-Qur'an"
+  ],
+  "hadith/Sahih al-Bukhari": [
+   "Kitab paling autentik setelah Al-Qur'an. Al-Bukhari memilih sekitar 7.275 hadis dari 600.000, dengan kriteria verifikasi paling ketat dalam sejarah.",
+   "Derajat keautentikan tertinggi — sahih mutlak"
+  ],
+  "hadith/Sahih Muslim": [
+   "Kumpulan paling autentik kedua. Terkenal karena susunannya yang metodis dan mutu sanadnya.",
+   "Sahih mutlak — rujukan kedua setelah Bukhari"
+  ],
+  "hadith/Sunan Abi Dawud": [
+   "Kumpulan yang berfokus pada hadis hukum (Ahkam). Penting untuk fikih. Memuat hadis sahih dan hasan.",
+   "Salah satu dari 6 kitab induk (Kutub as-Sittah)"
+  ],
+  "hadith/Jami' at-Tirmidhi": [
+   "Istimewa karena komentarnya tentang derajat setiap hadis dan pendapat mazhab-mazhab. Menyebutkan Sahih, Hasan, atau Daif.",
+   "Kitab induk — berharga untuk mengetahui derajat hadis"
+  ],
+  "hadith/Sunan an-Nasa'i": [
+   "Terkenal karena ketelitiannya dalam memilih perawi. Yang paling ketat di antara kitab Sunan setelah dua kitab Sahih.",
+   "Kitab induk — sangat teliti"
+  ],
+  "hadith/Sunan Ibn Majah": [
+   "Kitab induk keenam. Memuat hadis yang tidak ditemukan di kitab lain, dengan derajat beragam yang perlu diperiksa.",
+   "Kitab induk — perlu dibandingkan dengan sumber lain"
+  ],
+  "hadith/Musnad Ahmad": [
+   "Kumpulan sangat besar berisi lebih dari 27.000 hadis, disusun menurut Sahabat yang meriwayatkan. Sumber berharga bagi peneliti.",
+   "Luas — derajat beragam, diverifikasi oleh al-Arna'uth"
+  ],
+  "hadith/Muwatta' Malik": [
+   "Kumpulan hadis dan fikih tertua yang masih ada. Dasar mazhab Maliki. Mencerminkan amalan penduduk Madinah.",
+   "Sangat autentik — yang tertua"
+  ],
+  "hadith/Riyad as-Salihin": [
+   "Kumpulan tematik hadis sahih tentang akhlak, ibadah, dan etika. Yang paling populer untuk pendidikan rohani.",
+   "Autentik dan mudah — sangat direkomendasikan"
+  ],
+  "hadith/Bulugh al-Maram": [
+   "Kumpulan hadis hukum dengan keterangan derajat dan sumber yang tepat. Rujukan untuk belajar fikih melalui dalil.",
+   "Disahihkan oleh Ibnu Hajar yang agung"
+  ],
+  "hadith/Al-Adab al-Mufrad": [
+   "Kumpulan Bukhari yang khusus membahas adab, pergaulan, dan etika muslim sehari-hari.",
+   "Autentik — oleh imam al-Bukhari"
+  ],
+  "hadith/Nukhbat al-Fikr": [
+   "Buku rujukan ilmu hadis (Mustalah): cara menggolongkan, memeriksa, dan memahami derajat keautentikan.",
+   "Rujukan utama dalam metodologi"
+  ],
+  "hadith/Irwa al-Ghalil": [
+   "Verifikasi hadis modern dengan penilaian keautentikan yang tepat. Al-Albani adalah ahli hadis terbesar masa kini.",
+   "Rujukan verifikasi masa kini"
+  ],
+  "hadith/Sahih Ibn Khuzayma": [
+   "Kumpulan hadis yang disahihkan dengan teliti, terkenal karena seleksinya yang ketat. Penulisnya dijuluki imam para imam.",
+   "Sangat autentik - syarat tinggi"
+  ],
+  "hadith/Sahih Ibn Hibban": [
+   "Kumpulan luas hadis sahih yang disusun dengan metode unik menurut tema iman dan amal.",
+   "Autentik - rujukan yang diakui"
+  ],
+  "hadith/Mustadrak al-Hakim": [
+   "Kumpulan hadis yang sahih menurut kriteria Bukhari dan Muslim tetapi tidak mereka cantumkan. Perlu dibandingkan dengan hasil verifikasi.",
+   "Autentik, diperiksa satu per satu"
+  ],
+  "hadith/Sunan al-Kubra (al-Bayhaqi)": [
+   "Kumpulan sangat besar hadis hukum yang mendukung mazhab Syafi'i, terdokumentasi baik beserta sanadnya.",
+   "Rujukan utama fikih hadis"
+  ],
+  "hadith/Sunan ad-Darimi": [
+   "Kumpulan tua berisi hadis dan perkataan para Sahabat, mutunya mendekati enam kitab induk.",
+   "Sangat tepercaya - kuno"
+  ],
+  "hadith/Musannaf Abd ar-Razzaq": [
+   "Salah satu kumpulan tertua, memuat hadis serta pendapat Sahabat dan Tabiin beserta sanadnya.",
+   "Sumber primer kuno"
+  ],
+  "hadith/Musannaf Ibn Abi Shayba": [
+   "Kumpulan tua yang luas berisi hadis dan riwayat hukum menurut tema, penting untuk fikih perbandingan.",
+   "Sumber primer utama"
+  ],
+  "hadith/Al-Arba'in an-Nawawiyya": [
+   "40 (42) hadis yang merangkum dasar-dasar Islam, dihafal di seluruh dunia. Setiap hadis adalah sebuah tiang.",
+   "Autentik - rujukan universal"
+  ],
+  "fiqh/Al-Hidaya (Hanafite)": [
+   "Buku rujukan mazhab Hanafi, yang paling tersebar di dunia (Turki, Asia Tengah, anak benua India).",
+   "Tiang mazhab Hanafi"
+  ],
+  "fiqh/Al-Mudawwana (Malikite)": [
+   "Karya yang menjadi dasar mazhab Maliki, tersebar di Afrika Utara dan Barat. Menghimpun pendapat imam Malik.",
+   "Dasar mazhab Maliki"
+  ],
+  "fiqh/Al-Umm (Shafi'ite)": [
+   "Karya utama imam asy-Syafi'i, pendiri metodologi hukum (Usul al-Fiqh). Mazhab yang tersebar di Mesir dan Asia Tenggara.",
+   "Dasar mazhab Syafi'i"
+  ],
+  "fiqh/Al-Mughni (Hanbalite)": [
+   "Ensiklopedia fikih perbandingan dalam 10 jilid. Menyajikan pendapat Hanbali DAN mazhab lain beserta dalilnya. Mazhab yang tersebar di Jazirah Arab.",
+   "Mahakarya fikih perbandingan"
+  ],
+  "fiqh/Al-Majmu' (Shafi'ite)": [
+   "Syarah hukum yang luas dalam 23 jilid, rujukan fikih Syafi'i terperinci dengan perbandingan mazhab.",
+   "Ensiklopedia hukum utama"
+  ],
+  "fiqh/Bidayat al-Mujtahid (Malikite)": [
+   "Karya fikih perbandingan yang menjelaskan MENGAPA mazhab-mazhab berbeda, dengan merunut dalilnya. Sangat baik untuk memahami perbedaan pendapat.",
+   "Rujukan fikih perbandingan"
+  ],
+  "fiqh/Majmu' al-Fatawa": [
+   "Himpunan 37 jilid fatwa dan penelitian Ibnu Taimiyah tentang segala tema: akidah, fikih, rohani, bantahan.",
+   "Karya rujukan yang monumental"
+  ],
+  "fiqh/Al-Muhalla": [
+   "Fikih mazhab Zahiri (tekstual), yang menetapkan hukum hanya dari makna lahir Al-Qur'an dan Sunnah, tanpa analogi.",
+   "Rujukan pendekatan Zahiri"
+  ],
+  "fiqh/I'lam al-Muwaqqi'in": [
+   "Risalah tentang dasar-dasar fatwa dan hikmah di balik hukum Islam. Menjelaskan bagaimana hukum menyesuaikan diri dengan keadaan.",
+   "Rujukan metodologi hukum"
+  ],
+  "fiqh/Al-Mabsut (as-Sarakhsi)": [
+   "Ensiklopedia fikih Hanafi dalam 30 jilid, rujukan lengkap mazhab ini.",
+   "Rujukan besar mazhab Hanafi"
+  ],
+  "fiqh/Al-Risala (Ibn Abi Zayd)": [
+   "Ringkasan jelas fikih Maliki dan akidah, teks dasar yang diajarkan di Afrika Utara.",
+   "Teks dasar mazhab Maliki"
+  ],
+  "fiqh/Minhaj at-Talibin (an-Nawawi)": [
+   "Buku rujukan fikih Syafi'i, dasar pengajaran mazhab ini.",
+   "Tiang mazhab Syafi'i"
+  ],
+  "fiqh/Zad al-Mustaqni": [
+   "Buku ringkas fikih Hanbali, banyak dipelajari dan disyarahkan di madrasah-madrasah.",
+   "Rujukan mazhab Hanbali"
+  ],
+  "fiqh/Al-Ashbah wa an-Naza'ir": [
+   "Karya tentang kaidah umum fikih (Qawa'id) yang menjadi pedoman penarikan hukum.",
+   "Rujukan kaidah hukum"
+  ],
+  "aqida/Kitab at-Tawhid": [
+   "Karya mendasar tentang keesaan Allah (Tauhid) dan hal yang membatalkannya. Setiap pokok didukung Al-Qur'an dan Sunnah.",
+   "Rujukan dalam tauhid"
+  ],
+  "aqida/Al-Aqida al-Wasitiyya": [
+   "Pemaparan jelas dan ringkas akidah Sunni tentang Allah, nama dan sifat-Nya, menurut jalan para pendahulu yang saleh.",
+   "Karya klasik akidah Sunni"
+  ],
+  "aqida/Al-Aqida at-Tahawiyya": [
+   "Ringkasan akidah Sunni yang diterima sebagian besar ulama sepanjang abad. Teks rujukan yang diajarkan di mana-mana.",
+   "Hampir disepakati seluruh ulama"
+  ],
+  "aqida/As-Sanusiyya": [
+   "Risalah akidah mazhab Asy'ari, sangat tersebar di Afrika Utara dan Barat. Membahas sifat-sifat Allah melalui akal dan wahyu.",
+   "Rujukan mazhab Asy'ari"
+  ],
+  "aqida/Lum'at al-I'tiqad": [
+   "Risalah kecil yang jelas tentang akidah Hanbali/Atsari mengenai nama dan sifat Allah.",
+   "Ringkas dan autentik"
+  ],
+  "aqida/Sharh Usul al-I'tiqad": [
+   "Kumpulan luas dasar-dasar akidah Sunni yang didukung perkataan Sahabat dan Tabiin beserta sanadnya.",
+   "Rujukan terdokumentasi beserta sanad"
+  ],
+  "aqida/Al-Ibana (al-Ash'ari)": [
+   "Pemaparan akidah Sunni oleh pendiri mazhab Asy'ari, yang kembali kepada jalan Salaf.",
+   "Mendasar dalam akidah"
+  ],
+  "aqida/As-Sunna (Abdullah ibn Ahmad)": [
+   "Kumpulan yang mendokumentasikan akidah Sunni melalui perkataan Sahabat dan Tabiin beserta sanadnya.",
+   "Terdokumentasi beserta sanad"
+  ],
+  "aqida/Sharh as-Sunna (al-Barbahari)": [
+   "Risalah akidah Hanbali yang memaparkan pokok-pokok Sunnah dan memperingatkan terhadap bidah.",
+   "Rujukan Atsari"
+  ],
+  "aqida/At-Tawhid (Ibn Khuzayma)": [
+   "Karya utama tentang keesaan Allah dan sifat-sifat-Nya, berdasarkan Al-Qur'an dan Sunnah yang sahih.",
+   "Rujukan tauhid tentang sifat-sifat Allah"
+  ],
+  "akhlaq/Al-Adab al-Mufrad": [
+   "Kumpulan hadis tentang akhlak, berbakti kepada orang tua, berbuat baik kepada tetangga, menahan marah, dan lainnya.",
+   "Autentik — oleh al-Bukhari"
+  ],
+  "akhlaq/Ihya' Ulum ad-Din": [
+   "Mahakarya tentang kerohanian dan penyucian jiwa. Menghubungkan ibadah lahir dengan keikhlasan batin. Perlu dibaca dengan cermat karena ada beberapa hadis lemah.",
+   "Karya klasik utama — periksa beberapa hadisnya"
+  ],
+  "akhlaq/Makarim al-Akhlaq": [
+   "Kumpulan hadis tentang akhlak mulia yang disempurnakan oleh kedatangan Nabi ﷺ.",
+   "Kumpulan tematik tentang etika"
+  ],
+  "akhlaq/Kitab az-Zuhd": [
+   "Kumpulan tentang zuhud dan ketakwaan, melalui teladan Nabi ﷺ dan para Sahabat.",
+   "Autentik — oleh imam Ahmad"
+  ],
+  "akhlaq/Riyad as-Salihin (Akhlaq)": [
+   "Bab-bab tentang akhlak dan etika dari kumpulan hadis sahih yang terkenal karya an-Nawawi.",
+   "Autentik dan sangat direkomendasikan"
+  ],
+  "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
+   "Bagian Zad al-Ma'ad tentang pengobatan Nabi: obat alami, madu, jintan hitam, kebersihan, dan penyembuhan rohani.",
+   "Rujukan pengobatan Nabi"
+  ],
+  "tibb/Zad al-Ma'ad (Tome 4)": [
+   "Jilid tentang petunjuk Nabi dalam kesehatan, makanan, serta pengobatan penyakit badan dan hati.",
+   "Autentik dan lengkap"
+  ],
+  "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
+   "Karya sejarawan besar adz-Dzahabi yang memadukan hadis tentang kesehatan dan ilmu kedokteran pada zamannya.",
+   "Rujukan sejarah pelengkap"
+  ],
+  "isnad/Nukhbat al-Fikr": [
+   "Buku dasar ilmu hadis: penggolongan hadis (Sahih, Hasan, Daif), jenis-jenis cacat, dan kaidah verifikasi.",
+   "Rujukan metodologi universal"
+  ],
+  "isnad/Muqaddimat Ibn as-Salah": [
+   "Karya yang meletakkan dasar istilah ilmu hadis (Mustalah). Semua ilmu hadis sesudahnya merujuk kepadanya.",
+   "Dasar ilmu-ilmu hadis"
+  ],
+  "isnad/Tahdhib al-Kamal": [
+   "Kamus biografi 35 jilid tentang semua perawi 6 kitab induk. Untuk memeriksa tepercaya atau tidaknya setiap perawi.",
+   "Ensiklopedia besar para perawi"
+  ],
+  "isnad/Mizan al-I'tidal": [
+   "Kamus kritis para perawi yang lemah atau diperselisihkan. Alat penting untuk mengenali hadis bermasalah.",
+   "Rujukan kritik perawi"
+  ],
+  "isnad/Taqrib at-Tahdhib": [
+   "Ringkasan praktis berisi penilaian singkat atas setiap perawi (tepercaya, jujur, lemah...). Banyak dipakai peneliti.",
+   "Alat pemeriksaan cepat"
+  ],
+  "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
+   "Risalah mendasar tentang kaidah periwayatan dan penerimaan hadis, serta syarat perawi yang tepercaya.",
+   "Dasar ilmu periwayatan"
+  ],
+  "isnad/Irwa al-Ghalil": [
+   "Verifikasi modern atas ribuan hadis dengan penilaian keautentikan yang rinci dan beralasan.",
+   "Rujukan verifikasi masa kini"
+  ],
+  "isnad/Tahqiq al-Arnaout": [
+   "Verifikasi teliti atas Musnad Ahmad dan kumpulan besar lainnya, dengan penilaian tepat pada setiap hadis.",
+   "Verifikasi modern yang utama"
+  ],
+  "isnad/Silsilat al-Ahadith as-Sahiha": [
+   "Kumpulan hadis sahih dengan penjelasan rinci tentang sanad dan derajat keautentikan masing-masing.",
+   "Rujukan masa kini untuk hadis sahih"
+  ]
+ }
+}

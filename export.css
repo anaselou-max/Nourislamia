@@ -1,143 +1,188 @@
-/* Document « Exporter » de Nour Islamia : page blanche, encre, un seul accent eucalyptus (#658E77, la rosace). */
-@font-face{font-family:'Source Serif 4';font-weight:200 900;font-display:swap;src:url(assets/fonts/source-serif-4-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BB-02C5,U+02C7-02D9,U+0300-036F,U+1E00-1EFF}
-@font-face{font-family:'Source Serif 4';font-weight:200 900;font-display:swap;src:url(assets/fonts/source-serif-4-latin-opsz-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
-@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:200 900;font-display:swap;src:url(assets/fonts/source-serif-4-latin-wght-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F}
-@font-face{font-family:'Readex Pro';font-weight:160 700;font-display:swap;src:url(assets/fonts/readex-pro-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BB-02C5,U+02C7-02D9,U+0300-036F,U+1E00-1EFF}
-@font-face{font-family:'Readex Pro';font-weight:160 700;font-display:swap;src:url(assets/fonts/readex-pro-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F}
-@font-face{font-family:'Naskh';font-weight:400;font-display:swap;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Naskh';font-weight:700;font-display:swap;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-700-normal.woff2) format('woff2')}
+/* export.css — document d'une réponse : l'aperçu et le PDF partagent ce gabarit (export.js).
+   Mêmes couleurs, mêmes lettres et même hiérarchie que l'app (theme.css) : fond perle, question dans sa bulle calcaire,
+   cartes blanches pour les preuves, un seul accent vert minéral.
+   Les polices sont fixes (assets/fonts/pdf) : elles entrent dans le PDF en vraies lettres, que l'on peut sélectionner.
+   Seules celles dont le texte a besoin sont embarquées. Un commentaire placé devant restreint une police
+   aux langues citées, ou aux documents qui contiennent un verset (﴿). */
+@font-face{font-family:'Readex Latin';font-weight:400;src:url(assets/fonts/pdf/readex-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122}
+@font-face{font-family:'Readex Latin';font-weight:600;src:url(assets/fonts/pdf/readex-pro-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122}
+@font-face{font-family:'Readex Latin';font-weight:400;src:url(assets/fonts/pdf/readex-pro-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB}
+@font-face{font-family:'Readex Latin';font-weight:600;src:url(assets/fonts/pdf/readex-pro-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB}
+/*ar*/@font-face{font-family:'Readex Arabe';font-weight:400;src:url(assets/fonts/pdf/readex-pro-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+/*ar*/@font-face{font-family:'Readex Arabe';font-weight:600;src:url(assets/fonts/pdf/readex-pro-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Reem Kufi';font-weight:600;src:url(assets/fonts/pdf/reem-kufi-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122}
+@font-face{font-family:'Reem Kufi';font-weight:600;src:url(assets/fonts/pdf/reem-kufi-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DD-02FF,U+0300-036F,U+1E00-1EFF,U+20A0-20AB}
+/*ar*/@font-face{font-family:'Reem Kufi';font-weight:600;src:url(assets/fonts/pdf/reem-kufi-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+/*ru ha bm snk*/@font-face{font-family:'Onest';font-weight:400;src:url(assets/fonts/pdf/onest-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122}
+/*ru ha bm snk*/@font-face{font-family:'Onest';font-weight:600;src:url(assets/fonts/pdf/onest-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122}
+/*ru ha bm snk*/@font-face{font-family:'Onest';font-weight:400;src:url(assets/fonts/pdf/onest-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DD-02FF,U+0300-036F,U+1E00-1EFF,U+20A0-20AB}
+/*ru ha bm snk*/@font-face{font-family:'Onest';font-weight:600;src:url(assets/fonts/pdf/onest-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DD-02FF,U+0300-036F,U+1E00-1EFF,U+20A0-20AB}
+/*ha*/@font-face{font-family:'Onest';font-weight:400;src:url(assets/fonts/pdf/onest-e-tilde-400-normal.woff2) format('woff2');unicode-range:U+1EBC-1EBD}
+/*ha*/@font-face{font-family:'Onest';font-weight:600;src:url(assets/fonts/pdf/onest-e-tilde-600-normal.woff2) format('woff2');unicode-range:U+1EBC-1EBD}
+@font-face{font-family:'Onest';font-weight:400;src:url(assets/fonts/pdf/onest-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Onest';font-weight:600;src:url(assets/fonts/pdf/onest-cyrillic-600-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+/*fa ur*/@font-face{font-family:'Vazirmatn';font-weight:400;src:url(assets/fonts/pdf/vazirmatn-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+/*fa ur*/@font-face{font-family:'Vazirmatn';font-weight:600;src:url(assets/fonts/pdf/vazirmatn-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+/*ur*/@font-face{font-family:'Nastaliq';font-weight:400;src:url(assets/fonts/pdf/noto-nastaliq-urdu-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+/*ur*/@font-face{font-family:'Nastaliq';font-weight:600;src:url(assets/fonts/pdf/noto-nastaliq-urdu-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08E3-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Anek';font-weight:400;src:url(assets/fonts/anek-bangla-bengali-400-normal.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1}
+@font-face{font-family:'Anek';font-weight:600;src:url(assets/fonts/anek-bangla-bengali-600-normal.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1}
+@font-face{font-family:'Anek';font-weight:400;src:url(assets/fonts/anek-devanagari-devanagari-400-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'Anek';font-weight:600;src:url(assets/fonts/anek-devanagari-devanagari-600-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:'NKo';font-weight:400;src:url(assets/fonts/noto-sans-nko-nko-400-normal.woff2) format('woff2');unicode-range:U+07C0-07FA,U+07FD-07FF}
+@font-face{font-family:'Naskh';font-weight:400;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-400-normal.woff2) format('woff2');unicode-range:U+0020,U+00A0,U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Naskh';font-weight:700;size-adjust:125%;src:url(assets/fonts/scheherazade-new-arabic-700-normal.woff2) format('woff2');unicode-range:U+0020,U+00A0,U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}
+/*﴿*/@font-face{font-family:'Coran';src:url(assets/coran/UthmanicHafs-v-3.0.ttf) format('truetype');unicode-range:U+0020,U+00A0,U+0600-06FF,U+08A0-08FF,U+200C-200F}
 /* Flèches ← → des chaînes de transmission, dessinées pour le site */
-@font-face{font-family:'Nour Fleches';font-display:swap;src:url(assets/fonts/nour-fleches.woff2) format('woff2')}
+@font-face{font-family:'Nour Fleches';src:url(assets/fonts/nour-fleches.woff2) format('woff2');unicode-range:U+2190-2192}
+@font-face{font-family:'Nour Signes';src:url(assets/fonts/nour-signes.woff2) format('woff2');unicode-range:U+00A6,U+0368,U+05D1,U+05D4,U+05E2,U+05E8,U+1D9C,U+201B,U+2070,U+21E7,U+25E6,U+2713,U+2717}
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --noir:#111413;--encre:#202B2A;--encre-2:#536460;--eucalyptus:#658E77;--filet:rgba(101,142,119,.38);
-  --serif:'Source Serif 4','Naskh','Nour Fleches',Georgia,serif;
-  --ui:'Readex Pro','Naskh','Nour Fleches',system-ui,sans-serif;
-  --naskh:'Naskh','Nour Fleches','Amiri','Noto Naskh Arabic',serif;
+  --pearl:#F6F7F5;--surface:#FFFFFF;--stone:#DDE3DE;--ink:#202B2A;--ink-2:#536460;--accent:#32665C;--line:#D9DEDB;--line-2:#A9B4B0;
+  --reste:'Naskh','Anek','Onest','NKo','Nour Fleches','Nour Signes','Readex Latin','Noto Sans SC','Noto Sans TC','PingFang SC','Microsoft YaHei','Noto Emoji',system-ui,sans-serif;
+  --ui:'Readex Latin','Readex Arabe',var(--reste);
+  --kufi:'Reem Kufi',var(--ui);
+  --read:'Readex Latin',var(--reste);
+  --naskh:'Naskh','Nour Fleches','Nour Signes','Readex Latin','Amiri','Noto Naskh Arabic',serif;
+  --mushaf:'Coran',var(--naskh);
+  --haut:1.74;--mots:.16em;                                   /* --mots : espace entre les mots, un peu étroit dans Reem Kufi */
 }
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{background:#fff;color:var(--encre);font:400 1.125rem/1.72 var(--serif);font-optical-sizing:auto;overflow-wrap:break-word;text-rendering:optimizeLegibility}
-.page{max-width:44rem;margin:0 auto;padding:40px 32px 56px}
+/* Chaque écriture a sa police et son interligne, comme dans l'app */
+:lang(ar){--haut:1.85}
+:lang(ur){--ui:'Readex Latin','Vazirmatn',var(--reste);--read:'Readex Latin','Nastaliq',var(--reste);--kufi:var(--read);--haut:2.3;--mots:0em}
+:lang(fa){--ui:'Readex Latin','Vazirmatn',var(--reste);--read:var(--ui);--kufi:var(--ui);--haut:1.95;--mots:0em}
+:lang(bn),:lang(hi){--kufi:var(--ui);--mots:0em}
+:lang(ru),:lang(ha),:lang(bm),:lang(snk){--ui:'Onest',var(--reste);--read:var(--ui);--kufi:var(--ui);--mots:0em}
+:lang(zh-Hans){--reste:'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Naskh','Nour Fleches','Nour Signes','Noto Emoji',sans-serif;--ui:'Readex Latin',var(--reste);--read:var(--ui);--kufi:var(--ui);--haut:1.85;--mots:0em}
+:lang(zh-Hant){--reste:'Noto Sans TC','PingFang TC','Hiragino Sans CNS','Microsoft JhengHei','Noto Sans SC','Naskh','Nour Fleches','Nour Signes','Noto Emoji',sans-serif;--ui:'Readex Latin',var(--reste);--read:var(--ui);--kufi:var(--ui);--haut:1.85;--mots:0em}
 
-/* En-tête : signature, date, filet */
-.tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-bottom:18px;border-bottom:1px solid var(--eucalyptus)}
-.tete img{display:block;height:42px;width:auto}
-.tete time{font:350 .8125rem/1.5 var(--ui);color:var(--encre-2)}
-
-/* Question : le titre du document */
-.etiquette{font:400 .8125rem/1.5 var(--ui);color:#4C705C;margin-bottom:10px}
-.question{margin:44px 0 36px}
-.question.suite{margin-top:64px;padding-top:40px;border-top:1px solid var(--filet)}
-.q{font:500 2.75rem/1.14 var(--serif);letter-spacing:-.018em;color:var(--noir);text-wrap:balance;white-space:pre-line}
-.q.longue{font-size:2.125rem;line-height:1.2}
-h2.q{font-size:2.125rem}
-.q:dir(rtl){font-family:var(--naskh);letter-spacing:0;line-height:1.7}
-
-/* Texte */
-.reponse>*+*{margin-top:1.05em}
-.reponse>.etiquette+*{margin-top:0}
-h2,h3,h4,h5{font-family:var(--serif);color:var(--noir);font-weight:600;text-wrap:balance}
-.reponse h2{font-size:1.6rem;line-height:1.28;font-weight:500;letter-spacing:-.01em;margin-top:1.6em}
-.reponse h3{font-size:1.375rem;line-height:1.32;margin-top:2em}
-.reponse h4,.reponse h5{font-size:1.125rem;line-height:1.4;margin-top:1.7em}
-.reponse h2+h3{margin-top:1.1em}
-.sous{color:var(--noir);margin-top:1.7em!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--pearl)}
+body{color:var(--ink);font:400 1rem/var(--haut) var(--read);overflow-wrap:break-word;hyphens:manual;line-break:strict;text-rendering:optimizeLegibility;font-synthesis:none}
+.page{max-width:46rem;margin:0 auto;padding:32px 28px 48px}
 strong{font-weight:600}
-hr{border:0;border-top:1px solid var(--filet);width:4rem;margin:2.2em auto!important}
-ul,ol{padding-inline-start:1.35em}
-li+li{margin-top:.5em}
-li>ul,li>ol{margin-top:.5em}
-li::marker{color:var(--eucalyptus)}
-
-/* Citations : l'arabe porte la page, la traduction suit juste dessous */
-.reponse>.cite,.reponse>blockquote{margin:1.9em 0}
-.sous+ul>.cite:first-child,.sous+.cite,.sous+blockquote{margin-top:.9em!important}
-li.cite{list-style:none;margin-inline-start:-1.35em}
-li.cite+li,li+li.cite{margin-top:1.8em}
-.ar{font:400 1.6rem/2.15 var(--naskh);color:var(--noir);text-align:right;padding:.1em 0}
-.ar+.ar{margin-top:.3em}
-.intro+.ar{margin-top:.5em}
-.trad{margin-top:.55em;text-align:start}
-.trad+.ar{margin-top:1em}
-.rf{font:350 .875em/1.5 var(--ui);color:var(--encre-2);white-space:nowrap}
-blockquote p+p:not(.trad):not(.ar){margin-top:.8em}
-blockquote>p:not(.ar){padding-inline-start:1.35em}
+em{font-style:normal;color:var(--accent)}
 bdi.a{font-family:var(--naskh)}
 
-/* Références, degrés, chaînes de transmission */
-.refs{list-style:none;padding:0}
-blockquote+.refs,.cite+.refs{margin-top:-.7em!important}
-.ref{font:350 .9rem/1.75 var(--ui);color:var(--encre)}
+/* En-tête : le lettrage officiel, et la date de la réponse */
+.tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.tete img{display:block;height:40px;width:auto}
+.tete time{font:400 .84rem/1.5 var(--ui);color:var(--ink-2)}
+
+/* Question : la bulle calcaire de l'app */
+.question{margin:24px 0 28px;padding:16px 20px 18px;background:var(--stone);border-radius:16px;border-end-end-radius:4px}
+.question .etiquette{font:400 .84rem/1.5 var(--ui);color:var(--ink-2);margin-bottom:4px}
+.question.suite{margin-top:44px}
+.q{font:600 1.6rem/1.35 var(--kufi);word-spacing:var(--mots);text-wrap:pretty;white-space:pre-line}
+.q.longue{font:400 1.08rem/var(--haut) var(--read);word-spacing:0}
+h2.q{font-size:1.35rem}
+.q:lang(ur){line-height:2.1}
+
+/* Réponse : la rosace, le nom, puis le texte */
+.reponse>.etiquette{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin-bottom:14px;font:400 .84rem/1.4 var(--ui);color:var(--ink-2)}
+.reponse>.etiquette img{width:32px;height:32px}
+.reponse>.etiquette b{font:600 1.12rem/1.3 var(--kufi);word-spacing:var(--mots);color:var(--ink)}
+.avis{margin:-4px 0 14px;font:400 .84rem/1.6 var(--ui);color:var(--ink-2)}
+.reponse>*+*{margin-top:.95em}
+.reponse>.etiquette+*{margin-top:0}
+h2,h3,h4,h5{font-family:var(--read);font-weight:600;text-wrap:balance}
+.reponse h2{font-size:1.24rem;line-height:1.45;margin-top:1.5em}
+.reponse h3{font-size:1.09rem;line-height:1.5;margin-top:1.5em}
+.reponse h4,.reponse h5{font-size:1rem;line-height:1.55;margin-top:1.4em}
+.reponse h2+h3{margin-top:.8em}
+.reponse :is(h2,h3,h4,h5):lang(ur){line-height:2.1}
+.sous{margin-top:1.4em!important}
+hr{border:0;border-top:1px solid var(--line-2);width:3.5rem;margin:1.8em auto!important}
+ul{padding-inline-start:1.4em}
+ol{padding-inline-start:2.3em} /* la place de deux chiffres : le PDF coupe ce qui dépasse du bord */
+ol:lang(fa){list-style-type:persian}
+ol:lang(bn){list-style-type:bengali}
+li+li{margin-top:.45em}
+li>ul,li>ol{margin-top:.45em}
+li::marker{color:var(--accent)}
+
+/* Une preuve : le texte arabe, son sens, puis sa chaîne, son degré et sa référence, dans une même carte */
+.preuve{margin:1.25em 0!important;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ar{font:400 1.5rem/2.05 var(--naskh);text-align:right}
+.ar+.ar{margin-top:.3em}
+.intro+.ar{margin-top:.4em}
+.trad{margin-top:.6em;text-align:start}
+.trad+.ar{margin-top:.9em}
+.rf{font:400 .88em/1.5 var(--ui);color:var(--ink-2);white-space:nowrap}
+li.cite{list-style:none;margin-inline-start:-1.4em}
+li.cite+li,li+li.cite{margin-top:1.4em}
+blockquote p+p:not(.trad):not(.ar){margin-top:.7em}
+.preuve>*+*{margin-top:.8em}
+/* Un verset : le mushaf, l'édition publiée de son sens, la note du traducteur, puis où le lire */
+.verset .ar{font:400 1.62rem/2.15 var(--mushaf);text-align:center;text-wrap:balance}
+.verset .trad{margin-top:.7em;padding-top:.7em;border-top:1px solid var(--line)}
+.verset .note{margin-top:.6em;font-size:.88em;line-height:calc(var(--haut) - .1);color:var(--ink-2);text-align:start}
+.verset :is(.trad,.note)[lang]{font-family:var(--read)}                /* édition d'une autre langue que le document */
+.verset .lieu{margin-top:.8em;font:400 .86rem/1.6 var(--ui);color:var(--ink-2)}
+.verset .lieu strong{color:var(--accent)}
+.verset sup{font-size:.72em;line-height:0;color:var(--accent)}
+
+/* Libellés : chaîne, degré, référence */
+.refs{list-style:none;padding:0;display:grid;grid-template-columns:fit-content(11rem) 1fr;border-top:1px solid var(--line)}
+.refs .ref{display:grid;grid-column:1/-1;grid-template-columns:subgrid;gap:0 1.1rem;margin:0;padding:.5em 0;border-bottom:1px solid var(--line)}
+.preuve .refs .ref:last-child{padding-bottom:0;border-bottom:0}
+.ref{font:400 .92rem/calc(var(--haut) - .06) var(--read)}
+.refs .ref{font-family:var(--ui)}
 li.ref{list-style:none}
-.refs .ref{display:grid;grid-template-columns:5.6rem 1fr;gap:0 1rem;padding:.5em 0;border-top:1px solid var(--filet);margin:0}
-.refs .ref:last-child{border-bottom:1px solid var(--filet)}
-.lab{color:#4C705C;font-weight:400}
-.ref strong{font-weight:500}
+.lab{font-family:var(--ui);color:var(--accent)}
+.ref strong{font-weight:600}
 
 /* Tableaux */
-.tab{overflow-x:auto;margin:1.6em 0!important}
-table{width:100%;border-collapse:collapse;font:350 .9rem/1.6 var(--ui)}
-th,td{text-align:start;vertical-align:top;padding:.65em 1.2em .65em 0;border-bottom:1px solid var(--filet)}
-[dir=rtl] th,[dir=rtl] td{padding:.65em 0 .65em 1.2em}
-th{font-weight:500;color:var(--noir);border-bottom-color:var(--eucalyptus)}
+.tab{overflow-x:auto;margin:1.3em 0!important}
+table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:calc(var(--haut) - .15)}
+th,td{text-align:start;vertical-align:top;padding:.6em .8em;border-bottom:1px solid var(--line)}
+th{font-weight:600;border-bottom:2px solid var(--accent)}
 
-/* Pied de page */
-.pied{margin-top:72px;padding-top:26px;border-top:1px solid var(--eucalyptus);text-align:center;font:350 .8125rem/1.7 var(--ui);color:var(--encre-2);text-wrap:balance}
-.pied img{display:block;width:30px;height:30px;margin:0 auto 12px}
-.pied strong{font-weight:500;color:var(--noir)}
-.pied p+p{margin-top:4px}
-
-/* Réponse en arabe : naskh partout, interligne plus ample */
-[lang=ar] body{font-family:var(--naskh);line-height:2;--ui:'Naskh','Readex Pro','Nour Fleches',sans-serif}
-[lang=ar] h2,[lang=ar] h3,[lang=ar] h4,[lang=ar] h5{font-family:var(--naskh);font-weight:700;letter-spacing:0;line-height:1.7}
-[lang=ar] .q{font-weight:700}
-[lang=ar] .ref,[lang=ar] table{font-size:1rem;line-height:1.9;font-weight:400}
-[lang=ar] .tete time,[lang=ar] .pied,[lang=ar] .etiquette{font-size:.9375rem;font-weight:400}
+/* Pied */
+.pied{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);text-align:center;font:400 .84rem/1.7 var(--ui);color:var(--ink-2);text-wrap:balance}
+.pied img{display:block;width:30px;height:30px;margin:0 auto 8px}
+.pied strong{color:var(--ink)}
+.pied p+p{margin-top:2px}
+.pied:lang(ur),.tete:lang(ur),.etiquette:lang(ur){line-height:1.9}
 
 @media (max-width:600px){
-  body{font-size:1.0625rem;line-height:1.68}
-  .page{padding:20px 22px 40px}
-  .tete{flex-direction:column;align-items:flex-start;gap:4px;padding-bottom:12px}
+  .page{padding:18px 16px 36px}
+  .tete{padding-bottom:12px}
   .tete img{height:34px}
-  .question{margin:24px 0 24px}
-  .question.suite{margin-top:48px;padding-top:30px}
-  .etiquette{margin-bottom:6px}
-  .q{font-size:2rem;line-height:1.17}
-  .q.longue,h2.q{font-size:1.625rem;line-height:1.24}
-  .q:dir(rtl){line-height:1.6}
-  .reponse h2{font-size:1.4rem}
-  .reponse h3{font-size:1.25rem}
-  .reponse h4,.reponse h5{font-size:1.0625rem}
-  .ar{font-size:1.45rem;line-height:2.1}
+  .question{margin:18px 0 22px;padding:13px 16px 15px}
+  .q{font-size:1.4rem}
+  .ar{font-size:1.4rem}
+  .preuve{padding:16px}
+  .refs{display:block}
   .refs .ref{grid-template-columns:1fr}
-  .pied{margin-top:52px}
 }
 
 @media print{
-  @page{size:A4;margin:18mm 20mm 20mm;@bottom-center{content:counter(page);font:8.5pt 'Readex Pro',sans-serif;color:#536460}}
-  html{font-size:10.6pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{font-size:1rem;line-height:1.62;orphans:3;widows:3}
+  @page{size:A4;margin:15mm 17mm 17mm;background:#F6F7F5;@bottom-center{content:counter(page);font:8pt 'Readex Latin',sans-serif;color:#536460}}
+  @page bengali{@bottom-center{content:counter(page,bengali);font-family:'Anek',sans-serif}}
+  @page persan{@bottom-center{content:counter(page,persian);font-family:'Vazirmatn',sans-serif}}
+  [lang=bn] .page{page:bengali}
+  [lang=fa] .page{page:persan}
+  html{font-size:10.4pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{orphans:3;widows:3}
   .page{max-width:none;padding:0}
-  .tete{flex-direction:row;align-items:center;padding-bottom:4mm}
-  .tete img{height:11mm}
-  .question{margin:9mm 0 8mm}
-  .q{font-size:25pt}
-  .q.longue,h2.q{font-size:19pt}
-  .ar{font-size:1.5rem;line-height:2.1;break-inside:avoid;break-after:avoid}
-  .ar.longue{line-height:2.5;break-inside:auto;orphans:2;widows:2}
-  /* Un titre reste avec ce qui le suit ; une longue citation peut continuer page suivante */
-  hr{break-before:avoid}
-  h1,h2,h3,h4,h5,.question,.etiquette,.sous,.intro{break-after:avoid;break-inside:avoid}
-  .trad{break-before:avoid}
-  .refs,li.ref{break-before:avoid}
-  li.ref,tr,.pied,.tete{break-inside:avoid}
-  .tab:not(:has(tr:nth-child(13))){break-inside:avoid}
-  /* Place pour les hamzas et voyelles hautes : elles ne débordent pas sur la page précédente */
-  .ar,[lang=ar] :is(p,li,h2,h3,h4,h5,.q){padding-top:.35em}
-  [lang=ar] :is(h2,h3,h4,h5){line-height:2}
-  thead{display:table-header-group}
-  .refs .ref{grid-template-columns:5.6rem 1fr;padding:.35em 0}
+  .tete{flex-wrap:nowrap;padding-bottom:4mm}
+  .tete img{height:10.5mm}
+  .question{margin:6mm 0 7mm;padding:4.5mm 6mm 5mm}
+  .q{font-size:17pt}
+  .reponse>.etiquette img{width:8.5mm;height:8.5mm}
+  .preuve{padding:5mm 6mm}
+  .refs{display:grid}
+  .refs .ref{grid-template-columns:subgrid}
   .tab{overflow:visible}
-  .pied{margin-top:12mm}
+  /* Une preuve reste entière ; seule une très longue citation continue page suivante */
+  .preuve:not(.longue),li.ref,tr,.pied,.tete,.question{break-inside:avoid}
+  .preuve.longue .ar{break-after:avoid}
+  h1,h2,h3,h4,h5,.question,.etiquette,.sous,.intro,.annonce{break-after:avoid;break-inside:avoid}
+  .refs,li.ref,.trad,.lieu,.pied{break-before:avoid}
+  .tab:not(:has(tr:nth-child(13))){break-inside:avoid}
+  thead{display:table-header-group}
+  /* Place pour les hamzas et voyelles hautes : elles ne débordent pas sur la page précédente */
+  .ar,[lang=ar] :is(p,li,h2,h3,h4,h5,.q),[lang=ur] :is(p,li,h2,h3,h4,h5,.q){padding-top:.2em}
+  .pied{margin-top:9mm;padding-top:4mm}
 }

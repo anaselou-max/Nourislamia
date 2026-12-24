@@ -5,7 +5,7 @@ Application web islamique : page unique (`index.html`), IA via `api/chat.js`, co
 ## Activer les comptes et la limite de questions
 Avec les comptes activés, poser une question demande un compte gratuit (email confirmé par un code) : 40 questions par mois civil (UTC).
 
-1. Supabase > SQL Editor : `supabase/001_comptes.sql` puis `supabase/002_quotas.sql` (déjà fait sur le projet `nour-islamia`), puis `supabase/003_sous_dossiers.sql` **avant** de mettre en ligne la version avec sous-dossiers, et `supabase/004_savants.sql` **avant** celle avec le Coran.
+1. Supabase > SQL Editor : `supabase/001_comptes.sql` puis `supabase/002_quotas.sql` (déjà fait sur le projet `nour-islamia`), puis `supabase/003_sous_dossiers.sql` **avant** de mettre en ligne la version avec sous-dossiers, `supabase/004_savants.sql` **avant** celle avec le Coran, et `supabase/005_langues.sql` **avant** de publier une langue de plus.
 2. Supabase > Authentication > SMTP : brancher un service d'email. Sans lui, seuls les membres de l'équipe Supabase reçoivent le code.
 3. Supabase > Authentication > Emails > Confirm signup : coller `supabase/email-code.html`.
 4. Supabase > Authentication > URL Configuration : adresse du site dans Site URL et dans Redirect URLs (avec `/` à la fin).
@@ -15,7 +15,7 @@ Avec les comptes activés, poser une question demande un compte gratuit (email c
 
 Sans `SUPABASE_URL`, le bouton « Mon compte » reste caché et les questions restent ouvertes sans compte (15 par jour, comptées par chaque serveur : protection partielle).
 
-Limites réglables (variables Vercel, facultatives) : `LIMIT_ACCOUNT_MONTH` (40), `LIMIT_MINUTE` (6), `LIMIT_GUEST_DAY` (15), `LIMIT_TRANSLATE_DAY` (60), `LIMIT_TOTAL_DAY` (500 demandes, tout le service). Le nombre 40 est aussi écrit dans les textes d'accueil de `account.js`. `ALLOWED_ORIGINS` : autres adresses autorisées, séparées par des virgules.
+Limites réglables (variables Vercel, facultatives) : `LIMIT_ACCOUNT_MONTH` (40), `LIMIT_MINUTE` (6), `LIMIT_GUEST_DAY` (15), `LIMIT_TRANSLATE_DAY` (60), `LIMIT_TOTAL_DAY` (500 demandes, tout le service). Le nombre de questions affiché vient de ce réglage (`api/config.js`), dans toutes les langues. `ALLOWED_ORIGINS` : autres adresses autorisées, séparées par des virgules.
 
 Explications des savants (`LIMIT_SAVANTS_MINUTE` 5, `LIMIT_SAVANTS_DAY` 30 par lecteur, `LIMIT_SAVANTS_TOTAL_DAY` 120) : seules celles qui restent à écrire sont comptées.
 
@@ -23,11 +23,26 @@ Tests : `node --test`.
 
 ## Fichiers
 - `api/chat.js` : contrôle, compte puis relaie les demandes à l'IA. `api/_consignes.js` : consignes de l'IA. `api/_quota.js` : limites.
-- `bibliotheque.js` : « Mes recherches » : dossiers, sous-dossiers (un seul niveau) et recherches récentes, dans les cinq langues.
+- `bibliotheque.js` : « Mes recherches » : dossiers, sous-dossiers (un seul niveau) et recherches récentes. Les réponses restent sur l'appareil, avec leur langue : une recherche se rouvre avec sa réponse.
 - `account.js` : écran de compte et synchronisation (dossiers, recherches, langue, réglages de prière).
 - `api/config.js` : transmet l'adresse et la clé publique ; refuse une clé secrète.
 - `supabase/003_sous_dossiers.sql` : colonne facultative `parent_id` (dossier parent).
+- `supabase/005_langues.sql` : les langues acceptées par la base. À appliquer avant de publier une langue de plus.
+- `priere.js` : horaires de prière et direction de La Mecque.
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
+
+## Les langues
+21 langues, 22 choix de lecture. Une langue passe en ligne après une relecture humaine, ou sur décision du propriétaire notée dans `relectures.json`.
+
+- `langues.js` : la liste des langues, leur sens d'écriture, leurs langues de secours et leur état (`publiee`, `relecture`, `ebauche`). Les langues en attente n'apparaissent que dans la version d'essai, avec leur état écrit.
+- `langues/<code>.json` : textes de l'interface. `langues/glossaire.json` : mots religieux, partagés par l'interface, les réponses et les relecteurs.
+- `contenus/commun.json` : ce qui ne se traduit pas (arabe, chaînes, références). `contenus/<code>.json` : hadiths, thèmes, sources. `contenus/fiches/`, `contenus/sourates/` : fiches des sources, noms des sourates.
+- Après chaque modification : `node outils/langues/construire.mjs` (contrôle les fichiers et met à jour `langues.js` et `index.html`), puis `node outils/langues/dossier.mjs`.
+- `outils/langues/classeurs.py` : un classeur de relecture par langue, à envoyer aux relecteurs, jamais dans le dépôt une fois rempli.
+- `docs/langues/etat.md` : état de chaque langue, écrit depuis les fichiers. `essais.json` : essais réellement faits. `relectures.json` : relectures humaines, par rôle, jamais par nom. `verification-citations.md` : citations à trancher.
+- `docs/langues/audit-2026-12-24.md` : dernier audit complet, avec des exemples avant et après. `points-a-trancher.md` et `bambara-soninke-a-relire.md` : ce qu'une personne doit décider.
+- `crowdin.yml` et `docs/langues/crowdin.md` : réglages Crowdin, sans clé. Rien n'est encore créé là-bas.
+- Publier une langue : noter la relecture ou la décision dans `relectures.json`, passer son `etat` à `publiee`, appliquer `005_langues.sql`, puis mettre en ligne.
 
 ## Le Coran
 - `coran.js` / `coran.css` : lecteur (livre, traduction de la page, sommaire, explication des savants), chargé seulement à l'ouverture. `coran-page.js` : dessin des pages.
@@ -38,7 +53,7 @@ Tests : `node --test`.
 
 ## Hajj et Omra
 - `hajj.js` / `hajj.css` : les deux guides, étape par étape, chargés seulement à l'ouverture. L'étape atteinte, le miqat choisi et les comptes de tours restent dans le navigateur (`nour_rites`).
-- `assets/rites/plan.json` : ordre des étapes, vue de la maquette et sources de chaque geste. `assets/rites/<langue>.json` : textes, de même forme dans les cinq langues.
+- `assets/rites/plan.json` : ordre des étapes, vue de la maquette et sources de chaque geste. `assets/rites/<langue>.json` : textes, de même forme dans chaque langue.
 - `assets/rites/sources.json` : hadiths et versets en arabe, écrits par `outils/rites/extraire.py`. Ne rien y modifier à la main. Les versets et leurs traductions viennent de `assets/coran/`.
 - `scene/maquette.js` : la maquette des lieux saints en 3D, compilée dans `assets/maquette.js`. Sans 3D, le guide montre les images de `assets/rites/vues/` : si la maquette change, relancer `node outils/rites/vues.cjs`.
 
@@ -47,6 +62,11 @@ Tests : `node --test`.
 - `assets/moucharabieh.js` : relief de calcaire en 3D, compilé (Three.js r188, dans `assets/trois.js`, partagé avec le livre et la maquette). Source dans `scene/` : `npm install && npm run build`.
 - `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra ou la lumière change.
 - `assets/icones/*.webp` : formes en céramique (160 px). Six viennent de Recraft (coran, sira, anbiya, hadith, fiqh, aqida), les autres sont modélisées en 3D pour NourIslamia. `theme.js` associe chaque pictogramme à sa forme (`RELIEF`, `SUJET`).
-- `assets/marque/` : logo officiel (rosace #658E77, nom en noir), favicon, icônes de téléphone et image de partage. Le logo est aussi inclus dans l'export (`exportChat`).
-- `export.js` / `export.css` : document PDF d'une réponse (bouton « PDF » sous chaque réponse). Le texte est repris mot pour mot ; logo, styles et polices y sont embarqués.
+- `assets/marque/` : logo officiel (rosace #658E77, nom en noir), favicon, icônes de téléphone et image de partage. Le logo est aussi dans le PDF.
+- `export.js` / `export.css` : le seul modèle de document (bouton « PDF » sous chaque réponse). Le texte est repris mot pour mot ; logo, styles et polices y sont embarqués. Si le serveur de PDF ne répond pas, le même document s'ouvre dans une fenêtre.
 - `api/pdf.js` : fabrique ce PDF avec Chromium (compte exigé, compteurs `LIMIT_PDF_*` séparés des questions). Dépendances dans `package.json`.
+
+## Mettre en ligne
+- `python3 outils/deployer.py production` : publie la branche `main`, après accord.
+- `python3 outils/deployer.py preview <branche>` : version d'essai, avec les langues en attente.
+- `python3 outils/deployer.py verifier <branche>` : contrôle l'accès et les fichiers, sans rien publier.

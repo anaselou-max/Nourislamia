@@ -1,0 +1,868 @@
+{
+ "siecles": {
+  "8": "8e eeuw",
+  "9": "9e eeuw",
+  "10": "10e eeuw",
+  "11": "11e eeuw",
+  "12": "12e eeuw",
+  "13": "13e eeuw",
+  "14": "14e eeuw",
+  "15": "15e eeuw",
+  "16": "16e eeuw",
+  "18": "18e eeuw",
+  "20": "20e eeuw",
+  "20-21": "20e-21e eeuw"
+ },
+ "degres": {
+  "bm": "Sahih (authentiek - overgeleverd door Boekhari en Moeslim)",
+  "sahih": "Sahih",
+  "albani": "Sahih (authentiek verklaard door al-Albani)",
+  "mutawatir": "Moetawatir (door zeer veel overleveraars doorgegeven)",
+  "tirmidhi": "Sahih (hasan volgens at-Tirmidhi)",
+  "hasan": "Hasan (goed)"
+ },
+ "livres": {
+  "bukhari": "Sahih al-Boekhari",
+  "muslim": "Sahih Moeslim",
+  "tirmidhi": "Djami' at-Tirmidhi",
+  "abudawud": "Soenan Abi Dawoed",
+  "adab": "Al-Adab al-Moefrad",
+  "awsat": "Al-Moe'djam al-Awsat",
+  "kubra": "Soenan an-Nasa'i (Al-Koebra)"
+ },
+ "rubriques": {
+  "aqida": "Geloofsleer",
+  "akhlaq": "Gedrag",
+  "fiqh": "Fikh",
+  "isnad": "Hadithwetenschap",
+  "tibb": "Profetische geneeskunde",
+  "coran": "Koran",
+  "sira": "De Profeet ﷺ"
+ },
+ "mots": {
+  "prophete": "Profeet ﷺ",
+  "jibril": "Profeet ﷺ (hadith van Djibriel)",
+  "compagnons": "meerdere metgezellen (moetawatir-hadith)",
+  "et": "{a} en {b}",
+  "m": "{x} (r.a.)",
+  "f": "{x} (r.a.)",
+  "d": "{x} (r.a.)",
+  "degre": "Graad: {d}",
+  "mort": "{x} (overl. {h} AH / {g})",
+  "mortH": "{x} (overl. {h} AH)",
+  "mortG": "{x} (overl. {g})",
+  "numero": "{x} nr. {n}",
+  "introduction": "{x} (inleiding)",
+  "exemple": "Voorbeeld — {t}",
+  "cite": "‘{t}’",
+  "verset": "Soera {s} ({r})"
+ },
+ "noms": {
+  "Sahih al-Bukhari": "Sahih al-Boekhari",
+  "Imam al-Bukhari": "Imam al-Boekhari",
+  "Al-Bukhari": "Al-Boekhari",
+  "Sahih Muslim": "Sahih Moeslim",
+  "Imam Muslim": "Imam Moeslim",
+  "Muslim": "Moeslim",
+  "Sunan Abi Dawud": "Soenan Abi Dawoed",
+  "Abu Dawud": "Aboe Dawoed",
+  "Jami' at-Tirmidhi": "Djami' at-Tirmidhi",
+  "Sunan an-Nasa'i": "Soenan an-Nasa'i",
+  "Sunan Ibn Majah": "Soenan Ibn Madja",
+  "Ibn Majah": "Ibn Madja",
+  "Musnad Ahmad": "Moesnad Ahmad",
+  "Muwatta' Malik": "Moewatta' Malik",
+  "Bulugh al-Maram": "Boeloegh al-Maram",
+  "Ibn Hajar al-Asqalani": "Ibn Hadjar al-Asqalani",
+  "Al-Adab al-Mufrad": "Al-Adab al-Moefrad",
+  "Nukhbat al-Fikr": "Noekhbat al-Fikr",
+  "Muhammad Nasir ad-Din al-Albani": "Moehammad Nasir ad-Din al-Albani",
+  "Muhammad ibn Jarir at-Tabari": "Moehammad ibn Djarir at-Tabari",
+  "Tafsir al-Qurtubi": "Tafsir al-Qoertoebi",
+  "Al-Qurtubi": "Al-Qoertoebi",
+  "Hafs ibn Sulayman": "Hafs ibn Soelayman",
+  "Tafsir al-Jalalayn": "Tafsir al-Djalalayn",
+  "Al-Mahalli et as-Suyuti": "Al-Mahalli en as-Soeyoeti",
+  "Asbab an-Nuzul (al-Wahidi)": "Asbab an-Noezoel (al-Wahidi)",
+  "Ahkam al-Quran (al-Jassas)": "Ahkam al-Qoer'an (al-Djassas)",
+  "Al-Jassas": "Al-Djassas",
+  "Sira Ibn Hicham": "Sira van Ibn Hisham",
+  "Ibn Hicham": "Ibn Hisham",
+  "Sira Ibn Kathir (Al-Bidaya)": "Sira van Ibn Kathir (Al-Bidaya)",
+  "Le Nectar Cacheté (Rahiq al-Makhtum)": "De verzegelde nectar (ar-Rahiq al-Makhtoem)",
+  "Safi ar-Rahman al-Mubarakfuri": "Safi ar-Rahman al-Moebarakfoeri",
+  "Ash-Shama'il al-Muhammadiyya": "Ash-Shama'il al-Moehammadiyya",
+  "Al-Bidaya wa an-Nihaya (partie Prophètes)": "Al-Bidaya wa an-Nihaya (deel over de profeten)",
+  "Tafsir Ibn Kathir (versets des Prophètes)": "Tafsir Ibn Kathir (verzen over de profeten)",
+  "Sahih Ibn Khuzayma": "Sahih Ibn Khoezayma",
+  "Ibn Khuzayma": "Ibn Khoezayma",
+  "Mustadrak al-Hakim": "Moestadrak al-Hakim",
+  "Al-Hakim an-Naysaburi": "Al-Hakim an-Naysaboeri",
+  "Sunan al-Kubra (al-Bayhaqi)": "As-Soenan al-Koebra (al-Bayhaqi)",
+  "Sunan ad-Darimi": "Soenan ad-Darimi",
+  "Musannaf Abd ar-Razzaq": "Moesannaf Abd ar-Razzaq",
+  "Musannaf Ibn Abi Shayba": "Moesannaf Ibn Abi Shayba",
+  "Al-Hidaya (Hanafite)": "Al-Hidaya (hanafitisch)",
+  "Al-Mudawwana (Malikite)": "Al-Moedawwana (malikitisch)",
+  "Sahnun": "Sahnoen",
+  "Al-Umm (Shafi'ite)": "Al-Oemm (sjafiitisch)",
+  "Al-Mughni (Hanbalite)": "Al-Moeghni (hanbalitisch)",
+  "Ibn Qudama": "Ibn Qoedama",
+  "Al-Majmu' (Shafi'ite)": "Al-Madjmoe' (sjafiitisch)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Moedjtahid (malikitisch)",
+  "Ibn Rushd / Averroès": "Ibn Roeshd / Averroes",
+  "Majmu' al-Fatawa": "Madjmoe' al-Fatawa",
+  "Al-Muhalla": "Al-Moehalla",
+  "I'lam al-Muwaqqi'in": "I'lam al-Moewaqqi'in",
+  "Al-Mabsut (as-Sarakhsi)": "Al-Mabsoet (as-Sarakhsi)",
+  "Minhaj at-Talibin (an-Nawawi)": "Minhadj at-Talibin (an-Nawawi)",
+  "Zad al-Mustaqni": "Zad al-Moestaqni",
+  "Al-Hajjawi": "Al-Hadjdjawi",
+  "As-Suyuti": "As-Soeyoeti",
+  "Muhammad ibn Abd al-Wahhab": "Moehammad ibn Abd al-Wahhab",
+  "As-Sanusiyya": "As-Sanoesiyya",
+  "As-Sanusi": "As-Sanoesi",
+  "Lum'at al-I'tiqad": "Loem'at al-I'tiqad",
+  "Sharh Usul al-I'tiqad": "Sharh Oesoel al-I'tiqad",
+  "Abu al-Hasan al-Ash'ari": "Aboe al-Hasan al-Ash'ari",
+  "As-Sunna (Abdullah ibn Ahmad)": "As-Soenna (Abdoellah ibn Ahmad)",
+  "Abdullah ibn Ahmad ibn Hanbal": "Abdoellah ibn Ahmad ibn Hanbal",
+  "Sharh as-Sunna (al-Barbahari)": "Sharh as-Soenna (al-Barbahari)",
+  "At-Tawhid (Ibn Khuzayma)": "At-Tawhid (Ibn Khoezayma)",
+  "Ihya' Ulum ad-Din": "Ihya' Oeloem ad-Din",
+  "Kitab az-Zuhd": "Kitab az-Zoehd",
+  "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (deel 4)",
+  "Muqaddimat Ibn as-Salah": "Moeqaddimat Ibn as-Salah",
+  "Shu'ayb al-Arnaout": "Shoe'ayb al-Arna'oet",
+  "Tahqiq al-Arnaout": "Tahqiq al-Arna'oet",
+  "al-Humaydi": "al-Hoemaydi",
+  "Sufyan": "Soefyan",
+  "Muhammad ibn Ibrahim": "Moehammad ibn Ibrahim",
+  "Umar ibn al-Khattab": "Oemar ibn al-Khattab",
+  "Ubaydullah ibn Musa": "Oebaydoellah ibn Moesa",
+  "Ibn Umar": "Ibn Oemar",
+  "Abu Hurayra": "Aboe Hoerayra",
+  "Abu Malik al-Ash'ari": "Aboe Malik al-Ash'ari",
+  "Abdullah ibn Amr": "Abdoellah ibn Amr",
+  "Uthman ibn Affan": "Oethman ibn Affan",
+  "Mu'adh ibn Jabal": "Moe'adh ibn Djabal",
+  "Ibn Mas'ud": "Ibn Mas'oed",
+  "Abu Dharr": "Aboe Dharr",
+  "Jabir": "Djabir",
+  "Abu Qatada": "Aboe Qatada",
+  "Abu Umama": "Aboe Oemama",
+  "al-Humaydi Abdullah ibn az-Zubayr": "al-Hoemaydi Abdoellah ibn az-Zoebayr",
+  "Muhammad ibn Ibrahim at-Taymi": "Moehammad ibn Ibrahim at-Taymi",
+  "Abu Bakr ibn Abi Shayba": "Aboe Bakr ibn Abi Shayba",
+  "Abu Usama": "Aboe Oesama",
+  "Burayd": "Boerayd",
+  "Abu Burda": "Aboe Boerda",
+  "Abu Musa al-Ash'ari": "Aboe Moesa al-Ash'ari",
+  "Musaddad": "Moesaddad",
+  "Abu Kurayb": "Aboe Koerayb",
+  "Abu Salih": "Aboe Salih",
+  "Sumayy": "Soemayy"
+ },
+ "hadiths": [
+  [
+   "De intentie (niyya)",
+   "De daden worden slechts naar de intenties beoordeeld, en ieder mens krijgt slechts wat hij heeft beoogd."
+  ],
+  [
+   "De zuilen van de islam",
+   "De islam is gebouwd op vijf dingen: getuigen dat er geen god is dan Allah en dat Mohammed de Boodschapper van Allah is, het gebed verrichten, de zakat geven, de hadj en het vasten in de ramadan."
+  ],
+  [
+   "De zuilen van het geloof (iman)",
+   "(Het geloof is) dat je gelooft in Allah, in Zijn engelen, Zijn boeken, Zijn boodschappers en de laatste dag, en dat je gelooft in de voorbeschikking, het goede ervan en het slechte ervan."
+  ],
+  [
+   "Uitmuntendheid (ihsan)",
+   "(Ihsan is) dat je Allah aanbidt alsof je Hem ziet; en als je Hem niet ziet, dan ziet Hij jou."
+  ],
+  [
+   "Het goede woord",
+   "Wie in Allah en de laatste dag gelooft, laat hem het goede spreken of zwijgen."
+  ],
+  [
+   "Hetzelfde wensen voor je broeder",
+   "Niemand van jullie gelooft (volledig) totdat hij voor zijn broeder wenst wat hij voor zichzelf wenst."
+  ],
+  [
+   "Ware kracht (je woede beheersen)",
+   "Sterk is niet wie anderen verslaat in het worstelen; sterk is wie zichzelf beheerst wanneer hij boos is."
+  ],
+  [
+   "Goedheid voor je ouders",
+   "Vernederd zij, vernederd zij, vernederd zij wie zijn ouders op hoge leeftijd meemaakt, een van hen of beiden, en dan het paradijs niet binnengaat (door goed voor hen te zijn)."
+  ],
+  [
+   "De beloning van het vasten in de ramadan",
+   "Wie de ramadan vast uit geloof en in de hoop op beloning, diens voorbije zonden worden vergeven."
+  ],
+  [
+   "Het gebed, de eerste rekenschap",
+   "Het eerste waarover de dienaar op de Dag der Opstanding rekenschap aflegt, is het gebed."
+  ],
+  [
+   "Reinheid, de helft van het geloof",
+   "Reinheid is de helft van het geloof."
+  ],
+  [
+   "De verdienste van het zoeken naar kennis",
+   "Wie een weg inslaat om daarop kennis te zoeken, voor hem maakt Allah daardoor een weg naar het paradijs gemakkelijk."
+  ],
+  [
+   "De godsdienst is gemakkelijk",
+   "Voorwaar, de godsdienst is gemakkelijk. Niemand overdrijft in de godsdienst zonder dat die hem de baas wordt."
+  ],
+  [
+   "Barmhartigheid voor de schepselen",
+   "De barmhartigen worden door de Erbarmer met barmhartigheid behandeld. Wees barmhartig voor wie op de aarde is, dan is Hij die in de hemel is barmhartig voor jullie."
+  ],
+  [
+   "De verdienste van de Koran",
+   "De beste van jullie is wie de Koran leert en hem onderwijst."
+  ],
+  [
+   "Geen geloof zonder liefde voor de Profeet ﷺ",
+   "Niemand van jullie gelooft (volledig) totdat ik hem dierbaarder ben dan zijn vader, zijn kind en alle mensen."
+  ],
+  [
+   "Het nobele karakter vervolmaken",
+   "Ik ben slechts gezonden om het nobele karakter te vervolmaken."
+  ],
+  [
+   "Zwarte komijn (geneesmiddel)",
+   "Voorwaar, in de zwarte komijn (al-Habba as-Sawda) zit genezing voor elke ziekte, behalve de dood (as-Sam)."
+  ],
+  [
+   "Elke ziekte heeft een geneesmiddel",
+   "Allah heeft geen ziekte neergezonden zonder er ook de genezing voor neer te zenden."
+  ],
+  [
+   "De verdienste van La ilaha illa Allah",
+   "Wiens laatste woorden ‘La ilaha illa Allah’ zijn, gaat het paradijs binnen."
+  ],
+  [
+   "De smeekbede van de onderdrukte",
+   "Vrees de smeekbede van de onderdrukte, want er is geen barrière tussen die smeekbede en Allah."
+  ],
+  [
+   "Allah daalt neer in het laatste derde van de nacht",
+   "Onze Heer, gezegend en verheven, daalt elke nacht neer naar de laagste hemel wanneer het laatste derde van de nacht overblijft."
+  ],
+  [
+   "De 99 namen van Allah",
+   "Voorwaar, Allah heeft negenennegentig namen, honderd min één; wie ze opsomt (kent en ernaar leeft), gaat het paradijs binnen."
+  ],
+  [
+   "De vergeving van de hadj",
+   "Wie voor Allah de hadj verricht zonder onzedelijke taal en zonder zondig gedrag, keert (rein) terug als op de dag dat zijn moeder hem baarde."
+  ],
+  [
+   "Liegen over de Profeet ﷺ",
+   "Wie opzettelijk over mij liegt, laat hem zijn plaats in het Vuur innemen."
+  ],
+  [
+   "Getrouw overleveren",
+   "Moge Allah het gezicht laten stralen van een mens die van ons een hadith hoort en die bewaart totdat hij hem doorgeeft."
+  ],
+  [
+   "Met mate eten",
+   "De mens heeft geen slechter vat gevuld dan een buik. Voor de zoon van Adam volstaan enkele happen die zijn rug recht houden."
+  ],
+  [
+   "Een glimlach is een sadaka",
+   "Je glimlach naar je broeder is voor jou een sadaka."
+  ],
+  [
+   "De beste mens",
+   "De beste mens is wie het nuttigst is voor de mensen."
+  ],
+  [
+   "De buur",
+   "Djibriel bleef mij de buur aanbevelen, totdat ik dacht dat hij hem tot erfgenaam zou maken."
+  ],
+  [
+   "Ayyam al-Bid (de 3 witte dagen)",
+   "Drie dagen van elke maand vasten is als voortdurend vasten (één dag telt voor tien)."
+  ],
+  [
+   "Ashoera",
+   "Het vasten op de dag van Ashoera: ik hoop van Allah dat het (de zonden van) het voorgaande jaar uitwist."
+  ],
+  [
+   "Zeewater",
+   "Over de zee: haar water is reinigend en wat erin sterft, is toegestaan."
+  ],
+  [
+   "De Koran zal voorspraak doen",
+   "Lees de Koran, want hij komt op de Dag der Opstanding als voorspreker voor zijn lezers."
+  ],
+  [
+   "Ayat al-Koersi",
+   "Wie Ayat al-Koersi leest na elk verplicht gebed, wordt door niets van het paradijs weerhouden behalve de dood."
+  ]
+ ],
+ "sujets": {
+  "tawhid": {
+   "titre": "Tawhid — de eenheid van Allah",
+   "intro": "De tawhid is het fundament van de islam: geloven in de absolute eenheid van Allah. De geleerden verdelen hem in drie delen die elkaar aanvullen en alle in de Koran worden bevestigd.",
+   "s": [
+    [
+     "1. Tawhid ar-Roeboebiyya (heerschappij)",
+     "Geloven dat Allah alleen het hele universum heeft geschapen, het bezit en het bestuurt."
+    ],
+    [
+     "2. Tawhid al-Oeloehiyya (aanbidding)",
+     "Alle aanbidding alleen aan Allah wijden, zonder deelgenoot. Dat is de betekenis van de shahada."
+    ],
+    [
+     "3. Tawhid al-Asma wa as-Sifat (namen en eigenschappen)",
+     "De namen en eigenschappen van Allah bevestigen zoals Hij ze heeft beschreven, zonder ze te verdraaien of te vergelijken."
+    ]
+   ],
+   "hadith": "Het recht van Allah op Zijn dienaren is dat zij Hem aanbidden en Hem niets als deelgenoot toekennen."
+  },
+  "iman": {
+   "titre": "De 6 zuilen van het geloof (iman)",
+   "intro": "Het geloof in de islam rust op zes zuilen, die de Profeet ﷺ zelf heeft uitgelegd in de bekende hadith van Djibriel (vrede zij met hem).",
+   "s": [
+    [
+     "1. Geloof in Allah",
+     "In Zijn bestaan, Zijn heerschappij, Zijn eenheid en Zijn volmaakte eigenschappen."
+    ],
+    [
+     "2. Geloof in Zijn engelen",
+     "Wezens van licht, geschapen om Hem te aanbidden en Zijn bevelen uit te voeren."
+    ],
+    [
+     "3. Geloof in Zijn boeken",
+     "De Thora, het Evangelie, de Psalmen en de Koran, die ze bevestigt en (hun wetten) opheft."
+    ],
+    [
+     "4. Geloof in Zijn boodschappers",
+     "Van Adam tot Mohammed ﷺ, de laatste van de profeten."
+    ],
+    [
+     "5. Geloof in de laatste dag",
+     "De opstanding, de afrekening, het paradijs en de hel."
+    ],
+    [
+     "6. Geloof in de voorbeschikking (Qadar)",
+     "Zowel het goede als het slechte komt van Allah, volgens Zijn wijsheid."
+    ]
+   ],
+   "hadith": "(Het geloof is) dat je gelooft in Allah, in Zijn engelen, Zijn boeken, Zijn boodschappers en de laatste dag, en dat je gelooft in de voorbeschikking, het goede ervan en het slechte ervan."
+  },
+  "chahada": {
+   "titre": "De shahada — de geloofsgetuigenis",
+   "intro": "De shahada (‘Ashhadoe an la ilaha illa Allah wa ashhadoe anna Moehammadan rasoel Allah’) is de eerste zuil van de islam en de sleutel om deze godsdienst binnen te gaan.",
+   "s": [
+    [
+     "De betekenis",
+     "Getuigen dat niemand het waard is aanbeden te worden behalve Allah, en dat Mohammed ﷺ Zijn Boodschapper is."
+    ],
+    [
+     "De voorwaarden",
+     "Kennis, zekerheid, aanvaarding, overgave, oprechtheid, waarachtigheid en liefde. Je spreekt haar niet alleen uit, je moet er ook naar leven."
+    ],
+    [
+     "Wat ze vraagt",
+     "Allah alleen aanbidden, de Profeet ﷺ volgen en alles afwijzen wat buiten Allah wordt aanbeden."
+    ]
+   ],
+   "hadith": "Wiens laatste woorden ‘La ilaha illa Allah’ zijn, gaat het paradijs binnen."
+  },
+  "asma": {
+   "titre": "De 99 namen van Allah",
+   "intro": "Allah heeft de mooiste namen (al-Asma al-Hoesna). De Profeet ﷺ leerde dat het er 99 zijn en dat ze kennen en ernaar leven naar het paradijs leidt.",
+   "s": [
+    [
+     "Het bevel Hem ermee aan te roepen",
+     "Allah beveelt ons Hem met Zijn namen aan te roepen."
+    ],
+    [
+     "Enkele voorbeelden",
+     "Ar-Rahman (de Erbarmer), Ar-Rahim (de Meest Barmhartige), Al-Malik (de Koning), Al-Qoeddoes (de Heilige), As-Salam (de Vrede), Al-Ghafoer (de Vergevensgezinde), Ar-Razzaq (de Voorziener), Al-Basit (de Verruimer)."
+    ]
+   ],
+   "hadith": "Allah heeft 99 namen, honderd min één; wie ze opsomt (kent en ernaar leeft), gaat het paradijs binnen."
+  },
+  "salat": {
+   "titre": "Het gebed — de vijf gebeden",
+   "intro": "Het gebed is de tweede zuil van de islam en de eerste daad waarover de dienaar rekenschap aflegt. Vijf gebeden zijn elke dag verplicht.",
+   "s": [
+    [
+     "De 5 gebeden",
+     "Fadjr (dageraad, 2 rak'a), Dhuhr (middag, 4), Asr (namiddag, 4), Maghrib (zonsondergang, 3), Isha (nacht, 4)."
+    ],
+    [
+     "Het fundament",
+     "De Profeet ﷺ zei: ‘Bid zoals jullie mij hebben zien bidden.’ Het gebed begint met de takbir (Allahoe akbar), je reciteert de Fatiha, buigt, werpt je neer en sluit af met de tashahhoed en de taslim."
+    ]
+   ],
+   "hadith": "Het eerste waarover de dienaar op de Dag der Opstanding rekenschap aflegt, is het gebed."
+  },
+  "zakat": {
+   "titre": "Zakat — de verplichte aalmoes",
+   "intro": "De zakat is de derde zuil van de islam: een vast deel van je bezit dat je elk jaar geeft aan wie er recht op heeft. Hij zuivert bezit en ziel.",
+   "s": [
+    [
+     "De nisab (ondergrens)",
+     "De zakat is verplicht zodra het bezit de nisab bereikt: de tegenwaarde van 85 g goud (of 595 g zilver), een vol hidjrajaar lang in bezit."
+    ],
+    [
+     "Het percentage",
+     "2,5 % van goud, zilver en geld dat een jaar is bewaard. Voor vee en oogst gelden andere percentages."
+    ],
+    [
+     "De 8 groepen ontvangers",
+     "De armen, de behoeftigen, de inzamelaars, zij van wie het hart gewonnen moet worden, het vrijkopen van slaven, mensen met schulden, de weg van Allah en reizigers (soera at-Tawba 9:60)."
+    ]
+   ],
+   "hadith": "De islam is gebouwd op vijf dingen... en het geven van de zakat."
+  },
+  "sawm": {
+   "titre": "Sawm — het vasten in de ramadan",
+   "intro": "Het vasten in de maand ramadan is de vierde zuil van de islam: je onthouden van eten, drinken en geslachtsgemeenschap, van de dageraad tot zonsondergang.",
+   "s": [
+    [
+     "De verplichting",
+     "Het vasten in de ramadan is verplicht voor elke moslim vanaf de puberteit die ertoe in staat is."
+    ],
+    [
+     "Wat het vasten verbreekt",
+     "Opzettelijk eten of drinken, geslachtsgemeenschap overdag, opzettelijk braken en de menstruatie. Vergeten verbreekt het vasten niet."
+    ],
+    [
+     "De beloning",
+     "Het vasten is een daad die alleen voor Allah is, en Hij beloont die zonder maat."
+    ]
+   ],
+   "hadith": "Wie de ramadan vast uit geloof en in de hoop op beloning, diens voorbije zonden worden vergeven."
+  },
+  "hajj": {
+   "titre": "Hadj — de bedevaart naar Mekka",
+   "intro": "De hadj is de vijfde zuil van de islam: de bedevaart naar Mekka, eenmaal in het leven verplicht voor wie er lichamelijk en financieel toe in staat is.",
+   "s": [
+    [
+     "De verplichting",
+     "De hadj is een plicht tegenover Allah voor wie in staat is de weg erheen af te leggen."
+    ],
+    [
+     "De belangrijkste riten",
+     "De ihram (gewijde staat), de tawaf (7 ronden om de Kaaba), de sa'i (tussen as-Safa en al-Marwa), het staan op Arafat (de grootste zuil), Moezdalifa, het werpen van de steentjes en het offer."
+    ],
+    [
+     "De beloning",
+     "Voor de aanvaarde hadj is er geen andere beloning dan het paradijs, en hij wist de zonden uit."
+    ]
+   ],
+   "hadith": "Wie voor Allah de hadj verricht zonder onzedelijke taal en zonder zondig gedrag, keert (rein) terug als op de dag dat zijn moeder hem baarde."
+  },
+  "wudu": {
+   "titre": "Woedoe — de wassing",
+   "intro": "De woedoe is de vereiste reiniging vóór het gebed. Allah heeft hem in de Koran bevolen en de Profeet ﷺ heeft de stappen voorgedaan.",
+   "s": [
+    [
+     "Het bevel van de Koran",
+     "Allah noemt de lichaamsdelen die gewassen worden."
+    ],
+    [
+     "De stappen volgens de Soenna",
+     "1) Intentie. 2) Bismillah. 3) De handen 3 keer wassen. 4) Mond en neus 3 keer spoelen. 5) Het gezicht 3 keer wassen. 6) De armen tot en met de ellebogen 3 keer wassen. 7) Over hoofd en oren strijken. 8) De voeten tot en met de enkels 3 keer wassen."
+    ]
+   ],
+   "hadith": "Allah aanvaardt het gebed niet van wie van jullie zijn reinheid heeft verloren, totdat hij de woedoe verricht."
+  },
+  "dhikr": {
+   "titre": "Dhikr van ochtend en avond",
+   "intro": "De gedenkingen van ochtend en avond zijn bescherming en bron van zegen; de Profeet ﷺ leerde ze om de dag te beginnen en te eindigen.",
+   "s": [
+    [
+     "Het bevel",
+     "Allah beveelt Hem 's ochtends en 's avonds te gedenken."
+    ],
+    [
+     "Ayat al-Koersi",
+     "Wie het 's ochtends leest, is beschermd tot de avond, en wie het 's avonds leest, tot de ochtend."
+    ],
+    [
+     "De laatste 3 soera's",
+     "Al-Ikhlas, al-Falaq en an-Nas, 's ochtends en 's avonds 3 keer gelezen, beschermen tegen alle kwaad."
+    ]
+   ],
+   "hadith": "Wie 's ochtends en 's avonds honderd keer ‘Soebhan Allah wa bihamdih’ zegt: niemand komt (op de Dag der Opstanding) met iets beters."
+  },
+  "dua": {
+   "titre": "Doe'a — Allah vragen",
+   "intro": "De smeekbede is het hart van de aanbidding: je rechtstreeks tot Allah wenden en Hem vragen. Ze heeft voorwaarden voor verhoring en bijzondere momenten.",
+   "s": [
+    [
+     "Allah antwoordt",
+     "Allah belooft te antwoorden aan wie Hem aanroept."
+    ],
+    [
+     "De voorwaarden",
+     "Oprechtheid, zekerheid over het antwoord, een aandachtig hart, toegestaan voedsel, geen haast, en beginnen met de lof van Allah en de zegenbede voor de Profeet ﷺ."
+    ],
+    [
+     "De gezegende momenten",
+     "Het laatste derde van de nacht, tussen adhan en iqama, in de neerknieling, vrijdag, tijdens het vasten en de dag van Arafat."
+    ]
+   ],
+   "hadith": "Onze Heer daalt neer naar de laagste hemel wanneer het laatste derde van de nacht overblijft en zegt: Wie roept Mij aan, zodat Ik hem antwoord?"
+  },
+  "prophet": {
+   "titre": "De Profeet Mohammed ﷺ",
+   "intro": "Mohammed ﷺ (571–632) is de laatste van de profeten, gezonden als barmhartigheid voor de werelden. Zijn leven en karakter zijn het volmaakte voorbeeld voor elke moslim.",
+   "s": [
+    [
+     "Zijn boodschap",
+     "Hij is gezonden als barmhartigheid voor de hele mensheid."
+    ],
+    [
+     "Zijn karakter",
+     "Aïsha (r.a.) beschreef dat zijn karakter de Koran was. Hij was de vrijgevigste, de zachtste en de eerlijkste van de mensen."
+    ],
+    [
+     "Hem volgen",
+     "De Profeet ﷺ gehoorzamen is verbonden met de liefde van Allah en Zijn vergeving."
+    ]
+   ],
+   "hadith": "Ik ben slechts gezonden om het nobele karakter te vervolmaken."
+  }
+ },
+ "sources": {
+  "coran/Tafsir Ibn Kathir": [
+   "Een van de meest authentieke en gerespecteerde tafsirs. Legt de Koran uit met de Koran, dan met de Soenna, dan met de woorden van de metgezellen. Verwerpt niet-authentieke israiliyyat.",
+   "Belangrijk naslagwerk — gebruikt door geleerden over de hele wereld"
+  ],
+  "coran/Tafsir at-Tabari": [
+   "De oudste volledig bewaarde tafsir. Verzamelt de uitleg van de metgezellen en hun volgelingen met hun overleveringsketens. Basis van alle latere tafsirs.",
+   "Fundamenteel — de moeder van de tafsirs"
+  ],
+  "coran/Tafsir al-Qurtubi": [
+   "Een tafsir gericht op de rechtsregels (ahkam) uit de Koran. Zeer uitgebreid in de fikh, met de meningen van de 4 rechtsscholen.",
+   "Naslagwerk voor Koranische fikh"
+  ],
+  "coran/Tafsir as-Sa'di": [
+   "Moderne tafsir, helder en toegankelijk. Legt de algemene betekenis van de verzen uit zonder in details te verdwalen. Ideaal om de praktische lessen te begrijpen.",
+   "Zeer aanbevolen voor hedendaagse studie"
+  ],
+  "coran/Riwayat Hafs": [
+   "De meest verspreide lezing (qira'a) van de Koran in de moslimwereld van nu, overgeleverd van imam Asim via Hafs. In deze lezing zijn de meeste gedrukte Korans gezet.",
+   "Moetawatir-overlevering (zeer veel overleveraars) — volstrekt authentiek"
+  ],
+  "coran/Riwayat Warsh": [
+   "Een lezing die verspreid is in Noord- en West-Afrika, overgeleverd van imam Nafi via Warsh. Verschilt van Hafs in enkele uitspraken, zonder ooit de betekenis te veranderen.",
+   "Moetawatir-overlevering — volstrekt authentiek"
+  ],
+  "coran/Tafsir al-Baghawi": [
+   "Tafsir op basis van overleveringen (bil-ma'thoer), helder en betrouwbaar, gewaardeerd om zijn evenwicht en nauwkeurigheid.",
+   "Betrouwbaar klassiek naslagwerk"
+  ],
+  "coran/Tafsir al-Jalalayn": [
+   "Beknopte en toegankelijke tafsir, veel gebruikt om snel de betekenis van de verzen te leren.",
+   "Beknopt en wijdverspreid"
+  ],
+  "coran/Asbab an-Nuzul (al-Wahidi)": [
+   "Naslagwerk over de aanleidingen van de openbaring, onmisbaar om de context te begrijpen.",
+   "Naslagwerk over de aanleidingen van de openbaring"
+  ],
+  "coran/Ahkam al-Quran (al-Jassas)": [
+   "Uitleg van de rechtsverzen volgens de hanafitische rechtsschool, met afleiding van de regels.",
+   "Hanafitisch rechtsnaslagwerk"
+  ],
+  "sira/Sira Ibn Hicham": [
+   "De oudste volledig bewaarde biografie van de Profeet ﷺ, gebaseerd op het werk van Ibn Ishaq. Primaire bron van alle latere biografieën.",
+   "Fundamenteel historisch naslagwerk"
+  ],
+  "sira/Sira Ibn Kathir (Al-Bidaya)": [
+   "Nauwkeurige biografie die authentieke verhalen van zwakke onderscheidt. Deel van zijn grote geschiedwerk al-Bidaya wa an-Nihaya.",
+   "Zeer betrouwbaar — kritische selectie van bronnen"
+  ],
+  "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
+   "Bekroonde moderne biografie, helder en goed opgebouwd. Winnaar van de prijs van de Islamitische Wereldliga. Ideaal om het leven van de Profeet ﷺ te leren kennen.",
+   "Aanbevolen voor iedereen — modern en toegankelijk"
+  ],
+  "sira/Zad al-Ma'ad": [
+   "Bestudeert de leiding van de Profeet ﷺ op elk gebied: aanbidding, geneeskunde, relaties, oorlog. Niet alleen een biografie, maar een gids voor een leven naar zijn voorbeeld.",
+   "Meesterwerk, erkend door alle geleerden"
+  ],
+  "sira/Ash-Shifa": [
+   "Een werk over de eigenschappen, het karakter en de rechten van de Profeet ﷺ. Een klassieker over de liefde en het respect voor de Boodschapper van Allah.",
+   "Geëerbiedigde klassieker in de moslimwereld"
+  ],
+  "sira/Al-Bidaya wa an-Nihaya": [
+   "Grote geschiedenisencyclopedie: van de schepping van de wereld tot het einde der tijden, met het leven van de Profeet ﷺ en de geschiedenis van de kaliefen.",
+   "Belangrijk historisch naslagwerk"
+  ],
+  "sira/Ash-Shama'il al-Muhammadiyya": [
+   "Uitvoerige beschrijving van het uiterlijk, het karakter en de dagelijkse gewoonten van de Profeet ﷺ. Verzameling van authentieke hadiths over zijn persoon.",
+   "Authentiek — door de grote hadithgeleerde at-Tirmidhi"
+  ],
+  "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
+   "De verhalen van de profeten, UITSLUITEND uit de Koran en de authentieke hadiths. Ibn Kathir verwerpt verzonnen israiliyyat streng.",
+   "HET betrouwbare naslagwerk — vermijdt valse verhalen"
+  ],
+  "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
+   "Het deel van zijn geschiedenisencyclopedie over de profeten vóór de islam, met kritische bespreking van de bronnen.",
+   "Nauwkeurig en gecontroleerd"
+  ],
+  "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
+   "De uitleg van de Koranverzen over de profeten (Moesa, Ibrahim, Isa...), met context en lessen.",
+   "Authentieke uitleg van de Koranverhalen"
+  ],
+  "hadith/Sahih al-Bukhari": [
+   "Het meest authentieke boek na de Koran. Al-Boekhari koos ongeveer 7.275 hadiths uit 600.000, met de strengste controle-eisen uit de geschiedenis.",
+   "Hoogste graad van authenticiteit — volstrekt sahih"
+  ],
+  "hadith/Sahih Muslim": [
+   "De op één na meest authentieke verzameling. Bekend om de methodische opbouw en de kwaliteit van de overleveringsketens.",
+   "Volstrekt sahih — tweede naslagwerk na Boekhari"
+  ],
+  "hadith/Sunan Abi Dawud": [
+   "Verzameling gericht op rechtshadiths (ahkam). Onmisbaar voor de fikh. Bevat sahih- en hasanhadiths.",
+   "Een van de 6 canonieke boeken (Koetoeb as-Sitta)"
+  ],
+  "hadith/Jami' at-Tirmidhi": [
+   "Uniek door de opmerkingen over de graad van elke hadith en de meningen van de rechtsscholen. Vermeldt sahih, hasan of da'if.",
+   "Canoniek — waardevol voor de graad van de hadiths"
+  ],
+  "hadith/Sunan an-Nasa'i": [
+   "Bekend om de strenge selectie van overleveraars. De strengste soenanverzameling na de twee Sahihwerken.",
+   "Canoniek — zeer nauwkeurig"
+  ],
+  "hadith/Sunan Ibn Majah": [
+   "Het zesde van de canonieke boeken. Bevat hadiths die nergens anders staan; hun graad verschilt en moet worden gecontroleerd.",
+   "Canoniek — vergelijk met andere bronnen"
+  ],
+  "hadith/Musnad Ahmad": [
+   "Enorme verzameling van meer dan 27.000 hadiths, geordend naar de metgezel die ze overlevert. Een schat voor onderzoekers.",
+   "Omvangrijk — wisselende graden, gecontroleerd door al-Arna'oet"
+  ],
+  "hadith/Muwatta' Malik": [
+   "De oudste bewaarde verzameling van hadith en fikh. Basis van de malikitische rechtsschool. Weerspiegelt de praktijk van Medina.",
+   "Uiterst authentiek — de oudste"
+  ],
+  "hadith/Riyad as-Salihin": [
+   "Thematische verzameling van authentieke hadiths over gedrag, aanbidding en ethiek. De populairste voor spirituele vorming.",
+   "Authentiek en toegankelijk — zeer aanbevolen"
+  ],
+  "hadith/Bulugh al-Maram": [
+   "Verzameling van rechtshadiths met precieze vermelding van graad en bron. Naslagwerk om fikh aan de hand van de bewijzen te leren.",
+   "Gecontroleerd door de grote Ibn Hadjar"
+  ],
+  "hadith/Al-Adab al-Mufrad": [
+   "Verzameling van al-Boekhari over goede manieren, omgang en de ethiek van de moslim in het dagelijks leven.",
+   "Authentiek — door imam al-Boekhari"
+  ],
+  "hadith/Nukhbat al-Fikr": [
+   "Handboek van de hadithwetenschap (moestalah): hoe je de graden van authenticiteit bepaalt, controleert en begrijpt.",
+   "Belangrijk methodologisch naslagwerk"
+  ],
+  "hadith/Irwa al-Ghalil": [
+   "Moderne controle van hadiths met een precies oordeel over de authenticiteit. Al-Albani is de grootste hadithgeleerde van deze tijd.",
+   "Gezaghebbende hedendaagse controle"
+  ],
+  "hadith/Sahih Ibn Khuzayma": [
+   "Verzameling van zorgvuldig als authentiek beoordeelde hadiths, bekend om haar strenge selectie. De schrijver heeft de bijnaam imam der imams.",
+   "Zeer authentiek - hoge eisen"
+  ],
+  "hadith/Sahih Ibn Hibban": [
+   "Omvangrijke verzameling van authentieke hadiths, op unieke wijze geordend naar thema's van geloof en praktijk.",
+   "Authentiek - erkend naslagwerk"
+  ],
+  "hadith/Mustadrak al-Hakim": [
+   "Verzameling van hadiths die authentiek zijn volgens de voorwaarden van Boekhari en Moeslim, maar die zij niet opnamen. Vergelijk met de controles.",
+   "Authentiek, per geval te controleren"
+  ],
+  "hadith/Sunan al-Kubra (al-Bayhaqi)": [
+   "Enorme verzameling van rechtshadiths ter ondersteuning van de sjafiitische rechtsschool, rijk gedocumenteerd met overleveringsketens.",
+   "Belangrijk naslagwerk voor hadithfikh"
+  ],
+  "hadith/Sunan ad-Darimi": [
+   "Oude verzameling van hadiths en woorden van de metgezellen, in kwaliteit dicht bij de zes canonieke boeken.",
+   "Zeer betrouwbaar - oud"
+  ],
+  "hadith/Musannaf Abd ar-Razzaq": [
+   "Een van de oudste verzamelingen, met hadiths en meningen van de metgezellen en hun volgelingen met overleveringsketens.",
+   "Oude primaire bron"
+  ],
+  "hadith/Musannaf Ibn Abi Shayba": [
+   "Omvangrijke oude verzameling van hadiths en rechtsoverleveringen per thema, onmisbaar voor vergelijkende fikh.",
+   "Belangrijke primaire bron"
+  ],
+  "hadith/Al-Arba'in an-Nawawiyya": [
+   "De 40 (42) hadiths die de grondslagen van de islam samenvatten en wereldwijd uit het hoofd worden geleerd. Elke hadith is een zuil.",
+   "Authentiek - wereldwijd naslagwerk"
+  ],
+  "fiqh/Al-Hidaya (Hanafite)": [
+   "Het handboek van de hanafitische rechtsschool, de meest verspreide ter wereld (Turkije, Centraal-Azië, Indiaas subcontinent).",
+   "Pijler van de hanafitische rechtsschool"
+  ],
+  "fiqh/Al-Mudawwana (Malikite)": [
+   "Grondwerk van de malikitische rechtsschool, verspreid in Noord- en West-Afrika. Verzamelt de standpunten van imam Malik.",
+   "Fundament van de malikitische rechtsschool"
+  ],
+  "fiqh/Al-Umm (Shafi'ite)": [
+   "Het hoofdwerk van imam ash-Shafi'i, grondlegger van de rechtsmethodiek (oesoel al-fikh). De school is verspreid in Egypte en Zuidoost-Azië.",
+   "Fundament van de sjafiitische rechtsschool"
+  ],
+  "fiqh/Al-Mughni (Hanbalite)": [
+   "Encyclopedie van vergelijkende fikh in 10 delen. Geeft de hanbalitische mening ÉN die van de andere scholen met hun bewijzen. De school is verspreid in Arabië.",
+   "Meesterwerk van de vergelijkende fikh"
+  ],
+  "fiqh/Al-Majmu' (Shafi'ite)": [
+   "Omvangrijk rechtscommentaar in 23 delen, naslagwerk voor de uitvoerige sjafiitische fikh met vergelijking van de scholen.",
+   "Grote rechtsencyclopedie"
+  ],
+  "fiqh/Bidayat al-Mujtahid (Malikite)": [
+   "Werk van vergelijkende fikh dat uitlegt WAAROM de scholen verschillen, tot aan de bewijzen toe. Uitstekend om meningsverschillen te begrijpen.",
+   "Naslagwerk voor vergelijkende fikh"
+  ],
+  "fiqh/Majmu' al-Fatawa": [
+   "37 delen met fatwa's en studies van Ibn Taymiyya over alle onderwerpen: geloofsleer, fikh, spiritualiteit, weerleggingen.",
+   "Monumentaal naslagwerk"
+  ],
+  "fiqh/Al-Muhalla": [
+   "Fikh van de zahiritische (letterlijke) school, die alleen oordeelt naar de duidelijke tekst van Koran en Soenna, zonder analogie.",
+   "Naslagwerk voor de zahiritische benadering"
+  ],
+  "fiqh/I'lam al-Muwaqqi'in": [
+   "Verhandeling over de grondslagen van de fatwa en de wijsheid van de islamitische wetten. Legt uit hoe het recht zich aan omstandigheden aanpast.",
+   "Naslagwerk voor rechtsmethodiek"
+  ],
+  "fiqh/Al-Mabsut (as-Sarakhsi)": [
+   "Encyclopedie van de hanafitische fikh in 30 delen, uitputtend naslagwerk van de school.",
+   "Groot hanafitisch naslagwerk"
+  ],
+  "fiqh/Al-Risala (Ibn Abi Zayd)": [
+   "Heldere samenvatting van de malikitische fikh en de geloofsleer, een basistekst die in Noord-Afrika wordt onderwezen.",
+   "Malikitische basistekst"
+  ],
+  "fiqh/Minhaj at-Talibin (an-Nawawi)": [
+   "Handboek van de sjafiitische fikh, basis van het onderwijs van de school.",
+   "Sjafiitische pijler"
+  ],
+  "fiqh/Zad al-Mustaqni": [
+   "Beknopt handboek van de hanbalitische fikh, op de scholen veel bestudeerd en becommentarieerd.",
+   "Hanbalitisch naslagwerk"
+  ],
+  "fiqh/Al-Ashbah wa an-Naza'ir": [
+   "Werk over de algemene regels van de fikh (qawa'id) die de afleiding van regels sturen.",
+   "Naslagwerk voor rechtsregels"
+  ],
+  "aqida/Kitab at-Tawhid": [
+   "Fundamenteel werk over de eenheid van Allah (tawhid) en wat die tenietdoet. Onderbouwt elk punt met Koran en Soenna.",
+   "Naslagwerk over de tawhid"
+  ],
+  "aqida/Al-Aqida al-Wasitiyya": [
+   "Heldere en beknopte uiteenzetting van het soennitische geloof over Allah, Zijn namen en eigenschappen, volgens de weg van de vrome voorgangers.",
+   "Klassieker van de soennitische geloofsleer"
+  ],
+  "aqida/Al-Aqida at-Tahawiyya": [
+   "Samenvatting van het soennitische geloof, eeuwenlang aanvaard door de grote meerderheid van de geleerden. Een basistekst die overal wordt onderwezen.",
+   "Bijna eensgezinde consensus van de geleerden"
+  ],
+  "aqida/As-Sanusiyya": [
+   "Verhandeling over de geloofsleer van de asharitische school, zeer verspreid in Noord- en West-Afrika. Bespreekt de eigenschappen van Allah met rede en openbaring.",
+   "Naslagwerk van de asharitische school"
+  ],
+  "aqida/Lum'at al-I'tiqad": [
+   "Kleine, heldere verhandeling over het hanbalitische/atharitische geloof over de namen en eigenschappen van Allah.",
+   "Beknopt en authentiek"
+  ],
+  "aqida/Sharh Usul al-I'tiqad": [
+   "Omvangrijke verzameling van de grondslagen van het soennitische geloof, ondersteund door woorden van de metgezellen en hun volgelingen met overleveringsketens.",
+   "Gedocumenteerd naslagwerk met isnad"
+  ],
+  "aqida/Al-Ibana (al-Ash'ari)": [
+   "Uiteenzetting van het soennitische geloof door de grondlegger van de asharitische school, die terugkeert naar de weg van de salaf.",
+   "Fundamenteel in de aqida"
+  ],
+  "aqida/As-Sunna (Abdullah ibn Ahmad)": [
+   "Verzameling die het soennitische geloof onderbouwt met woorden van de metgezellen en hun volgelingen met overleveringsketens.",
+   "Gedocumenteerd met isnad"
+  ],
+  "aqida/Sharh as-Sunna (al-Barbahari)": [
+   "Hanbalitisch geschrift over de geloofsleer dat de punten van de Soenna uiteenzet en waarschuwt voor nieuwigheden.",
+   "Atharitisch naslagwerk"
+  ],
+  "aqida/At-Tawhid (Ibn Khuzayma)": [
+   "Belangrijk werk over de eenheid van Allah en Zijn eigenschappen, gebaseerd op de Koran en de authentieke Soenna.",
+   "Naslagwerk over de tawhid van de eigenschappen"
+  ],
+  "akhlaq/Al-Adab al-Mufrad": [
+   "Verzameling van hadiths over gedrag, respect voor ouders, goedheid voor de buur, beheersing van woede en meer.",
+   "Authentiek — door al-Boekhari"
+  ],
+  "akhlaq/Ihya' Ulum ad-Din": [
+   "Meesterwerk over spiritualiteit en het zuiveren van de ziel. Verbindt uiterlijke aanbidding met innerlijke oprechtheid. Kritisch te lezen vanwege enkele zwakke hadiths.",
+   "Grote klassieker — controleer sommige hadiths"
+  ],
+  "akhlaq/Makarim al-Akhlaq": [
+   "Verzameling van hadiths over de nobele karaktereigenschappen die de Profeet ﷺ kwam vervolmaken.",
+   "Thematische verzameling over ethiek"
+  ],
+  "akhlaq/Kitab az-Zuhd": [
+   "Verzameling over onthechting van het wereldse en godsvrucht, met voorbeelden van de Profeet ﷺ en de metgezellen.",
+   "Authentiek — door imam Ahmad"
+  ],
+  "akhlaq/Riyad as-Salihin (Akhlaq)": [
+   "De hoofdstukken over gedrag en ethiek uit de beroemde verzameling authentieke hadiths van an-Nawawi.",
+   "Authentiek en zeer aanbevolen"
+  ],
+  "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
+   "Het deel van Zad al-Ma'ad over de profetische geneeskunde: natuurlijke middelen, honing, zwarte komijn, hygiëne, spirituele genezing.",
+   "Naslagwerk voor profetische geneeskunde"
+  ],
+  "tibb/Zad al-Ma'ad (Tome 4)": [
+   "Het deel over de profetische leiding bij gezondheid, voeding en de behandeling van ziekten van lichaam en hart.",
+   "Authentiek en volledig"
+  ],
+  "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
+   "Werk van de grote geschiedschrijver adh-Dhahabi dat hadiths over gezondheid verbindt met de medische kennis van zijn tijd.",
+   "Aanvullend historisch naslagwerk"
+  ],
+  "isnad/Nukhbat al-Fikr": [
+   "Fundamenteel handboek van de hadithwetenschap: indeling van hadiths (sahih, hasan, da'if), soorten gebreken, regels van controle.",
+   "Wereldwijd methodologisch naslagwerk"
+  ],
+  "isnad/Muqaddimat Ibn as-Salah": [
+   "Het grondwerk van de hadithterminologie (moestalah). Alle latere hadithwetenschappen verwijzen ernaar.",
+   "Fundament van de hadithwetenschappen"
+  ],
+  "isnad/Tahdhib al-Kamal": [
+   "Biografisch woordenboek in 35 delen van alle overleveraars van de 6 canonieke boeken. Hiermee controleer je de betrouwbaarheid van elke overleveraar.",
+   "Grote encyclopedie van overleveraars"
+  ],
+  "isnad/Mizan al-I'tidal": [
+   "Kritisch woordenboek van zwakke of omstreden overleveraars. Onmisbaar om problematische hadiths op te sporen.",
+   "Kritisch naslagwerk over overleveraars"
+  ],
+  "isnad/Taqrib at-Tahdhib": [
+   "Praktische samenvatting met een kort oordeel over elke overleveraar (betrouwbaar, waarachtig, zwak...). Veel gebruikt door onderzoekers.",
+   "Hulpmiddel voor snelle controle"
+  ],
+  "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
+   "Fundamentele verhandeling over de regels van overlevering en aanvaarding van hadiths, en de voorwaarden van de betrouwbare overleveraar.",
+   "Fundament van de overleveringswetenschap"
+  ],
+  "isnad/Irwa al-Ghalil": [
+   "Moderne controle van duizenden hadiths met een uitvoerig en onderbouwd oordeel.",
+   "Gezaghebbende hedendaagse controle"
+  ],
+  "isnad/Tahqiq al-Arnaout": [
+   "Nauwkeurige controle van de Moesnad Ahmad en andere grote verzamelingen, met een precies oordeel over elke hadith.",
+   "Belangrijke moderne controle"
+  ],
+  "isnad/Silsilat al-Ahadith as-Sahiha": [
+   "Verzameling van authentieke hadiths met uitvoerige uitleg over de overleveringsketen en de graad van elke hadith.",
+   "Hedendaags naslagwerk van authentieke hadiths"
+  ]
+ }
+}

@@ -1,0 +1,778 @@
+{
+ "siecles": {
+  "8": "8th century",
+  "9": "9th century",
+  "10": "10th century",
+  "11": "11th century",
+  "12": "12th century",
+  "13": "13th century",
+  "14": "14th century",
+  "15": "15th century",
+  "16": "16th century",
+  "18": "18th century",
+  "20": "20th century",
+  "20-21": "20th-21st century"
+ },
+ "degres": {
+  "bm": "Sahih (authentic — reported by Bukhari and Muslim)",
+  "sahih": "Sahih (authentic)",
+  "albani": "Sahih (authenticated by al-Albani)",
+  "mutawatir": "Mutawatir (mass transmission)",
+  "tirmidhi": "Sahih (hasan according to at-Tirmidhi)",
+  "hasan": "Hasan (good)"
+ },
+ "livres": {
+  "bukhari": "Sahih al-Bukhari",
+  "muslim": "Sahih Muslim",
+  "tirmidhi": "Jami' at-Tirmidhi",
+  "abudawud": "Sunan Abi Dawud",
+  "adab": "Al-Adab al-Mufrad",
+  "awsat": "Al-Mu'jam al-Awsat",
+  "kubra": "Sunan an-Nasa'i (Al-Kubra)"
+ },
+ "rubriques": {
+  "aqida": "Belief",
+  "akhlaq": "Character",
+  "fiqh": "Jurisprudence",
+  "isnad": "Hadith sciences",
+  "tibb": "Prophetic medicine",
+  "coran": "Quran",
+  "sira": "The Prophet ﷺ"
+ },
+ "mots": {
+  "prophete": "The Prophet ﷺ",
+  "jibril": "The Prophet ﷺ (hadith of Jibril)",
+  "compagnons": "several Companions (Mutawatir hadith)",
+  "et": "{a} and {b}",
+  "m": "{x} (ra)",
+  "f": "{x} (ra)",
+  "d": "{x} (ra)",
+  "degre": "Grade: {d}",
+  "mort": "{x} (d. {h} AH / {g})",
+  "mortH": "{x} (d. {h} AH)",
+  "mortG": "{x} (d. {g})",
+  "numero": "{x} no. {n}",
+  "introduction": "{x} (introduction)",
+  "exemple": "Example — {t}",
+  "cite": "“{t}”",
+  "verset": "Surah {s} ({r})"
+ },
+ "noms": {
+  "Sira Ibn Hicham": "Sira Ibn Hisham",
+  "Le Nectar Cacheté (Rahiq al-Makhtum)": "The Sealed Nectar (Ar-Rahiq al-Makhtum)",
+  "Al-Bidaya wa an-Nihaya (partie Prophètes)": "Al-Bidaya wa an-Nihaya (section on the Prophets)",
+  "Tafsir Ibn Kathir (versets des Prophètes)": "Tafsir Ibn Kathir (verses on the Prophets)",
+  "Al-Hidaya (Hanafite)": "Al-Hidaya (Hanafi)",
+  "Al-Mudawwana (Malikite)": "Al-Mudawwana (Maliki)",
+  "Al-Umm (Shafi'ite)": "Al-Umm (Shafi'i)",
+  "Al-Mughni (Hanbalite)": "Al-Mughni (Hanbali)",
+  "Al-Majmu' (Shafi'ite)": "Al-Majmu' (Shafi'i)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid (Maliki)",
+  "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (Volume 4)",
+  "Al-Mahalli et as-Suyuti": "Al-Mahalli and as-Suyuti",
+  "Ibn Hicham": "Ibn Hisham",
+  "Ibn Rushd / Averroès": "Ibn Rushd / Averroes"
+ },
+ "hadiths": [
+  [
+   "The Intention (Niyya)",
+   "Actions are judged only by intentions, and everyone will have only what they intended."
+  ],
+  [
+   "The Pillars of Islam",
+   "Islam is built on five pillars: testifying that there is no deity but Allah and that Muhammad is the Messenger of Allah, establishing prayer, giving zakat, pilgrimage, and fasting Ramadan."
+  ],
+  [
+   "The Pillars of Faith (Iman)",
+   "(Faith is) that you believe in Allah, His angels, His Books, His messengers, the Last Day, and that you believe in destiny, its good and its evil."
+  ],
+  [
+   "Excellence (Ihsan)",
+   "(Excellence is) that you worship Allah as if you see Him, for if you do not see Him, He surely sees you."
+  ],
+  [
+   "Good speech",
+   "Let whoever believes in Allah and the Last Day say good or remain silent."
+  ],
+  [
+   "Loving for one's brother",
+   "None of you truly believes until he loves for his brother what he loves for himself."
+  ],
+  [
+   "True strength (self-control)",
+   "The strong is not the one who overcomes people by wrestling; the strong is the one who controls himself in anger."
+  ],
+  [
+   "Respect for parents",
+   "May he be humbled, then may he be humbled, then may he be humbled: the one who finds his parents in old age, one or both, and does not enter Paradise (by serving them)."
+  ],
+  [
+   "The reward of fasting Ramadan",
+   "Whoever fasts Ramadan with faith and seeking reward, his previous sins are forgiven."
+  ],
+  [
+   "Prayer, first thing judged",
+   "The first thing the servant will be judged for on the Day of Resurrection is prayer."
+  ],
+  [
+   "Purity, half of faith",
+   "Purification is half of faith."
+  ],
+  [
+   "The merit of seeking knowledge",
+   "Whoever travels a path seeking knowledge, Allah will make easy for him a path to Paradise."
+  ],
+  [
+   "Religion is ease",
+   "Indeed, the religion is ease. None makes the religion difficult except that it overwhelms him."
+  ],
+  [
+   "Mercy towards creatures",
+   "The merciful are shown mercy by the Most Merciful. Be merciful to those on earth, and the One above the heaven will be merciful to you."
+  ],
+  [
+   "The merit of the Quran",
+   "The best of you is the one who learns the Quran and teaches it."
+  ],
+  [
+   "None believes without loving the Prophet ﷺ",
+   "None of you truly believes until I am dearer to him than his father, his child, and all people."
+  ],
+  [
+   "Perfecting noble character",
+   "I was only sent to perfect noble character."
+  ],
+  [
+   "Black seed (medicine)",
+   "In the black seed (Nigella) there is a cure for every disease except death (as-Sam)."
+  ],
+  [
+   "Every disease has a cure",
+   "Allah has not sent down any disease without also sending down its cure."
+  ],
+  [
+   "The merit of La ilaha illa Allah",
+   "Whoever's last words are 'La ilaha illa Allah' will enter Paradise."
+  ],
+  [
+   "The supplication of the oppressed",
+   "Beware the supplication of the oppressed, for there is no veil between it and Allah."
+  ],
+  [
+   "Allah descends in the last third of the night",
+   "Our Lord, blessed and exalted, descends every night to the lowest heaven in the last third of the night and says: Who calls upon Me that I may answer him?"
+  ],
+  [
+   "The 99 Names of Allah",
+   "Allah has ninety-nine names, one hundred minus one; whoever enumerates them (knows and acts by them) enters Paradise."
+  ],
+  [
+   "The forgiveness of pilgrimage",
+   "Whoever performs pilgrimage for Allah without obscenity or disobedience returns (pure) as on the day his mother bore him."
+  ],
+  [
+   "Lying about the Prophet ﷺ",
+   "Whoever deliberately lies about me, let him take his seat in the Fire."
+  ],
+  [
+   "Transmitting faithfully",
+   "May Allah brighten a man who hears a hadith from us, memorizes it, then conveys it faithfully."
+  ],
+  [
+   "Moderation in eating",
+   "The son of Adam fills no vessel worse than his stomach. A few morsels are enough to keep his back straight."
+  ],
+  [
+   "A smile is charity",
+   "Your smile in the face of your brother is charity for you."
+  ],
+  [
+   "The best of people",
+   "The best of people are those most beneficial to people."
+  ],
+  [
+   "The neighbor",
+   "Jibril kept advising me about the neighbor until I thought he would make him an heir."
+  ],
+  [
+   "Ayyam al-Bid (3 white days)",
+   "Fasting three days of each month is like fasting the whole year (each day counting as ten)."
+  ],
+  [
+   "Ashura",
+   "Fasting the day of Ashura, I hope from Allah that it expiates (the sins of) the year before it."
+  ],
+  [
+   "Sea water",
+   "Concerning the sea: its water is pure and purifying, and what dies in it is lawful (to eat)."
+  ],
+  [
+   "The Quran will intercede",
+   "Recite the Quran, for it will come on the Day of Resurrection interceding for those who used to read it."
+  ],
+  [
+   "Ayat al-Kursi",
+   "Whoever recites Ayat al-Kursi after every obligatory prayer, nothing will prevent him from entering Paradise except death."
+  ]
+ ],
+ "sujets": {
+  "tawhid": {
+   "titre": "Tawhid — the oneness of Allah",
+   "intro": "Tawhid is the foundation of Islam: believing in the absolute oneness of Allah. Scholars divide it into three complementary categories, all supported by the Quran.",
+   "s": [
+    [
+     "1. Tawhid ar-Rububiyya (Lordship)",
+     "Believing that Allah alone is the Creator, the Owner and the One who governs the whole universe."
+    ],
+    [
+     "2. Tawhid al-Uluhiyya (Worship)",
+     "Devoting worship to Allah alone, without any partner. This is the meaning of the Shahada."
+    ],
+    [
+     "3. Tawhid al-Asma wa-s-Sifat (Names and Attributes)",
+     "Affirming the names and attributes of Allah as He described them, without distortion or comparison."
+    ]
+   ],
+   "hadith": "The right of Allah upon His servants is that they worship Him without associating anything with Him."
+  },
+  "iman": {
+   "titre": "The 6 pillars of faith (Iman)",
+   "intro": "Faith (Iman) in Islam rests on six pillars, defined by the Prophet ﷺ himself in the well-known hadith of Jibril (as).",
+   "s": [
+    [
+     "1. Belief in Allah",
+     "In His existence, His lordship, His oneness and His perfect attributes."
+    ],
+    [
+     "2. Belief in His angels",
+     "Creatures of light, created to worship Him and carry out His commands."
+    ],
+    [
+     "3. Belief in His Books",
+     "The Torah, the Gospel, the Psalms, and the Quran, which confirms and abrogates them."
+    ],
+    [
+     "4. Belief in His messengers",
+     "From Adam to Muhammad ﷺ, the last of the prophets."
+    ],
+    [
+     "5. Belief in the Last Day",
+     "The resurrection, the judgment, Paradise and Hell."
+    ],
+    [
+     "6. Belief in destiny (Qadar)",
+     "Good and evil: everything comes from Allah, according to His wisdom."
+    ]
+   ],
+   "hadith": "(Faith is) that you believe in Allah, His angels, His Books, His messengers and the Last Day, and that you believe in destiny, its good and its evil."
+  },
+  "chahada": {
+   "titre": "The Shahada — the testimony of faith",
+   "intro": "The Shahada (“Ash-hadu an la ilaha illa Allah wa ash-hadu anna Muhammadan rasul Allah”) is the first pillar of Islam and the key by which one enters the religion.",
+   "s": [
+    [
+     "Its meaning",
+     "To testify that no deity is worthy of worship except Allah, and that Muhammad ﷺ is His Messenger."
+    ],
+    [
+     "Its conditions",
+     "Knowledge, certainty, acceptance, submission, sincerity, truthfulness and love. Saying it is not enough: it has to be lived."
+    ],
+    [
+     "What it requires",
+     "Worshipping Allah alone, following the Prophet ﷺ, and rejecting everything that is worshipped besides Allah."
+    ]
+   ],
+   "hadith": "Whoever’s last words are “La ilaha illa Allah” will enter Paradise."
+  },
+  "asma": {
+   "titre": "The 99 Names of Allah",
+   "intro": "To Allah belong the most beautiful names (Al-Asma al-Husna). The Prophet ﷺ taught that there are 99 of them, and that knowing them and acting by them leads to Paradise.",
+   "s": [
+    [
+     "The command to call upon Him by them",
+     "Allah commands us to call upon Him by His names."
+    ],
+    [
+     "Some examples",
+     "Ar-Rahman (the Most Compassionate), Ar-Rahim (the Most Merciful), Al-Malik (the King), Al-Quddus (the Pure), As-Salam (the Source of Peace), Al-Ghafur (the All-Forgiving), Ar-Razzaq (the Provider), Al-Basit (the One who extends provision)."
+    ]
+   ],
+   "hadith": "Allah has 99 names, one hundred less one; whoever enumerates them (knows them and acts by them) will enter Paradise."
+  },
+  "salat": {
+   "titre": "Salat — the five daily prayers",
+   "intro": "Prayer (Salat) is the second pillar of Islam and the first deed for which the servant will be called to account. Five prayers are obligatory each day.",
+   "s": [
+    [
+     "The 5 prayers",
+     "Fajr (dawn, 2 rak'at), Dhuhr (midday, 4), Asr (afternoon, 4), Maghrib (sunset, 3), Isha (night, 4)."
+    ],
+    [
+     "The principle",
+     "The Prophet ﷺ said: “Pray as you have seen me pray.” You begin with the Takbir (Allahu Akbar), then the recitation of Al-Fatiha, bowing (Ruku') and prostration (Sujud), and you end with the Tashahhud and the Salam."
+    ]
+   ],
+   "hadith": "The first thing for which the servant will be called to account on the Day of Resurrection is prayer."
+  },
+  "zakat": {
+   "titre": "Zakat — the obligatory alms",
+   "intro": "Zakat is the third pillar of Islam: a set share of one’s wealth, paid every year to those entitled to it. It purifies both wealth and soul.",
+   "s": [
+    [
+     "The nisab (threshold)",
+     "Zakat is due when wealth reaches the nisab: the equivalent of 85 g of gold (or 595 g of silver), held for one full lunar year."
+    ],
+    [
+     "The amount",
+     "2.5% on gold, silver and cash saved for one year. Different rates apply to livestock and crops."
+    ],
+    [
+     "The 8 recipients",
+     "The poor, the needy, those who collect it, those whose hearts are to be reconciled, the freeing of slaves, those in debt, the cause of Allah, and the traveler (Surah At-Tawba 9:60)."
+    ]
+   ],
+   "hadith": "Islam is built upon five pillars... and the payment of Zakat."
+  },
+  "sawm": {
+   "titre": "Sawm — the fast of Ramadan",
+   "intro": "Fasting (Sawm) in the month of Ramadan is the fourth pillar of Islam: abstaining from food, drink and marital relations from dawn until sunset.",
+   "s": [
+    [
+     "The obligation",
+     "The fast of Ramadan is prescribed for every Muslim who has reached puberty and is able to fast."
+    ],
+    [
+     "What invalidates the fast",
+     "Eating or drinking on purpose, marital relations during the day, making oneself vomit on purpose, and menstruation. Forgetfulness does not invalidate the fast."
+    ],
+    [
+     "Its reward",
+     "Fasting is a deed reserved for Allah, who rewards it without limit."
+    ]
+   ],
+   "hadith": "Whoever fasts Ramadan out of faith and hoping for the reward, their past sins will be forgiven."
+  },
+  "hajj": {
+   "titre": "Hajj — the pilgrimage",
+   "intro": "Hajj is the fifth pillar of Islam: the pilgrimage to Mecca, obligatory once in a lifetime for anyone physically and financially able to perform it.",
+   "s": [
+    [
+     "The obligation",
+     "Hajj is a duty owed to Allah by whoever is able to perform it."
+    ],
+    [
+     "The main rites",
+     "Ihram (the sacred state), Tawaf (7 circuits around the Kaaba), Sa'i (between Safa and Marwa), standing at Arafat (the greatest pillar), Muzdalifa, the stoning and the sacrifice."
+    ],
+    [
+     "Its reward",
+     "An accepted Hajj has no reward but Paradise, and it wipes away sins."
+    ]
+   ],
+   "hadith": "Whoever performs Hajj for Allah, without obscenity or wrongdoing, returns (free of sin) as on the day their mother gave birth to them."
+  },
+  "wudu": {
+   "titre": "Wudu — the ablutions",
+   "intro": "Wudu (ablution) is the purification that is obligatory before prayer. Allah commands it in the Quran, and the Prophet ﷺ showed its steps.",
+   "s": [
+    [
+     "The Quranic command",
+     "Allah describes the parts of the body to be washed."
+    ],
+    [
+     "The steps according to the Sunnah",
+     "1) The intention. 2) Bismillah. 3) Wash the hands 3 times. 4) Rinse the mouth and nose 3 times. 5) Wash the face 3 times. 6) Wash the arms up to the elbows 3 times. 7) Wipe the head and ears. 8) Wash the feet up to the ankles 3 times."
+    ]
+   ],
+   "hadith": "Allah does not accept the prayer of any of you who has broken their ablution until they perform Wudu again."
+  },
+  "dhikr": {
+   "titre": "Morning and evening Dhikr",
+   "intro": "The morning and evening invocations (Adhkar) are a protection and a source of blessing, taught by the Prophet ﷺ to begin and end the day.",
+   "s": [
+    [
+     "The command",
+     "Allah commands us to remember Him morning and evening."
+    ],
+    [
+     "Ayat al-Kursi",
+     "Whoever recites it in the morning is protected until the evening, and vice versa."
+    ],
+    [
+     "The last 3 surahs",
+     "Al-Ikhlas, Al-Falaq and An-Nas, recited 3 times morning and evening, protect from all harm."
+    ]
+   ],
+   "hadith": "Whoever says “Subhan Allah wa bi-hamdih” a hundred times in the morning and in the evening, no one will come on the Day of Resurrection with anything better."
+  },
+  "dua": {
+   "titre": "Du'a — supplication",
+   "intro": "Du'a (supplication) is the essence of worship: turning directly to Allah to ask of Him. It has conditions for being accepted, and special times.",
+   "s": [
+    [
+     "Allah answers",
+     "Allah promises to answer whoever calls upon Him."
+    ],
+    [
+     "The conditions",
+     "Sincerity, certainty of being answered, presence of heart, consuming only what is lawful, not being hasty, and beginning with the praise of Allah and prayers upon the Prophet ﷺ."
+    ],
+    [
+     "The blessed times",
+     "The last third of the night, between the adhan and the iqama, during prostration, on Friday, while fasting, and on the day of Arafat."
+    ]
+   ],
+   "hadith": "Our Lord descends to the lowest heaven in the last third of the night and says: Who is calling upon Me, that I may answer him?"
+  },
+  "prophet": {
+   "titre": "The Prophet Muhammad ﷺ",
+   "intro": "Muhammad ﷺ (571-632) is the last of the prophets, sent as a mercy to the worlds. His life and character are the perfect model for every Muslim.",
+   "s": [
+    [
+     "His mission",
+     "He was sent as a mercy to all humanity."
+    ],
+    [
+     "His character",
+     "Aisha (ra) described his character as being the Quran itself. He was the most generous, the gentlest and the most truthful of people."
+    ],
+    [
+     "Following him",
+     "Obeying the Prophet ﷺ is bound to the love of Allah and to His forgiveness."
+    ]
+   ],
+   "hadith": "I was sent only to perfect noble character."
+  }
+ },
+ "sources": {
+  "coran/Tafsir Ibn Kathir": [
+   "One of the most authentic and respected tafsirs. Explains the Quran by the Quran, then by the Sunna, then by the words of the Companions. Rejects unreliable Israelite narrations.",
+   "Major reference — used by scholars worldwide"
+  ],
+  "coran/Tafsir at-Tabari": [
+   "The oldest complete tafsir preserved. Gathers the interpretations of the Companions and Successors with their chains of transmission. Foundation of all later tafsirs.",
+   "Fundamental — the mother of exegeses"
+  ],
+  "coran/Tafsir al-Qurtubi": [
+   "Tafsir focused on legal rulings (Ahkam) derived from the Quran. Very detailed on Fiqh, with the opinions of the 4 schools.",
+   "Reference in Quranic jurisprudence"
+  ],
+  "coran/Tafsir as-Sa'di": [
+   "Modern tafsir, clear and accessible. Explains the overall meaning of verses without getting lost in details. Ideal for understanding practical lessons.",
+   "Highly recommended for contemporary study"
+  ],
+  "coran/Riwayat Hafs": [
+   "The most widespread reading (Qira'a) of the Quran in the Muslim world today, transmitted from Imam Asim via Hafs. It is the one found in most printed Qurans.",
+   "Mutawatir transmission (mass) — absolutely authentic"
+  ],
+  "coran/Riwayat Warsh": [
+   "Reading widespread in North and West Africa, transmitted from Imam Nafi via Warsh. Differs from Hafs in some pronunciations, without ever changing the meaning.",
+   "Mutawatir transmission — absolutely authentic"
+  ],
+  "coran/Tafsir al-Baghawi": [
+   "Exegesis by transmission (bil-ma'thur), clear and reliable, highly appreciated for its moderation and rigor.",
+   "Reliable classical reference"
+  ],
+  "coran/Tafsir al-Jalalayn": [
+   "Concise and accessible tafsir, widely used for quickly learning the meaning of verses.",
+   "Concise and widespread"
+  ],
+  "coran/Asbab an-Nuzul (al-Wahidi)": [
+   "Reference work on the circumstances of revelation of verses, essential for understanding context.",
+   "Reference on the context of revelation"
+  ],
+  "coran/Ahkam al-Quran (al-Jassas)": [
+   "Exegesis of legal verses according to the Hanafi school, with deduction of rulings.",
+   "Hanafi legal reference"
+  ],
+  "sira/Sira Ibn Hicham": [
+   "The oldest complete biography of the Prophet ﷺ preserved, based on the work of Ibn Ishaq. Primary source of all later biographies.",
+   "Fundamental historical reference"
+  ],
+  "sira/Sira Ibn Kathir (Al-Bidaya)": [
+   "Rigorous biography that distinguishes authentic accounts from weak ones. Part of his great historical work Al-Bidaya wa an-Nihaya.",
+   "Very reliable — critical sorting of sources"
+  ],
+  "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
+   "Award-winning modern biography, clear and well organized. Won the Muslim World League prize. Ideal for discovering the life of the Prophet ﷺ.",
+   "Recommended for all — modern and accessible"
+  ],
+  "sira/Zad al-Ma'ad": [
+   "Studies the guidance of the Prophet ﷺ in all areas: worship, medicine, relationships, war. Not just a biography but a guide to prophetic living.",
+   "Masterpiece recognized by all scholars"
+  ],
+  "sira/Ash-Shifa": [
+   "Work on the qualities, character and rights of the Prophet ﷺ. A classic on the love and respect due to the Messenger of Allah.",
+   "Venerated classic of the Muslim world"
+  ],
+  "sira/Al-Bidaya wa an-Nihaya": [
+   "Great historical encyclopedia: from the creation of the world to the end of times, including the life of the Prophet ﷺ and the history of the caliphs.",
+   "Major historical reference"
+  ],
+  "sira/Ash-Shama'il al-Muhammadiyya": [
+   "Detailed description of the physical appearance, character and daily habits of the Prophet ﷺ. Collection of authentic hadiths about his person.",
+   "Authentic — by the great muhaddith Tirmidhi"
+  ],
+  "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
+   "The stories of the prophets taken ONLY from the Quran and authentic hadiths. Ibn Kathir rigorously rejects invented Israelite narrations.",
+   "THE reliable reference — avoids false stories"
+  ],
+  "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
+   "The section of his historical encyclopedia devoted to the prophets before Islam, with critical analysis of sources.",
+   "Rigorous and authenticated"
+  ],
+  "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
+   "The explanations of the Quranic verses recounting the prophets (Musa, Ibrahim, Isa...), with context and lessons.",
+   "Authentic interpretation of Quranic accounts"
+  ],
+  "hadith/Sahih al-Bukhari": [
+   "The most authentic book after the Quran. Al-Bukhari selected about 7,275 hadiths from 600,000, with the strictest verification criteria in history.",
+   "The highest degree of authenticity — absolute Sahih"
+  ],
+  "hadith/Sahih Muslim": [
+   "The second most authentic collection. Renowned for its methodical organization and the quality of its chains of transmission.",
+   "Absolute Sahih — second reference after Bukhari"
+  ],
+  "hadith/Sunan Abi Dawud": [
+   "Collection focused on legal hadiths (Ahkam). Essential for Fiqh. Contains sahih and hasan hadiths.",
+   "One of the 6 canonical books (Kutub as-Sittah)"
+  ],
+  "hadith/Jami' at-Tirmidhi": [
+   "Unique for its comments on the degree of each hadith and the opinions of the legal schools. Specifies Sahih, Hasan or Da'if.",
+   "Canonical — precious for hadith grading"
+  ],
+  "hadith/Sunan an-Nasa'i": [
+   "Renowned for rigor in narrator selection. The most demanding of the Sunan after the two Sahihs.",
+   "Canonical — great rigor"
+  ],
+  "hadith/Sunan Ibn Majah": [
+   "The sixth of the canonical books. Contains unique hadiths not found elsewhere, with variable degrees to verify.",
+   "Canonical — to cross-check with other sources"
+  ],
+  "hadith/Musnad Ahmad": [
+   "Immense collection of over 27,000 hadiths, organized by narrating Companion. A goldmine for researchers.",
+   "Vast — variable degrees, verified by al-Arnaout"
+  ],
+  "hadith/Muwatta' Malik": [
+   "The oldest preserved collection of hadiths and Fiqh. Foundation of the Maliki school. Reflects the practice of Medina.",
+   "Extremely authentic — the oldest"
+  ],
+  "hadith/Riyad as-Salihin": [
+   "Thematic collection of authentic hadiths on behavior, worship and ethics. The most popular for spiritual education.",
+   "Authentic and accessible — highly recommended"
+  ],
+  "hadith/Bulugh al-Maram": [
+   "Collection of legal hadiths with precise mention of degree and source. Reference tool for learning Fiqh through evidence.",
+   "Authenticated by the great Ibn Hajar"
+  ],
+  "hadith/Al-Adab al-Mufrad": [
+   "Bukhari's collection specifically on good manners, social behavior and everyday Muslim ethics.",
+   "Authentic — by al-Bukhari"
+  ],
+  "hadith/Nukhbat al-Fikr": [
+   "Reference manual on the science of hadith (Mustalah): how to classify, verify and understand degrees of authenticity.",
+   "Major methodological reference"
+  ],
+  "hadith/Irwa al-Ghalil": [
+   "Modern verification of thousands of hadiths with detailed and argued authenticity judgment.",
+   "Contemporary verification reference"
+  ],
+  "hadith/Sahih Ibn Khuzayma": [
+   "Collection of rigorously authentic hadiths, renowned for its great selectivity. The author was nicknamed Imam of imams.",
+   "Very authentic — high standards"
+  ],
+  "hadith/Sahih Ibn Hibban": [
+   "Vast collection of authentic hadiths organized according to a unique method by themes of faith and practice.",
+   "Authentic — recognized reference"
+  ],
+  "hadith/Mustadrak al-Hakim": [
+   "Collection of authentic hadiths according to the criteria of Bukhari and Muslim that they did not include. To cross-check with verifications.",
+   "Authentic, to verify case by case"
+  ],
+  "hadith/Sunan al-Kubra (al-Bayhaqi)": [
+   "Immense collection of legal hadiths supporting the Shafi'i school, well documented with chains.",
+   "Major reference in hadith Fiqh"
+  ],
+  "hadith/Sunan ad-Darimi": [
+   "Ancient collection of hadiths and sayings of the Companions, close to the six canonical ones in quality.",
+   "Very reliable — ancient"
+  ],
+  "hadith/Musannaf Abd ar-Razzaq": [
+   "One of the oldest collections, containing hadiths and opinions of the Companions and Successors with chains.",
+   "Ancient primary source"
+  ],
+  "hadith/Musannaf Ibn Abi Shayba": [
+   "Vast ancient collection of hadiths and legal traditions classified by themes, essential for comparative Fiqh.",
+   "Major primary source"
+  ],
+  "hadith/Al-Arba'in an-Nawawiyya": [
+   "The 40 (42) hadiths that summarize the foundations of Islam, memorized worldwide. Each hadith is a pillar.",
+   "Authentic — universal reference"
+  ],
+  "fiqh/Al-Hidaya (Hanafite)": [
+   "The reference manual of the Hanafi school, the most widespread in the world (Turkey, Central Asia, Indian subcontinent).",
+   "Pillar of the Hanafi school"
+  ],
+  "fiqh/Al-Mudawwana (Malikite)": [
+   "Founding work of the Maliki school, widespread in North and West Africa. Collects the positions of Imam Malik.",
+   "Foundation of the Maliki school"
+  ],
+  "fiqh/Al-Umm (Shafi'ite)": [
+   "The major work of Imam ash-Shafi'i, founder of legal methodology (Usul al-Fiqh). School widespread in Egypt, Southeast Asia.",
+   "Foundation of the Shafi'i school"
+  ],
+  "fiqh/Al-Mughni (Hanbalite)": [
+   "Encyclopedia of comparative Fiqh in 10 volumes. Presents the Hanbali opinion AND those of other schools with their evidence. School widespread in Arabia.",
+   "Masterpiece of comparative Fiqh"
+  ],
+  "fiqh/Al-Majmu' (Shafi'ite)": [
+   "Vast legal commentary in 23 volumes, reference for detailed Shafi'i Fiqh with comparison of schools.",
+   "Major legal encyclopedia"
+  ],
+  "fiqh/Bidayat al-Mujtahid (Malikite)": [
+   "Comparative Fiqh work that explains WHY the schools differ, going back to the evidence. Excellent for understanding divergences.",
+   "Reference in comparative Fiqh"
+  ],
+  "fiqh/Majmu' al-Fatawa": [
+   "Compilation in 37 volumes of the opinions and research of Ibn Taymiyya on all subjects: creed, Fiqh, spirituality, refutations.",
+   "Monumental reference work"
+  ],
+  "fiqh/Al-Muhalla": [
+   "Fiqh of the Zahiri school (literalist), which judges only by the apparent text of the Quran and Sunna, without analogy.",
+   "Reference of the Zahiri approach"
+  ],
+  "fiqh/I'lam al-Muwaqqi'in": [
+   "Treatise on the foundations of fatwa and the wisdom behind Islamic laws. Explains how law adapts to situations.",
+   "Reference in legal methodology"
+  ],
+  "fiqh/Al-Mabsut (as-Sarakhsi)": [
+   "Encyclopedia of Hanafi Fiqh in 30 volumes, exhaustive reference of the school.",
+   "Great Hanafi reference"
+  ],
+  "fiqh/Al-Risala (Ibn Abi Zayd)": [
+   "Clear summary of Maliki Fiqh and creed, founding text taught in North Africa.",
+   "Fundamental Maliki text"
+  ],
+  "fiqh/Minhaj at-Talibin (an-Nawawi)": [
+   "Reference manual of Shafi'i Fiqh, basis of the school's teaching.",
+   "Shafi'i pillar"
+  ],
+  "fiqh/Zad al-Mustaqni": [
+   "Concise manual of Hanbali Fiqh, widely studied and commented on in schools.",
+   "Hanbali reference"
+  ],
+  "fiqh/Al-Ashbah wa an-Naza'ir": [
+   "Work on the universal rules of Fiqh (Qawa'id) that govern legal deduction.",
+   "Reference of legal maxims"
+  ],
+  "aqida/Kitab at-Tawhid": [
+   "Fundamental work on the oneness of Allah (Tawhid) and what nullifies it. Supports each point with the Quran and Sunna.",
+   "Reference in Tawhid"
+  ],
+  "aqida/Al-Aqida al-Wasitiyya": [
+   "Clear and concise exposition of Sunni creed on Allah, His names and attributes, according to the way of the pious predecessors.",
+   "Classic of Sunni creed"
+  ],
+  "aqida/Al-Aqida at-Tahawiyya": [
+   "Summary of Sunni creed accepted by the vast majority of scholars throughout the centuries. Reference text taught everywhere.",
+   "Near-unanimous consensus of scholars"
+  ],
+  "aqida/As-Sanusiyya": [
+   "Creed treatise of the Ash'ari school, very widespread in North and West Africa. Addresses the attributes of Allah through reason and revelation.",
+   "Reference of the Ash'ari school"
+  ],
+  "aqida/Lum'at al-I'tiqad": [
+   "Short clear treatise on the Hanbali/Athari creed concerning the names and attributes of Allah.",
+   "Concise and authentic"
+  ],
+  "aqida/Sharh Usul al-I'tiqad": [
+   "Vast collection of the foundations of Sunni creed supported by the words of the Companions and Successors with chains of transmission.",
+   "Documented reference with Isnad"
+  ],
+  "aqida/Al-Ibana (al-Ash'ari)": [
+   "Exposition of Sunni creed by the founder of the Ash'ari school, returning to the way of the Salaf.",
+   "Fundamental in Aqida"
+  ],
+  "aqida/As-Sunna (Abdullah ibn Ahmad)": [
+   "Collection documenting Sunni creed through the words of the Companions and Successors with chains.",
+   "Documented with Isnad"
+  ],
+  "aqida/Sharh as-Sunna (al-Barbahari)": [
+   "Hanbali creed treatise setting out the points of the Sunna and warning against innovations.",
+   "Athari reference"
+  ],
+  "aqida/At-Tawhid (Ibn Khuzayma)": [
+   "Major work on the oneness of Allah and His attributes, supported by the Quran and authentic Sunna.",
+   "Reference in Tawhid of attributes"
+  ],
+  "akhlaq/Al-Adab al-Mufrad": [
+   "Collection of hadiths on behavior, respect for parents, kindness to neighbors, anger management, etc.",
+   "Authentic — by al-Bukhari"
+  ],
+  "akhlaq/Ihya' Ulum ad-Din": [
+   "Masterpiece on spirituality and purification of the soul. Links outward worship to inner sincerity. To be read with discernment for some weak hadiths.",
+   "Major classic — verify some hadiths"
+  ],
+  "akhlaq/Makarim al-Akhlaq": [
+   "Collection of hadiths on the noble character that the Prophet ﷺ came to perfect.",
+   "Thematic collection on ethics"
+  ],
+  "akhlaq/Kitab az-Zuhd": [
+   "Collection on detachment from the material world and piety, through the examples of the Prophet ﷺ and the Companions.",
+   "Authentic — by Imam Ahmad"
+  ],
+  "akhlaq/Riyad as-Salihin (Akhlaq)": [
+   "The chapters on behavior and ethics taken from the famous collection of authentic hadiths by an-Nawawi.",
+   "Authentic and highly recommended"
+  ],
+  "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
+   "Part of Zad al-Ma'ad devoted to prophetic medicine: natural remedies, honey, black seed, hygiene, spiritual healing.",
+   "Reference of prophetic medicine"
+  ],
+  "tibb/Zad al-Ma'ad (Tome 4)": [
+   "The volume dedicated to prophetic guidance on health, nutrition and treatment of diseases of body and heart.",
+   "Authentic and complete"
+  ],
+  "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
+   "Work by the great historian adh-Dhahabi combining hadiths on health with the medical knowledge of his time.",
+   "Complementary historical reference"
+  ],
+  "isnad/Nukhbat al-Fikr": [
+   "Fundamental manual of hadith science: classification of hadiths (Sahih, Hasan, Da'if), types of defects, verification rules.",
+   "Universal methodological reference"
+  ],
+  "isnad/Muqaddimat Ibn as-Salah": [
+   "The founding work of hadith terminology (Mustalah). All later hadith sciences refer to it.",
+   "Foundation of hadith sciences"
+  ],
+  "isnad/Tahdhib al-Kamal": [
+   "Biographical dictionary in 35 volumes of all the narrators of the 6 canonical books. Allows verification of each narrator's reliability.",
+   "Major encyclopedia of narrators"
+  ],
+  "isnad/Mizan al-I'tidal": [
+   "Critical dictionary of weak or contested narrators. Essential tool for detecting problematic hadiths.",
+   "Critical reference on narrators"
+  ],
+  "isnad/Taqrib at-Tahdhib": [
+   "Practical summary giving concise judgment on each narrator (reliable, truthful, weak...). Widely used by researchers.",
+   "Quick verification tool"
+  ],
+  "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
+   "Fundamental treatise on the rules of transmission and acceptance of hadiths, and the conditions of a reliable narrator.",
+   "Foundation of transmission science"
+  ],
+  "isnad/Irwa al-Ghalil": [
+   "Modern verification of thousands of hadiths with detailed and argued authenticity judgment.",
+   "Contemporary verification reference"
+  ],
+  "isnad/Tahqiq al-Arnaout": [
+   "Rigorous verification work of Musnad Ahmad and other great collections, with precise judgment on each hadith.",
+   "Major modern verification"
+  ],
+  "isnad/Silsilat al-Ahadith as-Sahiha": [
+   "Collection of authentic hadiths with detailed explanation of the chain and degree of authenticity of each.",
+   "Contemporary reference of sahih hadiths"
+  ]
+ }
+}

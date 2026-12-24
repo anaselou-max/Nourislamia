@@ -1,0 +1,731 @@
+{
+ "ui": {
+  "titre": "Hija na Umra",
+  "sous": "Hatua kwa hatua, kulingana na Qur'ani na Sunna sahihi",
+  "commencer": "Anza",
+  "reprendre": "Endelea kutoka hatua ya {n}",
+  "guides": "Miongozo miwili",
+  "liste": "Hatua",
+  "etape": "Hatua ya {n} kati ya {m}",
+  "suivante": "Inayofuata",
+  "precedente": "Iliyotangulia",
+  "terminer": "Maliza",
+  "masquer": "Ficha",
+  "retour": "Rudi",
+  "taille": "Kuza au punguza",
+  "ou": "Wapi",
+  "quand": "Lini",
+  "fais": "Unachofanya",
+  "evite": "Unachoepuka",
+  "dis": "Unachosema",
+  "savoir": "Mambo ya kujua",
+  "lequel": "Miqati yako ni ipi?",
+  "avis": "Rai ya wanachuoni",
+  "pratique": "Ushauri wa vitendo",
+  "voir": "Tazama tena “{t}”",
+  "source": "Vyanzo",
+  "sens": "Maana",
+  "hadith": "{l} {n}",
+  "verset": "Qur'ani {v}",
+  "sahih": "Hadithi sahihi",
+  "hasan": "Hadithi hasan",
+  "selon": "{d}, kwa mujibu wa {p}",
+  "traduit": "Maana imetafsiriwa kutoka Kiarabu kwa ajili ya Nour Islamia. Matini ya Kiarabu ndiyo rejea.",
+  "traduction": "Tafsiri ya maana: {t}.",
+  "ouvrir": "Hakiki kwenye sunnah.com",
+  "tour": "Zungusha mfano kwa kidole chako",
+  "echelle": "Mfano uliorahisishwa, bila kipimo halisi",
+  "maquette": "Mfano wa umbo wa maeneo matakatifu",
+  "annuler": "Tengua",
+  "recommencer": "Anza upya",
+  "sur": "{n} kati ya 7",
+  "sources": "Matini haya yanatoka wapi?",
+  "qui": [
+   "Mwanamume",
+   "Mwanamke"
+  ],
+  "methode": [
+   "Kila tendo linaonyesha chanzo chake: aya ya Qur'ani au hadithi. Kiguse usome matini ya Kiarabu na maana yake.",
+   "Hadithi zinatoka kwa Bukhari na Muslim, na katika vitabu vingine vinne pale mtaalamu wa hadithi alipozihesabu kuwa sahihi au hasan.",
+   "Lisilotegemea matini ya moja kwa moja limetiwa alama: “Rai ya wanachuoni” au “Ushauri wa vitendo”.",
+   "Kwa hali yako mahususi, muulize mwanachuoni."
+  ]
+ },
+ "livres": {
+  "bukhari": "Bukhari",
+  "muslim": "Muslim",
+  "nasai": "An-Nasa'i",
+  "abudawud": "Abu Dawud",
+  "tirmidhi": "At-Tirmidhi",
+  "ibnmajah": "Ibn Majah"
+ },
+ "juges": {
+  "Al-Albani": "Al-Albani",
+  "Darussalam": "toleo la Darussalam"
+ },
+ "compteurs": {
+  "tours": [
+   "Mizunguko yako saba",
+   "Mzunguko umekamilika",
+   "Mizunguko saba: tawafu yako imekamilika."
+  ],
+  "say": [
+   "Safari zako saba",
+   "Safari imekamilika",
+   "Safari saba: sai yako imekamilika."
+  ],
+  "sughra": [
+   "Jamarati ndogo",
+   "Kijiwe kimerushwa",
+   "Vijiwe saba. Sogea mbele kidogo na umwombe Allah."
+  ],
+  "wusta": [
+   "Jamarati ya kati",
+   "Kijiwe kimerushwa",
+   "Vijiwe saba. Sogea mbele kidogo na umwombe Allah."
+  ],
+  "aqaba": [
+   "Al-Aqaba",
+   "Kijiwe kimerushwa",
+   "Vijiwe saba. Ondoka bila kusimama."
+  ]
+ },
+ "lieux": {
+  "hulayfa": [
+   "Dhul-Hulaifa",
+   "Kwa wanaotoka Madina."
+  ],
+  "juhfa": [
+   "Al-Juhfa",
+   "Kwa wanaotoka Sham au Misri."
+  ],
+  "irq": [
+   "Dhatu Irq",
+   "Kwa wanaotoka Iraki."
+  ],
+  "qarn": [
+   "Qarnul-Manazil",
+   "Kwa wanaotoka Najd."
+  ],
+  "yalamlam": [
+   "Yalamlam",
+   "Kwa wanaotoka Yemeni."
+  ],
+  "kaaba": [
+   "Kaaba",
+   "Nyumba ya Allah, ambayo Waislamu wote huielekea wanaposwali."
+  ],
+  "safa": [
+   "Safa",
+   "Kilima ambapo sai huanza."
+  ],
+  "marwa": [
+   "Marwa",
+   "Kilima ambapo safari ya saba huisha."
+  ],
+  "pierre": [
+   "Jiwe Jeusi",
+   "Kwenye kona ya mashariki ya Kaaba. Kila mzunguko huanzia na kuishia hapa."
+  ],
+  "yemenite": [
+   "Kona ya Yemeni",
+   "Kona ya mwisho kabla ya Jiwe Jeusi. Huguswa kwa mkono."
+  ],
+  "hijr": [
+   "Hijr",
+   "Eneo lililo nyuma ya ukuta wa duara. Ni sehemu ya Kaaba: pita nje yake."
+  ],
+  "porte": [
+   "Mlango wa Kaaba",
+   "Karibu na Jiwe Jeusi, zaidi ya mita mbili kutoka chini."
+  ],
+  "maqamlieu": [
+   "Maqamu Ibrahim",
+   "Jiwe ambalo Ibrahim alisimama juu yake alipoijenga Kaaba, ndani ya kuba dogo la kioo."
+  ],
+  "zamzam": [
+   "Zamzam",
+   "Chemchemi iliyobubujika kwa ajili ya Hajar na Ismail. Maji yake yanapatikana msikitini kote."
+  ],
+  "reperes": [
+   "Alama za kijani",
+   "Zinaonyesha chini ya bonde la zamani. Wanaume huharakisha hatua hapo."
+  ],
+  "mecque": [
+   "Makka",
+   "Hapa unafanya Umra, kisha tawafu ya ifadha na tawafu ya kuaga."
+  ],
+  "mina": [
+   "Mina",
+   "Bonde la mahema: tarehe 8, kisha kuanzia 10 hadi 13."
+  ],
+  "muzdalifa": [
+   "Muzdalifa",
+   "Kituo cha usiku wa tarehe 9 kuamkia 10."
+  ],
+  "arafat": [
+   "Arafa",
+   "Uwanda wa tarehe 9, kiini cha Hija."
+  ],
+  "tentes": [
+   "Mahema ya Mina",
+   "Mahujaji hulala hapo. Kumbuka nambari ya kambi yako."
+  ],
+  "rahma": [
+   "Jabal ar-Rahma",
+   "Kilima cha rehema. Kukipanda hakujaamrishwa."
+  ],
+  "namira": [
+   "Msikiti wa Namira",
+   "Hotuba hutolewa hapo. Sehemu yake iko nje ya Arafa."
+  ],
+  "limites": [
+   "Mpaka wa Arafa",
+   "Umewekewa mabango. Baki ndani yake."
+  ],
+  "machar": [
+   "Al-Mash'ar al-Haram",
+   "Mahali ambapo Mtume ﷺ alisimama kumwomba Allah."
+  ],
+  "aqaba": [
+   "Al-Aqaba",
+   "Jamarati kubwa, iliyo karibu zaidi na Makka."
+  ],
+  "wusta": [
+   "Jamarati ya kati",
+   "Ya pili kati ya tatu."
+  ],
+  "sughra": [
+   "Jamarati ndogo",
+   "Ya kwanza, iliyo mbali zaidi na Makka."
+  ],
+  "verslamecque": [
+   "Makka, kushoto kwako",
+   ""
+  ],
+  "versmina": [
+   "Mina, kulia kwako",
+   ""
+  ]
+ },
+ "paroles": {
+  "omra": [
+   "Labbayka 'umratan",
+   "Nimeitika wito Wako kwa Umra."
+  ],
+  "condition": [
+   "Allahumma mahilli haythu habastani",
+   "Ewe Allah, mahali pangu pa kutoka katika ihram ni pale utakaponizuia."
+  ],
+  "talbiya": [
+   "Labbayka Allahumma labbayk, labbayka la sharika laka labbayk, innal-hamda wan-ni'mata laka wal-mulk, la sharika lak",
+   "Nimeitika wito Wako, ewe Allah, nimeitika. Nimeitika, huna mshirika, nimeitika. Hakika sifa njema, neema na ufalme ni Vyako. Huna mshirika."
+  ],
+  "entrer": [
+   "Allahummaftah li abwaba rahmatik",
+   "Ewe Allah, nifungulie milango ya rehema Yako."
+  ],
+  "sortir": [
+   "Allahumma inni as'aluka min fadhlik",
+   "Ewe Allah, nakuomba katika fadhila Zako."
+  ],
+  "takbir": [
+   "Allahu akbar",
+   "Allah ni Mkubwa zaidi."
+  ],
+  "coins": [
+   "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina adhaban-nar",
+   "Mola wetu Mlezi, tupe duniani mema, na Akhera mema, na utulinde kutokana na adhabu ya Moto!"
+  ],
+  "maqam": [
+   "Wattakhidhu min maqami Ibrahima musalla",
+   "Na alipokuwa akisimama Ibrahim pafanyeni pawe pa kusalia."
+  ],
+  "safa": [
+   "Innas-Safa wal-Marwata min sha'a'irillah.\nAbda'u bima bada'allahu bih",
+   "Hakika, vilima vya Safaa na Marwa ni katika alama za Mwenyezi Mungu.\nNaanza kwa kile ambacho Allah ameanza nacho."
+  ],
+  "dhikr": [
+   "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir. La ilaha illallahu wahdah, anjaza wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+   "Hapana mungu wa haki ila Allah peke Yake, hana mshirika. Ufalme ni Wake, sifa njema ni Zake, na Yeye ni Muweza wa kila kitu. Hapana mungu wa haki ila Allah peke Yake. Ametimiza ahadi Yake, amemnusuru mja Wake na ameyashinda makundi peke Yake."
+  ],
+  "hajj": [
+   "Labbayka Allahumma labbayka bil-hajj",
+   "Nimeitika wito Wako, ewe Allah, nimeitika kwa Hija."
+  ],
+  "arafat": [
+   "La ilaha illallah, wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli shay'in qadir",
+   "Hapana mungu wa haki ila Allah peke Yake, hana mshirika. Ufalme ni Wake, sifa njema ni Zake, na Yeye ni Muweza wa kila kitu."
+  ],
+  "egorger": [
+   "Bismillahi wallahu akbar",
+   "Kwa jina la Allah, na Allah ni Mkubwa zaidi."
+  ],
+  "retour": [
+   "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir. Ayibuna ta'ibuna 'abiduna sajiduna li Rabbina hamidun, sadaqallahu wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+   "Hapana mungu wa haki ila Allah peke Yake, hana mshirika. Ufalme ni Wake, sifa njema ni Zake, na Yeye ni Muweza wa kila kitu. Tunarejea, tukitubia, tukiabudu, tukisujudu na tukimhimidi Mola wetu. Allah ametimiza ahadi Yake, amemnusuru mja Wake na ameyashinda makundi peke Yake."
+  ]
+ },
+ "guides": {
+  "omra": {
+   "titre": "Umra",
+   "sous": "Hatua 8, ndani ya saa chache",
+   "fin": "Allah akubalie Umra yako.",
+   "etapes": [
+    {
+     "t": "Jiandae kwenye miqati",
+     "ou": "Kwenye miqati ya njia yako: mpaka usiovukwa bila ihram.",
+     "q": "Mwaka mzima, kabla ya kuingia katika ihram.",
+     "g": [
+      "Fanya kwa ajili ya Allah pekee: nia iko moyoni.",
+      "Itambue miqati ya njia yako. Ukiishi kati ya miqati na Makka, anzia nyumbani kwako.",
+      "Oga josho. Mwanamke mwenye hedhi au aliye katika damu ya uzazi pia huoga.",
+      "Mwanamume: jipake manukato mwilini ukipenda, kabla ya ihram na si baada yake. Usiyapake kwenye nguo za ihram.",
+      "Mwanamume: funga izari kiunoni, tupia rida mabegani, vaa ndala na uache kichwa wazi.",
+      "Mwanamke: baki na mavazi yako mapana ya kawaida, bila nikabu wala glavu."
+     ],
+     "n": [
+      "Ukisafiri kwa ndege, oga na uvae kabla ya kuondoka. Miqati hutangazwa ndani ya ndege: weka nia wakati huo.",
+      "Umra katika Ramadhani ina thawabu sawa na Hija.",
+      "Umra hadi Umra nyingine hufuta dhambi zilizo kati yao.",
+      "Tayari uko Makka? Toka nje ya eneo takatifu ili uingie katika ihram, kwa mfano Tan'im."
+     ]
+    },
+    {
+     "t": "Kuingia katika ihram",
+     "ou": "Kwenye miqati, si baada ya kuivuka.",
+     "q": "Unapoanza safari kuelekea Makka.",
+     "g": [
+      "Weka nia ya Umra moyoni, kisha uitamke kwa sauti wakati wa kuondoka.",
+      "Leta talbiya papo hapo na uirudie njiani kote.",
+      "Mwanamume: paza sauti.",
+      "Unahofia ugonjwa au kizuizi? Ongeza sharti lililo hapa chini."
+     ],
+     "d": [
+      "Unapoingia katika ihram",
+      "Ikiwa tu unahofia kizuizi",
+      "Mara baada ya hapo, kisha njiani kote"
+     ],
+     "n": [
+      "Ikiwa ni wakati wa swala, swali kwanza: Mtume ﷺ aliswali adhuhuri, kisha akaanza talbiya.",
+      "Rakaa mbili maalumu kwa ihram: wanachuoni wametofautiana.",
+      "Wanawake huleta talbiya kwa sauti ya chini.",
+      "Mwanamke mwenye hedhi pia huingia katika ihram, na husubiri kutoharika kwa ajili ya tawafu."
+     ]
+    },
+    {
+     "t": "Makatazo ya ihram",
+     "ou": "Mahali popote, mara unapoingia katika ihram.",
+     "q": "Hadi unapokata nywele.",
+     "g": [
+      "Tendo la ndoa, dhambi na mabishano.",
+      "Kuoa au kuolewa, kuozesha au kuposa.",
+      "Kukata au kunyoa nywele. Wanachuoni wanaongeza nywele za mwili na kucha.",
+      "Kujipaka manukato, mwilini au kwenye nguo.",
+      "Kuwinda.",
+      "Mwanamume: kufunika kichwa, kuvaa kanzu, suruali au khufu.",
+      "Mwanamke: kuvaa nikabu au glavu."
+     ],
+     "n": [
+      "Ulisahau au hukujua? Vua nguo hiyo, osha manukato na uendelee.",
+      "Umelazimika kunyoa kwa sababu ya tatizo la kichwani (kama chawa) au ugonjwa? Funga siku tatu, au lisha maskini sita, au chinja kondoo.",
+      "Kuoga, hata kichwa, na kujikinga na jua kunaruhusiwa."
+     ]
+    },
+    {
+     "t": "Kuingia Msikiti Mtakatifu",
+     "ou": "Makka, kupitia mlango wowote.",
+     "q": "Mara unapofika, mchana au usiku.",
+     "g": [
+      "Ukiweza, oga kabla ya kuingia Makka.",
+      "Tia udhu: Mtume ﷺ alianza kwa hilo, kisha akafanya tawafu.",
+      "Ingia kwa mguu wa kulia ukisema dua.",
+      "Acha talbiya na uende moja kwa moja kwenye tawafu."
+     ],
+     "d": [
+      "Unapoingia msikitini"
+     ],
+     "n": [
+      "Kuacha talbiya unapoingia eneo takatifu au unapoanza tawafu: rai zote mbili zipo.",
+      "Mbele ya Kaaba hakuna maneno maalumu yaliyothibiti. Mwombe Allah kwa maneno yako."
+     ]
+    },
+    {
+     "t": "Tawafu",
+     "ou": "Kuizunguka Kaaba.",
+     "q": "Mara unapoingia, ukiwa na udhu.",
+     "g": [
+      "Mwanamume: pitisha rida chini ya kwapa la kulia na uitupe juu ya bega la kushoto.",
+      "Ukielekea Jiwe Jeusi, sema “Allahu akbar”. Libusu au liguse; ikishindikana, liashirie kwa mbali.",
+      "Tembea ukiiweka Kaaba kushoto kwako na ufanye mizunguko saba, kila mmoja kutoka Jiwe Jeusi hadi Jiwe Jeusi.",
+      "Mwanamume: harakisha hatua katika mizunguko mitatu ya kwanza, kisha tembea kawaida.",
+      "Pita nje ya Hijr, ukuta wa duara: ni sehemu ya Kaaba.",
+      "Gusa Kona ya Yemeni kwa mkono, ukiweza.",
+      "Kati ya kona hiyo na Jiwe Jeusi, sema “Rabbana atina…”.",
+      "Muda uliobaki, mwombe Allah kwa maneno yako na useme mema tu."
+     ],
+     "d": [
+      "Kila unapopita mbele ya Jiwe Jeusi",
+      "Kati ya Kona ya Yemeni na Jiwe Jeusi"
+     ],
+     "n": [
+      "Kuna msongamano? Ashiria kwa mkono na usimsukume mtu yeyote: kubusu Jiwe Jeusi si lazima.",
+      "Wewe ni mgonjwa au umechoka sana? Kiti cha magurudumu kinaruhusiwa.",
+      "Una shaka kuhusu idadi ya mizunguko? Chukua idadi ndogo zaidi.",
+      "Swala imeanza? Swali, kisha endelea kutoka pale ulipoishia.",
+      "Wanawake hubaki wamefunika mabega na hawaharakishi hatua."
+     ]
+    },
+    {
+     "t": "Maqamu Ibrahim na Zamzam",
+     "ou": "Nyuma ya Maqamu Ibrahim, au mahali pengine msikitini.",
+     "q": "Mara baada ya mzunguko wa saba.",
+     "g": [
+      "Funika tena mabega yako yote mawili.",
+      "Nenda kwenye Maqamu Ibrahim ukisoma aya yake.",
+      "Yaweke kati yako na Kaaba, kisha swali rakaa mbili: Al-Kafirun, kisha Al-Ikhlas.",
+      "Hakuna nafasi? Swali mbali zaidi, hata nje ya msikiti.",
+      "Kunywa maji ya Zamzam.",
+      "Rudi uguse Jiwe Jeusi ukiweza, kisha nenda Safa."
+     ],
+     "d": [
+      "Unapoelekea Maqamu Ibrahim"
+     ],
+     "n": []
+    },
+    {
+     "t": "Sai",
+     "ou": "Kati ya Safa na Marwa, kando ya msikiti.",
+     "q": "Mara baada ya Zamzam.",
+     "g": [
+      "Unapokaribia Safa, soma aya, kisha sema: “Naanza kwa kile ambacho Allah ameanza nacho.”",
+      "Panda hadi uione Kaaba, ielekee na uinue mikono.",
+      "Sema “Allahu akbar”, kisha maneno yaliyo hapa chini, mara tatu. Kati yake, omba dua kwa maneno yako.",
+      "Tembea kuelekea Marwa. Mwanamume: harakisha hatua kati ya alama mbili za kijani.",
+      "Ukiwa Marwa, fanya kama ulivyofanya Safa.",
+      "Kwenda huhesabiwa moja, kurudi huhesabiwa mbili. Ya saba huishia Marwa."
+     ],
+     "d": [
+      "Unapokaribia Safa",
+      "Safa na Marwa, mara tatu"
+     ],
+     "n": [
+      "Njia hii ni ya Hajar: aliipita mara saba akitafuta msaada kwa ajili ya mwanawe Ismail.",
+      "Kuwa na udhu hapa kunapendekezwa, lakini si lazima kwa wanachuoni wengi.",
+      "Wanawake hutembea kawaida, hata kati ya alama mbili."
+     ]
+    },
+    {
+     "t": "Kukata nywele",
+     "ou": "Kwa kinyozi karibu na Marwa, au mahali unapokaa.",
+     "q": "Baada ya safari ya saba.",
+     "g": [
+      "Mwanamume: nyoa kichwa, ndilo bora zaidi, au punguza nywele zote.",
+      "Anza upande wa kulia.",
+      "Mwanamke: punguza nywele tu.",
+      "Umra yako imekamilika: ihram imeisha na kila kitu ni halali tena."
+     ],
+     "d": [
+      "Unapotoka msikitini"
+     ],
+     "n": [
+      "Unafanya Hija mara baada ya hapo? Punguza tu, na uache kunyoa kwa ajili ya tarehe 10.",
+      "Kwa wanawake, urefu wa ncha ya kidole unatosha."
+     ]
+    }
+   ]
+  },
+  "hajj": {
+   "titre": "Hija",
+   "sous": "Hatua 9, kuanzia tarehe 8 hadi 13 Dhul-Hijja",
+   "fin": "Allah akubalie Hija yako.",
+   "etapes": [
+    {
+     "t": "Kabla ya kuondoka",
+     "ou": "Nyumbani kwako, kisha Makka.",
+     "q": "Kabla ya tarehe 8 Dhul-Hijja.",
+     "g": [
+      "Hakikisha una uwezo: Hija ni faradhi mara moja maishani.",
+      "Ondoka kwa ajili ya Allah pekee, ukiwa na masurufu ya kutosha safari nzima.",
+      "Chagua Hija ya tamattu: Umra, kisha Hija. Mtume ﷺ aliwaagiza hivyo Masahaba wake waliokuja bila mnyama wa kuchinja.",
+      "Fanya Umra, punguza nywele na ubaki bila ihram hadi tarehe 8."
+     ],
+     "n": [
+      "Kuna njia nyingine mbili: qiran, Umra na Hija katika ihram moja, na ifrad, Hija pekee.",
+      "Mwanamke husafiri na maharimu. Kwenda na kundi salama: wanachuoni wametofautiana.",
+      "Kibali rasmi ni cha lazima. Jiandikishe kupitia njia rasmi ya nchi yako.",
+      "Anayehiji bila tendo la ndoa wala dhambi, hurudi kama siku aliyozaliwa."
+     ]
+    },
+    {
+     "t": "Tarehe 8, Mina",
+     "ou": "Katika bonde la Mina, karibu na Makka.",
+     "q": "Tarehe 8 Dhul-Hijja, kabla ya adhuhuri.",
+     "g": [
+      "Mahali unapokaa, oga na uvae tena nguo za ihram.",
+      "Weka nia ya Hija, itamke, kisha anza tena talbiya.",
+      "Nenda Mina na uswali hapo swala tano: adhuhuri, alasiri, magharibi, isha, kisha alfajiri.",
+      "Punguza swala za rakaa nne ziwe rakaa mbili.",
+      "Lala Mina na usubiri jua lichomoze."
+     ],
+     "d": [
+      "Unapoingia katika ihram",
+      "Mara baada ya hapo, kisha hadi vijiwe vya tarehe 10"
+     ],
+     "n": [
+      "Makatazo ya ihram yanaanza tena.",
+      "Ukiwa Mina, kila swala huswaliwa kwa wakati wake, bila kuunganisha."
+     ]
+    },
+    {
+     "t": "Tarehe 9, Arafa",
+     "ou": "Katika uwanda wa Arafa, ndani ya mabango.",
+     "q": "Tarehe 9, hadi jua lizame.",
+     "g": [
+      "Jua likichomoza, ondoka kwenda Arafa ukileta talbiya au “Allahu akbar”.",
+      "Baada ya adhuhuri, sikiliza hotuba, kisha swali adhuhuri na alasiri mfululizo: adhana moja, iqama mbili.",
+      "Elekea kibla, inua mikono na umwombe Allah hadi jua lizame.",
+      "Kaa popote upendapo katika uwanda: kupanda kilima hakujaamrishwa.",
+      "Usiondoke hadi jua lizame kabisa."
+     ],
+     "d": [
+      "Mara kwa mara, kati ya dua zako mwenyewe"
+     ],
+     "n": [
+      "Bila Arafa hakuna Hija. Kuwepo hapo kabla ya alfajiri ya tarehe 10 kunatosha ili Hija isikupite.",
+      "Hakuna siku ambayo Allah huwaacha huru watu wengi zaidi kutoka Motoni.",
+      "Haji hafungi siku hiyo: Mtume ﷺ alikunywa maziwa hapo.",
+      "Adhuhuri na alasiri hupunguzwa na kuwa rakaa mbili kila moja.",
+      "Sehemu ya Msikiti wa Namira iko nje ya Arafa: fuata mabango."
+     ]
+    },
+    {
+     "t": "Usiku wa Muzdalifa",
+     "ou": "Muzdalifa, kati ya Arafa na Mina.",
+     "q": "Kuanzia kuzama kwa jua hadi alfajiri ya tarehe 10.",
+     "g": [
+      "Ondoka Arafa kwa utulivu.",
+      "Ukifika, swali magharibi kisha isha pamoja: rakaa tatu, kisha mbili.",
+      "Lala hadi alfajiri na uswali swala ya alfajiri mara tu alfajiri inapoingia.",
+      "Elekea kibla na umwombe Allah hadi kupambazuke vizuri.",
+      "Okota vijiwe saba, vidogo vya kutosha kurushwa kwa ncha za vidole.",
+      "Ondoka kwenda Mina kabla jua halijachomoza."
+     ],
+     "n": [
+      "Walio dhaifu wanaweza kuondoka usiku. Wanachuoni wanaongeza wanaowasindikiza.",
+      "Muzdalifa yote ni mahali pa kusimama.",
+      "Katika bonde la Muhassir, harakisha hatua kidogo."
+     ]
+    },
+    {
+     "t": "Tarehe 10, vijiwe saba",
+     "ou": "Mina, mbele ya jamarati ya Al-Aqaba, iliyo karibu zaidi na Makka.",
+     "q": "Tarehe 10, wakati wa dhuha.",
+     "g": [
+      "Rudia talbiya hadi kwenye jamarati, kisha iache.",
+      "Simama Makka ikiwa kushoto kwako na Mina kulia kwako.",
+      "Rusha vijiwe saba, kimoja baada ya kingine, ukisema “Allahu akbar” kwa kila kimoja.",
+      "Ondoka bila kusimama."
+     ],
+     "d": [
+      "Kwa kila kijiwe"
+     ],
+     "n": [
+      "Umechelewa kwa sababu ya msongamano? Kurusha jioni hakuna tatizo.",
+      "Usivuke mipaka: si mawe makubwa wala viatu.",
+      "Siku hiyo ni jamarati moja tu. Mbili nyingine huanza tarehe 11.",
+      "Huna nguvu za kurusha? Mtu mwingine anaweza kurusha kwa niaba yako, baada ya kurusha vyake."
+     ]
+    },
+    {
+     "t": "Tarehe 10, kuchinja na nywele",
+     "ou": "Mina, au ndani ya eneo takatifu.",
+     "q": "Baada ya vijiwe.",
+     "g": [
+      "Toa kondoo, au sehemu ya saba ya ngamia au ng'ombe.",
+      "Sema “Bismillah, Allahu akbar” wakati wa kuchinja, au mwachie mtu mwingine achinje.",
+      "Kula katika nyama hiyo na uwalishe maskini.",
+      "Mwanamume: nyoa kichwa, ndilo bora zaidi, au punguza nywele zote. Mwanamke: punguza tu.",
+      "Vaa tena nguo zako: kila kitu ni halali tena, isipokuwa tendo la ndoa."
+     ],
+     "d": [
+      "Wakati wa kuchinja"
+     ],
+     "n": [
+      "Huna uwezo? Funga siku tatu wakati wa Hija na siku saba baada ya kurudi.",
+      "Vijiwe, kuchinja, nywele, tawafu: kubadilisha mpangilio hakuna tatizo.",
+      "Kuchinja ni wajibu kwa tamattu na qiran, si kwa ifrad.",
+      "Njia rahisi zaidi ni kununua kuponi ya kuchinja kutoka taasisi rasmi."
+     ]
+    },
+    {
+     "t": "Tawafu ya ifadha",
+     "ou": "Kwenye Kaaba, kisha kati ya Safa na Marwa.",
+     "q": "Tarehe 10, au siku zinazofuata.",
+     "g": [
+      "Fanya mizunguko saba kama katika Umra, ukitembea kawaida.",
+      "Swali rakaa mbili na unywe Zamzam.",
+      "Kisha fanya sai ya Hija.",
+      "Ihram imeisha kabisa: kila kitu ni halali tena.",
+      "Rudi kulala Mina."
+     ],
+     "n": [
+      "Mwanamke mwenye hedhi husubiri kutoharika: bila tawafu hii Hija haijakamilika.",
+      "Umeunganisha Umra na Hija katika ihram moja? Sai moja inatosha, ikiwa imeshafanywa."
+     ]
+    },
+    {
+     "t": "Siku za Mina",
+     "ou": "Mina, mbele ya jamarati tatu.",
+     "q": "Tarehe 11 na 12, na 13 ukibaki.",
+     "g": [
+      "Lala Mina usiku huu.",
+      "Subiri jua lipinduke ndipo urushe.",
+      "Rusha vijiwe saba kwenye jamarati ndogo, kisha ya kati, kisha Al-Aqaba, ukisema “Allahu akbar” kwa kila kimoja.",
+      "Baada ya mbili za kwanza, sogea mbele kidogo, elekea kibla na uombe dua kwa muda mrefu. Baada ya Al-Aqaba, ondoka.",
+      "Unaweza kuondoka tarehe 12, au kubaki hadi 13."
+     ],
+     "d": [
+      "Kwa kila kijiwe"
+     ],
+     "n": [
+      "Ili kuondoka tarehe 12, toka Mina kabla jua halijazama.",
+      "Hizi ni siku za kula, kunywa na kumkumbuka Allah."
+     ]
+    },
+    {
+     "t": "Tawafu ya kuaga",
+     "ou": "Kwenye Kaaba.",
+     "q": "Kabla tu ya kuondoka Makka.",
+     "g": [
+      "Fanya mizunguko saba: tendo lako la mwisho Makka liwe kwenye Kaaba.",
+      "Swali rakaa mbili, kisha uondoke."
+     ],
+     "d": [
+      "Njiani kurudi, baada ya “Allahu akbar” mara tatu"
+     ],
+     "n": [
+      "Mwanamke mwenye hedhi amesamehewa hilo.",
+      "Kuzuru msikiti wa Mtume ﷺ Madina kunapendekezwa, lakini si sehemu ya Hija."
+     ]
+    }
+   ]
+  }
+ },
+ "sens": {
+  "intention": "Hakika matendo ni kwa nia tu, na kila mtu atapata kile alichonuia.",
+  "pur": "Anayehiji kwa ajili ya Allah, bila tendo la ndoa wala dhambi, hurudi kama siku aliyozaliwa na mama yake.",
+  "expiation": "Umra hadi Umra nyingine ni kafara ya dhambi zilizo kati yao, na Hija iliyokubaliwa haina malipo ila Pepo.",
+  "ramadan": "Umra katika Ramadhani ni sawa na Hija, au Hija pamoja nami.",
+  "unefois": "“Enyi watu, Allah amewafaradhishia Hija, basi hijini.” Mtu mmoja akauliza: “Je, kila mwaka, ewe Mtume wa Allah?” Akanyamaza, na mtu yule akarudia mara tatu. Kisha Mtume wa Allah ﷺ akasema: “Lau ningesema ndiyo, ingekuwa wajibu, na msingeweza.”",
+  "exemple": "Jifunzeni ibada zenu za Hija, kwani sijui, huenda sitahiji tena baada ya Hija yangu hii.",
+  "mahram": "“Mwanamke asisafiri ila pamoja na maharimu.” … “Na mke wangu anataka kuhiji.” Akasema: “Nenda pamoja naye.”",
+  "miqat": "Mtume ﷺ aliwawekea watu wa Madina Dhul-Hulaifa, watu wa Sham Al-Juhfa, watu wa Najd Qarnul-Manazil, na watu wa Yemeni Yalamlam. Mahali hapa ni kwa ajili yao, na kwa wengine wanaopita hapo wakikusudia Hija na Umra. Anayeishi karibu zaidi huanzia alipo, na watu wa Makka huanzia Makka.",
+  "cinq": "Mtume wa Allah ﷺ aliwawekea watu wa Madina Dhul-Hulaifa, watu wa Sham na Misri Al-Juhfa, watu wa Iraki Dhatu Irq, watu wa Najd Qarn, na watu wa Yemeni Yalamlam.",
+  "ghusl": "(Asma alikuwa ametoka tu kujifungua, akatuma aulizwe:) “Nifanye nini?” Akasema: “Oga, jifunge kitambaa na uingie katika ihram.”",
+  "lave_regles": "(Kwa Aisha, aliyekuwa na hedhi:) “Hili ni jambo ambalo Allah amewaandikia mabinti wa Adam. Oga, kisha uingie katika ihram kwa ajili ya Hija.”",
+  "lave": "Alimwona Mtume ﷺ akivua nguo zake ili aingie katika ihram, kisha akaoga.",
+  "parfum": "(Aisha:) Nilikuwa nikimpaka Mtume wa Allah ﷺ manukato kwa ajili ya ihram yake anapoingia katika ihram, na anapotoka katika ihram, kabla ya kuizunguka Nyumba.",
+  "izar": "Mtume ﷺ aliondoka Madina baada ya kuchana nywele, kujipaka mafuta na kuvaa izari na rida yake, yeye na Masahaba wake.",
+  "habits": "Asivae kanzu, wala kilemba, wala suruali, wala joho lenye kofia, wala khufu. Asiyepata ndala tu ndiye anaweza kuvaa khufu, na azikate chini ya vifundo vya miguu. Na msivae nguo yoyote iliyoguswa na zafarani au wars.",
+  "niqab": "Mwanamke aliye katika ihram havai nikabu wala glavu.",
+  "monture": "Mtume ﷺ alianza talbiya mnyama wake aliposimama wima.",
+  "priere": "Mtume wa Allah ﷺ aliswali adhuhuri Dhul-Hulaifa … Kisha akapanda mnyama wake, na alipompandisha Al-Baida, akaanza talbiya ya Hija.",
+  "formule": "Nilimsikia Mtume wa Allah ﷺ akisema: “Nimeitika wito Wako kwa Umra na Hija.”",
+  "condition": "Hiji na uweke sharti. Sema: “Ewe Allah, mahali pangu pa kutoka katika ihram ni pale utakaponizuia.”",
+  "talbiya": "Nimeitika wito Wako, ewe Allah, nimeitika. Nimeitika, huna mshirika, nimeitika. Hakika sifa njema, neema na ufalme ni Vyako. Huna mshirika.",
+  "voix": "Jibril ﷺ alinijia na kuniamuru niwaamuru Masahaba wangu na walio pamoja nami wapaze sauti zao kwa talbiya.",
+  "regles": "Fanya yote anayofanya haji, ila usiizunguke Nyumba hadi utoharike.",
+  "mariage": "Aliye katika ihram haoi, haozeshi na haposi.",
+  "tete": "(Kuhusu mtu aliyekufa akiwa katika ihram:) Msimpake manukato na msimfunike kichwa, kwani atafufuliwa Siku ya Kiyama akileta talbiya.",
+  "fidya": "“Huenda chawa wako wanakusumbua?” Akasema: “Ndiyo, ewe Mtume wa Allah.” Mtume wa Allah ﷺ akasema: “Nyoa kichwa chako, na ufunge siku tatu, au ulishe maskini sita, au uchinje kondoo.”",
+  "ignorance": "Osha manukato uliyo nayo mara tatu, vua joho lako, na ufanye katika Umra yako unachofanya katika Hija yako.",
+  "laver": "(Abu Ayyub anaonyesha jinsi Mtume ﷺ alivyokuwa akiosha kichwa akiwa katika ihram:) Alipitisha mikono yake kichwani mbele na nyuma, akasema: “Hivi ndivyo nilivyomwona akifanya.”",
+  "ombre": "(Wakati wa kurusha vijiwe:) Mwingine aliinua nguo yake juu ya kichwa cha Mtume wa Allah ﷺ ili kumkinga na jua.",
+  "arrivee": "Ibn Umar alipoingia mpaka wa eneo takatifu, aliacha talbiya. Alilala Dhi Tuwa, akaswali alfajiri hapo na kuoga. Alisimulia kwamba Nabii wa Allah ﷺ alikuwa akifanya hivyo.",
+  "droite": "Mtume ﷺ alipenda kuanza na kulia, kadiri alivyoweza, katika mambo yake yote: anapojitoharisha, anapochana nywele na anapovaa viatu.",
+  "mosquee": "Mmoja wenu anapoingia msikitini, aseme: “Ewe Allah, nifungulie milango ya rehema Yako.” Na anapotoka, aseme: “Ewe Allah, nakuomba katika fadhila Zako.”",
+  "ablutions": "Jambo la kwanza alilofanya Mtume ﷺ alipofika ni kutia udhu, kisha tawafu.",
+  "epaule": "Mtume wa Allah ﷺ na Masahaba wake walifanya Umra kutoka Al-Ji'rana. Waliharakisha hatua kuizunguka Nyumba, shuka zao zikiwa zimepitishwa chini ya makwapa na kutupwa juu ya bega la kushoto.",
+  "pierre": "(Umar, mbele ya Jiwe Jeusi:) Najua kuwa wewe ni jiwe, hudhuru wala hunufaishi. Lau nisingemwona Mtume ﷺ akikubusu, nisingekubusu.",
+  "toucher": "Nilimwona Mtume wa Allah ﷺ akiligusa na kulibusu.",
+  "signe": "Mtume ﷺ aliizunguka Nyumba akiwa juu ya ngamia. Kila alipofika kwenye kona, aliiashiria kwa kitu alichokuwa nacho na kusema “Allahu akbar”.",
+  "depart": "Alipofika Makka, alikwenda kwenye Jiwe Jeusi na kuligusa, kisha akaelekea kulia kwake. Aliharakisha hatua katika mizunguko mitatu na akatembea katika minne.",
+  "ramal": "Nilimwona Mtume wa Allah ﷺ, alipofika Makka, akigusa kona nyeusi mwanzoni mwa tawafu, kisha akaharakisha hatua katika mizunguko mitatu kati ya saba.",
+  "coins": "Sikumwona Mtume ﷺ akigusa Nyumba ila kona mbili za upande wa Yemeni.",
+  "hijr": "Nilimuuliza Mtume ﷺ kama ukuta huo ni sehemu ya Nyumba. Akasema: “Ndiyo.”",
+  "entrecoins": "Nilimsikia Mtume wa Allah ﷺ akisema kati ya kona mbili: “Mola wetu Mlezi, tupe duniani mema, na Akhera mema, na utulinde kutokana na adhabu ya Moto!”",
+  "parole": "Tawafu kuizunguka Nyumba ni kama swala, ila mnazungumza ndani yake. Anayezungumza ndani yake, asizungumze ila mema.",
+  "porte": "(Umm Salama:) Nilimlalamikia Mtume wa Allah ﷺ kwamba mimi ni mgonjwa. Akasema: “Fanya tawafu nyuma ya watu, ukiwa umepanda mnyama.”",
+  "epaules": "Mmoja wenu asiswali katika nguo moja bila kuwa na chochote mabegani mwake.",
+  "maqam": "Kisha akaenda kwenye Maqamu Ibrahim, alayhis salam, akasoma: “Na alipokuwa akisimama Ibrahim pafanyeni pawe pa kusalia.” … Akayaweka maqamu kati yake na Nyumba … Katika rakaa mbili alikuwa akisoma sura Al-Ikhlas na Al-Kafirun.",
+  "sourates": "Mtume wa Allah ﷺ alisoma katika rakaa mbili za tawafu sura mbili za ikhlasi: Al-Kafirun na Al-Ikhlas.",
+  "dehors": "(Umm Salama:) Hakuswali hadi alipotoka.",
+  "zamzam": "Hayo yana baraka. Ni chakula kinachoshibisha.",
+  "boire": "(Ibn Abbas:) Nilimpa Mtume wa Allah ﷺ maji ya Zamzam, akayanywa akiwa amesimama.",
+  "retour_pierre": "Kisha akarudi kwenye kona na kuigusa, kisha akatoka mlangoni kuelekea Safa.",
+  "safa": "Alipokaribia Safa, alisoma: “Hakika, vilima vya Safaa na Marwa ni katika alama za Mwenyezi Mungu.” na akasema: “Naanza kwa kile ambacho Allah ameanza nacho.” … Alianza na Safa na akaipanda hadi akaiona Nyumba. Alielekea kibla, akatangaza upweke wa Allah na ukubwa Wake.",
+  "safa_dhikr": "“Hapana mungu wa haki ila Allah peke Yake, hana mshirika. Ufalme ni Wake, sifa njema ni Zake, na Yeye ni Muweza wa kila kitu. Hapana mungu wa haki ila Allah peke Yake. Ametimiza ahadi Yake, amemnusuru mja Wake na ameyashinda makundi peke Yake.” … Kisha akaomba dua kati yake, na akasema hivyo mara tatu.",
+  "mains": "Alikwenda Safa na kuipanda hadi akaiona Nyumba. Aliinua mikono, akamhimidi Allah na akaomba alichotaka.",
+  "vallee": "Kisha akashuka kuelekea Marwa. Alipofika chini ya bonde, aliharakisha hatua. Mlima ulipoanza, alitembea hadi akafika Marwa, na akafanya hapo kama alivyofanya Safa.",
+  "fin_marwa": "… hadi safari yake ya mwisho ilipoishia Marwa.",
+  "sept": "Alikwenda Safa na akafanya safari saba kati ya Safa na Marwa.",
+  "hajar": "Alifanya hivyo mara saba. Ibn Abbas alisema kuwa Mtume ﷺ alisema: “Ndiyo maana watu hutembea kati ya vilima hivi viwili.”",
+  "raser": "“Ewe Allah, warehemu wanaonyoa kichwa.” Wakasema: “Na wanaopunguza, ewe Mtume wa Allah?” Akasema: “Ewe Allah, warehemu wanaonyoa kichwa.” Wakasema: “Na wanaopunguza, ewe Mtume wa Allah?” Akasema: “Na wanaopunguza.”",
+  "cote": "Mtume wa Allah ﷺ alikuja Mina, akarusha vijiwe kwenye jamarati, kisha akarudi kambini kwake na kuchinja. Kisha akamwambia kinyozi: “Chukua,” akionyesha upande wake wa kulia, kisha wa kushoto.",
+  "femmes": "Wanawake hawalazimiki kunyoa kichwa; wao hupunguza tu.",
+  "levee": "Aliwaamuru Masahaba wake waizunguke Nyumba na waende kati ya Safa na Marwa, kisha watoke katika ihram kwa kunyoa au kupunguza.",
+  "raccourcir": "Yeyote kati yenu ambaye hakuleta mnyama wa kuchinja, aizunguke Nyumba, kisha Safa na Marwa, apunguze nywele na atoke katika ihram, kisha aingie katika ihram kwa ajili ya Hija.",
+  "formes": "(Aisha:) Miongoni mwetu kulikuwa na walioingia katika ihram kwa Umra, wengine kwa Hija na Umra, na wengine kwa Hija. Mtume wa Allah ﷺ aliingia katika ihram kwa Hija. Walioingia kwa Hija, au waliounganisha zote mbili, hawakutoka katika ihram hadi siku ya kuchinja.",
+  "tamattu": "Tokeni katika ihram kwa kuizunguka Nyumba na kwenda kati ya Safa na Marwa, punguzeni nywele na mbaki hivyo. Ikifika tarehe 8, ingieni katika ihram kwa ajili ya Hija, na mfanye mliyokuja nayo kuwa tamattu.",
+  "mina": "Ilipofika tarehe 8, walielekea Mina na wakaingia katika ihram kwa ajili ya Hija. Mtume wa Allah ﷺ alipanda mnyama na akaswali hapo adhuhuri, alasiri, magharibi, isha na alfajiri. Kisha akasubiri kidogo hadi jua likachomoza.",
+  "labbayk_hajj": "Tulikuja pamoja na Mtume wa Allah ﷺ tukisema: “Nimeitika wito Wako, ewe Allah, nimeitika kwa Hija.”",
+  "deux": "Mtume wa Allah ﷺ aliswali rakaa mbili Mina, na Abu Bakr na Umar pia, na Uthman mwanzoni mwa ukhalifa wake.",
+  "chemin": "“Mlikuwa mkifanya nini siku hii pamoja na Mtume wa Allah ﷺ?” Akasema: “Mmoja alileta talbiya wala hakukemewa, na mwingine alileta takbira wala hakukemewa.”",
+  "arafat": "Jua lilipopinduka, aliamuru Al-Qaswa atandikwe, akaja chini ya bonde na kuwahutubia watu … Kisha adhana na iqama zikatolewa na akaswali adhuhuri. Iqama ikatolewa tena na akaswali alasiri, bila kuswali chochote kati yao.",
+  "station": "Alielekea kibla na akabaki amesimama hadi jua lilipozama, manjano yakapungua kidogo na duara lake likatoweka.",
+  "nombre": "Mtume wa Allah ﷺ aliunganisha magharibi na isha Muzdalifa, bila swala kati yao. Aliswali magharibi rakaa tatu na isha rakaa mbili.",
+  "tanim": "Mtume ﷺ alimwamuru ampakie Aisha nyuma yake na amfanyishe Umra kutoka Tan'im.",
+  "bismillah": "Na akasema: “Kwa jina la Allah, na Allah ni Mkubwa zaidi.”",
+  "toute": "Nimesimama hapa, na Arafa yote ni mahali pa kusimama. Nimesimama hapa, na Muzdalifa yote ni mahali pa kusimama.",
+  "leve": "Nilikuwa nimepanda nyuma ya Mtume ﷺ huko Arafa. Aliinua mikono yake kuomba dua.",
+  "coeur": "Hija ni Arafa. Atakayeuwahi usiku wa Arafa kabla ya alfajiri ya usiku wa Muzdalifa, Hija yake imekamilika.",
+  "jeune": "Siku ya Arafa, watu walitofautiana mbele yake kama Mtume ﷺ alikuwa amefunga. Wengine walisema amefunga, wengine walisema hakufunga. Basi akampelekea bakuli la maziwa akiwa juu ya ngamia wake, naye akayanywa.",
+  "affranchi": "Hakuna siku ambayo Allah huwaacha huru waja wengi zaidi kutoka Motoni kuliko siku ya Arafa.",
+  "dhikr": "Anayesema mara mia kwa siku: “Hapana mungu wa haki ila Allah peke Yake, hana mshirika. Ufalme ni Wake, sifa njema ni Zake, na Yeye ni Muweza wa kila kitu.”, atapata malipo sawa na kuwaacha huru watumwa kumi.",
+  "calme": "Enyi watu, tulieni, kwani wema haupo katika kuharakisha.",
+  "muzdalifa": "Alipofika Muzdalifa, aliswali hapo magharibi na isha kwa adhana moja na iqama mbili, bila kuswali chochote kati yao … Kisha Mtume wa Allah ﷺ alijilaza hadi alfajiri, na akaswali alfajiri asubuhi ilipombainikia, kwa adhana moja na iqama moja.",
+  "machar": "Alikwenda Al-Mash'ar al-Haram na kuelekea kibla. Alimwomba Allah, akatangaza ukubwa Wake na upweke Wake, na akabaki amesimama hadi kulipopambazuka vizuri. Kisha akaondoka kabla jua halijachomoza.",
+  "avant_soleil": "Mtume ﷺ alifanya kinyume chao na akaondoka kabla jua halijachomoza.",
+  "faibles": "Abdullah bin Umar aliwatanguliza walio dhaifu katika familia yake. Walisimama usiku kwenye Al-Mash'ar al-Haram, Muzdalifa, wakimkumbuka Allah kadiri walivyoweza … Mtume wa Allah ﷺ aliwapa ruhusa hiyo.",
+  "cailloux": "“Rusheni vijiwe kama hivi.” Kisha akasema: “Enyi watu, jihadharini na kuvuka mipaka katika dini.”",
+  "muhassir": "Alipofika chini ya bonde la Muhassir, alimharakisha mnyama wake kidogo.",
+  "jusqua": "Mtume ﷺ alimpakia Al-Fadhl nyuma yake, na Al-Fadhl alieleza kwamba hakuacha kuleta talbiya hadi aliporusha vijiwe kwenye jamarati.",
+  "place": "Alihiji pamoja na Ibn Mas'ud na akamwona akirusha vijiwe saba kwenye jamarati kubwa, Nyumba ikiwa kushoto kwake na Mina kulia kwake. Kisha akasema: “Hapa ndipo aliposimama yule aliyeteremshiwa sura Al-Baqara.”",
+  "takbir": "Alikwenda kwenye jamarati iliyo karibu na mti na akairushia vijiwe saba, akileta takbira kwa kila kimoja: vijiwe vidogo kama vile vinavyorushwa kwa ncha za vidole.",
+  "sans_arret": "Kisha alikuwa akirusha vijiwe kwenye jamarati ya Al-Aqaba kutoka chini ya bonde, bila kusimama hapo.",
+  "soir": "“Nimerusha baada ya jioni kuingia.” Akasema: “Hakuna tatizo.”",
+  "heure": "Mtume wa Allah ﷺ alirusha vijiwe kwenye jamarati siku ya kuchinja wakati wa dhuha. Ama siku zilizofuata, baada ya jua kupinduka.",
+  "sept_part": "Tulichinja pamoja na Mtume wa Allah ﷺ mwaka wa Hudaibiya, ngamia kwa watu saba na ng'ombe kwa watu saba.",
+  "egorger": "Mtume ﷺ alichinja kondoo dume wawili wenye pembe, weupe na weusi. Aliwachinja kwa mkono wake, akasema “Bismillah” na “Allahu akbar”, na akaweka mguu wake kando ya shingo zao.",
+  "deleguer": "Kisha akampa Ali waliobaki, naye akawachinja. Alimshirikisha katika uchinjaji wake.",
+  "manger": "“Kuleni na mchukue akiba.” Basi tukala na tukachukua akiba.",
+  "mouton": "(Ibn Abbas, kuhusu kuchinja kwa tamattu:) Kondoo anatosha.",
+  "ordre": "“Sikujua, nimenyoa kabla ya kuchinja.” Akasema: “Chinja, hakuna tatizo.” Mwingine akaja na kusema: “Sikujua, nimechinja kabla ya kurusha vijiwe.” Akasema: “Rusha, hakuna tatizo.” Siku hiyo, kwa kila kilichotangulizwa au kucheleweshwa, alijibu: “Fanya, hakuna tatizo.”",
+  "ifada": "Kisha Mtume wa Allah ﷺ alipanda mnyama kwenda kwenye Nyumba, na akaswali adhuhuri Makka.",
+  "sansramal": "Mtume ﷺ hakuharakisha hatua katika mizunguko saba ya tawafu ya ifadha.",
+  "saihajj": "(Ibn Abbas:) Tulipomaliza ibada, tulikuja kuizunguka Nyumba na kwenda kati ya Safa na Marwa, na Hija yetu ikakamilika.",
+  "unsai": "Ama waliounganisha Hija na Umra, walifanya tawafu moja tu (kati ya Safa na Marwa).",
+  "levee2": "Alichinja wanyama wake siku ya kuchinja, akaenda kwenye Nyumba na kufanya tawafu. Kisha kila kilichokuwa haramu kwa sababu ya ihram kikawa halali tena.",
+  "safiyya": "(Safiyya) alipata hedhi. Nilimwambia Mtume wa Allah ﷺ, akauliza: “Je, atatuzuia?” Ikasemwa: “Ameshafanya tawafu ya ifadha.” Akasema: “Basi hapana.”",
+  "seau": "Aliwaendea wana wa Abdul-Muttalib waliokuwa wakigawa maji ya Zamzam … Wakampa ndoo, naye akanywa humo.",
+  "nuits": "Al-Abbas bin Abdul-Muttalib alimwomba Mtume wa Allah ﷺ ruhusa ya kulala Makka usiku wa Mina, kwa sababu ya kazi yake ya kuwanywesha mahujaji maji, naye akampa ruhusa.",
+  "zenith": "Tulikuwa tukisubiri wakati, na jua linapopinduka, turushe vijiwe.",
+  "trois": "Alirusha vijiwe saba kwenye jamarati iliyo karibu zaidi, akileta takbira baada ya kila kimoja. Kisha akasogea mbele hadi mahali tambarare, akasimama muda mrefu akielekea kibla, akaomba dua na kuinua mikono. Kisha akarusha ya kati, akachukua upande wa kushoto hadi mahali tambarare, akasimama muda mrefu akielekea kibla, akaomba dua na kuinua mikono. Kisha akarusha jamarati ya Al-Aqaba kutoka chini ya bonde, bila kusimama hapo, kisha akaondoka. Alisema: “Hivi ndivyo nilivyomwona Mtume ﷺ akifanya.”",
+  "jours": "Siku za Tashriq ni siku za kula na kunywa.",
+  "adieu": "Mtu yeyote asiondoke hadi tendo lake la mwisho liwe kwenye Nyumba.",
+  "dispense": "Watu waliamrishwa tendo lao la mwisho liwe kwenye Nyumba, lakini mwanamke mwenye hedhi alipewa nafuu.",
+  "medine": "Safari haifungwi ila kwenda misikiti mitatu: Msikiti Mtakatifu, msikiti wa Mtume ﷺ na Msikiti wa Al-Aqsa.",
+  "retour": "Anaporudi kutoka vitani, Hija au Umra, Mtume wa Allah ﷺ alisema “Allahu akbar” mara tatu kwenye kila mwinuko, kisha akasema: “Hapana mungu wa haki ila Allah peke Yake, hana mshirika. Ufalme ni Wake, sifa njema ni Zake, na Yeye ni Muweza wa kila kitu. Tunarejea, tukitubia, tukiabudu, tukisujudu na tukimhimidi Mola wetu. Allah ametimiza ahadi Yake, amemnusuru mja Wake na ameyashinda makundi peke Yake.”"
+ }
+}

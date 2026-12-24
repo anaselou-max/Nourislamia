@@ -1,0 +1,731 @@
+{
+ "ui": {
+  "titre": "Hac ve Umre",
+  "sous": "Adım adım, Kur'an'a ve sahih Sünnet'e göre",
+  "commencer": "Başla",
+  "reprendre": "{n}. adımdan devam et",
+  "guides": "İki rehber",
+  "liste": "Adımlar",
+  "etape": "Adım {n} / {m}",
+  "suivante": "Sonraki adım",
+  "precedente": "Önceki adım",
+  "terminer": "Bitir",
+  "masquer": "Gizle",
+  "retour": "Geri",
+  "taille": "Büyüt veya küçült",
+  "ou": "Nerede",
+  "quand": "Ne zaman",
+  "fais": "Yapacaklarınız",
+  "evite": "Kaçınacaklarınız",
+  "dis": "Söyleyecekleriniz",
+  "savoir": "Bilmeniz gerekenler",
+  "lequel": "Sizin mikatınız hangisi?",
+  "avis": "Âlimlerin görüşü",
+  "pratique": "Pratik öneri",
+  "voir": "“{t}” adımına yeniden bak",
+  "source": "Kaynaklar",
+  "sens": "Anlamı",
+  "hadith": "{l} {n}",
+  "verset": "Kur'an {v}",
+  "sahih": "Sahih hadis",
+  "hasan": "Hasen hadis",
+  "selon": "{d}, değerlendirme: {p}",
+  "traduit": "Anlam, Arapçadan Nour Islamia için çevrilmiştir. Esas olan Arapça metindir.",
+  "traduction": "Meal: {t}.",
+  "ouvrir": "sunnah.com'da kontrol edin",
+  "tour": "Maketi parmağınızla çevirin",
+  "echelle": "Sadeleştirilmiş maket, ölçekli değildir",
+  "maquette": "Kutsal yerlerin üç boyutlu maketi",
+  "annuler": "Geri al",
+  "recommencer": "Baştan başla",
+  "sur": "{n} / 7",
+  "sources": "Bu metinler nereden geliyor?",
+  "qui": [
+   "Erkek",
+   "Kadın"
+  ],
+  "methode": [
+   "Her amelin kaynağı gösterilir: Kur'an'dan bir ayet veya bir hadis. Arapça metni ve anlamını okumak için ona dokunun.",
+   "Hadisler Buhârî ve Müslim'dendir; bir hadis âlimi sahih veya hasen saydığında diğer dört kitaptan da alınmıştır.",
+   "Doğrudan bir metne dayanmayanlar işaretlenmiştir: “Âlimlerin görüşü” veya “Pratik öneri”.",
+   "Özel durumunuz için bir âlime danışın."
+  ]
+ },
+ "livres": {
+  "bukhari": "Buhârî",
+  "muslim": "Müslim",
+  "nasai": "Nesâî",
+  "abudawud": "Ebû Dâvûd",
+  "tirmidhi": "Tirmizî",
+  "ibnmajah": "İbn Mâce"
+ },
+ "juges": {
+  "Al-Albani": "el-Elbânî",
+  "Darussalam": "Dârüsselâm baskısı"
+ },
+ "compteurs": {
+  "tours": [
+   "Yedi şavtınız",
+   "Şavt tamamlandı",
+   "Yedi şavt: tavafınız tamamlandı."
+  ],
+  "say": [
+   "Sa'yin yedi şavtı",
+   "Şavt tamamlandı",
+   "Yedi şavt: sa'yiniz tamamlandı."
+  ],
+  "sughra": [
+   "Küçük cemre",
+   "Taş atıldı",
+   "Yedi taş. Biraz ilerleyin ve Allah'a dua edin."
+  ],
+  "wusta": [
+   "Orta cemre",
+   "Taş atıldı",
+   "Yedi taş. Biraz ilerleyin ve Allah'a dua edin."
+  ],
+  "aqaba": [
+   "Akabe",
+   "Taş atıldı",
+   "Yedi taş. Durmadan ayrılın."
+  ]
+ },
+ "lieux": {
+  "hulayfa": [
+   "Zülhuleyfe",
+   "Medine'den gelenler için."
+  ],
+  "juhfa": [
+   "Cuhfe",
+   "Suriye'den veya Mısır'dan gelenler için."
+  ],
+  "irq": [
+   "Zâtüırk",
+   "Irak'tan gelenler için."
+  ],
+  "qarn": [
+   "Karnülmenâzil",
+   "Necid'den gelenler için."
+  ],
+  "yalamlam": [
+   "Yelemlem",
+   "Yemen'den gelenler için."
+  ],
+  "kaaba": [
+   "Kâbe",
+   "Allah'ın evi; bütün Müslümanlar namazı ona yönelerek kılar."
+  ],
+  "safa": [
+   "Safa",
+   "Sa'yin başladığı tepe."
+  ],
+  "marwa": [
+   "Merve",
+   "Yedinci şavtın bittiği tepe."
+  ],
+  "pierre": [
+   "Hacerülesved",
+   "Kâbe'nin doğu köşesinde. Her şavt burada başlar ve burada biter."
+  ],
+  "yemenite": [
+   "Rükn-i Yemânî",
+   "Hacerülesved'den önceki son köşe. Elle dokunulur."
+  ],
+  "hijr": [
+   "Hicr",
+   "Yarım daire duvarın arkasındaki alan. Kâbe'nin bir parçasıdır: dışından geçin."
+  ],
+  "porte": [
+   "Kâbe'nin kapısı",
+   "Hacerülesved'in yanında, yerden iki metreden yüksekte."
+  ],
+  "maqamlieu": [
+   "Makam-ı İbrâhim",
+   "İbrâhim'in Kâbe'yi yaparken üzerinde durduğu taş, küçük bir cam kubbenin içinde."
+  ],
+  "zamzam": [
+   "Zemzem",
+   "Hacer ve İsmâil için fışkıran kaynak. Suyu mescidin her yerinde bulunur."
+  ],
+  "reperes": [
+   "Yeşil işaretler",
+   "Eski vadinin tabanını gösterir. Erkekler burada adımlarını hızlandırır."
+  ],
+  "mecque": [
+   "Mekke",
+   "Umreyi burada yaparsınız, sonra ifâza tavafını ve veda tavafını."
+  ],
+  "mina": [
+   "Mina",
+   "Çadırlar vadisi: ayın 8'inde, sonra 10'undan 13'üne kadar."
+  ],
+  "muzdalifa": [
+   "Müzdelife",
+   "9'unu 10'una bağlayan gecenin durağı."
+  ],
+  "arafat": [
+   "Arafat",
+   "9. günün ovası, haccın özü."
+  ],
+  "tentes": [
+   "Mina çadırları",
+   "Hacılar burada uyur. Kampınızın numarasını aklınızda tutun."
+  ],
+  "rahma": [
+   "Rahmet Dağı",
+   "Rahmet tepesi. Üzerine çıkmak gerekmez."
+  ],
+  "namira": [
+   "Nemire Mescidi",
+   "Hutbe burada okunur. Bir bölümü Arafat'ın dışındadır."
+  ],
+  "limites": [
+   "Arafat sınırı",
+   "Levhalarla gösterilmiştir. İçinde kalın."
+  ],
+  "machar": [
+   "Meş'ar-i Harâm",
+   "Peygamber'in ﷺ Allah'a dua etmek için durduğu yer."
+  ],
+  "aqaba": [
+   "Akabe",
+   "Büyük cemre, Mekke'ye en yakın olanı."
+  ],
+  "wusta": [
+   "Orta cemre",
+   "Üçünün ikincisi."
+  ],
+  "sughra": [
+   "Küçük cemre",
+   "İlki, Mekke'ye en uzak olanı."
+  ],
+  "verslamecque": [
+   "Mekke, solunuzda",
+   ""
+  ],
+  "versmina": [
+   "Mina, sağınızda",
+   ""
+  ]
+ },
+ "paroles": {
+  "omra": [
+   "Lebbeyke umraten",
+   "Umre için buyur, emrindeyim."
+  ],
+  "condition": [
+   "Allâhumme mehillî haysü habestenî",
+   "Allah'ım! İhramdan çıkacağım yer, beni alıkoyduğun yerdir."
+  ],
+  "talbiya": [
+   "Lebbeyk Allâhumme lebbeyk, lebbeyke lâ şerîke leke lebbeyk, inne'l-hamde ve'n-ni'mete leke ve'l-mülk, lâ şerîke lek",
+   "Buyur Allah'ım, emrindeyim, buyur. Buyur, senin ortağın yoktur, buyur. Hamd, nimet ve mülk senindir. Senin ortağın yoktur."
+  ],
+  "entrer": [
+   "Allâhümmeftah lî ebvâbe rahmetik",
+   "Allah'ım! Bana rahmetinin kapılarını aç."
+  ],
+  "sortir": [
+   "Allâhümme innî es'elüke min fadlik",
+   "Allah'ım! Senden lütfunu isterim."
+  ],
+  "takbir": [
+   "Allâhu ekber",
+   "Allah en büyüktür."
+  ],
+  "coins": [
+   "Rabbenâ âtinâ fi'd-dünyâ haseneten ve fi'l-âhirati haseneten ve kınâ azâbe'n-nâr",
+   "Ey Rabbimiz! «Bize dünyada da iyilik ver, âhirette de iyilik ver. Bizi Cehennem azâbından koru!»"
+  ],
+  "maqam": [
+   "Vettehizû min makâmi İbrâhîme musallâ",
+   "siz de İbrâhim'in makamından bir namaz yeri edinin"
+  ],
+  "safa": [
+   "İnne's-Safâ ve'l-Mervete min şeâirillâh.\nEbdeü bimâ bedeallâhu bih",
+   "Şüphe yok ki, Safa ile Merve Allah'ın koyduğu nişanlardandır.\nAllah'ın başladığı ile başlıyorum."
+  ],
+  "dhikr": [
+   "Lâ ilâhe illallâhu vahdehû lâ şerîke leh, lehü'l-mülkü ve lehü'l-hamdü ve hüve alâ külli şey'in kadîr. Lâ ilâhe illallâhu vahdeh, enceze va'deh, ve nasara abdeh, ve hezeme'l-ahzâbe vahdeh",
+   "Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir. Allah'tan başka ilah yoktur, O tektir. Vaadini yerine getirdi, kuluna yardım etti ve birleşik orduları tek başına bozguna uğrattı."
+  ],
+  "hajj": [
+   "Lebbeyk Allâhumme lebbeyke bi'l-hac",
+   "Buyur Allah'ım, hac için emrindeyim."
+  ],
+  "arafat": [
+   "Lâ ilâhe illallâh, vahdehû lâ şerîke leh, lehü'l-mülkü ve lehü'l-hamd, ve hüve alâ külli şey'in kadîr",
+   "Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir."
+  ],
+  "egorger": [
+   "Bismillâhi vallâhu ekber",
+   "Allah'ın adıyla, Allah en büyüktür."
+  ],
+  "retour": [
+   "Lâ ilâhe illallâhu vahdehû lâ şerîke leh, lehü'l-mülkü ve lehü'l-hamdü ve hüve alâ külli şey'in kadîr. Âyibûne tâibûne âbidûne sâcidûne li-Rabbinâ hâmidûn, sadakallâhu va'deh, ve nasara abdeh, ve hezeme'l-ahzâbe vahdeh",
+   "Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir. Dönüyoruz; tövbe ederek, ibadet ederek, secde ederek ve Rabbimize hamdederek. Allah vaadini yerine getirdi, kuluna yardım etti ve birleşik orduları tek başına bozguna uğrattı."
+  ]
+ },
+ "guides": {
+  "omra": {
+   "titre": "Umre",
+   "sous": "8 adım, birkaç saat içinde",
+   "fin": "Allah umrenizi kabul etsin.",
+   "etapes": [
+    {
+     "t": "Mikatta hazırlık",
+     "ou": "Yolunuzun mikatında: ihramsız geçilmeyen sınır.",
+     "q": "Bütün yıl, ihrama girmeden önce.",
+     "g": [
+      "Bunu yalnız Allah için yapın: niyet kalptedir.",
+      "Yolunuzun mikatını öğrenin. Mikat ile Mekke arasında oturuyorsanız evinizden başlayın.",
+      "Gusledin. Âdet gören veya lohusa olan kadın da gusleder.",
+      "Erkek: isterseniz bedeninize koku sürün; ihramdan önce, sonra değil. İhram kumaşlarına koku sürmeyin.",
+      "Erkek: izarı belinize bağlayın, ridayı omuzlarınıza alın, terlik giyin ve başınızı açık bırakın.",
+      "Kadın: her zamanki bol kıyafetinizi giymeye devam edin; peçe ve eldiven olmadan."
+     ],
+     "n": [
+      "Uçakta gidiyorsanız yola çıkmadan önce guslünüzü alıp giyinin. Mikat uçakta anons edilir: o anda niyet edin.",
+      "Ramazanda yapılan umrenin sevabı hacca denktir.",
+      "Bir umre, sonraki umreye kadar olan günahları siler.",
+      "Zaten Mekke'de misiniz? İhrama girmek için harem bölgesinin dışına çıkın, örneğin Ten'îm'e."
+     ]
+    },
+    {
+     "t": "İhrama girmek",
+     "ou": "Mikatta, geçtikten sonra değil.",
+     "q": "Mekke'ye doğru yola koyulduğunuz an.",
+     "g": [
+      "Umreye kalbinizle niyet edin, sonra yola koyulurken bunu duyulur bir sesle söyleyin.",
+      "Hemen telbiye getirin ve yol boyunca tekrarlayın.",
+      "Erkek: sesinizi yükseltin.",
+      "Hastalıktan veya bir engelden mi korkuyorsunuz? Aşağıdaki şartı ekleyin."
+     ],
+     "d": [
+      "İhrama girerken",
+      "Yalnız bir engelden korkuyorsanız",
+      "Hemen ardından, sonra yol boyunca"
+     ],
+     "n": [
+      "Namaz vakti girdiyse önce namazı kılın: Peygamber ﷺ öğleyi kıldı, sonra telbiyeye başladı.",
+      "İhrama özel iki rek'at: âlimler bu konuda görüş ayrılığı içindedir.",
+      "Kadınlar telbiyeyi alçak sesle getirir.",
+      "Âdet gören kadın yine de ihrama girer, tavaf için temizlenmeyi bekler."
+     ]
+    },
+    {
+     "t": "İhram yasakları",
+     "ou": "Her yerde, ihrama girdiğiniz andan itibaren.",
+     "q": "Saçlar kesilinceye kadar.",
+     "g": [
+      "Cinsel ilişki, günahlar ve tartışmalar.",
+      "Evlenmek, evlendirmek veya evlilik teklif etmek.",
+      "Saç kesmek veya tıraş etmek. Âlimler vücut kıllarını ve tırnakları da ekler.",
+      "Bedene veya elbiseye koku sürmek.",
+      "Avlanmak.",
+      "Erkek: başı örtmek; gömlek, pantolon veya mest giymek.",
+      "Kadın: peçe veya eldiven takmak."
+     ],
+     "n": [
+      "Unuttunuz mu veya bilmiyor muydunuz? Elbiseyi çıkarın, kokuyu yıkayın ve devam edin.",
+      "Başınızdaki bir rahatsızlık (örneğin bit) veya bir hastalık yüzünden tıraş olmak zorunda mı kaldınız? Üç gün oruç tutun veya altı yoksulu doyurun ya da bir koyun kurban edin.",
+      "Baş dahil yıkanmak ve güneşten gölgelenmek caizdir."
+     ]
+    },
+    {
+     "t": "Mescid-i Harâm'a girmek",
+     "ou": "Mekke'de, herhangi bir kapıdan.",
+     "q": "Varır varmaz, gündüz veya gece.",
+     "g": [
+      "Mümkünse Mekke'ye girmeden önce yıkanın.",
+      "Abdest alın: Peygamber ﷺ bununla başladı, sonra tavaf etti.",
+      "Duayı okuyarak sağ ayakla girin.",
+      "Telbiyeyi kesin ve doğrudan tavafa gidin."
+     ],
+     "d": [
+      "Mescide girerken"
+     ],
+     "n": [
+      "Telbiyeyi harem sınırına girerken veya tavafa başlarken kesmek: iki görüş de vardır.",
+      "Kâbe'nin önünde söylenecek, sabit olmuş özel bir söz yoktur. Allah'tan kendi sözlerinizle isteyin."
+     ]
+    },
+    {
+     "t": "Tavaf",
+     "ou": "Kâbe'nin etrafında.",
+     "q": "Girer girmez, abdestli olarak.",
+     "g": [
+      "Erkek: ridayı sağ koltuğunuzun altından geçirip sol omzunuzun üzerine atın.",
+      "Hacerülesved'in karşısında “Allâhu ekber” deyin. Onu öpün veya dokunun; olmazsa uzaktan işaret edin.",
+      "Kâbe solunuzda kalacak şekilde yürüyün ve her biri Hacerülesved'den Hacerülesved'e yedi şavt yapın.",
+      "Erkek: ilk üç şavtta adımlarınızı hızlandırın, sonra normal yürüyün.",
+      "Hicr'in, yani yarım daire duvarın dışından geçin: o Kâbe'nin bir parçasıdır.",
+      "Mümkünse Rükn-i Yemânî'ye elle dokunun.",
+      "Bu köşe ile Hacerülesved arasında “Rabbenâ âtinâ…” okuyun.",
+      "Kalan sürede Allah'a kendi sözlerinizle dua edin ve yalnız hayır söyleyin."
+     ],
+     "d": [
+      "Hacerülesved'in önünden her geçişte",
+      "Rükn-i Yemânî ile Hacerülesved arasında"
+     ],
+     "n": [
+      "Kalabalık mı? Elinizle işaret edin ve kimseyi itmeyin: Hacerülesved'i öpmek zorunlu değildir.",
+      "Hasta mısınız veya çok mu yorgunsunuz? Tekerlekli sandalye caizdir.",
+      "Şavt sayısında şüpheye mi düştünüz? En düşük sayıyı esas alın.",
+      "Namaz mı başladı? Namazı kılın, sonra kaldığınız yerden devam edin.",
+      "Kadınlar omuzlarını örtülü tutar ve adımlarını hızlandırmaz."
+     ]
+    },
+    {
+     "t": "Makam-ı İbrâhim ve Zemzem",
+     "ou": "Makam-ı İbrâhim'in arkasında veya mescidin başka bir yerinde.",
+     "q": "Yedinci şavttan hemen sonra.",
+     "g": [
+      "İki omzunuzu yeniden örtün.",
+      "Ayeti okuyarak Makam-ı İbrâhim'e gidin.",
+      "Onu Kâbe ile aranıza alın, sonra iki rek'at kılın: Kâfirûn, ardından İhlâs.",
+      "Yer yok mu? Daha uzakta kılın, mescidin dışında bile olur.",
+      "Zemzem suyundan için.",
+      "Mümkünse dönüp Hacerülesved'e dokunun, sonra Safa'ya gidin."
+     ],
+     "d": [
+      "Makam-ı İbrâhim'e giderken"
+     ],
+     "n": []
+    },
+    {
+     "t": "Sa'y",
+     "ou": "Safa ile Merve arasında, mescidin yanında.",
+     "q": "Zemzem'den hemen sonra.",
+     "g": [
+      "Safa'ya yaklaşırken ayeti okuyun, sonra şöyle deyin: “Allah'ın başladığı ile başlıyorum.”",
+      "Kâbe'yi görünceye kadar çıkın, ona dönün ve ellerinizi kaldırın.",
+      "“Allâhu ekber” deyin, sonra aşağıdaki sözleri üç kez söyleyin. Aralarında kendi sözlerinizle dua edin.",
+      "Merve'ye yürüyün. Erkek: iki yeşil işaret arasında adımlarınızı hızlandırın.",
+      "Merve'de Safa'daki gibi yapın.",
+      "Gidiş bir, dönüş iki sayılır. Yedincisi Merve'de biter."
+     ],
+     "d": [
+      "Safa'ya yaklaşırken",
+      "Safa'da ve Merve'de, üç kez"
+     ],
+     "n": [
+      "Bu yol Hacer'in yoludur: oğlu İsmâil için yardım ararken onu yedi kez kat etti.",
+      "Burada abdestli olmak müstehaptır, ancak âlimlerin çoğuna göre zorunlu değildir.",
+      "Kadınlar iki işaret arasında da normal yürür."
+     ]
+    },
+    {
+     "t": "Saçları kesmek",
+     "ou": "Merve yakınındaki bir berberde veya kaldığınız yerde.",
+     "q": "Yedinci şavttan sonra.",
+     "g": [
+      "Erkek: başınızı tıraş edin, en iyisi budur, ya da saçınızın tamamını kısaltın.",
+      "Sağ taraftan başlayın.",
+      "Kadın: saçınızı yalnızca kısaltın.",
+      "Umreniz tamamlandı: ihram sona erdi ve her şey yeniden helaldir."
+     ],
+     "d": [
+      "Mescitten çıkarken"
+     ],
+     "n": [
+      "Hemen ardından hac mı yapacaksınız? Yalnız kısaltın ve tıraşı ayın 10'una bırakın.",
+      "Kadınlar için bir parmak ucu kadarı yeterlidir."
+     ]
+    }
+   ]
+  },
+  "hajj": {
+   "titre": "Hac",
+   "sous": "9 adım, 8 Zilhicce'den 13 Zilhicce'ye",
+   "fin": "Allah haccınızı kabul etsin.",
+   "etapes": [
+    {
+     "t": "Yola çıkmadan önce",
+     "ou": "Evinizde, sonra Mekke'de.",
+     "q": "8 Zilhicce'den önce.",
+     "g": [
+      "Gücünüzün yettiğinden emin olun: hac ömürde bir kez farzdır.",
+      "Yalnız Allah için, bütün yolculuğa yetecek azıkla yola çıkın.",
+      "Temettu haccını seçin: önce umre, sonra hac. Peygamber ﷺ, kurbanlık getirmeyen sahâbîlerinden bunu istedi.",
+      "Umreyi yapın, saçınızı kısaltın ve ayın 8'ine kadar ihramsız kalın."
+     ],
+     "n": [
+      "İki yol daha vardır: kıran, tek ihramla umre ve hac; ifrad, yalnız hac.",
+      "Kadın bir mahremiyle yolculuk eder. Güvenli bir grupla gitmek: âlimler bu konuda görüş ayrılığı içindedir.",
+      "Resmî izin zorunludur. Ülkenizin resmî kanalından kaydolun.",
+      "Cinsel ilişkiden ve günahtan uzak durarak hacceden, doğduğu günkü gibi döner."
+     ]
+    },
+    {
+     "t": "8. gün, Mina'da",
+     "ou": "Mina vadisinde, Mekke'nin yakınında.",
+     "q": "8 Zilhicce, öğleden önce.",
+     "g": [
+      "Kaldığınız yerde gusledin ve ihramı yeniden giyin.",
+      "Hacca niyet edin, bunu söyleyin, sonra telbiyeye yeniden başlayın.",
+      "Mina'ya gidin ve orada beş vakti kılın: öğle, ikindi, akşam, yatsı, sonra sabah.",
+      "Dört rek'atlı namazları iki rek'ata indirin.",
+      "Geceyi Mina'da geçirin ve güneşin doğmasını bekleyin."
+     ],
+     "d": [
+      "İhrama girerken",
+      "Hemen ardından, sonra 10. gün taş atılıncaya kadar"
+     ],
+     "n": [
+      "İhram yasakları yeniden geçerlidir.",
+      "Mina'da her namaz, birleştirilmeden kendi vaktinde kılınır."
+     ]
+    },
+    {
+     "t": "9. gün, Arafat'ta",
+     "ou": "Arafat ovasında, levhaların içinde.",
+     "q": "9. gün, güneş batıncaya kadar.",
+     "g": [
+      "Güneş doğunca telbiye veya “Allâhu ekber” getirerek Arafat'a doğru yola çıkın.",
+      "Öğleden sonra hutbeyi dinleyin, ardından öğle ve ikindiyi birlikte kılın: bir ezan, iki kamet.",
+      "Kıbleye dönün, ellerinizi kaldırın ve güneş batıncaya kadar Allah'a dua edin.",
+      "Ovada nerede isterseniz orada kalın: tepeye çıkmak gerekmez.",
+      "Ancak güneş tamamen battıktan sonra ayrılın."
+     ],
+     "d": [
+      "Sık sık, kendi dualarınızın arasında"
+     ],
+     "n": [
+      "Arafat olmadan hac olmaz. 10. günün fecrinden önce orada bulunmak, haccın kaçmaması için yeterlidir.",
+      "Allah'ın cehennemden daha çok kimseyi azat ettiği başka bir gün yoktur.",
+      "Hacı o gün oruç tutmaz: Peygamber ﷺ orada süt içti.",
+      "Öğle ve ikindi ikişer rek'at kılınır.",
+      "Nemire Mescidi'nin bir bölümü Arafat'ın dışındadır: levhaları izleyin."
+     ]
+    },
+    {
+     "t": "Müzdelife gecesi",
+     "ou": "Müzdelife'de, Arafat ile Mina arasında.",
+     "q": "Gün batımından 10. günün fecrine kadar.",
+     "g": [
+      "Arafat'tan sükûnetle ayrılın.",
+      "Varınca akşamı, ardından yatsıyı birlikte kılın: üç rek'at, sonra iki.",
+      "Fecre kadar uyuyun ve sabah namazını fecir doğar doğmaz kılın.",
+      "Kıbleye dönün ve ortalık iyice aydınlanıncaya kadar Allah'a dua edin.",
+      "Parmak uçlarıyla atılacak kadar küçük yedi taş toplayın.",
+      "Güneş doğmadan önce Mina'ya doğru yola çıkın."
+     ],
+     "n": [
+      "Zayıf olanlar gece ayrılabilir. Âlimler onlara eşlik edenleri de ekler.",
+      "Müzdelife'nin tamamı vakfe yeridir.",
+      "Muhassir vadisinde adımlarınızı biraz hızlandırın."
+     ]
+    },
+    {
+     "t": "10. gün, yedi taş",
+     "ou": "Mina'da, Akabe cemresinin önünde; Mekke'ye en yakın olanı.",
+     "q": "10. gün, kuşluk vakti.",
+     "g": [
+      "Cemreye varıncaya kadar telbiyeyi tekrarlayın, sonra kesin.",
+      "Mekke solunuzda, Mina sağınızda kalacak şekilde durun.",
+      "Yedi taşı teker teker atın ve her birinde “Allâhu ekber” deyin.",
+      "Durmadan ayrılın."
+     ],
+     "d": [
+      "Her taşta"
+     ],
+     "n": [
+      "Kalabalık yüzünden geciktiniz mi? Akşam atmakta sakınca yoktur.",
+      "Aşırıya kaçmayın: ne iri taş ne terlik.",
+      "O gün yalnız bir cemre. Diğer ikisi 11. gün başlar.",
+      "Taş atamayacak kadar zayıf mısınız? Bir başkası, kendi taşlarını attıktan sonra sizin yerinize atabilir."
+     ]
+    },
+    {
+     "t": "10. gün, kurban ve saç",
+     "ou": "Mina'da veya harem bölgesinde.",
+     "q": "Taşlardan sonra.",
+     "g": [
+      "Bir koyun veya bir devenin ya da sığırın yedide birini kurban edin.",
+      "Keserken “Bismillâh, Allâhu ekber” deyin veya kesimi başkasına bırakın.",
+      "Ondan yiyin ve yoksullara yedirin.",
+      "Erkek: başınızı tıraş edin, en iyisi budur, ya da saçınızın tamamını kısaltın. Kadın: yalnız kısaltın.",
+      "Kıyafetlerinizi yeniden giyin: cinsel ilişki dışında her şey yeniden helaldir."
+     ],
+     "d": [
+      "Kesim sırasında"
+     ],
+     "n": [
+      "Gücünüz yetmiyor mu? Hacda üç, döndükten sonra yedi gün oruç tutun.",
+      "Taşlar, kurban, saç, tavaf: sırayı değiştirmekte sakınca yoktur.",
+      "Kurban temettu ve kıranda vaciptir, ifradda değildir.",
+      "En kolayı, resmî kuruluşlardan kurban fişi almaktır."
+     ]
+    },
+    {
+     "t": "İfâza tavafı",
+     "ou": "Kâbe'de, sonra Safa ile Merve arasında.",
+     "q": "10. gün veya sonraki günler.",
+     "g": [
+      "Umredeki gibi yedi şavt yapın, normal yürüyerek.",
+      "İki rek'at kılın ve Zemzem için.",
+      "Sonra haccın sa'yini yapın.",
+      "İhram tamamen sona erdi: her şey yeniden helaldir.",
+      "Uyumak için Mina'ya dönün."
+     ],
+     "n": [
+      "Âdet gören kadın temizlenmeyi bekler: bu tavaf olmadan hac tamamlanmaz.",
+      "Umre ile haccı tek ihramda mı birleştirdiniz? Daha önce yapıldıysa tek sa'y yeterlidir."
+     ]
+    },
+    {
+     "t": "Mina günleri",
+     "ou": "Mina'da, üç cemrenin önünde.",
+     "q": "11. ve 12. gün; kalırsanız 13. gün de.",
+     "g": [
+      "Bu geceleri Mina'da geçirin.",
+      "Taş atmak için güneşin tepe noktasından batıya kaymasını bekleyin.",
+      "Küçük cemreye yedi taş atın, sonra ortadakine, sonra Akabe'ye; her birinde “Allâhu ekber” deyin.",
+      "İlk ikisinden sonra biraz ilerleyin, kıbleye dönün ve uzun uzun dua edin. Akabe'den sonra ayrılın.",
+      "12. gün ayrılabilir veya 13. güne kadar kalabilirsiniz."
+     ],
+     "d": [
+      "Her taşta"
+     ],
+     "n": [
+      "12. gün ayrılmak için güneş batmadan Mina'dan çıkın.",
+      "Bunlar yeme, içme ve Allah'ı anma günleridir."
+     ]
+    },
+    {
+     "t": "Veda tavafı",
+     "ou": "Kâbe'de.",
+     "q": "Mekke'den ayrılmadan hemen önce.",
+     "g": [
+      "Yedi şavt yapın: Mekke'deki son ameliniz Kâbe'de olsun.",
+      "İki rek'at kılın, sonra yola çıkın."
+     ],
+     "d": [
+      "Dönüş yolunda, üç kez “Allâhu ekber” dedikten sonra"
+     ],
+     "n": [
+      "Âdet gören kadın bundan muaftır.",
+      "Medine'de Peygamber'in ﷺ mescidini ziyaret etmek müstehaptır, ancak haccın bir parçası değildir."
+     ]
+    }
+   ]
+  }
+ },
+ "sens": {
+  "intention": "Ameller ancak niyetlere göredir ve herkes için yalnız niyet ettiği vardır.",
+  "pur": "Kim Allah için, cinsel ilişkiden ve günahtan uzak durarak haccederse annesinin onu doğurduğu günkü gibi döner.",
+  "expiation": "Umre, sonraki umreye kadar olan günahlara kefarettir; makbul haccın karşılığı ise ancak cennettir.",
+  "ramadan": "Ramazanda umre, bir hacca veya benimle yapılan bir hacca denktir.",
+  "unefois": "“Ey insanlar! Allah size haccı farz kıldı, öyleyse haccedin.” Bir adam sordu: “Her yıl mı, ey Allah'ın Resulü?” O sustu; adam bunu üç kez tekrarladı. Sonra Resulullah ﷺ şöyle buyurdu: “Evet deseydim farz olurdu ve buna güç yetiremezdiniz.”",
+  "exemple": "Hac ibadetlerinizi alıp öğrenin; çünkü bilmiyorum, belki bu haccımdan sonra bir daha hac yapamam.",
+  "mahram": "“Kadın ancak bir mahremiyle yolculuk etsin.” … “Eşim de hac yapmak istiyor.” Buyurdu: “Onunla birlikte çık.”",
+  "miqat": "Peygamber ﷺ Medineliler için Zülhuleyfe'yi, Şamlılar için Cuhfe'yi, Necidliler için Karnülmenâzil'i ve Yemenliler için Yelemlem'i belirledi. Bu yerler onlar içindir; başka yerlerden hac ve umre niyetiyle buralardan geçenler için de öyledir. Daha yakında oturan bulunduğu yerden, Mekkeliler Mekke'den başlar.",
+  "cinq": "Resulullah ﷺ Medineliler için Zülhuleyfe'yi, Şam ve Mısırlılar için Cuhfe'yi, Iraklılar için Zâtüırk'ı, Necidliler için Karn'ı, Yemenliler için Yelemlem'i belirledi.",
+  "ghusl": "(Esmâ yeni doğum yapmıştı ve sordurdu:) “Ne yapayım?” Buyurdu: “Guslet, bir bez bağlan ve ihrama gir.”",
+  "lave_regles": "(Âdet gören Âişe'ye:) “Bu, Allah'ın Âdem'in kızlarına yazdığı bir şeydir. Guslet, sonra hac için ihrama gir.”",
+  "lave": "Peygamber'in ﷺ ihrama girmek için elbisesini çıkardığını, sonra guslettiğini gördü.",
+  "parfum": "(Âişe:) Resulullah'a ﷺ ihrama girdiğinde ihramı için, ihramdan çıktığında da Kâbe'yi tavaf etmeden önce koku sürerdim.",
+  "izar": "Peygamber ﷺ saçlarını tarayıp yağladıktan, izar ve ridasını giydikten sonra ashabıyla birlikte Medine'den yola çıktı.",
+  "habits": "Gömlek, sarık, pantolon, başlıklı cübbe ve mest giymez. Yalnız terlik bulamayan mest giyebilir ve onları topuklarının altından kessin. Safran veya vers değmiş hiçbir elbise giymeyin.",
+  "niqab": "İhramlı kadın peçe takmaz ve eldiven giymez.",
+  "monture": "Peygamber ﷺ, bineği ayağa kalkıp doğrulduğunda telbiyeye başladı.",
+  "priere": "Resulullah ﷺ öğleyi Zülhuleyfe'de kıldı … Sonra bineğine bindi; bineği onu Beydâ'ya çıkarınca hac için telbiyeye başladı.",
+  "formule": "Resulullah'ı ﷺ şöyle derken işittim: “Umre ve hac için buyur, emrindeyim.”",
+  "condition": "Haccet ve şart koş. De ki: “Allah'ım! İhramdan çıkacağım yer, beni alıkoyduğun yerdir.”",
+  "talbiya": "Buyur Allah'ım, emrindeyim, buyur. Buyur, senin ortağın yoktur, buyur. Hamd, nimet ve mülk senindir. Senin ortağın yoktur.",
+  "voix": "Cebrâil ﷺ bana geldi ve ashabıma ve yanımdakilere telbiyede seslerini yükseltmelerini emretmemi buyurdu.",
+  "regles": "Hacının yaptığı her şeyi yap; yalnız temizleninceye kadar Kâbe'yi tavaf etme.",
+  "mariage": "İhramlı kimse evlenmez, evlendirmez ve evlilik teklif etmez.",
+  "tete": "(İhramlıyken ölen bir adam hakkında:) Ona koku sürmeyin ve başını örtmeyin; çünkü o, kıyamet günü telbiye getirerek diriltilecektir.",
+  "fidya": "“Belki bitlerin seni rahatsız ediyordur?” Dedi: “Evet, ey Allah'ın Resulü.” Resulullah ﷺ buyurdu: “Başını tıraş et; üç gün oruç tut veya altı yoksulu doyur ya da bir koyun kurban et.”",
+  "ignorance": "Üzerindeki kokuyu üç kez yıka, cübbeni çıkar ve umrende haccında yaptığını yap.",
+  "laver": "(Ebû Eyyûb, Peygamber'in ﷺ ihramlıyken başını nasıl yıkadığını gösteriyor:) Ellerini başının üzerinde öne ve arkaya götürdü ve dedi: “Onu böyle yaparken gördüm.”",
+  "ombre": "(Taş atarken:) Diğeri, güneşten korumak için elbisesini Resulullah'ın ﷺ başının üzerinde tutuyordu.",
+  "arrivee": "İbn Ömer harem sınırına girince telbiyeyi keserdi. Geceyi Zûtuvâ'da geçirir, sabah namazını orada kılar ve yıkanırdı. Allah'ın Peygamberi'nin ﷺ böyle yaptığını anlatırdı.",
+  "droite": "Peygamber ﷺ bütün işlerinde elinden geldiğince sağdan başlamayı severdi: temizlenirken, saçını tararken ve ayakkabısını giyerken.",
+  "mosquee": "Biriniz mescide girince “Allah'ım! Bana rahmetinin kapılarını aç.” desin; çıkınca da “Allah'ım! Senden lütfunu isterim.” desin.",
+  "ablutions": "Peygamber'in ﷺ geldiğinde yaptığı ilk şey abdest almak, sonra tavaf etmek oldu.",
+  "epaule": "Resulullah ﷺ ve ashabı Ci'râne'den umre yaptı. Ridalarını koltuk altlarından geçirip sol omuzlarına atmış olarak Kâbe'nin etrafında hızlı adımlarla yürüdüler.",
+  "pierre": "(Ömer, Hacerülesved'in önünde:) Biliyorum ki sen bir taşsın; ne zarar verirsin ne fayda. Peygamber'in ﷺ seni öptüğünü görmeseydim seni öpmezdim.",
+  "toucher": "Resulullah'ı ﷺ ona dokunurken ve onu öperken gördüm.",
+  "signe": "Peygamber ﷺ Kâbe'yi bir deve üzerinde tavaf etti. Köşeye her geldiğinde yanındaki bir şeyle ona işaret etti ve “Allâhu ekber” dedi.",
+  "depart": "Mekke'ye gelince Hacerülesved'e geldi ve ona dokundu, sonra sağına doğru yürüdü. Üç şavtta hızlandı, dördünde yürüdü.",
+  "ramal": "Resulullah'ı ﷺ gördüm: Mekke'ye geldiğinde tavafın başında siyah köşeye dokundu, sonra yedi şavtın üçünde hızlandı.",
+  "coins": "Peygamber'in ﷺ Kâbe'de Yemen tarafındaki iki köşeden başkasına dokunduğunu görmedim.",
+  "hijr": "Peygamber'e ﷺ duvarın Kâbe'den olup olmadığını sordum. “Evet” buyurdu.",
+  "entrecoins": "Resulullah'ın ﷺ iki köşe arasında şöyle dediğini işittim: “Ey Rabbimiz! «Bize dünyada da iyilik ver, âhirette de iyilik ver. Bizi Cehennem azâbından koru!»”",
+  "parole": "Kâbe'nin etrafında tavaf namaz gibidir; yalnız onda konuşursunuz. Onda konuşan ancak hayır konuşsun.",
+  "porte": "(Ümmü Seleme:) Resulullah'a ﷺ hasta olduğumu söyledim. Buyurdu: “İnsanların arkasından, binek üzerinde tavaf et.”",
+  "epaules": "Biriniz, omuzlarında hiçbir şey olmadan tek bir elbise içinde namaz kılmasın.",
+  "maqam": "Sonra İbrâhim aleyhisselâmın makamına ilerledi ve okudu: “siz de İbrâhim'in makamından bir namaz yeri edinin” … Makamı Kâbe ile kendi arasına aldı … İki rek'atta İhlâs ve Kâfirûn surelerini okurdu.",
+  "sourates": "Resulullah ﷺ tavafın iki rek'atında ihlâsın iki suresini okudu: Kâfirûn ve İhlâs.",
+  "dehors": "(Ümmü Seleme:) Çıkıncaya kadar namaz kılmadı.",
+  "zamzam": "O mübarektir. O, doyuran bir yiyecektir.",
+  "boire": "(İbn Abbas:) Resulullah'a ﷺ Zemzem'den içirdim; ayakta içti.",
+  "retour_pierre": "Sonra köşeye döndü ve ona dokundu, ardından kapıdan Safa'ya doğru çıktı.",
+  "safa": "Safa'ya yaklaşınca “Şüphe yok ki, Safa ile Merve Allah'ın koyduğu nişanlardandır.” ayetini okudu ve şöyle buyurdu: “Allah'ın başladığı ile başlıyorum.” … Safa'dan başladı ve Kâbe'yi görünceye kadar üzerine çıktı. Kıbleye döndü, Allah'ın birliğini ve büyüklüğünü dile getirdi.",
+  "safa_dhikr": "“Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir. Allah'tan başka ilah yoktur, O tektir. Vaadini yerine getirdi, kuluna yardım etti ve birleşik orduları tek başına bozguna uğrattı.” … Sonra bunların arasında dua etti ve bunu üç kez söyledi.",
+  "mains": "Safa'ya geldi ve Kâbe'yi görünceye kadar üzerine çıktı. Ellerini kaldırdı, Allah'a hamdetti ve dilediği duayı yaptı.",
+  "vallee": "Sonra Merve'ye doğru indi. Vadinin tabanına gelince adımlarını hızlandırdı. Yokuş başlayınca yürüdü; Merve'ye varınca orada Safa'da yaptığını yaptı.",
+  "fin_marwa": "… son gidişi Merve'de bitinceye kadar.",
+  "sept": "Safa'ya geldi ve Safa ile Merve arasında yedi şavt yaptı.",
+  "hajar": "Bunu yedi kez yaptı. İbn Abbas, Peygamber'in ﷺ şöyle buyurduğunu söyledi: “İşte insanların bu ikisi arasında yürümesi bundandır.”",
+  "raser": "“Allah'ım! Başını tıraş edenlere merhamet et.” Dediler: “Kısaltanlara da mı, ey Allah'ın Resulü?” Buyurdu: “Allah'ım! Başını tıraş edenlere merhamet et.” Dediler: “Kısaltanlara da mı, ey Allah'ın Resulü?” Buyurdu: “Kısaltanlara da.”",
+  "cote": "Resulullah ﷺ Mina'ya geldi, cemreye taş attı, sonra kaldığı yere dönüp kurban kesti. Ardından berbere sağ tarafını, sonra sol tarafını göstererek “Al” buyurdu.",
+  "femmes": "Kadınlara başlarını tıraş etmek gerekmez; onlara yalnız kısaltmak gerekir.",
+  "levee": "Ashabına Kâbe'yi ve Safa ile Merve arasını tavaf etmelerini, sonra tıraş olarak veya kısaltarak ihramdan çıkmalarını emretti.",
+  "raccourcir": "Sizden kurbanlık getirmeyen, Kâbe'yi, sonra Safa ile Merve'yi tavaf etsin, saçını kısaltıp ihramdan çıksın, sonra hac için ihrama girsin.",
+  "formes": "(Âişe:) Aramızda umre için ihrama girenler, hac ve umre için girenler ve hac için girenler vardı. Resulullah ﷺ hac için ihrama girmişti. Hac için ihrama girenler veya ikisini birleştirenler kurban gününe kadar ihramdan çıkmadı.",
+  "tamattu": "Kâbe'yi ve Safa ile Merve arasını tavaf ederek ihramınızdan çıkın, saçınızı kısaltın ve öyle kalın. 8. gün gelince hac için ihrama girin ve niyet ederek geldiğinizi temettua çevirin.",
+  "mina": "8. gün gelince Mina'ya yöneldiler ve hac için ihrama girdiler. Resulullah ﷺ bineğine bindi; orada öğle, ikindi, akşam, yatsı ve sabahı kıldı. Sonra güneş doğuncaya kadar biraz bekledi.",
+  "labbayk_hajj": "Resulullah ﷺ ile birlikte şöyle diyerek geldik: “Buyur Allah'ım, hac için emrindeyim.”",
+  "deux": "Resulullah ﷺ Mina'da iki rek'at kıldı; Ebû Bekir ve Ömer de, halifeliğinin başında Osman da öyle.",
+  "chemin": "“Bu günde Resulullah ﷺ ile birlikte ne yapardınız?” Dedi: “Kimi telbiye getirirdi, ona karşı çıkılmazdı; kimi tekbir getirirdi, ona da karşı çıkılmazdı.”",
+  "arafat": "Güneş batıya kayınca Kasvâ'nın eyerlenmesini emretti, vadinin tabanına geldi ve insanlara hutbe verdi … Sonra ezan ve kamet okundu, öğleyi kıldı. Yeniden kamet getirildi, ikindiyi kıldı; ikisi arasında başka namaz kılmadı.",
+  "station": "Kıbleye döndü ve güneş batıncaya, sarılık biraz gidip güneşin yuvarlağı kayboluncaya kadar ayakta durdu.",
+  "nombre": "Resulullah ﷺ Müzdelife'de akşamla yatsıyı birleştirdi; ikisi arasında namaz kılmadı. Akşamı üç, yatsıyı iki rek'at kıldı.",
+  "tanim": "Peygamber ﷺ ona, Âişe'yi terkisine alıp Ten'îm'den umre yaptırmasını emretti.",
+  "bismillah": "Ve şöyle dedi: “Allah'ın adıyla, Allah en büyüktür.”",
+  "toute": "Ben burada vakfe yaptım, Arafat'ın tamamı vakfe yeridir. Ben burada vakfe yaptım, Müzdelife'nin tamamı vakfe yeridir.",
+  "leve": "Arafat'ta Peygamber'in ﷺ terkisindeydim. Dua etmek için ellerini kaldırdı.",
+  "coeur": "Hac Arafat'tır. Kim Müzdelife gecesinin fecrinden önce Arafat gecesine yetişirse haccı tamamdır.",
+  "jeune": "Arafat günü insanlar onun yanında Peygamber'in ﷺ oruçlu olup olmadığında ayrılığa düştü. Kimi oruçlu dedi, kimi değil. O da devesinin üzerindeyken ona bir kâse süt gönderdi; Peygamber onu içti.",
+  "affranchi": "Allah'ın cehennemden Arafat gününden daha çok kul azat ettiği bir gün yoktur.",
+  "dhikr": "Kim bir günde yüz kez “Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir.” derse on köle azat etmiş gibi sevap alır.",
+  "calme": "Ey insanlar! Sükûneti koruyun; çünkü iyilik acele etmekte değildir.",
+  "muzdalifa": "Müzdelife'ye varınca orada akşamla yatsıyı bir ezan ve iki kametle kıldı; ikisi arasında başka namaz kılmadı … Sonra Resulullah ﷺ fecir doğuncaya kadar uzandı ve sabah kendisine belli olunca bir ezan ve bir kametle sabah namazını kıldı.",
+  "machar": "Meş'ar-i Harâm'a geldi ve kıbleye döndü. Allah'a dua etti, O'nun büyüklüğünü ve birliğini dile getirdi, ortalık iyice aydınlanıncaya kadar ayakta durdu. Sonra güneş doğmadan önce yola çıktı.",
+  "avant_soleil": "Peygamber ﷺ onlardan farklı davrandı ve güneş doğmadan önce yola çıktı.",
+  "faibles": "Abdullah b. Ömer, ailesinin zayıflarını önden gönderirdi. Geceleyin Müzdelife'de Meş'ar-i Harâm'da durur, Allah'ı diledikleri kadar anarlardı … Resulullah ﷺ onlara bu konuda izin verdi.",
+  "cailloux": "“Bunlar gibisini atın.” Sonra buyurdu: “Ey insanlar! Dinde aşırılıktan sakının.”",
+  "muhassir": "Muhassir vadisinin tabanına gelince bineğini biraz hızlandırdı.",
+  "jusqua": "Peygamber ﷺ Fazl'ı terkisine aldı; Fazl onun cemreye taş atıncaya kadar telbiye getirmeyi sürdürdüğünü haber verdi.",
+  "place": "İbn Mes'ûd ile birlikte haccetti ve onun, Kâbe'yi soluna, Mina'yı sağına alarak büyük cemreye yedi taş attığını gördü. Sonra dedi ki: “Burası, kendisine Bakara suresi indirilenin durduğu yerdir.”",
+  "takbir": "Ağacın yanındaki cemreye geldi ve ona yedi taş attı; her taşta tekbir getirdi: parmak uçlarıyla atılanlar gibi küçük taşlar.",
+  "sans_arret": "Sonra Akabe cemresine vadinin tabanından, orada durmadan taş atardı.",
+  "soir": "“Akşam olduktan sonra attım.” Buyurdu: “Sakıncası yok.”",
+  "heure": "Resulullah ﷺ kurban günü cemreye kuşluk vakti taş attı. Sonraki günlerde ise güneş batıya kaydıktan sonra.",
+  "sept_part": "Hudeybiye yılında Resulullah ﷺ ile birlikte deveyi yedi kişi, sığırı da yedi kişi adına kurban ettik.",
+  "egorger": "Peygamber ﷺ boynuzlu, beyaz ve siyah iki koç kurban etti. Onları kendi eliyle kesti, “Bismillâh” ve “Allâhu ekber” dedi, ayağını boyunlarının yanına koydu.",
+  "deleguer": "Sonra kalanları Ali'ye verdi; onları da o kesti. Onu kurbanına ortak etti.",
+  "manger": "“Yiyin ve yanınıza azık alın.” Biz de yedik ve yanımıza aldık.",
+  "mouton": "(İbn Abbas, temettu kurbanı hakkında:) Bir koyun yeterlidir.",
+  "ordre": "“Bilmiyordum, kurban kesmeden önce tıraş oldum.” Buyurdu: “Kurbanını kes, sakıncası yok.” Bir başkası gelip dedi: “Bilmiyordum, taş atmadan önce kurban kestim.” Buyurdu: “Taşını at, sakıncası yok.” O gün öne veya sona alınan her şey için şu cevabı verdi: “Yap, sakıncası yok.”",
+  "ifada": "Sonra Resulullah ﷺ bineğine binip Kâbe'ye gitti ve öğleyi Mekke'de kıldı.",
+  "sansramal": "Peygamber ﷺ ifâza tavafının yedi şavtında hızlı yürümedi.",
+  "saihajj": "(İbn Abbas:) Hac ibadetlerini bitirince gelip Kâbe'yi ve Safa ile Merve arasını tavaf ettik; haccımız tamamlandı.",
+  "unsai": "Hac ile umreyi birleştirenler ise yalnız bir tavaf yaptılar (Safa ile Merve arasında).",
+  "levee2": "Kurban günü kurbanlarını kesti, Kâbe'ye gitti ve tavaf etti. Ondan sonra ihram sebebiyle yasak olan her şey yeniden helal oldu.",
+  "safiyya": "(Safiyye) âdet gördü. Bunu Resulullah'a ﷺ bildirdim. Sordu: “Bizi alıkoyacak mı?” Dediler: “İfâza tavafını yaptı.” Buyurdu: “Öyleyse hayır.”",
+  "seau": "Zemzem dağıtan Abdülmuttaliboğulları'na geldi … Ona bir kova uzattılar, o da ondan içti.",
+  "nuits": "Abbas b. Abdülmuttalib, hacılara su verme görevi sebebiyle Mina gecelerini Mekke'de geçirmek için Resulullah'tan ﷺ izin istedi; o da izin verdi.",
+  "zenith": "Vakti beklerdik; güneş batıya kayınca taşlarımızı atardık.",
+  "trois": "En yakın cemreye yedi taş atar, her taştan sonra tekbir getirirdi. Sonra ilerleyip düz yere gelir, kıbleye dönerek uzun süre ayakta durur, dua eder ve ellerini kaldırırdı. Sonra ortadakine atar, sol tarafa yönelip düz yere gelir, kıbleye dönerek uzun süre ayakta durur, dua eder ve ellerini kaldırırdı. Sonra vadinin tabanından Akabe cemresine atar, orada durmadan ayrılırdı. Şöyle derdi: “Peygamber'i ﷺ böyle yaparken gördüm.”",
+  "jours": "Teşrik günleri yeme ve içme günleridir.",
+  "adieu": "Hiç kimse son ameli Kâbe'de olmadan ayrılmasın.",
+  "dispense": "İnsanlara son amellerinin Kâbe'de olması emredildi, ancak âdet gören kadına kolaylık gösterildi.",
+  "medine": "Yolculuk ancak üç mescit için yapılır: Mescid-i Harâm, Resul'ün ﷺ mescidi ve Mescid-i Aksâ.",
+  "retour": "Resulullah ﷺ bir gazveden, hacdan veya umreden dönerken her yüksek yerde üç kez “Allâhu ekber” der, sonra şöyle derdi: “Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir. Dönüyoruz; tövbe ederek, ibadet ederek, secde ederek ve Rabbimize hamdederek. Allah vaadini yerine getirdi, kuluna yardım etti ve birleşik orduları tek başına bozguna uğrattı.”"
+ }
+}

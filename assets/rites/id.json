@@ -1,0 +1,731 @@
+{
+ "ui": {
+  "titre": "Haji dan Umrah",
+  "sous": "Langkah demi langkah, menurut Al-Qur'an dan Sunnah yang sahih",
+  "commencer": "Mulai",
+  "reprendre": "Lanjutkan ke langkah {n}",
+  "guides": "Kedua panduan",
+  "liste": "Langkah-langkah",
+  "etape": "Langkah {n} dari {m}",
+  "suivante": "Berikutnya",
+  "precedente": "Sebelumnya",
+  "terminer": "Selesai",
+  "masquer": "Sembunyikan",
+  "retour": "Kembali",
+  "taille": "Perbesar atau perkecil",
+  "ou": "Di mana",
+  "quand": "Kapan",
+  "fais": "Yang Anda lakukan",
+  "evite": "Yang Anda hindari",
+  "dis": "Yang Anda baca",
+  "savoir": "Perlu diketahui",
+  "lequel": "Mana miqat Anda?",
+  "avis": "Pendapat ulama",
+  "pratique": "Saran praktis",
+  "voir": "Lihat lagi “{t}”",
+  "source": "Sumbernya",
+  "sens": "Artinya",
+  "hadith": "{l} {n}",
+  "verset": "Al-Qur'an {v}",
+  "sahih": "Hadis sahih",
+  "hasan": "Hadis hasan",
+  "selon": "{d}, menurut {p}",
+  "traduit": "Arti diterjemahkan dari bahasa Arab untuk Nour Islamia. Teks Arab yang menjadi acuan.",
+  "traduction": "Terjemahan makna: {t}.",
+  "ouvrir": "Periksa di sunnah.com",
+  "tour": "Putar maket dengan jari Anda",
+  "echelle": "Maket sederhana, tidak berskala",
+  "maquette": "Maket timbul tempat-tempat suci",
+  "annuler": "Batalkan",
+  "recommencer": "Mulai lagi",
+  "sur": "{n} dari 7",
+  "sources": "Dari mana teks-teks ini?",
+  "qui": [
+   "Laki-laki",
+   "Perempuan"
+  ],
+  "methode": [
+   "Setiap amalan menunjukkan sumbernya: ayat Al-Qur'an atau hadis. Sentuh untuk membaca teks Arab dan artinya.",
+   "Hadis-hadisnya berasal dari Bukhari dan Muslim, serta dari empat kitab lain bila seorang ahli hadis menilainya sahih atau hasan.",
+   "Yang tidak bersandar pada teks langsung diberi tanda: “Pendapat ulama” atau “Saran praktis”.",
+   "Untuk keadaan khusus Anda, tanyakan kepada ulama."
+  ]
+ },
+ "livres": {
+  "bukhari": "Bukhari",
+  "muslim": "Muslim",
+  "nasai": "An-Nasa'i",
+  "abudawud": "Abu Dawud",
+  "tirmidhi": "At-Tirmidzi",
+  "ibnmajah": "Ibnu Majah"
+ },
+ "juges": {
+  "Al-Albani": "Al-Albani",
+  "Darussalam": "edisi Darussalam"
+ },
+ "compteurs": {
+  "tours": [
+   "Tujuh putaran Anda",
+   "Putaran selesai",
+   "Tujuh putaran: tawaf Anda sempurna."
+  ],
+  "say": [
+   "Tujuh lintasan Anda",
+   "Lintasan selesai",
+   "Tujuh lintasan: sa'i Anda sempurna."
+  ],
+  "sughra": [
+   "Jumrah kecil",
+   "Batu dilempar",
+   "Tujuh batu. Maju sedikit dan berdoalah kepada Allah."
+  ],
+  "wusta": [
+   "Jumrah tengah",
+   "Batu dilempar",
+   "Tujuh batu. Maju sedikit dan berdoalah kepada Allah."
+  ],
+  "aqaba": [
+   "Aqabah",
+   "Batu dilempar",
+   "Tujuh batu. Pergilah tanpa berhenti."
+  ]
+ },
+ "lieux": {
+  "hulayfa": [
+   "Dzulhulaifah",
+   "Bagi yang datang dari Madinah."
+  ],
+  "juhfa": [
+   "Al-Juhfah",
+   "Bagi yang datang dari Syam atau Mesir."
+  ],
+  "irq": [
+   "Dzatu 'Irq",
+   "Bagi yang datang dari Irak."
+  ],
+  "qarn": [
+   "Qarnul Manazil",
+   "Bagi yang datang dari Najd."
+  ],
+  "yalamlam": [
+   "Yalamlam",
+   "Bagi yang datang dari Yaman."
+  ],
+  "kaaba": [
+   "Ka'bah",
+   "Rumah Allah, arah salat seluruh umat Islam."
+  ],
+  "safa": [
+   "Safa",
+   "Bukit tempat sa'i dimulai."
+  ],
+  "marwa": [
+   "Marwah",
+   "Bukit tempat lintasan ketujuh berakhir."
+  ],
+  "pierre": [
+   "Hajar Aswad",
+   "Di sudut timur Ka'bah. Setiap putaran dimulai dan berakhir di sini."
+  ],
+  "yemenite": [
+   "Rukun Yamani",
+   "Sudut terakhir sebelum Hajar Aswad. Sudut ini disentuh dengan tangan."
+  ],
+  "hijr": [
+   "Hijr",
+   "Ruang di balik tembok melengkung. Ia bagian dari Ka'bah: lewatlah di luarnya."
+  ],
+  "porte": [
+   "Pintu Ka'bah",
+   "Dekat Hajar Aswad, lebih dari dua meter dari lantai."
+  ],
+  "maqamlieu": [
+   "Maqam Ibrahim",
+   "Batu tempat Ibrahim berdiri saat membangun Ka'bah, di dalam kubah kaca kecil."
+  ],
+  "zamzam": [
+   "Zamzam",
+   "Mata air yang memancar untuk Hajar dan Ismail. Airnya tersedia di seluruh masjid."
+  ],
+  "reperes": [
+   "Tanda hijau",
+   "Menandai dasar lembah lama. Laki-laki mempercepat langkah di sana."
+  ],
+  "mecque": [
+   "Makkah",
+   "Di sini Anda melakukan umrah, lalu tawaf ifadah dan tawaf wada."
+  ],
+  "mina": [
+   "Mina",
+   "Lembah tenda: tanggal 8, lalu tanggal 10 sampai 13."
+  ],
+  "muzdalifa": [
+   "Muzdalifah",
+   "Persinggahan malam tanggal 9 ke 10."
+  ],
+  "arafat": [
+   "Arafah",
+   "Padang tanggal 9, inti ibadah haji."
+  ],
+  "tentes": [
+   "Tenda-tenda Mina",
+   "Jemaah tidur di sana. Ingat nomor perkemahan Anda."
+  ],
+  "rahma": [
+   "Jabal Rahmah",
+   "Bukit kasih sayang. Menaikinya tidak diminta."
+  ],
+  "namira": [
+   "Masjid Namirah",
+   "Di sana khotbah disampaikan. Sebagiannya berada di luar Arafah."
+  ],
+  "limites": [
+   "Batas Arafah",
+   "Ditandai dengan papan. Tetaplah di dalamnya."
+  ],
+  "machar": [
+   "Masy'aril Haram",
+   "Tempat Nabi ﷺ berhenti untuk berdoa kepada Allah."
+  ],
+  "aqaba": [
+   "Aqabah",
+   "Jumrah besar, yang paling dekat dengan Makkah."
+  ],
+  "wusta": [
+   "Jumrah tengah",
+   "Yang kedua dari tiga."
+  ],
+  "sughra": [
+   "Jumrah kecil",
+   "Yang pertama, paling jauh dari Makkah."
+  ],
+  "verslamecque": [
+   "Makkah, di kiri Anda",
+   ""
+  ],
+  "versmina": [
+   "Mina, di kanan Anda",
+   ""
+  ]
+ },
+ "paroles": {
+  "omra": [
+   "Labbaika 'umratan",
+   "Aku penuhi panggilan-Mu untuk umrah."
+  ],
+  "condition": [
+   "Allahumma mahilli haitsu habastani",
+   "Ya Allah, aku akan bertahalul di tempat Engkau menahanku."
+  ],
+  "talbiya": [
+   "Labbaikallahumma labbaik, labbaika la syarika laka labbaik, innal-hamda wan-ni'mata laka wal-mulk, la syarika lak",
+   "Aku penuhi panggilan-Mu, ya Allah, aku penuhi panggilan-Mu. Aku penuhi panggilan-Mu, tiada sekutu bagi-Mu, aku penuhi panggilan-Mu. Segala puji, nikmat, dan kerajaan adalah milik-Mu. Tiada sekutu bagi-Mu."
+  ],
+  "entrer": [
+   "Allahummaftah li abwaba rahmatik",
+   "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu."
+  ],
+  "sortir": [
+   "Allahumma inni as-aluka min fadhlik",
+   "Ya Allah, aku memohon karunia-Mu."
+  ],
+  "takbir": [
+   "Allahu akbar",
+   "Allah Mahabesar."
+  ],
+  "coins": [
+   "Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah wa qina 'adzaban-nar",
+   "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka."
+  ],
+  "maqam": [
+   "Wattakhidzu mim maqami Ibrahima mushalla",
+   "Dan jadikanlah maqam Ibrahim itu tempat salat."
+  ],
+  "safa": [
+   "Innash-Shafa wal-Marwata min sya'a'irillah.\nAbda'u bima bada'allahu bih",
+   "Sesungguhnya Safa dan Marwah merupakan sebagian syiar (agama) Allah.\nAku memulai dengan apa yang Allah mulai."
+  ],
+  "dhikr": [
+   "La ilaha illallahu wahdahu la syarika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli syai-in qadir. La ilaha illallahu wahdah, anjaza wa'dah, wa nashara 'abdah, wa hazamal-ahzaba wahdah",
+   "Tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan, milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Tiada tuhan yang berhak disembah selain Allah semata. Dia menepati janji-Nya, menolong hamba-Nya, dan mengalahkan golongan-golongan yang bersekutu, sendirian."
+  ],
+  "hajj": [
+   "Labbaikallahumma labbaika bil-hajj",
+   "Aku penuhi panggilan-Mu, ya Allah, aku penuhi panggilan-Mu untuk haji."
+  ],
+  "arafat": [
+   "La ilaha illallah, wahdahu la syarika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli syai-in qadir",
+   "Tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan, milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu."
+  ],
+  "egorger": [
+   "Bismillahi wallahu akbar",
+   "Dengan nama Allah, dan Allah Mahabesar."
+  ],
+  "retour": [
+   "La ilaha illallahu wahdahu la syarika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli syai-in qadir. Ayibuna ta-ibuna 'abiduna sajiduna li Rabbina hamidun, shadaqallahu wa'dah, wa nashara 'abdah, wa hazamal-ahzaba wahdah",
+   "Tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan, milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Kami kembali, bertobat, beribadah, bersujud, dan memuji Rabb kami. Allah menepati janji-Nya, menolong hamba-Nya, dan mengalahkan golongan-golongan yang bersekutu, sendirian."
+  ]
+ },
+ "guides": {
+  "omra": {
+   "titre": "Umrah",
+   "sous": "8 langkah, dalam beberapa jam",
+   "fin": "Semoga Allah menerima umrah Anda.",
+   "etapes": [
+    {
+     "t": "Bersiap di miqat",
+     "ou": "Di miqat jalur Anda: batas yang tidak boleh dilewati tanpa ihram.",
+     "q": "Sepanjang tahun, sebelum berihram.",
+     "g": [
+      "Lakukan hanya karena Allah: niat itu di dalam hati.",
+      "Kenali miqat jalur Anda. Jika Anda tinggal di antara miqat dan Makkah, mulailah dari rumah Anda.",
+      "Mandilah. Perempuan yang haid atau nifas juga mandi.",
+      "Laki-laki: pakailah wewangian di badan jika mau, sebelum ihram dan bukan sesudahnya. Jangan beri wewangian pada kain ihram.",
+      "Laki-laki: ikat izar di pinggang, sampirkan rida di bahu, pakai sandal, dan biarkan kepala terbuka.",
+      "Perempuan: tetap pakai pakaian longgar yang biasa, tanpa cadar dan sarung tangan."
+     ],
+     "n": [
+      "Di pesawat, mandi dan berpakaianlah sebelum berangkat. Miqat diumumkan di dalam pesawat: berniatlah saat itu.",
+      "Umrah di bulan Ramadan pahalanya setara dengan haji.",
+      "Umrah ke umrah berikutnya menghapus dosa di antara keduanya.",
+      "Sudah berada di Makkah? Keluarlah dari tanah haram untuk berihram, misalnya di Tan'im."
+     ]
+    },
+    {
+     "t": "Memulai ihram",
+     "ou": "Di miqat, jangan sesudah melewatinya.",
+     "q": "Saat Anda berangkat menuju Makkah.",
+     "g": [
+      "Berniatlah umrah di dalam hati, lalu ucapkan dengan suara jelas saat berangkat.",
+      "Segera baca talbiyah dan ulangi sepanjang perjalanan.",
+      "Laki-laki: keraskan suara.",
+      "Khawatir sakit atau terhalang? Tambahkan syarat di bawah ini."
+     ],
+     "d": [
+      "Saat memulai ihram",
+      "Hanya jika khawatir terhalang",
+      "Segera sesudahnya, lalu sepanjang perjalanan"
+     ],
+     "n": [
+      "Jika masuk waktu salat, salatlah dahulu: Nabi ﷺ salat zuhur, lalu memulai talbiyah.",
+      "Dua rakaat khusus ihram: para ulama berbeda pendapat.",
+      "Perempuan membaca talbiyah dengan suara pelan.",
+      "Perempuan yang haid tetap berihram, dan menunggu suci untuk tawaf."
+     ]
+    },
+    {
+     "t": "Larangan ihram",
+     "ou": "Di mana saja, sejak berihram.",
+     "q": "Sampai rambut dipotong.",
+     "g": [
+      "Hubungan suami istri, dosa, dan pertengkaran.",
+      "Menikah, menikahkan, atau melamar.",
+      "Memotong atau mencukur rambut. Para ulama menambahkan bulu badan dan kuku.",
+      "Memakai wewangian, di badan maupun di pakaian.",
+      "Berburu binatang.",
+      "Laki-laki: menutup kepala, memakai baju, celana, atau khuf.",
+      "Perempuan: memakai cadar atau sarung tangan."
+     ],
+     "n": [
+      "Lupa atau tidak tahu? Lepaskan pakaiannya, cuci wewangiannya, dan lanjutkan.",
+      "Terpaksa mencukur karena gangguan di kepala atau penyakit? Berpuasalah tiga hari, beri makan enam orang miskin, atau sembelih seekor kambing.",
+      "Mandi, termasuk kepala, dan berteduh dari matahari tetap boleh."
+     ]
+    },
+    {
+     "t": "Memasuki Masjidilharam",
+     "ou": "Di Makkah, dari pintu mana pun.",
+     "q": "Begitu tiba, siang atau malam.",
+     "g": [
+      "Jika bisa, mandilah sebelum masuk Makkah.",
+      "Berwudulah: Nabi ﷺ memulai dengan itu, lalu tawaf.",
+      "Masuklah dengan kaki kanan sambil membaca doa.",
+      "Hentikan talbiyah dan langsung menuju tawaf."
+     ],
+     "d": [
+      "Saat memasuki masjid"
+     ],
+     "n": [
+      "Menghentikan talbiyah saat masuk tanah haram atau saat memulai tawaf: ada dua pendapat.",
+      "Di depan Ka'bah tidak ada bacaan khusus yang sahih. Berdoalah kepada Allah dengan kata-kata Anda."
+     ]
+    },
+    {
+     "t": "Tawaf",
+     "ou": "Mengelilingi Ka'bah.",
+     "q": "Begitu masuk, dalam keadaan berwudu.",
+     "g": [
+      "Laki-laki: lewatkan rida di bawah ketiak kanan dan sampirkan di bahu kiri.",
+      "Menghadap Hajar Aswad, ucapkan “Allahu akbar”. Cium atau sentuhlah; jika tidak bisa, beri isyarat dari jauh.",
+      "Berjalanlah dengan Ka'bah di sebelah kiri dan lakukan tujuh putaran, masing-masing dari Hajar Aswad ke Hajar Aswad.",
+      "Laki-laki: percepat langkah pada tiga putaran pertama, lalu berjalan biasa.",
+      "Lewatlah di luar Hijr, tembok melengkung: ia bagian dari Ka'bah.",
+      "Sentuh Rukun Yamani dengan tangan, jika bisa.",
+      "Di antara sudut itu dan Hajar Aswad, baca “Rabbana atina…”.",
+      "Selebihnya, berdoalah kepada Allah dengan kata-kata Anda dan ucapkan hanya yang baik."
+     ],
+     "d": [
+      "Setiap kali melewati Hajar Aswad",
+      "Antara Rukun Yamani dan Hajar Aswad"
+     ],
+     "n": [
+      "Ramai? Beri isyarat dengan tangan dan jangan mendorong siapa pun: mencium Hajar Aswad tidak wajib.",
+      "Sakit atau terlalu lelah? Kursi roda dibolehkan.",
+      "Ragu jumlah putaran? Ambil yang paling sedikit.",
+      "Salat dimulai? Salatlah, lalu lanjutkan dari tempat Anda berhenti.",
+      "Perempuan tetap menutup bahu dan tidak mempercepat langkah."
+     ]
+    },
+    {
+     "t": "Maqam Ibrahim dan Zamzam",
+     "ou": "Di belakang Maqam Ibrahim, atau di tempat lain di masjid.",
+     "q": "Tepat setelah putaran ketujuh.",
+     "g": [
+      "Tutup kembali kedua bahu Anda.",
+      "Pergilah ke Maqam Ibrahim sambil membaca ayatnya.",
+      "Jadikan ia di antara Anda dan Ka'bah, lalu salat dua rakaat: Al-Kafirun, kemudian Al-Ikhlas.",
+      "Tidak ada tempat? Salatlah lebih jauh, bahkan di luar masjid.",
+      "Minumlah air Zamzam.",
+      "Kembalilah menyentuh Hajar Aswad jika bisa, lalu pergi ke Safa."
+     ],
+     "d": [
+      "Saat menuju Maqam Ibrahim"
+     ],
+     "n": []
+    },
+    {
+     "t": "Sa'i",
+     "ou": "Antara Safa dan Marwah, di sisi masjid.",
+     "q": "Tepat setelah Zamzam.",
+     "g": [
+      "Saat mendekati Safa, baca ayatnya, lalu ucapkan: “Aku memulai dengan apa yang Allah mulai.”",
+      "Naiklah sampai melihat Ka'bah, menghadaplah kepadanya, dan angkat kedua tangan.",
+      "Ucapkan “Allahu akbar”, lalu bacaan di bawah ini, tiga kali. Di antaranya, berdoalah dengan kata-kata Anda.",
+      "Berjalanlah ke Marwah. Laki-laki: percepat langkah di antara dua tanda hijau.",
+      "Di Marwah, lakukan seperti di Safa.",
+      "Pergi dihitung satu, kembali dihitung dua. Yang ketujuh berakhir di Marwah."
+     ],
+     "d": [
+      "Saat mendekati Safa",
+      "Di Safa dan di Marwah, tiga kali"
+     ],
+     "n": [
+      "Lintasan ini adalah lintasan Hajar: ia menempuhnya tujuh kali, mencari pertolongan untuk putranya, Ismail.",
+      "Berwudu dianjurkan di sini, tetapi tidak wajib menurut kebanyakan ulama.",
+      "Perempuan berjalan biasa, juga di antara dua tanda."
+     ]
+    },
+    {
+     "t": "Memotong rambut",
+     "ou": "Di tukang cukur dekat Marwah, atau di tempat Anda menginap.",
+     "q": "Setelah lintasan ketujuh.",
+     "g": [
+      "Laki-laki: cukur habis rambut, itu yang terbaik, atau pendekkan seluruh rambut.",
+      "Mulailah dari sisi kanan.",
+      "Perempuan: cukup pendekkan rambut.",
+      "Umrah Anda sempurna: ihram berakhir dan semuanya kembali halal."
+     ],
+     "d": [
+      "Saat meninggalkan masjid"
+     ],
+     "n": [
+      "Akan langsung berhaji? Cukup pendekkan, dan simpan cukur habis untuk tanggal 10.",
+      "Bagi perempuan, sepanjang ujung jari sudah cukup."
+     ]
+    }
+   ]
+  },
+  "hajj": {
+   "titre": "Haji",
+   "sous": "9 langkah, tanggal 8 sampai 13 Zulhijah",
+   "fin": "Semoga Allah menerima haji Anda.",
+   "etapes": [
+    {
+     "t": "Sebelum berangkat",
+     "ou": "Di rumah Anda, lalu di Makkah.",
+     "q": "Sebelum tanggal 8 Zulhijah.",
+     "g": [
+      "Pastikan Anda mampu: haji wajib sekali seumur hidup.",
+      "Berangkatlah hanya karena Allah, dengan bekal yang cukup selama perjalanan.",
+      "Pilih haji tamattu': umrah, lalu haji. Nabi ﷺ memintanya kepada para sahabat yang datang tanpa hewan kurban.",
+      "Lakukan umrah, pendekkan rambut, dan tetaplah tanpa ihram sampai tanggal 8."
+     ],
+     "n": [
+      "Ada dua cara lain: qiran, umrah dan haji dalam satu ihram, dan ifrad, haji saja.",
+      "Perempuan bepergian bersama mahram. Berangkat dengan rombongan yang aman: para ulama berbeda pendapat.",
+      "Izin resmi wajib dimiliki. Daftarlah melalui jalur resmi negara Anda.",
+      "Siapa berhaji tanpa hubungan suami istri dan tanpa dosa, kembali seperti pada hari ia dilahirkan."
+     ]
+    },
+    {
+     "t": "Tanggal 8, di Mina",
+     "ou": "Di lembah Mina, dekat Makkah.",
+     "q": "Tanggal 8 Zulhijah, sebelum tengah hari.",
+     "g": [
+      "Di tempat Anda menginap, mandilah dan pakai lagi pakaian ihram.",
+      "Berniatlah haji, ucapkan, lalu ulangi talbiyah.",
+      "Pergilah ke Mina dan kerjakan lima salat di sana: zuhur, asar, magrib, isya, lalu subuh.",
+      "Ringkas salat yang empat rakaat menjadi dua.",
+      "Bermalamlah di Mina dan tunggu matahari terbit."
+     ],
+     "d": [
+      "Saat memulai ihram",
+      "Segera sesudahnya, lalu sampai melempar jumrah tanggal 10"
+     ],
+     "n": [
+      "Larangan ihram berlaku lagi.",
+      "Di Mina, setiap salat dikerjakan pada waktunya, tanpa dijamak."
+     ]
+    },
+    {
+     "t": "Tanggal 9, di Arafah",
+     "ou": "Di padang Arafah, di dalam batas papan.",
+     "q": "Tanggal 9, sampai matahari terbenam.",
+     "g": [
+      "Saat matahari terbit, berangkatlah ke Arafah dengan talbiyah atau “Allahu akbar”.",
+      "Setelah tengah hari, dengarkan khotbah, lalu salat zuhur dan asar berurutan: satu azan, dua ikamah.",
+      "Menghadaplah ke kiblat, angkat kedua tangan, dan berdoalah kepada Allah sampai matahari terbenam.",
+      "Tetaplah di mana saja di padang itu: menaiki bukit tidak diminta.",
+      "Berangkatlah hanya setelah matahari terbenam sempurna."
+     ],
+     "d": [
+      "Sering-sering, di sela doa Anda sendiri"
+     ],
+     "n": [
+      "Tanpa Arafah, tidak ada haji. Berada di sana sebelum fajar tanggal 10 cukup agar haji tidak luput.",
+      "Tidak ada hari yang padanya Allah lebih banyak membebaskan dari neraka.",
+      "Jemaah haji tidak berpuasa pada hari itu: Nabi ﷺ minum susu di sana.",
+      "Zuhur dan asar diringkas menjadi masing-masing dua rakaat.",
+      "Sebagian Masjid Namirah berada di luar Arafah: ikuti papan petunjuk."
+     ]
+    },
+    {
+     "t": "Malam di Muzdalifah",
+     "ou": "Di Muzdalifah, antara Arafah dan Mina.",
+     "q": "Dari matahari terbenam sampai fajar tanggal 10.",
+     "g": [
+      "Tinggalkan Arafah dengan tenang.",
+      "Setibanya, salat magrib lalu isya bersama-sama: tiga rakaat, lalu dua.",
+      "Tidurlah sampai fajar dan salat subuh begitu fajar terbit.",
+      "Menghadaplah ke kiblat dan berdoalah kepada Allah sampai hari terang.",
+      "Ambil tujuh batu, cukup kecil untuk dilempar dengan ujung jari.",
+      "Berangkatlah ke Mina sebelum matahari terbit."
+     ],
+     "n": [
+      "Yang lemah boleh berangkat pada malam hari. Para ulama menambahkan orang yang mendampingi mereka.",
+      "Seluruh Muzdalifah adalah tempat singgah.",
+      "Di lembah Muhassir, percepat langkah sedikit."
+     ]
+    },
+    {
+     "t": "Tanggal 10, tujuh batu",
+     "ou": "Di Mina, di depan Jumrah Aqabah, yang paling dekat dengan Makkah.",
+     "q": "Tanggal 10, pada waktu duha.",
+     "g": [
+      "Ulangi talbiyah sampai ke jumrah, lalu berhenti.",
+      "Berdirilah dengan Makkah di kiri dan Mina di kanan.",
+      "Lemparkan tujuh batu, satu per satu, dengan mengucapkan “Allahu akbar” pada setiap lemparan.",
+      "Pergilah tanpa berhenti."
+     ],
+     "d": [
+      "Pada setiap batu"
+     ],
+     "n": [
+      "Terlambat karena ramai? Melempar pada petang hari tidak masalah.",
+      "Jangan berlebihan: jangan batu besar atau sandal.",
+      "Hari itu hanya satu jumrah. Dua lainnya dimulai tanggal 11.",
+      "Terlalu lemah untuk melempar? Orang lain boleh mewakili, setelah melempar untuk dirinya sendiri."
+     ]
+    },
+    {
+     "t": "Tanggal 10, kurban dan rambut",
+     "ou": "Di Mina, atau di tanah haram.",
+     "q": "Setelah melempar.",
+     "g": [
+      "Persembahkan seekor kambing, atau sepertujuh unta atau sapi.",
+      "Ucapkan “Bismillah, Allahu akbar” saat menyembelih, atau wakilkan penyembelihannya.",
+      "Makanlah sebagian dan beri makan orang miskin.",
+      "Laki-laki: cukur habis rambut, itu yang terbaik, atau pendekkan seluruhnya. Perempuan: cukup pendekkan.",
+      "Pakai lagi pakaian Anda: semuanya kembali halal, kecuali hubungan suami istri."
+     ],
+     "d": [
+      "Saat menyembelih"
+     ],
+     "n": [
+      "Tidak mampu? Berpuasalah tiga hari selama haji dan tujuh hari setelah pulang.",
+      "Melempar, kurban, rambut, tawaf: mengubah urutannya tidak masalah.",
+      "Kurban wajib untuk tamattu' dan qiran, tidak untuk ifrad.",
+      "Paling mudah, belilah kupon kurban dari lembaga resmi."
+     ]
+    },
+    {
+     "t": "Tawaf ifadah",
+     "ou": "Di Ka'bah, lalu antara Safa dan Marwah.",
+     "q": "Tanggal 10, atau hari-hari berikutnya.",
+     "g": [
+      "Lakukan tujuh putaran seperti pada umrah, dengan berjalan biasa.",
+      "Salat dua rakaat dan minum Zamzam.",
+      "Lalu lakukan sa'i haji.",
+      "Ihram berakhir sepenuhnya: semuanya kembali halal.",
+      "Kembalilah bermalam di Mina."
+     ],
+     "n": [
+      "Perempuan yang haid menunggu sampai suci: tanpa tawaf ini haji belum sempurna.",
+      "Anda menggabungkan umrah dan haji dalam satu ihram? Satu sa'i cukup, jika sudah dilakukan."
+     ]
+    },
+    {
+     "t": "Hari-hari Mina",
+     "ou": "Di Mina, di depan ketiga jumrah.",
+     "q": "Tanggal 11 dan 12, dan 13 jika Anda tetap tinggal.",
+     "g": [
+      "Bermalamlah di Mina pada malam-malam itu.",
+      "Tunggu matahari tergelincir untuk melempar.",
+      "Lemparkan tujuh batu ke jumrah kecil, lalu ke jumrah tengah, lalu ke Aqabah, dengan “Allahu akbar” pada setiap lemparan.",
+      "Setelah dua jumrah pertama, maju sedikit, menghadap kiblat, dan berdoalah lama. Setelah Aqabah, pergilah.",
+      "Anda boleh pergi tanggal 12, atau tinggal sampai 13."
+     ],
+     "d": [
+      "Pada setiap batu"
+     ],
+     "n": [
+      "Untuk pergi tanggal 12, tinggalkan Mina sebelum matahari terbenam.",
+      "Ini adalah hari-hari makan, minum, dan berzikir kepada Allah."
+     ]
+    },
+    {
+     "t": "Tawaf wada",
+     "ou": "Di Ka'bah.",
+     "q": "Tepat sebelum meninggalkan Makkah.",
+     "g": [
+      "Lakukan tujuh putaran: jadikan Ka'bah amalan terakhir Anda di Makkah.",
+      "Salat dua rakaat, lalu berangkatlah."
+     ],
+     "d": [
+      "Dalam perjalanan pulang, setelah tiga kali “Allahu akbar”"
+     ],
+     "n": [
+      "Perempuan yang haid dibebaskan darinya.",
+      "Mengunjungi masjid Nabi ﷺ di Madinah dianjurkan, tetapi bukan bagian dari haji."
+     ]
+    }
+   ]
+  }
+ },
+ "sens": {
+  "intention": "Sesungguhnya setiap amal hanyalah menurut niatnya, dan setiap orang hanya mendapat apa yang ia niatkan.",
+  "pur": "Siapa berhaji karena Allah, tanpa hubungan suami istri dan tanpa dosa, kembali seperti pada hari ibunya melahirkannya.",
+  "expiation": "Umrah ke umrah berikutnya menghapus dosa di antara keduanya, dan haji yang mabrur tidak ada balasannya selain surga.",
+  "ramadan": "Umrah di bulan Ramadan setara dengan haji, atau haji bersamaku.",
+  "unefois": "“Wahai manusia, Allah telah mewajibkan haji atas kalian, maka berhajilah.” Seorang laki-laki bertanya: “Setiap tahun, wahai Rasulullah?” Beliau diam, dan laki-laki itu mengulanginya tiga kali. Lalu Rasulullah ﷺ bersabda: “Seandainya aku mengatakan ya, tentu menjadi wajib, dan kalian tidak akan sanggup.”",
+  "exemple": "Ambillah manasik kalian, karena aku tidak tahu, barangkali aku tidak akan berhaji lagi setelah hajiku ini.",
+  "mahram": "“Janganlah perempuan bepergian kecuali bersama mahram.” … “Dan istriku ingin berhaji.” Beliau bersabda: “Pergilah bersamanya.”",
+  "miqat": "Nabi ﷺ menetapkan Dzulhulaifah bagi penduduk Madinah, Al-Juhfah bagi penduduk Syam, Qarnul Manazil bagi penduduk Najd, dan Yalamlam bagi penduduk Yaman. Tempat-tempat itu bagi mereka, dan bagi orang lain yang melewatinya dengan maksud haji dan umrah. Siapa yang tinggal lebih dekat, mulai dari tempatnya, dan penduduk Makkah dari Makkah.",
+  "cinq": "Rasulullah ﷺ menetapkan Dzulhulaifah bagi penduduk Madinah, Al-Juhfah bagi penduduk Syam dan Mesir, Dzatu 'Irq bagi penduduk Irak, Qarn bagi penduduk Najd, dan Yalamlam bagi penduduk Yaman.",
+  "ghusl": "(Asma baru saja melahirkan dan mengutus orang untuk bertanya:) “Apa yang harus aku lakukan?” Beliau bersabda: “Mandilah, balutlah dengan kain, dan berihramlah.”",
+  "lave_regles": "(Kepada Aisyah yang sedang haid:) “Ini adalah sesuatu yang Allah tetapkan atas putri-putri Adam. Mandilah, lalu berihramlah untuk haji.”",
+  "lave": "Ia melihat Nabi ﷺ melepas pakaiannya untuk berihram, lalu mandi.",
+  "parfum": "(Aisyah:) Aku memakaikan wewangian kepada Rasulullah ﷺ untuk ihramnya ketika beliau berihram, dan untuk tahalulnya sebelum beliau tawaf di Baitullah.",
+  "izar": "Nabi ﷺ berangkat dari Madinah setelah menyisir rambut, memakai minyak, dan mengenakan izar dan ridanya, beliau dan para sahabatnya.",
+  "habits": "Ia tidak memakai baju, serban, celana, burnus, atau khuf. Hanya yang tidak menemukan sandal boleh memakai khuf, dan hendaklah ia memotongnya di bawah mata kaki. Dan jangan memakai pakaian yang terkena za'faran atau wars.",
+  "niqab": "Perempuan yang berihram tidak memakai cadar dan tidak memakai sarung tangan.",
+  "monture": "Nabi ﷺ memulai talbiyah ketika kendaraannya telah berdiri tegak.",
+  "priere": "Rasulullah ﷺ salat zuhur di Dzulhulaifah … Lalu beliau menaiki kendaraannya, dan ketika kendaraan itu membawanya di Al-Baida', beliau memulai talbiyah haji.",
+  "formule": "Aku mendengar Rasulullah ﷺ mengucapkan: “Aku penuhi panggilan-Mu untuk umrah dan haji.”",
+  "condition": "Berhajilah dan buatlah syarat. Ucapkan: “Ya Allah, aku akan bertahalul di tempat Engkau menahanku.”",
+  "talbiya": "Aku penuhi panggilan-Mu, ya Allah, aku penuhi panggilan-Mu. Aku penuhi panggilan-Mu, tiada sekutu bagi-Mu, aku penuhi panggilan-Mu. Segala puji, nikmat, dan kerajaan adalah milik-Mu. Tiada sekutu bagi-Mu.",
+  "voix": "Jibril ﷺ datang kepadaku dan memerintahkanku agar menyuruh para sahabatku dan orang-orang yang bersamaku mengeraskan suara dengan talbiyah.",
+  "regles": "Lakukan semua yang dilakukan orang yang berhaji, tetapi jangan tawaf di Baitullah sampai engkau suci.",
+  "mariage": "Orang yang berihram tidak boleh menikah, tidak menikahkan, dan tidak melamar.",
+  "tete": "(Tentang seorang laki-laki yang meninggal dalam keadaan ihram:) Jangan beri ia wewangian dan jangan tutup kepalanya, karena ia akan dibangkitkan pada hari Kiamat dalam keadaan bertalbiyah.",
+  "fidya": "“Barangkali kutumu menyakitimu?” Ia menjawab: “Ya, wahai Rasulullah.” Rasulullah ﷺ bersabda: “Cukurlah kepalamu, dan berpuasalah tiga hari, atau beri makan enam orang miskin, atau sembelihlah seekor kambing.”",
+  "ignorance": "Cucilah tiga kali wewangian yang ada padamu, lepaskan jubahmu, dan lakukan dalam umrahmu apa yang engkau lakukan dalam hajimu.",
+  "laver": "(Abu Ayyub memperlihatkan cara Nabi ﷺ membasuh kepala saat ihram:) Ia menggerakkan kedua tangannya di kepala, ke depan lalu ke belakang, dan berkata: “Beginilah aku melihat beliau melakukannya.”",
+  "ombre": "(Saat melempar jumrah:) Yang seorang lagi mengangkat kainnya di atas kepala Rasulullah ﷺ untuk menaunginya dari matahari.",
+  "arrivee": "Apabila Ibnu Umar memasuki batas tanah haram, ia menghentikan talbiyah. Ia bermalam di Dzu Thuwa, salat subuh di sana, dan mandi. Ia menyampaikan bahwa Nabi Allah ﷺ melakukan hal itu.",
+  "droite": "Nabi ﷺ suka memulai dari yang kanan, sebisa mungkin, dalam segala urusannya: ketika bersuci, menyisir rambut, dan memakai sandal.",
+  "mosquee": "Apabila salah seorang dari kalian masuk masjid, hendaklah ia mengucapkan: “Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.” Dan apabila keluar, hendaklah ia mengucapkan: “Ya Allah, aku memohon karunia-Mu.”",
+  "ablutions": "Hal pertama yang dilakukan Nabi ﷺ ketika tiba adalah berwudu, lalu tawaf.",
+  "epaule": "Rasulullah ﷺ dan para sahabatnya berumrah dari Al-Ji'ranah. Mereka mempercepat langkah mengelilingi Baitullah, dengan selendang dilewatkan di bawah ketiak dan disampirkan di bahu kiri.",
+  "pierre": "(Umar, di Hajar Aswad:) Aku tahu engkau hanyalah batu, tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Nabi ﷺ menciummu, aku tidak akan menciummu.",
+  "toucher": "Aku melihat Rasulullah ﷺ menyentuhnya dan menciumnya.",
+  "signe": "Nabi ﷺ tawaf di Baitullah di atas unta. Setiap kali sampai di sudut, beliau memberi isyarat dengan sesuatu yang ada pada beliau dan mengucapkan “Allahu akbar”.",
+  "depart": "Ketika tiba di Makkah, beliau mendatangi Hajar Aswad dan menyentuhnya, lalu berjalan ke arah kanannya. Beliau mempercepat langkah tiga putaran dan berjalan empat putaran.",
+  "ramal": "Aku melihat Rasulullah ﷺ ketika tiba di Makkah menyentuh sudut hitam pada awal tawaf, lalu mempercepat langkah pada tiga dari tujuh putaran.",
+  "coins": "Aku tidak melihat Nabi ﷺ menyentuh bagian Baitullah selain dua sudut arah Yaman.",
+  "hijr": "Aku bertanya kepada Nabi ﷺ apakah tembok itu termasuk Baitullah. Beliau bersabda: “Ya.”",
+  "entrecoins": "Aku mendengar Rasulullah ﷺ mengucapkan di antara dua sudut: “Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka.”",
+  "parole": "Tawaf mengelilingi Baitullah seperti salat, hanya saja kalian berbicara di dalamnya. Siapa berbicara di dalamnya, janganlah berbicara kecuali yang baik.",
+  "porte": "(Ummu Salamah:) Aku mengadu kepada Rasulullah ﷺ bahwa aku sakit. Beliau bersabda: “Tawaflah di belakang orang-orang, di atas kendaraan.”",
+  "epaules": "Janganlah salah seorang dari kalian salat dengan satu kain tanpa ada sesuatu di atas kedua bahunya.",
+  "maqam": "Lalu beliau pergi ke Maqam Ibrahim, 'alaihis salam, dan membaca: “Dan jadikanlah maqam Ibrahim itu tempat salat.” … Beliau menjadikan maqam itu di antara beliau dan Baitullah … Beliau membaca dalam dua rakaat itu surah Al-Ikhlas dan Al-Kafirun.",
+  "sourates": "Rasulullah ﷺ membaca dalam dua rakaat tawaf dua surah keikhlasan: Al-Kafirun dan Al-Ikhlas.",
+  "dehors": "(Ummu Salamah:) Ia tidak salat sampai keluar.",
+  "zamzam": "Ia diberkahi. Ia makanan yang mengenyangkan.",
+  "boire": "(Ibnu Abbas:) Aku memberi minum Rasulullah ﷺ dari Zamzam, dan beliau meminumnya sambil berdiri.",
+  "retour_pierre": "Kemudian beliau kembali ke sudut itu dan menyentuhnya, lalu keluar dari pintu menuju Safa.",
+  "safa": "Ketika mendekati Safa, beliau membaca: “Sesungguhnya Safa dan Marwah merupakan sebagian syiar (agama) Allah.” dan bersabda: “Aku memulai dengan apa yang Allah mulai.” … Beliau memulai dari Safa dan menaikinya sampai melihat Baitullah. Beliau menghadap kiblat, mengesakan Allah dan mengagungkan-Nya.",
+  "safa_dhikr": "“Tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan, milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Tiada tuhan yang berhak disembah selain Allah semata. Dia menepati janji-Nya, menolong hamba-Nya, dan mengalahkan golongan-golongan yang bersekutu, sendirian.” … Lalu beliau berdoa di antaranya, dan mengucapkan itu tiga kali.",
+  "mains": "Beliau mendatangi Safa dan menaikinya sampai melihat Baitullah. Beliau mengangkat kedua tangan, memuji Allah, dan berdoa sekehendak beliau.",
+  "vallee": "Lalu beliau turun menuju Marwah. Ketika sampai di dasar lembah, beliau mempercepat langkah. Ketika mendaki, beliau berjalan hingga sampai di Marwah, dan melakukan di sana seperti yang dilakukan di Safa.",
+  "fin_marwa": "… hingga akhir lintasannya, di Marwah.",
+  "sept": "Beliau mendatangi Safa dan melakukan tujuh lintasan antara Safa dan Marwah.",
+  "hajar": "Ia melakukan itu tujuh kali. Ibnu Abbas berkata bahwa Nabi ﷺ bersabda: “Karena itulah orang-orang berjalan di antara keduanya.”",
+  "raser": "“Ya Allah, rahmatilah orang-orang yang mencukur habis.” Mereka berkata: “Dan yang memendekkan, wahai Rasulullah?” Beliau bersabda: “Ya Allah, rahmatilah orang-orang yang mencukur habis.” Mereka berkata: “Dan yang memendekkan, wahai Rasulullah?” Beliau bersabda: “Dan yang memendekkan.”",
+  "cote": "Rasulullah ﷺ datang ke Mina, melempar jumrah, lalu kembali ke tempat singgahnya dan menyembelih. Kemudian beliau berkata kepada tukang cukur: “Ambillah,” seraya menunjuk ke sisi kanannya, lalu yang kiri.",
+  "femmes": "Tidak ada kewajiban mencukur habis bagi perempuan; bagi mereka hanyalah memendekkan.",
+  "levee": "Beliau menyuruh para sahabatnya tawaf di Baitullah dan antara Safa dan Marwah, lalu bertahalul dengan mencukur habis atau memendekkan.",
+  "raccourcir": "Siapa di antara kalian yang tidak membawa hewan kurban, hendaklah tawaf di Baitullah, lalu di Safa dan Marwah, memendekkan rambut dan bertahalul, kemudian berihram untuk haji.",
+  "formes": "(Aisyah:) Di antara kami ada yang berihram untuk umrah, ada yang untuk haji dan umrah, dan ada yang untuk haji. Rasulullah ﷺ berihram untuk haji. Mereka yang berihram untuk haji, atau menggabungkan keduanya, tidak bertahalul sampai hari kurban.",
+  "tamattu": "Bertahalullah dari ihram kalian setelah tawaf di Baitullah dan antara Safa dan Marwah, pendekkan rambut, dan tetaplah demikian. Ketika tiba tanggal 8, berihramlah untuk haji, dan jadikan yang kalian niatkan semula sebagai tamattu'.",
+  "mina": "Ketika tiba tanggal 8, mereka menuju Mina dan berihram untuk haji. Rasulullah ﷺ berkendaraan dan salat zuhur, asar, magrib, isya, dan subuh di sana. Lalu beliau menunggu sebentar sampai matahari terbit.",
+  "labbayk_hajj": "Kami datang bersama Rasulullah ﷺ seraya mengucapkan: “Aku penuhi panggilan-Mu, ya Allah, aku penuhi panggilan-Mu untuk haji.”",
+  "deux": "Rasulullah ﷺ salat dua rakaat di Mina, begitu pula Abu Bakar, Umar, dan Utsman pada awal kekhalifahannya.",
+  "chemin": "“Apa yang kalian lakukan pada hari ini bersama Rasulullah ﷺ?” Ia menjawab: “Ada yang bertalbiyah dan tidak diingkari, dan ada yang bertakbir dan tidak diingkari.”",
+  "arafat": "Ketika matahari tergelincir, beliau menyuruh memasang pelana Al-Qashwa, mendatangi dasar lembah, dan berkhotbah kepada orang-orang … Lalu azan dan ikamah dikumandangkan dan beliau salat zuhur. Ikamah dikumandangkan lagi dan beliau salat asar, tanpa salat apa pun di antara keduanya.",
+  "station": "Beliau menghadap kiblat dan terus berdiri sampai matahari terbenam, ketika cahaya kuning mulai hilang dan bulatannya lenyap.",
+  "nombre": "Rasulullah ﷺ menjamak magrib dan isya di Muzdalifah, tanpa salat di antara keduanya. Beliau salat magrib tiga rakaat dan isya dua rakaat.",
+  "tanim": "Nabi ﷺ menyuruhnya membonceng Aisyah dan mengantarnya berumrah dari Tan'im.",
+  "bismillah": "Dan beliau mengucapkan: “Dengan nama Allah, dan Allah Mahabesar.”",
+  "toute": "Aku wukuf di sini, dan seluruh Arafah adalah tempat wukuf. Aku wukuf di sini, dan seluruh Muzdalifah adalah tempat wukuf.",
+  "leve": "Aku dibonceng Nabi ﷺ di Arafah. Beliau mengangkat kedua tangan untuk berdoa.",
+  "coeur": "Haji adalah Arafah. Siapa mendapati malam Arafah sebelum terbit fajar malam Muzdalifah, hajinya sempurna.",
+  "jeune": "Pada hari Arafah orang-orang di rumahnya berselisih apakah Nabi ﷺ berpuasa. Sebagian mengatakan beliau berpuasa, sebagian mengatakan tidak. Maka ia mengirimkan semangkuk susu ketika beliau berada di atas untanya, dan beliau meminumnya.",
+  "affranchi": "Tidak ada hari yang padanya Allah lebih banyak membebaskan hamba dari neraka daripada hari Arafah.",
+  "dhikr": "Siapa mengucapkan seratus kali dalam sehari: “Tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan, milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu.”, baginya pahala setara memerdekakan sepuluh budak.",
+  "calme": "Wahai manusia, hendaklah kalian tenang, karena kebajikan bukanlah dengan tergesa-gesa.",
+  "muzdalifa": "Setibanya di Muzdalifah, beliau salat magrib dan isya di sana dengan satu azan dan dua ikamah, tanpa salat apa pun di antara keduanya … Lalu Rasulullah ﷺ berbaring sampai terbit fajar, dan salat subuh ketika fajar tampak jelas baginya, dengan satu azan dan satu ikamah.",
+  "machar": "Beliau mendatangi Masy'aril Haram dan menghadap kiblat. Beliau berdoa kepada Allah, mengagungkan-Nya dan mengesakan-Nya, dan terus berdiri sampai hari terang benderang. Lalu beliau berangkat sebelum matahari terbit.",
+  "avant_soleil": "Nabi ﷺ menyelisihi mereka dan berangkat sebelum matahari terbit.",
+  "faibles": "Abdullah bin Umar mendahulukan anggota keluarganya yang lemah. Mereka berhenti pada malam hari di Masy'aril Haram, di Muzdalifah, dan berzikir kepada Allah sekehendak mereka … Rasulullah ﷺ memberi keringanan bagi mereka.",
+  "cailloux": "“Lemparlah dengan yang seperti ini.” Lalu beliau bersabda: “Wahai manusia, jauhilah sikap berlebih-lebihan dalam agama.”",
+  "muhassir": "Ketika sampai di dasar lembah Muhassir, beliau sedikit mempercepat kendaraannya.",
+  "jusqua": "Nabi ﷺ membonceng Al-Fadhl, dan Al-Fadhl mengabarkan bahwa beliau terus bertalbiyah sampai melempar jumrah.",
+  "place": "Ia berhaji bersama Ibnu Mas'ud dan melihatnya melempar jumrah besar dengan tujuh batu, dengan Baitullah di sebelah kiri dan Mina di sebelah kanannya. Lalu ia berkata: “Inilah tempat berdiri orang yang kepadanya diturunkan surah Al-Baqarah.”",
+  "takbir": "Beliau mendatangi jumrah yang di dekat pohon dan melemparnya dengan tujuh batu, bertakbir pada setiap batu: batu-batu sekecil yang dilempar dengan ujung jari.",
+  "sans_arret": "Lalu beliau melempar Jumrah Aqabah dari dasar lembah, tanpa berhenti di sana.",
+  "soir": "“Aku melempar setelah masuk waktu petang.” Beliau bersabda: “Tidak apa-apa.”",
+  "heure": "Rasulullah ﷺ melempar jumrah pada hari kurban di waktu duha. Adapun hari-hari berikutnya, setelah matahari tergelincir.",
+  "sept_part": "Kami menyembelih kurban bersama Rasulullah ﷺ pada tahun Hudaibiyah, seekor unta untuk tujuh orang dan seekor sapi untuk tujuh orang.",
+  "egorger": "Nabi ﷺ berkurban dengan dua domba jantan bertanduk berwarna putih dan hitam. Beliau menyembelihnya dengan tangannya sendiri, mengucapkan “Bismillah” dan “Allahu akbar”, dan meletakkan kakinya di sisi leher keduanya.",
+  "deleguer": "Lalu beliau menyerahkan sisanya kepada Ali, dan Ali menyembelihnya. Beliau mengikutsertakannya dalam kurbannya.",
+  "manger": "“Makanlah dan berbekallah.” Maka kami makan dan berbekal.",
+  "mouton": "(Ibnu Abbas, tentang kurban tamattu':) Seekor kambing cukup.",
+  "ordre": "“Aku tidak tahu, aku mencukur sebelum menyembelih.” Beliau bersabda: “Sembelihlah, tidak apa-apa.” Datang yang lain dan berkata: “Aku tidak tahu, aku menyembelih sebelum melempar.” Beliau bersabda: “Lemparlah, tidak apa-apa.” Pada hari itu, tentang apa pun yang didahulukan atau diakhirkan, beliau menjawab: “Lakukanlah, tidak apa-apa.”",
+  "ifada": "Lalu Rasulullah ﷺ berkendaraan menuju Baitullah, dan salat zuhur di Makkah.",
+  "sansramal": "Nabi ﷺ tidak mempercepat langkah dalam tujuh putaran tawaf ifadah.",
+  "saihajj": "(Ibnu Abbas:) Setelah manasik selesai, kami datang tawaf di Baitullah dan antara Safa dan Marwah, dan haji kami sempurna.",
+  "unsai": "Adapun mereka yang menggabungkan haji dan umrah, mereka hanya melakukan satu tawaf (antara Safa dan Marwah).",
+  "levee2": "Beliau menyembelih kurbannya pada hari kurban, berangkat ke Baitullah dan tawaf. Maka semua yang dilarang karena ihram kembali halal.",
+  "safiyya": "(Shafiyyah) haid. Aku menyampaikannya kepada Rasulullah ﷺ, dan beliau bertanya: “Apakah ia akan menahan kita?” Dikatakan: “Ia sudah tawaf ifadah.” Beliau bersabda: “Kalau begitu tidak.”",
+  "seau": "Beliau mendatangi Bani Abdul Muththalib yang sedang memberi minum dari Zamzam … Mereka mengulurkan timba kepada beliau, dan beliau minum darinya.",
+  "nuits": "Al-Abbas bin Abdul Muththalib meminta izin kepada Rasulullah ﷺ untuk bermalam di Makkah pada malam-malam Mina, karena tugasnya memberi minum jemaah haji, dan beliau mengizinkannya.",
+  "zenith": "Kami menunggu waktunya, dan ketika matahari tergelincir, kami melempar.",
+  "trois": "Ia melempar jumrah yang terdekat dengan tujuh batu, bertakbir setelah setiap batu. Lalu ia maju sampai ke tanah datar, berdiri lama menghadap kiblat, berdoa, dan mengangkat kedua tangan. Lalu ia melempar jumrah tengah, mengambil arah kiri sampai ke tanah datar, berdiri lama menghadap kiblat, berdoa, dan mengangkat kedua tangan. Lalu ia melempar Jumrah Aqabah dari dasar lembah, tanpa berhenti di sana, kemudian pergi. Ia berkata: “Beginilah aku melihat Nabi ﷺ melakukannya.”",
+  "jours": "Hari-hari tasyrik adalah hari-hari makan dan minum.",
+  "adieu": "Janganlah seseorang pergi sampai akhir amalannya adalah di Baitullah.",
+  "dispense": "Orang-orang diperintahkan agar akhir amalan mereka adalah di Baitullah, tetapi perempuan yang haid diberi keringanan.",
+  "medine": "Tidak dilakukan perjalanan khusus kecuali ke tiga masjid: Masjidilharam, masjid Rasul ﷺ, dan Masjidilaqsa.",
+  "retour": "Apabila kembali dari peperangan, haji, atau umrah, Rasulullah ﷺ bertakbir tiga kali di setiap tempat tinggi, lalu mengucapkan: “Tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan, milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Kami kembali, bertobat, beribadah, bersujud, dan memuji Rabb kami. Allah menepati janji-Nya, menolong hamba-Nya, dan mengalahkan golongan-golongan yang bersekutu, sendirian.”"
+ }
+}
