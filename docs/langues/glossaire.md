@@ -349,10 +349,10 @@
 | sourate | sure | non |
 | hadith | hadis | non |
 | chaîne de transmission | isnad (rivayet zinciri) | non |
-| rapporteur | ravi | non |
+| rapporteur | râvi | non |
 | école de fiqh | mezhep | non |
 | savant | âlim | non |
-| Compagnon | sahabi | non |
+| Compagnon | sahâbî | non |
 | prière | namaz | non |
 | invocation | dua | non |
 | aumône obligatoire (zakat) | zekât | non |

@@ -84,7 +84,7 @@
  "caps": [
   [
    "Al-Qur'an & Tafsir",
-   "{n} Tafsir · Hafs + Warsy · Asbabun Nuzul"
+   "{n} Tafsir · Hafs + Warsy · Asbab an-Nuzul"
   ],
   [
    "Sirah Nabi ﷺ",
@@ -96,7 +96,7 @@
   ],
   [
    "Hadis & Sunnah",
-   "Kutubus Sittah · Sanad lengkap yang dapat diperiksa"
+   "Kutub as-Sittah · Sanad lengkap yang dapat diperiksa"
   ],
   [
    "Fikih 4 Mazhab",
@@ -199,10 +199,10 @@
  "copied": "Disalin ✓",
  "share": "Bagikan",
  "continue": "Lanjutkan jawaban",
- "continuer": "Lanjutkan jawabanmu tepat di tempat kamu berhenti, tanpa mengulang apa pun.",
+ "continuer": "Lanjutkan jawaban Anda tepat di tempat Anda berhenti, tanpa mengulang apa pun.",
  "exc": {
-  "one": "{n} percakapan",
-  "other": "{n} percakapan"
+  "one": "{n} tanya jawab",
+  "other": "{n} tanya jawab"
  },
  "tok": {
   "other": "{n} token"
@@ -220,7 +220,7 @@
  "pdfPanne": "PDF tidak tersedia. Ketuk tombolnya sekali lagi untuk membuka dokumen.",
  "exported": "Diekspor",
  "expQuestion": "Pertanyaan",
- "expAnswer": "Jawaban terautentikasi",
+ "expAnswer": "Jawaban dengan rujukan",
  "expFooter": "Sumber autentik dengan rantai periwayatan yang dapat diperiksa",
  "expVerify": "Setiap jawaban berasal dari sumber autentik (Al-Qur'an, Sunnah, ulama yang diakui) dengan sanad yang dapat diperiksa.",
  "priere": {
@@ -233,7 +233,7 @@
   "isha": "Isya",
   "next": "Salat berikutnya",
   "in": "{t} lagi",
-  "offline": "Offline",
+  "offline": "Luring",
   "heure": "Waktu setempat: {v}",
   "locPlaceholder": "Masukkan kota Anda...",
   "useGeo": "Lokasi saya",
@@ -274,7 +274,7 @@
   "aligned": "Sudah menghadap Makkah!",
   "denied": "Izinkan akses ke kompas",
   "unavail": "Kompas tidak tersedia di perangkat ini",
-  "https": "Kompas memerlukan HTTPS (berfungsi setelah situs daring)",
+  "https": "Kompas memerlukan HTTPS (berfungsi setelah situs ini daring)",
   "turn": "Selisih: {n}°"
  },
  "villes": {

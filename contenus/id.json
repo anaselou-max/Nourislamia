@@ -35,7 +35,7 @@
   "akhlaq": "Akhlak",
   "fiqh": "Fikih",
   "isnad": "Ilmu hadis",
-  "tibb": "Pengobatan Nabi",
+  "tibb": "Pengobatan Nabawi",
   "coran": "Al-Qur'an",
   "sira": "Nabi ﷺ"
  },
@@ -152,7 +152,7 @@
    "Islam dibangun di atas lima perkara: persaksian bahwa tidak ada ilah selain Allah dan bahwa Muhammad adalah utusan Allah, mendirikan salat, menunaikan zakat, haji, dan puasa Ramadan."
   ],
   [
-   "Rukun iman (Iman)",
+   "Rukun iman",
    "(Iman adalah) engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan engkau beriman kepada takdir, yang baik maupun yang buruk."
   ],
   [
@@ -305,7 +305,7 @@
    "hadith": "Hak Allah atas hamba-hamba-Nya adalah mereka beribadah kepada-Nya dan tidak menyekutukan-Nya dengan sesuatu pun."
   },
   "iman": {
-   "titre": "6 rukun iman (Iman)",
+   "titre": "6 rukun iman",
    "intro": "Iman dalam Islam berdiri di atas enam rukun, yang dijelaskan sendiri oleh Nabi ﷺ dalam hadis Jibril (as.) yang terkenal.",
    "s": [
     [
@@ -378,7 +378,7 @@
      "Subuh (fajar, 2 rakaat), Zuhur (tengah hari, 4), Asar (sore, 4), Magrib (matahari terbenam, 3), Isya (malam, 4)."
     ],
     [
-     "Pokoknya",
+     "Prinsipnya",
      "Nabi ﷺ bersabda: “Salatlah sebagaimana kalian melihatku salat.” Dimulai dengan takbir (Allahu Akbar), membaca Al-Fatihah, rukuk, sujud, lalu diakhiri dengan tasyahud dan salam."
     ]
    ],
@@ -432,7 +432,7 @@
     ],
     [
      "Manasik utama",
-     "Ihram (keadaan suci), tawaf (7 putaran mengelilingi Ka'bah), sa'i (antara Safa dan Marwah), wukuf di Arafah (rukun terbesar), Muzdalifah, melontar jumrah, dan penyembelihan."
+     "Ihram (niat memasuki ibadah haji), tawaf (7 putaran mengelilingi Ka'bah), sa'i (antara Safa dan Marwah), wukuf di Arafah (rukun terbesar), Muzdalifah, melontar jumrah, dan penyembelihan."
     ],
     [
      "Pahalanya",
@@ -481,7 +481,7 @@
    "s": [
     [
      "Allah mengabulkan",
-     "Allah berjanji mengabulkan orang yang berdoa kepada-Nya."
+     "Allah berjanji mengabulkan doa orang yang berdoa kepada-Nya."
     ],
     [
      "Syarat-syaratnya",
@@ -608,7 +608,7 @@
    "Salah satu dari 6 kitab induk (Kutub as-Sittah)"
   ],
   "hadith/Jami' at-Tirmidhi": [
-   "Istimewa karena komentarnya tentang derajat setiap hadis dan pendapat mazhab-mazhab. Menyebutkan Sahih, Hasan, atau Da'if.",
+   "Istimewa karena komentarnya tentang derajat setiap hadis dan pendapat mazhab-mazhab. Menyebutkan Sahih, Hasan, atau Daif.",
    "Kitab induk — berharga untuk mengetahui derajat hadis"
   ],
   "hadith/Sunan an-Nasa'i": [
@@ -645,7 +645,7 @@
   ],
   "hadith/Irwa al-Ghalil": [
    "Verifikasi hadis modern dengan penilaian keautentikan yang tepat. Al-Albani adalah ahli hadis terbesar masa kini.",
-   "Verifikasi rujukan masa kini"
+   "Rujukan verifikasi masa kini"
   ],
   "hadith/Sahih Ibn Khuzayma": [
    "Kumpulan hadis yang disahihkan dengan teliti, terkenal karena seleksinya yang ketat. Penulisnya dijuluki imam para imam.",
@@ -684,7 +684,7 @@
    "Tiang mazhab Hanafi"
   ],
   "fiqh/Al-Mudawwana (Malikite)": [
-   "Karya pendiri mazhab Maliki, tersebar di Afrika Utara dan Barat. Menghimpun pendapat imam Malik.",
+   "Karya yang menjadi dasar mazhab Maliki, tersebar di Afrika Utara dan Barat. Menghimpun pendapat imam Malik.",
    "Dasar mazhab Maliki"
   ],
   "fiqh/Al-Umm (Shafi'ite)": [
@@ -728,7 +728,7 @@
    "Tiang mazhab Syafi'i"
   ],
   "fiqh/Zad al-Mustaqni": [
-   "Buku ringkas fikih Hanbali, banyak dipelajari dan disyarahkan.",
+   "Buku ringkas fikih Hanbali, banyak dipelajari dan disyarahkan di madrasah-madrasah.",
    "Rujukan mazhab Hanbali"
   ],
   "fiqh/Al-Ashbah wa an-Naza'ir": [
@@ -768,7 +768,7 @@
    "Terdokumentasi beserta sanad"
   ],
   "aqida/Sharh as-Sunna (al-Barbahari)": [
-   "Risalah akidah Hanbali yang memaparkan pokok-pokok Sunnah dan memperingatkan dari bidah.",
+   "Risalah akidah Hanbali yang memaparkan pokok-pokok Sunnah dan memperingatkan terhadap bidah.",
    "Rujukan Atsari"
   ],
   "aqida/At-Tawhid (Ibn Khuzayma)": [
@@ -808,11 +808,11 @@
    "Rujukan sejarah pelengkap"
   ],
   "isnad/Nukhbat al-Fikr": [
-   "Buku dasar ilmu hadis: penggolongan hadis (Sahih, Hasan, Da'if), jenis-jenis cacat, dan kaidah verifikasi.",
+   "Buku dasar ilmu hadis: penggolongan hadis (Sahih, Hasan, Daif), jenis-jenis cacat, dan kaidah verifikasi.",
    "Rujukan metodologi universal"
   ],
   "isnad/Muqaddimat Ibn as-Salah": [
-   "Karya pendiri istilah ilmu hadis (Mustalah). Semua ilmu hadis sesudahnya merujuk kepadanya.",
+   "Karya yang meletakkan dasar istilah ilmu hadis (Mustalah). Semua ilmu hadis sesudahnya merujuk kepadanya.",
    "Dasar ilmu-ilmu hadis"
   ],
   "isnad/Tahdhib al-Kamal": [
@@ -833,7 +833,7 @@
   ],
   "isnad/Irwa al-Ghalil": [
    "Verifikasi modern atas ribuan hadis dengan penilaian keautentikan yang rinci dan beralasan.",
-   "Verifikasi rujukan masa kini"
+   "Rujukan verifikasi masa kini"
   ],
   "isnad/Tahqiq al-Arnaout": [
    "Verifikasi teliti atas Musnad Ahmad dan kumpulan besar lainnya, dengan penilaian tepat pada setiap hadis.",

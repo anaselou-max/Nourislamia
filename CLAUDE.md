@@ -24,6 +24,8 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 ## Les langues
 - Souhait : 21 langues (22 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
 - Cinq langues sont en ligne. Quinze autres choix sont complets et deux sont des ébauches : ils restent dans la version d'essai, avec leur état écrit, tant qu'une relecture humaine n'est pas notée. Ne jamais annoncer prête une langue sans preuve.
+- Audit complet du 24/12/2026 (agent `audit-langues-nour`) : bilan dans `docs/langues/audit-2026-12-24.md`, ce qui reste à décider dans `points-a-trancher.md` et `bambara-soninke-a-relire.md`. C'était une relecture par IA : elle ne lève aucun statut.
+- Crowdin : connecté, aucun projet créé. Réglages prêts (`crowdin.yml`, `docs/langues/crowdin.md`). Créer le projet et envoyer des textes demandent l'accord ; aucune clé dans le dépôt.
 - Relire : `python3 outils/langues/classeurs.py <dossier>` fabrique un classeur par langue pour les relecteurs. Un classeur rempli ne va jamais dans le dépôt, il peut nommer quelqu'un.
 - Espagnol d'Amérique latine (« ustedes »), portugais du Brésil, néerlandais standard.
 - Aucun nombre annoncé n'est écrit dans un texte : `{n}` est compté dans le catalogue (82 sources, 6 tafsirs, 35 hadiths…) ou lu dans les réglages du serveur (40 questions).

@@ -84,19 +84,19 @@
  "caps": [
   [
    "Al-Quran & Tafsir",
-   "{n} Tafsir · Hafs + Warsy · Asbab al-Nuzul"
+   "{n} Tafsir · Hafs + Warsy · Asbab an-Nuzul"
   ],
   [
    "Sirah Nabi ﷺ",
-   "Ibn Hisyam · Ibn Kathir · Al-Rahiq al-Makhtum"
+   "Ibnu Hisyam · Ibnu Kathir · Ar-Rahiq al-Makhtum"
   ],
   [
    "25 Nabi",
-   "Qisas al-Anbiya' (Ibn Kathir) sahaja"
+   "Qasas al-Anbiya (Ibnu Kathir) sahaja"
   ],
   [
    "Hadis & Sunnah",
-   "Kutub al-Sittah · Sanad lengkap yang boleh disemak"
+   "Kutub as-Sittah · Sanad lengkap yang boleh disemak"
   ],
   [
    "Fikah 4 Mazhab",
@@ -148,7 +148,7 @@
   ],
   "anbiya": [
    "Para Nabi",
-   "Kisah-kisah sahih yang diambil daripada Ibn Kathir sahaja, tanpa cerita dongeng."
+   "Kisah-kisah sahih yang diambil daripada Ibnu Kathir sahaja, tanpa cerita dongeng."
   ],
   "hadith": [
    "Hadis",
@@ -201,8 +201,8 @@
  "continue": "Sambung jawapan",
  "continuer": "Sambung jawapan anda tepat di tempat anda berhenti, tanpa mengulang apa-apa.",
  "exc": {
-  "one": "{n} perbualan",
-  "other": "{n} perbualan"
+  "one": "{n} soal jawab",
+  "other": "{n} soal jawab"
  },
  "tok": {
   "other": "{n} token"
@@ -241,7 +241,7 @@
   "searching": "Mencari...",
   "notFound": "Bandar tidak ditemui, cuba lagi",
   "locating": "Menentukan lokasi...",
-  "geoFail": "Lokasi tidak dapat ditentukan. Masukkan bandar anda sendiri.",
+  "geoFail": "Lokasi tidak dapat ditentukan. Masukkan bandar anda secara manual.",
   "qibla": "Kiblat",
   "dist": "Jarak ke Kaabah",
   "method": "Kaedah pengiraan",
@@ -477,7 +477,7 @@
   "forme": "Permintaan tidak sah.",
   "origine": "Permintaan ditolak.",
   "compte": "Buat akaun percuma atau log masuk untuk mengajukan soalan anda.",
-  "mois": "Soalan percuma anda bulan ini sudah habis. Soalan baharu dibuka pada 1 hari bulan depan.",
+  "mois": "Soalan percuma anda bulan ini sudah habis. Soalan baharu dibuka pada hari pertama bulan depan.",
   "minute": "Terlalu banyak permintaan berturut-turut. Cuba lagi dalam seminit.",
   "jour": "Anda telah mencapai had hari ini. Sila kembali esok.",
   "total": "Perkhidmatan telah mencapai had hari ini. Sila kembali esok.",

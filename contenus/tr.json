@@ -446,7 +446,7 @@
     ],
     [
      "Şartları",
-     "Bilgi, kesin inanç, kabul, teslimiyet, ihlas, doğruluk ve sevgi. Şehadet yalnızca söylenmez, yaşanır."
+     "Bilgi, kesin inanç, kabul, teslimiyet, ihlas, doğruluk ve sevgi. Şehadeti yalnızca söylemek yetmez, yaşamak gerekir."
     ],
     [
      "Gerektirdikleri",
@@ -476,7 +476,7 @@
    "s": [
     [
      "5 vakit",
-     "Sabah (tan vakti, 2 rekât), Öğle (4), İkindi (4), Akşam (gün batımı, 3), Yatsı (gece, 4)."
+     "Sabah (tan vakti, 2 rek'at), Öğle (4), İkindi (4), Akşam (gün batımı, 3), Yatsı (gece, 4)."
     ],
     [
      "Özü",
@@ -510,7 +510,7 @@
    "s": [
     [
      "Farz oluşu",
-     "Ramazan orucu, gücü yeten her ergin Müslümana farzdır."
+     "Ramazan orucu, ergenlik çağına ermiş ve gücü yeten her Müslümana farzdır."
     ],
     [
      "Orucu bozan şeyler",
@@ -533,7 +533,7 @@
     ],
     [
      "Başlıca menâsik",
-     "İhram (kutsal hâl), tavaf (Kâbe'nin etrafında 7 tur), sa'y (Safâ ile Merve arasında), Arafat vakfesi (en büyük rükün), Müzdelife, şeytan taşlama ve kurban."
+     "İhram (kutsal hâl), tavaf (Kâbe'nin etrafında 7 tur), sa'y (Safa ile Merve arasında), Arafat vakfesi (en büyük rükün), Müzdelife, şeytan taşlama ve kurban."
     ],
     [
      "Sevabı",
@@ -544,14 +544,14 @@
   },
   "wudu": {
    "titre": "Abdest — temizlenme",
-   "intro": "Abdest, namazdan önce zorunlu olan temizliktir. Allah onu Kur'an'da emretmiş, Peygamber ﷺ de nasıl alınacağını göstermiştir.",
+   "intro": "Abdest, namazdan önce farz olan temizliktir. Allah onu Kur'an'da emretmiş, Peygamber ﷺ de nasıl alınacağını göstermiştir.",
    "s": [
     [
      "Kur'an'daki emir",
      "Allah, vücudun hangi yerlerinin yıkanacağını bildirir."
     ],
     [
-     "Sünnete göre sırası",
+     "Sünnet'e göre sırası",
      "1) Niyet. 2) Besmele. 3) Elleri 3 kez yıkamak. 4) Ağzı ve burnu 3 kez temizlemek. 5) Yüzü 3 kez yıkamak. 6) Kolları dirseklere kadar 3 kez yıkamak. 7) Başı ve kulakları meshetmek. 8) Ayakları topuklara kadar 3 kez yıkamak."
     ]
    ],
@@ -609,7 +609,7 @@
     ],
     [
      "Ona uymak",
-     "Peygamber'e ﷺ itaat, Allah'ın sevgisine ve bağışlamasına bağlıdır."
+     "Peygamber'e ﷺ itaat, Allah'ın sevgisiyle ve bağışlamasıyla bağlantılıdır."
     ]
    ],
    "hadith": "Ben ancak güzel ahlakı tamamlamak için gönderildim."
@@ -617,7 +617,7 @@
  },
  "sources": {
   "coran/Tafsir Ibn Kathir": [
-   "En sahih ve en saygın tefsirlerden biri. Kur'an'ı Kur'an'la, sonra Sünnetle, sonra sahâbenin sözleriyle açıklar. Güvenilmez İsrailiyat rivayetlerini reddeder.",
+   "En sahih ve en saygın tefsirlerden biri. Kur'an'ı Kur'an'la, sonra Sünnet'le, sonra sahâbenin sözleriyle açıklar. Güvenilmez İsrailiyat rivayetlerini reddeder.",
    "Temel başvuru — dünyanın her yerindeki âlimler kullanır"
   ],
   "coran/Tafsir at-Tabari": [
@@ -665,7 +665,7 @@
    "Çok güvenilir — kaynaklar eleştiriyle ayıklanmıştır"
   ],
   "sira/Le Nectar Cacheté (Rahiq al-Makhtum)": [
-   "Ödüllü, açık ve düzenli modern siyer. İslam Dünyası Birliği'nin ödülünü kazandı. Peygamber'in ﷺ hayatını tanımak için idealdir.",
+   "Ödüllü, açık ve düzenli modern siyer. Dünya İslam Birliği'nin ödülünü kazandı. Peygamber'in ﷺ hayatını tanımak için idealdir.",
    "Herkese önerilir — modern ve anlaşılır"
   ],
   "sira/Zad al-Ma'ad": [
@@ -809,7 +809,7 @@
    "Anıtsal başvuru eseri"
   ],
   "fiqh/Al-Muhalla": [
-   "Kıyas yapmadan yalnızca Kur'an ve Sünnetin zahirine göre hüküm veren Zâhirî mezhebinin fıkhı.",
+   "Kıyas yapmadan yalnızca Kur'an ve Sünnet'in zahirine göre hüküm veren Zâhirî mezhebinin fıkhı.",
    "Zâhirî yaklaşımının başvurusu"
   ],
   "fiqh/I'lam al-Muwaqqi'in": [
@@ -837,7 +837,7 @@
    "Fıkıh kuralları için başvuru"
   ],
   "aqida/Kitab at-Tawhid": [
-   "Allah'ın birliği (Tevhid) ve onu bozan şeyler üzerine temel bir eser. Her noktayı Kur'an ve Sünnetle destekler.",
+   "Allah'ın birliği (Tevhid) ve onu bozan şeyler üzerine temel bir eser. Her noktayı Kur'an ve Sünnet'le destekler.",
    "Tevhid konusunda başvuru"
   ],
   "aqida/Al-Aqida al-Wasitiyya": [
@@ -869,11 +869,11 @@
    "İsnadlarıyla belgeli"
   ],
   "aqida/Sharh as-Sunna (al-Barbahari)": [
-   "Sünnetin esaslarını anlatan ve bidatlere karşı uyaran Hanbelî inanç metni.",
+   "Sünnet'in esaslarını anlatan ve bidatlere karşı uyaran Hanbelî inanç metni.",
    "Eserî başvurusu"
   ],
   "aqida/At-Tawhid (Ibn Khuzayma)": [
-   "Allah'ın birliği ve sıfatları üzerine, Kur'an'a ve sahih Sünnete dayanan önemli eser.",
+   "Allah'ın birliği ve sıfatları üzerine, Kur'an'a ve sahih Sünnet'e dayanan önemli eser.",
    "Sıfatlar tevhidinde başvuru"
   ],
   "akhlaq/Al-Adab al-Mufrad": [

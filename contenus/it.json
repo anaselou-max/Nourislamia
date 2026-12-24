@@ -17,7 +17,7 @@
   "bm": "Sahih (autentico - riportato da Bukhari e Muslim)",
   "sahih": "Sahih",
   "albani": "Sahih (autenticato da al-Albani)",
-  "mutawatir": "Mutawatir (trasmesso da moltissimi narratori)",
+  "mutawatir": "Mutawatir (riportato da moltissimi trasmettitori)",
   "tirmidhi": "Sahih (hasan secondo at-Tirmidhi)",
   "hasan": "Hasan (buono)"
  },
@@ -279,7 +279,7 @@
     ],
     [
      "Le sue condizioni",
-     "Conoscenza, certezza, accettazione, sottomissione, sincerità, veridicità e amore. Non basta pronunciarla: la si vive."
+     "Conoscenza, certezza, accettazione, sottomissione, sincerità, veridicità e amore. Non basta pronunciarla: bisogna viverla."
     ],
     [
      "Che cosa richiede",
@@ -324,7 +324,7 @@
    "s": [
     [
      "Il nisab (soglia minima)",
-     "La zakat è obbligatoria quando i beni raggiungono il nisab: l'equivalente di 85 g d'oro (o 595 g d'argento), posseduto per un intero anno dell'Egira."
+     "La zakat è obbligatoria quando i beni raggiungono il nisab: l'equivalente di 85 g d'oro (o 595 g d'argento), posseduto per un intero anno lunare."
     ],
     [
      "La quota",
@@ -343,7 +343,7 @@
    "s": [
     [
      "L'obbligo",
-     "Il digiuno di Ramadan è obbligatorio per ogni musulmano adulto che ne sia capace."
+     "Il digiuno di Ramadan è obbligatorio per ogni musulmano pubere che ne sia capace."
     ],
     [
      "Che cosa rompe il digiuno",
@@ -366,7 +366,7 @@
     ],
     [
      "I riti principali",
-     "L'ihram (stato sacro), il tawaf (7 giri attorno alla Kaaba), il sa'i (fra as-Safa e al-Marwa), la sosta ad Arafat (il pilastro più grande), Muzdalifa, la lapidazione e il sacrificio."
+     "L'ihram (stato sacro), il tawaf (7 giri attorno alla Kaaba), il sa'i (fra as-Safa e al-Marwa), la sosta ad Arafat (il pilastro più grande), Muzdalifa, il lancio dei sassolini e il sacrificio."
     ],
     [
      "La ricompensa",
@@ -377,7 +377,7 @@
   },
   "wudu": {
    "titre": "Il wudu — l'abluzione",
-   "intro": "Il wudu è la purificazione richiesta prima della preghiera. Allah lo ha ordinato nel Corano e il Profeta ﷺ ne ha mostrato i passaggi.",
+   "intro": "Il wudu è la purificazione obbligatoria prima della preghiera. Allah lo ha ordinato nel Corano e il Profeta ﷺ ne ha mostrato i passaggi.",
    "s": [
     [
      "L'ordine del Corano",
@@ -410,7 +410,7 @@
    "hadith": "Chi dice cento volte al mattino e alla sera “Subhan Allah wa bihamdih”: nessuno verrà (nel Giorno della Resurrezione) con qualcosa di migliore."
   },
   "dua": {
-   "titre": "La dua — chiedere ad Allah",
+   "titre": "La du'a — chiedere ad Allah",
    "intro": "L'invocazione è il cuore dell'adorazione: rivolgersi direttamente ad Allah per chiederGli. Ha condizioni per essere esaudita e momenti privilegiati.",
    "s": [
     [
@@ -451,7 +451,7 @@
  "sources": {
   "coran/Tafsir Ibn Kathir": [
    "Uno dei tafsir più autentici e rispettati. Spiega il Corano con il Corano, poi con la Sunna, poi con le parole dei Compagni. Rifiuta le isra'iliyyat non autentiche.",
-   "Riferimento maggiore — usato dai sapienti di tutto il mondo"
+   "Grande riferimento — usato dai sapienti di tutto il mondo"
   ],
   "coran/Tafsir at-Tabari": [
    "Il più antico tafsir completo giunto fino a noi. Raccoglie le spiegazioni dei Compagni e dei loro Successori con le catene di trasmissione. Base di tutti i tafsir successivi.",
@@ -467,7 +467,7 @@
   ],
   "coran/Riwayat Hafs": [
    "La lettura (qira'a) del Corano più diffusa oggi nel mondo musulmano, trasmessa dall'imam Asim attraverso Hafs. È quella della maggior parte dei Corani stampati.",
-   "Trasmissione mutawatir (moltissimi narratori) — autenticità assoluta"
+   "Trasmissione mutawatir (moltissimi trasmettitori) — autenticità assoluta"
   ],
   "coran/Riwayat Warsh": [
    "Lettura diffusa in Nord Africa e Africa occidentale, trasmessa dall'imam Nafi attraverso Warsh. Differisce da Hafs in alcune pronunce, senza mai cambiare il senso.",
@@ -511,7 +511,7 @@
   ],
   "sira/Al-Bidaya wa an-Nihaya": [
    "Grande enciclopedia storica: dalla creazione del mondo alla fine dei tempi, con la vita del Profeta ﷺ e la storia dei califfi.",
-   "Riferimento storico maggiore"
+   "Grande riferimento storico"
   ],
   "sira/Ash-Shama'il al-Muhammadiyya": [
    "Descrizione dettagliata dell'aspetto, del carattere e delle abitudini quotidiane del Profeta ﷺ. Raccolta di hadith autentici sulla sua persona.",
@@ -546,7 +546,7 @@
    "Canonico — prezioso per il grado degli hadith"
   ],
   "hadith/Sunan an-Nasa'i": [
-   "Noto per la severità nella scelta dei narratori. Il più esigente dei Sunan dopo i due Sahih.",
+   "Noto per la severità nella scelta dei trasmettitori. Il più esigente dei Sunan dopo i due Sahih.",
    "Canonico — grande rigore"
   ],
   "hadith/Sunan Ibn Majah": [
@@ -554,7 +554,7 @@
    "Canonico — da confrontare con altre fonti"
   ],
   "hadith/Musnad Ahmad": [
-   "Immensa raccolta di oltre 27.000 hadith, ordinata per Compagno narratore. Un tesoro per i ricercatori.",
+   "Immensa raccolta di oltre 27.000 hadith, ordinata per Compagno trasmettitore. Un tesoro per i ricercatori.",
    "Ampio — gradi diversi, verificati da al-Arna'ut"
   ],
   "hadith/Muwatta' Malik": [
@@ -575,7 +575,7 @@
   ],
   "hadith/Nukhbat al-Fikr": [
    "Manuale di riferimento della scienza dell'hadith (mustalah): come classificare, verificare e capire i gradi di autenticità.",
-   "Riferimento metodologico maggiore"
+   "Grande riferimento metodologico"
   ],
   "hadith/Irwa al-Ghalil": [
    "Verifica moderna degli hadith con un giudizio preciso di autenticità. Al-Albani è il più grande studioso di hadith contemporaneo.",
@@ -595,7 +595,7 @@
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
    "Immensa raccolta di hadith giuridici a sostegno della scuola shafi'ita, ricca di catene di trasmissione.",
-   "Riferimento maggiore per il fiqh dell'hadith"
+   "Grande riferimento per il fiqh dell'hadith"
   ],
   "hadith/Sunan ad-Darimi": [
    "Antica raccolta di hadith e parole dei Compagni, vicina per qualità ai sei libri canonici.",
@@ -607,7 +607,7 @@
   ],
   "hadith/Musannaf Ibn Abi Shayba": [
    "Ampia raccolta antica di hadith e tradizioni giuridiche per temi, essenziale per il fiqh comparato.",
-   "Fonte primaria maggiore"
+   "Importante fonte primaria"
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "I 40 (42) hadith che riassumono i fondamenti dell'Islam, imparati a memoria in tutto il mondo. Ogni hadith è un pilastro.",
@@ -662,7 +662,7 @@
    "Pilastro shafi'ita"
   ],
   "fiqh/Zad al-Mustaqni": [
-   "Manuale conciso di fiqh hanbalita, molto studiato e commentato.",
+   "Manuale conciso di fiqh hanbalita, molto studiato e commentato nelle scuole.",
    "Riferimento hanbalita"
   ],
   "fiqh/Al-Ashbah wa an-Naza'ir": [
@@ -695,7 +695,7 @@
   ],
   "aqida/Al-Ibana (al-Ash'ari)": [
    "Esposizione della dottrina sunnita da parte del fondatore della scuola ash'arita, che torna alla via dei salaf.",
-   "Fondamentale nella aqida"
+   "Fondamentale nell'aqida"
   ],
   "aqida/As-Sunna (Abdullah ibn Ahmad)": [
    "Raccolta che documenta la dottrina sunnita con le parole dei Compagni e dei Successori accompagnate dalle catene.",
@@ -750,19 +750,19 @@
    "Fondamento delle scienze dell'hadith"
   ],
   "isnad/Tahdhib al-Kamal": [
-   "Dizionario biografico in 35 volumi di tutti i narratori dei 6 libri canonici. Permette di verificare l'affidabilità di ciascuno.",
-   "Grande enciclopedia dei narratori"
+   "Dizionario biografico in 35 volumi di tutti i trasmettitori dei 6 libri canonici. Permette di verificare l'affidabilità di ciascuno.",
+   "Grande enciclopedia dei trasmettitori"
   ],
   "isnad/Mizan al-I'tidal": [
-   "Dizionario critico dei narratori deboli o discussi. Indispensabile per individuare gli hadith problematici.",
-   "Riferimento critico sui narratori"
+   "Dizionario critico dei trasmettitori deboli o discussi. Indispensabile per individuare gli hadith problematici.",
+   "Riferimento critico sui trasmettitori"
   ],
   "isnad/Taqrib at-Tahdhib": [
-   "Compendio pratico con un giudizio breve su ogni narratore (affidabile, veritiero, debole...). Molto usato dai ricercatori.",
+   "Compendio pratico con un giudizio breve su ogni trasmettitore (affidabile, veritiero, debole...). Molto usato dai ricercatori.",
    "Strumento di verifica rapida"
   ],
   "isnad/Al-Kifaya fi Ilm ar-Riwaya": [
-   "Trattato fondamentale sulle regole di trasmissione e accettazione degli hadith e sulle condizioni del narratore affidabile.",
+   "Trattato fondamentale sulle regole di trasmissione e accettazione degli hadith e sulle condizioni del trasmettitore affidabile.",
    "Fondamento della scienza della trasmissione"
   ],
   "isnad/Irwa al-Ghalil": [
@@ -771,7 +771,7 @@
   ],
   "isnad/Tahqiq al-Arnaout": [
    "Verifica rigorosa del Musnad Ahmad e di altre grandi raccolte, con un giudizio preciso su ogni hadith.",
-   "Verifica moderna maggiore"
+   "Importante verifica moderna"
   ],
   "isnad/Silsilat al-Ahadith as-Sahiha": [
    "Raccolta di hadith autentici con spiegazione dettagliata della catena di trasmissione e del grado di ciascuno.",

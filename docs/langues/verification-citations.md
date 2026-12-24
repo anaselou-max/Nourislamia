@@ -77,6 +77,7 @@ Vu à la relecture des 22 choix de lecture. Dans ces fiches, le lecteur ne voit 
 | Thème de la foi, en arabe | « الإيمان تصديق… » | Le hadith dit « أن تؤمن ». Reprendre ses mots éviterait une définition débattue. |
 | Bulugh al-Maram | « Authentifié par le grand Ibn Hajar » | Le livre signale lui-même des hadiths faibles ; l'arabe dit maintenant qu'il en indique les degrés. |
 | Ash-Shifa | Le Qadi Iyad, savant « d'Andalousie » | Il est de Ceuta. |
+| Guides du Hajj, en indonésien et en malais | « kurban wajib », « korban wajib » pour l'offrande du Hajj | Ces mots désignent d'abord le sacrifice de l'Aïd, que beaucoup de savants ne tiennent pas pour obligatoire. « hadyu » éviterait la confusion. |
 | Nukhbat al-Fikr, texte arabe | « بِلَا عَدَدٍ مَعِينٍ » | Voyelles à vérifier sur une édition : on attend « مُعَيَّنٍ ». |
 | Naissance du Prophète ﷺ | 571 dans le thème, « vers 570 » dans la fiche | Une seule date. |
 

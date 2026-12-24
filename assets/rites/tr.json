@@ -29,7 +29,7 @@
   "verset": "Kur'an {v}",
   "sahih": "Sahih hadis",
   "hasan": "Hasen hadis",
-  "selon": "{d}, {p}'ye göre",
+  "selon": "{d}, değerlendirme: {p}",
   "traduit": "Anlam, Arapçadan Nour Islamia için çevrilmiştir. Esas olan Arapça metindir.",
   "traduction": "Meal: {t}.",
   "ouvrir": "sunnah.com'da kontrol edin",
@@ -60,7 +60,7 @@
   "ibnmajah": "İbn Mâce"
  },
  "juges": {
-  "Al-Albani": "Elbânî",
+  "Al-Albani": "el-Elbânî",
   "Darussalam": "Dârüsselâm baskısı"
  },
  "compteurs": {
@@ -70,9 +70,9 @@
    "Yedi şavt: tavafınız tamamlandı."
   ],
   "say": [
-   "Yedi gidiş gelişiniz",
-   "Gidiş tamamlandı",
-   "Yedi gidiş geliş: sa'yiniz tamamlandı."
+   "Sa'yin yedi şavtı",
+   "Şavt tamamlandı",
+   "Yedi şavt: sa'yiniz tamamlandı."
   ],
   "sughra": [
    "Küçük cemre",
@@ -97,7 +97,7 @@
   ],
   "juhfa": [
    "Cuhfe",
-   "Şam veya Mısır'dan gelenler için."
+   "Suriye'den veya Mısır'dan gelenler için."
   ],
   "irq": [
    "Zâtüırk",
@@ -121,7 +121,7 @@
   ],
   "marwa": [
    "Merve",
-   "Yedinci gidişin bittiği tepe."
+   "Yedinci şavtın bittiği tepe."
   ],
   "pierre": [
    "Hacerülesved",
@@ -173,7 +173,7 @@
   ],
   "rahma": [
    "Rahmet Dağı",
-   "Rahmet tepesi. Üzerine çıkmak istenmemiştir."
+   "Rahmet tepesi. Üzerine çıkmak gerekmez."
   ],
   "namira": [
    "Nemire Mescidi",
@@ -327,8 +327,8 @@
       "Kadın: peçe veya eldiven takmak."
      ],
      "n": [
-      "Unuttunuz veya bilmiyor muydunuz? Elbiseyi çıkarın, kokuyu yıkayın ve devam edin.",
-      "Baş ağrısı veya hastalık yüzünden tıraş olmak zorunda mı kaldınız? Üç gün oruç tutun veya altı yoksulu doyurun ya da bir koyun kurban edin.",
+      "Unuttunuz mu veya bilmiyor muydunuz? Elbiseyi çıkarın, kokuyu yıkayın ve devam edin.",
+      "Başınızdaki bir rahatsızlık (örneğin bit) veya bir hastalık yüzünden tıraş olmak zorunda mı kaldınız? Üç gün oruç tutun veya altı yoksulu doyurun ya da bir koyun kurban edin.",
       "Baş dahil yıkanmak ve güneşten gölgelenmek caizdir."
      ]
     },
@@ -370,7 +370,7 @@
      ],
      "n": [
       "Kalabalık mı? Elinizle işaret edin ve kimseyi itmeyin: Hacerülesved'i öpmek zorunlu değildir.",
-      "Hasta veya çok mu yorgunsunuz? Tekerlekli sandalye caizdir.",
+      "Hasta mısınız veya çok mu yorgunsunuz? Tekerlekli sandalye caizdir.",
       "Şavt sayısında şüpheye mi düştünüz? En düşük sayıyı esas alın.",
       "Namaz mı başladı? Namazı kılın, sonra kaldığınız yerden devam edin.",
       "Kadınlar omuzlarını örtülü tutar ve adımlarını hızlandırmaz."
@@ -418,7 +418,7 @@
     {
      "t": "Saçları kesmek",
      "ou": "Merve yakınındaki bir berberde veya kaldığınız yerde.",
-     "q": "Yedinci gidişten sonra.",
+     "q": "Yedinci şavttan sonra.",
      "g": [
       "Erkek: başınızı tıraş edin, en iyisi budur, ya da saçınızın tamamını kısaltın.",
       "Sağ taraftan başlayın.",
@@ -447,7 +447,7 @@
      "g": [
       "Gücünüzün yettiğinden emin olun: hac ömürde bir kez farzdır.",
       "Yalnız Allah için, bütün yolculuğa yetecek azıkla yola çıkın.",
-      "Temettu haccını seçin: önce umre, sonra hac. Peygamber ﷺ, kurbanlık getirmeyen sahabilerinden bunu istedi.",
+      "Temettu haccını seçin: önce umre, sonra hac. Peygamber ﷺ, kurbanlık getirmeyen sahâbîlerinden bunu istedi.",
       "Umreyi yapın, saçınızı kısaltın ve ayın 8'ine kadar ihramsız kalın."
      ],
      "n": [
@@ -485,7 +485,7 @@
       "Güneş doğunca telbiye veya “Allâhu ekber” getirerek Arafat'a doğru yola çıkın.",
       "Öğleden sonra hutbeyi dinleyin, ardından öğle ve ikindiyi birlikte kılın: bir ezan, iki kamet.",
       "Kıbleye dönün, ellerinizi kaldırın ve güneş batıncaya kadar Allah'a dua edin.",
-      "Ovada nerede isterseniz orada kalın: tepeye çıkmak istenmemiştir.",
+      "Ovada nerede isterseniz orada kalın: tepeye çıkmak gerekmez.",
       "Ancak güneş tamamen battıktan sonra ayrılın."
      ],
      "d": [
@@ -531,7 +531,7 @@
       "Her taşta"
      ],
      "n": [
-      "Kalabalık yüzünden geciktiniz mi? Öğleden sonra veya gece atmakta sakınca yoktur.",
+      "Kalabalık yüzünden geciktiniz mi? Akşam atmakta sakınca yoktur.",
       "Aşırıya kaçmayın: ne iri taş ne terlik.",
       "O gün yalnız bir cemre. Diğer ikisi 11. gün başlar.",
       "Taş atamayacak kadar zayıf mısınız? Bir başkası, kendi taşlarını attıktan sonra sizin yerinize atabilir."
@@ -669,7 +669,7 @@
   "mains": "Safa'ya geldi ve Kâbe'yi görünceye kadar üzerine çıktı. Ellerini kaldırdı, Allah'a hamdetti ve dilediği duayı yaptı.",
   "vallee": "Sonra Merve'ye doğru indi. Vadinin tabanına gelince adımlarını hızlandırdı. Yokuş başlayınca yürüdü; Merve'ye varınca orada Safa'da yaptığını yaptı.",
   "fin_marwa": "… son gidişi Merve'de bitinceye kadar.",
-  "sept": "Safa'ya geldi ve Safa ile Merve arasında yedi kez gidip geldi.",
+  "sept": "Safa'ya geldi ve Safa ile Merve arasında yedi şavt yaptı.",
   "hajar": "Bunu yedi kez yaptı. İbn Abbas, Peygamber'in ﷺ şöyle buyurduğunu söyledi: “İşte insanların bu ikisi arasında yürümesi bundandır.”",
   "raser": "“Allah'ım! Başını tıraş edenlere merhamet et.” Dediler: “Kısaltanlara da mı, ey Allah'ın Resulü?” Buyurdu: “Allah'ım! Başını tıraş edenlere merhamet et.” Dediler: “Kısaltanlara da mı, ey Allah'ın Resulü?” Buyurdu: “Kısaltanlara da.”",
   "cote": "Resulullah ﷺ Mina'ya geldi, cemreye taş attı, sonra kaldığı yere dönüp kurban kesti. Ardından berbere sağ tarafını, sonra sol tarafını göstererek “Al” buyurdu.",
@@ -697,7 +697,7 @@
   "muzdalifa": "Müzdelife'ye varınca orada akşamla yatsıyı bir ezan ve iki kametle kıldı; ikisi arasında başka namaz kılmadı … Sonra Resulullah ﷺ fecir doğuncaya kadar uzandı ve sabah kendisine belli olunca bir ezan ve bir kametle sabah namazını kıldı.",
   "machar": "Meş'ar-i Harâm'a geldi ve kıbleye döndü. Allah'a dua etti, O'nun büyüklüğünü ve birliğini dile getirdi, ortalık iyice aydınlanıncaya kadar ayakta durdu. Sonra güneş doğmadan önce yola çıktı.",
   "avant_soleil": "Peygamber ﷺ onlardan farklı davrandı ve güneş doğmadan önce yola çıktı.",
-  "faibles": "Abdullah b. Ömer, ailesinin zayıflarını önden gönderirdi. Geceleyin Müzdelife'de Meş'ar-i Harâm'da durur, Allah'ı ellerinden geldiğince anarlardı … Resulullah ﷺ onlara bu konuda izin verdi.",
+  "faibles": "Abdullah b. Ömer, ailesinin zayıflarını önden gönderirdi. Geceleyin Müzdelife'de Meş'ar-i Harâm'da durur, Allah'ı diledikleri kadar anarlardı … Resulullah ﷺ onlara bu konuda izin verdi.",
   "cailloux": "“Bunlar gibisini atın.” Sonra buyurdu: “Ey insanlar! Dinde aşırılıktan sakının.”",
   "muhassir": "Muhassir vadisinin tabanına gelince bineğini biraz hızlandırdı.",
   "jusqua": "Peygamber ﷺ Fazl'ı terkisine aldı; Fazl onun cemreye taş atıncaya kadar telbiye getirmeyi sürdürdüğünü haber verdi.",
