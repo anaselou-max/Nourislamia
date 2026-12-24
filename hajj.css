@@ -55,8 +55,8 @@
 .hj-page h2{font:500 29px/1.28 var(--kufi);word-spacing:var(--gap);text-wrap:balance;outline:0}
 .hj h3{margin-bottom:4px;font:500 20px/1.35 var(--kufi);word-spacing:var(--gap);color:var(--accent-d)}
 .hj section section,.hj-page section{margin-top:36px}
-.hj-ou{display:grid;gap:7px;margin-top:14px;font-size:16px;line-height:1.5}
-.hj-ou div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px}
+.hj-ou{display:grid;grid-template-columns:minmax(62px,max-content) minmax(0,1fr);gap:7px 10px;margin-top:14px;font-size:16px;line-height:1.5}
+.hj-ou div{display:contents}
 .hj-ou dt{color:var(--dore-texte);font-weight:400}
 .hj p b{font-weight:500}
 
