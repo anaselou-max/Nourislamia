@@ -266,16 +266,30 @@
    "西南",
    "西",
    "西北"
-  ]
+  ],
+  "choisir": "选择城市"
  },
  "boussole": {
   "activate": "开启指南针",
   "active": "请慢慢转动……",
-  "aligned": "已对准麦加！",
+  "aligned": "您已朝向天房",
   "denied": "请允许使用指南针",
   "unavail": "此设备不支持指南针",
   "https": "指南针需要 HTTPS（网站上线后可用）",
-  "turn": "偏差：{n}°"
+  "turn": "偏差：{n}°",
+  "stop": "停止指南针",
+  "droite": "请向右转",
+  "droitePeu": "请稍微向右转",
+  "gauche": "请向左转",
+  "gauchePeu": "请稍微向左转",
+  "demi": "请向后转",
+  "manuel": "手动定向",
+  "nordHaut": "表盘上方为北，指针指向天房。",
+  "nordVrai": "以真北为基准",
+  "ville": "所用城市：{v}",
+  "plat": "请将手机放平，并保持竖屏",
+  "calibre": "指南针不准确：请手持手机画“8”字",
+  "conseil": "请远离磁铁和金属"
  },
  "villes": {
   "mecque": "麦加",

@@ -1,6 +1,7 @@
-// priere.js — Qibla et horaires de prière : ville, calcul, boussole. Chargé au premier besoin.
+// priere.js — Qibla et horaires de prière : ville, calcul. La boussole est dans boussole.js. Chargé au premier besoin.
 // Tout se calcule dans le fuseau de la ville choisie, jamais dans celui du téléphone.
 import './langues.js';
+import { creerBoussole } from './boussole.js';
 const N = globalThis.NOUR_LANGUES, KAABA = { lat: 21.4225, lng: 39.8262 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -94,10 +95,11 @@ async function villesDuMonde(q, langue, L) {
 // ── ÉCRAN ─────────────────────────────────────────
 // reglages : { method, asr, loc } ; garder(cle) les enregistre ; decrire(texte) écrit sous le titre
 export function ouvrir(corps, { langue, L, reglages, garder, decrire, toast }) {
-  const p = L.priere, b = L.boussole, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s), points = p.points;
+  arreter();
+  const p = L.priere, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s);
   const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, nomDe = l => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
   const duree = h => N.duree(langue, Math.round(h * 60));
-  corps.innerHTML = `<div class="prayer-view"><div class="loc-search"><input type="text" class="loc-input" id="locInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}" value="${reglages.loc ? esc(nomDe(reglages.loc)) : ''}"><button class="loc-btn" type="button" aria-label="${esc(p.useGeo)}" title="${esc(p.useGeo)}">📍</button></div><div class="loc-results" id="locResults" aria-live="polite"></div><div id="prayerContent">${reglages.loc ? '' : `<div class="prayer-empty">🕌<br>${esc(p.noLoc)}</div>`}</div></div>`;
+  corps.innerHTML = `<div class="prayer-view"><div class="loc-search"><input type="text" class="loc-input" id="locInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}" value="${reglages.loc ? esc(nomDe(reglages.loc)) : ''}"><button class="loc-btn" type="button" aria-label="${esc(p.useGeo)}" title="${esc(p.useGeo)}">📍</button></div><div class="loc-results" id="locResults" aria-live="polite"></div><div id="prayerContent">${reglages.loc ? '' : `<div class="prayer-empty">🕌<br>${esc(p.noLoc)}</div><button class="qibla-activate-btn" type="button" data-choisir>${esc(p.choisir)}</button>`}</div></div>`;
   const vue = corps.firstElementChild, champ = vue.querySelector('input'), liste = vue.querySelector('.loc-results'), fond = vue.querySelector('#prayerContent');
   let trouvees = [], attente = 0, tour = 0;
   const avis = t => { trouvees = []; liste.innerHTML = t ? `<div class="loc-loading">${esc(t)}</div>` : ''; };
@@ -113,7 +115,7 @@ export function ouvrir(corps, { langue, L, reglages, garder, decrire, toast }) {
   vue.addEventListener('click', e => {
     const v = e.target.closest('[data-ville]'); if (v) { const x = trouvees[+v.dataset.ville]; return choisir({ lat: x.lat, lng: x.lng, name: x.n, tz: x.tz || null }); }
     if (e.target.closest('.loc-btn')) return localiser();
-    if (e.target.closest('.qibla-activate-btn')) boussole();
+    if (e.target.closest('[data-choisir]')) { champ.focus(); champ.scrollIntoView({ block: 'center' }); }
   });
   vue.addEventListener('change', e => { const k = { pMethodSel: 'method', pAsrSel: 'asr' }[e.target.id]; if (k) { reglages[k] = e.target.value; garder(k); montrer(); vue.querySelector('#' + e.target.id)?.focus({ preventScroll: true }); } });
   function localiser() {
@@ -126,65 +128,26 @@ export function ouvrir(corps, { langue, L, reglages, garder, decrire, toast }) {
 
   // Le calcul s'affiche tout de suite, puis AlAdhan le remplace si le réseau répond
   function montrer() {
-    const { lat, lng } = reglages.loc, zone = zoneDe(reglages.loc), jour = horloge(zone), moi = ++tour; arreter();
+    const { lat, lng } = reglages.loc, zone = zoneDe(reglages.loc), jour = horloge(zone), moi = ++tour; orienter();
     peindre(calculer(lat, lng, jour, reglages.method, reglages.asr), false);
-    horaires(lat, lng, zone, jour, reglages).then(t => { if (t && moi === tour && vue.isConnected && !cap.actif) peindre(t, true); });
+    horaires(lat, lng, zone, jour, reglages).then(t => { if (t && moi === tour && vue.isConnected) peindre(t, true); });
+  }
+  // La boussole vient en premier et reste en place : ni un changement de réglage ni l'arrivée des horaires ne l'interrompent
+  function orienter() {
+    if (!vue.querySelector('.qibla-block')) { fond.innerHTML = '<div class="qibla-block"></div><div class="prayer-day"></div>'; ouverte = creerBoussole(fond.firstElementChild, { langue, L }); }
+    const { lat, lng, name } = reglages.loc, q = qibla(lat, lng); ouverte.placer({ lat, lng, cap: q.cap, km: q.km, ville: String(name).startsWith('📍') ? `${p.useGeo} (${name.slice(2).trim()})` : nomDe(reglages.loc) });
   }
   function peindre(t, enLigne) {
-    const { lat, lng } = reglages.loc, zone = zoneDe(reglages.loc), ici = horloge(zone), chezMoi = horloge(), q = qibla(lat, lng); cap.qibla = q.cap;
+    const zone = zoneDe(reglages.loc), ici = horloge(zone), chezMoi = horloge();
     const suivante = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].find(k => t[k] !== null && t[k] > ici.h) || 'fajr';
-    fond.innerHTML = `<div class="next-prayer"><div class="src-badge-wrap"><span class="src-badge ${enLigne ? 'online' : 'offline'}">● ${enLigne ? 'AlAdhan' : esc(p.offline)}</span></div>
+    fond.querySelector('.prayer-day').innerHTML = `<div class="next-prayer"><div class="src-badge-wrap"><span class="src-badge ${enLigne ? 'online' : 'offline'}">● ${enLigne ? 'AlAdhan' : esc(p.offline)}</span></div>
       <div class="next-label">${esc(p.next)}</div><div class="next-name">${esc(p[suivante])}</div><div class="next-time">${ch(afficher(t[suivante]))}${t[suivante] === null ? '' : ' · ' + esc(dire(p.in, { t: duree(heure(t[suivante] - ici.h)) }))}</div>
       ${ici.decalage !== chezMoi.decalage ? `<div class="next-ici">${esc(dire(p.heure, { v: ch(afficher(ici.h)) }))}</div>` : ''}</div>
       <div class="prayer-times">${['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].map(k => `<div class="ptime-row ${k === suivante ? 'active' : ''}"><span class="ptime-name">${esc(p[k])}</span><span class="ptime-val">${ch(afficher(t[k]))}</span></div>`).join('')}</div>
-      <div class="qibla-block"><div class="qibla-block-title">🕋 ${esc(p.qibla)}</div><div class="qibla-compass2" id="qiblaCompass2">${cadran(q.cap)}</div>
-        <div class="qibla-info"><div class="qibla-bearing">${ch(Math.round(q.cap))}° ${esc(points[Math.round(q.cap / 45) % 8])}</div><div class="qibla-dist">${esc(p.dist)}${N.deuxPoints(langue)}${esc(N.nombre(langue, q.km, { style: 'unit', unit: 'kilometer' }))}</div><div class="qibla-live" id="qiblaLive" aria-live="polite"></div></div>
-        <button class="qibla-activate-btn" type="button" id="qiblaActBtn">🧭 ${esc(b.activate)}</button></div>
       <div class="prayer-settings"><label class="pset-label" for="pMethodSel">${esc(p.method)}</label><select id="pMethodSel" class="pset-select">${Object.keys(METHODES).map(k => `<option value="${k}"${k === reglages.method ? ' selected' : ''}>${esc(p.methodes[k])}</option>`).join('')}</select>
         <label class="pset-label" for="pAsrSel">${esc(p.asrLabel)}</label><select id="pAsrSel" class="pset-select">${['standard', 'hanafi'].map(k => `<option value="${k}"${k === reglages.asr ? ' selected' : ''}>${esc(p[k])}</option>`).join('')}</select></div>`;
   }
-  function cadran(c) {
-    let traits = ''; for (let i = 0; i < 72; i++) {
-      const a = rad(i * 5), long = i % 6 === 0, r = long ? 83 : i % 2 ? 90 : 87, xy = d => `${(130 + Math.sin(a) * d).toFixed(1)}" y`, y = d => (130 - Math.cos(a) * d).toFixed(1);
-      traits += `<line x1="${xy(97)}1="${y(97)}" x2="${xy(r)}2="${y(r)}" stroke="${long ? '#3a2812' : '#7a5a30'}" stroke-width="${long ? 1.6 : .8}"/>`;
-      if (long && i) traits += `<text x="${(130 + Math.sin(a) * 74).toFixed(1)}" y="${(133 - Math.cos(a) * 74).toFixed(1)}" text-anchor="middle" fill="#5a3a1a" font-size="8" font-family="Georgia,serif">${ch(i * 5)}</text>`;
-    }
-    const pt = (i, x, y) => `<text x="${x}" y="${y}" text-anchor="middle" fill="${i ? '#3a2812' : '#c0392b'}" font-size="${points[i].length > 2 ? 11 : i ? 17 : 20}" font-weight="bold" font-family="Georgia,serif">${esc(points[i])}</text>`;
-    return `<svg viewBox="0 0 260 260" class="qcompass-svg" direction="ltr" role="img" aria-label="${esc(p.qibla)} ${ch(Math.round(c))}°"><defs>
-      <radialGradient id="woodBezel" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#a06a3a"/><stop offset="0.6" stop-color="#7a4a24"/><stop offset="1" stop-color="#4a2c14"/></radialGradient>
-      <linearGradient id="woodGrain" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5a30"/><stop offset="0.5" stop-color="#6b4422"/><stop offset="1" stop-color="#8a5a30"/></linearGradient>
-      <radialGradient id="brassRing" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#f5e0a0"/><stop offset="0.5" stop-color="#c9a24a"/><stop offset="1" stop-color="#8a6a20"/></radialGradient>
-      <radialGradient id="dialFace" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#fdf8ec"/><stop offset="0.7" stop-color="#f3e8cf"/><stop offset="1" stop-color="#e2d0a8"/></radialGradient>
-      <radialGradient id="capGrad" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#f5e0a0"/><stop offset="1" stop-color="#9a7420"/></radialGradient></defs>
-      <rect x="4" y="4" width="252" height="252" rx="34" fill="url(#woodGrain)" stroke="#3a2410" stroke-width="2"/><rect x="4" y="4" width="252" height="252" rx="34" fill="none" stroke="#a97b48" stroke-width="1" opacity="0.5"/>
-      <circle cx="130" cy="130" r="120" fill="url(#woodBezel)" stroke="#2f1c0d" stroke-width="1.5"/><circle cx="130" cy="130" r="112" fill="url(#brassRing)"/><circle cx="130" cy="130" r="99" fill="#3a2812"/>
-      <g id="qDial" style="transform-origin:130px 130px;transition:transform 0.12s ease-out"><circle cx="130" cy="130" r="97" fill="url(#dialFace)"/>${traits}
-        <g opacity="0.9"><path d="M130 52 L138 122 L130 130 L122 122 Z" fill="#1B7A43"/><path d="M130 208 L122 138 L130 130 L138 138 Z" fill="#c9a24a"/><path d="M52 130 L122 122 L130 130 L122 138 Z" fill="#c9a24a"/><path d="M208 130 L138 138 L130 130 L138 122 Z" fill="#c9a24a"/>
-          <path d="M74 74 L124 124 L118 130 Z" fill="#a8863a" opacity="0.6"/><path d="M186 74 L136 124 L142 130 Z" fill="#a8863a" opacity="0.6"/><path d="M74 186 L124 136 L130 142 Z" fill="#a8863a" opacity="0.6"/><path d="M186 186 L136 136 L130 124 Z" fill="#a8863a" opacity="0.6"/></g>
-        ${pt(0, 130, 44)}${pt(2, 222, 137)}${pt(4, 130, 228)}${pt(6, 38, 137)}
-        <g style="transform-origin:130px 130px;transform:rotate(${Math.round(c)}deg)"><line x1="130" y1="130" x2="130" y2="60" stroke="#1B7A43" stroke-width="5" stroke-linecap="round"/><rect x="116" y="44" width="28" height="26" rx="3" fill="#1a1a1a" stroke="#c9a24a" stroke-width="1.5"/><rect x="116" y="44" width="28" height="9" rx="2" fill="#0d0d0d"/><line x1="116" y1="60" x2="144" y2="60" stroke="#c9a24a" stroke-width="1.2"/><text x="130" y="66" text-anchor="middle" font-size="8" fill="#c9a24a">🕋</text></g></g>
-      <polygon id="qPhonePointer" points="130,14 123,30 137,30" fill="#c0392b" opacity="0"/><circle cx="130" cy="130" r="12" fill="url(#capGrad)" stroke="#6a4a10" stroke-width="1.5"/><circle cx="130" cy="130" r="5" fill="#8a6a20"/><circle cx="127" cy="127" r="2" fill="#fff" opacity="0.5"/></svg>`;
-  }
-
-  // ── Boussole : suit l'orientation réelle du téléphone
-  async function boussole() {
-    const btn = vue.querySelector('.qibla-activate-btn'), etat = (t, c) => { const l = vue.querySelector('.qibla-live'); if (l) { l.textContent = t; l.className = 'qibla-live' + (c ? ' ' + c : ''); } };
-    if (cap.actif) { arreter(); btn.textContent = '🧭 ' + b.activate; return etat(''); }
-    if (!('DeviceOrientationEvent' in window)) return etat('❌ ' + b.unavail, 'err');
-    if (typeof DeviceOrientationEvent.requestPermission === 'function') {                                                    // iPhone : la permission doit suivre un toucher
-      try { if (await DeviceOrientationEvent.requestPermission() !== 'granted') return etat('❌ ' + b.denied, 'err'); } catch (e) { return etat('⚠️ ' + b.https, 'err'); }
-      if (!vue.isConnected) return;
-    }
-    cap.suivre = e => {
-      const c = e.webkitCompassHeading ?? (e.alpha == null ? null : (360 - e.alpha + (screen.orientation?.angle || window.orientation || 0)) % 360), d = vue.querySelector('#qDial'); if (c === null || !d) return;
-      d.style.transform = `rotate(${-c}deg)`; const x = angle(cap.qibla - c), ecart = Math.min(x, 360 - x);                  // le nord du cadran reste au nord réel
-      if (ecart < 5) { etat('✅ ' + b.aligned, 'ok'); navigator.vibrate?.(60); } else etat(dire(b.turn, { n: Math.round(ecart) }));
-    };
-    cap.evenement = 'ondeviceorientationabsolute' in window ? 'deviceorientationabsolute' : 'deviceorientation';
-    addEventListener(cap.evenement, cap.suivre, true); cap.actif = true;
-    vue.querySelector('#qPhonePointer').style.opacity = '1'; btn.textContent = '📱 ' + b.active; etat('📱 ' + b.active);
-  }
   if (reglages.loc) montrer();
 }
-const cap = { qibla: 0, actif: false, suivre: null, evenement: '' };
-export function arreter() { if (cap.suivre) removeEventListener(cap.evenement, cap.suivre, true); cap.suivre = null; cap.actif = false; }
+let ouverte = null;
+export function arreter() { ouverte?.arreter(); ouverte = null; }

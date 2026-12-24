@@ -57,9 +57,6 @@
   --line:rgba(83,100,96,.2);
   --line-2:rgba(83,100,96,.45);
   --veil:rgba(32,43,42,.5);
-  /* Boussoles : l'aiguille reste dorée, le mode d'emploi la décrit ainsi */
-  --gold-1:#F0DDA6;--gold-2:#D9B45B;--gold-3:#A67F2B;
-  --kaaba:#1A1A1A;
 
   --kufi:'Reem Kufi','Readex Pro',sans-serif;
   --gap:.14em;
@@ -508,26 +505,40 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .ptime-row.active{font-weight:600;border-bottom:2px solid var(--accent)}
 .ptime-row.active .ptime-name::before{content:'';display:inline-block;width:9px;height:9px;margin-inline-end:12px;background:var(--accent);transform:rotate(45deg)}
 .ptime-val{font-variant-numeric:tabular-nums}
-.qibla-block{padding:32px 0 8px;text-align:center}
-.qibla-block-title{font:600 1.5rem/1.3 var(--kufi);margin-bottom:18px}
-.qibla-compass2{width:min(280px,78vw);aspect-ratio:1;margin:0 auto 18px;filter:drop-shadow(0 12px 20px rgba(32,43,42,.22))}
-.qcompass-svg,.qibla-svg,.qmini-svg{width:100%;height:100%;display:block}
+.qibla-block{display:flex;flex-direction:column;padding:0 0 8px;text-align:center;font-family:var(--ui)}
+/* La pierre va d'un bord à l'autre de l'écran et se fond dans la page : pas de socle autour de la boussole */
+.qibla-scene{position:relative;display:grid;place-items:center;margin:-6px -28px 0;overflow:clip;isolation:isolate;touch-action:pan-y}
+.qibla-scene::before{content:'';position:absolute;inset:0;z-index:-1;background:url(assets/boussole/calcaire.webp) center/520px;-webkit-mask:linear-gradient(transparent,#000 16%,#000 82%,transparent);mask:linear-gradient(transparent,#000 16%,#000 82%,transparent)}
+.qb-plat,.qb-volume{grid-area:1/1;width:min(100vw,400px,62vh);aspect-ratio:1;pointer-events:none}
+.qb-plat{display:grid;transition:opacity .25s}
+.qb-plat>*{grid-area:1/1;width:100%;height:100%}
+.qb-plat .qb-cadran{width:73.5%;height:73.5%;place-self:center;border-radius:50%;box-shadow:0 0 0 1px rgba(15,61,52,.7)}
+.qb-aiguille{filter:drop-shadow(2px 3px 2px rgba(32,33,26,.38))}
+.qb-kaaba{transform-origin:0 -30px;transform:rotate(var(--droit,0deg))}
+.qb-repere path{fill:#0F4A3D;stroke:#EBD6A4;stroke-width:2.4;stroke-linejoin:round;transition:fill .3s}
+.qibla-scene.ok .qb-repere path{fill:#2BA583}
+.qb-volume{opacity:0;transition:opacity .25s}
+.qibla-scene.volume .qb-volume{opacity:1}
+.qibla-scene.volume .qb-plat{opacity:0}
+.qibla-live{min-height:1.35em;font:600 1.4rem/1.35 var(--kufi);word-spacing:var(--gap);text-wrap:balance}
+.qibla-live.ok{color:var(--accent)}
+.qibla-live.err{font:500 1.05rem/1.5 var(--ui);color:var(--error)}
+.qibla-raison{display:block;word-spacing:0;font:500 1rem/1.5 var(--ui);color:var(--error)}
+.qibla-ecart{min-height:1.6em;font-size:1rem;line-height:1.6;color:var(--ink-2);font-variant-numeric:tabular-nums;text-wrap:balance}
+/* Avant l'activation, le bouton suit le cadran : il se voit sans défiler */
+.qibla-block .qibla-scene{order:-2}
+.qibla-block .qibla-activate-btn{order:-1;margin:4px 0 16px}
+.qibla-block .qibla-activate-btn.discret{order:1;margin:14px 0 0}      /* pendant le guidage, la consigne passe avant le bouton d'arrêt */
+.qibla-block .qibla-info{order:2}
+.qibla-activate-btn.discret{background:none;color:var(--accent);border:2px solid var(--accent)}
+.qibla-activate-btn.discret:hover{background:var(--stone)}
+.qibla-info{padding:20px 0 26px}
 .qibla-bearing{font:600 1.9rem/1.2 var(--kufi);font-variant-numeric:tabular-nums}
-.qibla-dist{font-size:.95rem;color:var(--ink-2);margin-top:4px}
-.qibla-live{min-height:1.6em;margin-top:8px;font-size:1rem;font-weight:500}
-.qibla-live.ok,.qibla-align.ok{color:var(--accent)}
-.qibla-live.err{color:var(--error)}
-.qibla-block .qibla-activate-btn{margin-top:10px}
+.qibla-nord,.qibla-dist{font-size:.95rem;line-height:1.6;color:var(--ink-2)}
+.qibla-ville{margin-top:10px;font-weight:500;line-height:1.6}
 .prayer-settings{padding-top:18px}
 .pset-label{display:block;font-size:.95rem;font-weight:500;margin:14px 0 6px}
 .pset-select{border-width:1px;border-color:var(--line-2)}
-.qibla-view{display:flex;flex-direction:column;align-items:center;gap:18px}
-.qibla-compass{width:300px;max-width:100%;aspect-ratio:1}
-#qiblaNeedle{transition:transform .18s ease-out}
-.qibla-align{min-height:26px;text-align:center;font-weight:600}
-.qibla-view .qibla-info{width:100%}
-.qibla-info-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
-.qibla-hint,.qibla-status{text-align:center;font-size:.92rem;line-height:1.6;color:var(--ink-2)}
 
 /* Compte (contenu injecté par account.js) */
 #accOverlay .acc{padding-top:20px}
@@ -543,34 +554,6 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .2s,transform .2s,visibility 0s}
 .s-overlay{display:none;position:fixed;inset:0;background:var(--veil);z-index:49}
 .s-overlay.open{display:block}
-
-/* ═══ BOUSSOLES ═════════════════════════════════
-   Dessinées dans index.html ; leurs couleurs sont ramenées ici aux jetons. */
-#woodGrain stop,#woodBezel stop{stop-color:var(--stone)}
-#woodBezel stop:first-child{stop-color:var(--surface)}
-#brassRing stop{stop-color:var(--accent)}
-#dialFace stop{stop-color:var(--surface)}
-#dialFace stop:last-child{stop-color:var(--pearl)}
-#capGrad stop{stop-color:var(--accent)}
-.qcompass-svg rect[rx="34"],.qcompass-svg circle[r="120"]{stroke:var(--line-2)}
-.qcompass-svg circle[r="99"]{fill:var(--accent-d)}
-.qcompass-svg [stroke="#3a2812"]{stroke:var(--ink)}
-.qcompass-svg [stroke="#7a5a30"]{stroke:var(--ink-2)}
-.qcompass-svg text[fill="#3a2812"]{fill:var(--ink)}
-.qcompass-svg text[fill="#5a3a1a"]{fill:var(--ink-2)}
-.qcompass-svg [fill="#c0392b"]{fill:var(--error)}
-.qcompass-svg [fill="#1B7A43"]{fill:var(--accent)}
-.qcompass-svg [stroke="#1B7A43"]{stroke:var(--accent)}
-.qcompass-svg path[fill="#c9a24a"]{fill:var(--ink-2)}
-.qcompass-svg path[fill="#a8863a"]{fill:var(--line-2)}
-.qcompass-svg circle[r="12"]{stroke:var(--accent-d)}
-.qcompass-svg circle[r="5"]{fill:var(--accent-d)}
-#qbg stop{stop-color:var(--accent)}
-#qbg stop:last-child{stop-color:var(--accent-d)}
-#qgold stop:nth-child(1){stop-color:var(--gold-1)}
-#qgold stop:nth-child(2){stop-color:var(--gold-2)}
-#qgold stop:nth-child(3){stop-color:var(--gold-3)}
-.qibla-svg [fill="#B8D8C4"]{fill:var(--on-ink-2)}
 
 /* ═══ MOUVEMENT ═════════════════════════════════ */
 @keyframes fadeUp{from{opacity:0}to{opacity:1}}
@@ -593,6 +576,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
   .overlay{padding:0}
   .modal{max-width:none;height:100%;max-height:none;border-radius:0;box-shadow:none;padding:0 20px calc(32px + env(safe-area-inset-bottom))}
   body #accOverlay .modal{max-width:none;max-height:none}
+  .qibla-scene{margin-inline:-20px}
   .modal-hdr{margin:0 -20px;padding:8px 6px 24px 20px}
   [dir="rtl"] .modal-hdr{padding:8px 20px 24px 6px}
 }

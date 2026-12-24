@@ -266,16 +266,30 @@
    "SW",
    "W",
    "NW"
-  ]
+  ],
+  "choisir": "Stadt wählen"
  },
  "boussole": {
   "activate": "Kompass aktivieren",
   "active": "Drehe dich langsam…",
-  "aligned": "Nach Mekka ausgerichtet!",
+  "aligned": "Du bist zur Qibla ausgerichtet",
   "denied": "Erlaube den Zugriff auf den Kompass",
   "unavail": "Kompass auf diesem Gerät nicht verfügbar",
   "https": "Der Kompass braucht HTTPS (funktioniert, sobald die Website online ist)",
-  "turn": "Abweichung: {n}°"
+  "turn": "Abweichung: {n}°",
+  "stop": "Kompass anhalten",
+  "droite": "Drehe dich nach rechts",
+  "droitePeu": "Drehe dich leicht nach rechts",
+  "gauche": "Drehe dich nach links",
+  "gauchePeu": "Drehe dich leicht nach links",
+  "demi": "Drehe dich um",
+  "manuel": "Manuelle Ausrichtung",
+  "nordHaut": "Norden ist oben. Die Nadel zeigt zur Qibla.",
+  "nordVrai": "gegenüber dem geografischen Norden",
+  "ville": "Verwendete Stadt: {v}",
+  "plat": "Halte dein Handy flach und im Hochformat",
+  "calibre": "Kompass ungenau: Bewege dein Handy in Form einer 8",
+  "conseil": "Halte Abstand zu Magneten und Metall"
  },
  "villes": {
   "mecque": "Mekka",

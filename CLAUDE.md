@@ -47,6 +47,14 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Le livre lui-même est validé (« parfait ») : ne plus y toucher sans demande. Il est posé sur une dalle de travertin ivoire mat, fixe, à l'échelle du livre ; lumière en haut à gauche, ombre dense au contact puis diffuse vers la droite, calculée d'après la couverture et la feuille en l'air.
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
 
+## Qibla et horaires
+- Demande du 24/12/2026 : « une boussole de poche de haute horlogerie », en 3D, laiton champagne, émail ivoire, bague verte, aiguille à deux facettes, Kaaba toujours droite. En version d'essai, pas encore validée ni mise en ligne.
+- La boussole passe avant les horaires. Le bouton d'activation se voit sans défiler à 360 px ; pendant le guidage, la consigne passe avant le bouton d'arrêt.
+- Les capteurs donnent le nord magnétique : toujours ajouter la déclinaison. Un angle sans nord connu est refusé (« Orientation manuelle »). Aligné à 4°, perdu à 7°, une seule vibration.
+- La direction ne dépend jamais du doigt ni d'une animation : ils ne déplacent que les reflets. Vue fixe après l'entrée.
+- Dans ce bloc, le français dit « vous », texte demandé mot pour mot. Le reste de l'app dit « tu ».
+- Essais sur capteurs simulés seulement : un essai sur un vrai iPhone et un vrai Android reste à faire.
+
 ## Hajj et Omra
 - Souhait : dans la colonne du Coran, deux guides expliqués (la Omra, le Hajj), « simple, classe, élégant et glamour », avec une photographie de chaque lieu : quoi faire, où, quand, comment et quoi dire, selon la Sunna la plus authentique.
 - Chaque geste porte sa source : Coran, Bukhari, Muslim, ou un hadith jugé authentique ou bon par un savant nommé. Sans texte direct, écrire « Avis des savants » ou « Conseil pratique ». Ne jamais présenter un avis comme une preuve.

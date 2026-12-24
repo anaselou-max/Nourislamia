@@ -28,7 +28,9 @@ Tests : `node --test`.
 - `api/config.js` : transmet l'adresse et la clé publique ; refuse une clé secrète.
 - `supabase/003_sous_dossiers.sql` : colonne facultative `parent_id` (dossier parent).
 - `supabase/005_langues.sql` : les langues acceptées par la base. À appliquer avant de publier une langue de plus.
-- `priere.js` : horaires de prière et direction de La Mecque.
+- `priere.js` : ville, horaires de prière et relèvement de la Qibla.
+- `boussole.js` : lecture des capteurs, guidage, dessin du cadran et version à plat. `scene/boussole.js` : la boussole en 3D, compilée dans `assets/boussole.js`. `assets/boussole/calcaire.webp` : la pierre, image Higgsfield.
+- `magnetisme.js` : écart entre nord magnétique et nord vrai (WMM2025). **À remplacer fin 2029.**
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 
 ## Les langues

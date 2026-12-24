@@ -266,16 +266,30 @@
    "GB",
    "B",
    "KB"
-  ]
+  ],
+  "choisir": "Şehir seç"
  },
  "boussole": {
   "activate": "Pusulayı aç",
   "active": "Yavaşça dönün…",
-  "aligned": "Mekke'ye yöneldiniz!",
+  "aligned": "Kıbleye yöneldiniz",
   "denied": "Pusulaya erişime izin verin",
   "unavail": "Bu cihazda pusula yok",
   "https": "Pusula HTTPS gerektirir (site çevrimiçi olunca çalışır)",
-  "turn": "Fark: {n}°"
+  "turn": "Fark: {n}°",
+  "stop": "Pusulayı durdur",
+  "droite": "Sağa dönün",
+  "droitePeu": "Biraz sağa dönün",
+  "gauche": "Sola dönün",
+  "gauchePeu": "Biraz sola dönün",
+  "demi": "Arkanıza dönün",
+  "manuel": "Elle yön bulma",
+  "nordHaut": "Kuzey yukarıda. İbre kıbleyi gösterir.",
+  "nordVrai": "gerçek kuzeye göre",
+  "ville": "Kullanılan şehir: {v}",
+  "plat": "Telefonunuzu düz ve dikey ekranda tutun",
+  "calibre": "Pusula hassas değil: telefonunuzla 8 çizin",
+  "conseil": "Mıknatıs ve metalden uzak durun"
  },
  "villes": {
   "mecque": "Mekke",

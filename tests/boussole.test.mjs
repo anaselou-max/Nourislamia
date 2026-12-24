@@ -1,0 +1,29 @@
+// La Qibla : relèvement, nord vrai, lecture des capteurs, guidage
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { champ } from '../magnetisme.js'; import { lireCap, consigne, court, tour } from '../boussole.js'; import { qibla } from '../priere.js';
+const proche = (a, b, e, m) => assert.ok(Math.abs(court(a - b)) <= e, `${m ?? ''} ${a} au lieu de ${b}`);
+
+test('déclinaison magnétique : valeurs de contrôle officielles du WMM2025', () => {
+  for (const [an, km, lat, lng, h, d] of [[2025, 28, 89, -121, 1504.3, -99.77], [2025, 65, 43, 93, 24300.8, .5], [2025, 51, -33, 109, 21838, -5.49], [2025, 18, 0, 21, 29282.2, 1.29], [2026, 46, -24, -122, 26638.5, 14.01], [2026, 34, -19, 43, 20212.4, -14.98], [2026, 82, -64, 87, 13974.2, -81.74]]) {
+    const c = champ(lat, lng, new Date(Date.UTC(an, 0)), km); proche(c.declinaison, d, .01, `${lat},${lng}`); assert.ok(Math.abs(c.horizontale - h) < .2);
+  }
+});
+test('relèvement de la Qibla, depuis le nord vrai', () => {
+  for (const [lat, lng, cap] of [[48.8566, 2.3522, 119.16], [40.7128, -74.006, 58.48], [-6.2088, 106.8456, 295.15], [-33.8688, 151.2093, 277.5]]) proche(qibla(lat, lng).cap, cap, .1, `${lat},${lng}`);
+});
+test('le plus court chemin passe par 0° sans faire le tour', () => { assert.equal(court(1 - 359), 2); assert.equal(court(359 - 1), -2); assert.equal(tour(-10), 350); assert.equal(Math.abs(court(180)), 180); });
+test('Android : cap depuis le repère absolu, dans les quatre sens de l’écran', () => {
+  const e = (alpha, beta = 0, gamma = 0, absolute = true) => ({ alpha, beta, gamma, absolute });
+  proche(lireCap(e(0)).cap, 0, 1e-6); proche(lireCap(e(270)).cap, 90, 1e-6); proche(lireCap(e(270, 40)).cap, 90, 1e-6, 'téléphone relevé'); proche(lireCap(e(0), 90).cap, 90, 1e-6, 'paysage'); proche(lireCap(e(0), 270).cap, 270, 1e-6);
+  assert.equal(lireCap(e(10, 80)).etat, 'plat'); assert.equal(lireCap(e(10, 0, 70)).etat, 'plat');
+});
+test('un angle sans nord connu est refusé', () => { assert.equal(lireCap({ alpha: 90, beta: 0, gamma: 0, absolute: false }), null); assert.equal(lireCap({ alpha: null, beta: null, gamma: null, absolute: true }), null); });
+test('iPhone : cap magnétique, refusé quand il est imprécis', () => {
+  const e = (webkitCompassHeading, webkitCompassAccuracy, beta = 0) => ({ alpha: 12, beta, gamma: 0, absolute: false, webkitCompassHeading, webkitCompassAccuracy });
+  assert.deepEqual(lireCap(e(200, 10)), { etat: 'sur', cap: 200 }); assert.equal(lireCap(e(200, -1)).etat, 'calibre'); assert.equal(lireCap(e(200, 40)).etat, 'calibre'); assert.equal(lireCap(e(-1, 10)).etat, 'calibre');
+  assert.equal(lireCap(e(200, 22), 0, 'calibre').etat, 'calibre'); assert.equal(lireCap(e(200, 10, 80)).etat, 'plat'); assert.equal(lireCap(e(200, 10), 90).etat, 'plat');
+});
+test('consigne : bon côté, et aucun clignotement à la limite', () => {
+  assert.equal(consigne(90), 'droite'); assert.equal(consigne(-90), 'gauche'); assert.equal(consigne(12), 'droitePeu'); assert.equal(consigne(-12), 'gauchePeu'); assert.equal(consigne(180), 'demi'); assert.equal(consigne(-3), 'aligned');
+  let etat = '', change = 0; for (const x of [3.8, 4.2, 3.9, 5, 6.5, 4.1, 3.7, 6.9]) { const n = consigne(x, etat); if (n !== etat) change++; etat = n; } assert.equal(change, 1); assert.equal(consigne(7.1, 'aligned'), 'droitePeu');
+});

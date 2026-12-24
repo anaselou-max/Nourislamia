@@ -266,16 +266,30 @@
    "西南",
    "西",
    "西北"
-  ]
+  ],
+  "choisir": "選擇城市"
  },
  "boussole": {
   "activate": "開啟指南針",
   "active": "請慢慢轉動……",
-  "aligned": "已對準麥加！",
+  "aligned": "您已朝向天房",
   "denied": "請允許使用指南針",
   "unavail": "此裝置不支援指南針",
   "https": "指南針需要 HTTPS（網站上線後可用）",
-  "turn": "偏差：{n}°"
+  "turn": "偏差：{n}°",
+  "stop": "停止指南針",
+  "droite": "請向右轉",
+  "droitePeu": "請稍微向右轉",
+  "gauche": "請向左轉",
+  "gauchePeu": "請稍微向左轉",
+  "demi": "請向後轉",
+  "manuel": "手動定向",
+  "nordHaut": "錶盤上方為北，指針指向天房。",
+  "nordVrai": "以真北為基準",
+  "ville": "所用城市：{v}",
+  "plat": "請將手機放平，並保持直向畫面",
+  "calibre": "指南針不準確：請手持手機畫「8」字",
+  "conseil": "請遠離磁鐵和金屬"
  },
  "villes": {
   "mecque": "麥加",

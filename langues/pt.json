@@ -267,16 +267,30 @@
    "SO",
    "O",
    "NO"
-  ]
+  ],
+  "choisir": "Escolher uma cidade"
  },
  "boussole": {
   "activate": "Ativar bússola",
   "active": "Gire devagar…",
-  "aligned": "Alinhado para Meca!",
+  "aligned": "Você está voltado para a Qibla",
   "denied": "Permita o acesso à bússola",
   "unavail": "Bússola não disponível neste aparelho",
   "https": "A bússola requer HTTPS (funciona online)",
-  "turn": "Diferença: {n}°"
+  "turn": "Diferença: {n}°",
+  "stop": "Parar a bússola",
+  "droite": "Gire para a direita",
+  "droitePeu": "Gire um pouco para a direita",
+  "gauche": "Gire para a esquerda",
+  "gauchePeu": "Gire um pouco para a esquerda",
+  "demi": "Dê meia-volta",
+  "manuel": "Orientação manual",
+  "nordHaut": "O norte está no alto. A agulha indica a Qibla.",
+  "nordVrai": "em relação ao norte verdadeiro",
+  "ville": "Cidade usada: {v}",
+  "plat": "Segure o celular na horizontal, com a tela em modo retrato",
+  "calibre": "Bússola imprecisa: mova o celular desenhando um 8",
+  "conseil": "Fique longe de ímãs e metais"
  },
  "villes": {
   "mecque": "Meca",

@@ -266,16 +266,30 @@
    "KusMagh",
    "Magh",
    "KaskMagh"
-  ]
+  ],
+  "choisir": "Chagua jiji"
  },
  "boussole": {
   "activate": "Washa dira",
   "active": "Geuka polepole…",
-  "aligned": "Umeelekea Makka!",
+  "aligned": "Umeelekea Kibla",
   "denied": "Ruhusu matumizi ya dira",
   "unavail": "Dira haipatikani kwenye kifaa hiki",
   "https": "Dira inahitaji HTTPS (itafanya kazi tovuti ikiwa mtandaoni)",
-  "turn": "Tofauti: {n}°"
+  "turn": "Tofauti: {n}°",
+  "stop": "Zima dira",
+  "droite": "Geuka kulia",
+  "droitePeu": "Geuka kulia kidogo",
+  "gauche": "Geuka kushoto",
+  "gauchePeu": "Geuka kushoto kidogo",
+  "demi": "Geuka nyuma",
+  "manuel": "Mwelekeo wa mkono",
+  "nordHaut": "Kaskazini iko juu. Mshale unaonyesha Kibla.",
+  "nordVrai": "kutoka kaskazini halisi",
+  "ville": "Jiji linalotumika: {v}",
+  "plat": "Shika simu ikiwa bapa, skrini ikiwa wima",
+  "calibre": "Dira si sahihi: sogeza simu kwa umbo la 8",
+  "conseil": "Kaa mbali na sumaku na chuma"
  },
  "villes": {
   "mecque": "Makka",

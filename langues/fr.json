@@ -267,16 +267,30 @@
    "SO",
    "O",
    "NO"
-  ]
+  ],
+  "choisir": "Choisir une ville"
  },
  "boussole": {
   "activate": "Activer la boussole",
-  "active": "Tourne-toi doucement…",
-  "aligned": "Aligné vers La Mecque !",
-  "denied": "Autorise l'accès à la boussole",
+  "active": "Tournez-vous doucement…",
+  "aligned": "Vous êtes orienté vers la Qibla",
+  "denied": "Autorisez l'accès à la boussole",
   "unavail": "Boussole non disponible sur cet appareil",
   "https": "La boussole nécessite HTTPS (fonctionne une fois en ligne)",
-  "turn": "Écart : {n}°"
+  "turn": "Écart : {n}°",
+  "stop": "Arrêter la boussole",
+  "droite": "Tournez à droite",
+  "droitePeu": "Tournez légèrement à droite",
+  "gauche": "Tournez à gauche",
+  "gauchePeu": "Tournez légèrement à gauche",
+  "demi": "Faites demi-tour",
+  "manuel": "Orientation manuelle",
+  "nordHaut": "Nord en haut du cadran. L'aiguille indique la Qibla.",
+  "nordVrai": "par rapport au nord vrai",
+  "ville": "Ville utilisée : {v}",
+  "plat": "Tenez votre téléphone à plat, en mode portrait",
+  "calibre": "Boussole imprécise : dessinez un 8 avec votre téléphone",
+  "conseil": "Restez loin des aimants et du métal"
  },
  "villes": {
   "mecque": "La Mecque",

@@ -266,16 +266,30 @@
    "KY",
    "Y",
    "AY"
-  ]
+  ],
+  "choisir": "Zaɓi gari"
  },
  "boussole": {
   "activate": "Kunna kamfas",
   "active": "Ku juya a hankali…",
-  "aligned": "Kun fuskanci Makka!",
+  "aligned": "Kuna fuskantar Alƙibla",
   "denied": "Ku ba da izinin amfani da kamfas",
   "unavail": "Babu kamfas a wannan na'ura",
   "https": "Kamfas yana buƙatar HTTPS (zai yi aiki idan shafin yana kan intanet)",
-  "turn": "Bambanci: {n}°"
+  "turn": "Bambanci: {n}°",
+  "stop": "Dakatar da kamfas",
+  "droite": "Ku juya dama",
+  "droitePeu": "Ku ɗan juya dama",
+  "gauche": "Ku juya hagu",
+  "gauchePeu": "Ku ɗan juya hagu",
+  "demi": "Ku juya baya",
+  "manuel": "Daidaitawa da hannu",
+  "nordHaut": "Arewa tana sama. Allurar tana nuna Alƙibla.",
+  "nordVrai": "daga arewa ta gaskiya",
+  "ville": "Garin da ake amfani da shi: {v}",
+  "plat": "Ku riƙe wayar a kwance, allon a tsaye",
+  "calibre": "Kamfas ba daidai ba ne: ku motsa wayar kamar siffar 8",
+  "conseil": "Ku nisanci maganaɗisu da ƙarfe"
  },
  "villes": {
   "mecque": "Makka",

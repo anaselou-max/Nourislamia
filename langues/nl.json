@@ -267,16 +267,30 @@
    "ZW",
    "W",
    "NW"
-  ]
+  ],
+  "choisir": "Kies een stad"
  },
  "boussole": {
   "activate": "Kompas aanzetten",
   "active": "Draai langzaam…",
-  "aligned": "Je staat gericht naar Mekka!",
+  "aligned": "Je staat gericht naar de Qibla",
   "denied": "Geef toegang tot het kompas",
   "unavail": "Kompas niet beschikbaar op dit toestel",
   "https": "Het kompas heeft HTTPS nodig (werkt zodra de site online staat)",
-  "turn": "Afwijking: {n}°"
+  "turn": "Afwijking: {n}°",
+  "stop": "Kompas stoppen",
+  "droite": "Draai naar rechts",
+  "droitePeu": "Draai iets naar rechts",
+  "gauche": "Draai naar links",
+  "gauchePeu": "Draai iets naar links",
+  "demi": "Draai je om",
+  "manuel": "Handmatige oriëntatie",
+  "nordHaut": "Het noorden is boven. De naald wijst naar de Qibla.",
+  "nordVrai": "ten opzichte van het ware noorden",
+  "ville": "Gebruikte stad: {v}",
+  "plat": "Houd je telefoon plat, in staande weergave",
+  "calibre": "Kompas onnauwkeurig: beweeg je telefoon in de vorm van een 8",
+  "conseil": "Blijf uit de buurt van magneten en metaal"
  },
  "villes": {
   "mecque": "Mekka",

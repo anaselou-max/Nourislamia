@@ -267,16 +267,30 @@
    "SO",
    "O",
    "NO"
-  ]
+  ],
+  "choisir": "Elegir una ciudad"
  },
  "boussole": {
   "activate": "Activar brújula",
   "active": "Gira despacio…",
-  "aligned": "¡Alineado hacia La Meca!",
+  "aligned": "Estás orientado hacia la Qibla",
   "denied": "Permite el acceso a la brújula",
   "unavail": "Brújula no disponible en este dispositivo",
   "https": "La brújula requiere HTTPS (funciona en línea)",
-  "turn": "Diferencia: {n}°"
+  "turn": "Diferencia: {n}°",
+  "stop": "Detener la brújula",
+  "droite": "Gira a la derecha",
+  "droitePeu": "Gira un poco a la derecha",
+  "gauche": "Gira a la izquierda",
+  "gauchePeu": "Gira un poco a la izquierda",
+  "demi": "Da media vuelta",
+  "manuel": "Orientación manual",
+  "nordHaut": "El norte está arriba. La aguja señala la Qibla.",
+  "nordVrai": "respecto al norte verdadero",
+  "ville": "Ciudad utilizada: {v}",
+  "plat": "Mantén el teléfono plano, en posición vertical de pantalla",
+  "calibre": "Brújula imprecisa: mueve el teléfono dibujando un 8",
+  "conseil": "Aléjate de imanes y metales"
  },
  "villes": {
   "mecque": "La Meca",

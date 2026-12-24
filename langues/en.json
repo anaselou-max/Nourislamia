@@ -267,16 +267,30 @@
    "SW",
    "W",
    "NW"
-  ]
+  ],
+  "choisir": "Choose a city"
  },
  "boussole": {
   "activate": "Activate compass",
   "active": "Turn slowly…",
-  "aligned": "Aligned toward Mecca!",
+  "aligned": "You are facing the Qibla",
   "denied": "Allow compass access",
   "unavail": "Compass not available on this device",
   "https": "Compass requires HTTPS (works once online)",
-  "turn": "Off by: {n}°"
+  "turn": "Off by: {n}°",
+  "stop": "Stop the compass",
+  "droite": "Turn right",
+  "droitePeu": "Turn slightly right",
+  "gauche": "Turn left",
+  "gauchePeu": "Turn slightly left",
+  "demi": "Turn around",
+  "manuel": "Manual orientation",
+  "nordHaut": "North is at the top of the dial. The needle points to the Qibla.",
+  "nordVrai": "from true north",
+  "ville": "City used: {v}",
+  "plat": "Hold your phone flat, in portrait mode",
+  "calibre": "Compass not accurate: move your phone in a figure 8",
+  "conseil": "Keep away from magnets and metal"
  },
  "villes": {
   "mecque": "Mecca",

@@ -266,16 +266,30 @@
    "BD",
    "B",
    "BL"
-  ]
+  ],
+  "choisir": "Pilih kota"
  },
  "boussole": {
   "activate": "Aktifkan kompas",
   "active": "Berputarlah perlahan…",
-  "aligned": "Sudah menghadap Makkah!",
+  "aligned": "Anda sudah menghadap Kiblat",
   "denied": "Izinkan akses ke kompas",
   "unavail": "Kompas tidak tersedia di perangkat ini",
   "https": "Kompas memerlukan HTTPS (berfungsi setelah situs ini daring)",
-  "turn": "Selisih: {n}°"
+  "turn": "Selisih: {n}°",
+  "stop": "Hentikan kompas",
+  "droite": "Putar ke kanan",
+  "droitePeu": "Putar sedikit ke kanan",
+  "gauche": "Putar ke kiri",
+  "gauchePeu": "Putar sedikit ke kiri",
+  "demi": "Berbaliklah",
+  "manuel": "Arah manual",
+  "nordHaut": "Utara di bagian atas. Jarum menunjuk ke Kiblat.",
+  "nordVrai": "dari utara sejati",
+  "ville": "Kota yang digunakan: {v}",
+  "plat": "Pegang ponsel mendatar, dalam mode potret",
+  "calibre": "Kompas kurang akurat: gerakkan ponsel membentuk angka 8",
+  "conseil": "Jauhi magnet dan logam"
  },
  "villes": {
   "mecque": "Makkah",
