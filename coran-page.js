@@ -1,9 +1,10 @@
 // coran-page.js — Dessine une page du Mushaf de Médine sur un canvas : mêmes lignes et mêmes mots que l'édition imprimée.
 // Le texte n'est jamais transformé : seuls les espaces entre les mots, et très légèrement leur largeur, remplissent la ligne.
 export const LARGEUR = 1000;                              // une page mesure 1000 unités de large, H de haut
-export const POLICE = 'Coran';
-const MARGE = 64, BLOC = LARGEUR - 2 * MARGE;
-const PAPIER = '#FBF6E8', ENCRE = '#1A2422', OR = '#B48A3C', OR_SOMBRE = '#8C6828', OR_PALE = '#EBCF8D', VERT = '#24493F', VERT_SOMBRE = '#17342D';
+export const POLICE = 'Coran', TITRE = '"Scheherazade New"', COUV = 1420;      // COUV : hauteur de la couverture, aux proportions du mushaf imprimé
+const MARGE = 54, BLOC = LARGEUR - 2 * MARGE;
+export const PAPIER = '#F8F4E9';
+const ENCRE = '#211F1B', OR = '#B7955A', OR_SOMBRE = '#7C6130', OR_PALE = '#E6D2A4', DORURE = '#C8A96D', VERT = '#1D4F45', VERT_SOMBRE = '#103D35';
 const TAU = Math.PI * 2, BASMALA = 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ';
 
 export const chiffres = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
@@ -119,9 +120,9 @@ function renvoi(ctx, mot, x, y, corps) {
 }
 
 function cadre(ctx, H, { page, nom, juz }) {
-  trait(ctx, 30, 80, LARGEUR - 60, H - 160, 1.6, OR);
-  trait(ctx, 37, 87, LARGEUR - 74, H - 174, 3.6, OR);
-  for (const [x, y] of [[33.5, 83.5], [LARGEUR - 33.5, 83.5], [33.5, H - 83.5], [LARGEUR - 33.5, H - 83.5]]) {
+  trait(ctx, 22, 80, LARGEUR - 44, H - 160, 1.4, OR);
+  trait(ctx, 29, 87, LARGEUR - 58, H - 174, 2.8, OR);
+  for (const [x, y] of [[25.5, 83.5], [LARGEUR - 25.5, 83.5], [25.5, H - 83.5], [LARGEUR - 25.5, H - 83.5]]) {
     ctx.beginPath(); etoile(ctx, x, y, 15); ctx.fillStyle = PAPIER; ctx.fill(); ctx.lineWidth = 2.2; ctx.strokeStyle = OR; ctx.stroke();
     ctx.beginPath(); etoile(ctx, x, y, 6.5, TAU / 16); ctx.fillStyle = OR; ctx.fill();
   }
@@ -173,46 +174,60 @@ function enluminure(ctx, H, b, { nom, versets }, savants) {
 }
 
 // ── RELIURE ───────────────────────────────────────
-// relief : même dessin en blanc sur noir, qui sert de hauteur à la dorure frappée dans le cuir
+// Le fer à dorer : un médaillon, une bordure, et entre les deux un champ de cuir nu.
+// relief : le dessin en blanc sur noir, qui creuse la dorure dans le cuir du livre en volume ; sinon, la couverture à plat, en couleurs
 export function reliure(ctx, H, echelle, relief) {
-  const c = relief ? { fond: '#000', champ: '#000', or: '#fff', vert: '#000' } : { fond: VERT_SOMBRE, champ: '#122A24', or: OR, vert: VERT };
+  const fond = relief ? '#000' : VERT_SOMBRE, or = relief ? '#fff' : DORURE, cx = LARGEUR / 2, cy = H / 2;
   ctx.setTransform(echelle, 0, 0, echelle, 0, 0);
-  ctx.fillStyle = c.fond; ctx.fillRect(0, 0, LARGEUR, H);
-  trait(ctx, 36, 36, LARGEUR - 72, H - 72, 7, c.or); trait(ctx, 50, 50, LARGEUR - 100, H - 100, 2, c.or);
-  const m = 62, nx = 18, pas = (LARGEUR - 2 * m) / nx, ny = Math.round((H - 2 * m) / pas), b = m + 2 * pas;
-  ctx.save();
-  ctx.beginPath(); ctx.rect(m, m, LARGEUR - 2 * m, H - 2 * m); ctx.rect(b, b, LARGEUR - 2 * b, H - 2 * b); ctx.clip('evenodd');
-  pavage(ctx, m, m, LARGEUR - 2 * m, H - 2 * m, { nx, ny }, { etoiles: c.fond, croix: c.champ, filet: c.or, epais: 2.4, coeur: c.or });
-  ctx.restore();
-  trait(ctx, m, m, LARGEUR - 2 * m, H - 2 * m, 2.4, c.or);
-  trait(ctx, b, b, LARGEUR - 2 * b, H - 2 * b, 5, c.or); trait(ctx, b + 13, b + 13, LARGEUR - 2 * b - 26, H - 2 * b - 26, 1.8, c.or);
-  const g = b + 13, cx = LARGEUR / 2, cy = H / 2;
-  // Écoinçons
-  ctx.save(); ctx.beginPath(); ctx.rect(g, g, LARGEUR - 2 * g, H - 2 * g); ctx.clip();
-  for (const x of [g, LARGEUR - g]) for (const y of [g, H - g]) {
-    for (const [r, e, t] of [[196, 4.5, 0], [196, 2, TAU / 16], [168, 1.8, TAU / 16], [122, 3, 0], [122, 1.6, TAU / 16]]) { ctx.beginPath(); etoile(ctx, x, y, r, t); ctx.lineWidth = e; ctx.strokeStyle = c.or; ctx.stroke(); }
-    ctx.beginPath(); etoile(ctx, x, y, 84); ctx.fillStyle = c.or; ctx.fill(); ctx.beginPath(); etoile(ctx, x, y, 62, TAU / 16); ctx.fillStyle = c.fond; ctx.fill();
+  ctx.fillStyle = fond; ctx.fillRect(0, 0, LARGEUR, H);
+  // Le mors, à droite, reste nu : la bordure est centrée sur ce qui se voit du plat
+  const g = 46, d = 92, haut = 50, l = LARGEUR - g - d, h = H - 2 * haut, mx = g + l / 2;
+  ctx.lineJoin = 'round'; trait(ctx, g, haut, l, h, 5, or); trait(ctx, g + 11, haut + 11, l - 22, h - 22, 1.8, or);
+  const b = 22, bande = 62, nx = 13, x0 = g + b, y0 = haut + b, L = l - 2 * b, HB = h - 2 * b, ny = Math.round((HB - 2 * bande) / ((L - 2 * bande) / (nx - 2))) + 2;
+  // Une seule rangée d'étoiles à huit branches, liées par leurs pointes
+  const px = (L - bande) / (nx - 1), py = (HB - bande) / (ny - 1);
+  ctx.strokeStyle = ctx.fillStyle = or;
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    if (i && j && i < nx - 1 && j < ny - 1) continue;
+    const x = x0 + bande / 2 + i * px, y = y0 + bande / 2 + j * py, r = bande / 2 - 2;
+    ctx.beginPath(); etoile(ctx, x, y, r); ctx.lineWidth = 2.8; ctx.stroke();
+    ctx.beginPath(); etoile(ctx, x, y, r * .50, TAU / 16); ctx.lineWidth = 1.8; ctx.stroke();
+    ctx.beginPath(); ctx.arc(x, y, 4, 0, TAU); ctx.fill();
+    ctx.lineWidth = 2.2;
+    if (i < nx - 1 && (!j || j === ny - 1)) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + px - r, y); ctx.stroke(); }
+    if (j < ny - 1 && (!i || i === nx - 1)) { ctx.beginPath(); ctx.moveTo(x, y + r); ctx.lineTo(x, y + py - r); ctx.stroke(); }
+  }
+  const c = b + bande + 11; trait(ctx, g + c, haut + c, l - 2 * c, h - 2 * c, 1.8, or); trait(ctx, g + c + 9, haut + c + 9, l - 2 * c - 18, h - 2 * c - 18, 4, or);
+  // Médaillon, autour d'un champ rond
+  // Seize pointes tressées : le même tracé de règle et de compas que la bordure
+  ctx.save(); ctx.beginPath(); ctx.arc(mx, cy, 330, 0, TAU); ctx.arc(mx, cy, 226, 0, TAU, true); ctx.clip();
+  for (const [saut, e, R] of [[4, 4.2, 304], [4, 1.9, 283]]) for (let i = 0; i < 16; i++) {
+    const p = k => [mx + Math.cos(k * TAU / 16) * R, cy + Math.sin(k * TAU / 16) * R];
+    ctx.beginPath(); ctx.moveTo(...p(i)); ctx.lineTo(...p(i + saut)); ctx.lineWidth = e; ctx.stroke();
   }
   ctx.restore();
-  // Médaillon
-  for (const [r, e, t] of [[272, 5, 0], [272, 5, TAU / 16], [246, 1.8, 0], [246, 1.8, TAU / 16]]) { ctx.beginPath(); etoile(ctx, cx, cy, r, t); ctx.lineWidth = e; ctx.strokeStyle = c.or; ctx.stroke(); }
-  ctx.beginPath(); ctx.arc(cx, cy, 200, 0, TAU); ctx.fillStyle = c.vert; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = c.or; ctx.stroke();
-  ctx.beginPath(); ctx.arc(cx, cy, 187, 0, TAU); ctx.lineWidth = 1.8; ctx.stroke();
-  for (const s of [-1, 1]) {
-    ctx.beginPath(); ctx.moveTo(cx, cy + s * 274); ctx.lineTo(cx, cy + s * 380); ctx.lineWidth = 2.4; ctx.stroke();
-    for (const [d, r] of [[312, 24], [352, 14], [382, 8]]) { ctx.beginPath(); etoile(ctx, cx, cy + s * d, r); ctx.fillStyle = c.or; ctx.fill(); }
-    ctx.beginPath(); etoile(ctx, cx, cy + s * 312, 13, TAU / 16); ctx.fillStyle = c.fond; ctx.fill();
+  for (let i = 0; i < 16; i++) {
+    const a = i * TAU / 16, q = a + TAU / 32;
+    ctx.beginPath(); etoile(ctx, mx + Math.cos(a) * 316, cy + Math.sin(a) * 316, i % 4 ? 6 : 0); ctx.fill();
+    ctx.beginPath(); etoile(ctx, mx + Math.cos(q) * 268, cy + Math.sin(q) * 268, 7); ctx.fill();
   }
-  ctx.fillStyle = c.or; ctx.textAlign = 'center'; ctx.direction = 'rtl'; ctx.textBaseline = 'alphabetic';
-  ctx.font = '128px ' + POLICE; ctx.fillText('ٱلۡقُرۡءَانُ', cx, cy - 6);
-  ctx.font = '112px ' + POLICE; ctx.fillText('ٱلۡكَرِيمُ', cx, cy + 122);
+  for (const [r, e] of [[226, 5], [214, 1.8]]) { ctx.beginPath(); ctx.arc(mx, cy, r, 0, TAU); ctx.lineWidth = e; ctx.stroke(); }
+  for (const s of [-1, 1]) {                               // les fleurons, dans l'axe
+    ctx.beginPath(); ctx.moveTo(mx, cy + s * 306); ctx.lineTo(mx, cy + s * 334); ctx.lineWidth = 2.4; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(mx, cy + s * 420); ctx.bezierCurveTo(mx + 6, cy + s * 384, mx + 26, cy + s * 374, mx + 24, cy + s * 356); ctx.bezierCurveTo(mx + 22, cy + s * 340, mx + 8, cy + s * 336, mx, cy + s * 326);
+    ctx.bezierCurveTo(mx - 8, cy + s * 336, mx - 22, cy + s * 340, mx - 24, cy + s * 356); ctx.bezierCurveTo(mx - 26, cy + s * 374, mx - 6, cy + s * 384, mx, cy + s * 420); ctx.lineWidth = 3; ctx.stroke();
+    ctx.beginPath(); etoile(ctx, mx, cy + s * 360, 11); ctx.fill();
+    ctx.beginPath(); ctx.arc(mx, cy + s * 436, 5, 0, TAU); ctx.fill();
+  }
+  // Le titre est du texte, composé ici avec une police arabe ; il ne vient jamais d'une image
+  ctx.fillStyle = or; ctx.textAlign = 'center'; ctx.direction = 'rtl'; ctx.textBaseline = 'alphabetic';
+  ctx.font = `700 142px ${TITRE}, ${POLICE}`; ctx.fillText('القرآن', mx + 4, cy - 24); ctx.fillText('الكريم', mx + 10, cy + 106);
 }
-// Garde : l'intérieur de la couverture
+// Garde : un papier clair au semis d'étoiles, à l'intérieur de la couverture et sur la première feuille
 export function garde(ctx, H, echelle) {
   ctx.setTransform(echelle, 0, 0, echelle, 0, 0);
-  ctx.fillStyle = VERT_SOMBRE; ctx.fillRect(0, 0, LARGEUR, H);
-  pavage(ctx, 40, 40, LARGEUR - 80, H - 80, { nx: 8, ny: Math.round((H - 80) / 115) }, { etoiles: '#1E4037', croix: '#1A3931', filet: OR, epais: 2.2, coeur: '#1A3931' });
-  trait(ctx, 40, 40, LARGEUR - 80, H - 80, 5, OR);
+  ctx.fillStyle = '#E8DFC8'; ctx.fillRect(0, 0, LARGEUR, H);
+  pavage(ctx, 0, 0, LARGEUR, H, { nx: 12, ny: Math.round(H / 83) }, { etoiles: '#E8DFC8', croix: '#E3D9C0', filet: '#D2C19A', epais: 1.6 });
 }
 
 // ── PAGE ──────────────────────────────────────────
@@ -228,7 +243,8 @@ function papier(ctx, H) {
     grain = c;
   }
   ctx.fillStyle = PAPIER; ctx.fillRect(0, 0, LARGEUR, H);
-  ctx.fillStyle = ctx.createPattern(grain, 'repeat'); ctx.fillRect(0, 0, LARGEUR, H);
+  // La fibre se devine dans les marges ; derrière les lettres, le papier est uni
+  ctx.fillStyle = ctx.createPattern(grain, 'repeat'); ctx.beginPath(); ctx.rect(0, 0, LARGEUR, H); ctx.rect(29, 87, LARGEUR - 58, H - 174); ctx.fill('evenodd');
 }
 // infos : { nom (sourate en cours), juz, versets (de la sourate), sourate(numéro) → { nom, versets } } ; surligne : [premier, dernier] rang des versets à éclairer
 export function dessiner(ctx, m, infos, echelle, surligne) {
@@ -246,7 +262,7 @@ export function dessiner(ctx, m, infos, echelle, surligne) {
   for (const t of m.mots) {
     if (t.n) {
       const cx = t.x - t.w / 2, cy = t.base - centre;
-      ctx.beginPath(); ctx.ellipse(cx, cy, r.width * .4, haut * .72, 0, 0, TAU); ctx.fillStyle = '#F6E7BC'; ctx.fill();
+      ctx.beginPath(); ctx.ellipse(cx, cy, r.width * .4, haut * .72, 0, 0, TAU); ctx.fillStyle = '#F1E7CC'; ctx.fill();
       ctx.fillStyle = OR; ctx.fillText('۝', t.x, t.base);
       ctx.fillStyle = ENCRE; ctx.textAlign = 'center'; ctx.font = m.corps * [0, .56, .5, .41][t.t.length] + 'px ' + POLICE;
       ctx.fillText(t.t, cx, cy + m.corps * [0, .165, .15, .12][t.t.length]);

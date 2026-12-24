@@ -4,13 +4,15 @@
 @font-face{font-family:'Source Serif 4';font-weight:200 900;font-display:swap;src:url(assets/fonts/source-serif-4-latin-opsz-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
 
 .cr{
-  --pierre:#D5DCD5;--papier:#FFFDF7;--ivoire:#FBF4E0;--dore:#C79A45;--dore-texte:#6E4F10;--lueur:#F7ECCB;
+  --pierre:#D5DCD5;--sol:213,220,213;--papier:#FFFDF7;--ivoire:#FBF4E0;--dore:#C79A45;--dore-texte:#6E4F10;--lueur:#F7ECCB;
   --serif:'Source Serif 4','Naskh',Georgia,serif;
   --marge-b:env(safe-area-inset-bottom,0px);
   position:fixed;inset:0;z-index:250;overflow:hidden;overflow:clip;background:var(--pierre);color:var(--ink);font-family:var(--ui);font-weight:350;
   opacity:0;transition:opacity .26s;overscroll-behavior:none;-webkit-user-select:none;user-select:none
 }
 .cr.vu{opacity:1}
+/* Le Coran est posé sur une pierre calcaire chaude ; les guides de la Omra et du Hajj gardent la leur */
+#coran{--pierre:#E9E4D9;--sol:233,228,217;--papier:#FDFBF4}
 :where(.cr) button{touch-action:manipulation}
 .cr svg{width:20px;height:20px;flex:none}
 .cr :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -22,7 +24,7 @@
 
 /* ── Barre du haut ── */
 .cr-haut{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;min-height:56px;
-  padding:calc(env(safe-area-inset-top,0px) + 4px) 6px 8px;background:linear-gradient(#D5DCD5 30%,rgba(213,220,213,.86) 68%,rgba(213,220,213,0))}
+  padding:calc(env(safe-area-inset-top,0px) + 4px) 6px 8px;background:linear-gradient(var(--pierre) 30%,rgba(var(--sol),.86) 68%,rgba(var(--sol),0))}
 .cr-b{display:inline-flex;align-items:center;gap:7px;min-width:44px;min-height:44px;padding:0 10px;border:0;border-radius:var(--r);background:none;font-size:14.5px;font-weight:400;white-space:nowrap}
 .cr-b svg{color:var(--accent)}
 .cr-ou{position:absolute;left:50%;bottom:8px;height:44px;transform:translateX(-50%);display:grid;align-content:center;justify-items:center;max-width:calc(100% - 226px);line-height:1.25;opacity:0;transition:opacity .4s}
@@ -46,7 +48,7 @@
 }
 
 /* ── Seuil : le livre est fermé, posé sur la pierre ── */
-.cr-seuil{position:absolute;inset:auto 0 0;z-index:2;display:grid;justify-items:center;padding:26px 24px calc(var(--marge-b) + 20px);text-align:center;background:linear-gradient(rgba(213,220,213,0),rgba(213,220,213,.9) 34%);transition:opacity .35s,visibility .35s;pointer-events:none}
+.cr-seuil{position:absolute;inset:auto 0 0;z-index:2;display:grid;justify-items:center;padding:26px 24px calc(var(--marge-b) + 20px);text-align:center;background:linear-gradient(rgba(var(--sol),0),rgba(var(--sol),.9) 34%);transition:opacity .35s,visibility .35s;pointer-events:none}
 .cr-seuil>button{pointer-events:auto}
 .cr-seuil h2{font:500 34px/1.2 var(--kufi);word-spacing:var(--gap)}
 .cr-seuil p{margin:2px 0 18px;font-size:15px;color:#465653}
@@ -55,7 +57,7 @@
 .cr.ouvert .cr-seuil{opacity:0;visibility:hidden}
 
 /* ── Barre du bas : les deux aides à la lecture ── */
-.cr-bas{position:absolute;inset:auto 0 0;z-index:3;display:flex;gap:8px;padding:12px 12px calc(var(--marge-b) + 12px);background:linear-gradient(rgba(213,220,213,0),rgba(213,220,213,.92) 40%);opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.cr-bas{position:absolute;inset:auto 0 0;z-index:3;display:flex;gap:8px;padding:12px 12px calc(var(--marge-b) + 12px);background:linear-gradient(rgba(var(--sol),0),rgba(var(--sol),.92) 40%);opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
 .cr.ouvert .cr-bas{opacity:1;visibility:visible}
 .cr-bas button{flex:1 1 0;min-width:0;padding:6px 10px;gap:9px;font-size:14.5px;text-align:start;text-wrap:balance}
 .cr-geste{position:absolute;left:50%;bottom:calc(var(--marge-b) + 92px);z-index:3;transform:translate(-50%,8px);width:max-content;max-width:calc(100% - 32px);padding:11px 18px;border-radius:99px;background:var(--ink);color:var(--on-ink);font-size:14.5px;text-align:center;opacity:0;visibility:hidden;transition:opacity .4s,transform .4s,visibility .4s;pointer-events:none}
@@ -176,6 +178,24 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 .cr-chips button{min-height:44px;padding:0 15px;border:1px solid var(--line-2);border-radius:99px;background:none;font-size:14.5px}
 .cr-chips [aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
 
+/* ── Page suivante, page précédente : écrites, sous le livre, sur téléphone ── */
+#coran .cr-fleche span{display:none}
+#coran .cr-seuil h2{font:500 38px/1.15 var(--serif);letter-spacing:-.012em;word-spacing:0}
+#coran .cr-seuil .cr-plein{background:#103D35}
+#coran .cr-seuil .cr-plein:active{background:#0B2D27}
+#coran .cr-seuil{padding-top:14px;background:linear-gradient(rgba(var(--sol),0),rgba(var(--sol),.86) 30%)}
+/* Un dégradé, pas un aplat : sous une barre opaque, le navigateur cesse de peindre une bande du livre en haut */
+#coran:not(.large) .cr-bas{padding-top:46px;background:linear-gradient(rgba(var(--sol),.96),rgba(var(--sol),.985))}
+#coran:not(.large) .cr-fleche{top:auto;bottom:calc(var(--marge-b) + 66px);z-index:4;display:flex;align-items:center;gap:4px;width:auto;max-width:calc(50% - 8px);height:44px;margin:0;padding:0 10px;border:0;border-radius:var(--r);background:none;font-size:14px;color:#3B423C}
+#coran:not(.large) .cr-fleche span{display:block;min-width:0;line-height:1.25;text-align:start;text-wrap:balance}
+#coran:not(.large) .cr-prec span{text-align:end}
+#coran:not(.large) .cr-fleche svg{width:19px;height:19px}
+#coran:not(.large) .cr-suiv{left:4px;flex-direction:row}#coran:not(.large) .cr-prec{right:4px;flex-direction:row-reverse}
+#coran[dir=rtl]:not(.large) .cr-suiv{flex-direction:row-reverse}#coran[dir=rtl]:not(.large) .cr-prec{flex-direction:row}
+#coran.ouvert:not(.large) .cr-fleche:not(:disabled){opacity:1;pointer-events:auto}
+#coran.ouvert:not(.large) .cr-fleche:disabled{opacity:.38}
+#coran:not(.large) .cr-geste{bottom:calc(var(--marge-b) + 122px)}
+
 /* ── Petit téléphone ── */
 @media(max-width:359px){
   .cr-b{padding:0 7px;gap:5px;font-size:13.5px}
@@ -186,7 +206,7 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 }
 
 /* ── Écran large : les actions montent dans la barre, le panneau se pose à côté du livre ── */
-.cr.large .cr-haut{min-height:68px;padding:12px 16px;justify-content:flex-start;background:linear-gradient(rgba(213,220,213,.92),rgba(213,220,213,0))}
+.cr.large .cr-haut{min-height:68px;padding:12px 16px;justify-content:flex-start;background:linear-gradient(rgba(var(--sol),.92),rgba(var(--sol),0))}
 .cr.large .cr-liste{margin-inline-start:4px}
 .cr.large .cr-ou{bottom:12px;max-width:26vw}
 .cr.large .cr-ou strong{font-size:19px}
@@ -217,7 +237,7 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 }
 @media(max-height:559px){
   .cr.large .cr-fleche:not(:focus-visible){opacity:0;pointer-events:none}
-  .cr.large .cr-haut{min-height:52px;padding:4px 10px;background:linear-gradient(var(--pierre) 74%,rgba(213,220,213,0))}.cr.large .cr-ou{bottom:4px}.cr.large .cr-ou strong{font-size:16px}
+  .cr.large .cr-haut{min-height:52px;padding:4px 10px;background:linear-gradient(var(--pierre) 74%,rgba(var(--sol),0))}.cr.large .cr-ou{bottom:4px}.cr.large .cr-ou strong{font-size:16px}
   .cr.large .cr-bas{inset-block-start:4px}
   .cr.large .cr-panneau{top:52px;bottom:8px}
   .cr.large .cr-seuil{padding-top:52px;padding-bottom:8px}.cr.large .cr-seuil h2{font-size:32px}.cr.large .cr-seuil p{margin:2px 0 14px;font-size:15px}

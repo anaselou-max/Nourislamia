@@ -40,7 +40,10 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Texte : mushaf de Médine (Hafs), 604 pages, contrôlé lettre par lettre. Ne jamais modifier `assets/coran/` à la main.
 - Traductions : QuranEnc.com, éditions et versions dans `assets/coran/LISEZMOI.md`. Le site n'offre plus celle de Hamidullah : le français est de Rachid Maach. Relancer `node outils/coran/traductions.mjs` de temps en temps, c'est demandé par QuranEnc.
 - Explication des savants : l'IA ne travaille que si le lecteur la demande, ne rapporte que les tafsirs reçus et cite chaque passage. Elle est gardée dans `nour_savants` : écrite et payée une fois par sourate et par langue. La clé de l'IA n'existe que chez Vercel : un vrai essai se fait sur le site en ligne.
-- Une page se tourne en glissant de gauche à droite, comme un livre arabe.
+- Une page se tourne en glissant de gauche à droite, comme un livre arabe. Le bord se soulève dès le contact et suit le doigt ; geste lent de moins d'un tiers de page : elle revient, sans rebond. « Page suivante » et « Page précédente » restent écrites sous le livre sur téléphone.
+- Refonte du 24/12/2026, demandée comme « un objet que l'on croirait photographié » : cuir malachite `#103D35`, dorure champagne `#C8A96D`, tranche ivoire, pierre calcaire `#E9E4D9`, papier `#F8F4E9`, encre `#211F1B`, lumière en haut à gauche, ouverture en moins de 900 ms. Ces couleurs ne valent que pour `#coran` ; les guides Hajj et Omra gardent les leurs.
+- Le titre de la couverture est exactement « القرآن الكريم », composé en police, jamais dans une image. Le revers d'une feuille est un papier nu : pas de texte à l'envers.
+- `assets/livre/` : grain du cuir et de la pierre, tirés d'images Higgsfield sans inscription. Le livre s'ouvre aussi sans eux.
 
 ## Hajj et Omra
 - Souhait : dans la colonne du Coran, deux guides expliqués (la Omra, le Hajj), « simple, classe, élégant et glamour », avec une maquette 3D des lieux saints : quoi faire, où, quand, comment et quoi dire, selon la Sunna la plus authentique.
