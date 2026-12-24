@@ -1,4 +1,4 @@
-// hajj.js — Les guides de la Omra et du Hajj : les étapes, les paroles et leurs sources, autour de la maquette des lieux saints.
+// hajj.js — Les guides de la Omra et du Hajj : les étapes, les paroles et leurs sources, devant une photographie du lieu.
 // Chargé seulement quand on ouvre un guide. Les textes sont dans assets/rites/ ; hadiths et versets y sont découpés par outils/rites/extraire.py.
 import './langues.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_rites', GARDE = 12 * 36e5;      // un compte de tours commencé reste valable 12 heures
@@ -12,39 +12,93 @@ const ICONES = {
   fermer: icone('<path d="M6 6l12 12M18 6 6 18"/>'), liste: icone('<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'), lien: icone('<path d="M14 5h5v5M19 5l-9 9M17 14v4a1.500 1.500 0 0 1-1.500 1.500h-9A1.500 1.500 0 0 1 5 18V9a1.500 1.500 0 0 1 1.500-1.500h4"/>'),
   gauche: icone('<path d="m15 5-7 7 7 7"/>'), droite: icone('<path d="m9 5 7 7-7 7"/>'), non: icone('<path d="M7 7l10 10M17 7 7 17"/>')
 };
+// Auteurs des photographies d'origine : la licence demande de les nommer
+const CREDIT = '<p class="cr-credit" dir="ltr" lang="en">Photos : Saudi Press Agency, <bdi>M sh شراونة محمد</bdi>, <bdi>معتز توفيق اغبارية</bdi>, saudipics, Tahir mq, Aiman titi, Ashashyou · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Higgsfield</p>';
 // ── DONNÉES ───────────────────────────────────────
 const lire = n => N.lire(new URL(N.chemin(`assets/rites/${n}.json`), BASE));
 const feuille = n => new Promise((ok, non) => {
   const url = new URL(n, BASE).href; let l = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); if (l?.sheet) return ok();
   if (!l) { l = document.createElement('link'); l.rel = 'stylesheet'; l.href = url; document.head.append(l); } l.addEventListener('load', ok); l.addEventListener('error', () => { l.remove(); non(new Error(n)); });
 });
-let moteur = null, leve = false; const prets = new Map();
-const volume = () => moteur ||= import(new URL('assets/maquette.js', BASE).href).then(m => m.creerMaquette).catch(e => { moteur = null; console.error('[rites] 3D', e); return null; });
+const prets = new Map(); let leve = false;
 // Langue des textes du guide : celle de l'app, ou sa première langue de secours tant qu'ils ne sont pas traduits
 const ecrite = langue => N.disponible('rites', langue);
-// Textes, sources, style et maquette. Peut être appelé en avance, dès que le doigt approche du bouton.
+// Textes, sources, style et premières images. Peut être appelé en avance, dès que le doigt approche du bouton.
 export function preparer(langue = 'fr') {
-  langue = ecrite(langue); volume();
+  langue = ecrite(langue); apercus();
   if (!prets.has(langue)) prets.set(langue, Promise.all([lire('plan'), lire('sources'), lire(langue), feuille('coran.css'), feuille('hajj.css')]).catch(e => { prets.delete(langue); throw e; }));
   return prets.get(langue);
 }
 
-// ── MAQUETTE FIXE ── une image par lieu, pour les appareils sans 3D ; elles viennent de outils/rites/vues.cjs
-let reperes = null;
-function creerFixe(zone, { calme, surImage }) {
-  let vue = '', cadre = { x: 0, y: 0, l: 1, h: 1 }, image = null;
-  const place = () => { const [L, H] = reperes.taille, l = cadre.l, h = cadre.y + cadre.h + 30, e = Math.max(l / L, h / H); return { l, h, e, x: (l - L * e) / 2, y: (h - H * e) / 2 }; };
-  const poser = i => { const p = place(); i.style.cssText = `left:${cadre.x}px;top:0;width:${p.l}px;height:${p.h}px`; };
+// ── PHOTOGRAPHIES ── une par lieu, dans assets/rites/photos/ (voir LISEZMOI.md) : un aperçu très léger, puis l'image nette.
+// r : hauteur / largeur ; fond : couleur du haut de l'image ; vise : ce qui reste au centre quand l'écran recadre ; lieux : où poser les noms ;
+// dessus : nom posé plus haut que son lieu, pour ne rien cacher ; traces : chemins fins, en millièmes de l'image ; devant : ce qui cache le chemin (la Kaaba).
+const TOUR = (x, y, a, b, d) => { const h = b * Math.sqrt(1 - ((d - x) / a) ** 2); return `M${d} ${y + h}A${a} ${b} 0 0 0 ${2 * x - d} ${y - h}A${a} ${b} 0 0 0 ${d - .5} ${y + h}`; };      // vers la droite au premier plan : la Kaaba reste à gauche de qui marche
+export const VUES = {
+  seuil: { r: 4 / 3, fond: '#efe9dc', vise: [.5, .55], lieux: {} },
+  miqat: { fond: '#d9d7d3', lieux: { hulayfa: [.52, .225], juhfa: [.25, .235], irq: [.7, .33], qarn: [.84, .585], yalamlam: [.468, .83] },
+    traces: { hulayfa: 'M520 225C505 300 470 350 480 420S498 490 502 520', juhfa: 'M250 235C300 290 350 330 385 400S450 480 502 520', irq: 'M700 330C690 380 640 410 600 450S540 500 502 520', qarn: 'M840 585C770 575 700 535 640 530S540 522 502 520', yalamlam: 'M468 830C470 760 492 700 490 640S496 560 502 520' } },
+  etoffes: { fond: '#cfc6b6', lieux: {} },
+  approche: { fond: '#d8d2c6', lieux: {} },
+  arrivee: { fond: '#2a261f', nuit: 1, vise: [.5, .52], lieux: { kaaba: [.495, .475] } },
+  tawaf: { fond: '#d9dbdc', vise: [.5, .6], lieux: { pierre: [.457, .708], yemenite: [.305, .655], hijr: [.755, .62], porte: [.53, .585] }, dessus: { porte: .31 }, traces: { tours: TOUR(500, 640, 370, 178, 455) }, devant: '300,345 700,345 695,662 475,745 305,662' },
+  maqam: { fond: '#cfdbe6', vise: [.55, .5], lieux: { maqamlieu: [.69, .42], zamzam: [.09, .725], pierre: [.255, .665] } },
+  say: { fond: '#cdc7bb', vise: [.5, .55], lieux: { safa: [.1, .55], marwa: [.505, .55], reperes: [.5, .39] }, traces: { say: 'M560 880L508 572' } },
+  fin: { fond: '#cbc6bc', lieux: {} },
+  depart: { fond: '#d2cfcd', lieux: { mecque: [.28, .79], mina: [.47, .54], muzdalifa: [.555, .39], arafat: [.68, .24] } },
+  mina: { fond: '#cfd4db', lieux: { tentes: [.55, .62] } },
+  arafat: { fond: '#ddd5ca', vise: [.6, .5], lieux: { rahma: [.68, .32], namira: [.24, .43], limites: [.83, .55] } },
+  muzdalifa: { fond: '#081423', nuit: 1, vise: [.5, .5], lieux: { machar: [.585, .47] } },
+  aqaba: { fond: '#464237', nuit: 1, vise: [.5, .5], lieux: { aqaba: [.5, .33], verslamecque: [.07, .64], versmina: [.93, .64] } },
+  offrande: { fond: '#cfd8e0', lieux: { tentes: [.45, .34] } },
+  ifada: { fond: '#ded7ca', vise: [.5, .55], lieux: { kaaba: [.5, .285] }, traces: { tours: TOUR(505, 590, 365, 172, 475) }, devant: '282,275 725,275 720,615 505,690 285,615' },
+  jamarat: { fond: '#403c2d', nuit: 1, vise: [.5, .5], lieux: { sughra: [.65, .42], wusta: [.29, .47], aqaba: [.135, .5] } },
+  adieu: { fond: '#060c18', nuit: 1, vise: [.5, .6], lieux: {}, traces: { tours: TOUR(505, 775, 420, 58, 475) }, devant: '290,320 765,320 785,780 485,800 285,785' }
+};
+const images = new Map(), adresse = n => new URL(`assets/rites/photos/${n}.webp`, BASE).href;
+function image(n) {
+  let o = images.get(n);
+  if (!o) { const i = new Image(); i.alt = ''; i.src = adresse(n); o = { i, pret: false }; o.fini = i.decode().then(() => { o.pret = true; }, () => { images.delete(n); throw new Error(n); }); o.fini.catch(() => {}); images.set(n, o); }
+  return o;
+}
+const apercus = () => { image('seuil'); Object.keys(VUES).forEach(n => image(n + '-leger')); };
+function creerPhotos(zone, { calme, surImage, decrire }) {
+  let nom = '', couche = null, cadre = { x: 0, y: 0, l: 1, h: 1 }, course = 0;
+  const place = n => { const { r = 1, vise = [.5, .5] } = VUES[n], l = cadre.l, h = cadre.y + cadre.h + 30, L = Math.max(l, h / r), H = L * r; return { l, h, L, H, x: borne(l / 2 - vise[0] * L, l - L, 0), y: borne(h / 2 - vise[1] * H, h - H, 0) }; };
+  const poser = () => { const p = place(nom); couche.style.cssText = `left:${cadre.x}px;width:${p.l}px;height:${p.h}px;background:${VUES[nom].fond}`; couche.firstChild.style.cssText = `left:${p.x}px;top:${p.y}px;width:${p.L}px;height:${p.H}px`; };
+  const chemin = k => couche?.querySelector(`[data-t="${k}"]`);
+  function dessin(v) {
+    if (!v.traces) return ''; const h = 1000 * (v.r || 1);
+    return `<svg viewBox="0 0 1000 ${h}" aria-hidden="true">${v.devant ? `<mask id="hjDevant" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="${h}"><rect width="1000" height="${h}" fill="#fff"/><polygon points="${v.devant}"/></mask>` : ''}<g${v.devant ? ' mask="url(#hjDevant)"' : ''}>${Object.entries(v.traces).map(([k, d]) => `<g data-t="${k}"><path class="ombre" d="${d}"/><path class="fil" d="${d}"/><path class="vif" d="${d}" pathLength="1"/><circle r="8"/></g>`).join('')}</g></svg>`;
+  }
+  function courir(g, retour, fin) {                         // le point suit le chemin, le trait se dessine derrière lui
+    cancelAnimationFrame(course); const v = g.querySelector('.vif'), c = g.querySelector('circle'), T = v.getTotalLength(); let t0 = 0; g.classList.add('court');
+    const pas = t => {
+      t0 ||= t; const x = borne((t - t0) / 1500, 0, 1), k = x < .5 ? 2 * x * x : 1 - 2 * (1 - x) ** 2, p = v.getPointAtLength(T * (retour ? 1 - k : k));
+      c.setAttribute('cx', p.x); c.setAttribute('cy', p.y); v.style.strokeDashoffset = retour ? k - 1 : 1 - k; if (x < 1 && g.isConnected) course = requestAnimationFrame(pas); else { g.classList.remove('court'); fin?.(); }
+    };
+    pas(performance.now());
+  }
   const o = {
-    fixe: true, lieux: [], occupe: false, saisir() {}, tourner() {}, lacher() {}, compter() {}, venir() {}, dispose() { image?.remove(); },
-    async vue(nom, { fin } = {}) {
-      vue = nom; o.lieux = []; const i = new Image(); i.alt = ''; i.src = new URL(`assets/rites/vues/${nom}.webp`, BASE);
-      try { [reperes] = await Promise.all([reperes || lire('vues/reperes'), i.decode()]); } catch (e) { return fin?.(); }
-      if (vue !== nom) return; const avant = image, r = reperes.vues[nom]; image = i; poser(i); zone.prepend(i); avant?.remove(); if (!calme) i.animate([{ opacity: 0 }, { opacity: 1 }], 320);
-      o.lieux = Object.keys(r.lieux); surImage(r); fin?.();
+    lieux: [], get nom() { return nom; }, dispose() { cancelAnimationFrame(course); couche?.remove(); },
+    // La bonne image est là dès l'appel : nette si elle est prête, sinon son aperçu, sinon la couleur du lieu. Jamais celle d'avant.
+    vue(n, { arrive } = {}) {
+      const v = VUES[n]; surImage(v); o.lieux = Object.keys(v.lieux); if (n === nom && couche) return poser();
+      const avant = couche, nette = image(n), legere = image(n + '-leger'); nom = n; couche = document.createElement('div'); couche.className = 'hj-photo'; couche.innerHTML = `<div>${dessin(v)}</div>`; const c = couche, plan = c.firstChild;
+      const mettre = (x, classe, doux) => { const i = x.i.cloneNode(); i.className = classe; i.alt = ''; if (classe === 'leger') plan.prepend(i); else { const l = plan.querySelector('.leger'); if (l) l.after(i); else plan.prepend(i); } if (doux && !calme) i.animate([{ opacity: 0 }, { opacity: 1 }], 260); };
+      if (nette.pret) mettre(nette, 'nette'); else {
+        if (legere.pret) mettre(legere, 'leger'); else legere.fini.then(() => { if (nom === n && c === couche && !c.querySelector('.nette')) mettre(legere, 'leger', true); }, () => {});
+        nette.fini.then(() => { if (c === couche) mettre(nette, 'nette', true); }, () => {});
+      }
+      poser(); decrire(c); zone.prepend(c); if (avant) { if (calme) avant.remove(); else { avant.classList.add('part'); avant.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: 'forwards' }).finished.then(() => avant.remove(), () => avant.remove()); } }
+      if (arrive && !calme) plan.animate([{ transform: 'scale(1.07)' }, { transform: 'none' }], { duration: 5200, easing: 'cubic-bezier(.16,.7,.3,1)' });
     },
-    redimensionner(l, h, c) { cadre = c; if (image) poser(image); },
-    point(k) { const p = place(), [L, H] = reperes.taille, [x, y] = reperes.vues[vue].lieux[k]; return { x: cadre.x + p.x + x * L * p.e, y: p.y + y * H * p.e }; }
+    prevoir(l) { const c = navigator.connection; if (c?.saveData || /2g/.test(c?.effectiveType)) return; image(nom).fini.then(() => l.forEach(n => VUES[n] && image(n)), () => {}); },
+    redimensionner(l, h, c) { cadre = c; if (couche) poser(); },
+    point(k) { const p = place(nom), [x, y] = VUES[nom].lieux[k]; return { x: cadre.x + p.x + x * p.L, y: p.y + y * p.H, haut: VUES[nom].dessus?.[k] && p.y + VUES[nom].dessus[k] * p.H }; },
+    // Tours et trajets : à chaque appui, le chemin se parcourt une fois ; il reste d'autant plus net qu'on avance
+    compter(k, n, anime) { const g = chemin(k); if (!g) return; g.style.setProperty('--n', n); g.classList.toggle('fait', n > 0); g.querySelector('.vif').style.strokeDashoffset = 0; if (anime && n && !calme) courir(g, k === 'say' && n % 2 === 0); },
+    venir(k, anime = true) { const g = chemin(k); if (!g) return; couche.querySelectorAll('[data-t]').forEach(x => x.classList.toggle('fait', x === g)); g.style.setProperty('--n', 7); g.querySelector('.vif').style.strokeDashoffset = 0; if (anime && !calme) courir(g); }
   };
   return o;
 }
@@ -59,7 +113,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   const noter = o => { Object.assign(garder, o); try { localStorage.setItem(CLE, JSON.stringify(garder)); } catch (e) {} };
   const R = document.createElement('section');
   Object.assign(R, { id: 'rites', className: 'cr hj', dir: rtl ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', mots.titre);
-  R.style.cssText = 'position:fixed;inset:0;z-index:250;background-color:#D5DCD5';
+  R.style.cssText = 'position:fixed;inset:0;z-index:250;background-color:#EFE9DC';
   E = { R }; document.body.append(R);
   const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && e.id !== 'toast');
   autour.forEach(e => { e.inert = true; });
@@ -70,7 +124,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   let qui = null; const texte = s => lier(esc(s)).replace(qui, '$1<b>$2$3</b>');
   let plan, src, t, u, maq = null, format = null, observateur = null, vie = null, fini = false;
   let guide = '', rang = 0, pile = [], haut = false, bas = .5, cache = 0, ouvreur = null;      // pile : ce qui est ouvert dans le panneau, le dernier au-dessus
-  const $ = s => R.querySelector(s), attendre = d => new Promise(f => setTimeout(f, d)), pas = () => plan[guide]?.[rang], fiche = (g, i) => t.guides[g].etapes[i];
+  const $ = s => R.querySelector(s), pas = () => plan[guide]?.[rang], fiche = (g, i) => t.guides[g].etapes[i];
 
   function fermer() {
     if (fini) return; fini = true;
@@ -87,9 +141,9 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
 
   // ── Ossature ──
   async function demarrer() {
-    vie?.abort(); vie = new AbortController(); let creer;
+    vie?.abort(); vie = new AbortController();
     R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:#536460">${esc(mots.attente)}</p>`; R.classList.add('vu');
-    try { [[plan, src, t], creer] = await Promise.all([preparer(langue), Promise.race([volume(), attendre(9000)]), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
+    try { [[plan, src, t]] = await Promise.all([preparer(langue), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
     if (fini) return; u = t.ui; qui = new RegExp(`(^|[.。۔।] ?)(${u.qui.join('|')})(\\s*[:：])`, 'g');
     R.innerHTML = `
       <div class="hj-defile">
@@ -102,11 +156,10 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
         <p class="cr-ou" aria-live="polite"><strong></strong><span></span></p>
       </header>
       <div class="hj-seuil"><h2>${esc(u.titre)}</h2><p>${esc(u.sous)}</p>${langue === choisie ? '' : `<p class="hj-secours" lang="${choisie}" dir="${N.rtl(choisie) ? 'rtl' : 'ltr'}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<div class="hj-guides"></div><button class="cr-discret" data-cr="sources">${esc(u.sources)}</button></div>
-      <p class="cr-geste">${esc(u.tour)}</p>
       <section class="cr-panneau" aria-labelledby="hjTitre" inert><div class="cr-ptete"><button class="cr-poignee" data-cr="taille" aria-label="${esc(u.taille)}"></button><button class="cr-b hj-retour" data-cr="reculer" hidden>${ICONES[rtl ? 'droite' : 'gauche']}<span>${esc(u.retour)}</span></button><h2 id="hjTitre" tabindex="-1"></h2><button class="cr-b" data-cr="masquer">${esc(u.masquer)}</button></div><div class="cr-corps"><div class="hj-contenu"></div></div></section>`;
-    entrees(); mesurer(); monter(creer); observateur = new ResizeObserver(ajuster); observateur.observe(R);
-    gestes($('.hj-scene')); tirer($('.cr-ptete')); $('.hj-defile').addEventListener('scroll', lecture, { passive: true });
-    if (maq.fixe || calme || leve) regarder(true); else { leve = true; R.classList.add('aube'); maq.redimensionner(format.l, format.h, cadre()); maq.vue('aube', { saut: true }); requestAnimationFrame(() => { if (!fini && !guide) maq.vue('seuil', { duree: 3000, tracer: true, fin: inviter }); }); }
+    entrees(); mesurer(); monter(); observateur = new ResizeObserver(ajuster); observateur.observe(R);
+    tirer($('.cr-ptete')); $('.hj-defile').addEventListener('scroll', lecture, { passive: true });
+    if (!leve && !calme) R.classList.add('aube'); regarder(!leve); leve = true;
     $('.hj-guide').focus({ preventScroll: true });
   }
   function panne(e) {
@@ -116,50 +169,41 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   }
   const entrees = () => { $('.hj-guides').innerHTML = ['omra', 'hajj'].map(g => { const x = t.guides[g], n = garder[g] | 0; return `<button class="hj-guide" data-cr="guide" data-g="${g}"><span><b>${esc(x.titre)}</b><small>${esc(n ? dire(u.reprendre, { n: n + 1 }) : x.sous)}</small></span>${ICONES[rtl ? 'gauche' : 'droite']}<i style="--p:${n ? (n + 1) / plan[g].length : 0}"></i></button>`; }).join(''); };
 
-  // ── Mise en page ── téléphone : la maquette en haut, la feuille glisse dessus. Écran large : la feuille d'un côté, la maquette de l'autre
+  // ── Mise en page ── téléphone : la photo en haut, la feuille glisse dessus. Écran large : la feuille d'un côté, la photo de l'autre
   function mesurer() {
     const l = R.clientWidth, h = R.clientHeight, large = l >= 900 || (l > h && h < 560), col = large ? Math.round(Math.min(560, l * (l < 900 ? .54 : .46))) : l;
     format = { l, h, large, col, s: large ? 0 : Math.round(borne(h * .43, 220, 460)) }; R.classList.toggle('large', large);
     for (const k of ['l', 'h', 's', 'col']) R.style.setProperty('--' + k, format[k] + 'px');
     format.hb = $('.cr-haut').offsetHeight; R.style.setProperty('--hb', format.hb + 'px');
   }
-  // Où la maquette se tient dans l'écran ; vu : jusqu'où elle est visible
+  // Où la photo se tient dans l'écran
   function cadre() {
     const { l, h, large, col, s, hb } = format;
     if (large) { const w = guide ? col : $('.hj-seuil').offsetWidth; return { x: rtl ? 0 : w, y: guide ? 0 : hb * .4, l: l - w, h: guide ? h : h - hb * .4 }; }
-    const b = guide ? s : h - $('.hj-seuil').offsetHeight + 34; return { x: 0, y: hb - 8, l, h: b - hb + 8, vu: guide ? s + 30 : h };
+    const b = guide ? s : h - $('.hj-seuil').offsetHeight + 34; return { x: 0, y: hb - 8, l, h: b - hb + 8 };
   }
   function ajuster() {
     if (fini || !maq || R.clientWidth === format.l && R.clientHeight === format.h) return;
     mesurer(); maq.redimensionner(format.l, format.h, cadre()); if (noms.length) disposer(); if (pile.length) placerPanneau(); lecture();
   }
-  function monter(creer) {
-    maq?.dispose(); $('.hj-scene canvas')?.remove(); maq = null; const zone = $('.hj-scene'), options = { pixels: devicePixelRatio || 1, calme, surImage };
-    if (creer) {
-      const toile = document.createElement('canvas'); toile.setAttribute('role', 'img'); toile.setAttribute('aria-label', u.maquette); zone.prepend(toile);
-      try { maq = creer(toile, options); toile.addEventListener('webglcontextlost', e => { e.preventDefault(); if (!fini && toile.isConnected) { monter(null); regarder(true); } }); } catch (e) { toile.remove(); }
-    }
-    R.classList.toggle('fixe', !maq); maq ||= creerFixe(zone, options);
+  function monter() {
+    maq?.dispose(); maq = creerPhotos($('.hj-scene'), { calme, surImage, decrire: z => { z.setAttribute('role', 'img'); z.setAttribute('aria-label', u.maquette); } });
   }
-  // À chaque image : la couleur du ciel gagne la page, les noms suivent la maquette
-  let ciel = '', repos = 0;
-  function surImage(a) {
-    const f = a.heure?.fond, c = f ? '#' + f.getHexString() : a.fond;
-    if (c !== ciel) { ciel = c; R.style.setProperty('--fond', c); R.classList.toggle('nuit', f ? .2126 * f.r + .7152 * f.g + .0722 * f.b < .2 : !!a.nuit); if (teinte) teinte.content = c; }
-    if (noms.length && maq && !maq.occupe) { placer(); clearTimeout(repos); repos = setTimeout(() => { if (!fini && noms.length && !maq.occupe) disposer(); }, 200); }
-  }
-  function regarder(saut) {
+  function surImage(v) { R.style.setProperty('--fond', v.fond); R.classList.toggle('nuit', !!v.nuit); if (teinte) teinte.content = v.fond; }
+  // Tawaf puis sa'y dans la même étape : quand les sept tours sont faits, on passe à la galerie
+  const vueDe = p => (p.compteurs?.length === 2 && p.compteurs[1] === 'say' && compte()[0] > 6 ? 'say' : p.vue);
+  function regarder(arrive) {
     noms = []; $('.hj-lieux').classList.remove('vu'); const n = guide && pas().compteurs ? compte() : [];
-    maq.redimensionner(format.l, format.h, cadre(), !saut); maq.vue(guide ? pas().vue : 'seuil', { saut, fin: nommer });
-    for (const k of Object.keys(t.compteurs)) maq.compter(k, n[pas()?.compteurs?.indexOf(k)] || 0, false);
+    maq.redimensionner(format.l, format.h, cadre()); maq.vue(guide ? vueDe(pas()) : 'seuil', { arrive }); nommer();
+    (pas()?.compteurs || []).forEach((k, i) => maq.compter(k, n[i], false));
     if (guide === 'omra' && garder.m) maq.venir(garder.m, false);
-    if (calme && !maq.fixe) $('.hj-scene canvas').animate([{ opacity: .3 }, { opacity: 1 }], 240);
+    maq.prevoir(guide ? [plan[guide][rang + 1]?.vue, pas().compteurs?.[1] === 'say' && 'say', plan[guide][rang - 1]?.vue].filter(Boolean) : ['omra', 'hajj'].map(g => plan[g][borne(garder[g] | 0, 0, plan[g].length - 1)].vue));
   }
 
-  // ── Noms posés sur la maquette ──
+  // ── Noms posés sur la photo ──
   let noms = [];
   function nommer() {
-    if (fini || !guide) return; const z = $('.hj-lieux');
+    const z = $('.hj-lieux'); if (fini || !guide) { z.innerHTML = ''; return; }
     z.innerHTML = maq.lieux.map(k => { const [nom, mot] = t.lieux[k]; return `<div class="hj-lieu" data-k="${k}">${mot ? `<button data-cr="lieu" data-k="${k}">${esc(nom)}</button>` : `<span>${esc(nom)}</span>`}</div>`; }).join('');
     noms = [...z.children].map(e => ({ e, k: e.dataset.k, l: e.firstChild.offsetWidth, h: e.firstChild.offsetHeight }));
     if (noms.length) { disposer(); requestAnimationFrame(() => z.classList.add('vu')); }
@@ -174,7 +218,8 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     [12, 34, 56].forEach((e, i) => { for (const dx of [0, 1, -1]) for (const s of [-1, 1]) essais.push({ dx, s, e, prix: i * 1.4 + (dx ? .8 : 0) }); });
     for (const n of noms) {
       const voisin = s => noms.some(m => { const d = (m.p.y - n.p.y) * s; return m !== n && Math.abs(m.p.x - n.p.x) < 70 && d > 0 && d < 90; }), sens = voisin(-1) && !voisin(1) ? 1 : -1;
-      n.choix = essais.map(o => ({ dx: o.dx, d: o.s < 0 ? -o.e - n.h : o.e, prix: o.prix + (o.s === sens ? 0 : .5) })).map(o => ({ ...o, z: [debut(n, c, o.dx), n.p.y + o.d, n.l, n.h, n] }))
+      if (n.p.haut) n.l0 = { dx: 0, s: -1, e: n.p.y - n.p.haut, prix: -2 };
+      n.choix = [...(n.l0 ? [n.l0] : []), ...essais].map(o => ({ dx: o.dx, d: o.s < 0 ? -o.e - n.h : o.e, prix: o.prix + (o.s === sens ? 0 : .5) })).map(o => ({ ...o, z: [debut(n, c, o.dx), n.p.y + o.d, n.l, n.h, n] }))
         .filter(o => o.z[1] >= y0 && o.z[1] + n.h <= y1 && !points.some(q => q[4] !== n && croise(o.z, q))).sort((a, b) => a.prix - b.prix);
     }
     let mieux = null;
@@ -193,21 +238,16 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
       n.e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; n.e.classList.toggle('dessous', !dessus); n.e.style.setProperty('--fil', Math.max(0, dessus ? -n.d - n.h : n.d) + 'px'); n.e.firstChild.style.transform = `translate(${(debut(n, c, n.dx) - x).toFixed(1)}px,${n.d.toFixed(1)}px)`;
     }
   }
-  function inviter() {                                     // au seuil, les deux premières fois seulement
-    if (fini || guide || pile.length || (garder.g | 0) > 1 || maq.fixe || !matchMedia('(pointer:coarse)').matches) return;
-    noter({ g: (garder.g | 0) + 1 }); const g = $('.cr-geste'), c = cadre(); g.style.left = c.x + c.l / 2 + 'px'; g.style.top = c.y + c.h - 52 + 'px'; g.classList.add('vu'); setTimeout(() => $('.cr-geste')?.classList.remove('vu'), 3800);
-  }
-
   // ── Étapes ──
   function ouvrir(g) {
-    guide = g; $('.cr-geste').classList.remove('vu'); R.classList.remove('aube'); R.classList.add('ouvert'); $('.hj-seuil').inert = true; $('.hj-papier').inert = false; etape(borne(garder[g] | 0, 0, plan[g].length - 1), true);
+    guide = g; R.classList.remove('aube'); R.classList.add('ouvert'); $('.hj-seuil').inert = true; $('.hj-papier').inert = false; etape(borne(garder[g] | 0, 0, plan[g].length - 1));
   }
   function seuil() {
     guide = ''; panneau([]); R.classList.remove('ouvert', 'lu'); $('.hj-papier').inert = true; $('.hj-seuil').inert = false; $('.hj-defile').scrollTop = 0; entrees(); regarder(); $('.hj-guide').focus({ preventScroll: true });
   }
-  async function etape(n, premiere) {
-    rang = n; noter({ [guide]: n }); const g = guide;
-    if (!premiere && !calme) { R.classList.add('change'); await attendre(140); if (fini || rang !== n || guide !== g) return; }
+  // Le texte et le lieu changent ensemble, dès l'appui
+  function etape(n) {
+    rang = n; noter({ [guide]: n });
     const x = fiche(guide, n), fin = n === plan[guide].length - 1, fleche = s => ICONES[s ? 'droite' : 'gauche'];
     $('.hj-page').innerHTML = `<div class="hj-fil" aria-hidden="true">${plan[guide].map((_, i) => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</div><h2 tabindex="-1">${lier(esc(x.t))}</h2>
       <dl class="hj-ou"><div><dt>${esc(u.ou)}</dt><dd>${texte(x.ou)}</dd></div><div><dt>${esc(u.quand)}</dt><dd>${texte(x.q)}</dd></div></dl>
@@ -215,12 +255,12 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     dessinerCompte();
     $('.cr-ou strong').textContent = t.guides[guide].titre; $('.cr-ou span').textContent = dire(u.etape, { n: n + 1, m: plan[guide].length });
     $('.hj-bas [data-cr=precedente]').innerHTML = `${fleche(rtl)}<span>${esc(n ? u.precedente : u.guides)}</span>`; $('.hj-bas [data-cr=suivante]').innerHTML = `<span>${esc(fin ? u.terminer : u.suivante)}</span>${fin ? '' : fleche(!rtl)}`;
-    remonter(); R.classList.remove('change'); regarder(); editions(); $('.hj-page h2').focus({ preventScroll: true });
+    remonter(); regarder(); if (!calme) $('.hj-page').animate([{ opacity: .2 }, { opacity: 1 }], 220); editions(); $('.hj-page h2').focus({ preventScroll: true });
   }
   const suivante = () => { if (rang < plan[guide].length - 1) etape(rang + 1); else { noter({ [guide]: 0, c: Object.fromEntries(Object.entries(garder.c || {}).filter(([k]) => !k.startsWith(guide + '/'))) }); seuil(); } };
   const precedente = () => (rang ? etape(rang - 1) : seuil());
 
-  // La feuille redescend et découvre la maquette
+  // La feuille redescend et découvre la photo
   let montee = 0;
   function remonter() {
     const d = $('.hj-defile'), de = Math.min(d.scrollTop, format.s - format.hb); cancelAnimationFrame(montee); if (calme || format.large || de < 4) { d.scrollTop = 0; return; }
@@ -266,9 +306,12 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     const n = compte(), l = pas().compteurs; let i = sens > 0 ? n.findIndex(x => x < 7) : n.findLastIndex(x => x > 0); if (sens && i < 0) return;
     if (sens) n[i] += sens; else n.fill(0); noter({ c: { ...garder.c, [cle()]: { n, t: Date.now() } } }); dessinerCompte();
     ($('[data-cr=compter]') || $('[data-cr=recommencer]')).focus({ preventScroll: true }); if (sens > 0) navigator.vibrate?.(18);
-    if (sens) maq.compter(l[i], n[i], sens > 0); else l.forEach(k => maq.compter(k, 0, false)); if ($('.hj-defile').scrollTop > format.s * .3) remonter();
+    const suite = vueDe(pas()), ici = guide + rang;
+    if (suite !== maq.nom && sens > 0) { maq.compter(l[i], n[i], true); setTimeout(() => { if (!fini && ici === guide + rang && vueDe(pas()) !== maq.nom) regarder(); }, calme ? 0 : 1700); }
+    else if (suite !== maq.nom) regarder(); else if (sens) maq.compter(l[i], n[i], sens > 0); else l.forEach(k => maq.compter(k, 0, false));
+    if ($('.hj-defile').scrollTop > format.s * .3) remonter();
   }
-  // Le miqat choisi : son chemin vers La Mecque se dessine sur la maquette
+  // Le miqat choisi : son chemin vers La Mecque se dessine sur la vue aérienne
   function venir(k) { noter({ m: k }); R.querySelectorAll('.hj-choix button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); maq.venir(k); }
 
   // ── Panneau ── étapes, source, lieu, rappel
@@ -313,23 +356,9 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
       : src.traducteurs[langue] ? `<p class="cr-credit">${esc(dire(u.traduction, { t: src.traducteurs[langue] }))}</p>` : '';
     if (!h) policeCoran(); return [reference(l[0]), `<div class="hj-extraits">${l.map(extrait).join('<hr>')}</div>${pied}`];
   }
-  const sources = () => [u.sources, `<div class="hj-methode">${u.methode.map(p => `<p>${texte(p)}</p>`).join('')}<div class="hj-parole">${extrait('exemple')}${puces(['exemple'])}</div></div>`];
+  const sources = () => [u.sources, `<div class="hj-methode">${u.methode.map(p => `<p>${texte(p)}</p>`).join('')}<div class="hj-parole">${extrait('exemple')}${puces(['exemple'])}</div>${CREDIT}</div>`];
   const policeCoran = () => { if ([...document.fonts].some(f => f.family.replace(/"/g, '') === 'Coran')) return; const f = new FontFace('Coran', `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`); document.fonts.add(f); f.load().then(() => { if (!fini && pile.length) placerPanneau(); }, () => document.fonts.delete(f)); };
 
-  // ── Gestes ── on tourne la maquette en glissant de côté ; de haut en bas, la page défile
-  function gestes(z) {
-    let q = null;
-    z.addEventListener('pointerdown', e => { if (e.button || q || e.target.closest('button')) return; q = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, pris: false, souris: e.pointerType === 'mouse' }; });
-    z.addEventListener('pointermove', e => {
-      if (!q || e.pointerId !== q.id) return; const dx = e.clientX - q.x, dy = e.clientY - q.y;
-      if (!q.pris) { if (Math.hypot(dx, dy) < 6) return; if (!q.souris && Math.abs(dy) > Math.abs(dx)) { q = null; return; } q.pris = true; try { z.setPointerCapture(e.pointerId); } catch (x) {} maq.saisir(); $('.cr-geste').classList.remove('vu'); }
-      maq.tourner(dx, q.souris ? dy : 0, e.timeStamp - q.t); q.x = e.clientX; q.y = e.clientY; q.t = e.timeStamp;
-    });
-    const lever = e => { if (!q || e.pointerId !== q.id) return; if (q.pris) maq.lacher(e.timeStamp - q.t > 90); q = null; }; z.addEventListener('pointerup', lever); z.addEventListener('pointercancel', lever);
-    // Au seuil, sur ordinateur : la maquette montre le guide que la souris désigne
-    let attente = 0; const montrer = v => { clearTimeout(attente); attente = setTimeout(() => { if (!fini && !guide && !maq.fixe && !calme) maq.vue(v); }, 160); };
-    if (matchMedia('(hover:hover)').matches) { $('.hj-guides').addEventListener('pointerover', e => { const b = e.target.closest('.hj-guide'); if (b) montrer(b.dataset.g === 'hajj' ? 'seuilhajj' : 'seuil'); }); $('.hj-guides').addEventListener('pointerleave', () => montrer('seuil')); }
-  }
   function touche(e) {
     if (e.key === 'Escape') { e.stopPropagation(); return reculer(); }
     if (e.key === 'Tab') return cercle(e);

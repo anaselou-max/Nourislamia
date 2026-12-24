@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { sourate } from '../api/_tafsirs.js';
 import { LANGUES as CODES } from '../api/_langues.js';
 
@@ -66,10 +66,15 @@ test('un verset dit pendant un rite est cité mot pour mot dans l\'édition publ
     }
   }
 });
-test('chaque vue a son image de secours, et chaque lieu son nom', () => {
-  const { taille, vues } = rites('vues/reperes'); assert.deepEqual(taille, [1200, 1000]); assert.deepEqual(Object.keys(vues).sort(), [...new Set(['seuil', ...etapes.map(e => e.p.vue)])].sort());
-  for (const [v, r] of Object.entries(vues)) { assert.ok(existsSync(chemin(`assets/rites/vues/${v}.webp`)), v); for (const k of Object.keys(r.lieux)) assert.ok(T.fr.lieux[k], k); }
-  for (const { p, ou } of etapes) for (const k of p.lieux || []) assert.ok(vues[p.vue].lieux[k], `${ou} ${k}`);
+test('chaque vue a sa photographie, nette et légère, et chaque lieu son nom', async () => {
+  const { VUES } = await import('../hajj.js'); assert.deepEqual(Object.keys(VUES).sort(), [...new Set(['seuil', ...etapes.map(e => e.p.vue)])].sort());
+  for (const [v, r] of Object.entries(VUES)) {
+    for (const [f, max] of [[v, 340e3], [v + '-leger', 16e3]]) assert.ok(statSync(chemin(`assets/rites/photos/${f}.webp`)).size < max, f);
+    for (const [k, p] of Object.entries(r.lieux)) { assert.ok(T.fr.lieux[k], k); assert.ok(p.every(x => x > 0 && x < 1), `${v} ${k}`); }
+  }
+  for (const { p, ou } of etapes) { for (const k of p.lieux || []) assert.ok(VUES[p.vue].lieux[k] && VUES[p.vue].traces[k], `${ou} ${k}`); if (p.compteurs?.[0] === 'tours' || p.compteurs?.[0] === 'say') assert.ok(VUES[p.vue].traces[p.compteurs[0]], ou); }
+  // Autour de la Kaaba, elle reste à gauche : le chemin part de la Pierre noire vers la droite au premier plan
+  for (const v of ['tawaf', 'ifada', 'adieu']) assert.match(VUES[v].traces.tours, /^M\d+ [\d.]+A[\d.]+ [\d.]+ 0 0 0 /, v);
 });
 test('le guide ne demande aucun mot ni aucune action qui n\'existe pas', () => {
   const js = lire('hajj.js'), textes = JSON.parse(lire('langues/fr.json')); for (const [, c] of js.matchAll(/\bL\.(\w+)/g)) assert.ok(c in textes, 'L.' + c);

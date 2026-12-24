@@ -1,17 +1,29 @@
 /* hajj.css — guides de la Omra et du Hajj. Chargé par hajj.js avec coran.css, dont il reprend la barre, les boutons et le panneau.
-   --fond suit l'heure de la maquette ; --l, --h, --s et --col (écran, haut de la feuille, largeur de la feuille) viennent de hajj.js. */
-.hj{--fond:#D5DCD5;--or-fil:linear-gradient(90deg,#B98A34,#EBD195 55%,#C79A45);background:var(--fond)}
+   --fond est la couleur du haut de la photo ; --l, --h, --s et --col (écran, haut de la feuille, largeur de la feuille) viennent de hajj.js. */
+.hj{--fond:#EFE9DC;--papier:#FCF7EC;--ivoire:#F6EDDA;--accent:#1F5145;--accent-d:#163D34;--line:#E6DDC9;--line-2:#CDBF9F;--or-fil:linear-gradient(90deg,#B98A34,#EBD195 55%,#C79A45);background:var(--fond)}
 .hj-defile{position:absolute;inset:0;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(83,100,96,.4) transparent}
-.hj-scene{position:sticky;top:0;width:var(--l);height:var(--h);overflow:hidden;touch-action:pan-y;cursor:grab}
-.hj-scene:active{cursor:grabbing}
-.hj-scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hj-scene img{position:absolute;max-width:none;object-fit:cover}
-.hj.large.fixe .hj-scene img{-webkit-mask:linear-gradient(90deg,transparent,#000 22%);mask:linear-gradient(90deg,transparent,#000 22%)}
-.hj.large.fixe[dir=rtl] .hj-scene img{-webkit-mask:linear-gradient(270deg,transparent,#000 22%);mask:linear-gradient(270deg,transparent,#000 22%)}
-.hj.fixe .hj-scene{cursor:auto}
+.hj-scene{position:sticky;top:0;width:var(--l);height:var(--h);overflow:hidden;background:var(--fond)}
+/* La photo : aperçu léger adouci, image nette, puis le chemin */
+.hj-photo{position:absolute;top:0;overflow:hidden}
+.hj-photo.part{z-index:1}
+.hj-photo>div{position:absolute;transform-origin:50% 60%}
+.hj-photo :is(img,svg){position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block}
+.hj-photo .leger{filter:blur(5px)}
+.hj-photo path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.hj-photo .ombre{stroke:rgba(24,18,6,.34);stroke-width:3.4;opacity:0}
+.hj-photo .fil{stroke:#E9CD8B;stroke-width:1.4;stroke-dasharray:1 7;opacity:.95}
+.hj-photo .vif{stroke:#EBC877;stroke-width:2;stroke-dasharray:1 1;opacity:0}
+.hj-photo .fait .vif{opacity:calc(.45 + var(--n,0)*.07)}
+.hj-photo .fait .ombre{opacity:.7}
+.hj-photo circle{fill:#FFF3CF;stroke:#8A6722;stroke-width:2.5;opacity:0;transition:opacity .25s}
+.hj-photo .court circle{opacity:1}
+.hj.large .hj-photo{-webkit-mask:linear-gradient(90deg,transparent,#000 34%);mask:linear-gradient(90deg,transparent,#000 34%)}
+.hj.large[dir=rtl] .hj-photo{-webkit-mask:linear-gradient(270deg,transparent,#000 34%);mask:linear-gradient(270deg,transparent,#000 34%)}
+.hj.large.ouvert .hj-photo{-webkit-mask:none;mask:none}
 
 /* ── Barre du haut ── */
-.hj .cr-haut{background:linear-gradient(var(--fond) 24%,transparent)}
+.hj .cr-haut{background:linear-gradient(color-mix(in srgb,var(--fond) 94%,transparent),color-mix(in srgb,var(--fond) 78%,transparent) 58%,transparent)}
+.hj:not(.ouvert) .cr-haut{background:linear-gradient(rgba(239,233,220,.5),transparent)}
 .hj .cr-haut,.hj .cr-haut svg,.hj .cr-ou span{transition:color .4s}
 .hj.nuit:not(.lu) .cr-haut{color:#F6F1E3}
 .hj.nuit:not(.lu) .cr-haut svg,.hj.nuit:not(.lu) .cr-ou span{color:#E6D09A}
@@ -19,7 +31,7 @@
 .hj:not(.ouvert) .hj-liste{visibility:hidden}
 
 /* ── Seuil : les deux guides ── */
-.hj-seuil{position:absolute;inset:auto 0 0;z-index:0;display:grid;justify-items:center;padding:52px 18px calc(var(--marge-b) + 8px);text-align:center;background:linear-gradient(transparent,var(--fond) 58px);transition:opacity .35s,visibility .35s;pointer-events:none}
+.hj-seuil{position:absolute;inset:auto 0 0;z-index:0;display:grid;justify-items:center;padding:52px 18px calc(var(--marge-b) + 8px);text-align:center;background:linear-gradient(transparent,#F1EADC 62px);transition:opacity .35s,visibility .35s;pointer-events:none}
 .hj-seuil>*{pointer-events:auto}
 .hj-seuil h2{font:500 36px/1.2 var(--kufi);word-spacing:var(--gap)}
 .hj-seuil p{margin:4px 0 20px;max-width:32ch;font-size:15.5px;line-height:1.5;color:#465653;text-wrap:balance}
@@ -47,10 +59,9 @@
 .hj-papier{display:none;position:relative;z-index:1;flex-direction:column;width:var(--col);min-height:calc(var(--h) - var(--s));margin-top:calc(var(--s) - var(--h));border-radius:22px 22px 0 0;background:var(--papier);box-shadow:0 -14px 44px -10px rgba(32,43,42,.34);-webkit-user-select:text;user-select:text}
 .hj.ouvert .hj-papier{display:flex;animation:hj-monte .6s cubic-bezier(.2,.85,.25,1) backwards}
 @keyframes hj-monte{from{transform:translateY(38%)}}
-.hj-page{flex:1;padding:16px 22px 30px;transition:opacity .24s}
-.hj.change .hj-page{opacity:0;transition-duration:.13s}
+.hj-page{flex:1;padding:16px 22px 30px}
 .hj-fil{display:grid;grid-auto-flow:column;gap:5px;margin-bottom:22px}
-.hj-fil i{height:3px;border-radius:9px;background:var(--line)}
+.hj-fil i{height:2px;border-radius:9px;background:var(--line)}
 .hj-fil .on{background:#D0A24A}
 .hj-page h2{font:500 29px/1.28 var(--kufi);word-spacing:var(--gap);text-wrap:balance;outline:0}
 .hj h3{margin-bottom:4px;font:500 20px/1.35 var(--kufi);word-spacing:var(--gap);color:var(--accent-d)}
@@ -103,7 +114,7 @@
 .hj-page .cr-credit{margin:34px 0 0}
 
 /* ── Compteur ── */
-.hj-compte{display:grid;gap:16px;margin-top:20px;padding:16px 18px 18px;border-radius:18px;background:#EDF1EB}
+.hj-compte{display:grid;gap:16px;margin-top:20px;padding:16px 18px 18px;border-radius:18px;background:var(--ivoire)}
 .hj-serie p:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:16px}
 .hj-serie b{font-weight:450}
 .hj-serie span{font-size:14.5px;color:var(--ink-2);white-space:nowrap}
@@ -122,7 +133,7 @@
 .hj-bas button{flex:1 1 auto;min-width:0;padding:6px 10px;gap:5px;font-size:14.5px;white-space:nowrap}
 .hj-bas svg{width:20px;height:20px}
 
-/* ── Noms posés sur la maquette ── */
+/* ── Noms posés sur la photo ── */
 .hj-lieux{position:absolute;inset:0;opacity:0;transition:opacity .16s;pointer-events:none}
 .hj-lieux.vu{opacity:1;transition-duration:.45s}
 .hj-lieu{position:absolute;left:0;top:0;width:0;height:0}
@@ -133,7 +144,6 @@
 .hj-lieu>*{position:absolute;left:0;top:0;z-index:1;display:grid;place-items:center;height:28px;padding:0 11px;border:0;border-radius:99px;background:var(--papier);box-shadow:0 6px 18px -8px rgba(32,43,42,.6);font-size:13.5px;font-weight:400;line-height:1;white-space:nowrap;color:var(--ink)}
 .hj-lieux.vu button{pointer-events:auto}
 .hj-lieu>button::after{content:'';position:absolute;inset:-8px -2px}
-.hj .cr-geste{bottom:auto;padding:8px 16px;font-size:14px}
 
 /* ── Panneau ── */
 .hj .cr-ptete h2{font-size:20px}
@@ -205,8 +215,8 @@
 .hj.large .hj-page{padding:14px clamp(22px,3.4vw,52px) 34px}
 .hj.large .hj-page h2{font-size:clamp(28px,2.7vw,36px)}
 .hj.large .hj-bas{padding-inline:clamp(18px,3.2vw,48px)}
-.hj.large .hj-seuil{inset:0 auto 0 0;align-content:center;justify-items:start;width:min(46%,580px);padding:72px 24px 32px 6vw;text-align:start;background:linear-gradient(90deg,color-mix(in srgb,var(--fond) 78%,transparent) 30%,transparent)}
-.hj.large[dir=rtl] .hj-seuil{inset:0 0 0 auto;padding:72px 6vw 32px 24px;background:linear-gradient(270deg,color-mix(in srgb,var(--fond) 78%,transparent) 30%,transparent)}
+.hj.large .hj-seuil{inset:0 auto 0 0;align-content:center;justify-items:start;width:min(46%,580px);padding:72px 24px 32px 6vw;text-align:start;background:linear-gradient(90deg,color-mix(in srgb,#F1EADC 92%,transparent) 55%,transparent)}
+.hj.large[dir=rtl] .hj-seuil{inset:0 0 0 auto;padding:72px 6vw 32px 24px;background:linear-gradient(270deg,color-mix(in srgb,#F1EADC 92%,transparent) 55%,transparent)}
 .hj.large .hj-seuil h2{font-size:clamp(38px,4.6vw,64px)}
 .hj.large .hj-seuil p{margin:8px 0 30px;font-size:17px}
 .hj.large .hj-seuil .cr-discret{margin:12px 0 0;margin-inline-start:-14px}
