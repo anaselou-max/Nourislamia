@@ -12,7 +12,7 @@ Un générateur d'images invente les lettres. Les broderies visibles (bandeau, c
 | Images | Photographie | Auteur | Licence |
 |---|---|---|---|
 | `seuil`, `arrivee` | [صحن الطواف خلال إحدى الصلوات في المسجد الحرام](https://commons.wikimedia.org/wiki/File:صحن_الطواف_خلال_إحدى_الصلوات_في_المسجد_الحرام.jpg) | Saudi Press Agency (SPA) | CC BY-SA 4.0 |
-| `tawaf`, `maqam`, `ifada`, `adieu` | [الكعبة المشرفة في مكة](https://commons.wikimedia.org/wiki/File:الكعبة_المشرفة_في_مكة.jpg) | M sh شراونة محمد | CC BY-SA 4.0 |
+| `tawaf`, `maqam`, `ifada`, `adieu-nuit` | [الكعبة المشرفة في مكة](https://commons.wikimedia.org/wiki/File:الكعبة_المشرفة_في_مكة.jpg) | M sh شراونة محمد | CC BY-SA 4.0 |
 
 ## Photographies de référence
 Elles ont guidé la composition des lieux (Wikimedia Commons, CC BY-SA 4.0 ; 3.0 aussi pour معتز توفيق اغبارية et Aiman titi) :

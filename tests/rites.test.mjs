@@ -69,12 +69,18 @@ test('un verset dit pendant un rite est cité mot pour mot dans l\'édition publ
 test('chaque vue a sa photographie, nette et légère, et chaque lieu son nom', async () => {
   const { VUES } = await import('../hajj.js'); assert.deepEqual(Object.keys(VUES).sort(), [...new Set(['seuil', ...etapes.map(e => e.p.vue)])].sort());
   for (const [v, r] of Object.entries(VUES)) {
-    for (const [f, max] of [[v, 340e3], [v + '-leger', 16e3]]) assert.ok(statSync(chemin(`assets/rites/photos/${f}.webp`)).size < max, f);
+    const f0 = r.photo || v; for (const [f, max] of [[f0, 340e3], [f0 + '-leger', 16e3]]) assert.ok(statSync(chemin(`assets/rites/photos/${f}.webp`)).size < max, f);
     for (const [k, p] of Object.entries(r.lieux)) { assert.ok(T.fr.lieux[k], k); assert.ok(p.every(x => x > 0 && x < 1), `${v} ${k}`); }
   }
   for (const { p, ou } of etapes) { for (const k of p.lieux || []) assert.ok(VUES[p.vue].lieux[k] && VUES[p.vue].traces[k], `${ou} ${k}`); if (p.compteurs?.[0] === 'tours' || p.compteurs?.[0] === 'say') assert.ok(VUES[p.vue].traces[p.compteurs[0]], ou); }
-  // Autour de la Kaaba, elle reste à gauche : le chemin part de la Pierre noire vers la droite au premier plan
-  for (const v of ['tawaf', 'ifada', 'adieu']) assert.match(VUES[v].traces.tours, /^M\d+ [\d.]+A[\d.]+ [\d.]+ 0 0 0 /, v);
+  // Sept tours en spirale, vers l'intérieur ; au premier plan on part vers la droite : la Kaaba reste à gauche
+  for (const v of ['tawaf', 'ifada', 'adieu']) {
+    const l = VUES[v].traces.tours, tour = (l.length - 1) / 7; assert.ok(l[6][0] > l[0][0], v);
+    for (let n = 0; n < 7; n++) { const a = l[n * tour], b = l[(n + 1) * tour], droite = m => Math.max(...l.slice(m * tour, (m + 1) * tour).map(p => p[0])); assert.ok(b[1] < a[1], `${v} ${n}`); if (n) assert.ok(droite(n) < droite(n - 1), `${v} ${n}`); }
+  }
+  // Sept trajets : on finit à al-Marwa, au fond
+  const say = VUES.say.traces.say, un = (say.length - 1) / 7; for (let n = 0; n <= 7; n++) assert.equal(say[n * un][1] < 700, n % 2 === 1, `trajet ${n}`);
+  for (const { p, ou } of etapes) for (const k of p.compteurs || []) assert.ok(VUES[p.vue].traces?.[k] || VUES[p.vue].jets?.[k] || k === 'say', `${ou} ${k}`);
 });
 test('le guide ne demande aucun mot ni aucune action qui n\'existe pas', () => {
   const js = lire('hajj.js'), textes = JSON.parse(lire('langues/fr.json')); for (const [, c] of js.matchAll(/\bL\.(\w+)/g)) assert.ok(c in textes, 'L.' + c);
