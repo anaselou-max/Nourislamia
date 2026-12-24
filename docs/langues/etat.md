@@ -25,11 +25,11 @@
 
 | Langue | État | Interface | Contenus | Réponses de Nour | Coran : édition et version | PDF | Relecture humaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| haoussa (ha) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Abubakar Mahmud Gumi (Rowwad Translation Center), 1.2.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| hindi (hi) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Azizul Haq Al-Omari, 1.1.5 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| turc (tr) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Ali Özek et al. (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| persan (fa) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
-| swahili (sw) | Complète, attend un relecteur | 405/405 | Tout, sauf : 58 fiches de sources | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.0.6 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| haoussa (ha) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Abubakar Mahmud Gumi (Rowwad Translation Center), 1.2.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| hindi (hi) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Azizul Haq Al-Omari, 1.1.5 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| turc (tr) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Ali Özek et al. (Rowwad Translation Center), 1.0.1 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| persan (fa) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.1.3 | Fabriqué et ouvert le 24/12/2026 | Aucune |
+| swahili (sw) | Complète, attend un relecteur | 405/405 | Complets | Consignes prêtes, vraie réponse de l’IA non essayée | Rowwad Translation Center, 1.0.6 | Fabriqué et ouvert le 24/12/2026 | Aucune |
 
 ## Lot 3
 
