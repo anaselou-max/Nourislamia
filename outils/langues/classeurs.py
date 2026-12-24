@@ -246,7 +246,7 @@ def classeur(c, sortie, captures, douteux):
 
 if __name__ == '__main__':
     A = sys.argv[1:]
-    if not A: sys.exit(__doc__)
+    if not A or A[0] in ('-h', '--help'): sys.exit(__doc__)
     captures = pathlib.Path(A.pop(A.index('--captures') + 1)) if '--captures' in A else None
     A = [x for x in A if x != '--captures']; sortie = pathlib.Path(A[0]); sortie.mkdir(parents=True, exist_ok=True)
     douteux = {k: v for k, v in (lire('docs/langues/mots-a-confirmer.json') or {}).items() if k in ('bm', 'snk')}
