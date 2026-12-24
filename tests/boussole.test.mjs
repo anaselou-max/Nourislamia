@@ -1,6 +1,6 @@
 // La Qibla : relèvement, nord vrai, lecture des capteurs, guidage
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { champ } from '../magnetisme.js'; import { lireCap, consigne, court, tour } from '../boussole.js'; import { qibla } from '../priere.js';
+import { champ } from '../magnetisme.js'; import { lireCap, consigne, court, tour, VUE } from '../boussole.js'; import { qibla } from '../priere.js';
 const proche = (a, b, e, m) => assert.ok(Math.abs(court(a - b)) <= e, `${m ?? ''} ${a} au lieu de ${b}`);
 
 test('déclinaison magnétique : valeurs de contrôle officielles du WMM2025', () => {
@@ -26,4 +26,12 @@ test('iPhone : cap magnétique, refusé quand il est imprécis', () => {
 test('consigne : bon côté, et aucun clignotement à la limite', () => {
   assert.equal(consigne(90), 'droite'); assert.equal(consigne(-90), 'gauche'); assert.equal(consigne(12), 'droitePeu'); assert.equal(consigne(-12), 'gauchePeu'); assert.equal(consigne(180), 'demi'); assert.equal(consigne(-3), 'aligned');
   let etat = '', change = 0; for (const x of [3.8, 4.2, 3.9, 5, 6.5, 4.1, 3.7, 6.9]) { const n = consigne(x, etat); if (n !== etat) change++; etat = n; } assert.equal(change, 1); assert.equal(consigne(7.1, 'aligned'), 'droitePeu');
+});
+test('la version photographique est là, légère, et suit les mêmes réglages de prise de vue', async () => {
+  const { stat, readFile } = await import('node:fs/promises'); let total = 0; for (const n of ['photo', 'kaaba', 'verre', 'travertin-creme']) total += (await stat(new URL(`../assets/boussole/${n}.webp`, import.meta.url))).size; assert.ok(total < 420000, `${total} octets`);
+  const scene = await readFile(new URL('../scene/boussole.js', import.meta.url), 'utf8'); assert.ok(scene.includes(`SOL = ${String(VUE.socle).replace('-0.', '-.')}`)); assert.match(scene, /vue: \{ fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE \}/);
+});
+test('les mots arabes du cadran et de la couronne sont exacts', async () => {
+  const { readFile } = await import('node:fs/promises'), lire = f => readFile(new URL(f, import.meta.url), 'utf8'), b = await lire('../boussole.js'), s = await lire('../scene/boussole.js');
+  assert.ok(b.includes("ARABE = ['الشمال', 'الشرق', 'الجنوب', 'الغرب']")); assert.deepEqual([...new Set(s.match(/'[\u0600-\u06FF]+'/g))], ["'القبلة'"]);
 });

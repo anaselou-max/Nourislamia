@@ -93,8 +93,8 @@ async function villesDuMonde(q, langue, L) {
 }
 
 // ── ÉCRAN ─────────────────────────────────────────
-// reglages : { method, asr, loc } ; garder(cle) les enregistre ; decrire(texte) écrit sous le titre
-export function ouvrir(corps, { langue, L, reglages, garder, decrire, toast }) {
+// reglages : { method, asr, loc } ; garder(cle) les enregistre
+export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
   arreter();
   const p = L.priere, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s);
   const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, nomDe = l => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
@@ -104,8 +104,7 @@ export function ouvrir(corps, { langue, L, reglages, garder, decrire, toast }) {
   let trouvees = [], attente = 0, tour = 0;
   const avis = t => { trouvees = []; liste.innerHTML = t ? `<div class="loc-loading">${esc(t)}</div>` : ''; };
   const proposer = l => { trouvees = l; liste.innerHTML = l.map((v, i) => `<button class="loc-res" type="button" data-ville="${i}">${esc(v.n)}</button>`).join(''); };
-  const choisir = l => { reglages.loc = l; garder('loc'); champ.value = nomDe(l); avis(''); decrire(nomDe(l)); montrer(); };
-  decrire(reglages.loc ? nomDe(reglages.loc) : '');
+  const choisir = l => { reglages.loc = l; garder('loc'); champ.value = nomDe(l); avis(''); montrer(); };
 
   champ.addEventListener('input', () => {
     const q = champ.value; clearTimeout(attente); if (!q.trim()) return avis('');

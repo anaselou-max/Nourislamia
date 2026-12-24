@@ -484,7 +484,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .src-pill{padding:8px 0;font-size:.88rem;border-bottom:1px solid var(--line)}
 
 /* Prière et Qibla */
-.loc-search{display:flex;gap:8px;margin-bottom:12px}
+.loc-search{display:flex;gap:8px;margin:14px 0 12px}
 .loc-input,.pset-select{width:100%;min-height:52px;padding:0 16px;font-size:1rem;background:var(--surface);color:var(--ink);border:2px solid var(--ink);border-radius:var(--r2)}
 .loc-input{flex:1;min-width:0;outline:0}
 .loc-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-ring)}
@@ -506,28 +506,26 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .ptime-row.active .ptime-name::before{content:'';display:inline-block;width:9px;height:9px;margin-inline-end:12px;background:var(--accent);transform:rotate(45deg)}
 .ptime-val{font-variant-numeric:tabular-nums}
 .qibla-block{display:flex;flex-direction:column;padding:0 0 8px;text-align:center;font-family:var(--ui)}
-/* La pierre va d'un bord à l'autre de l'écran et se fond dans la page : pas de socle autour de la boussole */
-.qibla-scene{position:relative;display:grid;place-items:center;margin:-6px -28px 0;overflow:clip;isolation:isolate;touch-action:pan-y}
-.qibla-scene::before{content:'';position:absolute;inset:0;z-index:-1;background:url(assets/boussole/calcaire.webp) center/520px;-webkit-mask:linear-gradient(transparent,#000 16%,#000 82%,transparent);mask:linear-gradient(transparent,#000 16%,#000 82%,transparent)}
-.qb-plat,.qb-volume{grid-area:1/1;width:min(100vw,400px,62vh);aspect-ratio:1;pointer-events:none}
-.qb-plat{display:grid;transition:opacity .25s}
-.qb-plat>*{grid-area:1/1;width:100%;height:100%}
-.qb-plat .qb-cadran{width:73.5%;height:73.5%;place-self:center;border-radius:50%;box-shadow:0 0 0 1px rgba(15,61,52,.7)}
-.qb-aiguille{filter:drop-shadow(2px 3px 2px rgba(32,33,26,.38))}
-.qb-kaaba{transform-origin:0 -30px;transform:rotate(var(--droit,0deg))}
-.qb-repere path{fill:#0F4A3D;stroke:#EBD6A4;stroke-width:2.4;stroke-linejoin:round;transition:fill .3s}
-.qibla-scene.ok .qb-repere path{fill:#2BA583}
-.qb-volume{opacity:0;transition:opacity .25s}
+/* La dalle de travertin remplit toute la scène, d'un bord à l'autre ; l'anneau et l'ombre y tiennent toujours en entier */
+.qibla-scene{position:relative;height:clamp(300px,calc(100svh - 278px),min(500px,124vw));margin:4px -28px 0;overflow:clip;isolation:isolate;background:#D9D0BE;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+.qibla-scene.tenu{cursor:grabbing}
+.qibla-scene.guide{cursor:auto}
+.qb-plat{position:absolute;left:50%;top:50%;width:1300px;height:1144px;margin:-572px 0 0 -650px;background:url(assets/boussole/photo.webp) center/100% 100%;transform:scale(var(--e,.45));pointer-events:none}
+.qb-plat>*{position:absolute;left:50%;top:50%;width:800px;height:800px;margin:-400px 0 0 -400px}
+.qb-plat .qb-couche{inset:0;width:auto;height:auto;margin:0;background:center/100% 100% no-repeat}
+.qb-cadran{border-radius:50%;background:#EFE6D3}
+.qb-ombre{fill:#2A2418;opacity:.42;filter:blur(5px)}
+.qb-volume{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;transition:opacity .3s}
 .qibla-scene.volume .qb-volume{opacity:1}
-.qibla-scene.volume .qb-plat{opacity:0}
 .qibla-live{min-height:1.35em;font:600 1.4rem/1.35 var(--kufi);word-spacing:var(--gap);text-wrap:balance}
 .qibla-live.ok{color:var(--accent)}
 .qibla-live.err{font:500 1.05rem/1.5 var(--ui);color:var(--error)}
 .qibla-raison{display:block;word-spacing:0;font:500 1rem/1.5 var(--ui);color:var(--error)}
 .qibla-ecart{min-height:1.6em;font-size:1rem;line-height:1.6;color:var(--ink-2);font-variant-numeric:tabular-nums;text-wrap:balance}
 /* Avant l'activation, le bouton suit le cadran : il se voit sans défiler */
-.qibla-block .qibla-scene{order:-2}
-.qibla-block .qibla-activate-btn{order:-1;margin:4px 0 16px}
+.qibla-block .qibla-scene{order:-2;margin-bottom:0}
+.qibla-block .qibla-live{margin-top:12px}
+.qibla-block .qibla-activate-btn{order:-1;margin:14px 0 16px}
 .qibla-block .qibla-activate-btn.discret{order:1;margin:14px 0 0}      /* pendant le guidage, la consigne passe avant le bouton d'arrêt */
 .qibla-block .qibla-info{order:2}
 .qibla-activate-btn.discret{background:none;color:var(--accent);border:2px solid var(--accent)}

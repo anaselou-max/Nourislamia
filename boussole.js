@@ -37,79 +37,67 @@ export function consigne(ecart, avant = '') {
 }
 
 // ── CADRAN ────────────────────────────────────────
-// Dessiné ici, lettre par lettre, puis posé sur la version en volume comme sur la version à plat. Rayon du cadran : 1.
-export const R = { bague: .735, traits: .722, lettres: .866, pointe: .655 };
-const VERT = '#0F3D34', IVOIRE = '#F7F1E3', LAITON = '#EBD6A4', ENCRE = '#1E3A34';
-function toile(n) { const c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d'); g.translate(n / 2, n / 2); g.scale(n / 2, n / 2); return [c, g]; }
-const etoile = (g, r, k) => { g.beginPath(); for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8, d = i % 2 ? r * k : r; g.lineTo(Math.sin(a) * d, -Math.cos(a) * d); } g.closePath(); };
-function graver(g, relief) {                               // rose des vents, frise d'étoiles et graduations
-  const trait = (r1, r2, l, o) => { g.lineWidth = l; g.globalAlpha = relief ? 1 : o; g.beginPath(); g.moveTo(0, -r1); g.lineTo(0, -r2); g.stroke(); };
-  g.strokeStyle = g.fillStyle = relief ? '#000' : ENCRE; g.lineCap = 'butt';
-  for (let i = 0; i < 72; i++) { g.save(); g.rotate(i * 5 * RAD); i % 6 === 0 ? trait(R.traits, .652, .011, 1) : i % 2 ? trait(R.traits, .700, .004, .6) : trait(R.traits, .682, .0065, .85); g.restore(); }
-  g.lineWidth = .004; for (const [r, o] of [[.60, .5], [.515, .5], [.13, .5]]) { g.globalAlpha = relief ? .7 : o; g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke(); }
-  for (let i = 0; i < 48; i++) { g.save(); g.rotate(i * 7.5 * RAD); g.translate(0, -.5575); g.globalAlpha = relief ? .6 : .55; g.lineWidth = .0045; etoile(g, .034, .765); g.stroke(); g.restore(); }
-  for (let i = 0; i < 16; i++) {
-    const n = i % 4 === 0 ? 0 : i % 2 === 0 ? 1 : 2, l = [.47, .37, .26][n], w = [.062, .05, .03][n]; g.save(); g.rotate(i * 22.5 * RAD);
-    for (const s of [-1, 1]) { g.beginPath(); g.moveTo(0, -l); g.lineTo(s * w, -.13); g.lineTo(0, -.13); g.closePath(); g.lineWidth = .0045; g.globalAlpha = relief ? .6 : .6; g.stroke(); if (s > 0) { g.globalAlpha = relief ? .5 : .17; g.fill(); } }
-    g.restore();
-  }
-  g.globalAlpha = 1;
+// L'émail ivoire, dessiné ici lettre par lettre : graduations tous les 2°, chiffres tous les 10°, points cardinaux dans la langue
+// du lecteur et en arabe. Le même dessin sert à la version en volume et à la version photographique.
+const RAYON = .80, ARABE = ['الشمال', 'الشرق', 'الجنوب', 'الغرب'], ENCRE = '#17382F', VERT = '#0D4F3D', OR = '#94733F';
+export function dessinerCadran(n, { points, chiffres, police, langue = 'fr', fond = '#F4EDDC' }) {
+  const faire = relief => {
+    const c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d'); g.fillStyle = relief ? '#fff' : fond; g.fillRect(0, 0, n, n); g.translate(n / 2, n / 2); g.scale(n / 2 / RAYON, n / 2 / RAYON);
+    const encre = relief ? '#000' : ENCRE, or = relief ? '#999' : OR, tourner = (a, f) => { g.save(); g.rotate(a * RAD); f(); g.restore(); };
+    g.strokeStyle = encre; for (let i = 0; i < 180; i++) tourner(i * 2, () => { const d = i * 2, l = d % 30 === 0 ? .046 : d % 10 === 0 ? .038 : .024; g.lineWidth = d % 10 === 0 ? .0062 : .0034; g.beginPath(); g.moveTo(0, -.788); g.lineTo(0, -.788 + l); g.stroke(); });
+    g.strokeStyle = or; g.lineWidth = .0045; g.beginPath(); g.arc(0, 0, .640, 0, 7); g.stroke();
+    for (const [r, j] of [[.475, 13], [.345, 0]]) for (let q = 0; q < 4; q++) { g.beginPath(); g.arc(0, 0, r, (q * 90 + j) * RAD, (q * 90 + 90 - j) * RAD); g.stroke(); }
+    // Rose des vents : seize branches à deux versants, vert et or
+    for (const [pas, dec, l, w, b] of [[45, 22.5, .345, .034, .15], [90, 45, .47, .062, .16], [90, 0, .485, .060, .16]]) for (let k = 0; k < 360 / pas; k++) tourner(dec + k * pas, () => {
+      for (const s of [-1, 1]) { g.beginPath(); g.moveTo(0, -l); g.lineTo(s * w, -b); g.lineTo(0, -b + .04); g.closePath(); g.fillStyle = relief ? (s < 0 ? '#ddd' : '#777') : s < 0 ? '#BFA068' : VERT; g.fill(); g.strokeStyle = or; g.lineWidth = .0035; g.stroke(); }
+    });
+    g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.direction = 'ltr'; g.fillStyle = encre;
+    // Chaque mot tient dans sa place, quelle que soit l'écriture : sa taille suit sa largeur et sa hauteur réelles
+    const mot = (t, x, y, taille, gras, large, haut) => { g.save(); g.translate(x, y); g.scale(.005, .005); let k = taille; const f = () => { g.font = `${gras} ${k * 200}px ${police}`; return g.measureText(t); }; let m = f(); k *= Math.min(1, large * 200 / m.width, haut * 200 / (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent)); m = f(); if (k >= taille * .34) g.fillText(t, 0, (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2); g.restore(); };
+    const arabe = langue === 'ar', propres = points[0].length > 2 && /\p{Script=Arabic}/u.test(points[0]);
+    for (let d = 0; d < 360; d += 10) tourner(d, () => { const q = d % 90 === 0; if (q && !arabe && !propres) return mot(points[d / 45], 0, -.691, .082, 700, .13, .066); mot(chiffres(d), 0, -.691, d % 30 ? .052 : .056, d % 30 ? 500 : 600, .108, .05); });
+    g.direction = 'rtl'; (propres ? [0, 2, 4, 6].map(i => points[i]) : ARABE).forEach((t, i) => mot(t, [0, .558, 0, -.558][i], [-.562, 0, .562, 0][i], .125, 700, i % 2 ? .155 : .25, .105)); g.direction = 'ltr';
+    if (!arabe && !propres) for (const i of [1, 3, 5, 7]) tourner(i * 45, () => mot(points[i], 0, -.555, .072, 600, .15, .06));
+    return c;
+  };
+  return { image: faire(false), relief: faire(true) };
 }
-export function dessinerCadran(n, { points, chiffres, police }) {
-  const [c, g] = toile(n), [r, h] = toile(n / 2);
-  g.fillStyle = VERT; g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill();
-  g.fillStyle = IVOIRE; g.beginPath(); g.arc(0, 0, R.bague, 0, 7); g.fill(); graver(g, false);
-  h.fillStyle = '#fff'; h.fillRect(-1, -1, 2, 2); graver(h, true);
-  g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.fillStyle = LAITON; g.strokeStyle = LAITON; g.direction = 'ltr';
-  for (let i = 0; i < 12; i++) {
-    const p = i % 3 === 0 ? points[i / 3 * 2] : chiffres(i * 30); g.save(); g.rotate(i * 30 * RAD); g.translate(0, -R.lettres);
-    // Une lettre reste dans la bague, avec de la marge, quelle que soit l'écriture : sa taille suit sa largeur et sa hauteur réelles
-    let t = i % 3 ? .082 : i ? .165 : .185; const libre = i % 3 ? .2 : .34, haut = i % 3 ? .1 : .165; g.scale(.01, .01);
-    for (let k = 0; k < 2; k++) { g.font = `${i % 3 ? 500 : 650} ${t * 100}px ${police}`; const m = g.measureText(p), l = m.width / 100, y = (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 100; t *= Math.min(1, libre / l, haut / y); }
-    g.font = `${i % 3 ? 500 : 650} ${t * 100}px ${police}`; const m = g.measureText(p); g.fillText(p, 0, (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2); g.restore();
-  }
-  g.globalAlpha = .75; for (let i = 0; i < 24; i++) if (i % 2) { g.save(); g.rotate(i * 15 * RAD); g.translate(0, -R.lettres); etoile(g, .013, .765); g.fill(); g.restore(); }
-  g.globalAlpha = 1; g.lineWidth = .006; for (const a of [.757, .975]) { g.beginPath(); g.arc(0, 0, a, 0, 7); g.stroke(); }
-  return { image: c, relief: r };
-}
-// L'emblème : une Kaaba noire et sa ceinture d'or, sans aucune inscription
-export function dessinerKaaba(n = 128) {
-  const [c, g] = toile(n);
-  g.fillStyle = '#D9B45B'; g.beginPath(); g.roundRect(-1, -1, 2, 2, .16); g.fill(); g.fillStyle = '#111513'; g.beginPath(); g.roundRect(-.87, -.87, 1.74, 1.74, .08); g.fill();
-  g.fillStyle = '#E3C06A'; g.fillRect(-.87, -.46, 1.74, .25); g.fillRect(.2, .1, .36, .77); g.fillStyle = '#A67F2B'; g.fillRect(.36, .1, .04, .77);
-  return c;
+export async function polices(hote, texte) {               // chiffres et lettres latines en caractères de cadran, arabe en naskh
+  if (![...document.fonts].some(f => f.family === 'Nour Cadran')) document.fonts.add(new FontFace('Nour Cadran', 'url(assets/fonts/source-serif-4-latin-opsz-normal.woff2)', { weight: '200 900' }));
+  const police = `'Nour Cadran','Naskh',${getComputedStyle(hote).fontFamily}`;
+  try { await Promise.all([500, 600, 700].map(g => document.fonts.load(`${g} 40px ${police}`, texte + ARABE.join('') + 'القبلة'))); } catch (e) {}
+  return police;
 }
 
-// Version à plat : même cadran, même aiguille, mêmes repères. Elle s'affiche tout de suite et reste si la 3D ne convient pas.
-const AIGUILLE = { pointe: [[0, -65.5], [12, -30], [4.6, 0]], poids: [[0, 44], [8, 28], [4.6, 0]] };
-function aPlat() {
-  const demi = (p, s) => `M${p.map(([x, y]) => `${x * s} ${y}`).join('L')}L0 0Z`, { pointe: p, poids: q } = AIGUILLE;
-  return `<svg class="qb-boite" viewBox="-136 -136 272 272" aria-hidden="true"><defs>
-    <linearGradient id="qbLaiton" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E7C3"/><stop offset=".45" stop-color="#CDB27C"/><stop offset="1" stop-color="#94773F"/></linearGradient>
-    <linearGradient id="qbPoli" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF9E8"/><stop offset=".5" stop-color="#A68B52"/><stop offset="1" stop-color="#F0DDB0"/></linearGradient>
-    <radialGradient id="qbOmbre"><stop offset=".78" stop-color="#2A241A" stop-opacity=".5"/><stop offset="1" stop-color="#2A241A" stop-opacity="0"/></radialGradient></defs>
-    <ellipse cx="6" cy="9" rx="129" ry="127" fill="url(#qbOmbre)"/><circle r="120" fill="url(#qbPoli)"/><circle r="117.5" fill="url(#qbLaiton)"/><circle r="104.5" fill="url(#qbPoli)"/><circle r="102" fill="#0B2C26"/></svg>
-  <canvas class="qb-cadran" width="840" height="840" aria-hidden="true"></canvas>
-  <svg class="qb-aiguille" viewBox="-136 -136 272 272" aria-hidden="true"><g stroke="#0F3D34" stroke-width="2.6" stroke-linejoin="round"><path d="${demi(p, 1)}"/><path d="${demi(p, -1)}"/></g>
-    <path d="${demi(p, -1)}" fill="#FFF3D2"/><path d="${demi(p, 1)}" fill="#C9A869"/><path d="${demi(q, -1)}" fill="#2C6A5C"/><path d="${demi(q, 1)}" fill="#0F3D34"/>
-    <circle cy="-30" r="11.2" fill="url(#qbPoli)"/><circle cy="-30" r="9.5" fill="#0F3D34"/><g class="qb-kaaba"><rect x="-6.4" y="-36.4" width="12.8" height="12.8" rx="1" fill="#D9B45B"/><path fill="#111513" d="M-5.6-35.6h11.2v11.2h-11.2z"/><path d="M-5.6-33h11.2v1.6h-11.2zM1.3-29.3h2.3v4.9H1.3z" fill="#E3C06A"/></g>
-    <circle r="7" fill="url(#qbPoli)" stroke="#7D6231" stroke-width=".6"/><circle r="4" fill="url(#qbLaiton)"/></svg>
-  <svg class="qb-repere" viewBox="-136 -136 272 272" aria-hidden="true"><path d="M-10.5 -117L10.5 -117L0 -95Z"/></svg>`;
-}
+// ── VERSION PHOTOGRAPHIQUE ────────────────────────
+// La même boussole, tirée en image par outils/boussole/photo.mjs. Elle s'affiche tout de suite, et reste seule si la 3D n'est pas possible.
+// Le cadran et l'aiguille y sont de vraies pièces mobiles, posées en perspective sur la photographie.
+export const VUE = { fov: 24, pente: 21, hauteur: 3.56, largeur: 2.72, centre: .35, photo: [5, 4.4], socle: -.48 };
+const PAS = .002, ECHELLE = 260;                           // un pixel du dessin et une unité de la photographie
+const surLePlan = z => {                                   // place un dessin couché à la hauteur z dans la photographie
+  const d = VUE.hauteur / 2 / Math.tan(VUE.fov / 2 * RAD), c = Math.cos(VUE.pente * RAD), s = Math.sin(VUE.pente * RAD), S = ECHELLE, k = PAS;
+  return `matrix3d(${[S * k, 0, 0, 0, 0, S * k * c, 0, -k * s / d, 0, 0, 1, 0, 0, S * (VUE.centre * c - z * s), 0, (d - z * c - VUE.centre * s) / d].map(x => +x.toFixed(8)).join()})`;
+};
+const PLANS = { cadran: surLePlan(0), aiguille: surLePlan(.14) };
+const lame = (p, c) => `<polygon points="${p}" fill="${c}"/>`;
+const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></canvas><i class="qb-couche" style="background-image:url(assets/boussole/kaaba.webp)"></i>
+  <svg class="qb-ombre" viewBox="-400 -400 800 800"><polygon points="0,-363 19,-210 31,-65 31,65 0,345 -31,65 -31,-65 -19,-210"/></svg>
+  <svg class="qb-aiguille" viewBox="-400 -400 800 800">${lame('0,-210 0,345 -31,65 -28,0 -31,-65 -19,-210', '#0B6248')}${lame('0,-210 0,345 31,65 28,0 31,-65 19,-210', '#06281E')}${lame('0,-363 0,-210 -19,-210', '#F0DCA6')}${lame('0,-363 0,-210 19,-210', '#B08A48')}</svg>
+  <i class="qb-couche" style="background-image:url(assets/boussole/verre.webp)"></i>`;
 
 // ── ÉCRAN ─────────────────────────────────────────
 export function creerBoussole(hote, { langue, L }) {
   const b = L.boussole, p = L.priere, ch = s => N.chiffres(langue, s), isoler = t => t.replace(/\p{Nd}+°/u, '\u2066$&\u2069'), dire = (t, v) => N.dire(langue, t, v), calme = matchMedia('(prefers-reduced-motion: reduce)');
-  hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${aPlat()}</div><canvas class="qb-volume" aria-hidden="true"></canvas></div>
+  hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${enPhoto()}</div><canvas class="qb-volume" aria-hidden="true"></canvas></div>
     <div class="qibla-live" id="qiblaLive" role="status" aria-live="polite"></div><div class="qibla-ecart"></div>
     <button class="qibla-activate-btn" type="button" id="qiblaActBtn">🧭 ${esc(b.activate)}</button>
     <div class="qibla-info"></div>`;
-  const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille');
+  const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille'), ombre = $('.qb-ombre'), photo = $('.qb-plat');
   let lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', arme = true, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false;
 
   const ecrire = (texte, genre = '', raison = '') => { live.innerHTML = esc(texte) + (raison ? `<span class="qibla-raison">${esc(raison)}</span>` : ''); live.className = 'qibla-live' + (genre ? ' ' + genre : ''); };
   function montrer() {                                     // le cadran tourne à l'inverse du téléphone ; le boîtier et son repère ne bougent jamais
-    cadran.style.transform = `rotate(${-affiche}deg)`; aiguille.style.transform = `rotate(${(lieu?.cap ?? 0) - affiche}deg)`; aiguille.style.setProperty('--droit', `${affiche - (lieu?.cap ?? 0)}deg`); volume?.tourner(affiche);
+    const n = `rotate(${(lieu?.cap ?? 0) - affiche}deg)`; cadran.style.transform = `${PLANS.cadran} rotate(${-affiche}deg)`; aiguille.style.transform = `${PLANS.aiguille} ${n}`; ombre.style.transform = `${PLANS.cadran} translate(36px,38px) ${n}`; volume?.tourner(affiche);
   }
   function aligner(oui) { scene.classList.toggle('ok', oui); volume?.aligner(oui); }
   function manuel(raison = '') {                           // nord en haut, relèvement calculé : à utiliser avec une autre boussole
@@ -150,30 +138,33 @@ export function creerBoussole(hote, { langue, L }) {
       try { if (await DeviceOrientationEvent.requestPermission() !== 'granted') return manuel(b.denied); } catch (e) { return manuel(isSecureContext ? b.denied : b.https); }
       if (mort) return;
     } else if (!isSecureContext) return manuel(b.https);
-    actif = true; recu = false; etat = 'attente'; guide = ''; arme = true; ecrire(b.active); reste.textContent = b.conseil; bouton.textContent = b.stop; bouton.classList.add('discret');
+    actif = true; recu = false; etat = 'attente'; guide = ''; arme = true; ecrire(b.active); reste.textContent = b.conseil; bouton.textContent = b.stop; bouton.classList.add('discret'); scene.classList.add('guide'); lacher(); volume?.reposer(true);
     addEventListener('deviceorientationabsolute', capteur, true); addEventListener('deviceorientation', capteur, true);
     attente = setTimeout(() => { if (!recu && actif) { arreter(); manuel(b.unavail); } }, 3000);
   }
   function arreter() {
     actif = false; clearTimeout(attente); cancelAnimationFrame(image); image = 0;
     removeEventListener('deviceorientationabsolute', capteur, true); removeEventListener('deviceorientation', capteur, true);
-    bouton.textContent = '🧭 ' + b.activate; bouton.classList.remove('discret');
+    bouton.textContent = '🧭 ' + b.activate; bouton.classList.remove('discret'); scene.classList.remove('guide');
   }
   bouton.addEventListener('click', activer);
-  // Le doigt déplace seulement les reflets, jamais la direction
-  scene.addEventListener('pointermove', e => { if (calme.matches) return; const r = scene.getBoundingClientRect(); volume?.incliner((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
+  // Au repos, le doigt fait tourner l'objet de quelques degrés, puis la vue revient. Pendant le guidage, elle ne bouge plus. La direction, elle, ne dépend jamais du doigt.
+  let prise = null; const lacher = () => { if (prise) { prise = null; scene.classList.remove('tenu'); volume?.reposer(); } };
+  scene.addEventListener('pointerdown', e => { if (actif || !volume || prise || e.button) return; prise = { id: e.pointerId, x: e.clientX, y: e.clientY }; try { scene.setPointerCapture(e.pointerId); } catch (x) {} scene.classList.add('tenu'); });
+  scene.addEventListener('pointermove', e => { const r = scene.getBoundingClientRect(); if (prise) { if (e.pointerId === prise.id) volume?.explorer((e.clientX - prise.x) / r.width * 2, (e.clientY - prise.y) / r.height * 2); } else if (!actif && !calme.matches) volume?.incliner((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
+  for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) scene.addEventListener(n, lacher);
+  const cadrer = () => { const w = scene.clientWidth, h = scene.clientHeight; photo.style.setProperty('--e', Math.min(h / VUE.hauteur, w / VUE.largeur) / ECHELLE); }, veille = new ResizeObserver(cadrer); veille.observe(scene); cadrer(); montrer();
 
   (async () => {
-    const police = getComputedStyle(hote).fontFamily, lettres = p.points.join('') + ch('0123456789');
-    try { await Promise.all([500, 650].map(g => document.fonts.load(`${g} 40px ${police}`, lettres))); } catch (e) {}
-    if (mort) return;
-    const options = { points: p.points, chiffres: ch, police }, plat = dessinerCadran(840, options); cadran.getContext('2d').drawImage(plat.image, 0, 0);
-    if (navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : le cadran à plat suffit
+    const police = await polices(hote, p.points.join('') + ch('0123456789')); if (mort) return;
+    const options = { points: p.points, chiffres: ch, police, langue }, plat = dessinerCadran(1200, { ...options, fond: '#EFE6D3' }); cadran.getContext('2d').drawImage(plat.image, 0, 0);
+    if (navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
     try {
       const m = await import('./assets/boussole.js'); if (mort) return;
-      const v = m.creer($('.qb-volume'), { ...dessinerCadran(1536, options), kaaba: dessinerKaaba(), R, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
-      volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned'); v.entrer(() => scene.classList.add('volume'));
-    } catch (e) { volume = null; }                         // pas de 3D : la version à plat est déjà là
+      const v = m.creer($('.qb-volume'), { cadran: dessinerCadran(1536, options), pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
+      volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned'); await v.pret; if (volume !== v) return;
+      requestAnimationFrame(() => requestAnimationFrame(() => { if (volume !== v) return; scene.classList.add('volume'); if (!actif) v.entrer(); }));
+    } catch (e) { volume?.dispose(); volume = null; }      // pas de 3D : la photographie est déjà là
   })();
-  return { placer, arreter() { mort = true; arreter(); volume?.dispose(); volume = null; } };
+  return { placer, arreter() { mort = true; arreter(); veille.disconnect(); volume?.dispose(); volume = null; } };
 }

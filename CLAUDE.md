@@ -48,10 +48,12 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
 
 ## Qibla et horaires
-- Demande du 24/12/2026 : « une boussole de poche de haute horlogerie », en 3D, laiton champagne, émail ivoire, bague verte, aiguille à deux facettes, Kaaba toujours droite. En version d'essai, pas encore validée ni mise en ligne.
+- Demande du 24/12/2026 : « une boussole de poche de haute horlogerie ». La seconde demande fixe le modèle : l'image Higgsfield choisie par le propriétaire. Anneau de suspension gravé, toujours visible en entier ; col ; boîtier épais en laiton champagne ; couronne émeraude ; longue aiguille émeraude à pointe d'or ; travertin crème d'un bord à l'autre. En version d'essai, pas encore validée ni mise en ligne.
+- Le haut du téléphone est l'anneau. Les informations restent sous la scène. Aucun chiffre ni mot n'est repris de l'image de référence, qui en contient de faux : tout est écrit par le code (« القبلة » et les quatre points cardinaux).
+- La version photographique (`outils/boussole/photo.mjs`) s'affiche d'abord et reste seule sans 3D : à refaire après chaque changement de `scene/boussole.js`. La prise de vue est réglée une seule fois, dans `VUE` de `boussole.js`.
 - La boussole passe avant les horaires. Le bouton d'activation se voit sans défiler à 360 px ; pendant le guidage, la consigne passe avant le bouton d'arrêt.
 - Les capteurs donnent le nord magnétique : toujours ajouter la déclinaison. Un angle sans nord connu est refusé (« Orientation manuelle »). Aligné à 4°, perdu à 7°, une seule vibration.
-- La direction ne dépend jamais du doigt ni d'une animation : ils ne déplacent que les reflets. Vue fixe après l'entrée.
+- Hors guidage, le doigt fait tourner l'objet de quelques degrés et la vue revient ; pendant le guidage, elle est fixe. La direction ne dépend jamais du doigt ni d'une animation.
 - Dans ce bloc, le français dit « vous », texte demandé mot pour mot. Le reste de l'app dit « tu ».
 - Essais sur capteurs simulés seulement : un essai sur un vrai iPhone et un vrai Android reste à faire.
 

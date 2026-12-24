@@ -440,7 +440,7 @@ async function menuPrayer(){
   try{
     const m = await import('./priere.js'); if(moi!==tourEcran) return;
     fermerEcran = m.arreter;
-    m.ouvrir($('modalBody'),{ langue:APP.lang, L, toast, reglages:APP_PRAYER, decrire:t => { $('modalDesc').textContent = t; },
+    m.ouvrir($('modalBody'),{ langue:APP.lang, L, toast, reglages:APP_PRAYER,
       garder(cle){ if(cle==='loc') localStorage.setItem('nour_loc',JSON.stringify(APP_PRAYER.loc)); else localStorage.setItem({method:'nour_pmethod',asr:'nour_asr'}[cle],APP_PRAYER[cle]); nourTouch(); } });
   }catch(e){
     if(moi!==tourEcran) return;
