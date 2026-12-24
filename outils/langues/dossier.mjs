@@ -59,7 +59,7 @@ ${essais.map(e => `- **${jour(e.date)}** — ${e.quoi} Langues : ${e.langues.len
 
 ## Ce qui n'est pas prouvé
 
-- Aucune vraie réponse de l'IA n'a été obtenue avec les nouvelles consignes : la page demande un compte pour envoyer une question et aucune session de test n'est disponible.
+- Aucune vraie réponse de l'IA n'a été obtenue avec les nouvelles consignes : sur le site, une question demande un compte, et aucune session de test n'est disponible. La version d'essai de Vercel accepte une question sans compte, mais elle ne s'ouvre qu'avec le compte Vercel du projet.
 - Aucun locuteur natif et aucune personne formée en sciences islamiques n'a encore relu ces textes.
 - Dans un PDF, l'arabe vocalisé se sélectionne bien, mais certains lecteurs de PDF le copient dans un ordre fragmenté : c'est une limite du moteur qui fabrique le fichier.
 `;

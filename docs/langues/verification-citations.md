@@ -42,6 +42,12 @@ Les 24 autres sont conformes à la référence indiquée.
 | Al-Mudawwana | « الْمَدِينَةُ تَنْفِي خَبَثَهَا » | Le hadith dit « الْمَدِينَةُ كَالْكِيرِ تَنْفِي خَبَثَهَا » (Bukhari 1883, Muslim 1383). |
 | Bidayat al-Mujtahid | « وَاخْتِلَافُ أُمَّتِي رَحْمَةٌ » | Absent de tous les recueils de la base. Les spécialistes du hadith ne lui connaissent pas de chaîne établie : à ne pas présenter comme une parole prophétique. |
 
+## Avis présentés comme un fait
+
+| Fiche | Affiché aujourd'hui | Ce que disent les recueils |
+| --- | --- | --- |
+| Irwa al-Ghalil | « le plus grand muhaddith contemporain » | C'est un avis, pas un fait établi. Même phrase dans toutes les langues. À garder, à attribuer ou à retirer. |
+
 ## Versets
 
 Les extraits de versets, dont la traduction n'avait pas d'auteur nommé, sont remplacés à l'écran par le verset entier du mushaf avec une édition publiée, son traducteur et sa version. La référence du verset ne change pas.

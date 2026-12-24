@@ -38,6 +38,7 @@ Tests : `node --test`.
 - `langues/<code>.json` : textes de l'interface. `langues/glossaire.json` : mots religieux, partagés par l'interface, les réponses et les relecteurs.
 - `contenus/commun.json` : ce qui ne se traduit pas (arabe, chaînes, références). `contenus/<code>.json` : hadiths, thèmes, sources. `contenus/fiches/`, `contenus/sourates/` : fiches des sources, noms des sourates.
 - Après chaque modification : `node outils/langues/construire.mjs` (contrôle les fichiers et met à jour `langues.js` et `index.html`), puis `node outils/langues/dossier.mjs`.
+- `outils/langues/classeurs.py` : un classeur de relecture par langue, à envoyer aux relecteurs, jamais dans le dépôt une fois rempli.
 - `docs/langues/etat.md` : état de chaque langue, écrit depuis les fichiers. `essais.json` : essais réellement faits. `relectures.json` : relectures humaines, par rôle, jamais par nom. `verification-citations.md` : citations à trancher.
 - Publier une langue : noter la relecture dans `relectures.json`, passer son `etat` à `publiee`, appliquer `005_langues.sql`, puis mettre en ligne.
 

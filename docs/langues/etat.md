@@ -70,9 +70,11 @@ Les autres éditions viennent de QuranEnc.com, qui autorise l'affichage, le part
 - **23/12/2026** — Parcours complet sur téléphone : « آیت الکرسی کہاں ہے؟ », référence 2:255, texte arabe identique au mushaf, édition Junagarhi 1.1.3, question de suivi, recherche rouverte, PDF téléchargé et ouvert. IA simulée : aucune session de test connectée. Langues : ourdou.
 - **23/12/2026** — Serveur de PDF coupé exprès : le même document s’ouvre dans une fenêtre, avec ses polices et son logo. Langues : français, ourdou, bengali, chinois traditionnel.
 - **24/12/2026** — PDF obtenu par le vrai bouton depuis une réponse contenant 2:255 et 1:7, ouvert et relu page par page : polices incorporées, texte sélectionnable, date, références et attribution de l’édition. Réponse simulée, faite de textes réels de l’app. Langues : les 22 choix de lecture.
+- **24/12/2026** — Vraies fonctions du serveur (question, suivi, PDF), réglées comme la version d’essai, sans compte : 2:255 avec son édition, question de suivi, PDF téléchargé et ouvert. Seule la réponse de l’IA est simulée. Langues : ourdou, malais, français.
+- **24/12/2026** — Mots coupés et débordements : onze écrans à 320 puis 390 px, l’accueil à huit largeurs jusqu’à 1 280 px, le lecteur du Coran à 390 px. Aucun défaut restant, aucune case vide dans la grille des thèmes. Langues : les 22 choix de lecture.
 
 ## Ce qui n'est pas prouvé
 
-- Aucune vraie réponse de l'IA n'a été obtenue avec les nouvelles consignes : la page demande un compte pour envoyer une question et aucune session de test n'est disponible.
+- Aucune vraie réponse de l'IA n'a été obtenue avec les nouvelles consignes : sur le site, une question demande un compte, et aucune session de test n'est disponible. La version d'essai de Vercel accepte une question sans compte, mais elle ne s'ouvre qu'avec le compte Vercel du projet.
 - Aucun locuteur natif et aucune personne formée en sciences islamiques n'a encore relu ces textes.
 - Dans un PDF, l'arabe vocalisé se sélectionne bien, mais certains lecteurs de PDF le copient dans un ordre fragmenté : c'est une limite du moteur qui fabrique le fichier.
