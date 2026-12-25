@@ -44,11 +44,13 @@
 .hj .cr-haut,.hj .cr-haut svg,.hj .cr-ou span{transition:color .4s}
 .hj.nuit:not(.lu) .cr-haut{color:#F6F1E3}
 .hj.nuit:not(.lu) .cr-haut svg,.hj.nuit:not(.lu) .cr-ou span{color:#E6D09A}
-.hj.lu .cr-haut{background:var(--papier);box-shadow:0 1px var(--line)}
+.hj.lu .cr-haut{background:var(--lisse);box-shadow:0 1px var(--line)}
 .hj:not(.ouvert) .hj-liste{visibility:hidden}
 
 /* ── Seuil : les deux guides ── */
 .hj-seuil{position:absolute;inset:auto 0 0;z-index:0;display:grid;justify-items:center;padding:52px 18px calc(var(--marge-b) + 8px);text-align:center;background:linear-gradient(transparent,#F1EADC 62px);transition:opacity .35s,visibility .35s;pointer-events:none}
+.hj:not(.large) .hj-seuil{background:none}
+.hj:not(.large) .hj-seuil::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--mur) center/cover,var(--fond);-webkit-mask:linear-gradient(transparent,#000 62px);mask:linear-gradient(transparent,#000 62px)}
 .hj-seuil>*{pointer-events:auto}
 .hj-seuil h2{font:500 36px/1.2 var(--kufi);word-spacing:var(--gap)}
 .hj-seuil p{margin:4px 0 20px;max-width:32ch;font-size:15.5px;line-height:1.5;color:#465653;text-wrap:balance}
@@ -58,7 +60,7 @@
 .hj.aube .hj-seuil>.hj-guides{animation-delay:1.25s}
 .hj.aube .hj-seuil>.cr-discret{animation-delay:1.45s}
 @keyframes hj-leve{from{opacity:0;transform:translateY(14px)}}
-.hj-guides{width:100%;max-width:440px;overflow:hidden;border-radius:20px;background:var(--papier);box-shadow:0 18px 44px -22px rgba(32,43,42,.6)}
+.hj-guides{width:100%;max-width:440px;overflow:hidden;border-radius:20px;background:linear-gradient(rgba(255,252,246,.42),rgba(255,252,246,.42)),var(--fin) 30% 27%/560px auto,var(--papier);box-shadow:0 18px 44px -22px rgba(32,43,42,.6)}
 .hj-guide{position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:82px;padding:14px 20px;border:0;background:none;text-align:start;transition:background .2s}
 .hj-guide+.hj-guide{border-top:1px solid var(--line)}
 .hj-guide span{flex:1;display:grid;gap:3px}
@@ -74,6 +76,9 @@
 
 /* ── Feuille ── */
 .hj-papier{display:none;position:relative;z-index:1;flex-direction:column;width:var(--col);min-height:calc(var(--h) - var(--s));margin-top:calc(var(--s) - var(--h));border-radius:22px 22px 0 0;background:var(--papier);box-shadow:0 -14px 44px -10px rgba(32,43,42,.34);-webkit-user-select:text;user-select:text}
+/* La matière reste en place derrière la feuille, si longue soit-elle : elle ne se répète pas */
+.hj-papier{overflow:clip}
+.hj-papier::before{content:'';position:sticky;top:0;z-index:-1;flex:none;height:100vh;height:100dvh;margin-bottom:-100vh;margin-bottom:-100dvh;background:var(--lisse);pointer-events:none}
 .hj.ouvert .hj-papier{display:flex;animation:hj-monte .6s cubic-bezier(.2,.85,.25,1) backwards}
 @keyframes hj-monte{from{transform:translateY(38%)}}
 .hj-page{flex:1;padding:16px 22px 30px}

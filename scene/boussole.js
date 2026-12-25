@@ -1,4 +1,4 @@
-// La boussole de la Qibla en volume : une boussole de poche en laiton champagne, posée sur une dalle de travertin.
+// La boussole de la Qibla en volume : une boussole de poche en laiton champagne, posée sur une dalle de tadelakt.
 // Anneau, col, boîtier, lunette, couronne, cadran, Kaaba, aiguille, pivot et verre sont des pièces séparées.
 // Pendant le guidage la vue est fixe ; en exploration, le doigt la déplace de quelques degrés et elle revient d'elle-même.
 // Une image n'est calculée que lorsqu'il se passe quelque chose ; au repos, rien ne tourne.
@@ -197,9 +197,9 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
       gl_FragColor = vec4(.97, .985, 1., a * brille); }`
   }))); verre.rotation.x = Math.PI / 2; verre.renderOrder = 5;
 
-  // ── Travertin et ombre portée ──
-  const roche = garder(new MeshStandardMaterial({ color: 0xEEF3FA, vertexColors: true, roughness: .9, envMap: ciel, envMapIntensity: .6 })), sol = new PlaneGeometry(16.8, 16.8, 48, 48), teinte = [], dalle = pose(sol, roche); { const q = sol.attributes.position; for (let i = 0; i < q.count; i++) { const k = 1.13 - .26 * doux(q.getX(i) * .62 - q.getY(i) * .5, -1.6, 2.2); teinte.push(k, k * .99, k * .97); } sol.setAttribute('color', new Float32BufferAttribute(teinte, 3)); } dalle.position.z = SOL - .001; dalle.renderOrder = -2;
-  const charger = u => new TextureLoader().loadAsync(u).then(t => { if (mort) return t.dispose(); garder(t); t.colorSpace = SRGBColorSpace; t.wrapS = t.wrapT = MirroredRepeatWrapping; t.repeat.set(4, 3); t.offset.set(.5, 0); t.anisotropy = fin; const r = t.clone(); r.colorSpace = LinearSRGBColorSpace; garder(r); roche.map = t; roche.bumpMap = r; roche.bumpScale = 1.4; roche.needsUpdate = true; });
+  // ── Tadelakt et ombre portée ──
+  const roche = garder(new MeshStandardMaterial({ color: 0xF2F3F4, vertexColors: true, roughness: .9, envMap: ciel, envMapIntensity: .6 })), sol = new PlaneGeometry(16.8, 16.8, 48, 48), teinte = [], dalle = pose(sol, roche); { const q = sol.attributes.position; for (let i = 0; i < q.count; i++) { const k = 1.13 - .26 * doux(q.getX(i) * .62 - q.getY(i) * .5, -1.6, 2.2); teinte.push(k, k * .99, k * .97); } sol.setAttribute('color', new Float32BufferAttribute(teinte, 3)); } dalle.position.z = SOL - .001; dalle.renderOrder = -2;
+  const charger = u => new TextureLoader().loadAsync(u).then(t => { if (mort) return t.dispose(); garder(t); t.colorSpace = SRGBColorSpace; t.wrapS = t.wrapT = MirroredRepeatWrapping; t.repeat.set(2.4, 1.8); t.offset.set(-.7, -.4); t.anisotropy = fin; const r = t.clone(); r.colorSpace = LinearSRGBColorSpace; garder(r); roche.map = t; roche.bumpMap = r; roche.bumpScale = 1.4; roche.needsUpdate = true; });
   // L'ombre d'une grande source : la silhouette, projetée depuis de nombreux points de la fenêtre puis du ciel, additionnée. Nette au contact, elle s'adoucit en s'éloignant.
   const ETENDUE = 2.6, OY = .25;
   function ombrer() {

@@ -11,7 +11,7 @@ const images = await page.evaluate(async () => {
   const b = await import('/boussole.js'), m = await import('/assets/boussole.js'), c = document.querySelector('#c'), [L, H] = b.VUE.photo; c.style.cssText = 'display:block;width:1300px;height:1144px';
   await b.polices(document.body, '0'); const vide = document.createElement('canvas'); vide.width = vide.height = 8; const g = vide.getContext('2d'); g.fillStyle = '#F4EDDC'; g.fillRect(0, 0, 8, 8);
   // Même recul, champ élargi : la photographie déborde de la scène sur tous les écrans
-  const v = m.creer(c, { cadran: { image: vide, relief: vide }, pierre: 'assets/boussole/travertin-creme.webp', vue: { ...b.VUE, largeur: L }, calme: true, conserver: true }); await v.pret; await new Promise(r => setTimeout(r, 600));
+  const v = m.creer(c, { cadran: { image: vide, relief: vide }, pierre: 'assets/boussole/tadelakt.webp', vue: { ...b.VUE, largeur: L }, calme: true, conserver: true }); await v.pret; await new Promise(r => setTimeout(r, 600));
   const P = v.pieces, haut = new Set([P.pivot, P.verre]), avant = P.mobile.children, fond = [...v.scene.children], sortie = {};
   const tirer = (nom, garder, q) => { for (const o of fond) if (!o.isLight) o.visible = garder(o); v.dessiner(); sortie[nom] = c.toDataURL('image/webp', q); };
   for (const o of avant) if (o.isGroup) o.visible = false;

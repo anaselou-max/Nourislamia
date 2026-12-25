@@ -172,7 +172,7 @@ export function creerBoussole(hote, { langue, L }) {
     if (navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
     try {
       const m = await import('./assets/boussole.js'); if (mort) return;
-      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
+      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/tadelakt.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
       volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned'); await v.pret; if (volume !== v) return;
       requestAnimationFrame(() => requestAnimationFrame(() => { if (volume !== v) return; scene.classList.add('volume'); if (!actif) v.entrer(); }));
     } catch (e) { volume?.dispose(); volume = null; }      // pas de 3D : la photographie est déjà là

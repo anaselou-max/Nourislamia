@@ -1,4 +1,4 @@
-// Scène d'accueil : un relief géométrique taillé dans un calcaire clair, révélé par une lumière rasante.
+// Scène d'accueil : un relief géométrique taillé dans l'ivoire du tadelakt, révélé par une lumière rasante.
 // Une image n'est calculée que lorsque la perspective change : aucune boucle permanente.
 import {
   CanvasTexture, Color, DirectionalLight, ExtrudeGeometry, HemisphereLight, InstancedMesh, Matrix4, Mesh,
@@ -9,7 +9,7 @@ import {
 const R = 0.34;                  // rayon d'une étoile ; une maille mesure 2R
 const COLS = 17, ROWS = 7;
 const SINK = 0.125;              // pente de la nappe
-const STONE = 0xDDE3DE;          // même valeur que --stone dans theme.css
+const STONE = 0xEAE4D9;          // l'ivoire du tadelakt, comme le mur sur lequel il se fond
 
 // Cadrages de référence. La caméra recadre comme « object-fit: cover » : l'image fixe et la 3D se superposent.
 export const FRAMES = {
@@ -51,7 +51,7 @@ function inset(pts, d) {
     return p.clone().addScaledVector(m, d / Math.max(0.35, m.dot(n1)));
   });
 }
-// Saillie des étoiles centrales : 1 en haut, 0 une fois fondues dans la pierre
+// Saillie des étoiles centrales : 1 en haut, 0 une fois fondues dans le mur
 const rise = y => MathUtils.smoothstep(y, -0.5, 0.12);
 
 function lattice(half, depth, bevel) {
@@ -121,7 +121,7 @@ export function createScene(canvas, { pixelRatio = 1, shadow = 2048, preserve = 
   sun.castShadow = true; sun.shadow.mapSize.set(shadow, shadow);
   Object.assign(sun.shadow.camera, { left: -3.6, right: 3.6, top: 1.9, bottom: -1.9, near: 0.5, far: 12 });
   sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.006; sun.shadow.radius = 4; sun.shadow.intensity = 0.8;
-  const sky = new HemisphereLight(0xffffff, 0xeef2ef, 2.15);
+  const sky = new HemisphereLight(0xffffff, 0xf3ede2, 2.15);
   scene.add(sun, sun.target, sky);
 
   const a = new Vector3(), b = new Vector3(), look = new Vector3();

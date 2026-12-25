@@ -55,9 +55,9 @@ const donnees = () => unefois('index', async () => { index = await lire('index.j
 const police = () => unefois('police', async () => document.fonts.add(await new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`).load()));
 // Les matières photographiées du livre ne bloquent jamais l'ouverture
 const image = f => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = new URL('assets/livre/' + f, BASE).href; });
-const matieres = () => unefois('matieres', async () => { const [plat, travertin, or, tranche] = await Promise.race([Promise.all(['plat.webp', 'travertin-apercu.webp', 'or.webp', 'tranche.webp'].map(image)), new Promise(ok => setTimeout(ok, 6000, []))]); return { plat, travertin, or, tranche }; });
+const matieres = () => unefois('matieres', async () => { const [plat, sol, or, tranche] = await Promise.race([Promise.all(['plat.webp', 'tadelakt-apercu.webp', 'or.webp', 'tranche.webp'].map(image)), new Promise(ok => setTimeout(ok, 6000, []))]); return { plat, sol, or, tranche }; });
 // La dalle en haute définition arrive ensuite, sans faire attendre ; l'économiseur de données garde l'aperçu
-const dalle = () => unefois('dalle', async () => { if (navigator.connection?.saveData) return null; const i = await image('travertin.webp'); await i?.decode().catch(() => {}); return i; });
+const dalle = () => unefois('dalle', async () => { if (navigator.connection?.saveData) return null; const i = await image('tadelakt.webp'); await i?.decode().catch(() => {}); return i; });
 const style = () => unefois('style', async () => {
   const url = new URL('coran.css', BASE).href; let e = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); if (e?.sheet) return;      // le guide du Hajj a pu la charger avant
   if (!e) { e = document.createElement('link'); e.rel = 'stylesheet'; e.href = url; document.head.append(e); }
@@ -153,8 +153,8 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
     peindre(pc, cle, k, clair?.page === cle && clair.versets); ctx.drawImage(page, x, y, a.l, a.h);
   };
   function tracer() {
-    ctx.setTransform(pixels, 0, 0, pixels, 0, 0); ctx.fillStyle = '#E9E4D9'; ctx.fillRect(0, 0, l, ht);
-    const a = place(), n = double && ouvert ? 2 : 1, pierre = matieres?.travertin;
+    ctx.setTransform(pixels, 0, 0, pixels, 0, 0); ctx.fillStyle = '#EDE5D8'; ctx.fillRect(0, 0, l, ht);
+    const a = place(), n = double && ouvert ? 2 : 1, pierre = matieres?.sol;
     if (pierre) { const w = Math.max(l, ht * .75, a.l * 2.25), v = w / .75; ctx.drawImage(pierre, (l - w) / 2, (ht - v) / 2, w, v); }
     ctx.save(); ctx.shadowColor = 'rgba(66,52,36,.38)'; ctx.shadowBlur = 34 * pixels; ctx.shadowOffsetX = 8 * pixels; ctx.shadowOffsetY = 14 * pixels; ctx.fillStyle = '#103D35'; ctx.fillRect(a.x - 4, a.y - 4, a.l * n + 8, a.h + 8); ctx.restore();
     if (!ouvert) return montrerPage('couverture', a.x, a.y, a);
@@ -185,11 +185,11 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   const noter = o => { Object.assign(garder, o); try { localStorage.setItem(CLE, JSON.stringify(garder)); } catch (e) {} };
   const R = document.createElement('section');
   Object.assign(R, { id: 'coran', className: 'cr', dir: rtl ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', t.titre);
-  R.style.cssText = 'position:fixed;inset:0;z-index:250;background:#E9E4D9';
+  R.style.cssText = 'position:fixed;inset:0;z-index:250;background:#EDE5D8';
   E = { R }; document.body.append(R);
   const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && e.id !== 'toast');
   autour.forEach(e => { e.inert = true; });
-  const teinte = document.querySelector('meta[name=theme-color]'), couleur = teinte?.content; if (teinte) teinte.content = '#E9E4D9';
+  const teinte = document.querySelector('meta[name=theme-color]'), couleur = teinte?.content; if (teinte) teinte.content = '#EDE5D8';
 
   let livre = null, toile = null, format = null, observateur = null, vie = null, page = borne(garder.p | 0 || 1, 1, PAGES), vue = '', haut = false, choisi = -1, fini = false, mises = new Map(), visite = !!ou;      // visite : ouvert depuis une citation, le marque-page du lecteur ne bouge pas
   const $ = s => R.querySelector(s), arabe = i => index.sourates[i - 1].n[0], ici = i => nommer(i, langue), titreDe = i => (langue === 'ar' ? 'سورة ' : '') + ici(i).nom;
@@ -281,7 +281,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     livre = null;
     try { if (E.creer && !E.plat) livre = E.creer(toile, options); } catch (e) { E.plat = true; const c = document.createElement('canvas'); c.setAttribute('aria-hidden', 'true'); toile.replaceWith(c); toile = c; }
     livre ||= creerPlat(toile, options);
-    if (!E.nette) dalle().then(i => { if (!i || fini) return; E.nette = true; E.matieres = { ...E.matieres, travertin: i }; livre?.dalle?.(i); }, () => {});
+    if (!E.nette) dalle().then(i => { if (!i || fini) return; E.nette = true; E.matieres = { ...E.matieres, sol: i }; livre?.dalle?.(i); }, () => {});
     const celle = toile;                                   // une toile remplacée perd aussi son contexte : seule compte celle qui est affichée
     celle.addEventListener('webglcontextlost', e => { e.preventDefault(); if (!fini && celle === toile) { E.plat = true; monter(livre.ouvert || E.ouvre); } });
     livre.redimensionner(format.l, format.h, marges(format));
