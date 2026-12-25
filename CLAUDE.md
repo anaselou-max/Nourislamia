@@ -53,7 +53,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Le haut du téléphone est l'anneau. Les informations restent sous la scène. Aucun chiffre ni mot n'est repris de l'image de référence, qui en contient de faux : tout est écrit par le code (« القبلة » et les quatre points cardinaux).
 - La version photographique (`outils/boussole/photo.mjs`) s'affiche d'abord et reste seule sans 3D : à refaire après chaque changement de `scene/boussole.js`. La prise de vue est réglée une seule fois, dans `VUE` de `boussole.js`.
 - La boussole passe avant les horaires. Le bouton d'activation se voit sans défiler à 360 px ; pendant le guidage, la consigne passe avant le bouton d'arrêt.
-- Les capteurs donnent le nord magnétique : toujours ajouter la déclinaison. Un angle sans nord connu est refusé (« Orientation manuelle »). Aligné à 4°, perdu à 7°, une seule vibration.
+- Les capteurs donnent le nord magnétique : toujours ajouter la déclinaison. Un angle sans nord connu est refusé (« Orientation manuelle »). Aligné à 2°, perdu à 5°. Demande du 25/12/2026 : à chaque fois qu'on tombe exactement sur la Qibla, vibration franche (deux coups) et lumière verte (couronne, tour du boîtier, goutte, aiguille, message). L'iPhone ne laisse pas un site vibrer : la lumière et le message suffisent.
 - Hors guidage, le doigt fait tourner l'objet de quelques degrés et la vue revient ; pendant le guidage, elle est fixe. La direction ne dépend jamais du doigt ni d'une animation.
 - Dans ce bloc, le français dit « vous », texte demandé mot pour mot. Le reste de l'app dit « tu ».
 - Nos essais portent sur des capteurs simulés seulement : aucun essai sur un vrai iPhone ou un vrai Android n'a été rapporté.

@@ -184,6 +184,9 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
   // Au cœur de l'étoile de midi, sous l'anneau : une goutte d'émail qui s'éclaire à l'alignement
   const temoin = garder(new MeshPhysicalMaterial({ color: 0x0E5A45, roughness: .25, clearcoat: 1, emissive: new Color(0x35E0A8), emissiveIntensity: 0 })); const goutte = pose(new CircleGeometry(.028, 32), temoin); goutte.position.set(0, (IVOIRE + BAGUE) / 2 + .002, .016);
 
+  // Face à la Qibla, l'aiguille et la goutte s'allument aussi
+  const lumieres = [[emeraude[0], .55], [emeraude[1], .4], ...repere.children.map(o => [o.material, .6])]; for (const [m] of lumieres) { m.emissive.set(0x18D88A); m.emissiveIntensity = 0; }
+
   // ── Verre bombé : la fenêtre s'y reflète sur le pourtour, et glisse quand on bouge ──
   const bombe = .10, uVerre = { fen: { value: new Vector3() }, brille: { value: 1 } };
   const verre = pose(new LatheGeometry(Array.from({ length: 25 }, (_, i) => { const a = i / 24; return new Vector2(1.012 * a, .148 + bombe * (1 - a * a)); }), 128), garder(new ShaderMaterial({
@@ -235,7 +238,7 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
     // Un ressort amorti : la vue suit le doigt, puis revient doucement
     const R = tenu ? 170 : 42, A = tenu ? 26 : 12.5; vaz += ((azVoulu - az) * R - vaz * A) * dt; vel += ((elVoulu - el) * R - vel * A) * dt; az += vaz * dt; el += vel * dt; if (Math.abs(azVoulu - az) + Math.abs(elVoulu - el) + Math.abs(vaz) * .1 + Math.abs(vel) * .1 > .02) encore = true; else { az = azVoulu; el = elVoulu; vaz = vel = 0; }
     dernier = t; bx += (lx - bx) * .12; by += (ly - by) * .12; ok += (okVoulu - ok) * .14; if (Math.abs(lx - bx) + Math.abs(ly - by) > .004 || Math.abs(okVoulu - ok) > .01) encore = true;
-    placer(az + a, el + b); scene.environmentRotation.set(by * .14, bx * .14, 0); temoin.emissiveIntensity = ok * 1.1; rendu.render(scene, cam); if (encore) demander(); else dernier = 0;
+    placer(az + a, el + b); scene.environmentRotation.set(by * .14, bx * .14, 0); temoin.emissiveIntensity = ok * 1.1; for (const [m, k] of lumieres) m.emissiveIntensity = ok * k; rendu.render(scene, cam); if (encore) demander(); else dernier = 0;
   }
   function mesurer() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; rendu.setPixelRatio(conserver ? devicePixelRatio : Math.min(devicePixelRatio || 1, 2.5)); rendu.setSize(w, h, false); cam.aspect = w / h; cam.fov = 2 * Math.atan(Math.max(hauteur, largeur / cam.aspect) / 2 / recul) / RAD; cam.updateProjectionMatrix(); demander(); }
   const veille = new ResizeObserver(mesurer); veille.observe(canvas); const perdu = ev => { ev.preventDefault(); echec?.(); }; canvas.addEventListener('webglcontextlost', perdu); mesurer();

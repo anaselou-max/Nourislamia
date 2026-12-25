@@ -27,8 +27,8 @@ export function lireCap(e, ecran = 0, avant = '') {
 }
 
 // ── GUIDAGE ───────────────────────────────────────
-// On entre dans la zone à 4° et on n'en sort qu'à 7° : le message ne clignote pas à la limite.
-export const TOLERANCE = 4, SORTIE = 7;
+// On entre dans la zone à 2° et on n'en sort qu'à 5° : ni le message, ni la lumière, ni la vibration ne clignotent à la limite.
+export const TOLERANCE = 2, SORTIE = 5, VIBRATION = [220, 90, 220];
 export function consigne(ecart, avant = '') {
   const x = Math.abs(ecart), cote = ecart > 0 ? 'droite' : 'gauche';
   if (x <= (avant === 'aligned' ? SORTIE : TOLERANCE)) return 'aligned';
@@ -86,7 +86,7 @@ const surLePlan = z => {                                   // place un dessin co
   const d = VUE.hauteur / 2 / Math.tan(VUE.fov / 2 * RAD), c = Math.cos(VUE.pente * RAD), s = Math.sin(VUE.pente * RAD), S = ECHELLE, k = PAS;
   return `matrix3d(${[S * k, 0, 0, 0, 0, S * k * c, 0, -k * s / d, 0, 0, 1, 0, 0, S * (VUE.centre * c - z * s), 0, (d - z * c - VUE.centre * s) / d].map(x => +x.toFixed(8)).join()})`;
 };
-const PLANS = { cadran: surLePlan(0), aiguille: surLePlan(.14) };
+const PLANS = { cadran: surLePlan(0), aiguille: surLePlan(.14), lunette: surLePlan(.05) };
 const lame = (p, c) => `<polygon points="${p}" fill="${c}"/>`;
 const LARME = GOUTTE.map(c => 'M' + c.map(([x, y]) => `${(x * 500).toFixed(1)} ${(-y * 500).toFixed(1)}`).join('L') + 'Z').join('');
 const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></canvas><i class="qb-couche" style="background-image:url(assets/boussole/kaaba.webp)"></i>
@@ -98,12 +98,12 @@ const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></ca
 // ── ÉCRAN ─────────────────────────────────────────
 export function creerBoussole(hote, { langue, L }) {
   const b = L.boussole, p = L.priere, ch = s => N.chiffres(langue, s), isoler = t => t.replace(/\p{Nd}+°/u, '\u2066$&\u2069'), dire = (t, v) => N.dire(langue, t, v), calme = matchMedia('(prefers-reduced-motion: reduce)');
-  hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${enPhoto()}</div><canvas class="qb-volume" aria-hidden="true"></canvas></div>
+  hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${enPhoto()}</div><canvas class="qb-volume" aria-hidden="true"></canvas><div class="qb-lueur" aria-hidden="true"><i style="transform:${PLANS.lunette}"></i></div></div>
     <div class="qibla-live" id="qiblaLive" role="status" aria-live="polite"></div><div class="qibla-ecart"></div>
     <button class="qibla-activate-btn" type="button" id="qiblaActBtn">🧭 ${esc(b.activate)}</button>
     <div class="qibla-info"></div>`;
-  const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille'), ombre = $('.qb-ombre'), goutte = $('.qb-goutte'), photo = $('.qb-plat');
-  let graver = null, lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', arme = true, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false;
+  const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille'), ombre = $('.qb-ombre'), goutte = $('.qb-goutte'), photo = $('.qb-plat'), lueur = $('.qb-lueur');
+  let graver = null, lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', vibre = -1e9, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false;
 
   const ecrire = (texte, genre = '', raison = '') => { live.innerHTML = esc(texte) + (raison ? `<span class="qibla-raison">${esc(raison)}</span>` : ''); live.className = 'qibla-live' + (genre ? ' ' + genre : ''); };
   function montrer() {                                     // le cadran tourne à l'inverse du téléphone ; le boîtier et son repère ne bougent jamais
@@ -127,8 +127,7 @@ export function creerBoussole(hote, { langue, L }) {
     const dt = Math.min(100, t - (avant || t - 16)); avant = t; const d = court(voulu - affiche);
     affiche = tour(affiche + d * (1 - Math.exp(-dt / 110))); montrer();
     const ecart = court(lieu.cap - affiche), g = consigne(ecart, guide), n = isoler(dire(b.turn, { n: ch(Math.round(Math.abs(ecart))) }));
-    if (g !== guide || etat !== 'sur') { guide = g; etat = 'sur'; aligner(g === 'aligned'); ecrire(b[g], g === 'aligned' ? 'ok' : ''); if (g === 'aligned' && arme) { arme = false; navigator.vibrate?.(40); } }
-    if (Math.abs(ecart) > 15) arme = true;                 // une seule vibration, tant qu'on ne s'est pas vraiment détourné
+    if (g !== guide || etat !== 'sur') { guide = g; etat = 'sur'; aligner(g === 'aligned'); ecrire(b[g], g === 'aligned' ? 'ok' : ''); if (g === 'aligned' && performance.now() - vibre > 1500) { vibre = performance.now(); navigator.vibrate?.(VIBRATION); } }      // à chaque fois qu'on tombe sur la Qibla
     if (reste.textContent !== n) reste.textContent = n;
     if (Math.abs(court(voulu - affiche)) > .03) image = requestAnimationFrame(suivre); else avant = 0;
   }
@@ -148,7 +147,7 @@ export function creerBoussole(hote, { langue, L }) {
       try { if (await DeviceOrientationEvent.requestPermission() !== 'granted') return manuel(b.denied); } catch (e) { return manuel(isSecureContext ? b.denied : b.https); }
       if (mort) return;
     } else if (!isSecureContext) return manuel(b.https);
-    actif = true; recu = false; etat = 'attente'; guide = ''; arme = true; ecrire(b.active); reste.textContent = b.conseil; bouton.textContent = b.stop; bouton.classList.add('discret'); scene.classList.add('guide'); lacher(); volume?.reposer(true);
+    actif = true; recu = false; etat = 'attente'; guide = ''; vibre = -1e9; ecrire(b.active); reste.textContent = b.conseil; bouton.textContent = b.stop; bouton.classList.add('discret'); scene.classList.add('guide'); lacher(); volume?.reposer(true);
     addEventListener('deviceorientationabsolute', capteur, true); addEventListener('deviceorientation', capteur, true);
     attente = setTimeout(() => { if (!recu && actif) { arreter(); manuel(b.unavail); } }, 3000);
   }
@@ -163,7 +162,7 @@ export function creerBoussole(hote, { langue, L }) {
   scene.addEventListener('pointerdown', e => { if (actif || !volume || prise || e.button) return; prise = { id: e.pointerId, x: e.clientX, y: e.clientY }; try { scene.setPointerCapture(e.pointerId); } catch (x) {} scene.classList.add('tenu'); });
   scene.addEventListener('pointermove', e => { const r = scene.getBoundingClientRect(); if (prise) { if (e.pointerId === prise.id) volume?.explorer((e.clientX - prise.x) / r.width * 2, (e.clientY - prise.y) / r.height * 2); } else if (!actif && !calme.matches) volume?.incliner((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); });
   for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) scene.addEventListener(n, lacher);
-  const cadrer = () => { const w = scene.clientWidth, h = scene.clientHeight; photo.style.setProperty('--e', Math.min(h / VUE.hauteur, w / VUE.largeur) / ECHELLE); }, veille = new ResizeObserver(cadrer); veille.observe(scene); cadrer(); montrer();
+  const cadrer = () => { const w = scene.clientWidth, h = scene.clientHeight; for (const e of [photo, lueur]) e.style.setProperty('--e', Math.min(h / VUE.hauteur, w / VUE.largeur) / ECHELLE); }, veille = new ResizeObserver(cadrer); veille.observe(scene); cadrer(); montrer();
 
   (async () => {
     const police = await polices(hote, p.points.join('') + ch('0123456789')); if (mort) return;
