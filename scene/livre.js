@@ -191,25 +191,12 @@ const CUIR = /* glsl */`
     float L = max(dot(n, lumiere), 0.) / lumiere.z, h = max(dot(n, H), 0.);
     vec3 cuir = p * vec3(.92, 1.02, 1.) * (.16 + .84 * L);
     cuir += vec3(.60, .74, .68) * (pow(h, 26.) * .020 + pow(max(dot(n, normalize(lumiere * vec3(1.6, 1., .7) + V)), 0.), 60.) * .05) * (1. + 1.1 * g0);      // le lustre de la peau
-    #ifdef VITRINE
-    // En vitrine : un cuir malachite lisse et glacé. La couleur vient de la photographie ; la lumière et les reflets, de la scène.
-    float halo = exp(-dot(vP.xy - vec2(-.34, .42), vP.xy - vec2(-.34, .42)) * .95);                                                                            // un faisceau, en haut à gauche, qui s'éteint vers le bas
-    vec2 g2 = m * 210.; vec3 m2 = normalize(n + (T * (bruit(g2) - .5) + B * (bruit(g2 + 17.) - .5)) * .035), R = reflect(-V, m2);                               // les pores, presque invisibles
-    float l2 = max(dot(m2, lumiere), 0.); vec3 F = normalize(vec3(-.40, .36, .84)), fu = normalize(cross(vec3(0., 1., 0.), F)), fv = cross(F, fu);
-    vec2 w = vec2(dot(R, fu), dot(R, fv)); float carreau = (1. - smoothstep(.10, .34, abs(w.x))) * (1. - smoothstep(.12, .46, abs(w.y))), nappe = pow(max(dot(R, F), 0.), 8.);
-    cuir = pow(p, vec3(1.10)) * (.30 + .60 * l2 + .78 * halo * l2) + vec3(.72, .95, .86) * (carreau * .15 + nappe * .06);                                                      // la laque : une fenêtre douce, qui glisse quand le livre tourne
-    cuir += vec3(.45, .75, .64) * pow(1. - max(dot(N, V), 0.), 4.) * .16;                                                                                      // et un filet clair sur les arêtes
-    #endif
     cuir *= (1. - .50 * gorge) * (1. - .34 * fond * (1. - o)) * (1. - .30 * bord * (1. - fond));                                                               // l'ombre se loge dans les creux
     // L'or : une feuille mince ; certains traits accrochent la fenêtre, d'autres restent doux
     float mince = texture2D(feuille, m * 1.7).r * 2.; vec3 r = reflect(-V, normalize(n + vec3(reflet * .5, 0.) + vec3(0., 0., .12) * (mince - 1.)));
     float fenetre = max(dot(r, normalize(vec3(-.52, .42, .80))), 0.), touche = smoothstep(.36, .72, bruit(m * 2.6 + 3.7) * .7 + bruit(m * 9.) * .3 + (.5 - u.x) * .30);
     vec3 orr = vec3(.560, .388, .158) * mix(.66, 1.34, mince * .5) * (.40 + .60 * L) + vec3(1., .84, .56) * pow(fenetre, 7.) * mix(.06, .85, touche) * mince;
     orr *= 1. - .55 * clamp(-(hx * -.8 + hy * .5) * 1.4, 0., 1.);                                                                                             // le flanc du creux, à l'opposé de la fenêtre
-    #ifdef VITRINE
-    float halo0 = exp(-dot(vP.xy - vec2(-.34, .42), vP.xy - vec2(-.34, .42)) * 1.15);
-    orr = orr * (.95 + .75 * halo0) + vec3(1., .80, .46) * pow(fenetre, 16.) * .35 * mince;
-    #endif
     SORTIE(mix(cuir, orr, o * (.94 + .06 * mince)))
   }`;
 
@@ -683,34 +670,34 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
 }
 
 // ── VITRINE ───────────────────────────────────────
-// Le même livre, fermé et debout, dans la fiche « Coran & Tafsir » : éclairé de face à gauche, il pivote lentement de gauche à droite.
+// Le même livre fermé, dans la fiche « Coran & Tafsir » : même cuir, même lumière, même point de vue que dans le lecteur. Il pivote lentement de gauche à droite.
 // Fond transparent. Rien n'est calculé quand il n'est pas à l'écran ; retiré de la page, il rend sa mémoire.
 export function creerVitrine(toile, { relief, matieres = {}, HC, pixels = 2, conserver = false, vu = () => true, echec = () => {} }) {
   const rendu = new WebGLRenderer({ canvas: toile, antialias: true, alpha: true, failIfMajorPerformanceCaveat: !conserver, preserveDrawingBuffer: conserver });
   rendu.toneMapping = NoToneMapping; rendu.setClearColor(0, 0); rendu.setPixelRatio(pixels);
-  const scene = new Scene(), camera = new PerspectiveCamera(22, 1, .1, 30), aniso = Math.min(8, rendu.capabilities.getMaxAnisotropy()), textures = [];
+  const scene = new Scene(), camera = new PerspectiveCamera(30, 1, .1, 30), aniso = Math.min(8, rendu.capabilities.getMaxAnisotropy()), textures = [];
   const motif = (img, gris) => {
     const t = img ? new Texture(img) : new DataTexture(new Uint8Array([...gris, 255]), 1, 1); textures.push(t);
     Object.assign(t, { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, anisotropy: aniso, magFilter: LinearFilter, minFilter: img ? LinearMipmapLinearFilter : LinearFilter, generateMipmaps: !!img }); t.needsUpdate = true; return t;
   };
-  const commun = { lumiere: { value: new Vector3(-.50, .46, 1).normalize() }, reflet: { value: new Vector2() } }, h = HC / 1000, L = 1 + DEBORD, HT = h + 2 * DEBORD;
-  const peau = motif(matieres.malachite, [12, 92, 68]), or = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]), dessin = motif(relief);
+  const commun = { lumiere: { value: LUMIERE }, reflet: { value: new Vector2() } }, h = HC / 1000, L = 1 + DEBORD, HT = h + 2 * DEBORD;
+  const peau = motif(matieres.plat, [38, 56, 45]), or = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]), dessin = motif(relief);
   const matiere = (fragment, uniforms) => new ShaderMaterial({ defines: { VITRINE: 1 }, vertexShader: SOMMET, fragmentShader: COMMUN + fragment, uniforms: { ...commun, ...uniforms } });
   const cuir = (orne, l) => matiere(CUIR, { relief: { value: dessin }, peau: { value: peau }, feuille: { value: or }, taille: { value: new Vector2(l, HT) }, orne: { value: orne } });
   const pivot = new Group(), livre = new Group(); scene.add(pivot); pivot.add(livre); livre.position.set(L / 2 - .02, 0, EPAIS / 2);
   const poser = (g, m, x, z) => { const o = new Mesh(g, m); o.position.set(x, 0, z); livre.add(o); return o; };
   const plat = plaque(L, HT, PLAT, .026, .007), pages = new BoxGeometry(.984, h - .010, EPAIS); pages.translate(-.493, 0, -EPAIS / 2);
   poser(pages, matiere(TRANCHE, { papiers: { value: papiers } }), 0, 0);
-  poser(plat, cuir(0, L), -L / 2, -EPAIS - PLAT / 2); poser(plat, cuir(1, L), -L / 2, PLAT / 2 + .001); poser(dosRond(HT - .006, EPAIS + 2 * PLAT - .006, .062), cuir(0, 1), -.008, -EPAIS / 2);
+  poser(plat, cuir(0, L), -L / 2, -EPAIS - PLAT / 2); poser(plat, cuir(1, L), -L / 2, PLAT / 2 + .001); const reliure = cuir(0, 1); reliure.side = 2; poser(dosRond(HT - .006, EPAIS + 2 * PLAT - .006, .062), reliure, -.008, -EPAIS / 2);      // vu aussi de l'intérieur : aucun jour au coin du dos
 
-  const DUREE = 9, ANGLE = .46, HAUT = .15, TAN = Math.tan(camera.fov * PI / 360);
+  const DUREE = 9, ANGLE = .36, TANGAGE = .43, LACET = -.085, TAN = Math.tan(camera.fov * PI / 360);
   let raf = 0, mort = false, visible = false, temps = 0, avant = 0, lents = 0;
   function dessiner() {
     pivot.rotation.y = ANGLE * Math.sin(temps / DUREE * 2 * PI); commun.reflet.value.set(.35 * Math.sin(temps / DUREE * 2 * PI), 0); rendu.render(scene, camera);
   }
   function mesurer() {
     const l = toile.clientWidth, ht = toile.clientHeight; if (!l || !ht || mort) return;
-    camera.aspect = l / ht; const r = Math.max(HT * 1.13 / 2 / TAN, 1.16 / 2 / TAN / camera.aspect) + .12; camera.position.set(0, Math.sin(HAUT) * r, Math.cos(HAUT) * r); camera.lookAt(0, 0, 0);
+    camera.aspect = l / ht; const r = Math.max(HT * 1.22 / 2 / TAN, 1.36 / 2 / TAN / camera.aspect); camera.position.set(Math.sin(LACET) * Math.cos(TANGAGE) * r, -Math.sin(TANGAGE) * r, Math.cos(TANGAGE) * Math.cos(LACET) * r); camera.lookAt(0, 0, 0);
     camera.updateProjectionMatrix(); rendu.setSize(l, ht, false); dessiner();
   }
   function boucle(t) {

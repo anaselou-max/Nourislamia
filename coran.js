@@ -79,7 +79,7 @@ export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), sty
 // Le livre fermé qui pivote dans la fiche « Coran & Tafsir ». L'image fixe est déjà là : elle reste seule si la 3D n'est pas possible ou pas souhaitée.
 export async function vitrine(hote, options = {}) {
   if (!options.conserver && (matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.deviceMemory <= 2 || navigator.connection?.saveData)) return null;
-  const [m, M] = await Promise.all([import(new URL('assets/livre.js', BASE).href), Promise.all(['malachite.webp', 'or.webp', 'tranche.webp'].map(image)).then(([malachite, or, tranche]) => ({ malachite, or, tranche })), police()]); if (!hote.isConnected || !M.malachite) return null;
+  const [m, M] = await Promise.all([import(new URL('assets/livre.js', BASE).href), matieres(), police()]); if (!hote.isConnected || !M.plat) return null;
   const relief = document.createElement('canvas'), toile = document.createElement('canvas'), k = 1.4; relief.width = 1000 * k; relief.height = Math.round(COUV * k); reliure(relief.getContext('2d', { alpha: false }), COUV, k, true);
   toile.setAttribute('aria-hidden', 'true'); hote.append(toile);
   const finir = () => { hote.classList.remove('vif'); toile.remove(); };

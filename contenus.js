@@ -70,7 +70,7 @@ const livre = L => `<button class="livre-carte" data-action="menuCoran"><span cl
 // ── ÉCRANS ── chacun rend { titre, desc, html }
 export async function categorie(id, { langue, L }) {
   const [O, S] = await Promise.all([outils(langue), partie('sources', langue, L)]);
-  return { titre: L.cats[id], desc: L.catDetailDesc, html: `${id === 'coran' ? livre(L) : ''}<div class="cat-intro">${L.catIntros[id]}</div>${S.avis}${cartes(id, O, S, L)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askCat" data-arg="${id}">${esc(L.askCatBtn)}</button></div>`,
+  return { titre: L.cats[id], desc: L.catDetailDesc, html: `<div class="cat-intro">${L.catIntros[id]}</div>${id === 'coran' ? livre(L) : ''}${S.avis}${cartes(id, O, S, L)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askCat" data-arg="${id}">${esc(L.askCatBtn)}</button></div>`,
     apres: id === 'coran' ? corps => import('./coran.js').then(m => m.vitrine(corps.querySelector('.livre-vitrine'))).catch(() => {}) : null };
 }
 export async function sources({ langue, L }) {
