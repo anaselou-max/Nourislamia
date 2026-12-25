@@ -7,7 +7,8 @@ test('la couverture porte « القرآن الكريم », lettre pour lettre', 
 });
 test('les matières du livre sont présentes et légères', async () => {
   const code = await readFile(new URL('../coran.js', import.meta.url), 'utf8'), noms = [...code.matchAll(/'([a-z-]+\.webp)'/g)].map(m => m[1]);
-  assert.equal(noms.length, 5); let total = 0; for (const n of noms) if (n !== 'travertin.webp') total += (await stat(new URL('../assets/livre/' + n, import.meta.url))).size;
+  assert.equal(new Set(noms).size, 6); let total = 0; for (const n of new Set(noms)) if (n !== 'travertin.webp' && n !== 'malachite.webp') total += (await stat(new URL('../assets/livre/' + n, import.meta.url))).size;
   assert.ok(total < 750_000, `${total} octets avant l'ouverture`);
   assert.ok((await stat(new URL('../assets/livre/travertin.webp', import.meta.url))).size < 600_000, 'la dalle nette, chargée ensuite');
+  assert.ok((await stat(new URL('../assets/livre/malachite.webp', import.meta.url))).size < 420_000, 'le cuir de la vitrine');
 });

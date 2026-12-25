@@ -192,14 +192,13 @@ const CUIR = /* glsl */`
     vec3 cuir = p * vec3(.92, 1.02, 1.) * (.16 + .84 * L);
     cuir += vec3(.60, .74, .68) * (pow(h, 26.) * .020 + pow(max(dot(n, normalize(lumiere * vec3(1.6, 1., .7) + V)), 0.), 60.) * .05) * (1. + 1.1 * g0);      // le lustre de la peau
     #ifdef VITRINE
-    // En vitrine, la lumière est posée sur le livre : la teinte malachite est la même partout, et chaque grain de la peau accroche la fenêtre
-    vec2 k = vec2(.0022, .0016); vec3 lu = vec3(.3, .6, .1);
-    vec2 pente = vec2(dot(photo(q + vec2(k.x, 0.)) - photo(q - vec2(k.x, 0.)), lu), dot(photo(q + vec2(0., k.y)) - photo(q - vec2(0., k.y)), lu)) / max(moyenne, .004);
-    vec3 m2 = normalize(n - (T * pente.x + B * pente.y) * .52), R = reflect(-V, m2);
-    float l2 = max(dot(m2, lumiere), 0.), nappe = pow(max(dot(R, normalize(vec3(-.42, .40, .82))), 0.), 9.), vif2 = pow(max(dot(R, normalize(vec3(-.42, .40, .82))), 0.), 70.);
-    float halo = exp(-dot(vP.xy - vec2(-.34, .42), vP.xy - vec2(-.34, .42)) * 1.15);                                                                           // un faisceau, en haut à gauche, qui s'éteint vers le bas
-    cuir = vec3(.005, .098, .058) * (1. + 1.15 * g0) * (.16 + .62 * l2 + .78 * halo * l2) + vec3(.46, .84, .68) * (nappe * .10 + vif2 * .22) * (.35 + .9 * halo) * (1. + g0);
-    cuir += vec3(.30, .62, .50) * pow(1. - max(dot(N, V), 0.), 3.) * .10;                                                                                    // le bord de la peau se détache du fond
+    // En vitrine : un cuir malachite lisse et glacé. La couleur vient de la photographie ; la lumière et les reflets, de la scène.
+    float halo = exp(-dot(vP.xy - vec2(-.34, .42), vP.xy - vec2(-.34, .42)) * .95);                                                                            // un faisceau, en haut à gauche, qui s'éteint vers le bas
+    vec2 g2 = m * 210.; vec3 m2 = normalize(n + (T * (bruit(g2) - .5) + B * (bruit(g2 + 17.) - .5)) * .035), R = reflect(-V, m2);                               // les pores, presque invisibles
+    float l2 = max(dot(m2, lumiere), 0.); vec3 F = normalize(vec3(-.40, .36, .84)), fu = normalize(cross(vec3(0., 1., 0.), F)), fv = cross(F, fu);
+    vec2 w = vec2(dot(R, fu), dot(R, fv)); float carreau = (1. - smoothstep(.10, .34, abs(w.x))) * (1. - smoothstep(.12, .46, abs(w.y))), nappe = pow(max(dot(R, F), 0.), 8.);
+    cuir = pow(p, vec3(1.10)) * (.30 + .60 * l2 + .78 * halo * l2) + vec3(.72, .95, .86) * (carreau * .15 + nappe * .06);                                                      // la laque : une fenêtre douce, qui glisse quand le livre tourne
+    cuir += vec3(.45, .75, .64) * pow(1. - max(dot(N, V), 0.), 4.) * .16;                                                                                      // et un filet clair sur les arêtes
     #endif
     cuir *= (1. - .50 * gorge) * (1. - .34 * fond * (1. - o)) * (1. - .30 * bord * (1. - fond));                                                               // l'ombre se loge dans les creux
     // L'or : une feuille mince ; certains traits accrochent la fenêtre, d'autres restent doux
@@ -695,7 +694,7 @@ export function creerVitrine(toile, { relief, matieres = {}, HC, pixels = 2, con
     Object.assign(t, { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, anisotropy: aniso, magFilter: LinearFilter, minFilter: img ? LinearMipmapLinearFilter : LinearFilter, generateMipmaps: !!img }); t.needsUpdate = true; return t;
   };
   const commun = { lumiere: { value: new Vector3(-.50, .46, 1).normalize() }, reflet: { value: new Vector2() } }, h = HC / 1000, L = 1 + DEBORD, HT = h + 2 * DEBORD;
-  const peau = motif(matieres.plat, [38, 56, 45]), or = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]), dessin = motif(relief);
+  const peau = motif(matieres.malachite, [12, 92, 68]), or = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]), dessin = motif(relief);
   const matiere = (fragment, uniforms) => new ShaderMaterial({ defines: { VITRINE: 1 }, vertexShader: SOMMET, fragmentShader: COMMUN + fragment, uniforms: { ...commun, ...uniforms } });
   const cuir = (orne, l) => matiere(CUIR, { relief: { value: dessin }, peau: { value: peau }, feuille: { value: or }, taille: { value: new Vector2(l, HT) }, orne: { value: orne } });
   const pivot = new Group(), livre = new Group(); scene.add(pivot); pivot.add(livre); livre.position.set(L / 2 - .02, 0, EPAIS / 2);
