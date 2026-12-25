@@ -33,7 +33,7 @@
 | `fr`, `pt`, `nl`, `fa`, `zh-Hans` | Lecture publiée par QuranEnc ; lecteur non nommé, voix humaine ou non : non précisé par la source | QuranEnc.com | 6 236 sur 6 236 |
 | `en` | Ibrahim Walk | EveryAyah.com | 6 235 sur 6 236 ; 82:11 manque |
 
-- La voix et le texte ont été comparés par un programme de transcription, sur 12 à 17 versets par langue (dont 1:1, 2:1, 9:1, 15:9 et 114:6). Français, anglais, portugais et néerlandais : même texte. Persan et chinois : concordants, mais le programme les entend moins bien ; 2:1 en persan n'a pas pu être comparé. Aucune personne n'a encore tout écouté.
+- La voix et le texte ont été comparés par un programme de transcription, sur 17 versets par langue (dont 1:1, 2:1, 9:1, 15:9 et 114:6). Français, anglais, portugais et néerlandais : même texte. Persan et chinois : concordants, mais le programme les entend moins bien ; 2:1 en persan n'a pas pu être comparé. Aucune personne n'a encore tout écouté.
 - En chinois, le premier verset d'une sourate commence par une courte présentation de la sourate et la basmala. L'enregistrement anglais n'indique pas sa révision du texte.
 - Quran Foundation : écoute directe, récitateur et source nommés, jamais de copie sur un serveur plus d'une semaine.
 - Sans enregistrement de l'édition affichée : es, id, ur, bn, ha, hi, tr, sw, de, nqo. Le livre audio allemand d'IslamHouse (Nail ibn Radhan) est découpé par sourate, pas par verset, et sa révision n'est pas donnée. Une voix de synthèse demanderait un service vocal, sa clé, et l'écoute d'une personne compétente avant publication.
