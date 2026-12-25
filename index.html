@@ -502,6 +502,7 @@ function md(text,langue=APP.lang){
   t = t.replace(/^#{4,6} (.+)$/gm,'<h3>$1</h3>');
   t = t.replace(/^### (.+)$/gm,'<h3>$1</h3>');
   t = t.replace(/^##? (.+)$/gm,'<h2>$1</h2>');
+  t = t.replace(/^[ \t]*([-*_])(?:[ \t]*\1){2,}[ \t]*$/gm,'\n\n<hr>\n\n');
   t = t.replace(/\*\*\*(.+?)\*\*\*/g,'<strong><em>$1</em></strong>');
   t = t.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
   t = t.replace(/\*(.+?)\*/g,'<em>$1</em>');
@@ -523,7 +524,7 @@ function md(text,langue=APP.lang){
   t = t.replace(/^[-•]\s+(.+)$/gm,'<li>$1</li>');
   t = t.replace(/((?:<li>.*<\/li>\n?)+)/g,'<ul>$1</ul>');
   t = t.replace(REPERE,(...m)=>`\n\n${boiteVerset(refDe(m),langue)}\n\n`);
-  t = t.split(/\n\n+/).map(b=>{b=b.trim();if(!b)return '';if(/^<(h[123]|ul|ol|table|blockquote|div)/.test(b))return b;return `<p>${b.replace(/\n/g,'<br>')}</p>`;}).join('');
+  t = t.split(/\n\n+/).map(b=>{b=b.trim();if(!b)return '';if(/^<(h[123]|ul|ol|table|blockquote|div|hr)/.test(b))return b;return `<p>${b.replace(/\n/g,'<br>')}</p>`;}).join('');
   return t;
 }
 

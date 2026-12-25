@@ -84,3 +84,14 @@ test('le logo écrit dans la page est celui du fichier officiel', async () => {
   assert.equal(page.match(/<symbol id="marque"[^>]*>(.*?)<\/symbol>/s)[1], svg.trim().replace(/^<svg [^>]*>|<\/svg>$/g, ''));
   assert.equal(page.split('<use href="#marque"/>').length, 3);
 });
+
+test('à l’écran, « --- » devient un trait fin, sans toucher aux listes ni aux tableaux', async () => {
+  const { readFile } = await import('node:fs/promises'), page = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const corps = page.slice(page.indexOf('function md(text'), page.indexOf('// ── MESSAGES'));
+  const md = new Function('esc', 'REPERE', 'refDe', 'boiteVerset', `${corps};return md`)(x => x, /\[\[(\d+):(\d+)\]\]/g, () => '', () => '');
+  for (const trait of ['---', '***', '___', '- - -', '  -----  ']) assert.equal(md(`Un.\n${trait}\nDeux.`, 'fr'), '<p>Un.</p><hr><p>Deux.</p>');
+  assert.equal(md('Un.\n\n---\n\n## Titre', 'fr'), '<p>Un.</p><hr><h2>Titre</h2>');
+  assert.ok(!md('| A | B |\n|---|---|\n| 1 | 2 |', 'fr').includes('<hr>'));
+  assert.equal(md('- a\n- b', 'fr').match(/<li>/g).length, 2);
+  assert.ok(!md('Un -- deux --- trois', 'fr').includes('<hr>'));
+});

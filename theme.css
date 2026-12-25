@@ -350,6 +350,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .m-ai-b strong{font-weight:600}
 .m-ai-b em{font-style:normal;color:var(--accent)}
 .m-ai-b blockquote{margin:16px 0;padding:4px 16px;border-inline-start:3px solid var(--accent);font-size:1.05rem;line-height:2}
+.m-ai-b hr{height:0;margin:26px 0;border:0;border-top:1px solid var(--line)}
 .m-ai-b table{display:block;overflow-x:auto;border-collapse:collapse;margin:16px 0;font-size:.9rem;line-height:1.6}
 .m-ai-b th{padding:10px 12px;text-align:start;font-weight:600;border-bottom:2px solid var(--accent);min-width:110px}
 .m-ai-b td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
