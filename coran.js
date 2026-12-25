@@ -76,6 +76,19 @@ function nommer(i, langue) {
 // Police, sommaire et moteur du livre. Peut être appelé en avance, dès que le doigt approche du bouton.
 export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), style(), noms(langue), matieres()]);
 
+// Le livre fermé qui pivote dans la fiche « Coran & Tafsir ». L'image fixe est déjà là : elle reste seule si la 3D n'est pas possible ou pas souhaitée.
+export async function vitrine(hote, options = {}) {
+  if (!options.conserver && (matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.deviceMemory <= 2 || navigator.connection?.saveData)) return null;
+  const [m, M] = await Promise.all([import(new URL('assets/livre.js', BASE).href), matieres(), police()]); if (!hote.isConnected || !M.plat) return null;
+  const relief = document.createElement('canvas'), toile = document.createElement('canvas'), k = 1.4; relief.width = 1000 * k; relief.height = Math.round(COUV * k); reliure(relief.getContext('2d', { alpha: false }), COUV, k, true);
+  toile.setAttribute('aria-hidden', 'true'); hote.append(toile);
+  const finir = () => { hote.classList.remove('vif'); toile.remove(); };
+  try {
+    const v = m.creerVitrine(toile, { relief, matieres: M, HC: COUV, pixels: Math.min(devicePixelRatio || 1, 3), vu: () => !document.getElementById('coran'), echec: finir, ...options });
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (toile.isConnected) hote.classList.add('vif'); })); return v;
+  } catch (e) { finir(); return null; }
+}
+
 // ── ÉDITIONS ── une édition publiée par langue ; le lecteur garde la main sur son choix
 const auteur = (l, langue) => (l === langue && index.traductions[l].local) || index.traductions[l].nom;
 const sensEdition = l => (N.rtl(l) || l === 'nqo' ? 'rtl' : 'ltr');

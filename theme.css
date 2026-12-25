@@ -483,8 +483,11 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 
 /* Le Coran en miniature, en tête de « Coran & Tafsir » */
 .livre-carte{display:flex;align-items:center;gap:16px;width:100%;margin:6px 0 10px;padding:16px;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r2);color:var(--ink);text-align:start}
-.livre-carte img{flex-shrink:0;width:92px;height:auto;filter:drop-shadow(2px 3px 2px rgba(32,43,42,.34)) drop-shadow(7px 10px 9px rgba(32,43,42,.2));transition:transform .25s cubic-bezier(.3,0,.1,1)}
-.livre-carte:hover img{transform:translateY(-3px)}
+.livre-vitrine{position:relative;flex:0 0 200px;aspect-ratio:4/5;margin:-4px 0 6px}
+.livre-vitrine::before{content:'';position:absolute;inset:auto 2% -3% 8%;height:11%;border-radius:50%;background:radial-gradient(closest-side,rgba(24,34,30,.62),rgba(24,34,30,.24) 55%,transparent)}
+.livre-vitrine img,.livre-vitrine canvas{position:absolute;inset:0;width:100%;height:100%}
+.livre-vitrine canvas{opacity:0}
+.livre-vitrine.vif canvas{opacity:1}.livre-vitrine.vif img{opacity:0}
 .livre-carte:active{background:var(--stone)}
 .livre-dit{display:grid;justify-items:start;gap:4px;min-width:0;font-size:.88rem;line-height:1.5;text-wrap:balance;color:var(--ink-2)}
 .livre-dit strong{font-size:1.15rem;font-weight:600;line-height:1.35;color:var(--noir)}
@@ -630,9 +633,11 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 }
 @media(prefers-contrast:more){:root{--ink-2:#202B2A;--line:rgba(83,100,96,.7);--line-2:#536460;--mur:none;--fin:none}}
 @media(forced-colors:active){:root{--mur:none;--fin:none}.e-ico::before{background:CanvasText}}
-@media(max-width:560px){:root{--maille:620px}}
+@media(max-width:560px){:root{--maille:620px}
+  .livre-carte{flex-direction:column;gap:10px;padding-bottom:20px;text-align:center}.livre-dit{justify-items:center}.livre-vitrine{flex:none;width:clamp(172px,30svh,248px)}
+}
 @media(max-width:350px){
-  .livre-carte{gap:14px;padding:14px 12px}.livre-carte img{width:80px}.livre-ouvrir{padding:6px 12px}
+  .livre-carte{gap:14px;padding:14px 12px}.livre-vitrine{width:172px}.livre-ouvrir{padding:6px 12px}
   .topbar,.topbar-brand{gap:5px}
   .topbar{padding-left:8px}[dir="rtl"] .topbar{padding:0 8px 0 4px}
   .lg-globe{display:none}.lg-btn,[dir="rtl"] .lg-btn{padding:0 6px;gap:3px}

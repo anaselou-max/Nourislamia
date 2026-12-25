@@ -64,13 +64,14 @@ function cartes(id, O, S, L) {
 }
 
 // Le livre lui-même, en miniature : il ouvre le lecteur du Coran, et le refermer ramène à la fiche
-const livre = L => `<button class="livre-carte" data-action="menuCoran"><img src="assets/icones/livre-coran.webp" width="336" height="420" alt="">
+const livre = L => `<button class="livre-carte" data-action="menuCoran"><span class="livre-vitrine"><img src="assets/icones/livre-coran-2.webp" width="480" height="600" alt=""></span>
   <span class="livre-dit"><strong>${esc(L.coran.titre)}</strong><span>${esc(L.coran.sous)}</span><span class="livre-ouvrir">${esc(L.coran.ouvrir)}</span></span></button>`;
 
 // ── ÉCRANS ── chacun rend { titre, desc, html }
 export async function categorie(id, { langue, L }) {
   const [O, S] = await Promise.all([outils(langue), partie('sources', langue, L)]);
-  return { titre: L.cats[id], desc: L.catDetailDesc, html: `<div class="cat-intro">${L.catIntros[id]}</div>${id === 'coran' ? livre(L) : ''}${S.avis}${cartes(id, O, S, L)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askCat" data-arg="${id}">${esc(L.askCatBtn)}</button></div>` };
+  return { titre: L.cats[id], desc: L.catDetailDesc, html: `${id === 'coran' ? livre(L) : ''}<div class="cat-intro">${L.catIntros[id]}</div>${S.avis}${cartes(id, O, S, L)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askCat" data-arg="${id}">${esc(L.askCatBtn)}</button></div>`,
+    apres: id === 'coran' ? corps => import('./coran.js').then(m => m.vitrine(corps.querySelector('.livre-vitrine'))).catch(() => {}) : null };
 }
 export async function sources({ langue, L }) {
   const [O, S] = await Promise.all([outils(langue), partie('sources', langue, L)]);

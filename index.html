@@ -415,7 +415,7 @@ async function ecran(titre, desc, faire){
   try{
     const e = await faire(await moduleContenus());
     if(moi!==tourEcran) return;
-    $('modalTitle').textContent = e.titre; $('modalDesc').textContent = e.desc; corps.innerHTML = e.html;
+    $('modalTitle').textContent = e.titre; $('modalDesc').textContent = e.desc; corps.innerHTML = e.html; e.apres?.(corps);
   }catch(e){
     if(moi!==tourEcran) return;
     refaire = () => ecran(titre, desc, faire);
