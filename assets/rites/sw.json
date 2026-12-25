@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Dhul-Hulaifa",
-   "Kwa wanaotoka Madina."
+   "Kwa wanaotoka Madina. Leo panaitwa Abyar Ali, unapotoka Madina."
   ],
   "juhfa": [
    "Al-Juhfa",
-   "Kwa wanaotoka Sham au Misri."
+   "Kwa wanaotoka Sham au Misri. Karibu na Rabigh, kaskazini-magharibi mwa Makka."
   ],
   "irq": [
    "Dhatu Irq",
-   "Kwa wanaotoka Iraki."
+   "Kwa wanaotoka Iraki. Kaskazini-mashariki mwa Makka."
   ],
   "qarn": [
    "Qarnul-Manazil",
-   "Kwa wanaotoka Najd."
+   "Kwa wanaotoka Najd. Leo panaitwa as-Sayl al-Kabir, mashariki mwa Makka, kuelekea Taif."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Kwa wanaotoka Yemeni."
+   "Kwa wanaotoka Yemeni. Kusini mwa Makka, karibu na as-Sa'diyya."
   ],
+  "tanim": ["Tan'im", "Si mojawapo ya miqati mitano. Aliye tayari Makka anaweza kutoka nje ya eneo takatifu hapa na kuingia katika ihram kwa ajili ya Umra. Hapa upo Msikiti wa Aisha, takriban kilomita 7 kaskazini mwa Kaaba."],
   "kaaba": [
    "Kaaba",
    "Nyumba ya Allah, ambayo Waislamu wote huielekea wanaposwali."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Jiandae kwenye miqati",
-     "ou": "Kwenye miqati ya njia yako: mpaka usiovukwa bila ihram.",
+     "ou": "Kwenye miqati ya njia yako: mpaka usiovukwa bila ihram, yaani hali takatifu ya hujaji.",
      "q": "Mwaka mzima, kabla ya kuingia katika ihram.",
      "g": [
       "Fanya kwa ajili ya Allah pekee: nia iko moyoni.",
@@ -288,7 +289,7 @@
       "Ukisafiri kwa ndege, oga na uvae kabla ya kuondoka. Miqati hutangazwa ndani ya ndege: weka nia wakati huo.",
       "Umra katika Ramadhani ina thawabu sawa na Hija.",
       "Umra hadi Umra nyingine hufuta dhambi zilizo kati yao.",
-      "Tayari uko Makka? Toka nje ya eneo takatifu ili uingie katika ihram, kwa mfano Tan'im."
+      "Tayari uko Makka? Kwa ajili ya Umra, toka nje ya eneo takatifu, yaani eneo linalolindwa kuzunguka mji, kisha uingie katika ihram. Kwa mfano Tan'im, ulipo Msikiti wa Aisha, takriban kilomita 7 kaskazini mwa Kaaba. Si mojawapo ya miqati mitano: hiyo ni kwa wanaotoka mbali zaidi."
      ]
     },
     {

@@ -68,6 +68,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Relief demandé le 24/12/2026, « rendu premium 3D immersif, très élégant » : `relief.js` donne à chaque photo sa profondeur. Le regard avance à l'arrivée, suit le doigt, et l'inclinaison sur Android ; tracés, cailloux et noms bougent avec le lieu. La photo n'est jamais redessinée. Animations réduites ou appareil trop ancien : photo fixe. Une photo refaite demande sa carte : `python3 outils/rites/relief.py <modele.onnx> <vue>`.
 - Sous chaque étape : « Images d'illustration, sans échelle », dans toutes les langues.
 - Jamais de calligraphie inventée : les inscriptions de la Kaaba viennent de vraies photos (CC BY-SA 4.0, auteurs nommés dans « D'où viennent ces textes ? »). Une image refaite doit repasser par cette étape.
+- At-Tan'im (point vert sur la carte) n'est pas l'un des cinq miqats : c'est là que sort du territoire sacré qui est déjà à La Mecque. Une lectrice le cherchait en vain sur la carte ; demande du 25/12/2026 : que le lecteur sache ce que chaque chose veut dire et où elle se trouve. Chaque miqat donne donc son nom actuel ou sa direction, sans distance, car les sources divergent. Textes écrits par IA dans les 20 langues, sans relecture humaine.
 - Rester juste : sens du tawaf, Pierre noire à l'angle de la porte, La Mecque à gauche et Mina à droite devant al-Aqaba, petite stèle la première.
 
 ## Direction artistique

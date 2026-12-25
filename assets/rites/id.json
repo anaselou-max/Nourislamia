@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Dzulhulaifah",
-   "Bagi yang datang dari Madinah."
+   "Bagi yang datang dari Madinah. Kini disebut Abyar Ali, di pinggir kota Madinah."
   ],
   "juhfa": [
    "Al-Juhfah",
-   "Bagi yang datang dari Syam atau Mesir."
+   "Bagi yang datang dari Syam atau Mesir. Dekat Rabigh, di barat laut Makkah."
   ],
   "irq": [
    "Dzatu 'Irq",
-   "Bagi yang datang dari Irak."
+   "Bagi yang datang dari Irak. Di timur laut Makkah."
   ],
   "qarn": [
    "Qarnul Manazil",
-   "Bagi yang datang dari Najd."
+   "Bagi yang datang dari Najd. Kini disebut as-Sail al-Kabir, di timur Makkah, ke arah Thaif."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Bagi yang datang dari Yaman."
+   "Bagi yang datang dari Yaman. Di selatan Makkah, dekat as-Sa'diyah."
   ],
+  "tanim": ["Tan'im", "Tempat ini bukan salah satu dari lima miqat. Orang yang sudah berada di Makkah dapat keluar dari tanah haram di sini lalu berihram untuk umrah. Di sini ada Masjid Aisyah, sekitar 7 km di utara Ka'bah."],
   "kaaba": [
    "Ka'bah",
    "Rumah Allah, arah salat seluruh umat Islam."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Bersiap di miqat",
-     "ou": "Di miqat jalur Anda: batas yang tidak boleh dilewati tanpa ihram.",
+     "ou": "Di miqat jalur Anda: batas yang tidak boleh dilewati tanpa ihram, yaitu niat memasuki ibadah umrah atau haji.",
      "q": "Sepanjang tahun, sebelum berihram.",
      "g": [
       "Lakukan hanya karena Allah: niat itu di dalam hati.",
@@ -288,7 +289,7 @@
       "Di pesawat, mandi dan berpakaianlah sebelum berangkat. Miqat diumumkan di dalam pesawat: berniatlah saat itu.",
       "Umrah di bulan Ramadan pahalanya setara dengan haji.",
       "Umrah ke umrah berikutnya menghapus dosa di antara keduanya.",
-      "Sudah berada di Makkah? Keluarlah dari tanah haram untuk berihram, misalnya di Tan'im."
+      "Sudah berada di Makkah? Untuk umrah, keluarlah dari tanah haram, yaitu kawasan yang dilindungi di sekitar kota, lalu berihramlah. Misalnya di Tan'im, tempat Masjid Aisyah berada, sekitar 7 km di utara Ka'bah. Tempat ini bukan salah satu dari lima miqat: kelima miqat itu bagi yang datang dari tempat yang lebih jauh."
      ]
     },
     {

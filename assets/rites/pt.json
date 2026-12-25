@@ -23,11 +23,12 @@
   "aqaba": ["Al-Aqaba", "Pedrinha lançada", "Sete pedrinhas. Vá embora sem parar."]
 },
 "lieux": {
-  "hulayfa": ["Dhul-Hulayfa", "Para quem vem de Medina."],
-  "juhfa": ["Al-Juhfa", "Para quem vem da Síria ou do Egito."],
-  "irq": ["Dhat Irq", "Para quem vem do Iraque."],
-  "qarn": ["Qarn al-Manazil", "Para quem vem do Najd."],
-  "yalamlam": ["Yalamlam", "Para quem vem do Iêmen."],
+  "hulayfa": ["Dhul-Hulayfa", "Para quem vem de Medina. Hoje se chama Abyar Ali, na saída de Medina."],
+  "juhfa": ["Al-Juhfa", "Para quem vem da Síria ou do Egito. Perto de Rabigh, a noroeste de Meca."],
+  "irq": ["Dhat Irq", "Para quem vem do Iraque. A nordeste de Meca."],
+  "qarn": ["Qarn al-Manazil", "Para quem vem do Najd. Hoje se chama as-Sayl al-Kabir, a leste de Meca, na direção de Taif."],
+  "yalamlam": ["Yalamlam", "Para quem vem do Iêmen. Ao sul de Meca, perto de as-Sa'diyya."],
+  "tanim": ["At-Tan'im", "Não é um dos cinco miqats. Quem já está em Meca pode sair aqui do território sagrado e entrar em ihram para uma Umrah. Aqui fica a mesquita de Aisha, a cerca de 7 km ao norte da Kaaba."],
   "kaaba": ["A Kaaba", "A Casa de Allah, para a qual rezam todos os muçulmanos."],
   "safa": ["As-Safa", "A colina onde começa o sa'y."],
   "marwa": ["Al-Marwa", "A colina onde termina o sétimo percurso."],
@@ -71,9 +72,9 @@
 },
 "guides": {
   "omra": { "titre": "A Umrah", "sous": "8 etapas, em algumas horas", "fin": "Que Allah aceite a sua Umrah.", "etapes": [
-    { "t": "Preparar-se no miqat", "ou": "No miqat do seu caminho: o limite que não se cruza sem ihram.", "q": "O ano todo, antes de entrar em ihram.",
+    { "t": "Preparar-se no miqat", "ou": "No miqat do seu caminho: o limite que não se cruza sem ihram, o estado de sacralização do peregrino.", "q": "O ano todo, antes de entrar em ihram.",
       "g": ["Faça isso só por Allah: a intenção está no coração.", "Localize o miqat do seu caminho. Se você mora entre o miqat e Meca, parta de casa.", "Lave todo o corpo. A mulher menstruada ou que acabou de dar à luz também o faz.", "Homem: perfume o corpo se quiser, antes do ihram e nunca depois. Não perfume as roupas de ihram.", "Homem: amarre o izar na cintura, ponha o rida sobre os ombros, calce sandálias e deixe a cabeça descoberta.", "Mulher: mantenha as suas roupas largas de costume, sem niqab nem luvas."],
-      "n": ["De avião, lave-se e vista-se antes de partir. O miqat é anunciado a bordo: faça a intenção nesse momento.", "No Ramadã, uma Umrah vale um Hajj em recompensa.", "Uma Umrah até a seguinte apaga o que foi cometido entre as duas.", "Já está em Meca? Saia do território sagrado para entrar em ihram, por exemplo em at-Tan'im."] },
+      "n": ["De avião, lave-se e vista-se antes de partir. O miqat é anunciado a bordo: faça a intenção nesse momento.", "No Ramadã, uma Umrah vale um Hajj em recompensa.", "Uma Umrah até a seguinte apaga o que foi cometido entre as duas.", "Já está em Meca? Para uma Umrah, saia do território sagrado, a área protegida ao redor da cidade, e depois entre em ihram. Por exemplo em at-Tan'im, onde fica a mesquita de Aisha, a cerca de 7 km ao norte da Kaaba. Não é um dos cinco miqats: eles são para quem chega de mais longe."] },
     { "t": "Entrar em ihram", "ou": "No miqat, nunca depois de passar por ele.", "q": "Quando você parte para Meca.",
       "g": ["Decida no coração fazer a Umrah e anuncie-a em voz alta ao partir.", "Diga logo a talbiya e repita-a durante todo o caminho.", "Homem: levante a voz.", "Teme uma doença ou um impedimento? Acrescente a condição abaixo."],
       "d": ["Ao entrar em ihram", "Só se você teme um impedimento", "Logo depois, e durante todo o caminho"],

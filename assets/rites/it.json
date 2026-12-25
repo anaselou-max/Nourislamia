@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Dhul-Hulayfa",
-   "Per chi viene da Medina."
+   "Per chi viene da Medina. Oggi si chiama Abyar Ali, all'uscita di Medina."
   ],
   "juhfa": [
    "Al-Juhfa",
-   "Per chi viene dallo Sham (Siria) o dall'Egitto."
+   "Per chi viene dallo Sham (Siria) o dall'Egitto. Vicino a Rabigh, a nord-ovest della Mecca."
   ],
   "irq": [
    "Dhatu Irq",
-   "Per chi viene dall'Iraq."
+   "Per chi viene dall'Iraq. A nord-est della Mecca."
   ],
   "qarn": [
    "Qarn al-Manazil",
-   "Per chi viene dal Najd."
+   "Per chi viene dal Najd. Oggi si chiama as-Sayl al-Kabir, a est della Mecca, verso Taif."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Per chi viene dallo Yemen."
+   "Per chi viene dallo Yemen. A sud della Mecca, vicino ad as-Sa'diyya."
   ],
+  "tanim": ["At-Tan'im", "Non è uno dei cinque miqat. Chi è già alla Mecca può uscire qui dal territorio sacro ed entrare in ihram per un'umra. Qui si trova la moschea di Aisha, a circa 7 km a nord della Kaaba."],
   "kaaba": [
    "La Kaaba",
    "La Casa di Allah, verso cui si rivolgono tutti i musulmani nella preghiera."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Prepararsi al miqat",
-     "ou": "Al miqat del tuo percorso: il limite che non si oltrepassa senza ihram.",
+     "ou": "Al miqat del tuo percorso: il limite che non si oltrepassa senza ihram, lo stato sacro del pellegrino.",
      "q": "Tutto l'anno, prima di entrare in ihram.",
      "g": [
       "Fallo per Allah solo: l'intenzione è nel cuore.",
@@ -288,7 +289,7 @@
       "In aereo? Fai il ghusl e cambiati prima della partenza. Il miqat viene annunciato a bordo: entra in ihram in quel momento.",
       "Un'umra nel mese di Ramadan equivale, nella ricompensa, a un hajj.",
       "Da un'umra all'altra vengono cancellati i peccati commessi nel frattempo.",
-      "Sei già alla Mecca? Esci dal territorio sacro per entrare in ihram, per esempio ad at-Tan'im."
+      "Sei già alla Mecca? Per un'umra, esci dal territorio sacro, la zona protetta intorno alla città, poi entra in ihram. Per esempio ad at-Tan'im, dove si trova la moschea di Aisha, a circa 7 km a nord della Kaaba. Non è uno dei cinque miqat: quelli sono per chi arriva da più lontano."
      ]
     },
     {

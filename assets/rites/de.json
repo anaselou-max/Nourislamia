@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Dhul-Hulaifa",
-   "Für alle, die aus Medina kommen."
+   "Für alle, die aus Medina kommen. Heute Abyar Ali genannt, am Ortsausgang von Medina."
   ],
   "juhfa": [
    "Al-Dschuhfa",
-   "Für alle, die aus Syrien (Scham) oder Ägypten kommen."
+   "Für alle, die aus Syrien (Scham) oder Ägypten kommen. Bei Rabigh, nordwestlich von Mekka."
   ],
   "irq": [
    "Dhatu Irq",
-   "Für alle, die aus dem Irak kommen."
+   "Für alle, die aus dem Irak kommen. Nordöstlich von Mekka."
   ],
   "qarn": [
    "Qarn al-Manazil",
-   "Für alle, die aus dem Nadschd kommen."
+   "Für alle, die aus dem Nadschd kommen. Heute as-Sail al-Kabir genannt, östlich von Mekka, Richtung Taif."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Für alle, die aus dem Jemen kommen."
+   "Für alle, die aus dem Jemen kommen. Südlich von Mekka, bei as-Sa'diyya."
   ],
+  "tanim": ["At-Tan'im", "Es ist keiner der fünf Miqats. Wer schon in Mekka ist, kann hier den heiligen Bezirk verlassen und für eine Umra in den Ihram eintreten. Hier steht die Aischa-Moschee, etwa 7 km nördlich der Kaaba."],
   "kaaba": [
    "Die Kaaba",
    "Das Haus Allahs, zu dem sich alle Muslime im Gebet wenden."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Sich am Miqat vorbereiten",
-     "ou": "Am Miqat auf deinem Weg: der Grenze, die man nicht ohne Ihram überschreitet.",
+     "ou": "Am Miqat auf deinem Weg: der Grenze, die man nicht ohne Ihram überschreitet, den Weihezustand des Pilgers.",
      "q": "Das ganze Jahr über, bevor du in den Ihram eintrittst.",
      "g": [
       "Tu es für Allah allein: Die Absicht ist im Herzen.",
@@ -288,7 +289,7 @@
       "Mit dem Flugzeug? Nimm den Ghusl vor und zieh dich vor dem Abflug um. Das Miqat wird im Flugzeug angesagt: Tritt in diesem Moment in den Ihram ein.",
       "Eine Umra im Ramadan hat denselben Lohn wie ein Haddsch.",
       "Von einer Umra zur nächsten werden die Sünden dazwischen getilgt.",
-      "Bist du schon in Mekka? Verlasse den heiligen Bezirk, um in den Ihram einzutreten, zum Beispiel nach at-Tan'im."
+      "Bist du schon in Mekka? Verlasse für eine Umra den heiligen Bezirk, das geschützte Gebiet rund um die Stadt, und tritt dann in den Ihram ein. Zum Beispiel in at-Tan'im, wo die Aischa-Moschee steht, etwa 7 km nördlich der Kaaba. Es ist keiner der fünf Miqats: Diese gelten für alle, die von weiter her kommen."
      ]
     },
     {

@@ -163,6 +163,9 @@
 .hj-lieu::before{content:'';position:absolute;left:-.75px;bottom:0;width:1.5px;height:var(--fil);background:#A67F2B}
 .hj-lieu.dessous::before{bottom:auto;top:0}
 .hj-lieu::after{content:'';position:absolute;left:-4.5px;top:-4.5px;width:9px;height:9px;border-radius:50%;background:#E2B45C;box-shadow:0 0 0 1.5px #8A6722}
+/* At-Tan'im n'est pas un miqat : son point est vert */
+.hj-lieu[data-k=tanim]::after{background:#7FC4AE;box-shadow:0 0 0 1.5px #205044}
+.hj-lieu[data-k=tanim]::before{background:#205044}
 .hj-lieu>*{position:absolute;left:0;top:0;z-index:1;display:grid;place-items:center;height:28px;padding:0 11px;border:0;border-radius:99px;background:var(--papier);box-shadow:0 6px 18px -8px rgba(32,43,42,.6);font-size:13.5px;font-weight:400;line-height:1;white-space:nowrap;color:var(--ink)}
 .hj-lieux.vu button{pointer-events:auto}
 .hj-lieu>button::after{content:'';position:absolute;inset:-8px -2px}

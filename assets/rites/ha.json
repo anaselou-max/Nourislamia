@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Dhul-Hulaifa",
-   "Ga masu zuwa daga Madina."
+   "Ga masu zuwa daga Madina. Yau ana kiransa Abyar Ali, a bakin fita daga Madina."
   ],
   "juhfa": [
    "Al-Juhfa",
-   "Ga masu zuwa daga Sham ko Masar."
+   "Ga masu zuwa daga Sham ko Masar. Kusa da Rabigh, a arewa maso yammacin Makka."
   ],
   "irq": [
    "Dhatu Irƙ",
-   "Ga masu zuwa daga Iraƙi."
+   "Ga masu zuwa daga Iraƙi. A arewa maso gabashin Makka."
   ],
   "qarn": [
    "Ƙarnul-Manazil",
-   "Ga masu zuwa daga Najd."
+   "Ga masu zuwa daga Najd. Yau ana kiransa as-Sail al-Kabir, a gabashin Makka, wajen Ɗa'ifa."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Ga masu zuwa daga Yemen."
+   "Ga masu zuwa daga Yemen. A kudancin Makka, kusa da as-Sa'diyya."
   ],
+  "tanim": ["Tan'im", "Ba ya cikin miƙatai biyar. Wanda ya riga ya kasance a Makka zai iya fita daga yankin Harami a nan, ya ɗauki ihrami don Umara. A nan Masallacin A'isha yake, kusan kilomita 7 a arewacin Ka'aba."],
   "kaaba": [
    "Ka'aba",
    "Ɗakin Allah, wanda dukan Musulmi suke fuskanta a salla."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Shiryawa a miƙati",
-     "ou": "A miƙatin hanyarku: iyakar da ba a ƙetarewa ba tare da ihrami ba.",
+     "ou": "A miƙatin hanyarku: iyakar da ba a ƙetarewa ba tare da ihrami ba, wato yanayi mai tsarki na mahajjaci.",
      "q": "A duk shekara, kafin shiga ihrami.",
      "g": [
       "Ku yi domin Allah kaɗai: niyya tana cikin zuciya.",
@@ -288,7 +289,7 @@
       "Da jirgin sama? Ku yi wanka ku sa tufafi kafin tashi. Ana sanar da miƙati a cikin jirgi: ku yi niyya a lokacin.",
       "Umara a Ramadan tana da lada daidai da na Hajji.",
       "Umara zuwa wata Umara tana shafe zunuban da ke tsakaninsu.",
-      "Kun riga kun kasance a Makka? Ku fita daga yankin Harami don ɗaukar ihrami, misali a Tan'im."
+      "Kun riga kun kasance a Makka? Don Umara, ku fita daga yankin Harami, wato yankin da aka kare a kewayen birnin, sannan ku ɗauki ihrami. Misali a Tan'im, inda Masallacin A'isha yake, kusan kilomita 7 a arewacin Ka'aba. Ba ya cikin miƙatai biyar: waɗannan na masu zuwa daga wuri mafi nisa ne."
      ]
     },
     {

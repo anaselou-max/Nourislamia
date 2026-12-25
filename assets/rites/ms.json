@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Zulhulaifah",
-   "Bagi yang datang dari Madinah."
+   "Bagi yang datang dari Madinah. Kini dikenali sebagai Abyar Ali, di pinggir kota Madinah."
   ],
   "juhfa": [
    "Al-Juhfah",
-   "Bagi yang datang dari Syam atau Mesir."
+   "Bagi yang datang dari Syam atau Mesir. Berhampiran Rabigh, di barat laut Makkah."
   ],
   "irq": [
    "Zatu 'Irq",
-   "Bagi yang datang dari Iraq."
+   "Bagi yang datang dari Iraq. Di timur laut Makkah."
   ],
   "qarn": [
    "Qarnul Manazil",
-   "Bagi yang datang dari Najd."
+   "Bagi yang datang dari Najd. Kini dikenali sebagai as-Sail al-Kabir, di timur Makkah, ke arah Taif."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Bagi yang datang dari Yaman."
+   "Bagi yang datang dari Yaman. Di selatan Makkah, berhampiran as-Sa'diyah."
   ],
+  "tanim": ["Tan'im", "Tempat ini bukan salah satu daripada lima miqat. Orang yang sudah berada di Makkah boleh keluar dari tanah haram di sini lalu berihram untuk umrah. Di sini terletaknya Masjid Aisyah, kira-kira 7 km di utara Kaabah."],
   "kaaba": [
    "Kaabah",
    "Rumah Allah, arah solat seluruh umat Islam."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Bersedia di miqat",
-     "ou": "Di miqat laluan anda: sempadan yang tidak boleh dilepasi tanpa ihram.",
+     "ou": "Di miqat laluan anda: sempadan yang tidak boleh dilepasi tanpa ihram, iaitu niat memasuki ibadah umrah atau haji.",
      "q": "Sepanjang tahun, sebelum berihram.",
      "g": [
       "Lakukan hanya kerana Allah: niat itu di dalam hati.",
@@ -288,7 +289,7 @@
       "Di dalam pesawat, mandi dan berpakaianlah sebelum bertolak. Miqat diumumkan di dalam pesawat: berniatlah ketika itu.",
       "Umrah pada bulan Ramadan pahalanya menyamai haji.",
       "Umrah ke umrah berikutnya menghapuskan dosa antara kedua-duanya.",
-      "Sudah berada di Makkah? Keluarlah dari tanah haram untuk berihram, contohnya di Tan'im."
+      "Sudah berada di Makkah? Untuk umrah, keluarlah dari tanah haram, iaitu kawasan yang dilindungi di sekeliling kota, kemudian berihramlah. Contohnya di Tan'im, tempat terletaknya Masjid Aisyah, kira-kira 7 km di utara Kaabah. Tempat ini bukan salah satu daripada lima miqat: lima miqat itu bagi yang datang dari tempat yang lebih jauh."
      ]
     },
     {

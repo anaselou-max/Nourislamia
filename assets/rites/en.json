@@ -23,11 +23,12 @@
   "aqaba": ["Al-Aqaba", "Pebble thrown", "Seven pebbles. Leave without stopping."]
 },
 "lieux": {
-  "hulayfa": ["Dhul-Hulayfah", "For those coming from Madinah."],
-  "juhfa": ["Al-Juhfah", "For those coming from Syria or Egypt."],
-  "irq": ["Dhat Irq", "For those coming from Iraq."],
-  "qarn": ["Qarn al-Manazil", "For those coming from Najd."],
-  "yalamlam": ["Yalamlam", "For those coming from Yemen."],
+  "hulayfa": ["Dhul-Hulayfah", "For those coming from Madinah. Today called Abyar Ali, just outside Madinah."],
+  "juhfa": ["Al-Juhfah", "For those coming from Syria or Egypt. Near Rabigh, north-west of Makkah."],
+  "irq": ["Dhat Irq", "For those coming from Iraq. North-east of Makkah."],
+  "qarn": ["Qarn al-Manazil", "For those coming from Najd. Today called as-Sayl al-Kabir, east of Makkah, towards Taif."],
+  "yalamlam": ["Yalamlam", "For those coming from Yemen. South of Makkah, near as-Sa'diyah."],
+  "tanim": ["At-Tan'im", "It is not one of the five miqats. Someone already in Makkah can leave the sacred territory here and enter ihram for an Umrah. The Aisha Mosque stands here, about 7 km north of the Kaaba."],
   "kaaba": ["The Kaaba", "The House of Allah, which all Muslims face in prayer."],
   "safa": ["As-Safa", "The small hill where the sa'y begins."],
   "marwa": ["Al-Marwah", "The small hill where the seventh crossing ends."],
@@ -71,9 +72,9 @@
 },
 "guides": {
   "omra": { "titre": "Umrah", "sous": "8 steps, in a few hours", "fin": "May Allah accept your Umrah.", "etapes": [
-    { "t": "Prepare at the miqat", "ou": "At the miqat on your route: the limit you must not cross without ihram.", "q": "Any time of year, before entering ihram.",
+    { "t": "Prepare at the miqat", "ou": "At the miqat on your route: the limit you must not cross without ihram, the pilgrim's sacred state.", "q": "Any time of year, before entering ihram.",
       "g": ["Do it for Allah alone: the intention is in the heart.", "Find the miqat on your route. If you live between the miqat and Makkah, start from home.", "Wash your whole body. A woman who is menstruating or has just given birth does so too.", "Men: perfume your body if you wish, before ihram and never after. Do not perfume your ihram garments.", "Men: tie the izar around your waist, place the rida over your shoulders, wear sandals and leave your head bare.", "Women: keep your usual loose clothing, without niqab or gloves."],
-      "n": ["Flying? Wash and dress before departure. The miqat is announced on board: make your intention at that moment.", "During Ramadan, an Umrah equals a Hajj in reward.", "One Umrah to the next wipes out what was committed between them.", "Already in Makkah? Leave the sacred territory to enter ihram, for example at at-Tan'im."] },
+      "n": ["Flying? Wash and dress before departure. The miqat is announced on board: make your intention at that moment.", "During Ramadan, an Umrah equals a Hajj in reward.", "One Umrah to the next wipes out what was committed between them.", "Already in Makkah? For an Umrah, leave the sacred territory, the protected area around the city, then enter ihram. For example at at-Tan'im, where the Aisha Mosque stands, about 7 km north of the Kaaba. It is not one of the five miqats: those are for people arriving from farther away."] },
     { "t": "Enter ihram", "ou": "At the miqat, never after passing it.", "q": "When you set off for Makkah.",
       "g": ["Decide in your heart to perform Umrah, then announce it aloud as you set off.", "Say the talbiyah straight away and repeat it all along the way.", "Men: raise your voice.", "Do you fear illness or being prevented? Add the condition below."],
       "d": ["As you enter ihram", "Only if you fear being prevented", "Straight after, then all along the way"],

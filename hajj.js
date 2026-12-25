@@ -45,7 +45,7 @@ const TRAJETS = ({ x, h, y, loin, de, pas }) => Array.from({ length: 7 * PAR + 1
 });
 export const VUES = {
   seuil: { r: 4 / 3, fond: '#efe9dc', vise: [.5, .55], lieux: {} },
-  miqat: { fond: '#d9d7d3', lieux: { hulayfa: [.52, .225], juhfa: [.25, .235], irq: [.7, .33], qarn: [.84, .585], yalamlam: [.468, .83] },
+  miqat: { fond: '#d9d7d3', lieux: { hulayfa: [.52, .225], juhfa: [.25, .235], irq: [.7, .33], qarn: [.84, .585], yalamlam: [.468, .83], tanim: [.375, .4] },
     traces: { hulayfa: 'M520 225C505 300 470 350 480 420S498 490 502 520', juhfa: 'M250 235C300 290 350 330 385 400S450 480 502 520', irq: 'M700 330C690 380 640 410 600 450S540 500 502 520', qarn: 'M840 585C770 575 700 535 640 530S540 522 502 520', yalamlam: 'M468 830C470 760 492 700 490 640S496 560 502 520' } },
   etoffes: { fond: '#cfc6b6', lieux: {} },
   approche: { fond: '#d8d2c6', lieux: {} },
@@ -360,7 +360,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   function contenu(g, n) {
     const p = plan[g][n], x = fiche(g, n), section = (titre, h, c = '') => `<section${c}><h3>${lier(esc(titre))}</h3>${h}</section>`;
     let h = section(p.evite ? u.evite : u.fais, p.evite ? `<ul class="hj-gestes evite">${x.g.map((s, i) => `<li>${ICONES.non}<p>${texte(s)}</p>${puces(p.g[i])}</li>`).join('')}</ul>` : `<ol class="hj-gestes">${x.g.map((s, i) => `<li><p>${texte(s)}</p>${revoir(p.voir?.[i])}${puces(p.g[i])}</li>`).join('')}</ol>`);
-    if (p.lieux) h += section(u.lequel, `<ul class="hj-choix">${p.lieux.map(k => `<li><button data-cr="venir" data-k="${k}" aria-pressed="${garder.m === k}"><b>${esc(t.lieux[k][0])}</b><small>${esc(t.lieux[k][1])}</small></button></li>`).join('')}</ul>`);
+    if (p.lieux) h += section(u.lequel, `<ul class="hj-choix">${p.lieux.map(k => `<li><button data-cr="venir" data-k="${k}" aria-pressed="${garder.m === k}"><b>${esc(t.lieux[k][0])}</b><small>${lier(esc(t.lieux[k][1]))}</small></button></li>`).join('')}</ul>`);
     if (x.d?.length) h += section(u.dis, x.d.map((moment, i) => {
       const [k, s] = p.d[i], [son, sens] = (t.paroles?.[k] || []).map(y => y.split('\n'));
       return `<div class="hj-parole"><p class="hj-moment">${texte(moment)}</p>${src.paroles[k].split('\n').map((l, j) => `<p class="hj-ar" lang="ar" dir="rtl">${esc(l)}</p>${son?.[j] ? `<p class="hj-son">${lier(esc(son[j]))}</p>` : ''}${sens ? leSens(sens[j]) : ''}`).join('')}${puces([s])}</div>`;

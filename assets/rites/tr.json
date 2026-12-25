@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Zülhuleyfe",
-   "Medine'den gelenler için."
+   "Medine'den gelenler için. Bugünkü adı Ebyâr-ı Ali'dir, Medine'nin çıkışındadır."
   ],
   "juhfa": [
    "Cuhfe",
-   "Suriye'den veya Mısır'dan gelenler için."
+   "Suriye'den veya Mısır'dan gelenler için. Râbiğ yakınında, Mekke'nin kuzeybatısındadır."
   ],
   "irq": [
    "Zâtüırk",
-   "Irak'tan gelenler için."
+   "Irak'tan gelenler için. Mekke'nin kuzeydoğusundadır."
   ],
   "qarn": [
    "Karnülmenâzil",
-   "Necid'den gelenler için."
+   "Necid'den gelenler için. Bugünkü adı es-Seylü'l-Kebîr'dir, Mekke'nin doğusunda, Tâif yönündedir."
   ],
   "yalamlam": [
    "Yelemlem",
-   "Yemen'den gelenler için."
+   "Yemen'den gelenler için. Mekke'nin güneyinde, Sa'diye yakınındadır."
   ],
+  "tanim": ["Ten'îm", "Beş mikattan biri değildir. Zaten Mekke'de olan kişi burada harem bölgesinden çıkıp umre için ihrama girebilir. Hz. Âişe Mescidi buradadır, Kâbe'nin yaklaşık 7 km kuzeyinde."],
   "kaaba": [
    "Kâbe",
    "Allah'ın evi; bütün Müslümanlar namazı ona yönelerek kılar."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Mikatta hazırlık",
-     "ou": "Yolunuzun mikatında: ihramsız geçilmeyen sınır.",
+     "ou": "Yolunuzun mikatında: ihramsız, yani ibadet için girilen kutsal hâl olmadan geçilmeyen sınır.",
      "q": "Bütün yıl, ihrama girmeden önce.",
      "g": [
       "Bunu yalnız Allah için yapın: niyet kalptedir.",
@@ -288,7 +289,7 @@
       "Uçakta gidiyorsanız yola çıkmadan önce guslünüzü alıp giyinin. Mikat uçakta anons edilir: o anda niyet edin.",
       "Ramazanda yapılan umrenin sevabı hacca denktir.",
       "Bir umre, sonraki umreye kadar olan günahları siler.",
-      "Zaten Mekke'de misiniz? İhrama girmek için harem bölgesinin dışına çıkın, örneğin Ten'îm'e."
+      "Zaten Mekke'de misiniz? Umre için şehrin çevresindeki korunan alan olan harem bölgesinin dışına çıkın, sonra ihrama girin. Örneğin Ten'îm'e gidebilirsiniz: Hz. Âişe Mescidi oradadır, Kâbe'nin yaklaşık 7 km kuzeyinde. Burası beş mikattan biri değildir: onlar daha uzaktan gelenler içindir."
      ]
     },
     {

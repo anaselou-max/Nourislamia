@@ -23,11 +23,12 @@
   "aqaba": ["Al-Aqaba", "Caillou lancé", "Sept cailloux. Repars sans t'arrêter."]
 },
 "lieux": {
-  "hulayfa": ["Dhul-Hulayfa", "Pour qui vient de Médine."],
-  "juhfa": ["Al-Juhfa", "Pour qui vient de Syrie ou d'Égypte."],
-  "irq": ["Dhat Irq", "Pour qui vient d'Irak."],
-  "qarn": ["Qarn al-Manazil", "Pour qui vient du Najd."],
-  "yalamlam": ["Yalamlam", "Pour qui vient du Yémen."],
+  "hulayfa": ["Dhul-Hulayfa", "Pour qui vient de Médine. Aujourd'hui Abyar Ali, à la sortie de Médine."],
+  "juhfa": ["Al-Juhfa", "Pour qui vient de Syrie ou d'Égypte. Près de Rabigh, au nord-ouest de La Mecque."],
+  "irq": ["Dhat Irq", "Pour qui vient d'Irak. Au nord-est de La Mecque."],
+  "qarn": ["Qarn al-Manazil", "Pour qui vient du Najd. Aujourd'hui as-Sayl al-Kabir, à l'est de La Mecque, vers Taïf."],
+  "yalamlam": ["Yalamlam", "Pour qui vient du Yémen. Au sud de La Mecque, près d'as-Sa'diyya."],
+  "tanim": ["At-Tan'im", "Ce n'est pas l'un des cinq miqats. Celui qui est déjà à La Mecque peut y sortir du territoire sacré et entrer en ihram pour une Omra. On y trouve la mosquée Aïcha, à environ 7 km au nord de la Kaaba."],
   "kaaba": ["La Kaaba", "La Maison d'Allah, vers laquelle prient tous les musulmans."],
   "safa": ["As-Safa", "La butte où commence le sa'y."],
   "marwa": ["Al-Marwa", "La butte où finit le septième trajet."],
@@ -71,9 +72,9 @@
 },
 "guides": {
   "omra": { "titre": "La Omra", "sous": "8 étapes, en quelques heures", "fin": "Qu'Allah accepte ta Omra.", "etapes": [
-    { "t": "Se préparer au miqat", "ou": "Au miqat de ta route : la limite à ne pas franchir sans ihram.", "q": "Toute l'année, avant d'entrer en ihram.",
+    { "t": "Se préparer au miqat", "ou": "Au miqat de ta route : la limite à ne pas franchir sans ihram, l'état de sacralisation du pèlerin.", "q": "Toute l'année, avant d'entrer en ihram.",
       "g": ["Fais-le pour Allah seul : l'intention est dans le cœur.", "Repère le miqat de ta route. Si tu habites entre le miqat et La Mecque, pars de chez toi.", "Lave tout ton corps. La femme qui a ses règles ou vient d'accoucher le fait aussi.", "Homme : parfume ton corps si tu veux, avant l'ihram et jamais après. Ne parfume pas tes habits d'ihram.", "Homme : noue l'izar autour de la taille, pose le rida sur les épaules, mets des sandales et laisse ta tête nue.", "Femme : garde tes habits amples habituels, sans niqab ni gants."],
-      "n": ["En avion, lave-toi et habille-toi avant le départ. Le miqat est annoncé à bord : prends l'intention à ce moment-là.", "Pendant le Ramadan, une Omra vaut un Hajj en récompense.", "Une Omra jusqu'à la suivante efface ce qui a été commis entre les deux.", "Tu es déjà à La Mecque ? Sors du territoire sacré pour entrer en ihram, par exemple à at-Tan'im."] },
+      "n": ["En avion, lave-toi et habille-toi avant le départ. Le miqat est annoncé à bord : prends l'intention à ce moment-là.", "Pendant le Ramadan, une Omra vaut un Hajj en récompense.", "Une Omra jusqu'à la suivante efface ce qui a été commis entre les deux.", "Tu es déjà à La Mecque ? Pour une Omra, sors du territoire sacré, la zone protégée autour de la ville, puis entre en ihram. Par exemple à at-Tan'im, où se trouve la mosquée Aïcha, à environ 7 km au nord de la Kaaba. Ce n'est pas l'un des cinq miqats : ils sont pour ceux qui arrivent de plus loin."] },
     { "t": "Entrer en ihram", "ou": "Au miqat, jamais après l'avoir dépassé.", "q": "Quand tu te mets en route vers La Mecque.",
       "g": ["Décide dans ton cœur d'accomplir la Omra, puis annonce-la à voix haute au moment de partir.", "Dis aussitôt la talbiya et répète-la sur tout le chemin.", "Homme : élève la voix.", "Tu crains une maladie ou un empêchement ? Ajoute la condition ci-dessous."],
       "d": ["En entrant en ihram", "Seulement si tu crains un empêchement", "Aussitôt après, puis sur tout le chemin"],

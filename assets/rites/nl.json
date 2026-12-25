@@ -93,24 +93,25 @@
  "lieux": {
   "hulayfa": [
    "Dhoel-Hoelayfa",
-   "Voor wie uit Medina komt."
+   "Voor wie uit Medina komt. Heet nu Abyar Ali, net buiten Medina."
   ],
   "juhfa": [
    "Al-Djoehfa",
-   "Voor wie uit Sham (Syrië) of Egypte komt."
+   "Voor wie uit Sham (Syrië) of Egypte komt. Bij Rabigh, ten noordwesten van Mekka."
   ],
   "irq": [
    "Dhatoe Irq",
-   "Voor wie uit Irak komt."
+   "Voor wie uit Irak komt. Ten noordoosten van Mekka."
   ],
   "qarn": [
    "Qarn al-Manazil",
-   "Voor wie uit de Nadjd komt."
+   "Voor wie uit de Nadjd komt. Heet nu as-Sayl al-Kabir, ten oosten van Mekka, richting Taif."
   ],
   "yalamlam": [
    "Yalamlam",
-   "Voor wie uit Jemen komt."
+   "Voor wie uit Jemen komt. Ten zuiden van Mekka, bij as-Sa'diyya."
   ],
+  "tanim": ["At-Tan'im", "Het is niet een van de vijf miqats. Wie al in Mekka is, kan hier het heilige gebied verlaten en in ihram gaan voor een oemra. Hier staat de Aïsha-moskee, ongeveer 7 km ten noorden van de Kaaba."],
   "kaaba": [
    "De Kaaba",
    "Het huis van Allah, waarnaar alle moslims zich in het gebed richten."
@@ -274,7 +275,7 @@
    "etapes": [
     {
      "t": "Je voorbereiden bij de miqat",
-     "ou": "Bij de miqat op je route: de grens die je niet zonder ihram overschrijdt.",
+     "ou": "Bij de miqat op je route: de grens die je niet zonder ihram overschrijdt, de gewijde staat van de pelgrim.",
      "q": "Het hele jaar, voordat je in ihram gaat.",
      "g": [
       "Doe het voor Allah alleen: de intentie zit in het hart.",
@@ -288,7 +289,7 @@
       "Met het vliegtuig? Neem de ghusl en kleed je om vóór vertrek. De miqat wordt aan boord aangekondigd: ga op dat moment in ihram.",
       "Een oemra in de ramadan heeft dezelfde beloning als een hadj.",
       "Van de ene oemra tot de volgende worden de zonden ertussen uitgewist.",
-      "Ben je al in Mekka? Verlaat het heilige gebied om in ihram te gaan, bijvoorbeeld bij at-Tan'im."
+      "Ben je al in Mekka? Verlaat voor een oemra het heilige gebied, de beschermde zone rond de stad, en ga dan in ihram. Bijvoorbeeld bij at-Tan'im, waar de Aïsha-moskee staat, ongeveer 7 km ten noorden van de Kaaba. Het is niet een van de vijf miqats: die zijn voor wie van verder komt."
      ]
     },
     {
