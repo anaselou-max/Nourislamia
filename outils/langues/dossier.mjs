@@ -17,13 +17,11 @@ const fr = json('langues/fr.json'), index = json('assets/coran/index.json'), glo
 const PLURIEL = /\.(zero|one|two|few|many|other)$/, cles = Object.keys(plat(fr));
 const jour = d => d.split('-').reverse().join('/'), essai = (cle, c) => essais.find(e => e.cle === cle && e.langues.includes(c));
 
-const LOTS = [['Premières langues en ligne', ['fr', 'en', 'ar', 'es', 'pt']], ['Lot 1', ['id', 'ur', 'bn', 'ms']], ['Lot 2', ['ha', 'hi', 'tr', 'fa', 'sw']], ['Lot 3', ['bm', 'snk', 'zh-Hans', 'zh-Hant', 'ru', 'de', 'nl', 'it']]];
+const LOTS = [['Premières langues en ligne', ['fr', 'en', 'ar', 'es', 'pt']], ['Lot 1', ['id', 'ur', 'bn', 'ms']], ['Lot 2', ['ha', 'hi', 'tr', 'fa', 'sw']], ['Lot 3', ['zh-Hans', 'zh-Hant', 'ru', 'de', 'nl', 'it']]];
 const ETATS = { publiee: 'En ligne', relecture: 'Complète, attend un relecteur', ebauche: 'Ébauche' };
 const PARTIES = { mots: 'mots communs', hadiths: '35 hadiths', sujets: '12 thèmes', sources: '82 sources', fiches: '58 fiches de sources', rites: 'Hajj et Omra', sourates: '114 sourates' };
 const SANS_EDITION = {
   ms: 'Aucune édition autorisée. Celle de Malaisie demande un accord écrit du ministère de l’Intérieur (KDN). L’édition indonésienne est montrée, en le disant.',
-  bm: 'Aucune édition en écriture latine. L’édition en n’ko est proposée ; sinon le sens est donné en français, en le disant.',
-  snk: 'Aucune édition autorisée. La traduction de Muhammad Diakho (Albouraq, ISBN 9791022504898) est un livre vendu : il faut l’accord écrit de l’éditeur. Le sens est donné en français, en le disant.',
   'zh-Hant': 'Aucune édition. Une conversion automatique ne serait pas une édition : l’édition simplifiée est montrée telle quelle, en le disant.',
   ru: 'Éditions `russian_rwwad` et `russian_aboadel` lisibles sur QuranEnc seulement, droits de reprise non établis : lien donné, édition anglaise montrée en le disant.',
   it: 'Édition `italian_rwwad` lisible sur QuranEnc seulement, droits de reprise non établis : lien donné, édition anglaise montrée en le disant.'
@@ -43,7 +41,7 @@ const tableau = (tete, lignes) => [tete, tete.map(() => '---'), ...lignes].map(l
 
 const etat = `# État des langues
 
-Écrit par \`outils/langues/dossier.mjs\` : ne pas modifier à la main. Une langue n'est « en ligne » qu'après une relecture humaine, ou une décision du propriétaire du site, notée dans \`relectures.json\`. Les cinq premières étaient en ligne avant cette règle. ${relectures.length ? '' : '**Aucune relecture humaine n\'a encore eu lieu** : quinze choix ont été mis en ligne le 24/12/2026 sur décision du propriétaire, sans attendre cette relecture. Le bambara et le soninké restent dans la version d\'essai.'}
+Écrit par \`outils/langues/dossier.mjs\` : ne pas modifier à la main. Une langue n'est « en ligne » qu'après une relecture humaine, ou une décision du propriétaire du site, notée dans \`relectures.json\`. Les cinq premières étaient en ligne avant cette règle. ${relectures.length ? '' : '**Aucune relecture humaine n\'a encore eu lieu** : quinze choix ont été mis en ligne le 24/12/2026 sur décision du propriétaire, sans attendre cette relecture. Le bambara et le soninké, des ébauches, ont été retirés des choix le 25/12/2026 à la demande du propriétaire (textes gardés dans \`retirees/\`).'}
 
 ${LOTS.map(([nom, l]) => `## ${nom}\n\n${tableau(['Langue', 'État', 'Interface', 'Contenus', 'Réponses de Nour', 'Coran : édition et version', 'PDF', 'Relecture humaine'], l.map(ligne))}`).join('\n\n')}
 
@@ -55,7 +53,7 @@ Les autres éditions viennent de QuranEnc.com, qui autorise l'affichage, le part
 
 ## Essais exécutés
 
-${essais.map(e => `- **${jour(e.date)}** — ${e.quoi} Langues : ${e.langues.length === CODES.length ? 'les 22 choix de lecture' : e.langues.map(c => fr.langues[c]).join(', ')}.`).join('\n')}
+${essais.map(e => `- **${jour(e.date)}** — ${e.quoi} Langues : ${e.langues.length === CODES.length ? 'tous les choix de lecture' : e.langues.map(c => fr.langues[c]).join(', ')}.`).join('\n')}
 
 ## Ce qui n'est pas prouvé
 

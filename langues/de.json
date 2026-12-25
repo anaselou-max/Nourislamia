@@ -3,6 +3,7 @@
  "langL": "Sprache",
  "langChercher": "Sprache suchen",
  "langRien": "Keine passende Sprache.",
+ "langRetiree": "Diese Sprache wird nicht mehr angeboten. Wähle deine Sprache.",
  "langues": {
   "fr": "Französisch",
   "en": "Englisch",
@@ -18,8 +19,6 @@
   "tr": "Türkisch",
   "fa": "Persisch",
   "sw": "Suaheli",
-  "bm": "Bambara",
-  "snk": "Soninke",
   "zh-Hans": "Chinesisch (vereinfacht)",
   "zh-Hant": "Chinesisch (traditionell)",
   "ru": "Russisch",
@@ -484,7 +483,35 @@
   "savEdition": "Verszählung nach der Lesart Hafs (Mushaf von Medina).",
   "absente": "Für diese Sprache ist hier keine veröffentlichte und freigegebene Übersetzung der Bedeutung der Verse verfügbar ({l}). Wähle eine andere Ausgabe.",
   "consulter": "Ausgabe auf QuranEnc.com lesen ({l})",
-  "remplace": "Noch keine freigegebene Ausgabe ({l}). Die Bedeutung stammt aus einer anderen Ausgabe ({m})."
+  "remplace": "Noch keine freigegebene Ausgabe ({l}). Die Bedeutung stammt aus einer anderen Ausgabe ({m}).",
+  "son": {
+   "fermer": "Wiedergabe beenden",
+   "lecteur": "Audioplayer",
+   "ecouter": "Diesen Vers anhören",
+   "lire": "Abspielen",
+   "suspendre": "Pause",
+   "continuer": "Fortsetzen",
+   "precedent": "Zurück",
+   "suivant": "Weiter",
+   "relire": "Nochmal",
+   "reglages": "Einstellungen",
+   "mode": "Was du hörst",
+   "bi": "Arabisch, dann Übersetzung",
+   "ar": "Arabisch",
+   "tr": "Übersetzung",
+   "pause": "Pause nach jedem Vers",
+   "vitesse": "Tempo",
+   "revenir": "Zurück zum gehörten Vers",
+   "recitation": "Rezitation",
+   "sans": "Für diese Übersetzung ({l}) gibt es noch keine geprüfte Aufnahme. Den Text kannst du lesen.",
+   "absent": "Für diesen Vers ist kein Ton verfügbar.",
+   "enArabe": "Auf Arabisch anhören",
+   "attente": "Pause, damit du noch einmal lesen kannst.",
+   "fin": "Ende des Korans.",
+   "creditAr": "Rezitation von {n}, Lesart nach Hafs. Quelle: {s}",
+   "creditTr": "Übersetzung von {t}, Version {v}. Quelle: {s}",
+   "narrateur": "Gelesen von {n}."
+  }
  },
  "rites": {
   "titre": "Haddsch und Umra"

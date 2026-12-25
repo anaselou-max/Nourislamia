@@ -3,6 +3,7 @@
  "langL": "语言",
  "langChercher": "搜索语言",
  "langRien": "没有找到相应的语言。",
+ "langRetiree": "此语言已不再提供。请选择你的语言。",
  "langues": {
   "fr": "法语",
   "en": "英语",
@@ -18,8 +19,6 @@
   "tr": "土耳其语",
   "fa": "波斯语",
   "sw": "斯瓦希里语",
-  "bm": "班巴拉语",
-  "snk": "索宁克语",
   "zh-Hans": "简体中文",
   "zh-Hant": "繁体中文",
   "ru": "俄语",
@@ -484,7 +483,35 @@
   "savEdition": "节号依据哈夫斯传本（麦地那版《古兰经》）。",
   "absente": "此处没有已出版并获授权的{l}经文译意。请选择其他版本。",
   "consulter": "在 QuranEnc.com 阅读{l}版本",
-  "remplace": "尚无获授权的{l}版本：含义以{m}给出。"
+  "remplace": "尚无获授权的{l}版本：含义以{m}给出。",
+  "son": {
+   "fermer": "停止收听",
+   "lecteur": "音频播放器",
+   "ecouter": "收听这节经文",
+   "lire": "播放",
+   "suspendre": "暂停",
+   "continuer": "继续",
+   "precedent": "上一节",
+   "suivant": "下一节",
+   "relire": "重听",
+   "reglages": "设置",
+   "mode": "收听内容",
+   "bi": "先阿拉伯语，后译文",
+   "ar": "阿拉伯语",
+   "tr": "译文",
+   "pause": "每节经文后暂停",
+   "vitesse": "速度",
+   "revenir": "返回正在播放的经文",
+   "recitation": "诵读",
+   "sans": "此译文（{l}）暂无经过核对的录音。你仍可阅读文字。",
+   "absent": "这节经文没有音频。",
+   "enArabe": "收听阿拉伯语诵读",
+   "attente": "已暂停，方便你重读。",
+   "fin": "《古兰经》完。",
+   "creditAr": "诵读：{n}，哈夫斯读法。来源：{s}",
+   "creditTr": "译文：{t}，版本 {v}。来源：{s}",
+   "narrateur": "朗读：{n}。"
+  }
  },
  "rites": {
   "titre": "朝觐与副朝"

@@ -3,6 +3,7 @@
  "langL": "Langue",
  "langChercher": "Chercher une langue",
  "langRien": "Aucune langue ne correspond.",
+ "langRetiree": "Cette langue n'est plus proposée. Choisis ta langue.",
  "langues": {
   "fr": "français",
   "en": "anglais",
@@ -18,8 +19,6 @@
   "tr": "turc",
   "fa": "persan",
   "sw": "swahili",
-  "bm": "bambara",
-  "snk": "soninké",
   "zh-Hans": "chinois simplifié",
   "zh-Hant": "chinois traditionnel",
   "ru": "russe",
@@ -485,7 +484,35 @@
   "savEdition": "Versets numérotés selon la lecture de Hafs (mushaf de Médine).",
   "absente": "Aucune traduction du sens des versets, publiée et autorisée, n'est disponible ici en {l}. Choisis une autre édition.",
   "consulter": "Lire une édition en {l} sur QuranEnc.com",
-  "remplace": "Pas encore d’édition autorisée en {l} : sens donné en {m}."
+  "remplace": "Pas encore d’édition autorisée en {l} : sens donné en {m}.",
+  "son": {
+   "fermer": "Arrêter l'écoute",
+   "lecteur": "Lecteur audio",
+   "ecouter": "Écouter ce verset",
+   "lire": "Lecture",
+   "suspendre": "Pause",
+   "continuer": "Continuer",
+   "precedent": "Précédent",
+   "suivant": "Suivant",
+   "relire": "Réécouter",
+   "reglages": "Réglages",
+   "mode": "Ce que tu écoutes",
+   "bi": "Arabe puis traduction",
+   "ar": "Arabe",
+   "tr": "Traduction",
+   "pause": "Pause après chaque verset",
+   "vitesse": "Vitesse",
+   "revenir": "Revenir au verset écouté",
+   "recitation": "Récitation",
+   "sans": "Aucun enregistrement vérifié de cette traduction ({l}) pour le moment. Tu peux lire le texte.",
+   "absent": "Audio indisponible pour ce verset.",
+   "enArabe": "Écouter l'arabe",
+   "attente": "En pause pour te laisser relire.",
+   "fin": "Fin du Coran.",
+   "creditAr": "Récitation de {n}, lecture de Hafs. Source : {s}",
+   "creditTr": "Traduction de {t}, version {v}. Source : {s}",
+   "narrateur": "Lue par {n}."
+  }
  },
  "rites": {
   "titre": "Hajj et Omra"

@@ -39,8 +39,8 @@ test('un verset cité garde sa carte : mushaf, sens, note, puis le lieu et l’�
 test('de droite à gauche, une référence de verset garde l’ordre de ses chiffres',()=>{
   for(const r of ['2:255','94:5-6','۲:۲۵۵']) assert.match(reponse(doc(`راجع (${r}).`,'rtl')),new RegExp(`<bdi dir="ltr">${r}</bdi>`));
 });
-test('dans les 22 langues, une preuve réunit le hadith, son sens, sa chaîne, son degré et sa référence',()=>{
-  const g=JSON.parse(lireFichier('langues/glossaire.json')); assert.equal(Object.keys(g.isnad).length,22);
+test('dans toutes les langues, une preuve réunit le hadith, son sens, sa chaîne, son degré et sa référence',()=>{
+  const g=JSON.parse(lireFichier('langues/glossaire.json')); assert.equal(Object.keys(g.isnad).length,20);
   for(const l of Object.keys(g.isnad)) for(const p of l.startsWith('zh')?['：']:[' :',':']){
     const t=k=>g[k][l], md=`> «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى»\n\n**${t('sens_court')}${p}** x\n\n- **${t('isnad')}${p}** A ← B\n- **${t('degre')}${p}** C\n- **${t('reference')}${p}** D 1\n\n- autre liste\n\nFin.`;
     const h=reponse(doc(md,['ar','ur','fa'].includes(l)?'rtl':'ltr'));
@@ -57,7 +57,7 @@ test('verset : la langue de l’édition est notée quand elle diffère de celle
 test('seules les polices utiles entrent dans le PDF, et chaque écriture en a une',()=>{
   const css=lireFichier('export.css'), noms=(lang,texte)=>[...nourPolices(css,{lang,texte}).matchAll(/@font-face\{font-family:'([^']+)'/g)].map(m=>m[1]);
   assert.deepEqual([...new Set(noms('fr','Une question simple.'))],['Readex Latin','Reem Kufi']);
-  for(const [l,t,f] of [['ar','سؤال','Readex Arabe'],['ur','سوال','Nastaliq'],['fa','پرسش','Vazirmatn'],['bn','প্রশ্ন','Anek'],['hi','प्रश्न','Anek'],['ru','вопрос','Onest'],['bm','ɲininkali','Onest'],['snk','ŋ','Onest'],['fr','ߒߞߏ','NKo'],['fr','﴿ٱللَّهُ﴾','Coran'],['fr','النية','Naskh'],['fr','A ← B','Nour Fleches']]) assert.ok(noms(l,t).includes(f),l+' '+f);
+  for(const [l,t,f] of [['ar','سؤال','Readex Arabe'],['ur','سوال','Nastaliq'],['fa','پرسش','Vazirmatn'],['bn','প্রশ্ন','Anek'],['hi','प्रश्न','Anek'],['ru','вопрос','Onest'],['fr','ߒߞߏ','NKo'],['fr','﴿ٱللَّهُ﴾','Coran'],['fr','النية','Naskh'],['fr','A ← B','Nour Fleches']]) assert.ok(noms(l,t).includes(f),l+' '+f);
   assert.ok(!noms('fr','سؤال').includes('Coran')&&!noms('fr','سؤال').includes('Nastaliq'));
   for(const [,u] of css.matchAll(/url\(([^)]+)\)/g)) assert.ok(lireFichier(u).length,u);
 });

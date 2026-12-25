@@ -3,6 +3,7 @@
  "langL": "Taal",
  "langChercher": "Een taal zoeken",
  "langRien": "Geen taal gevonden.",
+ "langRetiree": "Deze taal wordt niet meer aangeboden. Kies je taal.",
  "langues": {
   "fr": "Frans",
   "en": "Engels",
@@ -18,8 +19,6 @@
   "tr": "Turks",
   "fa": "Perzisch",
   "sw": "Swahili",
-  "bm": "Bambara",
-  "snk": "Soninke",
   "zh-Hans": "Chinees (vereenvoudigd)",
   "zh-Hant": "Chinees (traditioneel)",
   "ru": "Russisch",
@@ -485,7 +484,35 @@
   "savEdition": "Verzen genummerd volgens de lezing van Hafs (moeshaf van Medina).",
   "absente": "Er is hier geen gepubliceerde en toegestane vertaling van de betekenis van de verzen in het {l}. Kies een andere uitgave.",
   "consulter": "Een uitgave in het {l} lezen op QuranEnc.com",
-  "remplace": "Nog geen toegestane uitgave in het {l}: betekenis gegeven in het {m}."
+  "remplace": "Nog geen toegestane uitgave in het {l}: betekenis gegeven in het {m}.",
+  "son": {
+   "fermer": "Stop met luisteren",
+   "lecteur": "Audiospeler",
+   "ecouter": "Dit vers beluisteren",
+   "lire": "Afspelen",
+   "suspendre": "Pauze",
+   "continuer": "Doorgaan",
+   "precedent": "Vorige",
+   "suivant": "Volgende",
+   "relire": "Opnieuw",
+   "reglages": "Instellingen",
+   "mode": "Wat je hoort",
+   "bi": "Arabisch, daarna vertaling",
+   "ar": "Arabisch",
+   "tr": "Vertaling",
+   "pause": "Pauze na elk vers",
+   "vitesse": "Snelheid",
+   "revenir": "Terug naar het beluisterde vers",
+   "recitation": "Recitatie",
+   "sans": "Van deze vertaling ({l}) is nog geen gecontroleerde opname. Je kunt de tekst lezen.",
+   "absent": "Geen audio beschikbaar voor dit vers.",
+   "enArabe": "Beluister het Arabisch",
+   "attente": "Gepauzeerd zodat je kunt herlezen.",
+   "fin": "Einde van de Koran.",
+   "creditAr": "Recitatie van {n}, lezing van Hafs. Bron: {s}",
+   "creditTr": "Vertaling van {t}, versie {v}. Bron: {s}",
+   "narrateur": "Voorgelezen door {n}."
+  }
  },
  "rites": {
   "titre": "Hadj en oemra"

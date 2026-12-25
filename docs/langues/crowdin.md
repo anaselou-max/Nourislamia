@@ -3,11 +3,10 @@
 Rien n'est encore créé dans Crowdin : le compte est relié, il ne contient aucun projet ni glossaire. `crowdin.yml`, à la racine, est prêt.
 
 ## Ce qu'il reste à faire
-1. Créer un projet **Nour Islamia**, par fichiers, privé, avec le français comme langue source et 21 langues cibles : anglais, arabe, bambara, bengali, chinois simplifié, chinois traditionnel, espagnol (Amérique latine), haoussa, hindi, indonésien, italien, malais, néerlandais, ourdou, persan, portugais (Brésil), russe, swahili, turc, allemand, et le soninké.
-2. Le soninké n'est pas dans la liste de Crowdin : l'ajouter comme langue personnalisée, code `snk`. L'offre nécessaire n'est pas précisée par Crowdin : à vérifier au moment de la création.
-3. Donner `CROWDIN_PROJECT_ID` et `CROWDIN_PERSONAL_TOKEN` par l'environnement, jamais dans un fichier ni dans une conversation.
-4. `crowdin config lint`, puis `crowdin upload sources`, puis `crowdin upload translations` : les traductions existantes partent avec.
-5. Importer `langues/glossaire.json` (28 termes, 22 choix) comme glossaire.
+1. Créer un projet **Nour Islamia**, par fichiers, privé, avec le français comme langue source et 19 langues cibles : anglais, arabe, bengali, chinois simplifié, chinois traditionnel, espagnol (Amérique latine), haoussa, hindi, indonésien, italien, malais, néerlandais, ourdou, persan, portugais (Brésil), russe, swahili, turc et allemand.
+2. Donner `CROWDIN_PROJECT_ID` et `CROWDIN_PERSONAL_TOKEN` par l'environnement, jamais dans un fichier ni dans une conversation.
+3. `crowdin config lint`, puis `crowdin upload sources`, puis `crowdin upload translations` : les traductions existantes partent avec.
+4. Importer `langues/glossaire.json` (28 termes, 20 choix) comme glossaire.
 
 ## Volume et coût (prix vus le 24/12/2026 sur crowdin.com/pricing, à revérifier)
 Un mot compte une fois par langue cible.

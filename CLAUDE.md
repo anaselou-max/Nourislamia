@@ -22,14 +22,13 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus. Celui de l'en-tête est écrit dans `index.html` pour s'afficher même si le réseau coupe. Polices et logo restent 30 jours dans le navigateur : si un de ces fichiers change, change aussi son nom.
 
 ## Les langues
-- Souhait : 21 langues (22 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
-- Vingt choix de lecture sont en ligne (24/12/2026), dont quinze sur décision du propriétaire, sans relecture humaine : c'est noté dans `docs/langues/relectures.json`. Bambara et soninké, des ébauches, restent dans la version d'essai. Ne jamais dire qu'une personne a relu sans preuve.
-- Audit complet du 24/12/2026 (agent `audit-langues-nour`) : bilan dans `docs/langues/audit-2026-12-24.md`, ce qui reste à décider dans `points-a-trancher.md` et `bambara-soninke-a-relire.md`. C'était une relecture par IA : elle ne lève aucun statut.
+- Souhait : 19 langues (20 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
+- Vingt choix de lecture sont en ligne (24/12/2026), dont quinze sur décision du propriétaire, sans relecture humaine : c'est noté dans `docs/langues/relectures.json`. Bambara et soninké ont été retirés partout à sa demande (25/12/2026) ; textes gardés dans `docs/langues/retirees/`, la base accepte encore leurs codes. Ne jamais dire qu'une personne a relu sans preuve.
+- Audit complet du 24/12/2026 (agent `audit-langues-nour`) : bilan dans `docs/langues/audit-2026-12-24.md`, ce qui reste à décider dans `points-a-trancher.md`. C'était une relecture par IA : elle ne lève aucun statut.
 - Crowdin : connecté, aucun projet créé. Réglages prêts (`crowdin.yml`, `docs/langues/crowdin.md`). Créer le projet et envoyer des textes demandent l'accord ; aucune clé dans le dépôt.
 - Relire : `python3 outils/langues/classeurs.py <dossier>` fabrique un classeur par langue pour les relecteurs. Un classeur rempli ne va jamais dans le dépôt, il peut nommer quelqu'un.
 - Espagnol d'Amérique latine (« ustedes »), portugais du Brésil, néerlandais standard.
 - Aucun nombre annoncé n'est écrit dans un texte : `{n}` est compté dans le catalogue (82 sources, 6 tafsirs, 35 hadiths…) ou lu dans les réglages du serveur (40 questions).
-- Bambara et soninké sont des ébauches : seulement des mots relevés dans des textes publiés, le reste en français. Ne pas inventer un mot, surtout religieux.
 - Un verset ne s'affiche qu'avec une édition publiée et autorisée, son traducteur et sa version. S'il n'y en a pas, le dire et proposer une autre édition ; ne jamais convertir ni traduire soi-même.
 - L'IA pose seulement un repère `[[2:255]]` ; la page le remplace par le mushaf et l'édition.
 - Citations de hadiths à trancher avec une personne compétente : `docs/langues/verification-citations.md`. Ne rien corriger en silence.
@@ -46,6 +45,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Le titre de la couverture est exactement « القرآن الكريم », dans les lettres d'Uthman Taha (la police contrôlée du mushaf), jamais dans une image ; un test le vérifie. Sur téléphone, le revers d'une feuille est un papier nu ; en double page, c'est la vraie page suivante.
 - Le livre lui-même est validé (« parfait ») : ne plus y toucher sans demande. Il est posé sur une dalle de travertin ivoire mat, fixe, à l'échelle du livre ; lumière en haut à gauche, ombre dense au contact puis diffuse vers la droite, calculée d'après la couverture et la feuille en l'air.
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
+- Écoute (demande du 25/12/2026, en attente d'accord, pas en ligne) : « Écouter ce verset », mini-lecteur, trois lectures (arabe, traduction, arabe puis traduction), « Pause après chaque verset ». L'arabe est toujours Al-Husary, enregistrement authentique : aucune synthèse ni imitation. La traduction entendue est celle affichée, même édition et même version, sinon le lecteur le dit. Sources, manques et contrôles : partie « Écoute » de `assets/coran/LISEZMOI.md`. Aucun essai sur un vrai téléphone n'a été rapporté.
 
 ## Apprendre l'arabe
 - Demande du 25/12/2026 : rubrique « Apprendre » dans la colonne, pour l'enfant accompagné, l'adulte débutant et le lecteur qui cherche un mot. Alphabet à toucher et à écouter, leçons courtes sans chronomètre, dictionnaire multilingue. Approuvé et fusionné le 25/12/2026 ; mise en ligne prévue le 26/12/2026, quand Vercel accepte à nouveau les envois.

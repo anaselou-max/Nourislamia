@@ -52,7 +52,7 @@ test('les fichiers livrés portent les empreintes que le lecteur contrôle', () 
 test('chaque traduction suit les pages : un texte par verset, avec son auteur et sa version', () => {
   // une édition par langue du registre, sauf celles dont aucune n'est publiée et autorisée ; et l'édition en n'ko, pour qui lit cette écriture
   const langues = Object.keys(index.traductions); assert.deepEqual([...langues].sort(), [...new Set(LANGUES.map(c => N.LANGUES[c].coran).filter(Boolean)), 'nqo'].sort());
-  assert.deepEqual(LANGUES.filter(c => !N.LANGUES[c].coran), ['ms', 'bm', 'snk', 'zh-Hant', 'ru', 'it']); assert.deepEqual([...langues].sort(), Object.keys(index.empreintes).filter(x => x !== 'texte').sort());
+  assert.deepEqual(LANGUES.filter(c => !N.LANGUES[c].coran), ['ms', 'zh-Hant', 'ru', 'it']); assert.deepEqual([...langues].sort(), Object.keys(index.empreintes).filter(x => x !== 'texte').sort());
   for (const g of langues) {
     const l = Array.from({ length: 31 }, (_, i) => json(bloc(g, i))).flat(); assert.equal(l.length, 604);
     l.forEach((p, i) => { assert.equal(p.length, (premiers[i + 1] ?? 6236) - premiers[i], `${g}, page ${i + 1}`); for (const v of p) assert.ok((Array.isArray(v) ? v[0] : v).trim(), `${g}, page ${i + 1}`); });

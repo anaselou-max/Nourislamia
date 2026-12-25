@@ -3,6 +3,7 @@
  "langL": "Language",
  "langChercher": "Search for a language",
  "langRien": "No matching language.",
+ "langRetiree": "This language is no longer offered. Choose your language.",
  "langues": {
   "fr": "French",
   "en": "English",
@@ -18,8 +19,6 @@
   "tr": "Turkish",
   "fa": "Persian",
   "sw": "Swahili",
-  "bm": "Bambara",
-  "snk": "Soninke",
   "zh-Hans": "Simplified Chinese",
   "zh-Hant": "Traditional Chinese",
   "ru": "Russian",
@@ -485,7 +484,35 @@
   "savEdition": "Verses numbered according to the Hafs reading (Madinah mushaf).",
   "absente": "No published and authorized translation of the meaning of the verses is available here in {l}. Choose another edition.",
   "consulter": "Read an edition in {l} on QuranEnc.com",
-  "remplace": "No authorized edition in {l} yet: meaning given in {m}."
+  "remplace": "No authorized edition in {l} yet: meaning given in {m}.",
+  "son": {
+   "fermer": "Stop listening",
+   "lecteur": "Audio player",
+   "ecouter": "Listen to this verse",
+   "lire": "Play",
+   "suspendre": "Pause",
+   "continuer": "Continue",
+   "precedent": "Previous",
+   "suivant": "Next",
+   "relire": "Replay",
+   "reglages": "Settings",
+   "mode": "What you hear",
+   "bi": "Arabic, then translation",
+   "ar": "Arabic",
+   "tr": "Translation",
+   "pause": "Pause after each verse",
+   "vitesse": "Speed",
+   "revenir": "Back to the verse being played",
+   "recitation": "Recitation",
+   "sans": "No verified recording of this translation ({l}) yet. You can read the text.",
+   "absent": "Audio unavailable for this verse.",
+   "enArabe": "Listen in Arabic",
+   "attente": "Paused so you can read again.",
+   "fin": "End of the Quran.",
+   "creditAr": "Recited by {n}, reading of Hafs. Source: {s}",
+   "creditTr": "Translation by {t}, version {v}. Source: {s}",
+   "narrateur": "Read by {n}."
+  }
  },
  "rites": {
   "titre": "Hajj and Umrah"

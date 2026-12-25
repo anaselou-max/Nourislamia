@@ -3,6 +3,7 @@
  "langL": "Bahasa",
  "langChercher": "Cari bahasa",
  "langRien": "Tiada bahasa yang sepadan.",
+ "langRetiree": "Bahasa ini tidak lagi ditawarkan. Pilih bahasa anda.",
  "langues": {
   "fr": "Perancis",
   "en": "Inggeris",
@@ -18,8 +19,6 @@
   "tr": "Turki",
   "fa": "Parsi",
   "sw": "Swahili",
-  "bm": "Bambara",
-  "snk": "Soninke",
   "zh-Hans": "Cina Ringkas",
   "zh-Hant": "Cina Tradisional",
   "ru": "Rusia",
@@ -484,7 +483,35 @@
   "savEdition": "Nombor ayat mengikut riwayat Hafs (mushaf Madinah).",
   "absente": "Di sini belum ada terjemahan makna ayat dalam bahasa {l} yang telah diterbitkan dan dibenarkan. Pilih edisi lain.",
   "consulter": "Baca edisi bahasa {l} di QuranEnc.com",
-  "remplace": "Belum ada edisi yang dibenarkan dalam bahasa {l}: makna diberikan dalam bahasa {m}."
+  "remplace": "Belum ada edisi yang dibenarkan dalam bahasa {l}: makna diberikan dalam bahasa {m}.",
+  "son": {
+   "fermer": "Hentikan audio",
+   "lecteur": "Pemain audio",
+   "ecouter": "Dengar ayat ini",
+   "lire": "Main",
+   "suspendre": "Jeda",
+   "continuer": "Teruskan",
+   "precedent": "Sebelumnya",
+   "suivant": "Seterusnya",
+   "relire": "Ulang",
+   "reglages": "Tetapan",
+   "mode": "Apa yang didengar",
+   "bi": "Arab kemudian terjemahan",
+   "ar": "Arab",
+   "tr": "Terjemahan",
+   "pause": "Jeda selepas setiap ayat",
+   "vitesse": "Kelajuan",
+   "revenir": "Kembali ke ayat yang dimainkan",
+   "recitation": "Bacaan",
+   "sans": "Belum ada rakaman yang disahkan bagi terjemahan ini ({l}). Teksnya masih boleh dibaca.",
+   "absent": "Audio tidak tersedia untuk ayat ini.",
+   "enArabe": "Dengar bacaan Arab",
+   "attente": "Dijeda supaya anda boleh membaca semula.",
+   "fin": "Tamat al-Quran.",
+   "creditAr": "Bacaan {n}, riwayat Hafs. Sumber: {s}",
+   "creditTr": "Terjemahan {t}, versi {v}. Sumber: {s}",
+   "narrateur": "Dibacakan oleh {n}."
+  }
  },
  "rites": {
   "titre": "Haji dan Umrah"

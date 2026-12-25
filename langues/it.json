@@ -3,6 +3,7 @@
  "langL": "Lingua",
  "langChercher": "Cerca una lingua",
  "langRien": "Nessuna lingua corrisponde.",
+ "langRetiree": "Questa lingua non è più disponibile. Scegli la tua lingua.",
  "langues": {
   "fr": "francese",
   "en": "inglese",
@@ -18,8 +19,6 @@
   "tr": "turco",
   "fa": "persiano",
   "sw": "swahili",
-  "bm": "bambara",
-  "snk": "soninke",
   "zh-Hans": "cinese semplificato",
   "zh-Hant": "cinese tradizionale",
   "ru": "russo",
@@ -484,7 +483,35 @@
   "savEdition": "Versetti numerati secondo la lettura Hafs (mushaf di Medina).",
   "absente": "Qui non è disponibile una traduzione pubblicata e autorizzata del significato dei versetti in {l}. Scegli un'altra edizione.",
   "consulter": "Leggi un'edizione in {l} su QuranEnc.com",
-  "remplace": "Non c'è ancora un'edizione autorizzata in {l}: significato dato in {m}."
+  "remplace": "Non c'è ancora un'edizione autorizzata in {l}: significato dato in {m}.",
+  "son": {
+   "fermer": "Interrompi l'ascolto",
+   "lecteur": "Lettore audio",
+   "ecouter": "Ascolta questo versetto",
+   "lire": "Ascolta",
+   "suspendre": "Pausa",
+   "continuer": "Continua",
+   "precedent": "Precedente",
+   "suivant": "Successivo",
+   "relire": "Riascolta",
+   "reglages": "Impostazioni",
+   "mode": "Cosa ascolti",
+   "bi": "Arabo, poi traduzione",
+   "ar": "Arabo",
+   "tr": "Traduzione",
+   "pause": "Pausa dopo ogni versetto",
+   "vitesse": "Velocità",
+   "revenir": "Torna al versetto ascoltato",
+   "recitation": "Recitazione",
+   "sans": "Non c'è ancora una registrazione verificata di questa traduzione ({l}). Puoi leggere il testo.",
+   "absent": "Audio non disponibile per questo versetto.",
+   "enArabe": "Ascolta in arabo",
+   "attente": "In pausa per lasciarti rileggere.",
+   "fin": "Fine del Corano.",
+   "creditAr": "Recitazione di {n}, lettura di Hafs. Fonte: {s}",
+   "creditTr": "Traduzione di {t}, versione {v}. Fonte: {s}",
+   "narrateur": "Letta da {n}."
+  }
  },
  "rites": {
   "titre": "Hajj e Umra"

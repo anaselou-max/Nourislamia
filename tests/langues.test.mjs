@@ -8,9 +8,9 @@ import { N, LANGUES as CODES } from '../api/_langues.js';
 const chemin = f => new URL('../' + f, import.meta.url), lire = f => readFileSync(chemin(f), 'utf8'), json = f => JSON.parse(lire(f)), plat = o => Object.values(o).flatMap(v => (v && typeof v === 'object' ? plat(v) : [v]));
 const EN_LIGNE = ['fr', 'en', 'ar', 'es', 'pt'], fichiers = CODES.filter(c => existsSync(chemin(`langues/${c}.json`)));
 
-test('21 langues et 22 choix de lecture, dans l\'ordre demandé', () => {
-  assert.deepEqual(CODES, ['fr', 'en', 'ar', 'es', 'pt', 'id', 'ur', 'bn', 'ms', 'ha', 'hi', 'tr', 'fa', 'sw', 'bm', 'snk', 'zh-Hans', 'zh-Hant', 'ru', 'de', 'nl', 'it']);
-  assert.equal(new Set(CODES.map(c => c.split('-')[0])).size, 21); assert.deepEqual(CODES.filter(N.rtl), ['ar', 'ur', 'fa']);
+test('19 langues et 20 choix de lecture, sans bambara ni soninké, dans l\'ordre demandé', () => {
+  assert.deepEqual(CODES, ['fr', 'en', 'ar', 'es', 'pt', 'id', 'ur', 'bn', 'ms', 'ha', 'hi', 'tr', 'fa', 'sw', 'zh-Hans', 'zh-Hant', 'ru', 'de', 'nl', 'it']);
+  assert.equal(new Set(CODES.map(c => c.split('-')[0])).size, 19); assert.deepEqual(CODES.filter(N.rtl), ['ar', 'ur', 'fa']);
   for (const c of CODES) { const { secours, etat, coran } = N.LANGUES[c]; assert.ok(['publiee', 'relecture', 'ebauche'].includes(etat), c); assert.ok(secours.every(x => CODES.includes(x) && x !== c), c); assert.ok(!coran || existsSync(chemin(`assets/coran/${coran}/01.json`)), c); }
 });
 test('les fichiers de langue sont complets, et la page contient leur dernière version', () => {
@@ -31,7 +31,7 @@ test('une langue n\'est publiée qu\'après une relecture humaine notée, ou une
   const relues = new Set(json('docs/langues/relectures.json').relectures.filter(r => r.langue && r.date && r.relecteur).map(r => r.langue));
   const decidees = new Set(json('docs/langues/relectures.json').decisions.filter(d => d.date && d.par).flatMap(d => d.langues));
   for (const c of CODES) if (N.publiee(c)) assert.ok(EN_LIGNE.includes(c) || relues.has(c) || decidees.has(c), c + ' : aucune relecture ni décision notée dans docs/langues/relectures.json');
-  for (const c of ['bm', 'snk']) assert.ok(!N.publiee(c), c + ' : ébauche, hors ligne');
+  for (const c of ['bm', 'snk']) assert.ok(!N.connue(c) && !N.publiee(c) && !existsSync(chemin(`langues/${c}.json`)), c + ' : retirée');
   assert.deepEqual(N.offertes(false), CODES.filter(N.publiee)); assert.deepEqual(N.offertes(true), CODES);
   assert.ok(!lire('index.html').includes('<meta name="nour-apercu"'), 'le repère de la version d\'essai ne doit jamais entrer dans le dépôt');
 });
@@ -40,19 +40,19 @@ test('le dossier de suivi vient des fichiers, et chaque essai noté porte une da
   for (const [f, attendu] of Object.entries(DOSSIER)) assert.equal(lire(f), attendu, f + ' : lancer node outils/langues/dossier.mjs');
   for (const e of json('docs/langues/essais.json').essais) assert.ok(/^20\d\d-\d\d-\d\d$/.test(e.date) && e.quoi && e.langues.length && e.langues.every(c => CODES.includes(c)), e.cle);
 });
-test('le glossaire donne chaque terme religieux dans les 22 choix, sans confondre recommandé et obligatoire', () => {
+test('le glossaire donne chaque terme religieux dans tous les choix, sans confondre recommandé et obligatoire', () => {
   const g = json('langues/glossaire.json');
   for (const [k, t] of Object.entries(g)) for (const c of CODES) assert.ok((t[c] || '').trim(), `${k} ${c}`);
   for (const c of CODES) { const l = ['obligatoire', 'recommande', 'permis', 'deconseille', 'interdit'].map(k => g[k][c]); assert.equal(new Set(l).size, 5, c); }
 });
-test('la base admet exactement les langues du registre', () => {
+test('la base admet toutes les langues du registre, et deux langues retirées pour les anciens comptes', () => {
   const listes = [...lire('supabase/005_langues.sql').matchAll(/check \((?:lang|langue) in \(([^)]*)\)\)/g)].map(m => m[1].replace(/'/g, '').split(',')); assert.equal(listes.length, 2);
-  for (const l of listes) assert.deepEqual(l, CODES);
+  for (const l of listes) assert.deepEqual(l.filter(c => !['bm', 'snk'].includes(c)), CODES);
 });
 test('les noms propres du catalogue sont ceux des sources ; les nombres annoncés sont comptés', () => {
   const commun = json('contenus/commun.json'), tous = connus(commun), { nombres } = N.FICHIERS;
   for (const f of readdirSync(chemin('contenus')).filter(f => /\.json$/.test(f) && f !== 'commun.json')) for (const n of Object.keys(json('contenus/' + f).noms || {})) assert.ok(tous.has(n), f + ' ' + n);
-  assert.equal(nombres.sources, 82); assert.equal(nombres.hadiths, 35); assert.equal(nombres.tafsirs, 6); assert.equal(CODES.length, 22);
+  assert.equal(nombres.sources, 82); assert.equal(nombres.hadiths, 35); assert.equal(nombres.tafsirs, 6); assert.equal(CODES.length, 20);
   for (const c of fichiers) { const t = json(`langues/${c}.json`); for (const k of ['status', 'mTitle']) if (t[k]) assert.ok(t[k].includes('{n}'), `${c} ${k}`); if (t.compte?.intro) assert.ok(t.compte.intro.includes('{n}'), c); if (t.caps) assert.ok(t.caps[0][1].includes('{n}') && !/[\d٠-٩۰-۹০-৯]/.test(t.caps[0][1]), `${c} caps`); }
 });
 test('dates, durées et ponctuation s\'écrivent dans la langue', () => {
@@ -60,8 +60,8 @@ test('dates, durées et ponctuation s\'écrivent dans la langue', () => {
   assert.equal(N.date('ha', j), '23 ga Disamba, 2026'); assert.equal(N.date('ur', j), '23 دسمبر، 2026'); assert.equal(N.date('fa', j), '۲۳ دسامبر ۲۰۲۶');
   assert.equal(N.duree('fa', 539), '۸ ساعت و ۵۹ دقیقه'); assert.equal(N.duree('tr', 45), '45 dk'); assert.equal(N.duree('fr', 539), '8h 59min');
   for (const c of CODES) { const d = N.LANGUES[c].duree; if (d) { const [a, b] = d.split('|'); assert.ok(/\{h\}.*\{m\}/.test(a) && /\{m\}/.test(b) && !b.includes('{h}'), c); } }
-  assert.deepEqual(['fr', 'bm', 'snk', 'ur', 'zh-Hans', 'de'].map(N.deuxPoints), ['\u00a0: ', '\u00a0: ', '\u00a0: ', ': ', '：', ': ']);   // bambara et soninké suivent l'usage du français
-  const fuseau = process.env.TZ; process.env.TZ = 'Africa/Nairobi'; try { assert.equal(N.date('bm', new Date(2026, 11, 24, 0, 30)), '24/12/2026'); } finally { if (fuseau === undefined) delete process.env.TZ; else process.env.TZ = fuseau; }   // la date du lecteur, pas celle de Londres
+  assert.deepEqual(['fr', 'ur', 'zh-Hans', 'de'].map(N.deuxPoints), ['\u00a0: ', ': ', '：', ': ']);
+  const fuseau = process.env.TZ; process.env.TZ = 'Africa/Nairobi'; try { assert.equal(N.date('nl', new Date(2026, 11, 24, 0, 30)), '24 december 2026'); } finally { if (fuseau === undefined) delete process.env.TZ; else process.env.TZ = fuseau; }   // la date du lecteur, pas celle de Londres
 });
 test('le compteur s\'accorde avec son nombre, avec les chiffres de la langue', () => {
   for (const c of fichiers) { const { exc } = json(`langues/${c}.json`); if (exc) for (const x of Object.values(exc)) assert.ok(x.includes('{n}'), c); }

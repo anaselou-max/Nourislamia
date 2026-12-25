@@ -3,6 +3,7 @@
  "langL": "Idioma",
  "langChercher": "Buscar un idioma",
  "langRien": "Ningún idioma coincide.",
+ "langRetiree": "Este idioma ya no está disponible. Elige tu idioma.",
  "langues": {
   "fr": "francés",
   "en": "inglés",
@@ -18,8 +19,6 @@
   "tr": "turco",
   "fa": "persa",
   "sw": "suajili",
-  "bm": "bambara",
-  "snk": "soninké",
   "zh-Hans": "chino simplificado",
   "zh-Hant": "chino tradicional",
   "ru": "ruso",
@@ -485,7 +484,35 @@
   "savEdition": "Versículos numerados según la lectura de Hafs (mushaf de Medina).",
   "absente": "Aquí no hay una traducción publicada y autorizada del sentido de los versículos en {l}. Elige otra edición.",
   "consulter": "Leer una edición en {l} en QuranEnc.com",
-  "remplace": "Aún no hay una edición autorizada en {l}: el sentido se da en {m}."
+  "remplace": "Aún no hay una edición autorizada en {l}: el sentido se da en {m}.",
+  "son": {
+   "fermer": "Detener el audio",
+   "lecteur": "Reproductor de audio",
+   "ecouter": "Escuchar este versículo",
+   "lire": "Reproducir",
+   "suspendre": "Pausa",
+   "continuer": "Continuar",
+   "precedent": "Anterior",
+   "suivant": "Siguiente",
+   "relire": "Repetir",
+   "reglages": "Ajustes",
+   "mode": "Qué se escucha",
+   "bi": "Árabe y luego traducción",
+   "ar": "Árabe",
+   "tr": "Traducción",
+   "pause": "Pausa después de cada versículo",
+   "vitesse": "Velocidad",
+   "revenir": "Volver al versículo que suena",
+   "recitation": "Recitación",
+   "sans": "Aún no hay una grabación verificada de esta traducción ({l}). El texto se puede leer.",
+   "absent": "Audio no disponible para este versículo.",
+   "enArabe": "Escuchar en árabe",
+   "attente": "En pausa para poder releer.",
+   "fin": "Fin del Corán.",
+   "creditAr": "Recitación de {n}, lectura de Hafs. Fuente: {s}",
+   "creditTr": "Traducción de {t}, versión {v}. Fuente: {s}",
+   "narrateur": "Leída por {n}."
+  }
  },
  "rites": {
   "titre": "Hajj y Umrah"

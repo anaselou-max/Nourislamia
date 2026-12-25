@@ -3,6 +3,7 @@
  "langL": "語言",
  "langChercher": "搜尋語言",
  "langRien": "沒有找到相應的語言。",
+ "langRetiree": "此語言已不再提供。請選擇你的語言。",
  "langues": {
   "fr": "法文",
   "en": "英文",
@@ -18,8 +19,6 @@
   "tr": "土耳其文",
   "fa": "波斯文",
   "sw": "史瓦希里文",
-  "bm": "班巴拉文",
-  "snk": "索尼基文",
   "zh-Hans": "簡體中文",
   "zh-Hant": "繁體中文",
   "ru": "俄文",
@@ -484,7 +483,35 @@
   "savEdition": "節號依據哈夫斯傳本（麥地那版《古蘭經》）。",
   "absente": "此處沒有已出版並獲授權的{l}經文譯意。請選擇其他版本。",
   "consulter": "在 QuranEnc.com 閱讀{l}版本",
-  "remplace": "尚無獲授權的{l}版本：含義以{m}給出。"
+  "remplace": "尚無獲授權的{l}版本：含義以{m}給出。",
+  "son": {
+   "fermer": "停止收聽",
+   "lecteur": "音訊播放器",
+   "ecouter": "收聽這節經文",
+   "lire": "播放",
+   "suspendre": "暫停",
+   "continuer": "繼續",
+   "precedent": "上一節",
+   "suivant": "下一節",
+   "relire": "重聽",
+   "reglages": "設定",
+   "mode": "收聽內容",
+   "bi": "先阿拉伯語，後譯文",
+   "ar": "阿拉伯語",
+   "tr": "譯文",
+   "pause": "每節經文後暫停",
+   "vitesse": "速度",
+   "revenir": "返回正在播放的經文",
+   "recitation": "誦讀",
+   "sans": "此譯文（{l}）暫無經過核對的錄音。你仍可閱讀文字。",
+   "absent": "這節經文沒有音訊。",
+   "enArabe": "收聽阿拉伯語誦讀",
+   "attente": "已暫停，方便你重讀。",
+   "fin": "《古蘭經》完。",
+   "creditAr": "誦讀：{n}，哈夫斯讀法。來源：{s}",
+   "creditTr": "譯文：{t}，版本 {v}。來源：{s}",
+   "narrateur": "朗讀：{n}。"
+  }
  },
  "rites": {
   "titre": "朝覲與副朝"

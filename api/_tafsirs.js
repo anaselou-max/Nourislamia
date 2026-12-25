@@ -59,8 +59,6 @@ const PROPRES = {
   it: [mukhtasar('italian', 'it'), ...ARABES],
   ur: [ARABE, qurancom('tafseer-ibn-e-kaseer-urdu', ...IBN_KATHIR, 'ur'), ...CLASSIQUES],
   ru: [ARABE, qurancom('ru-tafseer-al-saddi', 'Tafsir As-Sa’di', 'تفسير السعدي', 'ru'), ARABES[0], ...CLASSIQUES.slice(1)],
-  bm: [mukhtasar('french', 'fr'), ...ARABES],
-  snk: [mukhtasar('french', 'fr'), ...ARABES]
 };
 // Haoussa, swahili, allemand, néerlandais : l'arabe, et Ibn Kathir en anglais
 export const SOURCES = Object.fromEntries(LANGUES.map(c => [c, PROPRES[c] || [ARABE, ANGLAIS, ...CLASSIQUES]]));

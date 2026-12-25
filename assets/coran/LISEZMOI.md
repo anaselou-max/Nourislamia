@@ -24,13 +24,26 @@
 | `de` | allemand | Abdullah as-Samit (Frank Bubenheim), Nadim Elias | `german_bubenheim` | 1.1.6 |
 | `nl` | néerlandais | Nederlands Islamitisch Centrum (Rowwad Translation Center) | `dutch_center` | 2.0.10 |
 
+## Écoute
+`voix.json`, écrit par `outils/coran/voix.mjs`, dit quel enregistrement va avec quelle édition et quelle version. Les fichiers restent chez leur éditeur : rien n'est copié. Une édition dont la version change perd son audio jusqu'au prochain contrôle.
+
+| Lecture | Voix | Source | Fichiers trouvés le 25/12/2026 |
+| --- | --- | --- | --- |
+| Arabe | Mahmoud Khalil Al-Husary, murattal, Hafs (récitation 6 du catalogue) | Quran Foundation | 345 contrôlés sur 6 236 : début et fin de chaque sourate, et un verset sur cinquante |
+| `fr`, `pt`, `nl`, `fa`, `zh-Hans` | Lecture publiée par QuranEnc ; lecteur non nommé, voix humaine ou non : non précisé par la source | QuranEnc.com | 6 236 sur 6 236 |
+| `en` | Ibrahim Walk | EveryAyah.com | 6 235 sur 6 236 ; 82:11 manque |
+
+- La voix et le texte ont été comparés par un programme de transcription, sur 12 à 17 versets par langue (dont 1:1, 2:1, 9:1, 15:9 et 114:6). Français, anglais, portugais et néerlandais : même texte. Persan et chinois : concordants, mais le programme les entend moins bien ; 2:1 en persan n'a pas pu être comparé. Aucune personne n'a encore tout écouté.
+- En chinois, le premier verset d'une sourate commence par une courte présentation de la sourate et la basmala. L'enregistrement anglais n'indique pas sa révision du texte.
+- Quran Foundation : écoute directe, récitateur et source nommés, jamais de copie sur un serveur plus d'une semaine.
+- Sans enregistrement de l'édition affichée : es, id, ur, bn, ha, hi, tr, sw, de, nqo. Le livre audio allemand d'IslamHouse (Nail ibn Radhan) est découpé par sourate, pas par verset, et sa révision n'est pas donnée. Une voix de synthèse demanderait un service vocal, sa clé, et l'écoute d'une personne compétente avant publication.
+
 ## Droits
 QuranEnc autorise la reprise gratuite de ces éditions, à l'écran, au partage et dans un document, à cinq conditions que le site respecte : ne rien modifier, nommer le traducteur et QuranEnc.com, écrire le numéro de version, suivre les nouvelles versions, ne rien vendre autour du texte. Seules les éditions que QuranEnc propose elle-même au téléchargement sont reprises.
 
 - **Consultation seulement** (éditions lisibles sur QuranEnc sans téléchargement proposé, donc droits non établis) : russe `russian_rwwad` et `russian_aboadel`, italien `italian_rwwad`. Le lecteur l'explique, donne le lien et laisse choisir une autre édition.
 - **Malais** : aucune édition sur QuranEnc. La traduction officielle de Malaisie demande un accord écrit du ministère de l'Intérieur (KDN).
-- **Bambara** : aucune édition en écriture latine ; l'édition en n'ko est proposée à part.
-- **Soninké** : la traduction complète de Muhammad Diakho (Albouraq, ISBN 9791022504898) est un livre vendu, sans licence ouverte connue. Il faut l'accord écrit de l'éditeur.
+- **N'ko** : l'édition de Baba Mamadi Jani reste proposée, seulement si le lecteur la choisit. Bambara et soninké ne font plus partie des langues du site.
 - **Chinois traditionnel** : aucune édition. Une conversion automatique de l'édition simplifiée ne serait pas une édition : elle n'est jamais proposée.
 
 À l'écran seulement : le numéro que l'édition espagnole écrit devant chaque verset passe dans le médaillon, et un commentaire arabe commun à plusieurs versets est écrit une seule fois, avec tous leurs numéros. Un signe comme « ! » ou « : » ne passe jamais seul à la ligne. L'édition ourdoue écrit certaines lettres sous leur forme déjà liée (« ﻻ », « ﻇ ») : elles sont affichées avec les lettres ordinaires, pour être lues, copiées et cherchées comme les autres. Les mots, eux, ne changent pas.

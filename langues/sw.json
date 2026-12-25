@@ -3,6 +3,7 @@
  "langL": "Lugha",
  "langChercher": "Tafuta lugha",
  "langRien": "Hakuna lugha inayolingana.",
+ "langRetiree": "Lugha hii haitolewi tena. Chagua lugha yako.",
  "langues": {
   "fr": "Kifaransa",
   "en": "Kiingereza",
@@ -18,8 +19,6 @@
   "tr": "Kituruki",
   "fa": "Kiajemi",
   "sw": "Kiswahili",
-  "bm": "Kibambara",
-  "snk": "Kisoninke",
   "zh-Hans": "Kichina (Kilichorahisishwa)",
   "zh-Hant": "Kichina cha Jadi",
   "ru": "Kirusi",
@@ -484,7 +483,35 @@
   "savEdition": "Aya zimehesabiwa kwa mujibu wa riwaya ya Hafs (msahafu wa Madina).",
   "absente": "Hakuna tafsiri ya maana ya aya iliyochapishwa na kuidhinishwa inayopatikana hapa kwa {l}. Chagua toleo jingine.",
   "consulter": "Soma toleo la {l} kwenye QuranEnc.com",
-  "remplace": "Bado hakuna toleo lililoidhinishwa kwa {l}: maana imetolewa kwa {m}."
+  "remplace": "Bado hakuna toleo lililoidhinishwa kwa {l}: maana imetolewa kwa {m}.",
+  "son": {
+   "fermer": "Acha kusikiliza",
+   "lecteur": "Kicheza sauti",
+   "ecouter": "Sikiliza aya hii",
+   "lire": "Cheza",
+   "suspendre": "Sitisha",
+   "continuer": "Endelea",
+   "precedent": "Iliyotangulia",
+   "suivant": "Inayofuata",
+   "relire": "Rudia",
+   "reglages": "Mipangilio",
+   "mode": "Unachosikiliza",
+   "bi": "Kiarabu kisha tafsiri",
+   "ar": "Kiarabu",
+   "tr": "Tafsiri",
+   "pause": "Sitisha baada ya kila aya",
+   "vitesse": "Kasi",
+   "revenir": "Rudi kwenye aya inayosomwa",
+   "recitation": "Kisomo",
+   "sans": "Bado hakuna rekodi iliyothibitishwa ya tafsiri hii ({l}). Unaweza kusoma maandishi.",
+   "absent": "Sauti ya aya hii haipatikani.",
+   "enArabe": "Sikiliza kwa Kiarabu",
+   "attente": "Imesitishwa ili uweze kusoma tena.",
+   "fin": "Mwisho wa Qurani.",
+   "creditAr": "Kisomo cha {n}, riwaya ya Hafs. Chanzo: {s}",
+   "creditTr": "Tafsiri ya {t}, toleo {v}. Chanzo: {s}",
+   "narrateur": "Imesomwa na {n}."
+  }
  },
  "rites": {
   "titre": "Hija na Umra"

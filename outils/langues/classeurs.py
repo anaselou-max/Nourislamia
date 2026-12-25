@@ -18,7 +18,7 @@ AVIS = ['Juste · OK', 'À corriger · Fix']
 # ——— où se trouve chaque texte : écran en français et en anglais
 ECRANS = [
     ('Accueil · Home', 'new subT wAr desc verify sugLabel dom status ph hint ouvrirMenu effacer envoyer minis caps sec1 sec2 sec3 sugs'),
-    ('Choix de la langue · Language menu', 'langL langChercher langRien langues etats avisEtat pasTraduit'),
+    ('Choix de la langue · Language menu', 'langL langChercher langRien langRetiree langues etats avisEtat pasTraduit'),
     ('Menu et rubriques · Menu and topics', 'menu cats catIntros catDetailDesc askCatBtn clickDetail mTitle mDesc'),
     ('Fiche d’une source · Source sheet', 'dPresentation dMethod dChain dProof dSearch dAskAI dAsk translating sensNote chaineAbregee'),
     ('35 hadiths', 'hadithsTitle hadithsSub hadithsIntro'),
@@ -249,5 +249,5 @@ if __name__ == '__main__':
     if not A or A[0] in ('-h', '--help'): sys.exit(__doc__)
     captures = pathlib.Path(A.pop(A.index('--captures') + 1)) if '--captures' in A else None
     A = [x for x in A if x != '--captures']; sortie = pathlib.Path(A[0]); sortie.mkdir(parents=True, exist_ok=True)
-    douteux = {k: v for k, v in (lire('docs/langues/mots-a-confirmer.json') or {}).items() if k in ('bm', 'snk')}
+    douteux = {k: v for k, v in (lire('docs/langues/retirees/mots-a-confirmer.json') or {}).items() if k in ('bm', 'snk')}
     for c in A[1:] or list(lire('langues/fr.json')['langues']): print(*classeur(c, sortie, captures, douteux))

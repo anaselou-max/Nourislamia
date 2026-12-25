@@ -34,9 +34,9 @@ Tests : `node --test`.
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 
 ## Les langues
-21 langues, 22 choix de lecture. Une langue passe en ligne après une relecture humaine, ou sur décision du propriétaire notée dans `relectures.json`.
+19 langues, 20 choix de lecture. Bambara et soninké, des ébauches, ont été retirés le 25/12/2026 ; leurs textes restent dans `docs/langues/retirees/`. Une langue passe en ligne après une relecture humaine, ou sur décision du propriétaire notée dans `relectures.json`.
 
-- `langues.js` : la liste des langues, leur sens d'écriture, leurs langues de secours et leur état (`publiee`, `relecture`, `ebauche`). Les langues en attente n'apparaissent que dans la version d'essai, avec leur état écrit.
+- `langues.js` : la liste des langues, leur sens d'écriture, leurs langues de secours et leur état (`publiee`, `relecture`). Les langues en attente n'apparaissent que dans la version d'essai, avec leur état écrit.
 - `langues/<code>.json` : textes de l'interface. `langues/glossaire.json` : mots religieux, partagés par l'interface, les réponses et les relecteurs.
 - `contenus/commun.json` : ce qui ne se traduit pas (arabe, chaînes, références). `contenus/<code>.json` : hadiths, thèmes, sources. `contenus/fiches/`, `contenus/sourates/` : fiches des sources, noms des sourates.
 - Après chaque modification : `node outils/langues/construire.mjs` (contrôle les fichiers et met à jour `langues.js` et `index.html`), puis `node outils/langues/dossier.mjs`.
@@ -49,6 +49,7 @@ Tests : `node --test`.
 ## Le Coran
 - `coran.js` / `coran.css` : lecteur (livre, traduction de la page, sommaire, explication des savants), chargé seulement à l'ouverture. `coran-page.js` : dessin des pages.
 - `scene/livre.js` : le livre en 3D, compilé dans `assets/livre.js`. Sans 3D, ou si l'appareil demande moins d'animations, le même livre s'affiche à plat. `assets/livre/` : photographies du cuir, du travertin, de l'or et de la tranche, facultatives.
+- `coran-voix.js` : moteur d'écoute (récitation, traduction, enchaînement, pause) ; le mini-lecteur est dans `coran.js`. `assets/coran/voix.json` : registre des enregistrements, écrit par `outils/coran/voix.mjs`, à relancer après une nouvelle version de traduction.
 - `assets/coran/` : texte arabe, police et traductions, avec leurs sources et leurs contrôles dans `LISEZMOI.md`. Ne rien y modifier à la main : les empreintes de `index.json` feraient refuser la page.
 - `outils/coran/traductions.mjs` : reprend les nouvelles versions des traductions. QuranEnc demande de les suivre : à relancer de temps en temps.
 - `api/savants.js` : explication d'une sourate. `api/_tafsirs.js` va chercher les tafsirs, l'IA les résume et cite chaque passage. Elle est gardée dans la table `nour_savants`, donc écrite et payée une seule fois par sourate et par langue. Changer les consignes ou les sources : augmenter `VERSION`.

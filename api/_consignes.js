@@ -68,8 +68,6 @@ const REPONSE = {
   tr: 'Açık, doğal ve özenli bir Türkçeyle yanıt ver.',
   fa: 'به فارسی معیار، روشن و روان پاسخ بده.',
   sw: 'Jibu kwa Kiswahili sanifu, wazi na chepesi kusoma.',
-  bm: 'Jaabi di bamanankan na, kumasen surun jɛlenw na.',
-  snk: 'Réponds en soninké simple, en phrases courtes.',
   'zh-Hans': '请用规范、清晰、自然的简体中文回答。',
   'zh-Hant': '請用規範、清晰、自然的繁體中文回答。',
   ru: 'Отвечай на ясном литературном русском языке.',
@@ -77,9 +75,6 @@ const REPONSE = {
   nl: 'Antwoord in helder Standaardnederlands, natuurlijk in Nederland en in Vlaanderen.',
   it: 'Rispondi in un italiano chiaro e curato.'
 };
-// Bambara et soninké : mieux vaut un terme arabe et son équivalent français qu'un mot inventé
-const PRUDENCE = c => (N.LANGUES[c].etat === 'ebauche' ? `
-- Écris avec l'orthographe officielle (ɛ, ɔ, ɲ, ŋ). Quand tu n'es pas certain d'un mot, surtout religieux, garde le terme arabe et ajoute le français entre parenthèses. N'invente jamais un mot. Si tu ne peux pas écrire une idée correctement dans cette langue, écris-la en français.` : '');
 const TERMES = ['obligatoire', 'recommande', 'permis', 'deconseille', 'interdit', 'authentique', 'bon', 'faible', 'verset', 'sourate', 'hadith', 'chaine', 'rapporteur', 'compagnon', 'ecole', 'savant', 'priere', 'invocation'];
 
 // La flèche d'une chaîne pointe vers celui qui a consigné le hadith, comme sur les fiches (contenus.js)
@@ -93,7 +88,7 @@ async function langueDe(c) {
     texte: `LANGUE DE LA RÉPONSE : ${nom}
 ${REPONSE[c]}
 - Toute la réponse est dans cette langue : phrases, titres, libellés, phrase finale et message de refus. Seuls les textes arabes cités restent en arabe.
-- La question peut être écrite dans une autre langue ou une autre écriture : comprends-la, cherche dans tes sources arabes, puis explique naturellement dans la langue demandée, sans calquer le français.${mots}${PRUDENCE(c)}`
+- La question peut être écrite dans une autre langue ou une autre écriture : comprends-la, cherche dans tes sources arabes, puis explique naturellement dans la langue demandée, sans calquer le français.${mots}`
   };
 }
 

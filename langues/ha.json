@@ -3,6 +3,7 @@
  "langL": "Harshe",
  "langChercher": "Nemo harshe",
  "langRien": "Babu harshen da ya dace.",
+ "langRetiree": "Ba a ƙara ba da wannan harshe. Zaɓi harshenka.",
  "langues": {
   "fr": "Faransanci",
   "en": "Turanci",
@@ -18,8 +19,6 @@
   "tr": "Turkanci",
   "fa": "Farisanci",
   "sw": "Swahili",
-  "bm": "Bambara",
-  "snk": "Soninke",
   "zh-Hans": "Sinanci (sauƙaƙaƙƙe)",
   "zh-Hant": "Sinanci (na gargajiya)",
   "ru": "Rashanci",
@@ -484,7 +483,35 @@
   "savEdition": "An ƙidaya ayoyi bisa ruwayar Hafs (mushafin Madina).",
   "absente": "Babu wata fassarar ma'anonin ayoyi da aka wallafa kuma aka ba da izininta a nan da {l}. Ku zaɓi wata fassara.",
   "consulter": "Karanta fassarar {l} a QuranEnc.com",
-  "remplace": "Babu fassara mai izini da {l} tukuna: an ba da ma'anar da {m}."
+  "remplace": "Babu fassara mai izini da {l} tukuna: an ba da ma'anar da {m}.",
+  "son": {
+   "fermer": "Dakatar da sauraro",
+   "lecteur": "Na'urar sauti",
+   "ecouter": "Saurari wannan aya",
+   "lire": "Kunna",
+   "suspendre": "Dakata",
+   "continuer": "Ci gaba",
+   "precedent": "Ta baya",
+   "suivant": "Ta gaba",
+   "relire": "Sake ji",
+   "reglages": "Saituna",
+   "mode": "Abin da kake ji",
+   "bi": "Larabci sannan fassara",
+   "ar": "Larabci",
+   "tr": "Fassara",
+   "pause": "Dakatawa bayan kowace aya",
+   "vitesse": "Gudu",
+   "revenir": "Koma ga ayar da ake ji",
+   "recitation": "Karatu",
+   "sans": "Babu tabbataccen rikodin wannan fassara ({l}) tukuna. Za ka iya karanta rubutun.",
+   "absent": "Babu sautin wannan aya.",
+   "enArabe": "Saurari karatun Larabci",
+   "attente": "An dakata domin ka sake karantawa.",
+   "fin": "Ƙarshen Alƙur'ani.",
+   "creditAr": "Karatun {n}, ruwayar Hafs. Tushe: {s}",
+   "creditTr": "Fassarar {t}, sigar {v}. Tushe: {s}",
+   "narrateur": "Mai karantawa: {n}."
+  }
  },
  "rites": {
   "titre": "Hajji da Umara"

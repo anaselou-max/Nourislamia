@@ -11,14 +11,13 @@
     "translation": "/langues/%two_letters_code%.json",
     "type": "json",
     "skip_untranslated_strings": true,
-    "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant", "snk": "snk" } }
+    "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
   },
   {
     "source": "/contenus/fr.json",
     "translation": "/contenus/%two_letters_code%.json",
     "type": "json",
     "skip_untranslated_strings": true,
-    "excluded_target_languages": ["bm", "snk"],
     "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
   },
   {
@@ -26,7 +25,6 @@
     "translation": "/contenus/fiches/%two_letters_code%.json",
     "type": "json",
     "skip_untranslated_strings": true,
-    "excluded_target_languages": ["bm", "snk"],
     "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
   },
   {
@@ -34,7 +32,6 @@
     "translation": "/assets/rites/%two_letters_code%.json",
     "type": "json",
     "skip_untranslated_strings": true,
-    "excluded_target_languages": ["bm", "snk"],
     "languages_mapping": { "two_letters_code": { "es-419": "es", "pt-BR": "pt", "ur-PK": "ur", "zh-CN": "zh-Hans", "zh-TW": "zh-Hant" } }
   }
 ]

@@ -1,0 +1,82 @@
+{
+ "traductions": {
+  "fr": {
+   "cle": "french_rashid",
+   "adresse": "https://d.quranenc.com/data/audio/french_rashid/{n}.mp3",
+   "source": "QuranEnc.com",
+   "lien": "https://quranenc.com/en/audio",
+   "langue": "fr",
+   "version": "1.0.6",
+   "absents": [],
+   "verifie": "2026-12-25"
+  },
+  "pt": {
+   "cle": "portuguese_nasr",
+   "adresse": "https://d.quranenc.com/data/audio/portuguese_nasr/{n}.mp3",
+   "source": "QuranEnc.com",
+   "lien": "https://quranenc.com/en/audio",
+   "langue": "pt",
+   "version": "1.4.1",
+   "absents": [],
+   "verifie": "2026-12-25"
+  },
+  "nl": {
+   "cle": "dutch_center",
+   "adresse": "https://d.quranenc.com/data/audio/dutch_center/{n}.mp3",
+   "source": "QuranEnc.com",
+   "lien": "https://quranenc.com/en/audio",
+   "langue": "nl",
+   "version": "2.0.10",
+   "absents": [],
+   "verifie": "2026-12-25"
+  },
+  "fa": {
+   "cle": "persian_ih",
+   "adresse": "https://d.quranenc.com/data/audio/persian_ih/{n}.mp3",
+   "source": "QuranEnc.com",
+   "lien": "https://quranenc.com/en/audio",
+   "langue": "fa",
+   "version": "1.1.3",
+   "absents": [],
+   "verifie": "2026-12-25"
+  },
+  "zh-Hans": {
+   "cle": "chinese_suliman",
+   "adresse": "https://d.quranenc.com/data/audio/chinese_suliman/{n}.mp3",
+   "source": "QuranEnc.com",
+   "lien": "https://quranenc.com/en/audio",
+   "langue": "cmn",
+   "version": "1.0.8",
+   "absents": [],
+   "verifie": "2026-12-25"
+  },
+  "en": {
+   "cle": "english_saheeh",
+   "adresse": "https://everyayah.com/data/English/Sahih_Intnl_Ibrahim_Walk_192kbps/{n}.mp3",
+   "langue": "en",
+   "narrateur": "Ibrahim Walk",
+   "source": "EveryAyah.com",
+   "lien": "https://everyayah.com",
+   "version": "1.1.2",
+   "absents": [
+    "082011"
+   ],
+   "verifie": "2026-12-25"
+  }
+ },
+ "recitation": {
+  "id": 6,
+  "nom": {
+   "ar": "محمود خليل الحصري",
+   "autres": "Mahmoud Khalil Al-Husary"
+  },
+  "style": "murattal",
+  "riwaya": "hafs",
+  "adresse": "https://mirrors.quranicaudio.com/everyayah/Husary_64kbps/{n}.mp3",
+  "absents": [],
+  "controles": 345,
+  "source": "Quran Foundation",
+  "lien": "https://quran.com/reciters/6",
+  "verifie": "2026-12-25"
+ }
+}

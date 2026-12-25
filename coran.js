@@ -1,6 +1,7 @@
 // coran.js — Lecteur du Coran : le livre en volume, la traduction de la page et l'explication des savants.
 // Chargé seulement quand on ouvre le Coran. Le texte arabe est contrôlé (empreinte SHA-256) avant d'être affiché.
 import './langues.js';
+import { creerLecture, piste, MODES, VITESSES } from './coran-voix.js';
 import { composer, dessiner, reliure, garde, toucher, bandes, POLICE, COUV, PAPIER } from './coran-page.js';
 
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_coran', PAGES = 604, PAR_BLOC = 20;
@@ -15,7 +16,9 @@ const icone = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
 const ICONES = {
   fermer: icone('<path d="M6 6l12 12M18 6 6 18"/>'), liste: icone('<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'),
   langue: icone('<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>'), livres: icone('<path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/>'),
-  gauche: icone('<path d="m15 5-7 7 7 7"/>'), droite: icone('<path d="m9 5 7 7-7 7"/>'), loupe: icone('<path d="m21 21-4.3-4.3"/><circle cx="11" cy="11" r="7.5"/>')
+  gauche: icone('<path d="m15 5-7 7 7 7"/>'), droite: icone('<path d="m9 5 7 7-7 7"/>'), loupe: icone('<path d="m21 21-4.3-4.3"/><circle cx="11" cy="11" r="7.5"/>'),
+  son: icone('<path d="M4 9.5v5h3.5L12 18.500V5.500L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>'), reglages: icone('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>'),
+  lire: icone('<path d="M8 5.500v13l10.500-6.500z" fill="currentColor"/>'), suspendre: icone('<path d="M8.500 6v12M15.500 6v12" stroke-width="3.200"/>'), avant: icone('<path d="M18 6v12l-9-6zM6 6v12"/>'), apres: icone('<path d="M6 6v12l9-6zM18 6v12"/>'), relire: icone('<path d="M4.500 12a7.500 7.500 0 1 0 2.600-5.700M4.500 4v4.500H9"/>')
 };
 
 // ── DONNÉES ───────────────────────────────────────
@@ -52,6 +55,9 @@ const premierDe = page => (page > PAGES ? 6236 : index.premiers[page - 1]);
 const prets = {};
 const unefois = (cle, faire) => (prets[cle] ||= faire().catch(e => { delete prets[cle]; throw e; }));
 const donnees = () => unefois('index', async () => { index = await lire('index.json'); let n = 0; debuts = index.sourates.map(s => (n += s.v) - s.v); });
+// Les enregistrements contrôlés. Sans ce fichier, le livre se lit comme avant, sans bouton d'écoute.
+let voix = null;
+const sons = () => unefois('sons', async () => { voix = await lire('voix.json'); });
 const police = () => unefois('police', async () => document.fonts.add(await new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`).load()));
 // Les matières photographiées du livre ne bloquent jamais l'ouverture
 const image = f => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = new URL('assets/livre/' + f, BASE).href; });
@@ -74,7 +80,7 @@ function nommer(i, langue) {
   return Array.isArray(l) ? { nom: l[i - 1][0], sens: l[i - 1][1] } : l === 'ar' ? { nom: n[0], sens: '' } : { nom: n[1], sens: n[RANG_NOM[l] || 2] };
 }
 // Police, sommaire et moteur du livre. Peut être appelé en avance, dès que le doigt approche du bouton.
-export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), style(), noms(langue), matieres()]);
+export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), style(), noms(langue), matieres(), sons().catch(() => {})]);
 
 // Le livre fermé qui pivote dans la fiche « Coran & Tafsir ». L'image fixe est déjà là : elle reste seule si la 3D n'est pas possible ou pas souhaitée.
 export async function vitrine(hote, options = {}) {
@@ -94,7 +100,7 @@ const auteur = (l, langue) => (l === langue && index.traductions[l].local) || in
 const sensEdition = l => (N.rtl(l) || l === 'nqo' ? 'rtl' : 'ltr');
 const nomEdition = (l, L) => { const propre = N.LANGUES[l]?.nom || NKO.nom, ici = L.langues[l] || NKO.traduit; return propre.toLowerCase() === ici.toLowerCase() ? ici : `${ici} (\u2068${propre}\u2069)`; };
 // Adresse du passage chez QuranEnc, dans la langue du lecteur quand leur site l'a
-const SITE = { ms: 'id', ru: 'en', bm: 'fr', snk: 'fr', 'zh-Hans': 'zh', 'zh-Hant': 'zh' };
+const SITE = { ms: 'id', ru: 'en', 'zh-Hans': 'zh', 'zh-Hant': 'zh' };
 const adresse = (l, langue, lieu = '') => `https://quranenc.com/${SITE[langue] || langue}/browse/${N.LANGUES[l]?.consulter || index.traductions[l].cle}${lieu}`;
 // Pour une citation : l'édition de la langue ; si elle n'existe pas, celle que le lecteur a choisie, sinon la première langue de secours
 const editionDe = langue => [N.LANGUES[langue].coran, souvenir().l, ...N.LANGUES[langue].secours, 'en'].find(x => index.traductions[x]);
@@ -204,12 +210,12 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   autour.forEach(e => { e.inert = true; });
   const teinte = document.querySelector('meta[name=theme-color]'), couleur = teinte?.content; if (teinte) teinte.content = '#E9E4D9';
 
-  let livre = null, toile = null, format = null, observateur = null, vie = null, page = borne(garder.p | 0 || 1, 1, PAGES), vue = '', haut = false, choisi = -1, fini = false, mises = new Map(), visite = !!ou;      // visite : ouvert depuis une citation, le marque-page du lecteur ne bouge pas
+  let livre = null, toile = null, format = null, observateur = null, vie = null, page = borne(garder.p | 0 || 1, 1, PAGES), vue = '', haut = false, choisi = -1, hs = 0, fini = false, mises = new Map(), visite = !!ou;      // visite : ouvert depuis une citation, le marque-page du lecteur ne bouge pas
   const $ = s => R.querySelector(s), arabe = i => index.sourates[i - 1].n[0], ici = i => nommer(i, langue), titreDe = i => (langue === 'ar' ? 'سورة ' : '') + ici(i).nom;
 
   function fermer() {
     if (fini) return; fini = true;
-    removeEventListener('popstate', retour); removeEventListener('keydown', touche, true); observateur?.disconnect(); arretSavants?.abort(); vie?.abort();
+    removeEventListener('popstate', retour); removeEventListener('keydown', touche, true); observateur?.disconnect(); arretSavants?.abort(); vie?.abort(); son.arreter();
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); if (teinte) teinte.content = couleur;
     setTimeout(() => { livre?.dispose(); R.remove(); E = null; }, 260);
     if (history.state?.coran) history.back();
@@ -241,16 +247,17 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
       <p class="cr-geste">${esc(t.geste)}</p>
       <nav class="cr-bas"><button class="cr-plein" data-cr="traduire" aria-expanded="false">${ICONES.langue}<span>${esc(t.traduire)}</span></button><button class="cr-clair" data-cr="savants" aria-expanded="false">${ICONES.livres}<span>${esc(t.savants)}</span></button></nav>
       <section class="cr-panneau" aria-labelledby="crTitre" inert><div class="cr-ptete"><button class="cr-poignee" data-cr="taille" aria-label="${esc(t.taille)}"></button><h2 id="crTitre" tabindex="-1"></h2><div class="cr-outils"></div><button class="cr-b" data-cr="masquer">${esc(t.masquer)}</button></div><div class="cr-corps"></div></section>
+      ${voix ? cadreSon() : ''}
       <div class="cr-texte" lang="ar" dir="rtl"></div>`;
     monter(false); observateur = new ResizeObserver(ajuster); observateur.observe(R);
-    gestes($('.cr-scene')); tirer($('.cr-ptete'));
+    E.son = $('.cr-son'); if (E.son) observateur.observe(E.son); gestes($('.cr-scene')); tirer($('.cr-ptete'));
     $('.cr-corps').addEventListener('scroll', suivreLecture, { passive: true });
     livre.arriver(); $('[data-cr=ouvrir]').focus({ preventScroll: true });
     if (cible !== null) { ou = ''; ouvrir(page).then(() => { if (!fini && livre.ouvert) choisir(cible, true); }, () => {}); }
   }
   function panne(e) {
     if (fini) return; console.error('[coran]', e);
-    livre?.dispose(); livre = toile = null; observateur?.disconnect(); arretSavants?.abort(); vue = ''; choisi = -1; E.ouvre = 0; R.className = 'cr vu';
+    livre?.dispose(); livre = toile = null; observateur?.disconnect(); arretSavants?.abort(); son.arreter(); vue = ''; choisi = -1; E.ouvre = 0; E.son = null; R.className = 'cr vu';
     R.innerHTML = `<div class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;padding:32px;text-align:center"><p>${esc(e.altere ? t.altere : t.panne)}</p><button data-cr="relancer" style="min-height:48px;padding:0 22px;border:0;border-radius:10px;background:#32665C;color:#fff">${esc(t.encore)}</button><button data-cr="fermer" style="min-height:44px;padding:0 16px;border:0;background:none">${esc(t.fermer)}</button></div>`;
     $('button').focus();
   }
@@ -261,14 +268,15 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     const l = R.clientWidth, h = R.clientHeight, cote = l >= 900 || (l > h && h < 560), double = l >= 1180 && l / h > 1.2 && h >= 560;
     const hb = $('.cr-haut').offsetHeight, bb = cote ? 22 : $('.cr-bas').offsetHeight;
     const H = double || cote ? 1420 : Math.round(borne((h - hb - bb) / l * 1030 - 12, 1380, 1750));
-    return { l, h, cote, double, H, hb, bb };
+    hs = E.son?.hidden === false ? E.son.offsetHeight - ($('.cs-reglages').offsetHeight || 0) : 0;      // hauteur du mini-lecteur, réglages fermés ; elle ne change pas la mise en page du livre
+    R.style.setProperty('--son', hs + 'px'); return { l, h, cote, double, H, hb, bb: cote ? bb : bb + hs, hs };
   }
   function marges(f) {
     if (!livre?.ouvert && !E.ouvre) {
       const s = $('.cr-seuil');
       return f.cote ? { haut: f.hb, bas: 24, gauche: rtl ? 0 : s.offsetWidth, droite: rtl ? s.offsetWidth : 0 } : { haut: f.hb, bas: s.offsetHeight, gauche: 0, droite: 0 };
     }
-    const p = f.cote && vue ? $('.cr-panneau').offsetWidth + 16 : 0, bord = !f.cote ? 0 : f.h < 560 ? 12 : 74;
+    const p = f.cote && (vue || f.hs) ? $('.cr-panneau').offsetWidth + 16 : 0, bord = !f.cote ? 0 : f.h < 560 ? 12 : 74;
     return { haut: f.hb, bas: f.bb, gauche: bord + (rtl ? p : 0), droite: bord + (rtl ? 0 : p), mini: f.cote ? (f.double ? 300 : Math.min(400, f.l * .5)) : 300 };
   }
   function miseEnPage(ctx, n) {
@@ -302,7 +310,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   }
   function ajuster() {
     if (fini || !livre || R.contains(document.activeElement) && document.activeElement.matches('input')) return;      // le clavier est ouvert
-    const f = mesurer(); if (f.l === format.l && f.h === format.h) return;
+    const f = mesurer(); if (f.l === format.l && f.h === format.h && f.hs === format.hs) return;
     if (f.double !== format.double || f.cote !== format.cote || Math.abs(f.H - format.H) > 45) { const o = livre.ouvert || E.ouvre; monter(o); if (vue) placerPanneau(); return; }
     Object.assign(format, f, { H: format.H }); livre.redimensionner(f.l, f.h, marges(f)); placerPanneau(); centrer(); titreVisible();
   }
@@ -331,7 +339,9 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   function tournee() {
     const v = visibles(); page = v[0]; if (!visite) noter({ p: page }); visite = false; if (v.every(n => arrivee('texte', n))) voisins(page); else assurer(page).catch(() => {});
     if (choisi >= 0) { choisi = -1; livre.eclairer(0, null); }
+    const ecoute = son.etat.r; if (ecoute >= 0) { if (conduit) { if (surPage(ecoute)) choisi = ecoute; } else if (!surPage(ecoute)) suivi = false; conduit = false; }
     enHaut(); $('.cr-geste').classList.remove('vu'); situer(); if (vue === 'traduire') traduction(); else if (vue === 'savants') { $('.cr-chips')?.remove(); $('.cr-corps').insertAdjacentHTML('afterbegin', puces(E.savant)); }
+    if (ecoute >= 0) { if (suivi && !vue) eclairerPage(ecoute); revenirVisible(); }
   }
   const sourates = () => { const v = visibles(), a = sourateDe(premierDe(v[0])), b = sourateDe(premierDe(v[v.length - 1] + 1) - 1); return Array.from({ length: b - a + 1 }, (_, i) => a + i); };
   function situer() {
@@ -390,7 +400,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     if (livre.occupe) return;
     const p = livre.point(x, y), m = p && mises.get(p.page), r = m && toucher(m, p.x, p.y);
     if (r?.sourate) return panneau('savants', r.sourate);
-    if (r) { choisir(r.verset, true); return; }
+    if (r) { choisir(r.verset, true); lireAilleurs(r.verset); return; }
     if (x < format.l * .22) livre.tourner(1); else if (x > format.l * .78) livre.tourner(-1);
   }
   function touche(e) {
@@ -406,15 +416,15 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   }
   addEventListener('keydown', touche, true);
   R.addEventListener('click', e => {
-    const b = e.target.closest('[data-cr]'), v = e.target.closest('.cr-v'); if (v && !b) { if (e.target.closest('.cr-note')) return; if (!getSelection().toString()) choisir(+v.dataset.v, true); return; } if (!b) return;
+    const b = e.target.closest('[data-cr]'), v = e.target.closest('.cr-v'); if (v && !b) { if (e.target.closest('.cr-note')) return; if (!getSelection().toString()) { choisir(+v.dataset.v, true); lireAilleurs(+v.dataset.v); } return; } if (!b) return;
     const faire = { fermer, relancer: demarrer, ouvrir: () => ouvrir(), debut: () => ouvrir(1), suivante: () => livre.tourner(1), precedente: () => livre.tourner(-1), masquer: () => panneau(''),
       sourates: () => panneau(vue === 'sourates' ? '' : 'sourates'), traduire: () => panneau(vue === 'traduire' ? '' : 'traduire'), savants: () => panneau(vue === 'savants' ? '' : 'savants', sourates()[0]),
-      taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), edition: () => { noter({ l: b.dataset.l }); $('.cr-outils').innerHTML = ''; return traduction(); }, encoretrad: traduction, encoresavants: () => savants(E.savant) }[b.dataset.cr];
+      taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), edition: () => { noter({ l: b.dataset.l }); $('.cr-outils').innerHTML = ''; editionChangee(); return traduction(); }, encoretrad: traduction, encoresavants: () => savants(E.savant), ...gestesSon(b) }[b.dataset.cr];
     if (faire) Promise.resolve(faire()).catch(() => {});
   });
 
   // ── Panneau ──
-  const BAS = .46; let cache = 0;                          // part du panneau rangée sous l'écran, sur téléphone
+  const bas = () => (hs ? Math.max(.24, .46 - hs / (format.h - format.hb) * .55) : .46); let cache = 0;                          // part du panneau rangée sous l'écran, sur téléphone
   function panneau(v, s) {
     const change = v !== vue; if (vue === 'savants' && v !== 'savants') arretSavants?.abort();
     vue = v; if (change) haut = v === 'sourates' || v === 'savants';
@@ -423,19 +433,19 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     if (v) { p.dataset.vue = v; $('#crTitre').classList.remove('cr-cache'); $('.cr-outils').innerHTML = ''; $('.cr-corps').scrollTop = 0; }
     if (v !== 'traduire') { choisi = -1; livre.eclairer(0, null); }
     placerPanneau(); if (livre.ouvert) livre.redimensionner(format.l, format.h, marges(format), true);
-    if (!v) { livre.decaler(Math.min(livre.decalage, livre.debord)); if (change) $(livre.ouvert ? '[data-cr=traduire]' : '[data-cr=ouvrir]').focus({ preventScroll: true }); return; }
+    if (!v) { livre.decaler(Math.min(livre.decalage, livre.debord)); if (change) $(livre.ouvert ? '[data-cr=traduire]' : '[data-cr=ouvrir]').focus({ preventScroll: true }); if (son.etat.r >= 0) { if (suivi) eclairerPage(son.etat.r); revenirVisible(); } return; }
     if (v === 'traduire') traduction(); else if (v === 'savants') savants(s); else sommaire();
     if (change) $('#crTitre').focus({ preventScroll: true });
   }
   function placerPanneau() {
-    const p = $('.cr-panneau'); p.style.setProperty('--y', !vue ? '100%' : haut ? '0%' : BAS * 100 + '%'); p.classList.toggle('haut', haut);
-    R.style.setProperty('--hb', format.hb + 'px'); p.style.setProperty('--cache', (cache = format.cote || haut ? 0 : Math.round((format.h - format.hb) * BAS)) + 'px');
+    const p = $('.cr-panneau'); p.style.setProperty('--y', !vue ? '100%' : haut ? '0%' : bas() * 100 + '%'); p.classList.toggle('haut', haut);
+    R.style.setProperty('--hb', format.hb + 'px'); p.style.setProperty('--cache', (cache = format.cote || haut ? 0 : Math.round((format.h - format.hb) * bas())) + 'px');
     if (choisi >= 0) recentrer();
   }
   // Sur téléphone, on tire le panneau par son en-tête : en haut pour lire en grand, en bas pour le ranger
   function tirer(z) {
     let q = null;
-    z.addEventListener('pointerdown', e => { if (format.cote || e.target.closest('select,[data-cr=masquer]')) return; q = { id: e.pointerId, y: e.clientY, t: e.timeStamp, b: haut ? 0 : BAS, h: $('.cr-panneau').offsetHeight, d: 0 }; });
+    z.addEventListener('pointerdown', e => { if (format.cote || e.target.closest('select,[data-cr=masquer]')) return; q = { id: e.pointerId, y: e.clientY, t: e.timeStamp, b: haut ? 0 : bas(), h: $('.cr-panneau').offsetHeight, d: 0 }; });
     addEventListener('pointermove', e => { if (!q || e.pointerId !== q.id || fini) return; q.d = e.clientY - q.y; if (Math.abs(q.d) > 6) { $('.cr-panneau').classList.add('tire'); $('.cr-panneau').style.setProperty('--y', borne(q.b + q.d / q.h, 0, 1) * 100 + '%'); } }, { passive: true, signal: vie.signal });
     const muet = x => { x.stopPropagation(); x.preventDefault(); };                       // le geste ne doit pas compter aussi comme un toucher
     const fin = e => {
@@ -459,7 +469,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     if (!$('.cr-outils select')) {
       const tri = editions().map(k => [k, nomEdition(k, L)]).sort((a, b) => (b[0] === langue) - (a[0] === langue) || a[1].localeCompare(b[1], N.LANGUES[langue].loc));
       $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><b aria-hidden="true"></b><select>${l ? '' : `<option value="" selected disabled>${esc(t.langue)}</option>`}${tri.map(([k, n]) => `<option value="${k}"${k === l ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>`;
-      $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); traduction(); };
+      $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); editionChangee(); traduction(); };
     }
     $('.cr-choix b').textContent = l ? L.langues[l] || NKO.traduit : t.langue; titreVisible();  // le nom seul ; la liste donne aussi l'écriture d'origine
     if (!l) { corps.innerHTML = sansEdition(); corps.scrollTop = 0; return; }
@@ -477,13 +487,13 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
         const r = debut + i, s = sourateDe(r), num = r - debuts[s - 1] + 1, [texte, note] = Array.isArray(x) ? x : [x]; let w = r; if (groupe) while (textes[w - debut + 1] === x) w++;
         const au = num + w - r, lu = lier(esc(texte)).replace(/^(\d+)[.,] /, (m, c) => (+c === num ? '' : m));                 // l'édition espagnole écrit le numéro du verset : il est dans le médaillon
         const n = nommer(s, N.LANGUES[l] ? l : langue); if (num === 1 || (!i && !k)) h += `<h3>${esc((l === 'ar' ? 'سورة ' : '') + n.nom)}${n.sens ? `<small>${esc(n.sens)}</small>` : ''}</h3>`;
-        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: chiffre(w > r ? num + '-' + au : num) }))}">${N.chiffres(l, num)}${w > r ? '<i></i>' + N.chiffres(l, au) : ''}</button><div><p>${lu}</p>${note ? `<details class="cr-note"><summary lang="${langue}" dir="${R.dir}">${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}<small><bdi>${signature}</bdi></small></details>` : ''}</div></article>`;
+        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: chiffre(w > r ? num + '-' + au : num) }))}">${N.chiffres(l, num)}${w > r ? '<i></i>' + N.chiffres(l, au) : ''}</button><div><p>${lu}</p>${voix ? `<button class="cr-ecoute" data-cr="ecouter" data-v="${r}" lang="${langue}" dir="${R.dir}">${ICONES.son}<span>${esc(t.son.ecouter)}</span><span class="cr-cache"> ${chiffre(num)}</span></button>` : ''}${note ? `<details class="cr-note"><summary lang="${langue}" dir="${R.dir}">${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}<small><bdi>${signature}</bdi></small></details>` : ''}</div></article>`;
       });
     });
     const debut = premierDe(v[0]), s = sourateDe(debut);
     corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensEdition(l)}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: `\u2068${auteur(l, langue)}\u2069` }))}<br>${dire(esc(t.source), { s: dire(esc(t.edition), { s: `<a href="${adresse(l, langue, `/${s}/${debut - debuts[s - 1] + 1}`)}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
     corps.scrollTop = 0; const p = premierDe(v[0]), fin = premierDe(v[v.length - 1] + 1);
-    choisir(choisi >= p && choisi < fin ? choisi : p, choisi > p && choisi < fin);
+    choisir(choisi >= p && choisi < fin ? choisi : p, choisi > p && choisi < fin); marquer();
   }
   // Quand la place manque à côté du choix de la langue, le numéro de page n'est plus écrit que dans la barre du haut
   function titreVisible() { const h = $('#crTitre'), serre = e => e && e.scrollWidth > e.clientWidth; h.classList.remove('cr-cache'); h.classList.toggle('cr-cache', vue === 'traduire' && (serre(h) || serre($('.cr-choix b')))); }
@@ -494,22 +504,23 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     choisi = r;
     if (vue !== 'traduire') { if (vue === 'savants' && !format.cote) return; panneau('traduire'); return; }
     R.querySelectorAll('.cr-v.on').forEach(e => e.classList.remove('on')); const a = article(r), l = plage(r); a?.classList.add('on');
-    if (a && defiler) { const c = $('.cr-corps'); muet = performance.now() + 700; c.scrollTo({ top: a.offsetTop - (c.clientHeight - cache) * .12, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+    if (a && defiler) { const c = $('.cr-corps'); muet = performance.now() + 700; c.scrollTo({ top: a.offsetTop - (c.clientHeight - cache - sousSon()) * .12, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
     livre.eclairer(p, bandes(m, ...l), l); recentrer();
   }
   let muet = 0, trame = 0;
   function suivreLecture() {
     if (vue !== 'traduire' || trame || performance.now() < muet) return;
     trame = requestAnimationFrame(() => {
-      trame = 0; const c = $('.cr-corps'), max = c.scrollHeight - c.clientHeight, vu = c.clientHeight - cache; if (vue !== 'traduire' || max < 4) return;
+      trame = 0; const c = $('.cr-corps'), max = c.scrollHeight - c.clientHeight, vu = c.clientHeight - cache - sousSon(); if (vue !== 'traduire' || max < 4) return;
       const ligne = c.scrollTop + vu * borne(.12 + .8 * (c.scrollTop / max), 0, 1), l = [...c.querySelectorAll('.cr-v')], a = l.find(e => e.offsetTop + e.offsetHeight > ligne) || l[l.length - 1];
       if (a && a !== article(choisi)) choisir(+a.dataset.v, false);
+      if (son.etat.r >= 0) { const e = article(son.etat.r); suivi = !!e && e.offsetTop < c.scrollTop + vu && e.offsetTop + e.offsetHeight > c.scrollTop; revenirVisible(); }
     });
   }
   // Sur téléphone, la page glisse pour garder le verset choisi au-dessus du panneau
   function recentrer() {
     if (format.cote || !livre.ouvert || vue !== 'traduire') { if (livre.debord > 2 && choisi >= 0) viserVerset(format.hb, format.h - format.bb); return; }
-    if (haut) return; viserVerset(format.hb, format.hb + (format.h - format.hb) * BAS);
+    if (haut) return; viserVerset(format.hb, format.hb + (format.h - format.hb) * bas());
   }
   function viserVerset(a, b) {
     const m = mises.get(visibles().find(n => choisi >= premierDe(n) && choisi < premierDe(n + 1))), z = m && bandes(m, ...plage(choisi)); if (!z?.length) return;
@@ -517,6 +528,87 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     const libre = b < format.h - format.bb - 2, basPage = format.hb + (format.h - format.hb - format.bb) / 2 + format.H / 2 * u;
     livre.decaler(borne(base - (a + b) / 2, -livre.debord, Math.max(livre.debord, basPage - b + 14)), libre);
   }
+
+  // ── Écoute ── le mini-lecteur, sous la page ou sous la traduction ; le moteur est dans coran-voix.js
+  let suivi = true, conduit = false;                       // suivi : la page accompagne la lecture ; conduit : c'est la lecture, et non le lecteur, qui tourne la page
+  const audio = document.createElement('audio'), sousSon = () => (format.cote ? 0 : hs); audio.preload = 'auto';
+  const versetDe = r => { const s = sourateDe(r); return { s, a: r - debuts[s - 1] + 1 }; }, surPage = r => visibles().includes(pageDe(r));
+  const adresseSon = (genre, r) => (genre === 'ba' ? piste(voix, 'ar', { s: 1, a: 1 }) : piste(voix, genre, versetDe(r), langueTrad(), index.traductions[langueTrad()]));
+  // L'édition affichée a-t-elle un enregistrement ? En arabe, le panneau montre un tafsir : le verset, lui, s'entend dans la récitation
+  const lisible = () => { const l = langueTrad(), e = index.traductions[l], x = voix?.traductions[l]; return !!(e && x && x.cle === e.cle && x.version === e.version); }, modeVoulu = () => (langueTrad() === 'ar' ? 'ar' : MODES.includes(garder.m) ? garder.m : 'bi');
+  const son = creerLecture({ audio, verset: versetDe, adresse: adresseSon, sur: montrerSon, mode: 'bi', pause: !!garder.pv, vitesse: VITESSES.includes(garder.vi) ? garder.vi : 1 });
+  function ecouter(r) {
+    suivi = true; if (son.etat.mode !== modeVoulu() && !arabeSeul()) son.choisirMode(modeVoulu());
+    if (son.etat.mode !== 'ar' && !lisible()) son.annoncer(r); else son.ecouter(r);
+  }
+  const arabeSeul = () => E.arabe === langueTrad() && !lisible();      // le lecteur a choisi la récitation, faute d'enregistrement dans cette langue
+  const deplacer = d => { const r = son.etat.r + d; if (r < 0 || r > 6235) return; suivi = true; son.etat.mode !== 'ar' && !lisible() ? son.annoncer(r) : d > 0 ? son.suivant() : son.precedent(); };
+  function editionChangee() { if (son.etat.r < 0) return; if (!arabeSeul() && son.etat.mode !== modeVoulu()) { const m = modeVoulu(), e = son.etat; if (m === 'ar' || lisible() || e.genre === 'ar') son.choisirMode(m); } son.changerEdition(); }
+  const nomTrad = l => L.langues[l] || NKO.traduit;
+  function cadreSon() {
+    const x = t.son, b = (cr, icone, mot, c = '') => `<button class="cs-b ${c}" data-cr="${cr}">${icone}<span>${esc(mot)}</span></button>`;
+    return `<section class="cr-son" role="region" aria-label="${esc(x.lecteur)}" hidden>
+      <button class="cs-revenir" data-cr="sonRevenir" hidden>${esc(x.revenir)}</button>
+      <div class="cs-reglages" id="csReglages" hidden></div>
+      <div class="cs-tete"><p class="cs-ou"><strong></strong></p><button class="cr-b cs-regler" data-cr="sonRegler" aria-expanded="false" aria-controls="csReglages">${ICONES.reglages}<span>${esc(x.reglages)}</span></button><button class="cr-b" data-cr="sonFermer" aria-label="${esc(x.fermer)}">${ICONES.fermer}</button><p class="cs-quoi" role="status"></p></div>
+      <div class="cs-avis" role="status" hidden></div>
+      <div class="cs-barre" dir="ltr">${b('sonAvant', ICONES.avant, x.precedent)}${b('sonLire', ICONES.lire, x.lire, 'cs-lire')}${b('sonApres', ICONES.apres, x.suivant)}${b('sonRelire', ICONES.relire, x.relire)}</div></section>`;
+  }
+  const gestesSon = b => ({
+    ecouter: () => ecouter(+b.dataset.v), sonLire: () => son.basculer(), sonAvant: () => deplacer(-1), sonApres: () => deplacer(1), sonRelire: () => { suivi = true; son.etat.mode !== 'ar' && !lisible() ? son.annoncer(son.etat.r) : son.reecouter(); },
+    sonEncore: () => son.reessayer(), sonArabe: () => { E.arabe = langueTrad(); const r = son.etat.r; son.choisirMode('ar'); if (son.etat.etat === 'absent' || son.etat.genre !== 'ar') son.ecouter(r); }, sonRevenir: () => { suivi = true; accompagner(son.etat.r); revenirVisible(); },
+    sonFermer: () => { regler(false); son.arreter(); }, sonRegler: () => regler($('.cs-reglages').hidden),
+    sonMode: () => { E.arabe = null; noter({ m: b.dataset.m }); son.choisirMode(b.dataset.m); }, sonPause: () => { noter({ pv: !son.etat.pause }); son.pause = !son.etat.pause; }, sonVitesse: () => { noter({ vi: +b.dataset.vi }); son.vitesse = +b.dataset.vi; }
+  });
+  function regler(oui) { const z = E.son && $('.cs-reglages'); if (!z) return; z.hidden = !oui; $('.cs-regler').setAttribute('aria-expanded', oui); if (oui) reglages(); }
+  function reglages() {
+    const z = $('.cs-reglages'); if (!E.son || z.hidden) return; const x = t.son, e = son.etat, l = langueTrad(), info = index.traductions[l], v = voix.traductions[l], q = voix.recitation, actif = z.contains(document.activeElement) && document.activeElement.dataset;
+    const lien = o => `<a href="${o.lien}" target="_blank" rel="noopener">${esc(o.source)}</a>`, choix = MODES.filter(m => m === 'ar' || l !== 'ar');
+    z.innerHTML = `<h3>${esc(x.mode)}</h3><div class="cs-choix">${choix.map(m => `<button data-cr="sonMode" data-m="${m}" aria-pressed="${e.mode === m}"${m !== 'ar' && !lisible() ? ' disabled' : ''}>${esc(x[m])}</button>`).join('')}</div>
+      ${l === 'ar' || lisible() ? '' : `<p>${esc(dire(x.sans, { l: nomTrad(l) }))}</p>`}
+      <button class="cs-bascule" data-cr="sonPause" role="switch" aria-checked="${e.pause}"><span>${esc(x.pause)}</span><i></i></button>
+      <h3>${esc(x.vitesse)}</h3><div class="cs-choix" dir="ltr">${VITESSES.map(k => `<button data-cr="sonVitesse" data-vi="${k}" aria-pressed="${e.vitesse === k}">×${N.nombre(langue, k)}</button>`).join('')}</div>
+      <p class="cs-credit">${dire(esc(x.creditAr), { n: `<bdi>${esc(langue === 'ar' ? q.nom.ar : q.nom.autres)}</bdi>`, s: lien(q) })}${l !== 'ar' && lisible() ? `<br>${dire(esc(x.creditTr), { t: `<bdi>${esc(auteur(l, langue))}</bdi>`, v: esc(info.version), s: lien(v) })}${v.narrateur ? ' ' + dire(esc(x.narrateur), { n: `<bdi>${esc(v.narrateur)}</bdi>` }) : ''}` : ''}</p>`;
+    if (actif?.cr) [...z.querySelectorAll('button')].find(b => b.dataset.cr === actif.cr && b.dataset.m === actif.m && b.dataset.vi === actif.vi)?.focus({ preventScroll: true });
+  }
+  let entendu = -1;
+  function montrerSon(e) {
+    if (!E?.son || fini) return; const x = t.son, vif = e.r >= 0, change = E.son.hidden === vif;
+    R.classList.toggle('ecoute', vif);
+    if (change) { if (!vif && E.son.contains(document.activeElement)) (vue ? $('#crTitre') : $('[data-cr=traduire]')).focus({ preventScroll: true }); E.son.hidden = !vif; ajuster(); }
+    marquer(); if (!vif) { entendu = -1; if (!vue && livre) { choisi = -1; livre.eclairer(0, null); } return seance(e); }
+    const { s, a } = versetDe(e.r), l = langueTrad(), titre = `${ici(s).nom} · ${dire(t.verset, { a })}`, q = voix.recitation;
+    const quoi = e.basmala ? (R.dir === 'rtl' ? 'البسملة' : 'Basmala') : e.genre === 'ar' ? `${x.recitation} · ${langue === 'ar' ? q.nom.ar : q.nom.autres}` : `${x.tr} · ${nomTrad(l)}`;
+    const ecrire = (n, v) => { if (n.textContent !== v) n.textContent = v; }; ecrire($('.cs-ou strong'), titre); ecrire($('.cs-quoi'), e.etat === 'attente' ? x.attente : e.etat === 'fin' ? x.fin : e.etat === 'charge' ? `${quoi} …` : quoi);
+    const joue = ['joue', 'charge', 'respire'].includes(e.etat), b = $('.cs-lire'), mot = joue ? x.suspendre : e.etat === 'attente' ? x.continuer : x.lire;
+    if (b.dataset.mot !== mot) { b.dataset.mot = mot; b.innerHTML = (joue ? ICONES.suspendre : ICONES.lire) + `<span>${esc(mot)}</span>`; } E.son.dataset.etat = e.etat;
+    $('[data-cr=sonAvant]').disabled = e.r === 0; $('[data-cr=sonApres]').disabled = e.r === 6235;
+    const petit = (cr, m) => `<button class="cr-petit" data-cr="${cr}">${esc(m)}</button>`, sans = e.genre === 'tr' && !lisible();
+    E.son.classList.toggle('sans', e.etat === 'absent' && sans);
+    const avis = { absent: `<p>${esc(sans ? dire(x.sans, { l: nomTrad(l) }) : x.absent)}</p>${sans ? '' : petit('sonEncore', t.encore)}${e.genre === 'tr' ? petit('sonArabe', x.enArabe) : ''}`, panne: `<p>${esc(t.panne)}</p>${petit('sonEncore', t.encore)}`}[e.etat] || '';
+    const z = $('.cs-avis'); if (z.dataset.x !== avis) { z.dataset.x = avis; z.innerHTML = avis; z.hidden = !avis; ajuster(); }
+    reglages(); if (e.r !== entendu || (joue && suivi && choisi !== e.r)) { entendu = e.r; if (suivi) accompagner(e.r); } revenirVisible(); seance(e, titre, quoi);
+  }
+  // Les commandes de l'écran verrouillé et du casque
+  function seance(e, titre, quoi) {
+    const m = navigator.mediaSession; if (!m) return; try {
+      const actions = { play: () => son.basculer(), pause: () => son.basculer(), previoustrack: () => deplacer(-1), nexttrack: () => deplacer(1) };
+      if (e.r < 0) { m.metadata = null; m.playbackState = 'none'; for (const k in actions) m.setActionHandler(k, null); return; }
+      if (m.metadata?.title !== titre || m.metadata?.artist !== quoi) m.metadata = new MediaMetadata({ title: titre, artist: quoi, album: t.titre }); m.playbackState = ['joue', 'charge', 'respire'].includes(e.etat) ? 'playing' : 'paused'; if (E.seance !== R) { E.seance = R; for (const k in actions) m.setActionHandler(k, actions[k]); }
+    } catch (x) {}
+  }
+  function marquer() { const r = son.etat.r, a = r >= 0 && vue === 'traduire' ? article(r) : null; R.querySelectorAll('.cr-v.entendu').forEach(e => { if (e !== a) e.classList.remove('entendu'); }); a?.classList.add('entendu'); }
+  // Le verset entendu s'éclaire sur la page, sans ouvrir la traduction
+  function eclairerPage(r, essai = 0) {
+    if (fini || vue || r !== son.etat.r) return; const p = pageDe(r), m = mises.get(p); if (!m || !visibles().includes(p)) { if (essai < 8) setTimeout(eclairerPage, 200, r, essai + 1); return; }
+    choisi = r; livre.eclairer(p, bandes(m, r, r), [r, r]); recentrer();
+  }
+  async function accompagner(r) {
+    if (surPage(r)) { if (vue === 'traduire') article(r) && choisir(r, true); else if (!vue) eclairerPage(r); return; }
+    const p = pageDe(r); await assurer(p, true); if (fini || son.etat.r !== r || !suivi || surPage(r)) return; conduit = true; livre.aller(p);
+  }
+  function lireAilleurs(r) { if (son.etat.r >= 0) { suivi = r === son.etat.r; revenirVisible(); } }
+  function revenirVisible() { const b = E?.son && $('.cs-revenir'); if (b) b.hidden = suivi || son.etat.r < 0; }
 
   // ── Sommaire ──
   function sommaire() {

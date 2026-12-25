@@ -3,6 +3,7 @@
  "langL": "Dil",
  "langChercher": "Dil ara",
  "langRien": "Eşleşen dil yok.",
+ "langRetiree": "Bu dil artık sunulmuyor. Dilini seç.",
  "langues": {
   "fr": "Fransızca",
   "en": "İngilizce",
@@ -18,8 +19,6 @@
   "tr": "Türkçe",
   "fa": "Farsça",
   "sw": "Svahilice",
-  "bm": "Bambaraca",
-  "snk": "Soninkece",
   "zh-Hans": "Basitleştirilmiş Çince",
   "zh-Hant": "Geleneksel Çince",
   "ru": "Rusça",
@@ -484,7 +483,35 @@
   "savEdition": "Ayet numaraları Hafs rivayetine (Medine Mushafı) göredir.",
   "absente": "Burada bu dilde ({l}) yayımlanmış ve izinli bir meal yok. Başka bir meal seçin.",
   "consulter": "QuranEnc.com'da bir meal oku ({l})",
-  "remplace": "Bu dilde ({l}) henüz izinli bir meal yok. Anlam şu dilde verilmiştir: {m}."
+  "remplace": "Bu dilde ({l}) henüz izinli bir meal yok. Anlam şu dilde verilmiştir: {m}.",
+  "son": {
+   "fermer": "Dinlemeyi bitir",
+   "lecteur": "Ses oynatıcı",
+   "ecouter": "Bu ayeti dinle",
+   "lire": "Oynat",
+   "suspendre": "Duraklat",
+   "continuer": "Devam et",
+   "precedent": "Önceki",
+   "suivant": "Sonraki",
+   "relire": "Tekrarla",
+   "reglages": "Ayarlar",
+   "mode": "Ne dinliyorsun",
+   "bi": "Arapça, sonra meal",
+   "ar": "Arapça",
+   "tr": "Meal",
+   "pause": "Her ayetten sonra duraklat",
+   "vitesse": "Hız",
+   "revenir": "Dinlenen ayete dön",
+   "recitation": "Tilavet",
+   "sans": "Bu mealin ({l}) doğrulanmış bir kaydı henüz yok. Metni okuyabilirsin.",
+   "absent": "Bu ayetin sesi mevcut değil.",
+   "enArabe": "Arapça tilaveti dinle",
+   "attente": "Yeniden okuyabilmen için duraklatıldı.",
+   "fin": "Kur'an'ın sonu.",
+   "creditAr": "Tilavet: {n}, Hafs rivayeti. Kaynak: {s}",
+   "creditTr": "Meal: {t}, sürüm {v}. Kaynak: {s}",
+   "narrateur": "Seslendiren: {n}."
+  }
  },
  "rites": {
   "titre": "Hac ve Umre"
