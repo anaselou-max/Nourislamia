@@ -86,7 +86,7 @@ const surLePlan = z => {                                   // place un dessin co
   const d = VUE.hauteur / 2 / Math.tan(VUE.fov / 2 * RAD), c = Math.cos(VUE.pente * RAD), s = Math.sin(VUE.pente * RAD), S = ECHELLE, k = PAS;
   return `matrix3d(${[S * k, 0, 0, 0, 0, S * k * c, 0, -k * s / d, 0, 0, 1, 0, 0, S * (VUE.centre * c - z * s), 0, (d - z * c - VUE.centre * s) / d].map(x => +x.toFixed(8)).join()})`;
 };
-const PLANS = { cadran: surLePlan(0), aiguille: surLePlan(.14), lunette: surLePlan(.05) };
+const PLANS = { cadran: surLePlan(0), aiguille: surLePlan(.14), point: surLePlan(.016) };
 const lame = (p, c) => `<polygon points="${p}" fill="${c}"/>`;
 const LARME = GOUTTE.map(c => 'M' + c.map(([x, y]) => `${(x * 500).toFixed(1)} ${(-y * 500).toFixed(1)}`).join('L') + 'Z').join('');
 const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></canvas><i class="qb-couche" style="background-image:url(assets/boussole/kaaba.webp)"></i>
@@ -98,7 +98,7 @@ const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></ca
 // ── ÉCRAN ─────────────────────────────────────────
 export function creerBoussole(hote, { langue, L }) {
   const b = L.boussole, p = L.priere, ch = s => N.chiffres(langue, s), isoler = t => t.replace(/\p{Nd}+°/u, '\u2066$&\u2069'), dire = (t, v) => N.dire(langue, t, v), calme = matchMedia('(prefers-reduced-motion: reduce)');
-  hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${enPhoto()}</div><canvas class="qb-volume" aria-hidden="true"></canvas><div class="qb-lueur" aria-hidden="true"><i style="transform:${PLANS.lunette}"></i></div></div>
+  hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${enPhoto()}</div><canvas class="qb-volume" aria-hidden="true"></canvas><div class="qb-lueur" aria-hidden="true"><i style="transform:${PLANS.point} translateY(-447px)"></i></div></div>
     <div class="qibla-live" id="qiblaLive" role="status" aria-live="polite"></div><div class="qibla-ecart"></div>
     <button class="qibla-activate-btn" type="button" id="qiblaActBtn">🧭 ${esc(b.activate)}</button>
     <div class="qibla-info"></div>`;

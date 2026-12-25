@@ -550,18 +550,14 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .qb-plat .qb-couche{inset:0;width:auto;height:auto;margin:0;background:center/100% 100% no-repeat}
 .qb-cadran{border-radius:50%;background:#EFE6D3}
 .qb-ombre{fill:#2A2418;opacity:.42;filter:blur(5px)}
-.qb-goutte path,.qb-aiguille{transition:fill .25s,filter .25s}
-.ok .qb-goutte path{fill:#2BD08C;stroke:#0B7A50}
-.ok .qb-aiguille{filter:brightness(1.7) saturate(1.2)}
-/* Face à la Qibla : la couronne et le tour du boîtier s'allument en vert, un éclat puis une lumière fixe */
+/* Face à la Qibla : seul le petit point, sous l'anneau, s'allume en vert */
 .qb-lueur{position:absolute;left:50%;top:50%;width:1300px;height:1144px;margin:-572px 0 0 -650px;transform:scale(var(--e,.45));opacity:0;transition:opacity .25s;pointer-events:none}
-.qb-lueur i{position:absolute;left:50%;top:50%;width:1800px;height:1800px;margin:-900px 0 0 -900px;border-radius:50%;background:radial-gradient(circle closest-side,transparent 398px,rgba(38,226,146,.5) 404px,rgba(38,226,146,.42) 496px,rgba(38,226,146,.16) 506px,rgba(38,226,146,.3) 590px,rgba(18,200,120,.95) 604px,rgba(30,208,130,.55) 660px,rgba(30,208,130,.2) 760px,transparent 890px)}
-.ok .qb-lueur{opacity:1;animation:qbEclat .9s ease-out}
-@keyframes qbEclat{0%{opacity:0}22%{opacity:1;filter:brightness(1.35)}48%{opacity:.45}100%{opacity:1}}
+.qb-lueur i{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:radial-gradient(circle closest-side,#D6FFE9 0,#4DF7AE 8px,#19E08B 17px,rgba(25,224,139,.55) 21px,rgba(25,224,139,.2) 36px,transparent 58px)}
+.ok .qb-lueur{opacity:1}
 .qb-volume{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;transition:opacity .3s}
 .qibla-scene.volume .qb-volume{opacity:1}
 .qibla-live{min-height:1.35em;font:600 1.4rem/1.35 var(--kufi);word-spacing:var(--gap);text-wrap:balance}
-.qibla-live.ok{align-self:center;padding:8px 20px;border-radius:14px;background:#0E7A53;color:#fff}
+.qibla-live.ok{color:var(--accent)}
 .qibla-live.err{font:500 1.05rem/1.5 var(--ui);color:var(--error)}
 .qibla-raison{display:block;word-spacing:0;font:500 1rem/1.5 var(--ui);color:var(--error)}
 .qibla-ecart{min-height:1.6em;font-size:1rem;line-height:1.6;color:var(--ink-2);font-variant-numeric:tabular-nums;text-wrap:balance}
