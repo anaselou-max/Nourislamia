@@ -1,4 +1,18 @@
 {
+ "directes": {
+  "ur-jalandhari": {
+   "langue": "ur",
+   "ressource": 234,
+   "cle": "quran.com-234",
+   "version": "",
+   "court": "Jalandhari",
+   "courtLocal": "جالندھری",
+   "nom": "Fateh Muhammad Jalandhari",
+   "local": "مولانا فتح محمد جالندھری",
+   "source": "Quran Foundation",
+   "lien": "https://quran.com/{s}/{a}?translations=234"
+  }
+ },
  "traductions": {
   "fr": {
    "cle": "french_rashid",
@@ -61,6 +75,17 @@
    "absents": [
     "082011"
    ],
+   "verifie": "2026-12-25"
+  },
+  "ur-jalandhari": {
+   "cle": "quran.com-234",
+   "adresse": "https://everyayah.com/data/translations/urdu_shamshad_ali_khan_46kbps/{n}.mp3",
+   "langue": "ur",
+   "narrateur": "Shamshad Ali Khan",
+   "source": "EveryAyah.com",
+   "lien": "https://everyayah.com",
+   "version": "",
+   "absents": [],
    "verifie": "2026-12-25"
   }
  },

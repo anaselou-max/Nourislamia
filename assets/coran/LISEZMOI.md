@@ -31,12 +31,14 @@
 | --- | --- | --- | --- |
 | Arabe | Mahmoud Khalil Al-Husary, murattal, Hafs (récitation 6 du catalogue) | Quran Foundation | 345 contrôlés sur 6 236 : début et fin de chaque sourate, et un verset sur cinquante |
 | `fr`, `pt`, `nl`, `fa`, `zh-Hans` | Lecture publiée par QuranEnc ; lecteur non nommé, voix humaine ou non : non précisé par la source | QuranEnc.com | 6 236 sur 6 236 |
+| `ur-jalandhari` | Shamshad Ali Khan | EveryAyah.com | 6 236 sur 6 236 |
 | `en` | Ibrahim Walk | EveryAyah.com | 6 235 sur 6 236 ; 82:11 manque |
 
 - La voix et le texte ont été comparés par un programme de transcription, sur 17 versets par langue (dont 1:1, 2:1, 9:1, 15:9 et 114:6). Français, anglais, portugais et néerlandais : même texte. Persan et chinois : concordants, mais le programme les entend moins bien ; 2:1 en persan n'a pas pu être comparé. Aucune personne n'a encore tout écouté.
 - En chinois, le premier verset d'une sourate commence par une courte présentation de la sourate et la basmala. L'enregistrement anglais n'indique pas sa révision du texte.
+- Ourdou : aucun enregistrement de Junagarhi, l'édition d'office. Ajout, à la demande du propriétaire, d'un second choix : la traduction de Fateh Muhammad Jalandhari (Quran Foundation, traduction 234), celle que lit Shamshad Ali Khan ; 20 versets comparés par le même programme : c'est bien ce texte, sauf en 1:1, où la voix dit la basmala avec une formule un peu différente (« شروع اللہ کے نام سے ») ; 2:1 et 20:1, trop courts, n'ont pas pu être comparés. Son texte n'est pas dans le dépôt, les conditions l'interdisent : l'app le demande page par page et ne l'enregistre pas. L'adresse sans compte utilisée ici (`api.quran.com`) est annoncée comme abandonnée ; avant ou peu après la mise en ligne, il faudra un compte développeur gratuit et un passage par notre serveur. Ce texte n'a pas de numéro de version et n'est jamais utilisé pour les citations et les PDF.
 - Quran Foundation : écoute directe, récitateur et source nommés, jamais de copie sur un serveur plus d'une semaine.
-- Sans enregistrement de l'édition affichée : es, id, ur, bn, ha, hi, tr, sw, de, nqo. Le livre audio allemand d'IslamHouse (Nail ibn Radhan) est découpé par sourate, pas par verset, et sa révision n'est pas donnée. Une voix de synthèse demanderait un service vocal, sa clé, et l'écoute d'une personne compétente avant publication.
+- Sans enregistrement de l'édition affichée : es, id, ur (Junagarhi), bn, ha, hi, tr, sw, de, nqo. Le livre audio allemand d'IslamHouse (Nail ibn Radhan) est découpé par sourate, pas par verset, et sa révision n'est pas donnée. Une voix de synthèse demanderait un service vocal, sa clé, et l'écoute d'une personne compétente avant publication.
 
 ## Droits
 QuranEnc autorise la reprise gratuite de ces éditions, à l'écran, au partage et dans un document, à cinq conditions que le site respecte : ne rien modifier, nommer le traducteur et QuranEnc.com, écrire le numéro de version, suivre les nouvelles versions, ne rien vendre autour du texte. Seules les éditions que QuranEnc propose elle-même au téléchargement sont reprises.

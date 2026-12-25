@@ -19,6 +19,13 @@ const TRADUCTIONS = {
   en: { cle: 'english_saheeh', adresse: 'https://everyayah.com/data/English/Sahih_Intnl_Ibrahim_Walk_192kbps/{n}.mp3', langue: 'en', narrateur: 'Ibrahim Walk', source: 'EveryAyah.com', lien: 'https://everyayah.com' }
 };
 
+// Éditions lues en direct chez Quran Foundation, à côté de celles rangées dans assets/coran/ : leurs conditions interdisent de recopier le texte dans un dépôt public.
+// ressource : numéro de la traduction dans leur catalogue. Elles n'ont pas de numéro de version. On ne les ajoute que si un enregistrement lit exactement ce texte.
+const DIRECTES = {
+  'ur-jalandhari': { langue: 'ur', ressource: 234, cle: 'quran.com-234', version: '', court: 'Jalandhari', courtLocal: 'جالندھری', nom: 'Fateh Muhammad Jalandhari', local: 'مولانا فتح محمد جالندھری', source: 'Quran Foundation', lien: 'https://quran.com/{s}/{a}?translations=234' }
+};
+TRADUCTIONS['ur-jalandhari'] = { cle: 'quran.com-234', adresse: 'https://everyayah.com/data/translations/urdu_shamshad_ali_khan_46kbps/{n}.mp3', langue: 'ur', narrateur: 'Shamshad Ali Khan', source: 'EveryAyah.com', lien: 'https://everyayah.com' };
+
 const attendre = ms => new Promise(ok => setTimeout(ok, ms));
 async function demander(url, o) {
   for (let essai = 1; ; essai++) {
@@ -32,7 +39,7 @@ async function controler(modele, liste = VERSETS) {
   await Promise.all(Array.from({ length: 32 }, async () => { for (let n; (n = file.shift());) { const r = await demander(modele.replace('{n}', n), { method: 'HEAD' }), t = +r.headers.get('content-length'); if (r.status === 200 && /^audio\//.test(r.headers.get('content-type')) && t > 2000) tailles[n] = t; else absents.push(n); } }));
   return { absents: absents.sort(), tailles };
 }
-const jour = new Date().toISOString().slice(0, 10), sortie = { ...avant, traductions: { ...avant.traductions } };
+const jour = new Date().toISOString().slice(0, 10), sortie = { directes: DIRECTES, ...avant, traductions: { ...avant.traductions } }; sortie.directes = DIRECTES;
 if (!demandees.length || demandees.includes('ar')) {
   const { recitations } = await (await demander(CATALOGUE + 'resources/recitations?language=en')).json(), r = recitations.filter(x => /Husary/.test(x.reciter_name) && !x.style);
   if (r.length !== 1) throw new Error('REFUS : le catalogue ne donne plus une seule récitation murattal de Husary');
@@ -44,7 +51,7 @@ if (!demandees.length || demandees.includes('ar')) {
   console.log('récitation', liste.length, 'contrôlés,', absents.length, 'absents');
 }
 for (const [l, t] of Object.entries(TRADUCTIONS)) {
-  if (demandees.length && !demandees.includes(l)) continue; const e = index.traductions[l]; if (e.cle !== t.cle) throw new Error(`REFUS : l'édition affichée en ${l} est ${e.cle}`);
+  if (demandees.length && !demandees.includes(l)) continue; const e = index.traductions[l] || DIRECTES[l]; if (e.cle !== t.cle) throw new Error(`REFUS : l'édition affichée en ${l} est ${e.cle}`);
   const { absents, tailles } = await controler(t.adresse); sortie.traductions[l] = { ...t, version: e.version, absents, verifie: jour };
   if (process.env.TAILLES) writeFileSync(`${process.env.TAILLES}/${l}.json`, JSON.stringify(tailles)); console.log(l, VERSETS.length - absents.length, '/', VERSETS.length, absents.slice(0, 12).join(' '));
 }

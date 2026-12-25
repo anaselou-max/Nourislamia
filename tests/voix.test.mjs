@@ -41,7 +41,10 @@ test('la basmala s\'entend à l\'arrivée dans une sourate, jamais deux fois en 
 });
 test('le registre : l\'édition exacte affichée, sa version, une source, et rien pour les langues sans enregistrement', () => {
   const v = { s: 15, a: 9 }; assert.equal(piste(voix, 'ar', v), 'https://mirrors.quranicaudio.com/everyayah/Husary_64kbps/015009.mp3'); assert.equal(voix.recitation.id, 6);
-  assert.deepEqual(Object.keys(voix.traductions).sort(), ['en', 'fa', 'fr', 'nl', 'pt', 'zh-Hans']);
-  for (const [l, t] of Object.entries(voix.traductions)) { const e = index.traductions[l]; assert.equal(t.cle, e.cle, l); assert.equal(t.version, e.version, l + ' : relancer node outils/coran/voix.mjs'); assert.ok(piste(voix, 'tr', v, l, e).startsWith('https://') && t.source && t.verifie, l); assert.ok(t.absents.length < 5); assert.equal(piste(voix, 'tr', v, l, { ...e, version: '0' }), null); }
+  assert.deepEqual(Object.keys(voix.traductions).sort(), ['en', 'fa', 'fr', 'nl', 'pt', 'ur-jalandhari', 'zh-Hans']);
+  for (const [l, t] of Object.entries(voix.traductions)) { const e = index.traductions[l] || voix.directes[l]; assert.equal(t.cle, e.cle, l); assert.equal(t.version, e.version, l + ' : relancer node outils/coran/voix.mjs'); assert.ok(piste(voix, 'tr', v, l, e).startsWith('https://') && t.source && t.verifie, l); assert.ok(t.absents.length < 5); assert.equal(piste(voix, 'tr', v, l, { ...e, version: '0' }), null); }
   assert.equal(piste(voix, 'tr', { s: 82, a: 11 }, 'en', index.traductions.en), null); for (const l of ['de', 'es', 'nqo', 'ur', 'ar']) assert.equal(piste(voix, 'tr', v, l, index.traductions[l]), null, l);
+});
+test('une édition lue en direct n\'est jamais rangée dans le dépôt, et ne remplace pas l\'édition de la langue', () => {
+  const d = voix.directes['ur-jalandhari']; assert.equal(d.ressource, 234); assert.equal(d.langue, 'ur'); assert.ok(d.nom && d.source && d.lien.includes('{s}')); assert.ok(!index.traductions['ur-jalandhari'] && !index.empreintes['ur-jalandhari']); assert.equal(index.traductions.ur.cle, 'urdu_junagarhi');
 });

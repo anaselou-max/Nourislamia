@@ -41,14 +41,15 @@ function lire(chemin, empreinte) {
 }
 // Le site a peut-être été mis à jour depuis l'ouverture : les empreintes sont relues, une seule fois pour toutes les pages demandées ensemble
 let relecture = null;
-const relire = () => relecture ||= (memoire.delete('index.json'), lire('index.json')).then(ix => { index = ix; }).finally(() => { relecture = null; });
+const relire = () => relecture ||= (memoire.delete('index.json'), lire('index.json')).then(ix => { index = ix; ajouterDirectes(); }).finally(() => { relecture = null; });
 const blocs = new Map();                                   // blocs déjà arrivés, lisibles sans attendre
 async function bloc(dossier, page) {
+  if (index.traductions[dossier]?.ressource) return directes.has(dossier + page) || pageDirecte(dossier, page);
   const i = Math.ceil(page / PAR_BLOC), cle = dossier + '/' + nombre(i), chercher = () => lire(cle + '.json', index.empreintes[dossier]?.[i - 1]);
   if (!blocs.has(cle)) blocs.set(cle, await chercher().catch(e => { if (!e.altere) throw e; return relire().then(chercher); }));
   return blocs.get(cle);
 }
-const arrivee = (dossier, page) => blocs.get(dossier + '/' + nombre(Math.ceil(page / PAR_BLOC)))?.[(page - 1) % PAR_BLOC];
+const arrivee = (dossier, page) => directes.get(dossier + page) || blocs.get(dossier + '/' + nombre(Math.ceil(page / PAR_BLOC)))?.[(page - 1) % PAR_BLOC];
 const sourateDe = rang => { let a = 0, b = 113; while (a < b) { const m = (a + b + 1) >> 1; debuts[m] <= rang ? a = m : b = m - 1; } return a + 1; };
 const premierDe = page => (page > PAGES ? 6236 : index.premiers[page - 1]);
 
@@ -57,7 +58,20 @@ const unefois = (cle, faire) => (prets[cle] ||= faire().catch(e => { delete pret
 const donnees = () => unefois('index', async () => { index = await lire('index.json'); let n = 0; debuts = index.sourates.map(s => (n += s.v) - s.v); });
 // Les enregistrements contrôlés. Sans ce fichier, le livre se lit comme avant, sans bouton d'écoute.
 let voix = null;
-const sons = () => unefois('sons', async () => { voix = await lire('voix.json'); });
+const sons = () => unefois('sons', async () => { voix = await lire('voix.json'); ajouterDirectes(); });
+const ajouterDirectes = () => { for (const [l, e] of Object.entries(voix?.directes || {})) index.traductions[l] = e; };
+// Une édition « directe » (voix.json) n'est pas rangée ici : son texte est demandé à son éditeur, page par page, et gardé le temps de la lecture seulement
+const langueEd = l => index.traductions[l]?.langue || l, directes = new Map();
+async function pageDirecte(l, page) {
+  const { ressource } = index.traductions[l], debut = premierDe(page), fin = premierDe(page + 1), textes = [], situer = k => { const [s, a] = k.split(':').map(Number); return debuts[s - 1] + a - 1; };
+  // Leur découpage en pages diffère parfois d'un verset du mushaf de Médine : chaque texte est rangé d'après son verset, et la page voisine complète
+  for (const n of [page, page + 1, page - 1]) {
+    if (n < 1 || n > PAGES) continue; const r = await fetch(`https://api.quran.com/api/v4/verses/by_page/${n}?translations=${ressource}&per_page=50`, { signal: AbortSignal.timeout?.(15000) }); if (!r.ok) throw new Error('HTTP ' + r.status);
+    for (const v of (await r.json()).verses) { const i = situer(v.verse_key), x = v.translations?.find(x => x.resource_id === ressource)?.text; if (i >= debut && i < fin && x) textes[i - debut] = lettres(x); }
+    if (Object.keys(textes).length === fin - debut) { directes.set(l + page, textes); return; }
+  }
+  throw new Error('page incomplète ' + page);
+}
 const police = () => unefois('police', async () => document.fonts.add(await new FontFace(POLICE, `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`).load()));
 // Les matières photographiées du livre ne bloquent jamais l'ouverture
 const image = f => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = new URL('assets/livre/' + f, BASE).href; });
@@ -96,14 +110,15 @@ export async function vitrine(hote, options = {}) {
 }
 
 // ── ÉDITIONS ── une édition publiée par langue ; le lecteur garde la main sur son choix
-const auteur = (l, langue) => (l === langue && index.traductions[l].local) || index.traductions[l].nom;
-const sensEdition = l => (N.rtl(l) || l === 'nqo' ? 'rtl' : 'ltr');
-const nomEdition = (l, L) => { const propre = N.LANGUES[l]?.nom || NKO.nom, ici = L.langues[l] || NKO.traduit; return propre.toLowerCase() === ici.toLowerCase() ? ici : `${ici} (\u2068${propre}\u2069)`; };
+const auteur = (l, langue) => (langueEd(l) === langue && index.traductions[l].local) || index.traductions[l].nom;
+const sensEdition = l => (N.rtl(langueEd(l)) || l === 'nqo' ? 'rtl' : 'ltr');
+const nomCourt = (l, L, langue) => { const e = index.traductions[l], c = langueEd(l); return (L.langues[c] || NKO.traduit) + (e?.court ? ' · ' + (c === langue ? e.courtLocal : e.court) : ''); };
+const nomEdition = (l, L, langue) => { if (index.traductions[l].court) return nomCourt(l, L, langue); const propre = N.LANGUES[l]?.nom || NKO.nom, ici = L.langues[l] || NKO.traduit; return propre.toLowerCase() === ici.toLowerCase() ? ici : `${ici} (\u2068${propre}\u2069)`; };
 // Adresse du passage chez QuranEnc, dans la langue du lecteur quand leur site l'a
 const SITE = { ms: 'id', ru: 'en', 'zh-Hans': 'zh', 'zh-Hant': 'zh' };
 const adresse = (l, langue, lieu = '') => `https://quranenc.com/${SITE[langue] || langue}/browse/${N.LANGUES[l]?.consulter || index.traductions[l].cle}${lieu}`;
 // Pour une citation : l'édition de la langue ; si elle n'existe pas, celle que le lecteur a choisie, sinon la première langue de secours
-const editionDe = langue => [N.LANGUES[langue].coran, souvenir().l, ...N.LANGUES[langue].secours, 'en'].find(x => index.traductions[x]);
+const editionDe = langue => [N.LANGUES[langue].coran, souvenir().l, ...N.LANGUES[langue].secours, 'en'].find(x => index.traductions[x] && !index.traductions[x].ressource);
 
 // ── PASSAGES CITÉS ── un verset cité ailleurs dans l'app vient toujours du mushaf contrôlé et d'une édition publiée
 const REPERE = /^(\d{1,3}):(\d{1,3})(?:-(\d{1,3}))?$/;
@@ -461,24 +476,24 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   // Aucune édition autorisée dans cette langue : on le dit, et le lecteur choisit
   function sansEdition() {
     const proches = [...new Set([...N.LANGUES[langue].secours, 'en', 'ar'])].filter(x => index.traductions[x]), dehors = N.LANGUES[langue].consulter, l = L.langues[langue];
-    return `<div class="cr-avis"><p>${esc(dire(t.absente, { l }))}</p><div class="cr-editions">${proches.map(k => `<button class="cr-petit" data-cr="edition" data-l="${k}">${esc(nomEdition(k, L))}</button>`).join('')}</div>${dehors ? `<a href="${adresse(langue, langue)}" target="_blank" rel="noopener">${esc(dire(t.consulter, { l }))}</a>` : ''}</div>`;
+    return `<div class="cr-avis"><p>${esc(dire(t.absente, { l }))}</p><div class="cr-editions">${proches.map(k => `<button class="cr-petit" data-cr="edition" data-l="${k}">${esc(nomEdition(k, L, langue))}</button>`).join('')}</div>${dehors ? `<a href="${adresse(langue, langue)}" target="_blank" rel="noopener">${esc(dire(t.consulter, { l }))}</a>` : ''}</div>`;
   }
   async function traduction() {
-    const v = visibles(), l = langueTrad(), corps = $('.cr-corps'), info = index.traductions[l];
+    const v = visibles(), l = langueTrad(), c = langueEd(l), corps = $('.cr-corps'), info = index.traductions[l];
     $('#crTitre').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
     if (!$('.cr-outils select')) {
-      const tri = editions().map(k => [k, nomEdition(k, L)]).sort((a, b) => (b[0] === langue) - (a[0] === langue) || a[1].localeCompare(b[1], N.LANGUES[langue].loc));
+      const tri = editions().map(k => [k, nomEdition(k, L, langue)]).sort((a, b) => (langueEd(b[0]) === langue) - (langueEd(a[0]) === langue) || a[1].localeCompare(b[1], N.LANGUES[langue].loc));
       $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><b aria-hidden="true"></b><select>${l ? '' : `<option value="" selected disabled>${esc(t.langue)}</option>`}${tri.map(([k, n]) => `<option value="${k}"${k === l ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>`;
       $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); editionChangee(); traduction(); };
     }
-    $('.cr-choix b').textContent = l ? L.langues[l] || NKO.traduit : t.langue; titreVisible();  // le nom seul ; la liste donne aussi l'écriture d'origine
+    $('.cr-choix b').textContent = l ? nomCourt(l, L, langue) : t.langue; titreVisible();  // le nom seul ; la liste donne aussi l'écriture d'origine
     if (!l) { corps.innerHTML = sansEdition(); corps.scrollTop = 0; return; }
-    if (!v.every(n => arrivee(l, n)) || (N.LANGUES[l] && !NOMS[l])) {
+    if (!v.every(n => arrivee(l, n)) || (N.LANGUES[c] && !NOMS[c])) {
       corps.innerHTML = `<p class="cr-avis">${esc(t.attente)}</p>`;
-      try { await Promise.all([...v.map(n => bloc(l, n)), N.LANGUES[l] && noms(l)]); } catch (e) { console.error('[coran]', e); if (vue === 'traduire') corps.innerHTML = `<div class="cr-avis"><p>${esc(t.panne)}</p><button class="cr-plein" data-cr="encoretrad">${esc(t.encore)}</button></div>`; return; }
+      try { await Promise.all([...v.map(n => bloc(l, n)), N.LANGUES[c] && noms(c)]); } catch (e) { console.error('[coran]', e); if (vue === 'traduire') corps.innerHTML = `<div class="cr-avis"><p>${esc(t.panne)}</p><button class="cr-plein" data-cr="encoretrad">${esc(t.encore)}</button></div>`; return; }
       if (fini || vue !== 'traduire' || visibles()[0] !== v[0] || langueTrad() !== l) return;
     }
-    const signature = `${esc(auteur(l, langue))}${N.virgule(langue)}${esc(dire(t.edition, { s: 'QuranEnc.com', v: info.version }))}`; let h = '';
+    const signature = `${esc(auteur(l, langue))}${N.virgule(langue)}${info.ressource ? esc(info.source) : esc(dire(t.edition, { s: 'QuranEnc.com', v: info.version }))}`; let h = '';
     v.forEach((n, k) => {
       const textes = arrivee(l, n), debut = premierDe(n);
       textes.forEach((x, i) => {
@@ -486,12 +501,12 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
         const groupe = l === 'ar'; if (groupe && i && textes[i - 1] === x) return;
         const r = debut + i, s = sourateDe(r), num = r - debuts[s - 1] + 1, [texte, note] = Array.isArray(x) ? x : [x]; let w = r; if (groupe) while (textes[w - debut + 1] === x) w++;
         const au = num + w - r, lu = lier(esc(texte)).replace(/^(\d+)[.,] /, (m, c) => (+c === num ? '' : m));                 // l'édition espagnole écrit le numéro du verset : il est dans le médaillon
-        const n = nommer(s, N.LANGUES[l] ? l : langue); if (num === 1 || (!i && !k)) h += `<h3>${esc((l === 'ar' ? 'سورة ' : '') + n.nom)}${n.sens ? `<small>${esc(n.sens)}</small>` : ''}</h3>`;
-        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: chiffre(w > r ? num + '-' + au : num) }))}">${N.chiffres(l, num)}${w > r ? '<i></i>' + N.chiffres(l, au) : ''}</button><div><p>${lu}</p>${voix ? `<button class="cr-ecoute" data-cr="ecouter" data-v="${r}" lang="${langue}" dir="${R.dir}">${ICONES.son}<span>${esc(t.son.ecouter)}</span><span class="cr-cache"> ${chiffre(num)}</span></button>` : ''}${note ? `<details class="cr-note"><summary lang="${langue}" dir="${R.dir}">${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}<small><bdi>${signature}</bdi></small></details>` : ''}</div></article>`;
+        const n = nommer(s, N.LANGUES[c] ? c : langue); if (num === 1 || (!i && !k)) h += `<h3>${esc((l === 'ar' ? 'سورة ' : '') + n.nom)}${n.sens ? `<small>${esc(n.sens)}</small>` : ''}</h3>`;
+        h += `<article class="cr-v" data-v="${r}" data-w="${w}"><button class="cr-n${w > r ? ' plage' : ''}" data-cr="verset" data-v="${r}" aria-label="${esc(dire(t.montrer, { n: chiffre(w > r ? num + '-' + au : num) }))}">${N.chiffres(c, num)}${w > r ? '<i></i>' + N.chiffres(c, au) : ''}</button><div><p>${lu}</p>${voix ? `<button class="cr-ecoute" data-cr="ecouter" data-v="${r}" lang="${langue}" dir="${R.dir}">${ICONES.son}<span>${esc(t.son.ecouter)}</span><span class="cr-cache"> ${chiffre(num)}</span></button>` : ''}${note ? `<details class="cr-note"><summary lang="${langue}" dir="${R.dir}">${esc(t.note)}</summary>${lier(esc(note)).replace(/\n/g, '<br>')}<small><bdi>${signature}</bdi></small></details>` : ''}</div></article>`;
       });
     });
     const debut = premierDe(v[0]), s = sourateDe(debut);
-    corps.innerHTML = `<div class="cr-versets" lang="${l}" dir="${sensEdition(l)}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: `\u2068${auteur(l, langue)}\u2069` }))}<br>${dire(esc(t.source), { s: dire(esc(t.edition), { s: `<a href="${adresse(l, langue, `/${s}/${debut - debuts[s - 1] + 1}`)}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
+    corps.innerHTML = `<div class="cr-versets" lang="${c}" dir="${sensEdition(l)}">${h}</div><p class="cr-credit">${esc(l === 'ar' ? t.simple : dire(t.sens, { t: `\u2068${auteur(l, langue)}\u2069` }))}<br>${dire(esc(t.source), { s: info.ressource ? `<a href="${dire(info.lien, { s, a: debut - debuts[s - 1] + 1 })}" target="_blank" rel="noopener">${esc(info.source)}</a>` : dire(esc(t.edition), { s: `<a href="${adresse(l, langue, `/${s}/${debut - debuts[s - 1] + 1}`)}" target="_blank" rel="noopener">QuranEnc.com</a>`, v: esc(info.version) }) })}</p>`;
     corps.scrollTop = 0; const p = premierDe(v[0]), fin = premierDe(v[v.length - 1] + 1);
     choisir(choisi >= p && choisi < fin ? choisi : p, choisi > p && choisi < fin); marquer();
   }
@@ -544,7 +559,9 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   const arabeSeul = () => E.arabe === langueTrad() && !lisible();      // le lecteur a choisi la récitation, faute d'enregistrement dans cette langue
   const deplacer = d => { const r = son.etat.r + d; if (r < 0 || r > 6235) return; suivi = true; son.etat.mode !== 'ar' && !lisible() ? son.annoncer(r) : d > 0 ? son.suivant() : son.precedent(); };
   function editionChangee() { if (son.etat.r < 0) return; if (!arabeSeul() && son.etat.mode !== modeVoulu()) { const m = modeVoulu(), e = son.etat; if (m === 'ar' || lisible() || e.genre === 'ar') son.choisirMode(m); } son.changerEdition(); }
-  const nomTrad = l => L.langues[l] || NKO.traduit;
+  const nomTrad = l => nomCourt(l, L, langue);
+  // La même langue, dans une édition qui a une voix
+  const autreVoix = l => editions().filter(k => k !== l && langueEd(k) === langueEd(l) && voix.traductions[k]).map(k => `<button class="cr-petit" data-cr="edition" data-l="${k}">${ICONES.son}<span>${esc(nomCourt(k, L, langue))}</span></button>`).join('');
   function cadreSon() {
     const x = t.son, b = (cr, icone, mot, c = '') => `<button class="cs-b ${c}" data-cr="${cr}">${icone}<span>${esc(mot)}</span></button>`;
     return `<section class="cr-son" role="region" aria-label="${esc(x.lecteur)}" hidden>
@@ -565,10 +582,10 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     const z = $('.cs-reglages'); if (!E.son || z.hidden) return; const x = t.son, e = son.etat, l = langueTrad(), info = index.traductions[l], v = voix.traductions[l], q = voix.recitation, actif = z.contains(document.activeElement) && document.activeElement.dataset;
     const lien = o => `<a href="${o.lien}" target="_blank" rel="noopener">${esc(o.source)}</a>`, choix = MODES.filter(m => m === 'ar' || l !== 'ar');
     z.innerHTML = `<h3>${esc(x.mode)}</h3><div class="cs-choix">${choix.map(m => `<button data-cr="sonMode" data-m="${m}" aria-pressed="${e.mode === m}"${m !== 'ar' && !lisible() ? ' disabled' : ''}>${esc(x[m])}</button>`).join('')}</div>
-      ${l === 'ar' || lisible() ? '' : `<p>${esc(dire(x.sans, { l: nomTrad(l) }))}</p>`}
+      ${l === 'ar' || lisible() ? '' : `<p>${esc(dire(x.sans, { l: nomTrad(l) }))}</p>${autreVoix(l)}`}
       <button class="cs-bascule" data-cr="sonPause" role="switch" aria-checked="${e.pause}"><span>${esc(x.pause)}</span><i></i></button>
       <h3>${esc(x.vitesse)}</h3><div class="cs-choix" dir="ltr">${VITESSES.map(k => `<button data-cr="sonVitesse" data-vi="${k}" aria-pressed="${e.vitesse === k}">×${N.nombre(langue, k)}</button>`).join('')}</div>
-      <p class="cs-credit">${dire(esc(x.creditAr), { n: `<bdi>${esc(langue === 'ar' ? q.nom.ar : q.nom.autres)}</bdi>`, s: lien(q) })}${l !== 'ar' && lisible() ? `<br>${dire(esc(x.creditTr), { t: `<bdi>${esc(auteur(l, langue))}</bdi>`, v: esc(info.version), s: lien(v) })}${v.narrateur ? ' ' + dire(esc(x.narrateur), { n: `<bdi>${esc(v.narrateur)}</bdi>` }) : ''}` : ''}</p>`;
+      <p class="cs-credit">${dire(esc(x.creditAr), { n: `<bdi>${esc(langue === 'ar' ? q.nom.ar : q.nom.autres)}</bdi>`, s: lien(q) })}${l !== 'ar' && lisible() ? `<br>${(info.version ? dire(esc(x.creditTr), { t: `<bdi>${esc(auteur(l, langue))}</bdi>`, v: esc(info.version), s: lien(v) }) : `${dire(esc(t.sens), { t: `<bdi>${esc(auteur(l, langue))}</bdi>` })} ${dire(esc(t.source), { s: lien(v) })}`)}${v.narrateur ? ' ' + dire(esc(x.narrateur), { n: `<bdi>${esc(v.narrateur)}</bdi>` }) : ''}` : ''}</p>`;
     if (actif?.cr) [...z.querySelectorAll('button')].find(b => b.dataset.cr === actif.cr && b.dataset.m === actif.m && b.dataset.vi === actif.vi)?.focus({ preventScroll: true });
   }
   let entendu = -1;
@@ -585,7 +602,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     $('[data-cr=sonAvant]').disabled = e.r === 0; $('[data-cr=sonApres]').disabled = e.r === 6235;
     const petit = (cr, m) => `<button class="cr-petit" data-cr="${cr}">${esc(m)}</button>`, sans = e.genre === 'tr' && !lisible();
     E.son.classList.toggle('sans', e.etat === 'absent' && sans);
-    const avis = { absent: `<p>${esc(sans ? dire(x.sans, { l: nomTrad(l) }) : x.absent)}</p>${sans ? '' : petit('sonEncore', t.encore)}${e.genre === 'tr' ? petit('sonArabe', x.enArabe) : ''}`, panne: `<p>${esc(t.panne)}</p>${petit('sonEncore', t.encore)}`}[e.etat] || '';
+    const avis = { absent: `<p>${esc(sans ? dire(x.sans, { l: nomTrad(l) }) : x.absent)}</p>${sans ? '' : petit('sonEncore', t.encore)}${sans ? autreVoix(l) : ''}${e.genre === 'tr' ? petit('sonArabe', x.enArabe) : ''}`, panne: `<p>${esc(t.panne)}</p>${petit('sonEncore', t.encore)}`}[e.etat] || '';
     const z = $('.cs-avis'); if (z.dataset.x !== avis) { z.dataset.x = avis; z.innerHTML = avis; z.hidden = !avis; ajuster(); }
     reglages(); if (e.r !== entendu || (joue && suivi && choisi !== e.r)) { entendu = e.r; if (suivi) accompagner(e.r); } revenirVisible(); seance(e, titre, quoi);
   }
