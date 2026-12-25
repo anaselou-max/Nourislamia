@@ -5,7 +5,7 @@ Rien n'est répété ni mis en miroir : chaque fichier est une photographie enti
 import sys, pathlib, cv2, numpy as np
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
-IVOIRE = np.float32([232, 240, 245])            # moyenne, en bleu-vert-rouge : #F5F0E8
+IVOIRE = np.float32([239, 244, 247])            # moyenne, en bleu-vert-rouge : #F7F4EF
 PERLE, CHAUD = np.float32([-15, -10, -7]), np.float32([10, 8, 7])      # vers le beige perle, vers le blanc cassé
 
 
