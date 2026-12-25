@@ -475,6 +475,21 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .src-card-more{margin-top:10px;font-size:.9rem;font-weight:500;color:var(--accent);--ico-c:var(--accent)}
 .ask-cat-btn,.qibla-btn,.qibla-activate-btn{width:100%;min-height:54px;margin-top:22px;padding:12px 18px;border-radius:var(--r2);font-size:1rem;font-weight:500;line-height:1.35}
 
+/* « Poser une question » reste en bas de l'écran pendant qu'on fait défiler la fiche */
+.modal{--cote:28px;--pied:32px}
+.ask-barre{position:sticky;bottom:0;z-index:3;margin:22px calc(var(--cote)*-1) 0;padding:10px var(--cote) calc(var(--pied) - 20px);background:var(--calme),var(--fin) 0 0/var(--maille,780px) auto,var(--pearl);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(32,43,42,.07)}
+.ask-barre .ask-cat-btn{margin-top:0}
+.modal:has(.ask-barre){padding-bottom:0;scroll-padding-block:88px 96px}
+
+/* Le Coran en miniature, en tête de « Coran & Tafsir » */
+.livre-carte{display:flex;align-items:center;gap:16px;width:100%;margin:6px 0 10px;padding:16px;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r2);color:var(--ink);text-align:start}
+.livre-carte img{flex-shrink:0;width:92px;height:auto;filter:drop-shadow(2px 3px 2px rgba(32,43,42,.34)) drop-shadow(7px 10px 9px rgba(32,43,42,.2));transition:transform .25s cubic-bezier(.3,0,.1,1)}
+.livre-carte:hover img{transform:translateY(-3px)}
+.livre-carte:active{background:var(--stone)}
+.livre-dit{display:grid;justify-items:start;gap:4px;min-width:0;font-size:.88rem;line-height:1.5;text-wrap:balance;color:var(--ink-2)}
+.livre-dit strong{font-size:1.15rem;font-weight:600;line-height:1.35;color:var(--noir)}
+.livre-ouvrir{display:inline-flex;align-items:center;min-height:40px;margin-top:8px;padding:6px 16px;border:2px solid var(--accent);border-radius:12px;font-size:.95rem;font-weight:500;line-height:1.3;color:var(--accent)}
+
 /* Texte montré dans une autre langue que celle de l'app : on le dit */
 .avis-langue{margin-bottom:14px;padding:10px 14px;border-radius:var(--r);background:var(--stone);font:400 .88rem/1.55 var(--ui);color:var(--ink-2)}
 
@@ -592,7 +607,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
   .input-zone{padding:10px 12px calc(8px + env(safe-area-inset-bottom))}
   /* Les écrans intérieurs deviennent de vraies pages */
   .overlay{padding:0}
-  .modal{max-width:none;height:100%;max-height:none;border-radius:0;box-shadow:none;padding:0 20px calc(32px + env(safe-area-inset-bottom))}
+  .modal{--cote:20px;--pied:calc(32px + env(safe-area-inset-bottom));max-width:none;height:100%;max-height:none;border-radius:0;box-shadow:none;padding:0 20px calc(32px + env(safe-area-inset-bottom))}
   body #accOverlay .modal{max-width:none;max-height:none}
   .qibla-scene{margin-inline:-20px}
   .modal-hdr{margin:0 -20px;padding:8px 6px 24px 20px}
@@ -613,6 +628,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 @media(forced-colors:active){:root{--mur:none;--fin:none}.e-ico::before{background:CanvasText}}
 @media(max-width:560px){:root{--maille:620px}}
 @media(max-width:350px){
+  .livre-carte{gap:14px;padding:14px 12px}.livre-carte img{width:80px}.livre-ouvrir{padding:6px 12px}
   .topbar,.topbar-brand{gap:5px}
   .topbar{padding-left:8px}[dir="rtl"] .topbar{padding:0 8px 0 4px}
   .lg-globe{display:none}.lg-btn,[dir="rtl"] .lg-btn{padding:0 6px;gap:3px}

@@ -391,7 +391,7 @@ function menuRites(){
   closeSidebar();
   moduleRites().then(m => m.ouvrirRites({ langue:APP.lang, L, toast })).catch(() => toast(L.ritesPanne));
 }
-$('catWrap').addEventListener('pointerover', e => {
+for(const zone of [$('catWrap'),$('modalBody')]) zone.addEventListener('pointerover', e => {
   if(e.target.closest('[data-action=menuCoran]')) moduleCoran().then(m => m.preparer(APP.lang)).catch(() => {});
   if(e.target.closest('[data-action=menuRites]')) moduleRites().then(m => m.preparer(APP.lang)).catch(() => {});
 });

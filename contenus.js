@@ -63,10 +63,14 @@ function cartes(id, O, S, L) {
   }).join('')}</div>`;
 }
 
+// Le livre lui-même, en miniature : il ouvre le lecteur du Coran, et le refermer ramène à la fiche
+const livre = L => `<button class="livre-carte" data-action="menuCoran"><img src="assets/icones/livre-coran.webp" width="336" height="420" alt="">
+  <span class="livre-dit"><strong>${esc(L.coran.titre)}</strong><span>${esc(L.coran.sous)}</span><span class="livre-ouvrir">${esc(L.coran.ouvrir)}</span></span></button>`;
+
 // ── ÉCRANS ── chacun rend { titre, desc, html }
 export async function categorie(id, { langue, L }) {
   const [O, S] = await Promise.all([outils(langue), partie('sources', langue, L)]);
-  return { titre: L.cats[id], desc: L.catDetailDesc, html: `<div class="cat-intro">${L.catIntros[id]}</div>${S.avis}${cartes(id, O, S, L)}<button class="ask-cat-btn" data-action="askCat" data-arg="${id}">${esc(L.askCatBtn)}</button>` };
+  return { titre: L.cats[id], desc: L.catDetailDesc, html: `<div class="cat-intro">${L.catIntros[id]}</div>${id === 'coran' ? livre(L) : ''}${S.avis}${cartes(id, O, S, L)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askCat" data-arg="${id}">${esc(L.askCatBtn)}</button></div>` };
 }
 export async function sources({ langue, L }) {
   const [O, S] = await Promise.all([outils(langue), partie('sources', langue, L)]);
@@ -83,7 +87,7 @@ export async function source(nom, { langue, L }) {
       <div class="detail-hadith"><div class="detail-hadith-title"${F.sens}>${esc(k.nu ? titre : O.dire(O.M.exemple, { t: titre }))}</div>
         ${k.v ? await verset(k.v, langue, L) + (sens ? `<p class="detail-text"${F.sens}>${esc(sens)}</p>` : '') : `${arabe(k.ar)}<div class="detail-trad"${F.sens}>${O.cite(sens)}</div>`}
         ${boite(L, chaine, abregee)}<div class="detail-ref"${F.sens}>${esc(ref)}</div></div>
-      ${section(L.dSearch, chercher)}<button class="ask-cat-btn" data-action="askSource" data-arg="${encodeURIComponent(O.nom(nom))}">${esc(L.dAskAI)}</button></div>`
+      ${section(L.dSearch, chercher)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askSource" data-arg="${encodeURIComponent(O.nom(nom))}">${esc(L.dAskAI)}</button></div></div>`
   };
 }
 export async function hadiths({ langue, L }) {
@@ -104,7 +108,7 @@ export async function sujet(cle, question, { langue, L }) {
     html: `<div class="detail-view">${S.avis}<div class="cat-intro"${S.sens}>${esc(t.intro)}</div>` + t.s.map(([h, x], i) => `<div class="detail-section"><div class="detail-label"${S.sens}>${esc(h)}</div><p class="detail-text"${S.sens}>${esc(x)}</p>${versets[i] || ''}</div>`).join('') +
       `<div class="detail-hadith"><div class="detail-hadith-title">${esc(L.dProof)}</div>${arabe(k.ar)}<div class="detail-trad"${S.sens}>${O.cite(t.hadith)}</div>${boite(L, O.chaine(k.chaine), k.chaine.includes('…'))}
       <div class="detail-ref">${O.refs(k.ref)} — ${esc(O.degre(k.d))}</div><p class="detail-note">${esc(L.sensNote)}</p></div>
-      <button class="ask-cat-btn" data-action="askTopic" data-arg="${encodeURIComponent(question)}">${esc(L.dAskAI)}</button></div>`
+      <div class="ask-barre"><button class="ask-cat-btn" data-action="askTopic" data-arg="${encodeURIComponent(question)}">${esc(L.dAskAI)}</button></div></div>`
   };
 }
 // Prépare la langue en avance, quand le navigateur n'a rien d'autre à faire
