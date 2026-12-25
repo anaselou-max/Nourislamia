@@ -78,6 +78,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Calme, éditoriale. Couleurs dans `:root` de `theme.css`.
 - Demande du 25/12/2026 : toute l'app en tadelakt marocain blanc cassé, traits de taloche visibles sur un vrai téléphone, lumière de côté (haut à gauche), lustre de chaux polie. Jamais de veines de marbre ni de motif répété. Éclairci plusieurs fois à sa demande et ciré : « encore plus blanc avec effet brillant […] très très réaliste ». Presque blanc (chaux `#F9F8F6`, reflets presque blancs), avec des reflets de fenêtre déformés par le relief. Exception voulue : le livre du Coran et la boussole restent sur leur travertin. Validé et mis en ligne le 25/12/2026.
 - Trois échelles dans `theme.css` : `--mur` (gestes amples, grands fonds, fixe derrière les textes), `--fin` (cartes, menus, barres), et un voile (`--calme`, `--halo`, `--lisse`) derrière les versets et les textes longs. Une photographie entière par surface. Fabrication : `outils/matiere/tadelakt.py`, à partir de deux photographies Higgsfield. Le PDF garde son papier uni.
+- Le bouton du menu est encadré en vert, à sa demande, pour que les clients pensent à l'ouvrir.
 - Accueil : présentation, titres et descriptions des thèmes en noir (`--noir`), à sa demande.
 - Zones tactiles de 44 px minimum. Arabe, ourdou et persan se lisent de droite à gauche. Tout nouveau texte existe dans toutes les langues complètes.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
