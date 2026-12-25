@@ -28,7 +28,7 @@ test('consigne : bon côté, et aucun clignotement à la limite', () => {
   let etat = '', change = 0; for (const x of [3.8, 4.2, 3.9, 5, 6.5, 4.1, 3.7, 6.9]) { const n = consigne(x, etat); if (n !== etat) change++; etat = n; } assert.equal(change, 1); assert.equal(consigne(7.1, 'aligned'), 'droitePeu');
 });
 test('la version photographique est là, légère, et suit les mêmes réglages de prise de vue', async () => {
-  const { stat, readFile } = await import('node:fs/promises'); let total = 0; for (const n of ['photo', 'kaaba', 'verre', 'tadelakt']) total += (await stat(new URL(`../assets/boussole/${n}.webp`, import.meta.url))).size; assert.ok(total < 420000, `${total} octets`);
+  const { stat, readFile } = await import('node:fs/promises'); let total = 0; for (const n of ['photo', 'kaaba', 'verre', 'travertin-creme']) total += (await stat(new URL(`../assets/boussole/${n}.webp`, import.meta.url))).size; assert.ok(total < 420000, `${total} octets`);
   const scene = await readFile(new URL('../scene/boussole.js', import.meta.url), 'utf8'); assert.ok(scene.includes(`SOL = ${String(VUE.socle).replace('-0.', '-.')}`)); assert.match(scene, /vue: \{ fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE \}/);
 });
 test('les mots arabes du cadran et de la couronne sont exacts', async () => {

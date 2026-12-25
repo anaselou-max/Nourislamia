@@ -211,7 +211,7 @@ const LISERE = /* glsl */`
     SORTIE(mix(vec3(.72, .66, .54), vec3(.90, .85, .74), l) * mix(.94, .58, t) * (.88 + .12 * l))
   }`;
 
-// La dalle : un tadelakt photographié, fixe, à l'échelle du livre (la photographie couvre 45 cm de mur poli pour un livre de 20).
+// La dalle : un travertin photographié, fixe, à l'échelle du livre (la photographie couvre 45 cm de pierre pour un livre de 20).
 // Son ombre suit ce qui est réellement au-dessus d'elle : le livre posé, la couverture qui pivote, la feuille en l'air.
 const DALLE = 2.25, ELAN = new Vector2(-LUMIERE.x / LUMIERE.z, -LUMIERE.y / LUMIERE.z);
 const PIERRE = /* glsl */`
@@ -229,7 +229,7 @@ const PIERRE = /* glsl */`
     return x * (1. - smoothstep(demi - flou, demi + flou, abs(p.y - elan.y * z))) * mix(.66, .34, clamp(z, 0., 1.));
   }
   void main() {
-    vec2 p = vP.xy; vec3 c = dalle(vec2(p.x + 1.60, (p.y + 1.22) * .75) / ${DALLE.toFixed(2)}) * vec3(.95, .95, .955);
+    vec2 p = vP.xy; vec3 c = dalle(vec2(p.x + 1.60, (p.y + 1.22) * .75) / ${DALLE.toFixed(2)}) * vec3(1.07, 1.075, 1.085);
     c *= 1.07 - .17 * smoothstep(-1.7, 1.9, dot(p - vec2(-.5, 0.), vec2(.66, -.60)));                              // la lumière vient du haut à gauche et faiblit doucement
     vec2 m = (emprise.xy + emprise.zw) * .5, t = (emprise.zw - emprise.xy) * .5; float clair = 1.;
     // Du contact au sommet du livre : l'ombre part fine et dense, puis s'étale vers la droite
@@ -246,7 +246,7 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
   rendu.toneMapping = NoToneMapping;
   rendu.setPixelRatio(pixels);
   const scene = new Scene(), camera = new PerspectiveCamera(30, 1, .1, 60), aniso = Math.min(8, rendu.capabilities.getMaxAnisotropy());
-  scene.background = new Color(0xEDE5D8);
+  scene.background = new Color(0xE9E4D9);
 
   // ── Images des pages : une seule toile de dessin, envoyée aussitôt à la carte graphique ──
   const atelier = document.createElement('canvas'), ctx = atelier.getContext('2d', { alpha: false });
@@ -285,7 +285,7 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
     const t = img ? new Texture(img) : new DataTexture(new Uint8Array([...gris, 255]), 1, 1);
     Object.assign(t, { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, anisotropy: aniso, magFilter: LinearFilter, minFilter: img ? LinearMipmapLinearFilter : LinearFilter, generateMipmaps: !!img }); t.needsUpdate = true; return t;
   }
-  const peau = motif(matieres.plat, [38, 56, 45]), roche = motif(matieres.sol, [242, 236, 225]), feuille = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]);
+  const peau = motif(matieres.plat, [38, 56, 45]), roche = motif(matieres.travertin, [222, 211, 196]), feuille = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]);
   const matiere = (fragment, uniforms, plus) => new ShaderMaterial({ vertexShader: SOMMET, fragmentShader: COMMUN + fragment, uniforms: { ...commun, ...uniforms }, ...plus });
   const papier = base => matiere(PAPIER, {
     recto: { value: vide }, verso: { value: vide }, ombre: { value: ombre }, double2: { value: 0 }, base: { value: base }, garde: { value: 0 }, largeur: { value: H / 1000 }, dore: { value: 1 },

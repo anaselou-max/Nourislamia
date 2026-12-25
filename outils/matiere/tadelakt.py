@@ -5,7 +5,7 @@ Rien n'est répété ni mis en miroir : chaque fichier est une photographie enti
 import sys, pathlib, cv2, numpy as np
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
-IVOIRE = np.float32([225, 236, 242])            # moyenne, en bleu-vert-rouge : #F2ECE1
+IVOIRE = np.float32([232, 240, 245])            # moyenne, en bleu-vert-rouge : #F5F0E8
 PERLE, CHAUD = np.float32([-15, -10, -7]), np.float32([10, 8, 7])      # vers le beige perle, vers le blanc cassé
 
 
@@ -34,6 +34,3 @@ if __name__ == '__main__':
     H, L = a.shape[:2]; ecrire('matiere/tadelakt-ample.webp', a[:int(H * .72), :int(L * .72)], 1170, 2080, 90)        # gestes amples : on s'approche du mur
     ecrire('matiere/tadelakt-large.webp', a.transpose(1, 0, 2), 2400, 1350, 88)        # la transposée garde la lumière en haut à gauche
     ecrire('matiere/tadelakt-fin.webp', f, 1170, 2080, 88)
-    # Sous le livre et la boussole : la même matière, un peu plus marquée
-    s = matiere(ample, 6.6, .4); ecrire('livre/tadelakt.webp', s, 2160, 2880, 88); ecrire('livre/tadelakt-apercu.webp', s, 480, 640, 84)
-    ecrire('boussole/tadelakt.webp', matiere(fin, 9.5, .5), 1344, 1792, 86)

@@ -29,7 +29,7 @@ Tests : `node --test`.
 - `supabase/003_sous_dossiers.sql` : colonne facultative `parent_id` (dossier parent).
 - `supabase/005_langues.sql` : les langues acceptées par la base. À appliquer avant de publier une langue de plus.
 - `priere.js` : ville, horaires de prière et relèvement de la Qibla.
-- `boussole.js` : lecture des capteurs, guidage, dessin du cadran et version photographique (affichée d'abord, et seule sans 3D). `scene/boussole.js` : la boussole en 3D, compilée dans `assets/boussole.js`. `assets/boussole/tadelakt.webp` : le mur sous elle, tiré d'une image Higgsfield ; `photo`, `kaaba` et `verre.webp` sont tirées de la scène 3D par `outils/boussole/photo.mjs`, à relancer après chaque changement de la scène.
+- `boussole.js` : lecture des capteurs, guidage, dessin du cadran et version photographique (affichée d'abord, et seule sans 3D). `scene/boussole.js` : la boussole en 3D, compilée dans `assets/boussole.js`. `assets/boussole/travertin-creme.webp` : la pierre, image Higgsfield ; `photo`, `kaaba` et `verre.webp` sont tirées de la scène 3D par `outils/boussole/photo.mjs`, à relancer après chaque changement de la scène.
 - `magnetisme.js` : écart entre nord magnétique et nord vrai (WMM2025). **À remplacer fin 2029.**
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 
@@ -48,7 +48,7 @@ Tests : `node --test`.
 
 ## Le Coran
 - `coran.js` / `coran.css` : lecteur (livre, traduction de la page, sommaire, explication des savants), chargé seulement à l'ouverture. `coran-page.js` : dessin des pages.
-- `scene/livre.js` : le livre en 3D, compilé dans `assets/livre.js`. Sans 3D, ou si l'appareil demande moins d'animations, le même livre s'affiche à plat. `assets/livre/` : photographies du cuir, du tadelakt, de l'or et de la tranche, facultatives.
+- `scene/livre.js` : le livre en 3D, compilé dans `assets/livre.js`. Sans 3D, ou si l'appareil demande moins d'animations, le même livre s'affiche à plat. `assets/livre/` : photographies du cuir, du travertin, de l'or et de la tranche, facultatives.
 - `assets/coran/` : texte arabe, police et traductions, avec leurs sources et leurs contrôles dans `LISEZMOI.md`. Ne rien y modifier à la main : les empreintes de `index.json` feraient refuser la page.
 - `outils/coran/traductions.mjs` : reprend les nouvelles versions des traductions. QuranEnc demande de les suivre : à relancer de temps en temps.
 - `api/savants.js` : explication d'une sourate. `api/_tafsirs.js` va chercher les tafsirs, l'IA les résume et cite chaque passage. Elle est gardée dans la table `nour_savants`, donc écrite et payée une seule fois par sourate et par langue. Changer les consignes ou les sources : augmenter `VERSION`.
@@ -62,7 +62,7 @@ Tests : `node --test`.
 
 ## Apparence
 - `theme.css` : polices, mise en page et palette. Toutes les couleurs de l'interface se règlent dans `:root`, en haut du fichier. `theme.js` : icônes et chargement de la scène d'accueil.
-- `assets/matiere/` : le tadelakt de toute l'app, ample, large (écrans couchés) et fin. `outils/matiere/tadelakt.py` les fabrique, avec ceux du livre et de la boussole.
+- `assets/matiere/` : le tadelakt de toute l'app, ample, large (écrans couchés) et fin. `outils/matiere/tadelakt.py` les fabrique.
 - `assets/moucharabieh.js` : relief ivoire en 3D, compilé (Three.js r188, dans `assets/trois.js`, partagé avec le livre). Source dans `scene/` : `npm install && npm run build`.
 - `assets/moucharabieh.webp` et `moucharabieh-large.webp` : images fixes du même cadrage. À refaire si la caméra, la couleur ou la lumière change : `outils/matiere/moucharabieh.mjs`.
 - `assets/icones/*.webp` : formes en céramique (160 px). Six viennent de Recraft (coran, sira, anbiya, hadith, fiqh, aqida), les autres sont modélisées en 3D pour NourIslamia. `theme.js` associe chaque pictogramme à sa forme (`RELIEF`, `SUJET`).

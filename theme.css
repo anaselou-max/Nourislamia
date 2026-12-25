@@ -42,8 +42,8 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   /* Palette : seul endroit où les couleurs sont définies */
-  --pearl:#F4EEE3;      /* teinte moyenne du tadelakt */
-  --surface:#FCF9F2;    /* champs de saisie */
+  --pearl:#F7F2EA;      /* teinte moyenne du tadelakt */
+  --surface:#FDFBF6;    /* champs de saisie */
   --stone:rgba(196,180,150,.34);   /* beige perle : bulles, survols, sélection ; la matière reste visible dessous */
   --ink:#202B2A;        /* texte */
   --ink-2:#4B5A56;      /* texte secondaire */
@@ -63,9 +63,9 @@
      --calme : le voile posé sur la matière derrière les textes à lire */
   --mur:url(assets/matiere/tadelakt-ample.webp);
   --fin:url(assets/matiere/tadelakt-fin.webp);
-  --calme:linear-gradient(rgba(250,246,238,.58),rgba(250,246,238,.58));
-  --clair:linear-gradient(rgba(255,252,246,.42),rgba(255,252,246,.42));
-  --halo:rgba(249,245,236,.62);
+  --calme:linear-gradient(rgba(252,249,243,.58),rgba(252,249,243,.58));
+  --clair:linear-gradient(rgba(255,253,249,.42),rgba(255,253,249,.42));
+  --halo:rgba(251,248,241,.62);
 
   --kufi:'Reem Kufi','Readex Pro',sans-serif;
   --gap:.14em;
@@ -523,8 +523,8 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .ptime-row.active .ptime-name::before{content:'';display:inline-block;width:9px;height:9px;margin-inline-end:12px;background:var(--accent);transform:rotate(45deg)}
 .ptime-val{font-variant-numeric:tabular-nums}
 .qibla-block{display:flex;flex-direction:column;padding:0 0 8px;text-align:center;font-family:var(--ui)}
-/* Le tadelakt remplit toute la scène, d'un bord à l'autre ; l'anneau et l'ombre y tiennent toujours en entier */
-.qibla-scene{position:relative;height:clamp(300px,calc(100svh - 278px),min(500px,124vw));margin:4px -28px 0;overflow:clip;isolation:isolate;background:#E9E1D3;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+/* La dalle de travertin remplit toute la scène, d'un bord à l'autre ; l'anneau et l'ombre y tiennent toujours en entier */
+.qibla-scene{position:relative;height:clamp(300px,calc(100svh - 278px),min(500px,124vw));margin:4px -28px 0;overflow:clip;isolation:isolate;background:#D9D0BE;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
 .qibla-scene.tenu{cursor:grabbing}
 .qibla-scene.guide{cursor:auto}
 .qb-plat{position:absolute;left:50%;top:50%;width:1300px;height:1144px;margin:-572px 0 0 -650px;background:url(assets/boussole/photo.webp) center/100% 100%;transform:scale(var(--e,.45));pointer-events:none}
