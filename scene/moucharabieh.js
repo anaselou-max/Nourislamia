@@ -9,7 +9,7 @@ import {
 const R = 0.34;                  // rayon d'une étoile ; une maille mesure 2R
 const COLS = 17, ROWS = 7;
 const SINK = 0.125;              // pente de la nappe
-const STONE = 0xF1EDE7;          // l'ivoire du tadelakt, comme le mur sur lequel il se fond
+const STONE = 0xF4F2EE;          // l'ivoire du tadelakt, comme le mur sur lequel il se fond
 
 // Cadrages de référence. La caméra recadre comme « object-fit: cover » : l'image fixe et la 3D se superposent.
 export const FRAMES = {
@@ -100,7 +100,7 @@ export function createScene(canvas, { pixelRatio = 1, shadow = 2048, preserve = 
   const camera = new PerspectiveCamera(26, 1, 0.1, 30);
 
   const map = grain();
-  const stone = new MeshStandardMaterial({ color: STONE, roughness: 0.95, bumpMap: map, bumpScale: 0.35 });
+  const stone = new MeshStandardMaterial({ color: STONE, roughness: 0.42, bumpMap: map, bumpScale: 0.35 });
   const put = o => { o.castShadow = o.receiveShadow = true; scene.add(o); return o; };
 
   put(new Mesh(new PlaneGeometry(COLS * 2 * R, ROWS * 2 * R), stone));     // fond de la taille

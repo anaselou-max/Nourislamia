@@ -1,6 +1,6 @@
 /* hajj.css — guides de la Omra et du Hajj. Chargé par hajj.js avec coran.css, dont il reprend la barre, les boutons et le panneau.
    --fond est la couleur du haut de la photo ; --l, --h, --s et --col (écran, haut de la feuille, largeur de la feuille) viennent de hajj.js. */
-.hj{--fond:#EFE9DC;--papier:#FCF7EC;--ivoire:#F6EDDA;--accent:#1F5145;--accent-d:#163D34;--line:#E6DDC9;--line-2:#CDBF9F;--or-fil:linear-gradient(90deg,#B98A34,#EBD195 55%,#C79A45);background:var(--fond)}
+.hj{--fond:#EFE9DC;--papier:#FEFDFA;--ivoire:#F6EDDA;--accent:#1F5145;--accent-d:#163D34;--line:#E6DDC9;--line-2:#CDBF9F;--or-fil:linear-gradient(90deg,#B98A34,#EBD195 55%,#C79A45);background:var(--fond)}
 .hj-defile{position:absolute;inset:0;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(83,100,96,.4) transparent}
 .hj-scene{position:sticky;top:0;width:var(--l);height:var(--h);overflow:hidden;background:var(--fond)}
 /* La photo : aperçu léger adouci, image nette, puis le chemin */
@@ -60,7 +60,7 @@
 .hj.aube .hj-seuil>.hj-guides{animation-delay:1.25s}
 .hj.aube .hj-seuil>.cr-discret{animation-delay:1.45s}
 @keyframes hj-leve{from{opacity:0;transform:translateY(14px)}}
-.hj-guides{width:100%;max-width:440px;overflow:hidden;border-radius:20px;background:linear-gradient(rgba(255,252,246,.42),rgba(255,252,246,.42)),var(--fin) 30% 27%/560px auto,var(--papier);box-shadow:0 18px 44px -22px rgba(32,43,42,.6)}
+.hj-guides{width:100%;max-width:440px;overflow:hidden;border-radius:20px;background:linear-gradient(rgba(255,255,254,.26),rgba(255,255,254,.26)),var(--fin) 30% 27%/560px auto,var(--papier);box-shadow:0 18px 44px -22px rgba(32,43,42,.6)}
 .hj-guide{position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:82px;padding:14px 20px;border:0;background:none;text-align:start;transition:background .2s}
 .hj-guide+.hj-guide{border-top:1px solid var(--line)}
 .hj-guide span{flex:1;display:grid;gap:3px}

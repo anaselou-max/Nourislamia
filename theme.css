@@ -42,8 +42,8 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   /* Palette : seul endroit où les couleurs sont définies */
-  --pearl:#F9F6F1;      /* teinte moyenne du tadelakt */
-  --surface:#FEFDFA;    /* champs de saisie */
+  --pearl:#FAF8F5;      /* teinte moyenne du tadelakt */
+  --surface:#FFFEFC;    /* champs de saisie */
   --stone:rgba(196,180,150,.34);   /* beige perle : bulles, survols, sélection ; la matière reste visible dessous */
   --ink:#202B2A;        /* texte */
   --ink-2:#4B5A56;      /* texte secondaire */
@@ -63,9 +63,9 @@
      --calme : le voile posé sur la matière derrière les textes à lire */
   --mur:url(assets/matiere/tadelakt-ample.webp);
   --fin:url(assets/matiere/tadelakt-fin.webp);
-  --calme:linear-gradient(rgba(253,251,247,.58),rgba(253,251,247,.58));
-  --clair:linear-gradient(rgba(255,254,251,.42),rgba(255,254,251,.42));
-  --halo:rgba(252,250,246,.62);
+  --calme:linear-gradient(rgba(255,254,252,.5),rgba(255,254,252,.5));
+  --clair:linear-gradient(rgba(255,255,254,.26),rgba(255,255,254,.26));
+  --halo:rgba(253,252,250,.62);
 
   --kufi:'Reem Kufi','Readex Pro',sans-serif;
   --gap:.14em;
