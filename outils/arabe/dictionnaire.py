@@ -45,7 +45,6 @@ def bien_voyelle(s, p):                                       # chaque consonne 
             if L[i + 1][0] in 'ة' : continue
             return False
     return True
-def haff(s): return hashlib.sha256(s.encode()).hexdigest()
 
 def trier_en(T):
     ar = open(T + '/en_ar.jsonl', 'w'); tab = open(T + '/tab_en.jsonl', 'w')
@@ -152,9 +151,24 @@ def entrees_fr(D, T):
             e['fr'] += [x for x in G if x[0] not in [a for a, _ in e['fr']]]
     return n
 
-def mandarin(L):                                              # [(mot, étiquettes)] -> (simplifié, traditionnel)
-    s = [w for w, t in L if 'Traditional-Chinese' not in t]; t = [w for w, g in L if 'Simplified-Chinese' not in g]
+HAN = '[\u3007\u3400-\u9fff\U00020000-\U0003ffff]'
+def mandarin(L):                                              # [(mot, étiquettes)] -> (simplifié, traditionnel). « 詞典 /词典 » porte les deux écritures.
+    s, t = [], []
+    for w, g in L:
+        if set(g) - {'Mandarin', 'Traditional-Chinese', 'Simplified-Chinese', 'Traditional', 'Simplified'}: continue   # hokkien, cantonais, dungan…
+        P = [x.strip() for x in w.split('/')]
+        if len(P) > 2 or not all(re.fullmatch(HAN + '[，、·…]?(?:' + HAN + '|[，、·…])*', x) for x in P): continue
+        if not any('Simplified' in x for x in g): t.append(P[0])
+        if not any('Traditional' in x for x in g): s.append(P[-1])
     return s, t
+# Une traduction s'affiche dans l'écriture courante de sa langue, sans les accents d'étude des dictionnaires
+ECRITURE = {'ms': r'[^\u0600-\u06ff]+', 'id': r'[^\u0600-\u06ff]+', 'ha': r'[^\u0600-\u06ff]+', 'sw': r'[^\u0600-\u06ff]+', 'tr': r'[^\u0600-\u06ff\u0400-\u04ff]+', 'fa': r'[\u0600-\u06ff\u200c\s!؟،()/-]+', 'ur': r'[\u0600-\u06ff\u200c\s!؟،()/-]+', 'hi': r'[\u0900-\u097f\u200c\u200d\s!?,()/-]+', 'bn': r'[\u0980-\u09ff\u200c\u200d\s!?,()/।-]+', 'ru': r'[\u0300-\u04ff\s!?,()/.«»-]+'}
+def usuel(a, m):
+    m = re.sub(r'\s+', ' ', m).strip()
+    if a in ECRITURE and not re.fullmatch(ECRITURE[a], m): return ''
+    if a in ('fa', 'ur'): m = re.sub('[\u064b-\u0652\u0658]', '', m)
+    if a in ('ha', 'ru', 'sw'): m = unicodedata.normalize('NFC', re.sub('[\u0300\u0301\u0302\u0303\u0304]', '', unicodedata.normalize('NFD', m)))
+    return m
 def tables(D, T):
     G = [('en',) + tuple(json.loads(l)) for l in open(T + '/tab_en.jsonl')]
     for f in sorted(glob.glob(T + '/fr/*.jsonl')):
@@ -195,7 +209,8 @@ def tables(D, T):
                 vus.add(id(e)); e['src'].add('t' + src); e['poids'] += 1; n += 1
                 for a, M in autres.items():
                     # une seule ligne par sens : les mots de cette langue pour ce sens-là
-                    mots = list(dict.fromkeys(re.sub(r'\s+', ' ', m).strip() for m, _ in M))[:4]
+                    mots = [m for m in dict.fromkeys(usuel(a, m) for m, _ in M) if m][:4]
+                    if not mots: continue
                     if CRU_MOTS.search(' '.join(mots)): continue
                     e['t'].setdefault(a, []).append((mots, sens))
     return n
@@ -223,9 +238,12 @@ def ranger(e):                                                # les traductions 
     return out
 tetes = {}
 
-def seau(q): return haff(q)[:3]                               # 4096 possibles, ramenés à 1024 fichiers
-def fichier_fiches(q): return f'{int(seau(q), 16) >> 2:03x}'
-def fichier_formes(q): return f'{int(seau(q), 16) >> 3:03x}'
+def seau(q):                                                  # FNV-1a : la même répartition est refaite dans arabe.js
+    h = 0x811c9dc5
+    for c in q: h = ((h ^ ord(c)) * 0x01000193) & 0xffffffff
+    return h
+def fichier_fiches(q): return f'{seau(q) % 512:x}'
+def fichier_formes(q): return f"{seau(q) % 256:x}"
 
 def construire(T, depot):
     D = Dico(); print('entrées anglaises', entrees_en(D, T)); print('entrées françaises', entrees_fr(D, T)); print('tables', tables(D, T))
@@ -244,13 +262,15 @@ def construire(T, depot):
         if f: o['f'] = f
         for a in ('en', 'fr'):
             if e[a]: o[a] = [[g] + ([m] if m else []) for g, m in e[a][:9]]
+        for a, t in lecons.get(i, {}).items():                # le sens montré dans les leçons : celui des sources d'abord, sinon rédigé et signalé comme tel
+            tous = [m for L in s.get(a, []) for m in L.split(' / ')]
+            if t in tous: s[a] = [t] + [x for x in (' / '.join(m for m in L.split(' / ') if m != t) for L in s[a]) if x]
+            else: o.setdefault('n', {})[a] = t
         if s: o['s'] = s
-        for a, t in lecons.get(i, {}).items():
-            if a not in s and a not in o: o.setdefault('n', {})[a] = t
         if e['x']: o['x'] = e['x'][:2]
         if e['c']: o['c'] = list(dict.fromkeys(e['c']))[:3]
         o['o'] = ''.join(sorted({x[-2] for x in e['src']}))   # e : Wiktionnaire anglais, f : français
-        if i in voix: o['v'] = 1; compte['voix'] += 1
+        if w in voix and e['p'] != 'np' or i in voix: o['v'] = voix.get(i) or voix[w]; compte['voix'] += 1
         fiches[fichier_fiches(q)][i] = o; compte['mots'] += 1; compte['voyelles'] += voyelle(w)
         index[q[0]].append((q, i))
         for a in set(s) | {a for a in ('en', 'fr') if a in o} | set(o.get('n', {})):
@@ -270,7 +290,9 @@ def construire(T, depot):
         if L and len(q) > 1: formes[fichier_formes(q)][q] = L[:6]
     R = depot + '/assets/arabe/dico'
     import shutil; shutil.rmtree(R, ignore_errors=True)
-    def ecrire(f, o): os.makedirs(os.path.dirname(f'{R}/{f}'), exist_ok=True); open(f'{R}/{f}.json', 'w').write(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
+    marque = hashlib.sha256()                                 # la version suit tout le contenu : un fichier changé n'est jamais lu dans le cache
+    def ecrire(f, o):
+        os.makedirs(os.path.dirname(f'{R}/{f}'), exist_ok=True); t = json.dumps(o, ensure_ascii=False, separators=(',', ':')); marque.update(t.encode()); open(f'{R}/{f}.json', 'w').write(t)
     for f, o in fiches.items(): ecrire('fiches/' + f, o)
     for f, o in formes.items(): ecrire('formes/' + f, dict(sorted(o.items())))
     for c, L in index.items(): ecrire(f'arabe/{ord(c):x}', [i for q, i in sorted(L, key=lambda x: x[0])])
@@ -278,8 +300,7 @@ def construire(T, depot):
         g = collections.defaultdict(dict)
         for m, L in sorted(M.items()): g['0' if a.startswith('zh') else f'{ord(m[0]):x}'][m] = [i for *_, i in sorted(L)[:24]]
         for c, o in g.items(): ecrire(f'mots/{a}/{c}', o)
-    v = haff(json.dumps(sorted(compte.items())) + str(sorted(ids.values())))[:8]
-    ecrire('bilan', {'version': v, 'sources': {'en': '2026-10-01', 'fr': 'extrait de 2026'}, 'formes': sum(map(len, formes.values())), **dict(compte)})
+    ecrire('bilan', {'version': marque.hexdigest()[:8], 'sources': {'en': '2026-10-01', 'fr': 'extrait de 2026'}, 'formes': sum(map(len, formes.values())), **dict(compte)})
     print(dict(compte))
     json.dump([[i, D.e[k]['poids'], bien_voyelle(i.split('~')[0], k[1])] for k, i in ids.items()], open(T + '/ids.json', 'w'), ensure_ascii=False)
 if __name__ == '__main__':

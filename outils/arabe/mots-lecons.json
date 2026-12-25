@@ -1,0 +1,229 @@
+{
+ "نَخْل~n": {
+  "fr": "palmiers dattiers",
+  "es": "palmeras datileras",
+  "pt": "tamareiras",
+  "id": "pohon kurma",
+  "ur": "کھجور کے درخت",
+  "bn": "খেজুর গাছ",
+  "ms": "pokok kurma",
+  "ha": "bishiyoyin dabino",
+  "hi": "खजूर के पेड़",
+  "tr": "hurma ağaçları",
+  "fa": "درختان خرما",
+  "sw": "mitende",
+  "zh-Hans": "椰枣树",
+  "zh-Hant": "椰棗樹",
+  "ru": "финиковые пальмы",
+  "de": "Dattelpalmen",
+  "nl": "dadelpalmen",
+  "it": "palme da datteri"
+ },
+ "كَثِير~a": {
+  "id": "banyak",
+  "ur": "بہت",
+  "bn": "অনেক",
+  "ms": "banyak",
+  "ha": "mai yawa",
+  "hi": "बहुत",
+  "fa": "بسیار",
+  "sw": "nyingi"
+ },
+ "صَمْغ~n": {
+  "id": "getah",
+  "ur": "گوند",
+  "bn": "আঠা",
+  "ha": "ƙaro",
+  "sw": "gundi"
+ },
+ "حَظّ~n": {
+  "bn": "ভাগ্য",
+  "ha": "sa'a"
+ },
+ "هِلَال~n": {
+  "bn": "নতুন চাঁদ",
+  "ha": "jinjirin wata",
+  "fa": "هلال ماه",
+  "zh-Hans": "新月",
+  "zh-Hant": "新月"
+ },
+ "بَحْر~n": {
+  "ha": "teku"
+ },
+ "دَرْس~n": {
+  "ha": "darasi",
+  "bn": "পাঠ",
+  "ms": "pelajaran",
+  "fa": "درس",
+  "sw": "somo",
+  "de": "Lektion",
+  "zh-Hans": "课",
+  "zh-Hant": "課"
+ },
+ "ذَهَب~n": {
+  "ha": "zinariya",
+  "fa": "طلا",
+  "zh-Hans": "黄金",
+  "zh-Hant": "黃金"
+ },
+ "رِيش~n": {
+  "ha": "gashin tsuntsu",
+  "fa": "پر"
+ },
+ "سَفِينَة~n": {
+  "ha": "jirgin ruwa"
+ },
+ "عَصِير~n": {
+  "ha": "ruwan 'ya'yan itace"
+ },
+ "غُرْفَة~n": {
+  "ha": "ɗaki",
+  "fr": "pièce",
+  "en": "room",
+  "pt": "quarto",
+  "id": "kamar",
+  "bn": "ঘর",
+  "de": "Zimmer",
+  "nl": "kamer",
+  "es": "habitación",
+  "zh-Hans": "房间",
+  "zh-Hant": "房間"
+ },
+ "قَمِيص~n": {
+  "ha": "riga"
+ },
+ "كُرْسِيّ~n": {
+  "ha": "kujera"
+ },
+ "لَيْل~n": {
+  "ha": "dare",
+  "zh-Hans": "夜晚",
+  "zh-Hant": "夜晚"
+ },
+ "مُثَلَّث~n": {
+  "ha": "alwatika"
+ },
+ "نَعَم~part": {
+  "ha": "eh"
+ },
+ "وَجْه~n": {
+  "ha": "fuska"
+ },
+ "جَبَل~n": {
+  "fa": "کوه"
+ },
+ "وَلَد~n": {
+  "es": "niño",
+  "pt": "menino",
+  "ha": "yaro",
+  "fr": "enfant",
+  "zh-Hans": "孩子",
+  "zh-Hant": "孩子"
+ },
+ "قَمَر~n": {
+  "ur": "چاند",
+  "zh-Hans": "月亮",
+  "zh-Hant": "月亮"
+ },
+ "عَيْن~n": {
+  "ms": "mata",
+  "zh-Hans": "眼睛",
+  "zh-Hant": "眼睛"
+ },
+ "مَاء~n": {
+  "ms": "air",
+  "zh-Hans": "水",
+  "zh-Hant": "水"
+ },
+ "ظِلّ~n": {
+  "ms": "bayang-bayang",
+  "en": "shadow",
+  "zh-Hans": "影子",
+  "zh-Hant": "影子"
+ },
+ "بَاب~n": {
+  "hi": "दरवाज़ा",
+  "zh-Hans": "门",
+  "zh-Hant": "門"
+ },
+ "زَيْت~n": {
+  "fa": "روغن",
+  "zh-Hans": "油",
+  "zh-Hant": "油"
+ },
+ "كِتَاب~n": {
+  "fa": "کتاب",
+  "zh-Hans": "书",
+  "zh-Hant": "書"
+ },
+ "ضِفْدَع~n": {
+  "fa": "قورباغه",
+  "zh-Hans": "青蛙",
+  "zh-Hant": "青蛙"
+ },
+ "فِيل~n": {
+  "sw": "tembo",
+  "zh-Hans": "大象",
+  "zh-Hant": "大象"
+ },
+ "أَسَد~n": {
+  "zh-Hans": "狮子",
+  "zh-Hant": "獅子"
+ },
+ "تَمْر~n": {
+  "zh-Hans": "椰枣",
+  "zh-Hant": "椰棗"
+ },
+ "ثَلْج~n": {
+  "zh-Hans": "雪",
+  "zh-Hant": "雪"
+ },
+ "جَمَل~n": {
+  "zh-Hans": "骆驼",
+  "zh-Hant": "駱駝"
+ },
+ "حِصَان~n": {
+  "zh-Hans": "马",
+  "zh-Hant": "馬",
+  "fa": "اسب"
+ },
+ "خُبْز~n": {
+  "zh-Hans": "面包",
+  "zh-Hant": "麵包"
+ },
+ "رَجُل~n": {
+  "zh-Hans": "男人",
+  "zh-Hant": "男人"
+ },
+ "سَمَك~n": {
+  "zh-Hans": "鱼",
+  "zh-Hant": "魚"
+ },
+ "شَمْس~n": {
+  "zh-Hans": "太阳",
+  "zh-Hant": "太陽"
+ },
+ "صَابُون~n": {
+  "zh-Hans": "肥皂",
+  "zh-Hant": "肥皂"
+ },
+ "طَائِر~n": {
+  "zh-Hans": "鸟",
+  "zh-Hant": "鳥"
+ },
+ "نَجْم~n": {
+  "zh-Hans": "星星",
+  "zh-Hant": "星星"
+ },
+ "يَد~n": {
+  "zh-Hans": "手",
+  "zh-Hant": "手"
+ },
+ "ثَقِيل~a": {
+  "ha": "mai nauyi",
+  "zh-Hans": "重",
+  "zh-Hant": "重",
+  "fr": "lourd",
+  "en": "heavy"
+ }
+}

@@ -47,6 +47,13 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Le livre lui-même est validé (« parfait ») : ne plus y toucher sans demande. Il est posé sur une dalle de travertin ivoire mat, fixe, à l'échelle du livre ; lumière en haut à gauche, ombre dense au contact puis diffuse vers la droite, calculée d'après la couverture et la feuille en l'air.
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
 
+## Apprendre l'arabe
+- Demande du 25/12/2026 : rubrique « Apprendre » dans la colonne, pour l'enfant accompagné, l'adulte débutant et le lecteur qui cherche un mot. Alphabet à toucher et à écouter, leçons courtes sans chronomètre, dictionnaire multilingue. Pas encore en ligne : version d'essai à approuver.
+- `arabe.js`, `arabe.css`, `assets/arabe/` ; sources, licences et contrôle des voix dans `assets/arabe/LISEZMOI.md`. Dictionnaire écrit par `outils/arabe/dictionnaire.py`, sous CC BY-SA 4.0 : ne jamais le corriger à la main, ni inventer une entrée, une traduction ou une racine.
+- Exigence essentielle : seul l'arabe a une voix. Jamais la voix du téléphone. Une prise non confirmée n'est pas publiée, la fiche le dit.
+- Les voix sont synthétiques et contrôlées par programme seulement : une écoute par une personne compétente reste à faire. La demande préférait des enregistrements humains ; aucun ensemble complet, homogène et libre n'a été trouvé.
+- Une fiche affiche la traduction dans la langue choisie, retenue ; si elle manque, l'app le dit et propose les langues disponibles. Pas de définition arabe-arabe.
+
 ## Qibla et horaires
 - Demande du 24/12/2026 : « une boussole de poche de haute horlogerie ». La seconde demande fixe le modèle : l'image Higgsfield choisie par le propriétaire. Anneau de suspension gravé, toujours visible en entier ; col ; boîtier épais en laiton champagne ; couronne émeraude ; longue aiguille émeraude à pointe d'or ; travertin crème d'un bord à l'autre. Validée (« parfait ») et mise en ligne le 24/12/2026.
 - La goutte dorée, gardée de l'image à sa demande, marque la Qibla : elle suit l'aiguille et encadre sa pointe. Un point cardinal qu'elle couvrirait n'est pas écrit.

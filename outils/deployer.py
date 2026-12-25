@@ -5,7 +5,7 @@ L'accès à api.vercel.com est fourni par l'environnement ; aucune clé ici."""
 import concurrent.futures, hashlib, io, json, subprocess, sys, tarfile, time, urllib.error, urllib.request
 
 FICHIERS = ['index.html', 'account.js', 'bibliotheque.js', 'theme.css', 'theme.js', 'export.js', 'export.css',
-            'coran.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'relief.js', 'priere.js', 'boussole.js', 'magnetisme.js',
+            'coran.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'relief.js', 'arabe.js', 'arabe.css', 'priere.js', 'boussole.js', 'magnetisme.js',
             'langues.js', 'langues', 'contenus.js', 'contenus',
             'assets', 'api', 'vercel.json', 'package.json', 'package-lock.json']
 

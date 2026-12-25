@@ -42,7 +42,9 @@
   "coran": "The Quran",
   "rites": "Hajj · Umrah",
   "hadiths": "{n} Hadiths",
-  "qibla": "Qibla · Prayer times"
+  "qibla": "Qibla · Prayer times",
+  "apprendre": "Learn",
+  "arabe": "Learn Arabic"
  },
  "coranPanne": "The Quran could not be opened. Check your connection, then try again.",
  "ritesPanne": "The guide could not be opened. Check your connection, then try again.",

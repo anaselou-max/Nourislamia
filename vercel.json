@@ -9,8 +9,8 @@
     "api/savants.js": { "includeFiles": "{langues/*.json,contenus/commun.json}" }
   },
   "headers": [
-    { "source": "/assets/(fonts|marque|rites/photos|rites/relief)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }] },
-    { "source": "/(assets/coran|assets/rites|langues|contenus)/(.*).json", "has": [{ "type": "query", "key": "v" }], "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/assets/(fonts|marque|rites/photos|rites/relief|arabe/voix)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }] },
+    { "source": "/(assets/coran|assets/rites|assets/arabe|langues|contenus)/(.*).json", "has": [{ "type": "query", "key": "v" }], "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
     { "source": "/assets/coran/UthmanicHafs-v-3.0.ttf", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
   ],
   "rewrites": [

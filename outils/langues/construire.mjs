@@ -1,7 +1,7 @@
 // outils/langues/construire.mjs — Contrôle les fichiers de langue, puis met à jour les blocs calculés :
 //   • langues.js : empreinte de chaque fichier (elle change quand le texte change) et parties traduites ;
 //   • index.html : copie du registre et des textes français, pour que la page s'affiche sans attendre le réseau.
-// À lancer après chaque modification de langues/, contenus/ ou assets/rites/ :
+// À lancer après chaque modification de langues/, contenus/, assets/rites/ ou assets/arabe/textes/ :
 //   node outils/langues/construire.mjs             écrit
 //   node outils/langues/construire.mjs --verifier  n'écrit rien, échoue si quelque chose n'est pas à jour (tests)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -59,6 +59,8 @@ function parties(code, commun, fr, ffr) {
     const sans = ({ sens, paroles, sourates, ...o }) => o, entier = json('assets/rites/fr.json'), m = code === 'ar' ? sans(entier) : entier, x = code === 'ar' ? sans(r) : r;
     const forme = o => (o && typeof o === 'object' ? (Array.isArray(o) ? '[' + o.map(forme) + ']' : '{' + Object.keys(o).sort().map(k => k + ':' + forme(o[k])) + '}') : 's'); if (forme(m) === forme(x)) p.push('rites'); else e.push(`assets/rites/${code}.json : structure différente du français`);
   }
+  const a = json(`assets/arabe/textes/${code}.json`);
+  if (a) { const x = controlerTextes(code, a, json('assets/arabe/textes/fr.json')); if (x.erreurs.length || x.manquent.length) e.push(`assets/arabe/textes/${code}.json : ${[...x.erreurs, ...x.manquent].slice(0, 4).join(' ; ')}`); else p.push('arabe'); }
   if (s) { if (s.length === 114 && s.every(x => x.length === 2 && x.every(y => typeof y === 'string' && y.trim() === y && y))) p.push('sourates'); else e.push(`contenus/sourates/${code}.json : il faut 114 noms, chacun avec son sens`); }
   return { p, e };
 }
@@ -95,6 +97,7 @@ export function construire() {
     if (lire(`contenus/${code}.json`)) x.c = empreinte(`contenus/${code}.json`);
     if (lire(`contenus/fiches/${code}.json`)) x.f = empreinte(`contenus/fiches/${code}.json`);
     if (lire(`assets/rites/${code}.json`)) x.r = empreinte(`assets/rites/${code}.json`);
+    if (lire(`assets/arabe/textes/${code}.json`)) x.a = empreinte(`assets/arabe/textes/${code}.json`);
     if (lire(`contenus/sourates/${code}.json`)) x.s = empreinte(`contenus/sourates/${code}.json`);
     x.parties = ['textes', ...p];
   }
