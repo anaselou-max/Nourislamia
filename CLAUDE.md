@@ -48,7 +48,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
 
 ## Apprendre l'arabe
-- Demande du 25/12/2026 : rubrique « Apprendre » dans la colonne, pour l'enfant accompagné, l'adulte débutant et le lecteur qui cherche un mot. Alphabet à toucher et à écouter, leçons courtes sans chronomètre, dictionnaire multilingue. Pas encore en ligne : version d'essai à approuver.
+- Demande du 25/12/2026 : rubrique « Apprendre » dans la colonne, pour l'enfant accompagné, l'adulte débutant et le lecteur qui cherche un mot. Alphabet à toucher et à écouter, leçons courtes sans chronomètre, dictionnaire multilingue. Approuvé et fusionné le 25/12/2026 ; mise en ligne prévue le 26/12/2026, quand Vercel accepte à nouveau les envois.
 - `arabe.js`, `arabe.css`, `assets/arabe/` ; sources, licences et contrôle des voix dans `assets/arabe/LISEZMOI.md`. Dictionnaire écrit par `outils/arabe/dictionnaire.py`, sous CC BY-SA 4.0 : ne jamais le corriger à la main, ni inventer une entrée, une traduction ou une racine.
 - Exigence essentielle : seul l'arabe a une voix. Jamais la voix du téléphone. Une prise non confirmée n'est pas publiée, la fiche le dit.
 - Les voix sont synthétiques et contrôlées par programme seulement, huit sons et quatre noms de lettres restant douteux (`LISEZMOI.md`) : une écoute par une personne compétente reste à faire. La demande préférait des enregistrements humains ; aucun ensemble complet, homogène et libre n'a été trouvé.
