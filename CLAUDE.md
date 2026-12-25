@@ -51,7 +51,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Demande du 25/12/2026 : rubrique « Apprendre » dans la colonne, pour l'enfant accompagné, l'adulte débutant et le lecteur qui cherche un mot. Alphabet à toucher et à écouter, leçons courtes sans chronomètre, dictionnaire multilingue. Pas encore en ligne : version d'essai à approuver.
 - `arabe.js`, `arabe.css`, `assets/arabe/` ; sources, licences et contrôle des voix dans `assets/arabe/LISEZMOI.md`. Dictionnaire écrit par `outils/arabe/dictionnaire.py`, sous CC BY-SA 4.0 : ne jamais le corriger à la main, ni inventer une entrée, une traduction ou une racine.
 - Exigence essentielle : seul l'arabe a une voix. Jamais la voix du téléphone. Une prise non confirmée n'est pas publiée, la fiche le dit.
-- Les voix sont synthétiques et contrôlées par programme seulement : une écoute par une personne compétente reste à faire. La demande préférait des enregistrements humains ; aucun ensemble complet, homogène et libre n'a été trouvé.
+- Les voix sont synthétiques et contrôlées par programme seulement, huit sons et quatre noms de lettres restant douteux (`LISEZMOI.md`) : une écoute par une personne compétente reste à faire. La demande préférait des enregistrements humains ; aucun ensemble complet, homogène et libre n'a été trouvé.
 - Une fiche affiche la traduction dans la langue choisie, retenue ; si elle manque, l'app le dit et propose les langues disponibles. Pas de définition arabe-arabe.
 
 ## Qibla et horaires
@@ -97,6 +97,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 2. Version d'essai : `python3 outils/deployer.py preview <branche>`. Elle s'ouvre avec le compte Vercel du projet et montre toutes les langues. Les comptes y sont coupés : une question (à la vraie IA) et un PDF passent sans compte.
 3. Une migration Supabase s'applique avant la mise en ligne du code qui l'utilise.
 4. Après accord et fusion dans `main` : `python3 outils/deployer.py production`. Le script publie la branche `main` de cette machine, pas les fichiers en cours : la mettre à jour d'abord (`git fetch origin main:main`).
+   Vercel accepte 5 000 fichiers envoyés par jour ; au-delà, plus aucune publication de fichiers nouveaux avant 24 h. « Apprendre » en compte environ 3 500 : ne refaire les voix ou le dictionnaire qu'une fois, juste avant une version d'essai.
 5. Tout nouveau fichier servi par le site doit être ajouté à `FICHIERS` dans ce script.
 6. Contrôler le site en ligne après chaque publication.
 

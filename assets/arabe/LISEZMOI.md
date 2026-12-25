@@ -22,6 +22,8 @@ La licence demande de nommer la source et de garder la même licence : **tout le
 - 28 noms de lettres, 84 sons (lettre et voyelle courte), et les mots de `liste.json`.
 - Mots : gardés seulement si un programme d'écoute de l'arabe voyellé (`rabah2026/wav2vec2-large-xlsr-53-arabic-quran-v3`, Apache-2.0) entend les bonnes consonnes et aucune voyelle contraire. Il lui arrive de ne pas noter une voyelle : ce cas est accepté.
 - Sons : confirmés par un classement appris sur des lecteurs humains (`Reinjin/Pelafalan_Huruf_Hijaiyah`, AFL-3.0, utilisé pour contrôler, jamais publié), ou, pour huit d'entre eux (تَ تُ دُ صِ ضُ ضِ ظِ لَ), par le programme d'écoute pour la consonne et par le classement pour la voyelle.
+- Noms des lettres : le programme d'écoute entend la bonne consonne ou une très proche. Le classement confirme 24 noms sur 28 ; il hésite pour ت، د، س، ف.
+- **À écouter en premier par une personne compétente** : les huit sons et les quatre noms ci-dessus. Le classement leur préférait une lettre voisine (تُ entendu proche de دُ, صِ de سِ, ظِ de غِ).
 - Sans voix confirmée, la fiche dit « Pas encore d'enregistrement fiable » : jamais de voix de remplacement.
 
 ## Lettres (`lettres.json`) et textes (`textes/`)
