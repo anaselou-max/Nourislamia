@@ -42,9 +42,10 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   /* Palette : seul endroit où les couleurs sont définies */
-  --pearl:#FAF8F5;      /* teinte moyenne du tadelakt */
+  --pearl:#FCFBF9;      /* teinte moyenne du tadelakt */
   --surface:#FFFEFC;    /* champs de saisie */
   --stone:rgba(196,180,150,.34);   /* beige perle : bulles, survols, sélection ; la matière reste visible dessous */
+  --noir:#0A0A0A;       /* textes de l'accueil, comme le nom du logo */
   --ink:#202B2A;        /* texte */
   --ink-2:#4B5A56;      /* texte secondaire */
   --accent:#32665C;     /* vert minéral : actions, icônes, état actif */
@@ -298,14 +299,14 @@ body .acc-btn:hover{background:var(--stone)}
 .stage-text>*{max-width:720px;margin-inline:auto}
 /* Réservé au grand titre de l'accueil : la taille suit l'écran, et aussi le réglage de texte de l'appareil */
 .w-brand{font:normal 400 clamp(2.6rem,1rem + 9.3vw,5.1rem)/1.05 'Nour Titre',Georgia,serif;letter-spacing:normal;color:#243F37;-webkit-text-stroke:.007em #243F37;margin-bottom:12px}
-.w-ar{font-family:var(--read);font-size:1.05rem;line-height:1.9;color:var(--ink-2);margin-top:4px}
+.w-ar{font-family:var(--read);font-size:1.05rem;line-height:1.9;color:var(--noir);margin-top:4px}
 
 /* Sans fond : il recouvrirait les signes placés sous la dernière ligne arabe */
 .sheet{position:relative;z-index:2;padding:4px 20px 48px}
 .sheet>*{max-width:720px;margin-inline:auto}
 .w-center{padding-bottom:36px}
-.w-desc{margin-top:14px;font-size:1rem;line-height:1.75;color:var(--ink-2);max-width:60ch}
-.w-desc strong{color:var(--ink);font-weight:550}
+.w-desc{margin-top:14px;font-size:1rem;line-height:1.75;color:var(--noir);max-width:60ch}
+.w-desc strong{color:inherit;font-weight:550}
 .verify-pill{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:.92rem;font-weight:450;color:var(--accent)}
 .vp-ico{display:flex}
 
@@ -334,8 +335,8 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .cap-i .e-relief{display:block;width:40px;height:40px}
 .sug-e .e-relief,.sug-sec .e-relief{width:32px;height:32px}
 .sug-e:has(.e-relief){padding-top:0}
-.cap-t{font-size:.98rem;font-weight:550;line-height:1.35;color:var(--ink)}
-.cap-d{font-size:.82rem;line-height:1.55;color:var(--ink-2);margin-top:4px}
+.cap-t{font-size:.98rem;font-weight:550;line-height:1.35;color:var(--noir)}
+.cap-d{font-size:.82rem;line-height:1.55;color:var(--noir);margin-top:4px}
 
 .sug-label{font:600 1.6rem/1.2 var(--kufi);margin-bottom:14px}
 .sug-sec{display:flex;align-items:center;gap:10px;font-size:1rem;font-weight:550;color:var(--ink);padding:14px 0 10px}

@@ -9,7 +9,7 @@ import {
 const R = 0.34;                  // rayon d'une étoile ; une maille mesure 2R
 const COLS = 17, ROWS = 7;
 const SINK = 0.125;              // pente de la nappe
-const STONE = 0xF4F2EE;          // l'ivoire du tadelakt, comme le mur sur lequel il se fond
+const STONE = 0xF7F5F2;          // l'ivoire du tadelakt, comme le mur sur lequel il se fond
 
 // Cadrages de référence. La caméra recadre comme « object-fit: cover » : l'image fixe et la 3D se superposent.
 export const FRAMES = {

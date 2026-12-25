@@ -5,7 +5,7 @@ Rien n'est répété ni mis en miroir : chaque fichier est une photographie enti
 import sys, pathlib, cv2, numpy as np
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
-IVOIRE = np.float32([240, 243, 245])            # la chaux hors du reflet, en bleu-vert-rouge : #F5F3F0
+IVOIRE = np.float32([246, 248, 249])            # la chaux hors du reflet, en bleu-vert-rouge : #F9F8F6
 PERLE, CHAUD = np.float32([-15, -10, -7]), np.float32([10, 8, 7])      # vers le beige perle, vers le blanc cassé
 
 
