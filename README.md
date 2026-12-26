@@ -62,6 +62,14 @@ Tests : `node --test`.
 - `relief.js` et `assets/rites/relief/` : le relief des photographies des guides (WebGL, sans bibliothèque) et la profondeur de chacune.
 - `assets/rites/photos/` : une photographie par lieu, nette et en aperçu léger. Origine, licences et règles dans `LISEZMOI.md`. Les noms posés dessus et les chemins (tawaf, sa'y, miqats) sont réglés dans `VUES`, en haut de `hajj.js`.
 
+## Espace Imam
+- `imam.js` / `imam.css` : l'entrée, la préparation du prêche, le contrôle, le mode Minbar, la bibliothèque et les rappels, chargés à l'ouverture. `imam-document.js` : structure, durée, dates et document (écran, impression et PDF).
+- `imam-garde.js` : prêches enregistrés sur l'appareil ; sauvegarde dans le compte seulement si l'imam l'active. `sw.js` : ouverture sans connexion, réseau d'abord ; il n'est installé que par l'Espace Imam.
+- `api/imam.js` : écriture, réécriture d'une partie, contrôle par une seconde IA, recherche. `api/_imam.js` : textes exacts et contrôles sans IA. `api/pdf.js` fabrique aussi le PDF du Jumu'a.
+- `assets/imam/` : recueil de hadiths, formules, textes et image d'entrée. Sources, licences et règles dans `LISEZMOI.md`. Le recueil est écrit par `outils/imam/hadiths.py`, jamais à la main.
+- `supabase/006_preches.sql` : la sauvegarde des prêches. À appliquer avant la mise en ligne.
+- Limites réglables : `LIMIT_IMAM_MONTH` (12 prêches par mois et par compte), `LIMIT_IMAM_PLUS_MONTH` (120 réécritures, contrôles et recherches par IA).
+
 ## Apparence
 - `theme.css` : polices, mise en page et palette. Toutes les couleurs de l'interface se règlent dans `:root`, en haut du fichier. `theme.js` : icônes et chargement de la scène d'accueil.
 - `assets/matiere/` : le tadelakt de toute l'app, ample, large (écrans couchés) et fin. `outils/matiere/tadelakt.py` les fabrique.

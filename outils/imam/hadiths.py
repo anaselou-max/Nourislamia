@@ -25,6 +25,7 @@ DEBUT = re.compile(r'^و?(?:حدثن|اخبرن|انبان)')
 
 # Paroles du Prophète ﷺ qui ouvrent les deux prêches, et invocations : découpées entre deux repères écrits sans signes
 FORMULES = {
+    'taqwa': ('abudawud', '4607', 'أوصيكم بتقوى الله', 'بتقوى الله'),
     'louange': ('muslim', '868', 'إن الحمد لله نحمده', 'عبده ورسوله'),
     'parole': ('muslim', '867 a', 'اما بعد فإن خير الحديث', 'بدعة ضلالة'),
     'salut': ('bukhari', '3370', 'اللهم صل على محمد', 'حميد مجيد اللهم بارك على محمد وعلى ال محمد كما باركت على إبراهيم وعلى ال إبراهيم إنك حميد مجيد'),
@@ -38,10 +39,30 @@ FORMULES = {
 # Ce que les hadiths disent du prêche lui-même (écran « Règles du prêche »)
 REGLES = {
     'deux': ('muslim', '862 a', 'كانت للنبي', 'ويذكر الناس'),
-    'court': ('muslim', '869', 'إن طول صلاة الرجل', 'واقصروا الخطبة'),
+    'court': ('muslim', '869', 'إن طول صلاة الرجل', 'من البيان سحرا'),
     'voix': ('muslim', '867 a', 'كان رسول الله', 'منذر جيش'),
     'silence': ('bukhari', '934', 'إذا قلت لصاحبك', 'فقد لغوت'),
 }
+
+# Hadiths très cités que la base n'a pas séparés de leur chaîne, ou qu'une remarque de rapporteur suit : passage découpé entre deux repères relus un par un.
+# Les règles de degré restent les mêmes ; seuls les doutes de découpage et de numéro sont levés ici.
+CHOISIS = {
+    'bukhari:10': ('المسلم من سلم', 'ما نهى الله عنه'), 'bukhari:481': ('إن المؤمن للمؤمن', 'يشد بعضه بعضا'), 'bukhari:1410': ('من تصدق بعدل تمرة', 'مثل الجبل'),
+    'bukhari:1469': ('ما يكون عندي من خير', 'وأوسع من الصبر'), 'bukhari:2697': ('من أحدث في أمرنا', 'فهو رد'), 'bukhari:5027': ('خيركم من تعلم', 'وعلمه'), 'bukhari:5641, 5642': ('ما يصيب المسلم', 'من خطاياه'),
+    'bukhari:5971': ('جاء رجل إلى رسول الله', 'ثم أبوك'), 'muslim:55 a': ('الدين النصيحة', 'المسلمين وعامتهم'), 'muslim:93 a': ('من مات لا يشرك', 'شيئا دخل النار'), 'muslim:102': ('أفلا جعلته فوق الطعام', 'فليس مني'),
+    'muslim:233a': ('الصلاة الخمس', 'ما لم تغش الكبائر'), 'muslim:234a': ('ما من مسلم يتوضأ', 'وجبت له الجنة'), 'muslim:251a': ('ألا أدلكم على ما يمحو', 'فذلكم الرباط'), 'muslim:1015': ('أيها الناس إن الله طيب', 'فأنى يستجاب لذلك'),
+    'muslim:1599 a': ('إن الحلال بين', 'ألا وهي القلب'), 'muslim:1631': ('إذا مات الإنسان', 'يدعو له'), 'muslim:1893 a': ('من دل على خير', 'أجر فاعله'), 'muslim:2553 a': ('البر حسن الخلق', 'يطلع عليه الناس'),
+    'muslim:2564 a': ('لا تحاسدوا', 'دمه وماله وعرضه'), 'muslim:2577 a': ('يا عبادي إني حرمت', 'فلا يلومن إلا نفسه'), 'abudawud:4607': ('أوصيكم بتقوى الله', 'وكل بدعة ضلالة'),
+    'abudawud:4941': ('الراحمون يرحمهم', 'من في السماء'), 'tirmidhi:2377': ('ما لي وما للدنيا', 'ثم راح وتركها'),
+    'tirmidhi:2398': ('الأنبياء ثم الأمثل', 'ما عليه خطيئة'), 'tirmidhi:2485': ('أيها الناس أفشوا السلام', 'الجنة بسلام'), 'tirmidhi:2516': ('يا غلام إني أعلمك', 'وجفت الصحف'),
+}
+# Écartés à la main, après audit : parole d'un autre que le Prophète ﷺ, texte coupé, ou réserve d'at-Tirmidhi lui-même
+ECARTES = {'tirmidhi:970', 'tirmidhi:1299', 'tirmidhi:2270', 'nasai:1140', 'tirmidhi:629', 'tirmidhi:1074', 'tirmidhi:1270', 'tirmidhi:1312', 'tirmidhi:1524', 'tirmidhi:3525'}
+COMMENTAIRE = re.compile('قال ابو (?:عيسي|عبد الله|داود)|حديث حسن|حديث صحيح|والعمل علي|احتج|الشافعي|وقد روي|بهذا الاسناد')
+# Remarque de rapporteur glissée dans la parole
+REMARQUE = re.compile('(?:^| )(?:يريد|يعني|اراه|احسبه|لا ادري|ادري اقال|قال شعبه|قال سفيان|قال وكيع|الراوي|فلا ادري|شك فلان)(?: |$)')
+# Peines, combats et versets de guerre, propos sur d'autres communautés : authentiques, mais ils demandent l'explication d'un savant. L'imam les trouve en cherchant ; l'IA ne les propose jamais
+MANUEL = re.compile('اليهود|يهودي|النصاري|نصراني|اهل الكتاب|المشركين|اقتل|فاقتل|يقتل|القتل|قاتل|نقاتل|السيف|السيوف|عنقه|الرجم|يرجم|فاجلد|جلد|تقطع|يقطع|الجزيه|الجزية|الدجال|الخوارج|اضيق|الردة|دينه فاق|النساء اكثر اهل النار|ناقصات')
 
 
 def propre(s):
@@ -136,6 +157,7 @@ def main():
             if not DEBUT.match(plat) or not any(f.search(plat) for f in FINS): continue
             if not 5 <= len(t.split()) <= 95 or re.search('["{}\\[\\]]', texte) or re.search('حدثن|اخبرن|صلي الله عليه وسلم|(?:^| )(?:يعني|شك|مثله|نحوه|بمثل)(?: |$)', nu(t)): continue
             if not SUITE.match(nu(suite or '')): continue                       # un rapporteur ajoute quelque chose : le texte est peut-être coupé
+            if COMMENTAIRE.search(plat) or REMARQUE.search(nu(t)): bilan[livre, 'remarque ou commentaire'] += 1; continue
             if col <= 2:
                 if (arabe or '').strip() != 'صحيح': continue
                 if col == 2:
@@ -154,9 +176,23 @@ def main():
             if not re.fullmatch(r'\d{1,4}[a-z]{0,2}', n.replace(' ', '')): bilan['numéro double'] += 1; continue
             sortie.append({'i': f"{livre}:{n.replace(' ', '')}", 'c': c, 't': t, 'g': g, 'r': [ici, ''], 'k': re.sub('^ب[\u064b-\u0652]*ا[\u064b-\u0652]*ب[\u064b-\u0652]* ', '', k)[:160]})
             bilan[livre, 'gardés'] += 1
+    codes = {v: k for k, v in LIVRES.items()}
+    for cle, (d, f) in CHOISIS.items():
+        livre, n = cle.split(':'); (lv, ch, c, t, avis), = base.execute('select c2,c3,c6,c7,c13 from hadith_content where c1=? and c4=?', (codes[livre], n)).fetchall()
+        g = []
+        if codes[livre] > 2:
+            l = [x for h in info[livre]['hadiths'] if str(h['arabicnumber']) == n for x in h['grades']]; a = [x['grade'] for x in l if x['name'] == 'Al-Albani']
+            if len(a) != 1 or a[0] not in BONS or any(DOUTE.search(x['grade']) for x in l): print('degré refusé', cle, l); continue
+            g = sorted(([x['name'], x['grade']] for x in l if x['name'] == 'Al-Albani' or x['grade'] in BONS), key=lambda x: x[0] != 'Al-Albani')
+        else: assert (avis or '').strip() == 'صحيح', cle
+        tout = propre((c or '') + ' ' + t); m = propre(re.sub(r'\s*["{}]\s*', ' ', couper(tout, d, f))); i = f"{livre}:{n.split(',')[0].replace(' ', '')}"
+        chaine = propre(tout[:tout.index(couper(tout, d, f)[:12])]).rstrip(' "')
+        sortie = [h for h in sortie if h['i'] != i] + [{'i': i, 'c': chaine, 't': m, 'g': g, 'r': [compagnon(chaine), ''], 'k': re.sub('^ب[\u064b-\u0652]*ا[\u064b-\u0652]*ب[\u064b-\u0652]* ', '', chapitres.get((codes[livre], float(lv or 0), float(ch or 0)), ''))[:160]}]
+    sortie = [h for h in sortie if h['i'] not in ECARTES]
+    for h in sortie:
+        if MANUEL.search(nu(h['t'])): h['m'] = 1
     for h in sortie: a = h['r'][0]; h['r'] = [a, LATIN[a]] if a in LATIN else ['', '']
     vus = collections.Counter(h['i'] for h in sortie); sortie = [h for h in sortie if vus[h['i']] == 1]
-    codes = {v: k for k, v in LIVRES.items()}
 
     def piece(livre, n, d, f):
         (c, t), = base.execute('select c6,c7 from hadith_content where c1=? and c4=?', (codes[livre], n)).fetchall()
@@ -171,7 +207,7 @@ def main():
     (RACINE / 'assets/imam/hadiths.json.gz').write_bytes(gzip.compress(brut, 9, mtime=0))
     (RACINE / 'assets/imam/formules.json').write_text(json.dumps(formules, ensure_ascii=False, indent=1) + '\n')
     for k, v in sorted(bilan.items(), key=str): print(k, v)
-    print(len(sortie), 'hadiths,', len(brut) // 1024, 'ko, nom du compagnon :', sum(1 for h in sortie if h['r'][0]), 'arabe,', sum(1 for h in sortie if h['r'][1]), 'latin')
+    print(len(sortie), 'hadiths,', len(brut) // 1024, 'ko,', sum(1 for h in sortie if h.get('m')), 'jamais proposés par l\'IA, nom du compagnon :', sum(1 for h in sortie if h['r'][0]), 'arabe,', sum(1 for h in sortie if h['r'][1]), 'latin')
 
 
 main()

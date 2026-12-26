@@ -9,7 +9,7 @@ import '../export.js';
 import { regles, prendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
 import { N, admise, textes, message, lire as lireJson } from './_langues.js';
-import { propre, resoudre, fixes, formules, controler as controlerPreche } from './_imam.js';
+import { CERTAINS, propre, resoudre, fixes, formules, controler as controlerPreche } from './_imam.js';
 import { documentPreche, citations } from '../imam-document.js';
 
 const MAX_QUESTION = 9000, MAX_REPONSE = 80000;
@@ -76,7 +76,7 @@ export async function fabriquer({ lang, question, reponse, jour, origine = '' })
 export async function fabriquerPreche(recu) {
   const p = propre(recu); if (!p || !admise(p.lang)) return null;
   const { refs, manquent } = await resoudre(citations(p), p.lang), tous = { ...await fixes(p.lang), ...refs }, F = await formules(), u = await lireJson(`assets/imam/textes/${N.disponible('imam', p.lang)}.json`);
-  if (manquent.length || (await controlerPreche(p, tous, u)).some(x => x.gravite === 'bloquer')) return null;
+  if (manquent.length || (await controlerPreche(p, tous, u)).some(x => x.gravite === 'bloquer' && CERTAINS.includes(x.code))) return null;
   const brut = documentPreche({ p, refs: tous, F, u }), lettres = brut.slice(brut.indexOf('</style>')).replace(/<[^>]*>/g, '');
   const [css, entete, rosace] = await Promise.all([polices(p.lang, lettres, lettres), image('assets/marque/nour-islamia-entete.svg'), image('assets/marque/nour-islamia-rosace.svg')]);
   return imprimer(documentPreche({ p, refs: tous, F, u, css: `<style>${css}</style>`, entete, rosace }));

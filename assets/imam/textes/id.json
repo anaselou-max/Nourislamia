@@ -23,7 +23,7 @@
   "rappelsAide": "Senin, Rabu, Kamis, dan Jumat, di kalender Anda",
   "regles": "Aturan khotbah",
   "reglesAide": "Sunnah dan empat mazhab",
-  "engagement": "AI mengusulkan sebuah draf. Ayat dan hadis berasal dari teks yang sudah diperiksa, tidak pernah dari AI. Anda membaca ulang, memperbaiki, dan mengesahkannya."
+  "engagement": "AI mengusulkan sebuah draf. Teks Arab ayat dan hadis berasal dari sumber yang sudah diperiksa, tidak pernah dari AI; AI hanya menulis terjemahan hadis. Anda membaca ulang, memperbaiki, dan mengesahkannya."
  },
  "nombrePreches": {
   "other": "{n} khotbah"
@@ -116,6 +116,8 @@
   "coranLibre": "Ada bagian Al-Qur'an yang ditulis manual. Keluarkan, lalu tambahkan ayatnya dengan “Tambah kutipan”.",
   "arabeLibre": "Ada teks Arab yang ditulis tanpa sumber yang sudah diperiksa. Gantilah dengan kutipan yang terverifikasi.",
   "referenceLibre": "Ada rujukan yang ditulis di dalam teks. Periksalah, atau tambahkan kutipannya langsung.",
+  "paroleLibre": "Ada perkataan yang dinukil tanpa kutipan terverifikasi. Gantilah dengan kutipan terverifikasi atau hapuslah.",
+  "annonceSeule": "Kalimat ini mengantar kutipan yang tidak ada. Tambahkan kutipannya atau hapus kalimatnya.",
   "inconnue": "Kutipan ini tidak ada dalam teks yang sudah diperiksa.",
   "sansSens": "Terjemahan hadis ini belum ada.",
   "vide": "Bagian ini kosong.",
@@ -203,23 +205,23 @@
   "titre": "Aturan khotbah",
   "sunna": "Yang diriwayatkan dalam Sunnah",
   "deux": "Nabi ﷺ berkhotbah dua kali dan duduk di antara keduanya. Beliau membaca Al-Qur'an dan memberi peringatan kepada orang-orang.",
-  "court": "Sesungguhnya panjangnya salat seseorang dan pendeknya khotbahnya adalah tanda kepahamannya. Maka panjangkanlah salat dan pendekkanlah khotbah.",
+  "court": "Sesungguhnya panjangnya salat seseorang dan pendeknya khotbahnya adalah tanda kepahamannya. Maka panjangkanlah salat dan pendekkanlah khotbah. Dan sesungguhnya di antara kefasihan itu ada sihir.",
   "voix": "Apabila Rasulullah ﷺ berkhotbah, kedua mata beliau memerah, suara beliau meninggi, dan kemarahan beliau menguat, seakan-akan beliau memperingatkan akan datangnya pasukan.",
   "silence": "Jika engkau berkata kepada temanmu pada hari Jumat, “Diam dan dengarkanlah!”, padahal imam sedang berkhotbah, sungguh engkau telah berbicara sia-sia.",
   "ecoles": "Yang diminta empat mazhab",
   "avis": "Pendapat ulama",
   "hanafi": "Mazhab Hanafi",
-  "hanafiTexte": "Menurut Abu Hanifah, satu zikir kepada Allah yang diucapkan dengan niat khotbah sudah cukup. Menurut Abu Yusuf dan Muhammad, zikir itu harus cukup panjang untuk dapat disebut khotbah. Dua khotbah, berdiri, dan duduk di antara keduanya adalah sunah.",
+  "hanafiTexte": "Menurut Abu Hanifah, satu zikir kepada Allah yang diucapkan dengan niat khotbah sudah cukup, tetapi mencukupkan diri dengannya makruh. Menurut kedua muridnya, Abu Yusuf dan Muhammad bin al-Hasan, zikir itu harus cukup panjang untuk dapat disebut khotbah. Dua khotbah, berdiri, dan duduk di antara keduanya adalah sunah.",
   "maliki": "Mazhab Maliki",
-  "malikiTexte": "Harus ada dua khotbah sebelum salat, yang menurut kebiasaan orang Arab disebut khotbah. Duduk di antara keduanya adalah sunah. Para ulama mazhab ini berbeda pendapat tentang wajibnya berdiri.",
+  "malikiTexte": "Harus ada dua khotbah berbahasa Arab sebelum salat, yang menurut kebiasaan orang Arab disebut khotbah. Duduk di antara keduanya adalah sunah. Para ulama mazhab ini berbeda pendapat tentang wajibnya berdiri.",
   "chafii": "Mazhab Syafi'i",
   "chafiiTexte": "Ada lima rukun: memuji Allah, berselawat kepada Nabi ﷺ, dan berwasiat takwa dalam kedua khotbah; membaca satu ayat dalam salah satunya; mendoakan orang-orang beriman dalam khotbah kedua. Berdiri, jika mampu, dan duduk di antara keduanya adalah syarat.",
   "hanbali": "Mazhab Hanbali",
   "hanbaliTexte": "Dalam setiap khotbah: memuji Allah, berselawat kepada Nabi ﷺ, membaca satu ayat, dan berwasiat takwa. Duduk di antara keduanya dan berdiri adalah sunah.",
   "langue": "Dalam bahasa apa?",
-  "langueTexte": "Para ulama berbeda pendapat. Banyak yang mensyaratkan bahasa Arab, setidaknya untuk rukun-rukunnya; Abu Hanifah membolehkan bahasa lain. Akademi Fikih Makkah, dalam sidang kelimanya, menetapkan bahwa bahasa Arab bukan syarat di tempat yang jamaahnya tidak berbahasa Arab.",
+  "langueTexte": "Para ulama berbeda pendapat. Banyak yang menuntut bahasa Arab, setidaknya untuk rukun-rukunnya; Abu Hanifah membolehkan bahasa lain. Akademi Fikih Makkah, dalam sidang kelimanya, menetapkan bahwa bahasa Arab bukan syarat di tempat yang jamaahnya tidak berbahasa Arab; akademi itu menganjurkan agar pembukaan dan ayat tetap dalam bahasa Arab.",
   "app": "Yang dilakukan aplikasi",
-  "appTexte": "Setiap khotbah tetap memuat dalam bahasa Arab: pujian kepada Allah, syahadat, selawat kepada Nabi ﷺ, satu ayat tentang takwa dalam setiap khotbah, dan doa untuk orang-orang beriman. Untuk selebihnya, ikuti mazhab masjid Anda.",
+  "appTexte": "Setiap khotbah tetap memuat dalam bahasa Arab: pujian kepada Allah, syahadat, selawat kepada Nabi ﷺ, wasiat takwa dan satu ayat dalam setiap khotbah, dan doa untuk orang-orang beriman. Untuk selebihnya, ikuti mazhab masjid Anda.",
   "note": "Ringkasan ini disiapkan dengan AI berdasarkan ajaran mazhab-mazhab yang dikenal. Belum ada ahli ilmu yang meninjaunya. Periksalah kepada ulama mazhab Anda. Kitab rujukan: al-Hidayah (Hanafi), Mukhtashar Khalil (Maliki), al-Minhaj (Syafi'i), al-Muqni' (Hanbali)."
  },
  "minbar": {
@@ -276,9 +278,9 @@
   "SahihMutawatir": "sahih mutawatir, diriwayatkan melalui sangat banyak jalur"
  },
  "livres": {
-  "bukhari": "Shahih al-Bukhari",
-  "muslim": "Shahih Muslim",
-  "abudawud": "Sunan Abu Dawud",
+  "bukhari": "Sahih al-Bukhari",
+  "muslim": "Sahih Muslim",
+  "abudawud": "Sunan Abi Dawud",
   "tirmidhi": "Jami' at-Tirmidzi",
   "nasai": "Sunan an-Nasa'i",
   "ibnmajah": "Sunan Ibnu Majah"
@@ -300,6 +302,7 @@
   "m12": "Zulhijah"
  },
  "formules": {
+  "taqwa": "Aku berwasiat kepada kalian agar bertakwa kepada Allah.",
   "louange": "Sesungguhnya segala puji bagi Allah. Kami memuji-Nya dan memohon pertolongan-Nya. Siapa yang Allah beri petunjuk, tidak ada yang dapat menyesatkannya; siapa yang Dia sesatkan, tidak ada yang dapat memberinya petunjuk. Aku bersaksi bahwa tiada tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya, dan bahwa Muhammad adalah hamba dan utusan-Nya.",
   "salut": "Ya Allah, limpahkanlah selawat kepada Muhammad dan kepada keluarga Muhammad, sebagaimana Engkau telah melimpahkan selawat kepada Ibrahim dan kepada keluarga Ibrahim; sesungguhnya Engkau Maha Terpuji lagi Mahamulia. Ya Allah, limpahkanlah keberkahan kepada Muhammad dan kepada keluarga Muhammad, sebagaimana Engkau telah melimpahkan keberkahan kepada Ibrahim dan kepada keluarga Ibrahim; sesungguhnya Engkau Maha Terpuji lagi Mahamulia.",
   "parole": "Amma ba'du: sesungguhnya sebaik-baik perkataan adalah Kitab Allah, dan sebaik-baik petunjuk adalah petunjuk Muhammad. Seburuk-buruk perkara adalah yang diada-adakan, dan setiap bidah adalah kesesatan.",

@@ -63,12 +63,13 @@ const suites = unefois(async () => (await recueil()).l.map(h => ' ' + jetons(h.t
 const parHadith = unefois(async () => { const { l } = await recueil(); return indexer(l.map(h => [[h.t, 1], [h.k, 1.5]])); });
 const parVerset = unefois(async () => indexer((await coran()).textes.map(t => [[t[0], 1]])));
 const meilleurs = (s, max, bonus = () => 1) => [...s].map(([i, x]) => [i, x * bonus(i)]).sort((a, b) => b[1] - a[1]).slice(0, max);
-export async function chercherHadiths(q, max = 8) {
+// auto : pour l'IA, sans les hadiths marqués « m », qui demandent l'explication d'un savant (voir MANUEL, outils/imam/hadiths.py)
+export async function chercherHadiths(q, max = 8, auto = false) {
   // Des mots demandés qui se suivent dans le hadith valent bien plus que les mêmes mots épars
   const { l } = await recueil(), t = await suites(), m = jetons(q), paires = m.slice(1).map((x, i) => ` ${m[i]} ${x} `), vus = [];
   const court = i => { const n = l[i].t.split(' ').length; return (1 + 1.5 * paires.filter(x => t[i].includes(x)).length / Math.max(1, paires.length)) * (/^(bukhari|muslim)/.test(l[i].i) ? 1.25 : 1) * (n <= 45 ? 1.1 : n > 75 ? .8 : 1); };
   // Le même hadith se trouve souvent dans plusieurs livres : un seul est proposé, le mieux établi d'abord
-  for (const [i] of meilleurs((await parHadith())(q), max * 6, court)) { const e = new Set(jetons(l[i].t)); if (vus.some(v => { const c = [...e].filter(x => v.e.has(x)).length; return c / Math.min(e.size, v.e.size) > .72; })) continue; vus.push({ e, h: l[i] }); if (vus.length === max) break; }
+  for (const [i] of meilleurs((await parHadith())(q), max * 6, court)) { if (auto && l[i].m) continue; const e = new Set(jetons(l[i].t)); if (vus.some(v => { const c = [...e].filter(x => v.e.has(x)).length; return c / Math.min(e.size, v.e.size) > .72; })) continue; vus.push({ e, h: l[i] }); if (vus.length === max) break; }
   return vus.map(v => v.h);
 }
 const lieuDe = async i => { const { debuts } = await coran(); let s = 113; while (debuts[s] > i) s--; return `${s + 1}:${i - debuts[s] + 1}`; };
@@ -99,15 +100,23 @@ export function propre(p) {
   return { lang: p.lang, titre: p.titre.trim(), sujet: p.sujet, public: p.public, contexte: p.contexte, duree: p.duree, rythme: p.rythme, date: p.date, valide: !!p.valide, corps };
 }
 // Le nombre de mots de suite qui se lisent dans le Coran, écrits hors d'un repère : ils échapperaient au texte contrôlé
-async function motsDuCoran(x) {
-  const { plat } = await coran(); let max = 0;
+const motsDuCoran = async x => suiteLue(x, (await coran()).plat);
+const parolesPlates = unefois(async () => (await recueil()).l.map(h => os(h.t)).join('|')), motsDuRecueil = async x => suiteLue(x, await parolesPlates());
+function suiteLue(x, plat) {
+  let max = 0;
   for (const suite of x.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []) {
     const m = nu(suite).split(' ').filter(Boolean);
     for (let i = 0; i + 5 <= m.length; i++) for (let n = Math.max(5, max + 1); i + n <= m.length; n++) { const s = os(m.slice(i, i + n).join(' ')); if (!plat.includes(s)) break; if (s.length >= 11) max = n; }
   }
   return max;
 }
-const REFERENCE = /(?<![\d:])\d{1,3}\s?:\s?\d{1,3}(?![\d:])|(?:bukh[aâā]r[iîī]|mus?lim|tirmi[dḏ]h?[iîī]|abu da[wv][uoû]d|nasa['’]?[iî]|ibn m[aâā]jah?|البخاري|مسلم|الترمذي|أبو داود|النسائي|ابن ماجه)[^.\n]{0,24}\d{1,4}/i;
+const REFERENCE = /(?<![\d:])\d{1,3}\s?:\s?\d{1,3}(?![\d:])|\b(?:al-)?b[ou]{1,2}kh[aâāo]r[iîīy]|\btirm[iī][dḏz]h?[iîīy]|\babou? d[aâā][wv]?[ouūû]+d|\b(?:an-)?nas[aâā]['’ʾ]?[iîī]\b|\bibn m[aâā]d?jah?\b|\bm[ou]{1,2}s+lim[^.\n]{0,12}\d{1,4}|البخاري|الترمذي|أبو داود|أبي داود|النسائي|ابن ماجه|مسلم[^.\n]{0,12}[\d٠-٩]{1,4}/i;
+// Le mot « sourate » ou « verset » de chaque langue, suivi d'un numéro
+const parNumero = unefois(async () => { const g = await lire('langues/glossaire.json'), m = [...Object.values(g.sourate), ...Object.values(g.verset)].map(x => x.split(/[（(,،]/)[0].trim()).filter(x => x.length > 1); return new RegExp(`(?:${[...new Set(m)].join('|')})[^.\\n]{0,24}[\\d٠-٩۰-۹]{1,3}`, 'i'); });
+// Une parole rapportée après deux points, sans citation contrôlée : « Le Prophète ﷺ a dit : … », « Allah dit : « … » »
+const DEUX_POINTS = /[:：]\s*$/, PAROLE = /ﷺ[^.!?。؟:：\n]{0,60}[:：]\s*\S/, GUILLEMETS = /[«“„"「『‹][^»”“"」』›]{12,}/, ALLAH = /Allah|Аллах|الله|اللہ|আল্লাহ|अल्लाह|安拉|真主/;
+// Constatés par programme sur les textes sacrés : le serveur refuse aussi d'en faire un PDF
+export const CERTAINS = ['coranLibre', 'arabeLibre', 'inconnue'];
 // Contrôles qui ne dépendent d'aucune IA. gravite : « bloquer » empêche de valider, « verifier » demande un regard
 export async function controler(p, refs, u) {
   const l = [], F = await formules(), dit = (code, gravite, partie, extrait = '', v = {}) => l.push({ code, gravite, partie, extrait: extrait.slice(0, 240), ...v });
@@ -120,6 +129,12 @@ export async function controler(p, refs, u) {
       else if (lus) dit('coranLibre', 'verifier', s, b.x);
       else if (!N.rtl(p.lang) && arabes >= 4) dit('arabeLibre', 'bloquer', s, b.x);
       if (REFERENCE.test(b.x)) dit('referenceLibre', 'verifier', s, b.x);
+      else if ((await parNumero()).test(b.x)) dit('referenceLibre', 'verifier', s, b.x);
+      const suite = p.corps[s][p.corps[s].indexOf(b) + 1];
+      if (PAROLE.test(b.x) || (GUILLEMETS.test(b.x) && (b.x.includes('ﷺ') || ALLAH.test(b.x)))) dit('paroleLibre', 'bloquer', s, b.x);
+      else if (GUILLEMETS.test(b.x)) dit('paroleLibre', 'verifier', s, b.x);
+      if (DEUX_POINTS.test(b.x) && (!suite || suite.k === 'texte')) dit('annonceSeule', suite ? 'verifier' : 'bloquer', s, b.x);
+      if (N.rtl(p.lang) && !lus && await motsDuRecueil(b.x) >= 6) dit('paroleLibre', 'bloquer', s, b.x);
     } else if (b.k !== 'd' && !refs[cle(b)]) dit('inconnue', 'bloquer', s, b.ref, { ref: b.ref });
     else if (b.k === 'h' && !b.sens && p.lang !== 'ar') dit('sansSens', 'verifier', s, b.ref, { ref: b.ref });
   }

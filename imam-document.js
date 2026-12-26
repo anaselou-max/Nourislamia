@@ -9,10 +9,10 @@ export const PARTIES = [['taqwa', 'intro', 'preuves', 'lecons'], ['rappel', 'con
 export const TOUTES = PARTIES.flat();
 // Ce qui entoure toujours ces parties : d = formule ou invocation de assets/imam/formules.json, v = verset
 const FIXES = {
-  debut1: [['d', 'louange'], ['d', 'salut'], ['v', '3:102'], ['d', 'parole']],
+  debut1: [['d', 'louange'], ['d', 'salut'], ['d', 'taqwa'], ['v', '3:102'], ['d', 'parole']],
   fin1: [['d', 'pardon']],
-  debut2: [['d', 'louange'], ['d', 'salut'], ['v', '59:18']],
-  fin2: [['v', '59:10'], ['v', '2:201']]
+  debut2: [['d', 'louange'], ['d', 'salut'], ['d', 'taqwa'], ['v', '59:18']],
+  fin2: [['v', '14:40'], ['v', '14:41']]      // l'invocation d'Ibrahim : deux versets qui se suivent, invocations du premier au dernier mot ; le second demande pardon pour les croyants
 };
 export const VERSETS_FIXES = Object.values(FIXES).flat().filter(x => x[0] === 'v').map(x => x[1]);
 export const INVOCATIONS = ['guidee', 'religion', 'ame', 'aide', 'misericorde'];
@@ -31,12 +31,12 @@ export const citations = p => { const vu = new Set(); return TOUTES.flatMap(s =>
 
 // Tout le prêche dans l'ordre où il se dit. refs : ce que le serveur a trouvé pour chaque repère ; F : formules.json
 export function derouler(p, refs, F) {
-  const fixe = l => l.map(([k, ref]) => ({ k, ref, fixe: true })), deja = new Set(citations(p).map(cle));
+  const fixe = l => l.map(([k, ref]) => ({ k, ref, fixe: true }));
   const bloc = b => ({ ...b, ...(b.k === 'd' ? { f: F.formules[b.ref] } : b.k === 'texte' ? {} : { r: refs[cle(b)] }) });
   const partie = s => ({ id: s, blocs: (p.corps[s] || []).map(bloc) });
   return [
     [{ id: 'ouverture', blocs: fixe(FIXES.debut1).map(bloc) }, ...PARTIES[0].map(partie), { id: 'pardon', blocs: fixe(FIXES.fin1).map(bloc) }],
-    [{ id: 'ouverture2', blocs: fixe(FIXES.debut2).map(bloc) }, ...['rappel', 'conseils', 'dua'].map(partie), { id: 'invocations', blocs: fixe(FIXES.fin2).filter(b => !deja.has(cle(b))).map(bloc) }, partie('conclusion')]
+    [{ id: 'ouverture2', blocs: fixe(FIXES.debut2).map(bloc) }, ...['rappel', 'conseils', 'dua'].map(partie), { id: 'invocations', blocs: fixe(FIXES.fin2).map(bloc) }, partie('conclusion')]
   ].map(k => k.filter(x => x.blocs.length));
 }
 

@@ -23,7 +23,7 @@
   "rappelsAide": "Isnin, Rabu, Khamis dan Jumaat, dalam kalendar anda",
   "regles": "Hukum khutbah",
   "reglesAide": "Sunnah dan empat mazhab",
-  "engagement": "AI mencadangkan satu draf. Ayat dan hadis datang daripada teks yang telah disemak, bukan daripada AI. Anda membaca semula, membetulkan dan mengesahkannya."
+  "engagement": "AI mencadangkan satu draf. Teks Arab ayat dan hadis datang daripada sumber yang telah disemak, tidak sekali-kali daripada AI; AI hanya menulis terjemahan hadis. Anda membaca semula, membetulkan dan mengesahkannya."
  },
  "nombrePreches": {
   "other": "{n} khutbah"
@@ -100,7 +100,7 @@
   "encore": "Semak sekali lagi",
   "encours": "Sedang disemak… Ini mengambil masa kira-kira seminit.",
   "aide": "AI kedua, berasingan daripada yang pertama, mencari kesilapan: terjemahan, penisbahan, konteks, pendapat mazhab. AI ini boleh tersilap.",
-  "bien": "Tiada teguran. Baca semula juga: semakan ini tidak menggantikan pertimbangan anda.",
+  "bien": "Tiada teguran. Namun, baca semula: semakan ini tidak menggantikan pertimbangan anda.",
   "change": "Anda telah mengubah khutbah sejak semakan terakhir.",
   "bloquer": "Perlu dibetulkan",
   "verifier": "Perlu disemak",
@@ -113,9 +113,11 @@
   "valide": "Anda telah membaca semula dan mengesahkan khutbah ini."
  },
  "points": {
-  "coranLibre": "Ada petikan al-Quran yang ditulis sendiri. Keluarkannya, kemudian tambah ayat itu dengan “Tambah petikan”.",
-  "arabeLibre": "Ada teks Arab yang ditulis tanpa sumber yang telah disemak. Gantikannya dengan petikan yang disahkan.",
+  "coranLibre": "Ada petikan al-Quran yang ditulis secara manual. Keluarkannya, kemudian tambah ayat itu dengan “Tambah petikan”.",
+  "arabeLibre": "Ada teks Arab yang ditulis tanpa sumber yang telah disemak. Gantikannya dengan petikan yang telah disemak.",
   "referenceLibre": "Ada rujukan yang ditulis dalam teks. Semaknya, atau tambah petikan itu sendiri.",
+  "paroleLibre": "Ada kata-kata yang dinukilkan tanpa petikan yang telah disemak. Gantikannya dengan petikan yang telah disemak atau buangkannya.",
+  "annonceSeule": "Ayat ini mendahului petikan yang tiada. Tambahkan petikan itu atau buang ayat ini.",
   "inconnue": "Petikan ini tiada dalam teks yang telah disemak.",
   "sansSens": "Terjemahan hadis ini belum ada.",
   "vide": "Bahagian ini kosong.",
@@ -203,23 +205,23 @@
   "titre": "Hukum khutbah",
   "sunna": "Apa yang diriwayatkan dalam Sunnah",
   "deux": "Nabi ﷺ berkhutbah dua kali dan duduk di antara kedua-duanya. Baginda membaca al-Quran dan memberi peringatan kepada orang ramai.",
-  "court": "Sesungguhnya panjangnya solat seseorang dan pendeknya khutbahnya ialah tanda kefahamannya. Maka panjangkanlah solat dan pendekkanlah khutbah.",
+  "court": "Sesungguhnya panjangnya solat seseorang dan pendeknya khutbahnya ialah tanda kefahamannya. Maka panjangkanlah solat dan pendekkanlah khutbah. Dan sesungguhnya pada kefasihan itu ada sihir.",
   "voix": "Apabila Rasulullah ﷺ berkhutbah, kedua-dua mata baginda menjadi merah, suara baginda meninggi dan kemarahan baginda memuncak, seolah-olah baginda memberi amaran tentang kedatangan tentera.",
   "silence": "Jika engkau berkata kepada sahabatmu pada hari Jumaat, “Diam dan dengarlah!”, sedangkan imam sedang berkhutbah, sesungguhnya engkau telah berkata sia-sia.",
   "ecoles": "Apa yang dituntut oleh empat mazhab",
   "avis": "Pendapat ulama",
   "hanafi": "Mazhab Hanafi",
-  "hanafiTexte": "Menurut Abu Hanifah, satu zikir kepada Allah yang diucapkan dengan niat khutbah sudah memadai. Menurut Abu Yusuf dan Muhammad, zikir itu mesti cukup panjang untuk dinamakan khutbah. Dua khutbah, berdiri, dan duduk di antara kedua-duanya ialah sunat.",
+  "hanafiTexte": "Menurut Abu Hanifah, satu zikir kepada Allah yang diucapkan dengan niat khutbah sudah memadai, tetapi berpada dengannya adalah makruh. Menurut dua orang muridnya, Abu Yusuf dan Muhammad bin al-Hasan, zikir itu mesti cukup panjang untuk dinamakan khutbah. Dua khutbah, berdiri, dan duduk di antara kedua-duanya ialah sunat.",
   "maliki": "Mazhab Maliki",
-  "malikiTexte": "Mesti ada dua khutbah sebelum solat, yang menurut kebiasaan orang Arab dinamakan khutbah. Duduk di antara kedua-duanya ialah sunat. Para ulama mazhab ini berbeza pendapat tentang wajibnya berdiri.",
+  "malikiTexte": "Mesti ada dua khutbah dalam bahasa Arab sebelum solat, yang menurut kebiasaan orang Arab dinamakan khutbah. Duduk di antara kedua-duanya ialah sunat. Para ulama mazhab ini berbeza pendapat tentang wajibnya berdiri.",
   "chafii": "Mazhab Syafi'i",
   "chafiiTexte": "Ada lima rukun: memuji Allah, berselawat ke atas Nabi ﷺ dan berwasiat dengan takwa dalam kedua-dua khutbah; membaca satu ayat dalam salah satu daripadanya; mendoakan orang-orang beriman dalam khutbah kedua. Berdiri, jika mampu, dan duduk di antara kedua-duanya ialah syarat.",
   "hanbali": "Mazhab Hanbali",
   "hanbaliTexte": "Dalam setiap khutbah: memuji Allah, berselawat ke atas Nabi ﷺ, membaca satu ayat dan berwasiat dengan takwa. Duduk di antara kedua-duanya dan berdiri ialah sunat.",
   "langue": "Dalam bahasa apa?",
-  "langueTexte": "Para ulama berbeza pendapat. Ramai yang mensyaratkan bahasa Arab, sekurang-kurangnya bagi rukun-rukunnya; Abu Hanifah membenarkan bahasa lain. Akademi Fikah Makkah, dalam sidangnya yang kelima, memutuskan bahawa bahasa Arab bukan syarat di tempat yang jemaahnya tidak bertutur dalam bahasa Arab.",
+  "langueTexte": "Para ulama berbeza pendapat. Ramai yang menuntut bahasa Arab, sekurang-kurangnya bagi rukun-rukunnya; Abu Hanifah membenarkan bahasa lain. Akademi Fikah Makkah, dalam sidangnya yang kelima, memutuskan bahawa bahasa Arab bukan syarat di tempat yang jemaahnya tidak bertutur dalam bahasa Arab; akademi itu menasihatkan agar pembukaan dan ayat al-Quran kekal dalam bahasa Arab.",
   "app": "Apa yang dilakukan oleh aplikasi",
-  "appTexte": "Setiap khutbah mengekalkan dalam bahasa Arab: pujian kepada Allah, syahadah, selawat ke atas Nabi ﷺ, satu ayat tentang takwa dalam setiap khutbah dan doa untuk orang-orang beriman. Bagi yang selebihnya, ikutlah mazhab masjid anda.",
+  "appTexte": "Setiap khutbah mengekalkan dalam bahasa Arab: pujian kepada Allah, syahadah, selawat ke atas Nabi ﷺ, wasiat takwa dan satu ayat dalam setiap khutbah, serta doa untuk orang-orang beriman. Bagi yang selebihnya, ikutlah mazhab masjid anda.",
   "note": "Ringkasan ini disediakan dengan AI berdasarkan ajaran mazhab yang diketahui. Belum ada ahli ilmu yang menyemaknya. Sahkanlah dengan ulama mazhab anda. Kitab rujukan: al-Hidayah (Hanafi), Mukhtasar Khalil (Maliki), al-Minhaj (Syafi'i), al-Muqni' (Hanbali)."
  },
  "minbar": {
@@ -278,7 +280,7 @@
  "livres": {
   "bukhari": "Sahih al-Bukhari",
   "muslim": "Sahih Muslim",
-  "abudawud": "Sunan Abu Dawud",
+  "abudawud": "Sunan Abi Dawud",
   "tirmidhi": "Jami' at-Tirmizi",
   "nasai": "Sunan an-Nasa'i",
   "ibnmajah": "Sunan Ibnu Majah"
@@ -300,6 +302,7 @@
   "m12": "Zulhijah"
  },
  "formules": {
+  "taqwa": "Aku berwasiat kepada kamu supaya bertakwa kepada Allah.",
   "louange": "Sesungguhnya segala puji bagi Allah. Kami memuji-Nya dan memohon pertolongan-Nya. Sesiapa yang Allah beri petunjuk, tiada siapa yang dapat menyesatkannya; sesiapa yang Dia sesatkan, tiada siapa yang dapat memberinya petunjuk. Aku bersaksi bahawa tiada tuhan yang berhak disembah melainkan Allah semata-mata, tiada sekutu bagi-Nya, dan bahawa Muhammad ialah hamba dan utusan-Nya.",
   "salut": "Ya Allah, limpahkanlah selawat ke atas Muhammad dan ke atas keluarga Muhammad, sebagaimana Engkau telah melimpahkan selawat ke atas Ibrahim dan ke atas keluarga Ibrahim; sesungguhnya Engkau Maha Terpuji lagi Maha Mulia. Ya Allah, limpahkanlah keberkatan ke atas Muhammad dan ke atas keluarga Muhammad, sebagaimana Engkau telah melimpahkan keberkatan ke atas Ibrahim dan ke atas keluarga Ibrahim; sesungguhnya Engkau Maha Terpuji lagi Maha Mulia.",
   "parole": "Amma ba'du: sesungguhnya sebaik-baik perkataan ialah Kitab Allah, dan sebaik-baik petunjuk ialah petunjuk Muhammad. Seburuk-buruk perkara ialah yang diada-adakan, dan setiap bidaah ialah kesesatan.",

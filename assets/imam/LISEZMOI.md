@@ -12,6 +12,8 @@
 
 - Al-Bukhari et Muslim : chaîne complète qui finit par une parole du Prophète ﷺ.
 - Abu Dawud, at-Tirmidhi, an-Nasa'i, Ibn Majah : jugé authentique ou bon par al-Albani, et par aucun autre savant de la liste jugé faible ; les deux bases donnent le même texte sous le même numéro.
+- Quelques hadiths très cités, que la base mêle à leur chaîne, sont découpés entre deux repères relus un par un (`CHOISIS`) ; les règles de degré restent les mêmes. Une dizaine sont écartés à la main (`ECARTES`), et tout texte où un rapporteur ou at-Tirmidhi glisse un commentaire est refusé.
+- Marque `m` : environ 380 hadiths sur les peines, les combats ou d'autres communautés, repérés par mots-clés. L'IA ne les reçoit jamais ; l'imam les trouve par la recherche.
 - Muslim : des numéros sont décalés dans la base autour de 9, 558, 1469, 1633, 2397, 2641, 2654, 2823, 2847 et 2926. Ils sont écartés, avec leurs voisins.
 - Nom du Compagnon : seulement s'il figure dans la table relue du script. Sinon rien n'est affiché, la chaîne complète suffit.
 - Il n'y a pas de traduction publiée des hadiths ici : celle du prêche est écrite par l'IA ou par l'imam, et le PDF le dit.
@@ -23,7 +25,7 @@ Paroles rapportées du Prophète ﷺ qui ouvrent et ferment chaque prêche, déc
 Écrits par IA dans les 20 langues. **Aucune relecture humaine** : ni pour les traductions, ni pour le résumé des quatre écoles, que l'app présente comme tel. À relire d'abord par une personne de science : `regles` et `formules`.
 
 ## Contrôles d'un prêche
-1. Programme (`api/_imam.js`) : passage du Coran ou texte arabe écrit à la main, citation inconnue, référence tapée, durée. Les trois premiers empêchent de valider.
+1. Programme (`api/_imam.js`) : passage du Coran ou texte arabe écrit à la main, parole rapportée sans citation, annonce sans citation, citation inconnue, référence tapée, durée. Les graves empêchent de valider ; le serveur refuse aussi le PDF quand un texte sacré est en cause.
 2. Seconde IA, séparée (`relire`, `api/imam.js`) : traduction, attribution, contexte, avis des écoles, invention, ton, langue. Elle peut se tromper.
 3. L'imam relit et valide. La moindre modification annule sa validation ; un PDF non validé porte la mention « Brouillon ».
 

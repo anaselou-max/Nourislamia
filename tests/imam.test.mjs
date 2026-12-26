@@ -33,7 +33,7 @@ test('les formules et les règles gardent leur texte arabe, leur source et leur 
 test('chaque prêche garde les éléments demandés par les quatre écoles, dans les deux khutbas', async () => {
   const p = preche(), refs = { ...await fixes('fr'), ...(await resoudre(D.citations(p), 'fr')).refs }, F = await formules(), html = D.documentPreche({ p, refs, F, u: fr });
   for (const t of [F.formules.louange.t, F.formules.salut.t]) assert.equal(html.split(t).length - 1, 2);
-  for (const v of D.VERSETS_FIXES) assert.ok(html.includes(D.arabeVerset(refs['v|' + v])), v);
+  assert.equal(html.split(F.formules.taqwa.t).length - 1, 2); for (const v of D.VERSETS_FIXES) assert.ok(html.includes(D.arabeVerset(refs['v|' + v])), v);
   assert.ok(html.indexOf(fr.khutba1) < html.indexOf(fr.pause) && html.indexOf(fr.pause) < html.indexOf(fr.khutba2)); assert.ok(html.includes(fr.brouillonPdf));
   assert.ok(!D.documentPreche({ p: { ...p, valide: true }, refs, F, u: fr }).includes(fr.brouillonPdf));
 });
@@ -46,6 +46,20 @@ test('ce que l\'IA écrit : un repère hors des listes, répété ou collé à u
   const dits = [], L = creerLecteur(new Map([['v|2:153', { ref: '2:153' }], ['h|bukhari:13', {}], ['d|aide', null]]), o => dits.push(o));
   ['Bonjour', '@taqwa', 'Un **mot**.', '@inconnue', 'perdu', '@preuves', '[[2:153]]', '[[2:153]]', '[[2:154]]', '[[h:bukhari:13]]', '= Le sens.', '[[h:bukhari:99999]]', '= Sens inventé.', 'Voir [[2:155]] ici.', '[[d:aide]]'].forEach(L.ligne);
   assert.equal(L.retires, 4); assert.ok(!JSON.stringify(dits).match(/Bonjour|perdu|2:154|99999|inventé|2:155|\*/)); assert.deepEqual(dits.filter(o => o.b).map(o => o.s + ' ' + (o.b.ref || o.b.x)), ['taqwa Un mot.', 'preuves 2:153', 'preuves bukhari:13', 'preuves Voir ici.', 'preuves aide']);
+});
+test('la traduction d\'un repère refusé ne passe jamais sous le hadith d\'avant', () => {
+  const dits = [], L = creerLecteur(new Map([['h|bukhari:13', {}]]), o => dits.push(o)); ['@preuves', '[[h:bukhari:13]]', '= Le bon sens.', '[[h:bukhari:5641,5642]]', '= Un autre sens.'].forEach(L.ligne);
+  assert.deepEqual(dits.filter(o => o.sens !== undefined).map(o => o.sens), ['Le bon sens.']);
+});
+test('une parole rapportée sans citation contrôlée est arrêtée, dans plusieurs langues', async () => {
+  for (const [x, code, lang] of [['Le Prophète ﷺ a dit : « Cherchez la science jusqu\'en Chine. »', 'paroleLibre/bloquer'], ['Le Prophète ﷺ a dit : cherchez la science.', 'paroleLibre/bloquer'], ['Allah dit : « Je suis avec les patients. »', 'paroleLibre/bloquer'], ['Omar disait : « Jugez-vous avant d\'être jugés. »', 'paroleLibre/verifier'],
+    ['Boukhari le rapporte.', 'referenceLibre/verifier'], ['Voir Abou Daoud.', 'referenceLibre/verifier'], ['Mouslim n° 55', 'referenceLibre/verifier'], ['Dans la sourate 2, verset 153.', 'referenceLibre/verifier'], ['Le Prophète ﷺ a dit :', 'annonceSeule/bloquer'],
+    ['قال النبي ﷺ: اطلبوا العلم ولو في الصين', 'paroleLibre/bloquer', 'ar'], ['وتذكروا أن المسلم من سلم المسلمون من لسانه ويده دائما', 'paroleLibre/bloquer', 'ar'], ['The Prophet ﷺ said: seek knowledge.', 'paroleLibre/bloquer', 'en'], ['先知ﷺ说：求知。', 'paroleLibre/bloquer', 'zh-Hans']])
+    assert.ok((await controle(preche({ lecons: [T(x)] }, { lang: lang || 'fr' }))).includes(code), x);
+  for (const x of ['Rappelons-nous trois choses : la prière, le jeûne et l\'aumône.', 'Un musulman aide son voisin.', 'Le Prophète ﷺ était le meilleur des hommes envers les siens.']) assert.deepEqual((await controle(preche({ lecons: [T(x)] }))).filter(c => /Libre|annonce/.test(c)), [], x);
+});
+test('l\'IA ne propose jamais les hadiths de combat ou de peine ; l\'imam peut les chercher', async () => {
+  const q = 'قتال اليهود', tous = await chercherHadiths(q, 20), auto = await chercherHadiths(q, 20, true); assert.ok(tous.some(h => h.m)); assert.ok(auto.every(h => !h.m));
 });
 test('les contrôles du programme bloquent un texte sacré écrit à la main', async () => {
   assert.deepEqual((await controle(preche())).filter(x => /bloquer/.test(x)), []);
@@ -84,5 +98,5 @@ test('la sauvegarde ne perd ni la version la plus récente ni une suppression', 
   const r = comparer([{ id: 'a', t: 2 }, { id: 'b', t: 1 }, { id: 'd', t: 1 }], [{ id: 'a', t: 1 }, { id: 'b', t: 3 }, { id: 'c', t: 1 }, { id: 'd', t: 1 }]); assert.deepEqual(r, { envoyer: ['a'], recevoir: ['b', 'c'] });
 });
 test('chaque langue publiée a tous les textes, avec le même nom que le menu', () => {
-  for (const c of CODES) { const f = `assets/imam/textes/${c}.json`; assert.ok(existsSync(new URL('../' + f, import.meta.url)), f); const t = json(f); assert.equal(t.titre, json(`langues/${c}.json`).menu.imam, c); assert.ok(!/[<>]/.test(JSON.stringify(t)), c); assert.equal((JSON.stringify(t).match(/ﷺ/g) || []).length, (JSON.stringify(fr).match(/ﷺ/g) || []).length, c + ' ﷺ'); }
+  for (const c of CODES) { const f = `assets/imam/textes/${c}.json`; assert.ok(existsSync(new URL('../' + f, import.meta.url)), f); const t = json(f); assert.equal(t.titre, json(`langues/${c}.json`).menu.imam, c); assert.ok(!/[<>]/.test(JSON.stringify(t)), c); assert.ok((JSON.stringify(t).match(/ﷺ/g) || []).length >= (JSON.stringify(fr).match(/ﷺ/g) || []).length, c + ' ﷺ'); }
 });

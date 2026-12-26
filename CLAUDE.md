@@ -14,7 +14,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 005 appliquées.
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 005 appliquées ; 006 (prêches) prête, pas encore appliquée.
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
@@ -77,6 +77,14 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Jamais de calligraphie inventée : les inscriptions de la Kaaba viennent de vraies photos (CC BY-SA 4.0, auteurs nommés dans « D'où viennent ces textes ? »). Une image refaite doit repasser par cette étape.
 - At-Tan'im (point vert sur la carte) n'est pas l'un des cinq miqats : c'est là que sort du territoire sacré qui est déjà à La Mecque. Une lectrice le cherchait en vain sur la carte ; demande du 25/12/2026 : que le lecteur sache ce que chaque chose veut dire et où elle se trouve. Chaque miqat donne donc son nom actuel ou sa direction, sans distance, car les sources divergent. Textes écrits par IA dans les 20 langues, sans relecture humaine.
 - Rester juste : sens du tawaf, Pierre noire à l'angle de la porte, La Mecque à gauche et Mina à droite devant al-Aqaba, petite stèle la première.
+
+## Espace Imam
+- Demande du 26/12/2026 : préparer le prêche du vendredi, « propre, simple, d'une authenticité absolue ». Entrée encadrée d'or dans la colonne ; à l'ouverture, un minbar en relief ; à chaque prêche, « Télécharger le PDF du Jumu'a », lisible au minbar (corps 14 points, arabe 20).
+- Règle absolue : l'IA n'écrit jamais un verset ni un hadith, elle pose un repère et l'app met le texte contrôlé. Un repère inconnu est retiré ; un passage du Coran tapé à la main empêche de valider. L'imam relit et valide ; toute modification annule sa validation.
+- Recueil : `outils/imam/hadiths.py`, jamais à la main. Au moindre doute, le hadith est écarté. Sources et numéros écartés : `assets/imam/LISEZMOI.md`.
+- Règles des quatre écoles et textes des 20 langues : écrits par IA, sans relecture humaine, et l'app le dit. L'app ne vérifie pas que la personne est imam.
+- Rappels : un fichier pour l'agenda du téléphone, pas de notifications envoyées. Limite choisie : 12 prêches par mois et par compte.
+- Migration `006_preches.sql` : à appliquer après accord, avant la mise en ligne. Sans elle, la sauvegarde dans le compte échoue, le reste marche.
 
 ## Direction artistique
 - Les neuf thèmes de l'accueil : deux colonnes sur téléphone, trois fois trois au-delà. Ni mot coupé ni case vide, dans aucune langue.
