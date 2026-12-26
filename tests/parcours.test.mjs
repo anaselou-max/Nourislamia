@@ -28,6 +28,13 @@ test('fermer un écran puis en ouvrir un autre prend la même place ; fermer une
   P.retirer(r); await attendre(); assert.equal(ou(), 0);
 });
 
+test('un écran ouvert depuis la colonne y ramène, par « Retour » comme en le fermant ; pas si un autre prend sa place', async () => {
+  const { P, ou } = navigateur(); let vu = 0; P.ouvrir({ retour: () => vu++ });
+  P.ouvrir({}); P.reculer(); await attendre(); assert.equal(vu, 1);
+  const r = P.ouvrir({}); P.ouvrir({}); P.retirer(r); await attendre(); assert.equal(vu, 2);
+  const f = P.ouvrir({}); P.retirer(f); P.ouvrir({}); await attendre(); assert.equal(vu, 2); assert.equal(ou(), 2);
+});
+
 test('« Suivant » du navigateur ne crée pas de retour vide, et un retour pendant une fermeture n’est pas perdu', async () => {
   const { P, history, ou } = navigateur(), faits = [];
   P.ouvrir({ defaire: () => faits.push('a') }); P.ouvrir({ defaire: () => faits.push('b') });

@@ -263,7 +263,9 @@ const Parcours = window.Parcours = (() => {
     // Un écran fermé puis un autre ouvert dans la foulée : l'historique ne bouge pas
     else if(reel()>pas.length && !prevu) prevu = setTimeout(()=>{ prevu = 0; if(vol===null && reel()>pas.length){ vol = pas.length; history.go(vol-reel()); } },0);
   }
-  const defaire = () => { const p = pas.pop(); noter(); if(p.defaire) p.defaire(); };
+  // Un pas redevenu le dernier peut se remontrer (retour) : la colonne se rouvre, une fois les écrans du dessus fermés
+  const revoir = () => queueMicrotask(()=>{ const p = pas[pas.length-1]; if(p && p.retour) p.retour(); });
+  const defaire = () => { const p = pas.pop(); noter(); if(p.defaire) p.defaire(); revoir(); };
   addEventListener('popstate',()=>{
     const n = reel(), voulu = vol; vol = null;
     if(voulu===null || n<voulu) while(pas.length>n) defaire();
@@ -273,9 +275,9 @@ const Parcours = window.Parcours = (() => {
     ouvrir(p){ pas.push(p); accorder(); noter(); return p; },
     reculer(){ if(pas.length){ defaire(); accorder(); } },
     // Ferme ce pas et ceux ouverts par-dessus, sans rien réafficher : l'appelant s'en charge
-    retirer(p){ const i = pas.indexOf(p); if(i<0) return; pas.splice(i); noter(); accorder(); },
+    retirer(p){ const i = pas.indexOf(p); if(i<0) return; pas.splice(i); noter(); accorder(); revoir(); },
     vider(){ if(pas.length) this.retirer(pas[0]); },
-    a: p => pas.includes(p), noter, accorder,
+    a: p => pas.includes(p), dernier: p => pas[pas.length-1]===p, noter, accorder,
     // Les pas d'avant le rechargement, s'ils correspondent encore à l'historique
     gardes(){ try{ const l = JSON.parse(sessionStorage.getItem(CLE)) || []; return l.length===reel() ? l : []; }catch(e){ return []; } },
     bouton: (texte,attributs) => `<button type="button" class="nr" ${attributs}>${Parcours.dedans(texte)}</button>`,
@@ -521,7 +523,8 @@ const FICHES = {
   source: enc => fiche(()=>ecran(decodeURIComponent(enc), '', m => m.source(decodeURIComponent(enc),{langue:APP.lang,L})), {k:'source',a:[enc]}),
   sujet: (cle,q) => fiche(()=>ecran(q, '', m => m.sujet(cle, q, {langue:APP.lang,L})), {k:'sujet',a:[cle,q]}),
   priere: () => fiche(ecranPriere, {k:'priere'}),
-  bib: v => window.rouvrirBib(v)
+  bib: v => window.rouvrirBib(v),
+  menu: () => openSidebar()
 };
 function showAllSources(){ FICHES.sources(); }
 function showHadiths(){ FICHES.hadiths(); }
@@ -873,8 +876,13 @@ function newChat(){
   qi.focus();
 }
 let pasMenu = null;
-function openSidebar(){$('sidebar').classList.add('open');$('sOverlay').classList.add('open');if(!Parcours.a(pasMenu))pasMenu=Parcours.ouvrir({defaire:closeSidebar});preparerImam()}
-function closeSidebar(){$('sidebar').classList.remove('open');$('sOverlay').classList.remove('open');Parcours.retirer(pasMenu)}
+function openSidebar(){$('sidebar').classList.add('open');$('sOverlay').classList.add('open');if(!Parcours.a(pasMenu))pasMenu=Parcours.ouvrir({d:{k:'menu'},defaire:closeSidebar,retour:revoirMenu});preparerImam()}
+// En sortant de ce qu'on a ouvert depuis la colonne, on la retrouve, déjà en place et au même endroit
+function revoirMenu(){ const s=$('sidebar'); if(s.classList.contains('open')) return; s.style.transition='none'; openSidebar(); requestAnimationFrame(()=>requestAnimationFrame(()=>{ s.style.transition=''; })); }
+function closeSidebar(){$('sidebar').classList.remove('open');$('sOverlay').classList.remove('open');
+  // Son pas reste dessous si un écran s'ouvre dans la foulée ; sinon elle est vraiment fermée
+  queueMicrotask(()=>{ if(Parcours.dernier(pasMenu)&&!$('sidebar').classList.contains('open')) Parcours.retirer(pasMenu); });
+}
 // « Fermer » : toutes les fiches ouvertes l'une sur l'autre
 function closeModal(){ if(fiches.length) Parcours.retirer(fiches[0].pas); fiches=[]; cacherFiches(); }
 
@@ -972,6 +980,7 @@ function reprendre(){
   const l = Parcours.gardes();
   for(let i=0;i<l.length;i++){
     const d = l[i]; if(!d) break;
+    if(d.k!=='menu') closeSidebar();
     if(RUBRIQUES[d.k]){ const suite = []; while(l[i+1]&&l[i+1].s) suite.push(l[++i]); entrer(d.k,d,suite); break; }
     if(d.k==='chat'){ if(!reponses().some(r=>r.q===d.q)) break; versQuestion(); if(!rouvrir(d.q)) break; }
     else if(Object.hasOwn(FICHES,d.k)) FICHES[d.k](...(d.a||[])); else break;
