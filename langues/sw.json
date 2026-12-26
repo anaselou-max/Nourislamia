@@ -198,7 +198,18 @@
  "hadithsSub": "Hadithi sahihi {n} pamoja na isnadi",
  "hadithsIntro": "Hadithi sahihi za msingi — maandishi ya Kiarabu, tafsiri na mlolongo wa wapokezi (isnadi). Zinaonekana papo hapo.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Ukubwa wa maandishi", "a": "Kawaida", "b": "Makubwa", "c": "Makubwa sana"},
+ "taille": {
+  "titre": "Ukubwa wa maandishi",
+  "a": "Kawaida",
+  "b": "Makubwa",
+  "c": "Makubwa sana"
+ },
+ "confort": {
+  "facile": "Usomaji rahisi",
+  "facileD": "Nafasi zaidi kati ya herufi na mistari",
+  "leger": "Mwonekano mwepesi",
+  "legerD": "Picha badala ya 3D, kwa simu ya kawaida"
+ },
  "badge": "Jibu la AI — lihakikishe",
  "copy": "Nakili",
  "copied": "Imenakiliwa ✓",
@@ -462,6 +473,8 @@
   "suivante": "Ukurasa unaofuata",
   "precedente": "Ukurasa uliotangulia",
   "geste": "Telezesha kulia ili kugeuza ukurasa",
+  "nuit": "Hali ya usiku",
+  "jour": "Hali ya mchana",
   "chercher": "Tafuta sura",
   "aller": "Nenda kwenye ukurasa",
   "va": "Nenda",

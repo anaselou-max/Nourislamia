@@ -10,6 +10,11 @@
  "lecons": "Lessons",
  "faite": "Completed",
  "revoir": "Review difficult letters",
+ "reviser": "Review my letters",
+ "duJour": {
+  "one": "{n} letter to review today",
+  "other": "{n} letters to review today"
+ },
  "retour": "Back",
  "alphabetAide": "Touch a letter to open its page. Arabic is read from right to left.",
  "nomLettre": "Hear the letter's name",

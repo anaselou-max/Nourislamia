@@ -57,6 +57,8 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Le livre lui-même est validé (« parfait ») : ne plus y toucher sans demande. Il est posé sur une dalle de travertin ivoire mat, fixe, à l'échelle du livre ; lumière en haut à gauche, ombre dense au contact puis diffuse vers la droite, calculée d'après la couverture et la feuille en l'air.
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
 - Écoute (demande du 25/12/2026, en ligne depuis le 26/12/2026) : « Écouter ce verset », mini-lecteur, trois lectures (arabe, traduction, arabe puis traduction), « Pause après chaque verset ». L'arabe est toujours Al-Husary, enregistrement authentique : aucune synthèse ni imitation. La traduction entendue est celle affichée, même édition et même version, sinon le lecteur le dit. L'ourdou a deux choix : Junagarhi, sans voix, et Jalandhari avec voix, ajouté et gardé à sa demande ; son texte est lu en direct, jamais copié dans ce dépôt. La traduction suit toujours la langue de l'app ; un autre choix ne vaut que tant que cette langue ne change pas (demande du 26/12/2026). Sources, manques et contrôles : partie « Écoute » de `assets/coran/LISEZMOI.md`. Aucun essai sur un vrai téléphone n'a été rapporté.
+- Mots suivis (26/12/2026) : pendant Al-Husary, le mot entendu s'éclaire, ici et dans « Mémoriser » (`creerSuiveur`, `coran-voix.js`). Si le compte des mots ne correspond pas, tout le verset reste éclairé. Détails : `assets/coran/LISEZMOI.md`.
+- Mode nuit du Coran (26/12/2026) : « Mode nuit » sous le livre fermé et dans « Sourates ». Couleurs dans `coran-page.js` (`NUIT`), `coran.css` et `nuit()` de `scene/livre.js` ; de jour, rien ne change.
 
 ## Mémoriser
 - Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.
@@ -70,6 +72,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Exigence essentielle : seul l'arabe a une voix. Jamais la voix du téléphone. Une prise non confirmée n'est pas publiée, la fiche le dit.
 - Les voix sont synthétiques et contrôlées par programme seulement, huit sons et quatre noms de lettres restant douteux (`LISEZMOI.md`) : une écoute par une personne compétente reste à faire. La demande préférait des enregistrements humains ; aucun ensemble complet, homogène et libre n'a été trouvé.
 - Une fiche affiche la traduction dans la langue choisie, retenue ; si elle manque, l'app le dit et propose les langues disponibles. Pas de définition arabe-arabe.
+- « Réviser mes lettres » (26/12/2026) : chaque lettre apprise revient à 1, 3, 7, 14, 30 puis 60 jours, avec les règles de « Mémoriser ». Sur l'appareil seulement.
 
 ## Qibla et horaires
 - Demande du 24/12/2026 : « une boussole de poche de haute horlogerie ». La seconde demande fixe le modèle : l'image Higgsfield choisie par le propriétaire. Anneau de suspension gravé, toujours visible en entier ; col ; boîtier épais en laiton champagne ; couronne émeraude ; longue aiguille émeraude à pointe d'or ; travertin crème d'un bord à l'autre. Validée (« parfait ») et mise en ligne le 24/12/2026.
@@ -120,6 +123,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Fiche « Coran & Tafsir » : le livre en miniature, en tête, ouvre le lecteur ; le refermer ramène à la fiche. Demande du 25/12/2026 : ce livre pivote doucement de gauche à droite en 3D (`creerVitrine`, `scene/livre.js`), avec exactement le cuir et la lumière du lecteur ; un vert plus clair et un cuir malachite veiné ont été refusés. Image fixe d'attente tirée par `outils/coran/miniature.mjs`, gardée seule si les animations sont réduites ou la 3D impossible. « Poser une question » reste collé en bas de l'écran dans toutes les fiches.
 - Accueil : présentation, titres et descriptions des thèmes en noir (`--noir`), à sa demande.
 - Zones tactiles de 44 px minimum. Arabe, ourdou et persan se lisent de droite à gauche. Tout nouveau texte existe dans toutes les langues complètes.
+- Sous « Taille du texte » (26/12/2026) : « Lecture facile » (lettres, mots et lignes espacés) et « Affichage léger » (`nourLeger` : photographies à la place de toute 3D). Une nouvelle 3D doit respecter ce choix.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
 
 ## Vérifier et publier

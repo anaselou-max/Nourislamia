@@ -10,6 +10,10 @@
  "lecons": "课程",
  "faite": "已完成",
  "revoir": "复习难记的字母",
+ "reviser": "复习我的字母",
+ "duJour": {
+  "other": "今天有 {n} 个字母要复习"
+ },
  "retour": "返回",
  "alphabetAide": "点一个字母，打开它的页面。阿拉伯语从右往左读。",
  "nomLettre": "听字母的名称",

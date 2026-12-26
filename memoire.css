@@ -57,3 +57,6 @@ button.mm-cache{position:relative;cursor:pointer;display:inline-block;min-width:
 .mm-avisd .mm-su{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .mm-seance .ap-source{padding-bottom:16px}
 @media(min-width:700px){.mm-verset{font-size:2.2rem}}
+/* Le mot récité */
+.mm-m{border-radius:8px;transition:background .15s}
+.mm-m.dit{background:#F5E3AE}

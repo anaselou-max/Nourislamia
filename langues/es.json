@@ -198,7 +198,18 @@
  "hadithsSub": "{n} hadices auténticos con Isnad",
  "hadithsIntro": "Hadices esenciales auténticos — texto árabe, traducción y cadena de transmisión (Isnad). Visualización instantánea.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Tamaño del texto", "a": "Normal", "b": "Grande", "c": "Muy grande"},
+ "taille": {
+  "titre": "Tamaño del texto",
+  "a": "Normal",
+  "b": "Grande",
+  "c": "Muy grande"
+ },
+ "confort": {
+  "facile": "Lectura fácil",
+  "facileD": "Más espacio entre letras y líneas",
+  "leger": "Vista ligera",
+  "legerD": "Fotos en lugar de 3D, para un teléfono modesto"
+ },
  "badge": "Respuesta de una IA — verifícala",
  "copy": "Copiar",
  "copied": "Copiado ✓",
@@ -463,6 +474,8 @@
   "suivante": "Página siguiente",
   "precedente": "Página anterior",
   "geste": "Desliza a la derecha para pasar la página",
+  "nuit": "Modo noche",
+  "jour": "Modo día",
   "chercher": "Buscar una sura",
   "aller": "Ir a la página",
   "va": "Ir",

@@ -2,6 +2,7 @@
 // Chargé seulement à l'ouverture. Lettres et textes : assets/arabe/. Dictionnaire : assets/arabe/dico/, écrit par outils/arabe/dictionnaire.py.
 // Règle du module : seul l'arabe a une voix. Une voix est un fichier arabe enregistré d'avance, jamais la voix du téléphone.
 import './langues.js';
+import { jourDe, juger } from './memoire-calcul.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_arabe';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ico = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -114,7 +115,8 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
   async function demarrer() {
     R.innerHTML = `<p class="ap-etat" role="status">${esc(L.attente)}</p>`; R.classList.add('vu');
     try { const [p] = await Promise.all([preparer(choisie), new Promise((ok, non) => { if (document.querySelector('link[href$="arabe.css"]')) return ok(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL('arabe.css', BASE).href; l.onload = ok; l.onerror = () => { l.remove(); non(new Error('arabe.css')); }; document.head.append(l); }), document.fonts.load('32px "Naskh"', 'بَ').catch(() => {})]); d = p.d; u = p.t; } catch (e) { panne(demarrer); return entree.pret(); }
-    if (fini) return; for (const p of entree.suite.splice(0)) {        // page rechargée : les vues d'avant reprennent leur place
+    if (fini) return; if (garder.faites?.length) retenir(garder.faites, true);      // leçons finies avant les révisions : leurs lettres sont à revoir dès aujourd'hui
+    for (const p of entree.suite.splice(0)) {        // page rechargée : les vues d'avant reprennent leur place
       if (!Parcours.a(p)) continue; const v = pile.at(-1);
       if (!p.d.e) { pile.push({ ...p.d.x, pas: p }); p.defaire = defaire; }
       else if (v.v === 'lecon') { const n = (v.etapes ||= []).push(p); p.defaire = () => { v.etapes.pop(); v.i = Math.max(0, (v.i || n) - 1); montrer(true); }; }
@@ -164,6 +166,7 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
   const melanger = (L2, g) => { const r = hasard(g), a = [...L2]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const voisines = (l, connues, g) => { const f = d.lecons.find(x => x.includes(l)); return melanger([l, ...[...new Set([...melanger([...f].filter(x => connues.includes(x)), g), ...melanger([...connues], g + 1)])].filter(x => x !== l).slice(0, 3)], g + 2); };
   function etapes(k) {
+    if (k === 'jour') return duJour().slice(0, 8).flatMap((l, i) => { const x = lettre(l), c = garder.rev[l][0], F = [x.debut, x.milieu, x.fin].filter(Boolean); return [['entendre', l, voisines(l, apprises(), jourDe() + i), (jourDe() + i) % 3], ['reperer', l, F[(c + i) % F.length]]]; });
     if (k === 'revoir') { const F = Object.keys(garder.difficiles || {}).slice(0, 5), tout = d.lettres.map(x => x.l); return F.flatMap((l, i) => [['entendre', l, voisines(l, tout, i + 9), i % 3 - 1], ['reperer', l, lettre(l).debut]]); }
     const L2 = [...d.lecons[k]], avant = d.lecons.slice(0, k).join(''), E = [];
     L2.forEach((l, i) => { E.push(['decouvrir', l]); if (i) E.push(['entendre', L2[i - 1], voisines(L2[i - 1], avant + L2.slice(0, i + 1).join(''), k * 31 + i), -1]); });
@@ -171,13 +174,19 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
     m.slice(0, 3).forEach((l, i) => { const autres = melanger(d.lettres.filter(x => x.l !== l).map(x => x.debut), g + i * 7).slice(0, 2); E.push(['associer', l, lettre(l).debut, melanger([lettre(l).debut, ...autres], g + i)]); });
     return E;
   }
+  // ── Révisions ── une lettre apprise revient après 1, 3, 7, 14, 30 puis 60 jours ; une erreur la ramène au lendemain. rev[lettre] = [cran, jour dû, date, jour d'apprentissage]
+  const apprises = () => d.lettres.map(x => x.l).filter(l => garder.rev?.[l]), duJour = () => apprises().filter(l => garder.rev[l][1] <= jourDe()).sort((a, b) => garder.rev[a][1] - garder.rev[b][1]);
+  function retenir(lecons, du) { const rev = { ...(garder.rev || {}) }; for (const k of lecons) for (const l of d.lecons[k] || '') rev[l] ||= du ? [0, jourDe(), Date.now(), jourDe()] : juger(null, 'su', jourDe(), Date.now()); noter({ rev }); }
+  // Dernière question sur cette lettre dans la séance : son prochain rendez-vous est fixé, une seule fois
+  function fixer(v, l) { if (v.k !== 'jour' || v.juges?.[l] || v.E.slice(v.i + 1).some(e => e[1] === l)) return; (v.juges ||= {})[l] = 1; noter({ rev: { ...garder.rev, [l]: juger(garder.rev[l], v.fautes?.[l] ? 'revoir' : 'su', jourDe(), Date.now()) } }); }
   const indice = l => `${esc(u.indices[lettre(l).i])}`;
 
-  const titres = { accueil: () => u.titre, alphabet: () => u.alphabet, lettre: v => lettre(v.l).nom, lecons: () => u.lecons, lecon: v => (v.k === 'revoir' ? u.revoir : N.dire(langue, u.lecon, { n: v.k + 1 })), dico: () => u.chercher, mot: () => u.chercher, sources: () => u.sources };
+  const titres = { accueil: () => u.titre, alphabet: () => u.alphabet, lettre: v => lettre(v.l).nom, lecons: () => u.lecons, lecon: v => (v.k === 'jour' ? u.reviser : v.k === 'revoir' ? u.revoir : N.dire(langue, u.lecon, { n: v.k + 1 })), dico: () => u.chercher, mot: () => u.chercher, sources: () => u.sources };
   const vues = {
     accueil() {
       const r = garder.lecon, dif = Object.keys(garder.difficiles || {}).length;
-      return `<p class="ap-intro">${esc(u.accueil)}</p>
+      const J = duJour(); return `<p class="ap-intro">${esc(u.accueil)}</p>
+        ${J.length ? `<button class="ap-porte ap-reprendre" data-ap="lecon" data-k="jour"><span class="ap-ill ar" lang="ar" dir="rtl" aria-hidden="true">${J.slice(0, 3).join(' ')}</span><span><strong>${esc(u.reviser)}</strong><small>${esc(N.pluriel(langue, u.duJour, J.length))}</small></span>${I.suite}</button>` : ''}
         ${r ? `<button class="ap-porte ap-reprendre" data-ap="lecon" data-k="${r.k}"><span class="ap-ill ar" lang="ar" dir="rtl" aria-hidden="true">${esc(r.k === 'revoir' ? Object.keys(garder.difficiles || {}).slice(0, 3).join(' ') || 'ا' : [...d.lecons[r.k]].slice(0, 3).join(' '))}</span><span><strong>${esc(u.reprendre)}</strong><small>${r.k === 'revoir' ? esc(u.revoir) : dire(u.lecon, { n: r.k + 1 })}</small></span>${I.suite}</button>` : ''}
         <button class="ap-porte" data-ap="alphabet"><span class="ap-ill ar" lang="ar" dir="rtl" aria-hidden="true">ب</span><span><strong>${esc(u.alphabet)}</strong><small>${esc(u.alphabetD)}</small></span>${I.suite}</button>
         <button class="ap-porte" data-ap="dico"><span class="ap-ill">${I.loupe}</span><span><strong>${esc(u.chercher)}</strong><small>${esc(u.chercherD)}</small></span>${I.suite}</button>
@@ -196,9 +205,9 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
     },
     lecons: () => `<div class="ap-lecons">${d.lecons.map((f, k) => `<button class="ap-porte" data-ap="lecon" data-k="${k}"><span class="ap-ill ar" lang="ar" dir="rtl">${[...f].join(' ')}</span><span><strong>${dire(u.lecon, { n: k + 1 })}</strong>${garder.faites?.includes(k) ? `<small>${I.juste}${esc(u.faite)}</small>` : garder.lecon?.k === k ? `<small>${esc(u.reprendre)}</small>` : ''}</span>${I.suite}</button>`).join('')}</div>${Object.keys(garder.difficiles || {}).length ? `<button class="ap-clair" data-ap="lecon" data-k="revoir">${esc(u.revoir)}</button>` : ''}`,
     async lecon(v) {
-      v.E ||= etapes(v.k); v.i = v.i ?? (garder.lecon?.k === v.k ? Math.min(garder.lecon.i, v.E.length - 1) : 0);
+      v.E ||= etapes(v.k); v.i = v.i ?? (v.k !== 'jour' && garder.lecon?.k === v.k ? Math.min(garder.lecon.i, v.E.length - 1) : 0);
       if (!v.E.length) return `<p class="ap-aide">${esc(u.rienARevoir)}</p><button class="ap-plein" data-ap="lecons">${esc(u.toutesLecons)}</button>`;
-      if (v.i >= v.E.length) return fin(v); noter({ lecon: { k: v.k, i: v.i } }); v.rate = false; v.fait = false;
+      if (v.i >= v.E.length) return fin(v); if (v.k !== 'jour') noter({ lecon: { k: v.k, i: v.i } }); v.rate = false; v.fait = false;
       const [g, l, a, b] = v.E[v.i], x = lettre(l); let c;
       if (g === 'decouvrir') { const s = await unSens(x.debut); c = `<h2>${esc(u.nouvelle)}</h2><span class="ar ap-geante" lang="ar" dir="rtl">${l}</span><p class="ap-indice">${indice(l)}</p>${btnVoix(voixNom(x), esc(u.nomLettre), 'plein')}${syllabes(x).some((_, k) => !(d.sans || []).includes(x.n + 'aiu'[k])) ? `<div class="ap-mini" dir="rtl">${syllabes(x).map((y, k) => ((d.sans || []).includes(x.n + 'aiu'[k]) ? '' : btnVoix(voixSon(x, k), ar(y)))).join('')}</div>` : ''}<div class="ap-ligne">${motTeinte(mot(x.debut), l, 'debut', 'ap-grand')}${s ? `<p class="ap-trad" lang="${sens()}" dir="auto">${esc(s)}</p>` : ''}</div><button class="ap-plein" data-ap="etape">${esc(u.continuer)}</button>`; }
       else if (g === 'entendre') { const k = b >= 0 && !(d.sans || []).includes(x.n + 'aiu'[b]) ? b : -1; c = `<h2>${esc(u.entendre)}</h2>${btnVoix(k < 0 ? voixNom(x) : voixSon(x, k), esc(u.reecouter), 'plein rejoue')}<div class="ap-choix" dir="rtl">${a.map(o => `<button data-ap="repondre" data-r="${o === l ? 1 : 0}" lang="ar"><span class="ar">${o}</span></button>`).join('')}</div>`; }
@@ -224,7 +233,7 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
     },
     async sources() { await ouvrirDico(); return `${u.sourcesTexte.map(t => `<p>${esc(t)}</p>`).join('')}<p class="ap-source"><a href="https://en.wiktionary.org" target="_blank" rel="noopener">en.wiktionary.org</a> · <a href="https://fr.wiktionary.org" target="_blank" rel="noopener">fr.wiktionary.org</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p><ul class="ap-bilan">${N.offertes(false).filter(l => bilan[l]).sort((a, b) => bilan[b] - bilan[a]).map(l => `<li>${esc(N.dire(langue, N.pluriel(langue, u.nombre, bilan[l]), { l: nomLangue(l) }))}</li>`).join('')}</ul>`; }
   };
-  const fin = v => { const dif = Object.keys(garder.difficiles || {}); noter({ lecon: null, faites: v.k === 'revoir' ? garder.faites : [...new Set([...(garder.faites || []), v.k])] }); return `<div class="ap-carte ap-fin"><span class="ap-coche">${I.juste}</span><h2>${esc(v.k === 'revoir' ? u.finieRevision : u.finie)}</h2>${dif.length ? `<p>${esc(u.aRevoir)}</p><p class="ar ap-grand" lang="ar" dir="rtl">${dif.join(' ')}</p><button class="ap-clair" data-ap="lecon" data-k="revoir">${esc(u.revoir)}</button>` : ''}${v.k !== 'revoir' && v.k < d.lecons.length - 1 ? `<button class="ap-plein" data-ap="lecon" data-k="${v.k + 1}">${esc(u.leconSuivante)}</button>` : ''}<button class="ap-lien" data-ap="lecons">${esc(u.toutesLecons)}</button></div>`; };
+  const fin = v => { const dif = Object.keys(garder.difficiles || {}); if (v.k !== 'jour') noter({ lecon: null, faites: v.k === 'revoir' ? garder.faites : [...new Set([...(garder.faites || []), v.k])] }); if (typeof v.k === 'number') retenir([v.k]); return `<div class="ap-carte ap-fin"><span class="ap-coche">${I.juste}</span><h2>${esc(typeof v.k !== 'number' ? u.finieRevision : u.finie)}</h2>${dif.length ? `<p>${esc(u.aRevoir)}</p><p class="ar ap-grand" lang="ar" dir="rtl">${dif.join(' ')}</p><button class="ap-clair" data-ap="lecon" data-k="revoir">${esc(u.revoir)}</button>` : ''}${typeof v.k === 'number' && v.k < d.lecons.length - 1 ? `<button class="ap-plein" data-ap="lecon" data-k="${v.k + 1}">${esc(u.leconSuivante)}</button>` : ''}<button class="ap-lien" data-ap="lecons">${esc(u.toutesLecons)}</button></div>`; };
 
   async function resultats(v) {
     const l = sens(), r = v.r = await chercher(v.q, [...new Set([l, langue, 'en', 'fr'])].filter(x => x !== 'ar')), T = {};
@@ -240,12 +249,12 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
   function repondre(b) {
     const v = pile.at(-1), [g, l] = v.E[v.i], zone = $('.ap-retour'); if (v.fait) return; const dif = { ...(garder.difficiles || {}) };
     if (b.dataset.r === '1') {
-      v.fait = true; b.classList.add('bon'); if (g !== 'reperer') b.insertAdjacentHTML('beforeend', `<i class="ap-signe">${I.juste}</i>`);
+      v.fait = true; fixer(v, l); b.classList.add('bon'); if (g !== 'reperer') b.insertAdjacentHTML('beforeend', `<i class="ap-signe">${I.juste}</i>`);
       if (!v.rate && dif[l]) { if (--dif[l] <= 0) delete dif[l]; noter({ difficiles: dif }); }
       if (g === 'reperer') { const m = $('.ap-touche .ar'); m.classList.add('ap-teint'); m.dataset.l = l; m.dataset.rang = 'tous'; colorier(); }
       zone.innerHTML = `<p class="ap-bravo">${I.juste}${esc(u.juste)}</p><button class="ap-plein" data-ap="etape">${esc(u.continuer)}</button>`; zone.lastChild.focus({ preventScroll: true }); zone.scrollIntoView({ block: 'nearest' });
     } else {
-      if (!v.rate) { dif[l] = Math.min(3, (dif[l] || 0) + 2); noter({ difficiles: dif }); } v.rate = true; b.classList.add('non'); if (g === 'reperer') setTimeout(() => b.classList.remove('non'), 1400); else { b.disabled = true; b.insertAdjacentHTML('beforeend', `<i class="ap-signe">${I.faux}</i>`); }
+      if (!v.rate) { dif[l] = Math.min(3, (dif[l] || 0) + 2); noter({ difficiles: dif }); (v.fautes ||= {})[l] = 1; } v.rate = true; b.classList.add('non'); if (g === 'reperer') setTimeout(() => b.classList.remove('non'), 1400); else { b.disabled = true; b.insertAdjacentHTML('beforeend', `<i class="ap-signe">${I.faux}</i>`); }
       zone.innerHTML = `<p class="ap-rate">${I.faux}<span><strong>${esc(u.presque)}</strong> ${g === 'associer' ? '' : indice(l)} ${esc(g === 'reperer' ? u.regardeEncore : u.ecouteEncore)}</span></p>`; zone.scrollIntoView({ block: 'nearest' });
       const r = $('.ap-carte .ap-voix'); if (g !== 'reperer' && r) jouer(r);
     }
@@ -256,7 +265,7 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
     const b = e.target.closest('[data-ap]'); if (!b || b.disabled) return; const { ap, l, k, id } = b.dataset;
     if (ap === 'voix') jouer(b); else if (ap === 'fermer') fermer(); else if (ap === 'reculer') reculer(); else if (ap === 'encore') R.encore?.();
     else if (ap === 'lettre') aller({ v: 'lettre', l }); else if (ap === 'voisine') remplacer({ v: 'lettre', l }); else if (ap === 'mot') aller({ v: 'mot', id });
-    else if (ap === 'lecon') { const v = { v: 'lecon', k: k === 'revoir' ? k : +k }; if (pile.at(-1).v === 'lecon') remplacer(v); else aller(v); }
+    else if (ap === 'lecon') { const v = { v: 'lecon', k: k === 'revoir' || k === 'jour' ? k : +k }; if (pile.at(-1).v === 'lecon') remplacer(v); else aller(v); }
     else if (ap === 'etape') { const v = pile.at(-1); avancer(v); v.i++; montrer(); } else if (ap === 'repondre') repondre(b); else if (ap === 'autreLangue') choisirLangue(l);
     else if (ap === 'lecons' && pile.at(-1).v === 'lecon') { if (pile.at(-2)?.v === 'lecons') { rassembler(); reculer(); } else remplacer({ v: 'lecons' }); }
     else if (ap === 'verset') lireVerset(b.dataset.ref); else aller({ v: ap });

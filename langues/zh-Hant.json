@@ -198,7 +198,18 @@
  "hadithsSub": "{n} 則可靠聖訓，附傳述系統",
  "hadithsIntro": "基本的可靠聖訓——阿拉伯語原文、譯文和傳述系統（伊斯納德）。即時查閱。",
  "aiName": "Nour Islamia",
- "taille": {"titre": "文字大小", "a": "標準", "b": "大", "c": "特大"},
+ "taille": {
+  "titre": "文字大小",
+  "a": "標準",
+  "b": "大",
+  "c": "特大"
+ },
+ "confort": {
+  "facile": "輕鬆閱讀",
+  "facileD": "加大行距，更易閱讀",
+  "leger": "輕量顯示",
+  "legerD": "用照片代替 3D，適合配置較低的手機"
+ },
  "badge": "AI 回答——請核實",
  "copy": "複製",
  "copied": "已複製 ✓",
@@ -462,6 +473,8 @@
   "suivante": "下一頁",
   "precedente": "上一頁",
   "geste": "向右滑動即可翻頁",
+  "nuit": "夜間模式",
+  "jour": "日間模式",
   "chercher": "尋找章節",
   "aller": "前往頁碼",
   "va": "前往",

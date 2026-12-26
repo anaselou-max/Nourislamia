@@ -10,6 +10,12 @@
  "lecons": "Le lezioni",
  "faite": "Completata",
  "revoir": "Ripassare le lettere difficili",
+ "reviser": "Ripassa le mie lettere",
+ "duJour": {
+  "one": "{n} lettera da ripassare oggi",
+  "many": "{n} lettere da ripassare oggi",
+  "other": "{n} lettere da ripassare oggi"
+ },
  "retour": "Indietro",
  "alphabetAide": "Tocca una lettera per aprire la sua scheda. L'arabo si legge da destra a sinistra.",
  "nomLettre": "Ascoltare il nome della lettera",

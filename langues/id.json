@@ -198,7 +198,18 @@
  "hadithsSub": "{n} hadis sahih dengan sanad",
  "hadithsIntro": "Hadis-hadis pokok yang sahih — teks Arab, terjemahan, dan rantai periwayatan (sanad). Langsung tampil.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Ukuran teks", "a": "Normal", "b": "Besar", "c": "Sangat besar"},
+ "taille": {
+  "titre": "Ukuran teks",
+  "a": "Normal",
+  "b": "Besar",
+  "c": "Sangat besar"
+ },
+ "confort": {
+  "facile": "Mudah dibaca",
+  "facileD": "Jarak huruf dan baris lebih lega",
+  "leger": "Tampilan ringan",
+  "legerD": "Foto sebagai pengganti 3D, untuk ponsel sederhana"
+ },
  "badge": "Jawaban AI — perlu diperiksa",
  "copy": "Salin",
  "copied": "Disalin ✓",
@@ -462,6 +473,8 @@
   "suivante": "Halaman berikutnya",
   "precedente": "Halaman sebelumnya",
   "geste": "Geser ke kanan untuk membalik halaman",
+  "nuit": "Mode malam",
+  "jour": "Mode siang",
   "chercher": "Cari surah",
   "aller": "Buka halaman",
   "va": "Buka",

@@ -10,6 +10,11 @@
  "lecons": "Darussa",
  "faite": "An kammala",
  "revoir": "Maimaita haruffa masu wuya",
+ "reviser": "Maimaita haruffana",
+ "duJour": {
+  "one": "Harafi {n} da za a maimaita yau",
+  "other": "Haruffa {n} da za a maimaita yau"
+ },
  "retour": "Koma baya",
  "alphabetAide": "Ku taɓa harafi don buɗe shafinsa. Ana karanta Larabci daga dama zuwa hagu.",
  "nomLettre": "Saurari sunan harafi",

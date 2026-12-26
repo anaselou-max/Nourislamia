@@ -10,6 +10,12 @@
  "lecons": "Les leçons",
  "faite": "Terminée",
  "revoir": "Revoir les lettres difficiles",
+ "reviser": "Réviser mes lettres",
+ "duJour": {
+  "one": "{n} lettre à revoir aujourd’hui",
+  "many": "{n} lettres à revoir aujourd’hui",
+  "other": "{n} lettres à revoir aujourd’hui"
+ },
  "retour": "Retour",
  "alphabetAide": "Touche une lettre pour ouvrir sa fiche. L'arabe se lit de droite à gauche.",
  "nomLettre": "Écouter le nom de la lettre",

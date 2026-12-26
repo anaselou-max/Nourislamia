@@ -3,7 +3,7 @@
 // Règles : memoire-calcul.js. Progression : memoire-garde.js. Apparence : arabe.css, complétée par memoire.css.
 import './langues.js';
 import { sommaire, passage, sens as sensPublie } from './coran.js';
-import { creerLecture } from './coran-voix.js';
+import { creerLecture, creerSuiveur } from './coran-voix.js';
 import * as C from './memoire-calcul.js';
 import * as G from './memoire-garde.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), COURTES = [1, 112, 113, 114, 108, 103];
@@ -100,7 +100,7 @@ export async function ouvrirMemoire({ langue: choisie = 'fr', L, toast, entree }
       const { s, a } = lieu(x.r), avant = a > 1, [ici, av] = await Promise.all([passage(`${s}:${a}`, langue), avant ? passage(`${s}:${a - 1}`, langue) : null]);
       v.mots = C.mots(ici.versets[0].arabe); v.enchainer = avant && C.su(E, x.r - 1);
       const cache = v.vu || v.e === 'ecouter' ? [] : C.caches(v.mots.length, v.e), par = v.e !== 'cache1' && v.e !== 'cache2'; v.restent = cache.filter(i => !v.indices.includes(i));
-      const texte = `<p class="mm-verset" lang="ar" dir="rtl">${v.mots.map((m, i) => (v.restent.includes(i) ? mot(m, i, par) : esc(m))).join(' ')} ${ici.versets[0].numero}</p>`;
+      const texte = `<p class="mm-verset" lang="ar" dir="rtl">${v.mots.map((m, i) => (v.restent.includes(i) ? mot(m, i, par) : `<span class="mm-m">${esc(m)}</span>`)).join(' ')} ${ici.versets[0].numero}</p>`;
       const total = v.file.length, ecoute = `<button class="ap-voix" data-ap="ecouter"></button><p class="mm-panne" role="alert" hidden>${esc(u.sansVoix)}</p>`, sens = langue === 'ar' ? '' : `<details class="mm-sens"><summary>${esc(u.sens)}</summary>${sensPublie(ici, { langue, L })}</details>`;
       const contexte = v.e === 'enchainer' ? `<p class="mm-verset" lang="ar" dir="rtl">${v.vu ? `${esc(av.versets[0].arabe)} ${av.versets[0].numero}` : C.mots(av.versets[0].arabe).map(m => mot(m, -1, true)).join(' ') + ' ' + av.versets[0].numero}</p>`
         : v.e === 'coeur' || v.e === 'reviser' ? (avant ? `<div class="mm-avant"><small>${esc(u.avant)}</small><p class="mm-verset" lang="ar" dir="rtl">${esc(av.versets[0].arabe)} ${av.versets[0].numero}</p></div>` : `<p class="mm-debut">${esc(u.debut)}</p>`) : '';
@@ -139,8 +139,10 @@ export async function ouvrirMemoire({ langue: choisie = 'fr', L, toast, entree }
 
   // ── ÉCOUTE ── la même récitation contrôlée que le lecteur du Coran, autant de fois que choisi
   let tour = 0, relance = 0, voulu = -1; const audio = document.createElement('audio'); audio.preload = 'auto';
+  // Le mot récité se teinte, dès que le verset est visible en entier
+  const suiveur = creerSuiveur({ audio, verset: r => lieu(r), combien: r => (voulu === r && !$('.mm-cache') ? pile.at(-1).mots?.length || 0 : 0), montrer(r, i) { R.querySelectorAll('.mm-m').forEach((m, k) => m.classList.toggle('dit', k === i - 1)); } });
   const lecture = creerLecture({ audio, verset: r => lieu(r), adresse: (g, r) => S.son(r), mode: 'ar', pause: true, sur(e) {
-    if (voulu < 0) return;
+    suiveur.sur(e); if (voulu < 0) return;
     if (e.etat === 'attente' || e.etat === 'fin') { if (++tour < fois()) relance = setTimeout(() => lecture.ecouter(voulu), 800); else voulu = -1; }
     if (e.etat === 'absent' || e.etat === 'panne') voulu = -2;
     if (e.etat === 'pause') voulu = -1;

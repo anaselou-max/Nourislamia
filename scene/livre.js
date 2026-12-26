@@ -131,13 +131,13 @@ const SOMMET = /* glsl */`
     #endif
     vUv = uv; vN = mat3(modelMatrix) * normal; vec4 p = modelMatrix * vec4(position, 1.); vP = p.xyz; gl_Position = projectionMatrix * viewMatrix * p; }`;
 const COMMUN = /* glsl */`
-  uniform vec3 lumiere; uniform vec2 reflet; varying vec2 vUv; varying vec3 vN, vP;
+  uniform vec3 lumiere, soir; uniform vec2 reflet; varying vec2 vUv; varying vec3 vN, vP;
   float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
   float bruit(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + 1.), f.x), f.y); }
-  #define SORTIE(c) gl_FragColor = linearToOutputTexel(vec4(c, 1.));`;
+  #define SORTIE(c) gl_FragColor = linearToOutputTexel(vec4((c) * soir, 1.));`;
 
 const PAPIER = /* glsl */`
-  uniform sampler2D recto, verso, ombre; uniform float double2, base, garde, largeur, dore, vif; uniform vec4 clair[3]; uniform float eclat;
+  uniform sampler2D recto, verso, ombre; uniform float double2, base, garde, largeur, dore, vif; uniform vec4 clair[3]; uniform float eclat; uniform vec3 revers, lueur;
   float estOr(vec3 c) { return smoothstep(.72, .84, (c.r - c.b) / max(c.r, .01)) * smoothstep(.10, .24, c.r); }
   void main() {
     bool face = gl_FrontFacing; vec3 N = normalize(vN) * (face ? 1. : -1.);
@@ -145,12 +145,12 @@ const PAPIER = /* glsl */`
     vec3 c;
     if (face) c = texture2D(recto, vec2(x, vUv.y), -.6).rgb;
     else if (double2 > .5) c = texture2D(verso, vec2(x, vUv.y), -.6).rgb;
-    else c = vec3(.925, .885, .785) * (.985 + .03 * bruit(vec2(s, vUv.y * largeur) * 210.));                     // revers : un papier nu, jamais un texte à l'envers
+    else c = revers * (.985 + .03 * bruit(vec2(s, vUv.y * largeur) * 210.));                     // revers : un papier nu, jamais un texte à l'envers
     if (eclat > 0. && (face || double2 > .5)) for (int i = 0; i < 3; i++) {
       vec4 q = clair[i]; if (q.z <= q.x) continue;
       vec2 d = abs(vec2(x, vUv.y) - (q.xy + q.zw) * .5) - (q.zw - q.xy) * .5; d.y *= largeur; d += .008;
       float r = length(max(d, 0.)) + min(max(d.x, d.y), 0.) - .008;
-      c *= mix(vec3(1.), vec3(.955, .83, .5), (1. - smoothstep(-.0012, .0012, r)) * eclat);
+      float k = (1. - smoothstep(-.0012, .0012, r)) * eclat; c *= mix(vec3(1.), vec3(.955, .83, .5), k); c += lueur * k;
     }
     vec3 V = normalize(cameraPosition - vP);
     float direct = max(dot(N, lumiere), 0.) / lumiere.z, dos = max(-dot(N, lumiere), 0.) / lumiere.z;
@@ -288,7 +288,9 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
   const avant = i => [i - 3, i - 2, i - 1].filter(x => x > 0);                                 // les vraies feuilles qui précèdent : elles défilent à l'ouverture et dans les sauts
 
   // ── Matières et objets ──
-  const commun = { lumiere: { value: LUMIERE }, reflet: { value: new Vector2() }, vif: { value: .3 } };
+  const commun = { lumiere: { value: LUMIERE }, reflet: { value: new Vector2() }, vif: { value: .3 }, soir: { value: new Vector3(1, 1, 1) } };
+  // La nuit, la pièce s'assombrit ; les pages, déjà dessinées sombres, gardent toute leur lumière
+  const plein = { value: new Vector3(1, 1, 1) }, revers = { value: new Vector3(.925, .885, .785) }, lueur = { value: new Vector3() };
   const NO = 96, NR = 14, donnees = new Uint16Array(NO * NR * 2), ombre = new DataTexture(donnees, NO, NR, RGFormat, HalfFloatType);
   ombre.magFilter = ombre.minFilter = LinearFilter;
   const vide = image('garde');
@@ -300,7 +302,7 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
   const matiere = (fragment, uniforms, plus) => new ShaderMaterial({ vertexShader: SOMMET, fragmentShader: COMMUN + fragment, uniforms: { ...commun, ...uniforms }, ...plus });
   const papier = base => matiere(PAPIER, {
     recto: { value: vide }, verso: { value: vide }, ombre: { value: ombre }, double2: { value: 0 }, base: { value: base }, garde: { value: 0 }, largeur: { value: H / 1000 }, dore: { value: 1 },
-    clair: { value: [new Vector4(), new Vector4(), new Vector4()] }, eclat: { value: 0 }
+    clair: { value: [new Vector4(), new Vector4(), new Vector4()] }, eclat: { value: 0 }, soir: plein, revers, lueur
   }, { side: 2 });
   const h = H / 1000, livre = new Group(); scene.add(livre);
 
@@ -328,7 +330,7 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
   const dos = new Mesh(dosRond(HT - .004, EPAIS + 2 * PLAT + .012, .062), cuir(0, 1)); dos.position.set(-.006, 0, -EPAIS / 2); livre.add(dos);
   const couverture = new Group(); livre.add(couverture);
   const platAvant = new Mesh(arriere.geometry, cuir(1, L)); platAvant.position.set(-L / 2, 0, PLAT / 2 + .001); couverture.add(platAvant);
-  const envers = new Mesh(new PlaneGeometry(L - .036, HT - .036), new ShaderMaterial({ vertexShader: SOMMET, uniforms: { ...commun, image: { value: vide } }, fragmentShader: COMMUN + /* glsl */`
+  const envers = new Mesh(new PlaneGeometry(L - .036, HT - .036), new ShaderMaterial({ vertexShader: SOMMET, uniforms: { ...commun, soir: plein, image: { value: vide } }, fragmentShader: COMMUN + /* glsl */`
     uniform sampler2D image; void main() { SORTIE(texture2D(image, vUv).rgb * (.70 + .34 * abs(dot(normalize(vN), lumiere)))) }` }));      // la contregarde, collée au carton
   envers.rotation.y = PI; envers.position.set(-L / 2 + .004, 0, .0002); couverture.add(envers);
   const lisere = matiere(LISERE, {}, { side: 2 }), bordG = new Mesh(new PlaneGeometry(1, h - .004), lisere), bordD = new Mesh(new PlaneGeometry(1, h - .004), lisere);
@@ -657,6 +659,10 @@ export function creerLivre(toile, { peindre, H, HC = H, matieres = {}, page: pre
     // Décale la page vers le haut, en pixels. libre : le panneau du bas peut recouvrir la page
     decaler(px, libre) { decaleCible = borne(px / echelleVue, -debord, libre ? h : debord); reveiller(); },
     repeindre() { for (const [k, i] of images) if (typeof k === 'number') i.pret = false; decor(); preparer(); reveiller(); },
+    nuit(oui) {
+      oui ? (commun.soir.value.set(.20, .18, .16), revers.value.set(.016, .015, .012), lueur.value.set(.085, .060, .014)) : (commun.soir.value.set(1, 1, 1), revers.value.set(.925, .885, .785), lueur.value.set(0, 0, 0));
+      for (const [k, i] of images) if (k !== 'relief') i.pret = false; image('garde'); decor(); preparer(); reveiller();
+    },
     pages: () => (double ? [droite(position()), gauche(position())] : [position()]).filter(n => n >= 1 && n <= 604),
     dalle(img) {                                           // la pierre en haute définition remplace son aperçu dès que le livre est au repos
       if (mort) return; if (scenario || air.length || raf) return void setTimeout(() => this.dalle(img), 250);

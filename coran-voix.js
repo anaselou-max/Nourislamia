@@ -91,3 +91,34 @@ export function creerLecture({ audio, verset, adresse, sur = () => {}, introuvab
     arreter() { couper(); audio.removeAttribute?.('src'); audio.load?.(); Object.assign(E, { r: -1, reprise: null, basmala: false }); dire('repos'); }
   };
 }
+
+// ── MOTS SUIVIS ── les minutages d'Al-Husary, publiés mot par mot par Quran Foundation, demandés au moment de l'écoute et jamais recopiés.
+// Contrôle du 26/12/2026 : pour 6 230 versets sur 6 236, le compte des mots est celui de notre mushaf. Sinon, aucun mot n'est montré : le verset entier reste éclairé.
+const temps = new Map();
+export function minutage({ s, a }, demander = fetch) {
+  const cle = `${s}:${a}`; if (temps.has(cle)) return temps.get(cle);
+  const p = demander(`https://api.quran.com/api/v4/recitations/6/by_ayah/${cle}?fields=segments`, { signal: AbortSignal.timeout?.(15000) }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(j => { const x = j.audio_files?.[0]; return x?.verse_key === cle && Array.isArray(x.segments) ? x.segments : null; }).catch(() => { temps.delete(cle); return null; });
+  temps.set(cle, p); if (temps.size > 60) temps.delete(temps.keys().next().value); return p;
+}
+// Le mot entendu à cet instant (1 pour le premier), 0 avant le premier mot ou si le compte ne correspond pas. segments : [rang, mot, début, fin], en millisecondes
+export function motEntendu(segments, ms, combien) {
+  if (!segments?.length || !segments.every(x => Array.isArray(x) && x.length === 4 && x.every(Number.isFinite)) || Math.max(...segments.map(x => x[1])) !== combien) return 0;
+  let m = 0, t = -1; for (const [, i, debut] of segments) if (debut <= ms && debut >= t) { t = debut; m = i; } return m;
+}
+// montrer(r, i) : le i-ième mot du verset r est entendu ; 0 : plus aucun mot en particulier
+export function creerSuiveur({ audio, verset, combien, montrer, chercher = minutage }) {
+  let battement = 0, r = -1, vu = 0, segments = null, n = 0;
+  const oublier = () => { clearInterval(battement); battement = 0; const de = r, avait = vu; r = -1; vu = 0; segments = null; if (avait) montrer(de, 0); };
+  const battre = () => { const i = motEntendu(segments, audio.currentTime * 1000, n); if (i !== vu && i) { vu = i; montrer(r, i); } };
+  return {
+    sur(e) {
+      const recite = e.r >= 0 && e.genre === 'ar' && !e.basmala, reste = recite && e.r === r && (e.etat === 'pause' || e.etat === 'charge');
+      if (reste) { clearInterval(battement); battement = 0; return; }
+      if (!recite || e.etat !== 'joue') return oublier();
+      if (e.r !== r) { oublier(); r = e.r; n = combien(r); const moi = r; chercher(verset(r)).then(x => { if (moi === r) segments = x; }); if (r < DERNIER) chercher(verset(r + 1)); }
+      if (!battement) battement = setInterval(battre, 60);
+    },
+    arreter: oublier
+  };
+}

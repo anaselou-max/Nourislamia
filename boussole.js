@@ -168,7 +168,7 @@ export function creerBoussole(hote, { langue, L }) {
     const police = await polices(hote, p.points.join('') + ch('0123456789')); if (mort) return;
     const options = { points: p.points, chiffres: ch, police, langue }, dessin = (n, plus) => dessinerCadran(n, { ...options, qibla: lieu?.cap ?? null, ...plus });
     graver = () => { cadran.getContext('2d').drawImage(dessin(1200, { fond: '#EFE6D3' }).image, 0, 0); volume?.graver(dessin(1536)); }; graver();
-    if (navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
+    if (globalThis.nourLeger || navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
     try {
       const m = await import('./assets/boussole.js'); if (mort) return;
       const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });

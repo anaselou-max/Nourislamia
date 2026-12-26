@@ -10,6 +10,11 @@
  "lecons": "Lektionen",
  "faite": "Abgeschlossen",
  "revoir": "Schwierige Buchstaben wiederholen",
+ "reviser": "Meine Buchstaben wiederholen",
+ "duJour": {
+  "one": "Heute {n} Buchstabe zu wiederholen",
+  "other": "Heute {n} Buchstaben zu wiederholen"
+ },
  "retour": "Zurück",
  "alphabetAide": "Tippe auf einen Buchstaben, um seine Seite zu öffnen. Arabisch liest man von rechts nach links.",
  "nomLettre": "Den Namen des Buchstabens anhören",

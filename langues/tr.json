@@ -198,7 +198,18 @@
  "hadithsSub": "İsnadıyla {n} sahih hadis",
  "hadithsIntro": "Temel sahih hadisler — Arapça metin, çeviri ve rivayet zinciri (isnad). Hemen görüntülenir.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Yazı boyutu", "a": "Normal", "b": "Büyük", "c": "Çok büyük"},
+ "taille": {
+  "titre": "Yazı boyutu",
+  "a": "Normal",
+  "b": "Büyük",
+  "c": "Çok büyük"
+ },
+ "confort": {
+  "facile": "Kolay okuma",
+  "facileD": "Harfler ve satırlar arasında daha fazla boşluk",
+  "leger": "Hafif görünüm",
+  "legerD": "Mütevazı telefonlar için 3D yerine fotoğraf"
+ },
  "badge": "Yapay zekâ cevabı — doğrulayın",
  "copy": "Kopyala",
  "copied": "Kopyalandı ✓",
@@ -462,6 +473,8 @@
   "suivante": "Sonraki sayfa",
   "precedente": "Önceki sayfa",
   "geste": "Sayfayı çevirmek için sağa kaydırın",
+  "nuit": "Gece modu",
+  "jour": "Gündüz modu",
   "chercher": "Sure ara",
   "aller": "Sayfaya git",
   "va": "Git",

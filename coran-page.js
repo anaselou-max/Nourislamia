@@ -3,8 +3,12 @@
 export const LARGEUR = 1000;                              // une page mesure 1000 unités de large, H de haut
 export const POLICE = 'Coran', TITRE = ['القرآن', 'الكريم'], COUV = 1420;      // COUV : hauteur de la couverture, aux proportions du mushaf imprimé
 const MARGE = 54, BLOC = LARGEUR - 2 * MARGE;
-export const PAPIER = '#F8F4E9';
-const ENCRE = '#211F1B', OR = '#B7955A', OR_SOMBRE = '#7C6130', OR_PALE = '#E6D2A4', DORURE = '#C8A96D', VERT = '#1D4F45', VERT_SOMBRE = '#103D35';
+// Le jour, un papier ivoire et une encre brune ; la nuit, un papier sombre et une encre claire. Les lettres, elles, ne changent pas
+const JOUR = { papier: '#F8F4E9', encre: '#211F1B', titre: '#7C6130', medaille: '#F1E7CC', clair: '#F5E3AE', garde: ['#E8DFC8', '#E3D9C0', '#D2C19A'] };
+const NUIT = { papier: '#1B1A17', encre: '#EAE1CC', titre: '#C9AE78', medaille: '#2B2720', clair: '#4B3D18', garde: ['#24221D', '#201E1A', '#4C4230'] };
+export let PAPIER = JOUR.papier; let ENCRE = JOUR.encre, OR_SOMBRE = JOUR.titre, teintes = JOUR;
+export function teinter(nuit) { teintes = nuit ? NUIT : JOUR; PAPIER = teintes.papier; ENCRE = teintes.encre; OR_SOMBRE = teintes.titre; }
+const OR = '#B7955A', OR_PALE = '#E6D2A4', DORURE = '#C8A96D', VERT = '#1D4F45', VERT_SOMBRE = '#103D35';
 const TAU = Math.PI * 2, BASMALA = 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ';
 
 export const chiffres = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
@@ -221,8 +225,8 @@ export function reliure(ctx, H, echelle, relief) {
 // Garde : un papier clair au semis d'étoiles, à l'intérieur de la couverture et sur la première feuille
 export function garde(ctx, H, echelle) {
   ctx.setTransform(echelle, 0, 0, echelle, 0, 0);
-  ctx.fillStyle = '#E8DFC8'; ctx.fillRect(0, 0, LARGEUR, H);
-  pavage(ctx, 0, 0, LARGEUR, H, { nx: 12, ny: Math.round(H / 83) }, { etoiles: '#E8DFC8', croix: '#E3D9C0', filet: '#D2C19A', epais: 1.6 });
+  const [fond, croix, filet] = teintes.garde; ctx.fillStyle = fond; ctx.fillRect(0, 0, LARGEUR, H);
+  pavage(ctx, 0, 0, LARGEUR, H, { nx: 12, ny: Math.round(H / 83) }, { etoiles: fond, croix, filet, epais: 1.6 });
 }
 
 // ── PAGE ──────────────────────────────────────────
@@ -257,7 +261,7 @@ export function dessiner(ctx, m, infos, echelle, surligne) {
   for (const t of m.mots) {
     if (t.n) {
       const cx = t.x - t.w / 2, cy = t.base - centre;
-      ctx.beginPath(); ctx.ellipse(cx, cy, r.width * .4, haut * .72, 0, 0, TAU); ctx.fillStyle = '#F1E7CC'; ctx.fill();
+      ctx.beginPath(); ctx.ellipse(cx, cy, r.width * .4, haut * .72, 0, 0, TAU); ctx.fillStyle = teintes.medaille; ctx.fill();
       ctx.fillStyle = OR; ctx.fillText('۝', t.x, t.base);
       ctx.fillStyle = ENCRE; ctx.textAlign = 'center'; ctx.font = m.corps * [0, .56, .5, .41][t.t.length] + 'px ' + POLICE;
       ctx.fillText(t.t, cx, cy + m.corps * [0, .165, .15, .12][t.t.length]);
@@ -280,8 +284,13 @@ export function bandes(m, v, w = v) {
   return l;
 }
 function eclairer(ctx, m, [v, w]) {
-  ctx.fillStyle = '#F5E3AE';
+  ctx.fillStyle = teintes.clair;
   for (const b of bandes(m, v, w)) { ctx.beginPath(); ctx.roundRect(b.g, b.h + m.corps * .08, b.d - b.g, b.b - b.h - m.corps * .16, 12); ctx.fill(); }
+}
+
+// Place de chaque mot récité d'un verset, dans l'ordre ; un signe seul (۞) se lit avec le mot qui le suit
+export function placesDesMots(m, v) {
+  const l = []; for (const t of m.mots) if (t.v === v && !t.n && /[\u0621-\u064a\u0671]/.test(t.t)) l.push({ g: t.x - t.w - 5, d: t.x + 5, h: t.y + t.h * .06, b: t.y + t.h * .94 }); return l;
 }
 
 // Quel verset, ou quel titre de sourate, se trouve sous ce point de la page ?

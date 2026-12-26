@@ -10,6 +10,12 @@
  "lecons": "Las lecciones",
  "faite": "Terminada",
  "revoir": "Repasar las letras difíciles",
+ "reviser": "Repasar mis letras",
+ "duJour": {
+  "one": "{n} letra para repasar hoy",
+  "many": "{n} letras para repasar hoy",
+  "other": "{n} letras para repasar hoy"
+ },
  "retour": "Volver",
  "alphabetAide": "Toca una letra para abrir su ficha. El árabe se lee de derecha a izquierda.",
  "nomLettre": "Escuchar el nombre de la letra",

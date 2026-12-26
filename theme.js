@@ -102,7 +102,7 @@
   const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = matchMedia('(min-aspect-ratio: 1/1)');
   const still = stage.querySelector('.stage-still'), qi = document.getElementById('qi');
   const net = navigator.connection || {};
-  const modest = () => calm.matches || net.saveData || /2g/.test(net.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
+  const modest = () => window.nourLeger || calm.matches || net.saveData || /2g/.test(net.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
 
   // À l'ouverture, aucune ligne ne doit être coupée par le champ fixe : si l'une l'est,
   // le décor s'allonge juste assez pour la faire passer entière sous le pli.
@@ -172,6 +172,7 @@
     } catch (e) { stop(); }
   }
   calm.addEventListener('change', () => (calm.matches ? stop() : start()));
+  addEventListener('nour-leger', () => (modest() ? stop() : start()));
   const later = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 600));
   if (document.readyState === 'complete') later(); else addEventListener('load', later);
 })();

@@ -93,7 +93,7 @@ function creerPhotos(zone, { calme, surImage, decrire, surRegard }) {
   // Tout ce qui est posé sur la photo bouge avec elle : chemins, cailloux, noms
   function suivre() { if (VUES[nom].traces || VUES[nom].jets) { couche.querySelectorAll('[data-t]').forEach(tracerTout); couche.querySelectorAll('[data-j]').forEach(g => { const p = VUES[nom].jets[g.dataset.j][2], q = ici(p); g.setAttribute('transform', `translate(${au(q[0] - p[0])} ${au(q[1] - p[1])})`); }); const c = couche.querySelector('#hjDevant path'); if (c) c.setAttribute('d', decoupe(VUES[nom])); } surRegard?.(); }
   async function donnerRelief(n, c, photo) {
-    if (calme) return; const [m, p] = await Promise.all([lireMoteur(), carte(fichier(n))]).catch(() => []); if (!m || m.perdu || !p || c !== couche || !c.isConnected) return;
+    if (calme || globalThis.nourLeger) return; const [m, p] = await Promise.all([lireMoteur(), carte(fichier(n))]).catch(() => []); if (!m || m.perdu || !p || c !== couche || !c.isConnected) return;
     relief = m; m.charger(photo, p, VUES[n].vise || [.5, .5], DORES.includes(n)); Object.assign(cam, { x: 0, y: 0, z: 0 }); Object.assign(tire, { x: 0, y: 0 }); depart = 0; dernier = 0; actif = true; rendre();
     const nette = c.querySelector('.nette'); if (nette) nette.after(m.toile); else c.firstChild.prepend(m.toile); reveiller();
   }
@@ -163,7 +163,7 @@ function creerPhotos(zone, { calme, surImage, decrire, surRegard }) {
       poser(); decrire(c); zone.prepend(c); c.querySelectorAll('[data-t]').forEach(points); nette.fini.then(() => donnerRelief(n, c, nette.i), () => {}); if (avant) { if (calme) avant.remove(); else { avant.classList.add('part'); avant.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: 'forwards' }).finished.then(() => avant.remove(), () => avant.remove()); } }
       
     },
-    prevoir(l) { const c = navigator.connection; if (c?.saveData || /2g/.test(c?.effectiveType)) return; image(fichier(nom)).fini.then(() => l.forEach(n => { if (VUES[n]) { image(fichier(n)); if (!calme) carte(fichier(n)).catch(() => {}); } }), () => {}); },
+    prevoir(l) { const c = navigator.connection; if (c?.saveData || /2g/.test(c?.effectiveType)) return; image(fichier(nom)).fini.then(() => l.forEach(n => { if (VUES[n]) { image(fichier(n)); if (!calme && !globalThis.nourLeger) carte(fichier(n)).catch(() => {}); } }), () => {}); },
     redimensionner(l, h, c) { cadre = c; if (couche) { poser(); if (actif) { rendre(true); reveiller(); } } },
     point(k) { const p = place(nom), [x, y] = VUES[nom].lieux[k]; return { x: cadre.x + p.x + x * p.L, y: p.y + y * p.H, haut: VUES[nom].dessus?.[k] && p.y + VUES[nom].dessus[k] * p.H }; },
     // De combien le nom d'un lieu suit la photo, en pixels d'écran

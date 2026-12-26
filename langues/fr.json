@@ -198,7 +198,18 @@
  "hadithsSub": "{n} hadiths authentiques avec Isnad",
  "hadithsIntro": "Hadiths essentiels authentiques — texte arabe, traduction et chaîne de transmission (Isnad). Affichage instantané.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Taille du texte", "a": "Normal", "b": "Grand", "c": "Très grand"},
+ "taille": {
+  "titre": "Taille du texte",
+  "a": "Normal",
+  "b": "Grand",
+  "c": "Très grand"
+ },
+ "confort": {
+  "facile": "Lecture facile",
+  "facileD": "Lettres et lignes plus espacées",
+  "leger": "Affichage léger",
+  "legerD": "Photos à la place de la 3D, pour un téléphone modeste"
+ },
  "badge": "Réponse d'une IA — à vérifier",
  "copy": "Copier",
  "copied": "Copié ✓",
@@ -463,6 +474,8 @@
   "suivante": "Page suivante",
   "precedente": "Page précédente",
   "geste": "Glisse vers la droite pour tourner la page",
+  "nuit": "Mode nuit",
+  "jour": "Mode jour",
   "chercher": "Chercher une sourate",
   "aller": "Aller à la page",
   "va": "Aller",

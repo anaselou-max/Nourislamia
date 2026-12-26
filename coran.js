@@ -1,8 +1,8 @@
 // coran.js — Lecteur du Coran : le livre en volume, la traduction de la page et l'explication des savants.
 // Chargé seulement quand on ouvre le Coran. Le texte arabe est contrôlé (empreinte SHA-256) avant d'être affiché.
 import './langues.js';
-import { creerLecture, piste, MODES, VITESSES } from './coran-voix.js';
-import { composer, dessiner, reliure, garde, toucher, bandes, POLICE, COUV, PAPIER } from './coran-page.js';
+import { creerLecture, creerSuiveur, piste, MODES, VITESSES } from './coran-voix.js';
+import { composer, dessiner, reliure, garde, toucher, bandes, placesDesMots, teinter, POLICE, COUV, PAPIER } from './coran-page.js';
 
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_coran', PAGES = 604, PAR_BLOC = 20;
 const RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };           // colonnes de index.json ; les autres langues ont contenus/sourates/<langue>.json
@@ -14,6 +14,7 @@ const borne = (x, a, b) => Math.min(b, Math.max(a, x));
 const nombre = i => String(i).padStart(2, '0');
 const icone = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICONES = {
+  nuit: icone('<path d="M20 14.200A8 8 0 1 1 9.800 4a6.400 6.400 0 0 0 10.200 10.200z"/>'), jour: icone('<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600l1.500 1.500M16.900 16.900l1.500 1.500M5.600 18.400l1.500-1.500M16.900 7.100l1.500-1.500"/>'),
   fermer: icone('<path d="M6 6l12 12M18 6 6 18"/>'), liste: icone('<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'),
   langue: icone('<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>'), livres: icone('<path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/>'),
   gauche: icone('<path d="m15 5-7 7 7 7"/>'), droite: icone('<path d="m9 5 7 7-7 7"/>'), loupe: icone('<path d="m21 21-4.3-4.3"/><circle cx="11" cy="11" r="7.5"/>'),
@@ -98,7 +99,7 @@ export const preparer = (langue = 'fr') => Promise.all([police(), donnees(), sty
 
 // Le livre fermé qui pivote dans la fiche « Coran & Tafsir ». L'image fixe est déjà là : elle reste seule si la 3D n'est pas possible ou pas souhaitée.
 export async function vitrine(hote, options = {}) {
-  if (!options.conserver && (matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.deviceMemory <= 2 || navigator.connection?.saveData)) return null;
+  if (!options.conserver && (globalThis.nourLeger || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.deviceMemory <= 2 || navigator.connection?.saveData)) return null;
   const [m, M] = await Promise.all([import(new URL('assets/livre.js', BASE).href), matieres(), police()]); if (!hote.isConnected || !M.plat) return null;
   const relief = document.createElement('canvas'), toile = document.createElement('canvas'), k = 1.4; relief.width = 1000 * k; relief.height = Math.round(COUV * k); reliure(relief.getContext('2d', { alpha: false }), COUV, k, true);
   toile.setAttribute('aria-hidden', 'true'); hote.append(toile);
@@ -194,9 +195,9 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
     peindre(pc, cle, k, clair?.page === cle && clair.versets); ctx.drawImage(page, x, y, a.l, a.h);
   };
   function tracer() {
-    ctx.setTransform(pixels, 0, 0, pixels, 0, 0); ctx.fillStyle = '#E9E4D9'; ctx.fillRect(0, 0, l, ht);
+    ctx.setTransform(pixels, 0, 0, pixels, 0, 0); ctx.fillStyle = PAPIER; ctx.fillRect(0, 0, l, ht);
     const a = place(), n = double && ouvert ? 2 : 1, pierre = matieres?.travertin;
-    if (pierre) { const w = Math.max(l, ht * .75, a.l * 2.25), v = w / .75; ctx.drawImage(pierre, (l - w) / 2, (ht - v) / 2, w, v); }
+    if (pierre) { const w = Math.max(l, ht * .75, a.l * 2.25), v = w / .75; ctx.drawImage(pierre, (l - w) / 2, (ht - v) / 2, w, v); if (E.R.classList.contains('nuit')) { ctx.fillStyle = 'rgba(16,14,11,.82)'; ctx.fillRect(0, 0, l, ht); } }
     ctx.save(); ctx.shadowColor = 'rgba(66,52,36,.38)'; ctx.shadowBlur = 34 * pixels; ctx.shadowOffsetX = 8 * pixels; ctx.shadowOffsetY = 14 * pixels; ctx.fillStyle = '#103D35'; ctx.fillRect(a.x - 4, a.y - 4, a.l * n + 8, a.h + 8); ctx.restore();
     if (!ouvert) return montrerPage('couverture', a.x, a.y, a);
     pages().forEach((q, i) => montrerPage(q, a.x + (n === 2 && !i ? a.l : 0), a.y, a));
@@ -207,7 +208,7 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
     plat: true, arriver() { tracer(); }, async ouvrir(n) { poser(de(n)); return true; }, entrouvrir() {}, relacher: vite => false, effleurer() {}, reposer() {}, montrer: n => poser(de(n)), aller: n => poser(de(n)), tourner: s => poser(p + s), inviter: () => false,
     saisir(x) { x0 = x; }, glisser(x) { if (x0 !== null) x0 = { d: x0.d ?? x0, x }; }, lacher() { const g = x0; x0 = null; if (g?.x !== undefined && Math.abs(g.x - g.d) > 40) poser(p + Math.sign(g.x - g.d)); },
     point(x, y) { const a = place(), X = (x - a.x) / a.l, Y = (y - a.y) / a.l * 1000; if (X < 0 || Y < 0 || Y > H || X > (double ? 2 : 1)) return null; return double ? { page: pages()[X < 1 ? 1 : 0], x: X % 1 * 1000, y: Y } : { page: p, x: X * 1000, y: Y }; },
-    eclairer(n, b, v) { clair = b ? { page: n, versets: v } : null; tracer(); }, regarder() {}, repeindre: tracer, pages,
+    eclairer(n, b, v) { clair = b ? { page: n, versets: v } : null; tracer(); }, regarder() {}, repeindre: tracer, nuit() { if (l > 1) tracer(); }, pages,
     decaler(px, libre) { place(); decale = borne(px, -debord, libre ? ht : debord); tracer(); },
     redimensionner(a, b, c) { l = a; ht = b; m = c; toile.width = a * pixels; toile.height = b * pixels; place(); decale = borne(decale, -debord, ht); tracer(); },
     get occupe() { return false; }, get ouvert() { return ouvert; }, get echelle() { place(); return u; }, get debord() { place(); return debord; }, get decalage() { return decale; }, dispose() {}
@@ -231,6 +232,8 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && !/^(toast|sas)$/.test(e.id));
   autour.forEach(e => { e.inert = true; });
   const teinte = document.querySelector('meta[name=theme-color]'), couleur = teinte?.content; if (teinte) teinte.content = '#E9E4D9';
+  const FOND = ['#E9E4D9', '#1A1815'], fond = () => { const n = garder.n ? 1 : 0; R.classList.toggle('nuit', !!n); R.style.background = FOND[n]; if (teinte) teinte.content = FOND[n]; teinter(n); };
+  fond();
 
   let livre = null, toile = null, format = null, observateur = null, vie = null, page = borne(garder.p | 0 || 1, 1, PAGES), vue = '', haut = false, choisi = -1, hs = 0, fini = false, mises = new Map(), visite = !!ou;      // visite : ouvert depuis une citation, le marque-page du lecteur ne bouge pas
   const $ = s => R.querySelector(s), arabe = i => index.sourates[i - 1].n[0], ici = i => nommer(i, langue), titreDe = i => (langue === 'ar' ? 'سورة ' : '') + ici(i).nom;
@@ -269,7 +272,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
       </header>
       <div class="cr-seuil"><h2>${esc(t.titre)}</h2><p>${esc(t.sous)}</p>
         <button class="cr-plein" data-cr="ouvrir">${esc(page > 1 ? dire(t.reprendre, { p: page }) : t.ouvrir)}</button>
-        ${page > 1 ? `<button class="cr-discret" data-cr="debut">${esc(t.debut)}</button>` : ''}</div>
+        ${page > 1 ? `<button class="cr-discret" data-cr="debut">${esc(t.debut)}</button>` : ''}${boutonNuit()}</div>
       <button class="cr-fleche cr-suiv" data-cr="suivante" aria-label="${esc(t.suivante)}" title="${esc(t.suivante)}">${ICONES.gauche}<span aria-hidden="true">${esc(t.suivante)}</span></button>
       <button class="cr-fleche cr-prec" data-cr="precedente" aria-label="${esc(t.precedente)}" title="${esc(t.precedente)}">${ICONES.droite}<span aria-hidden="true">${esc(t.precedente)}</span></button>
       <p class="cr-geste">${esc(t.geste)}</p>
@@ -291,6 +294,10 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     R.innerHTML = `<div class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;padding:32px;text-align:center"><p>${esc(e.altere ? t.altere : t.panne)}</p><button data-cr="relancer" style="min-height:48px;padding:0 22px;border:0;border-radius:10px;background:#32665C;color:#fff">${esc(t.encore)}</button><button data-cr="fermer" style="min-height:44px;padding:0 16px;border:0;background:none">${esc(t.fermer)}</button></div>`;
     $('button').focus();
   }
+
+  // ── Mode nuit ── la page, l'encre et la pièce ; le choix est gardé sur l'appareil
+  const boutonNuit = () => `<button class="cr-discret cr-lune" data-cr="nuit">${garder.n ? ICONES.jour : ICONES.nuit}<span>${esc(garder.n ? t.jour : t.nuit)}</span></button>`;
+  function nuit() { noter({ n: garder.n ? 0 : 1 }); fond(); livre.nuit(!!garder.n); R.querySelectorAll('.cr-lune').forEach(b => { b.innerHTML = (garder.n ? ICONES.jour : ICONES.nuit) + `<span>${esc(garder.n ? t.jour : t.nuit)}</span>`; }); }
 
   // ── Livre ──
   // Deux pages côte à côte quand l'écran s'y prête, sinon une seule ; panneau sur le côté ou en bas
@@ -331,7 +338,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     const options = { peindre, page, H: format.H, HC: COUV, matieres: E.matieres, double: format.double, pixels: Math.min(devicePixelRatio || 1, 3), surChange: tournee };
     livre = null;
     try { if (E.creer && !E.plat) livre = E.creer(toile, options); } catch (e) { E.plat = true; const c = document.createElement('canvas'); c.setAttribute('aria-hidden', 'true'); toile.replaceWith(c); toile = c; }
-    livre ||= creerPlat(toile, options);
+    livre ||= creerPlat(toile, options); if (garder.n) livre.nuit?.(true);
     if (!E.nette) dalle().then(i => { if (!i || fini) return; E.nette = true; E.matieres = { ...E.matieres, travertin: i }; livre?.dalle?.(i); }, () => {});
     const celle = toile;                                   // une toile remplacée perd aussi son contexte : seule compte celle qui est affichée
     celle.addEventListener('webglcontextlost', e => { e.preventDefault(); if (!fini && celle === toile) { E.plat = true; monter(livre.ouvert || E.ouvre); } });
@@ -449,7 +456,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   addEventListener('keydown', touche, true);
   R.addEventListener('click', e => {
     const b = e.target.closest('[data-cr]'), v = e.target.closest('.cr-v'); if (v && !b) { if (e.target.closest('.cr-note')) return; if (!getSelection().toString()) { choisir(+v.dataset.v, true); lireAilleurs(+v.dataset.v); } return; } if (!b) return;
-    const faire = { fermer, reculer: () => Parcours.reculer(), relancer: demarrer, ouvrir: () => ouvrir(), debut: () => ouvrir(1), suivante: () => livre.tourner(1), precedente: () => livre.tourner(-1), masquer: () => panneau(''),
+    const faire = { fermer, reculer: () => Parcours.reculer(), relancer: demarrer, ouvrir: () => ouvrir(), debut: () => ouvrir(1), suivante: () => livre.tourner(1), precedente: () => livre.tourner(-1), masquer: () => panneau(''), nuit,
       sourates: () => panneau(vue === 'sourates' ? '' : 'sourates'), traduire: () => panneau(vue === 'traduire' ? '' : 'traduire'), savants: () => panneau(vue === 'savants' ? '' : 'savants', sourates()[0]),
       taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), edition: () => { noter({ l: b.dataset.l, pour: langue }); $('.cr-outils').innerHTML = ''; editionChangee(); return traduction(); }, encoretrad: traduction, encoresavants: () => savants(E.savant), ...gestesSon(b) }[b.dataset.cr];
     if (faire) Promise.resolve(faire()).catch(() => {});
@@ -579,6 +586,11 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   const arabeSeul = () => E.arabe === langueTrad() && !lisible();      // le lecteur a choisi la récitation, faute d'enregistrement dans cette langue
   const deplacer = d => { const r = son.etat.r + d; if (r < 0 || r > 6235) return; suivi = true; son.etat.mode !== 'ar' && !lisible() ? son.annoncer(r) : d > 0 ? son.suivant() : son.precedent(); };
   function editionChangee() { if (son.etat.r < 0) return; if (!arabeSeul() && son.etat.mode !== modeVoulu()) { const m = modeVoulu(), e = son.etat; if (m === 'ar' || lisible() || e.genre === 'ar') son.choisirMode(m); } son.changerEdition(); }
+  // Pendant la récitation, le mot entendu s'éclaire sur la page ; entre deux, tout le verset
+  const suiveur = creerSuiveur({ audio, verset: versetDe, combien: r => { const m = mises.get(pageDe(r)); return m ? placesDesMots(m, r).length : 0; }, montrer(r, i) {
+    const p = pageDe(r), m = mises.get(p); if (fini || !livre || livre.plat || !m || choisi !== r || !visibles().includes(p)) return;
+    const b = i ? placesDesMots(m, r)[i - 1] : null; livre.eclairer(p, b ? [b] : bandes(m, r, r), [r, r]);
+  } });
   const nomTrad = l => nomCourt(l, L, langue);
   // La même langue, dans une édition qui a une voix
   const autreVoix = l => editions().filter(k => k !== l && langueEd(k) === langueEd(l) && voix.traductions[k]).map(k => `<button class="cr-petit" data-cr="edition" data-l="${k}">${ICONES.son}<span>${esc(nomCourt(k, L, langue))}</span></button>`).join('');
@@ -610,7 +622,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   }
   let entendu = -1;
   function montrerSon(e) {
-    if (!E?.son || fini) return; const x = t.son, vif = e.r >= 0, change = E.son.hidden === vif;
+    if (!E?.son || fini) return; suiveur.sur(e); const x = t.son, vif = e.r >= 0, change = E.son.hidden === vif;
     R.classList.toggle('ecoute', vif);
     if (change) { if (!vif && E.son.contains(document.activeElement)) (vue ? $('#crTitre') : $('[data-cr=traduire]')).focus({ preventScroll: true }); E.son.hidden = !vif; ajuster(); }
     marquer(); if (!vif) { entendu = -1; if (!vue && livre) { choisi = -1; livre.eclairer(0, null); } return seance(e); }
@@ -649,7 +661,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
 
   // ── Sommaire ──
   function sommaire() {
-    $('#crTitre').textContent = t.sourates;
+    $('#crTitre').textContent = t.sourates; $('.cr-outils').innerHTML = boutonNuit();
     const s = sourates(), ligne = (x, i) => {
       const n = ici(i + 1), page = dire(t.abrege, { p: x.p }).replace(/ /g, '\u00a0');
       return `<li data-n="${esc(simple([...x.n, n.nom, n.sens, i + 1].join(' ')))}"${s.includes(i + 1) ? ' class="ici"' : ''}><button class="cr-s" data-cr="page" data-p="${x.p}"><span class="cr-n">${chiffre(i + 1)}</span><span class="cr-noms"><b>${esc(n.nom)}</b><small>${n.sens ? `<bdi>${esc(n.sens)}</bdi>${virgule}` : ''}${esc(page)}</small></span>${rtl ? '' : `<span class="cr-ar" lang="ar" dir="rtl">${esc(x.n[0])}</span>`}</button><button class="cr-petit" data-cr="expliquer" data-s="${i + 1}" aria-label="${esc(t.savants + virgule + n.nom)}">${esc(t.etiquette)}</button></li>`;
@@ -717,7 +729,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
 
   E.creer = null;
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const moteur = calme ? null : import(new URL('assets/livre.js', BASE).href).then(m => m.creerLivre).catch(e => { console.error('[coran] 3D', e); return null; });
+  const moteur = calme || globalThis.nourLeger ? null : import(new URL('assets/livre.js', BASE).href).then(m => m.creerLivre).catch(e => { console.error('[coran] 3D', e); return null; });
   E.creer = await moteur; if (!fini) await demarrer();
 }
 

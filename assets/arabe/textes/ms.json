@@ -10,6 +10,10 @@
  "lecons": "Pelajaran",
  "faite": "Selesai",
  "revoir": "Ulang kaji huruf yang sukar",
+ "reviser": "Ulang kaji huruf saya",
+ "duJour": {
+  "other": "{n} huruf untuk diulang kaji hari ini"
+ },
  "retour": "Kembali",
  "alphabetAide": "Sentuh satu huruf untuk membuka halamannya. Bahasa Arab dibaca dari kanan ke kiri.",
  "nomLettre": "Dengar nama huruf",

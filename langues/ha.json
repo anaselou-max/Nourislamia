@@ -198,7 +198,18 @@
  "hadithsSub": "Ingantattun hadisai {n} tare da isnadi",
  "hadithsIntro": "Muhimman ingantattun hadisai — rubutun Larabci, fassara da jerin masu ruwaya (isnadi). Suna bayyana nan take.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Girman rubutu", "a": "Na al'ada", "b": "Babba", "c": "Babba sosai"},
+ "taille": {
+  "titre": "Girman rubutu",
+  "a": "Na al'ada",
+  "b": "Babba",
+  "c": "Babba sosai"
+ },
+ "confort": {
+  "facile": "Karatu mai sauƙi",
+  "facileD": "Ƙarin tazara tsakanin haruffa da layuka",
+  "leger": "Nuni mai sauƙi",
+  "legerD": "Hotuna a maimakon 3D, don ƙaramar waya"
+ },
  "badge": "Amsar AI — a tabbatar da ita",
  "copy": "Kwafa",
  "copied": "An kwafa ✓",
@@ -462,6 +473,8 @@
   "suivante": "Shafi na gaba",
   "precedente": "Shafin da ya gabata",
   "geste": "Ku ja zuwa dama don juya shafin",
+  "nuit": "Yanayin dare",
+  "jour": "Yanayin rana",
   "chercher": "Nemo sura",
   "aller": "Je shafi",
   "va": "Je",

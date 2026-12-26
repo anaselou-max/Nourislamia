@@ -180,7 +180,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, en
     addEventListener('resize', () => { if (V !== VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur']) return montrer(); poser(); }, s); document.addEventListener('visibilitychange', () => { if (!document.hidden) reveiller(); }, s);
     quitterVue = () => { vie.abort(); cancelAnimationFrame(id); moteur?.dispose?.(); moteur = null; }; poser();
     const net = await image(`photos/${V.f}.webp`).catch(() => null); if (!net || !S0.isConnected) return; const i = net.cloneNode(); i.className = 'net'; plan.append(i); requestAnimationFrame(() => i.classList.add('la'));
-    if (calme) return; const [m, ...c] = await Promise.all([import(new URL('salle.js', BASE).href), ...['salle', 'objets'].map(n => image(`relief/${V.f}-${n}.webp`))]).catch(() => []); if (!m || !S0.isConnected) return;
+    if (calme || globalThis.nourLeger) return; const [m, ...c] = await Promise.all([import(new URL('salle.js', BASE).href), ...['salle', 'objets'].map(n => image(`relief/${V.f}-${n}.webp`))]).catch(() => []); if (!m || !S0.isConnected) return;
     moteur = m.creerSalle(c, V); if (!moteur) return; rendre(); plan.append(moteur.toile); reveiller();
   }
 

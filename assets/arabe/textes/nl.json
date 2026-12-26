@@ -10,6 +10,11 @@
  "lecons": "De lessen",
  "faite": "Voltooid",
  "revoir": "Moeilijke letters herhalen",
+ "reviser": "Mijn letters herhalen",
+ "duJour": {
+  "one": "Vandaag {n} letter te herhalen",
+  "other": "Vandaag {n} letters te herhalen"
+ },
  "retour": "Terug",
  "alphabetAide": "Tik op een letter om de pagina ervan te openen. Arabisch lees je van rechts naar links.",
  "nomLettre": "De naam van de letter beluisteren",

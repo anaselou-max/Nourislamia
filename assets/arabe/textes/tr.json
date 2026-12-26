@@ -10,6 +10,11 @@
  "lecons": "Dersler",
  "faite": "Tamamlandı",
  "revoir": "Zor harfleri tekrar et",
+ "reviser": "Harflerimi tekrar et",
+ "duJour": {
+  "one": "Bugün tekrar edilecek {n} harf",
+  "other": "Bugün tekrar edilecek {n} harf"
+ },
  "retour": "Geri",
  "alphabetAide": "Sayfasını açmak için bir harfe dokunun. Arapça sağdan sola okunur.",
  "nomLettre": "Harfin adını dinle",

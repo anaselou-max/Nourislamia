@@ -198,7 +198,18 @@
  "hadithsSub": "{n} authentieke hadiths met isnad",
  "hadithsIntro": "De fundamentele authentieke hadiths — Arabische tekst, vertaling en overleveringsketen (isnad). Meteen zichtbaar.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Tekstgrootte", "a": "Normaal", "b": "Groot", "c": "Zeer groot"},
+ "taille": {
+  "titre": "Tekstgrootte",
+  "a": "Normaal",
+  "b": "Groot",
+  "c": "Zeer groot"
+ },
+ "confort": {
+  "facile": "Makkelijk lezen",
+  "facileD": "Meer ruimte tussen letters en regels",
+  "leger": "Lichte weergave",
+  "legerD": "Foto’s in plaats van 3D, voor een eenvoudige telefoon"
+ },
  "badge": "Antwoord van een AI — controleer het",
  "copy": "Kopiëren",
  "copied": "Gekopieerd ✓",
@@ -463,6 +474,8 @@
   "suivante": "Volgende pagina",
   "precedente": "Vorige pagina",
   "geste": "Veeg naar rechts om de pagina om te slaan",
+  "nuit": "Nachtmodus",
+  "jour": "Dagmodus",
   "chercher": "Een soera zoeken",
   "aller": "Naar pagina",
   "va": "Ga",

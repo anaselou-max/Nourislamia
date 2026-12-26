@@ -10,6 +10,11 @@
  "lecons": "Masomo",
  "faite": "Limekamilika",
  "revoir": "Rudia herufi ngumu",
+ "reviser": "Rudia herufi zangu",
+ "duJour": {
+  "one": "Herufi {n} ya kurudia leo",
+  "other": "Herufi {n} za kurudia leo"
+ },
  "retour": "Rudi",
  "alphabetAide": "Gusa herufi ili kufungua ukurasa wake. Kiarabu husomwa kutoka kulia kwenda kushoto.",
  "nomLettre": "Sikiliza jina la herufi",

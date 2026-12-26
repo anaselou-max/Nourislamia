@@ -198,7 +198,18 @@
  "hadithsSub": "{n} authentic hadiths with Isnad",
  "hadithsIntro": "Essential authentic hadiths — Arabic text, translation and chain of transmission (Isnad). Instant display.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Text size", "a": "Normal", "b": "Large", "c": "Very large"},
+ "taille": {
+  "titre": "Text size",
+  "a": "Normal",
+  "b": "Large",
+  "c": "Very large"
+ },
+ "confort": {
+  "facile": "Easy reading",
+  "facileD": "More space between letters and lines",
+  "leger": "Light display",
+  "legerD": "Photos instead of 3D, for a modest phone"
+ },
  "badge": "AI answer — please verify",
  "copy": "Copy",
  "copied": "Copied ✓",
@@ -463,6 +474,8 @@
   "suivante": "Next page",
   "precedente": "Previous page",
   "geste": "Swipe right to turn the page",
+  "nuit": "Night mode",
+  "jour": "Day mode",
   "chercher": "Search for a surah",
   "aller": "Go to page",
   "va": "Go",

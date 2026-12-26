@@ -198,7 +198,18 @@
  "hadithsSub": "{n} hadis sahih dengan sanad",
  "hadithsIntro": "Hadis-hadis utama yang sahih — teks Arab, terjemahan dan rantaian periwayatan (sanad). Terus dipaparkan.",
  "aiName": "Nour Islamia",
- "taille": {"titre": "Saiz teks", "a": "Biasa", "b": "Besar", "c": "Sangat besar"},
+ "taille": {
+  "titre": "Saiz teks",
+  "a": "Biasa",
+  "b": "Besar",
+  "c": "Sangat besar"
+ },
+ "confort": {
+  "facile": "Mudah dibaca",
+  "facileD": "Jarak huruf dan baris lebih luas",
+  "leger": "Paparan ringan",
+  "legerD": "Foto menggantikan 3D, untuk telefon sederhana"
+ },
  "badge": "Jawapan AI — perlu disemak",
  "copy": "Salin",
  "copied": "Disalin ✓",
@@ -462,6 +473,8 @@
   "suivante": "Halaman seterusnya",
   "precedente": "Halaman sebelumnya",
   "geste": "Leret ke kanan untuk menyelak halaman",
+  "nuit": "Mod malam",
+  "jour": "Mod siang",
   "chercher": "Cari surah",
   "aller": "Pergi ke halaman",
   "va": "Pergi",

@@ -300,3 +300,18 @@ button.cr-n::after{content:'';position:absolute;inset:-6px}
 @media (max-height:560px){.cs-reglages{max-height:38vh}.cs-b{min-height:44px;gap:0;font-size:11.5px}.cr-son .cs-b svg{width:18px;height:18px}}
 .cr-son.sans .cs-barre,.cr-son:has(.cs-reglages:not([hidden])) .cs-revenir{display:none}
 @media (prefers-reduced-motion:reduce){#coran:not(.large) .cr-bas,.cs-bascule i,.cs-bascule i::after{transition:none}}
+
+/* ── Mode nuit ── les mêmes jetons, en sombre ; le livre est repeint par coran-page.js et scene/livre.js */
+.cr-lune{display:inline-flex;align-items:center;gap:8px}
+.cr-panneau .cr-lune{color:var(--ink);text-decoration:none}
+#coran.nuit{--pierre:#1A1815;--sol:26,24,21;--papier:#211F1B;--ivoire:#2E2A22;--lisse:var(--papier);--dore:#C9A55E;--dore-texte:#D9BC82;--lueur:#40351A;
+  --ink:#EDE6D6;--ink-2:#BDB5A3;--noir:#F4EEDF;--accent:#8CC4B5;--accent-d:#A5D3C6;--accent-ring:rgba(140,196,181,.3);--on-accent:#10211D;
+  --line:rgba(226,208,170,.2);--line-2:rgba(226,208,170,.42);--stone:rgba(226,208,170,.14);--surface:#211F1B;--pearl:#1A1815;--error:#FF9E8F;color-scheme:dark}
+#coran.nuit :is(.cr-ou span,.cr-seuil p,.cr-discret,.cr-fleche){color:#CFC7B5}
+#coran.nuit .cr-seuil .cr-plein{background:var(--accent)}
+#coran.nuit .cr-seuil .cr-plein:active{background:var(--accent-d)}
+#coran.nuit .cr-son{border-color:#6B5932;background:#211F1B}
+#coran.nuit :is(.cs-avis .cr-petit,.cs-choix button){background:#2A2721}
+#coran.nuit :is(.cs-choix button[aria-pressed=true],.cs-b.cs-lire,.cs-revenir){background:var(--accent);color:var(--on-accent)}
+#coran.nuit .cs-bascule i{background:#6D6A62}
+#coran.nuit .cs-bascule[aria-checked=true] i{background:var(--accent)}
