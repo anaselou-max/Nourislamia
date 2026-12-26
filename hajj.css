@@ -279,7 +279,7 @@
 }
 
 /* ── La Mosquée sacrée en 3D ── */
-.hj-visite{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin:12px 0;padding:10px 14px;border:1px solid var(--line-2);border-radius:var(--r2);background:var(--surface);text-align:start;color:var(--ink)}
+.hj-visite{display:flex;align-items:center;gap:12px;width:100%;max-width:440px;min-height:60px;margin:12px 0;padding:10px 14px;border:1px solid var(--line-2);border-radius:var(--r2);background:var(--surface);text-align:start;color:var(--ink)}
 .hj-visite>span{flex:1;min-width:0;display:grid;gap:2px}
 .hj-visite b{font-size:1rem;font-weight:550;line-height:1.35}
 .hj-visite small{font-size:.9rem;line-height:1.4;color:var(--ink-2)}

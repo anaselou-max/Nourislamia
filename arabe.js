@@ -291,9 +291,9 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
     async enregistrer() {
       if (micro.rec?.state === 'recording') return micro.rec.stop(); taire(); micro.fermer(); const moi = micro.essai; $('.ap-mien').hidden = true; let f;
       try { f = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { return moi === micro.essai && micro.dire(e.name === 'NotFoundError' ? X.microAbsent : X.microRefus); }
-      if (moi !== micro.essai || fini) return f.getTracks().forEach(t => t.stop()); micro.flux = f; const bouts = [], r = micro.rec = new MediaRecorder(f);
+      if (moi !== micro.essai || fini) return f.getTracks().forEach(t => t.stop()); micro.flux = f; const bouts = []; let r; try { r = micro.rec = new MediaRecorder(f); } catch (e) { micro.rec = null; micro.couper(); return micro.dire(X.microAbsent); }
       r.ondataavailable = e => { if (e.data.size) bouts.push(e.data); }; r.onstop = () => { clearTimeout(micro.delai); micro.couper(); if (moi !== micro.essai) return; micro.bouton(false); if (!bouts.length) return micro.dire(X.microAbsent); micro.url = URL.createObjectURL(new Blob(bouts, { type: r.mimeType })); $('.ap-mien').hidden = false; $('[data-ap=comparer]').focus({ preventScroll: true }); micro.dire(X.microAvis); };
-      r.start(); micro.bouton(true); micro.delai = setTimeout(() => r.state === 'recording' && r.stop(), 8000);
+      try { r.start(); } catch (e) { micro.rec = null; micro.couper(); return micro.dire(X.microAbsent); } micro.bouton(true); micro.delai = setTimeout(() => r.state === 'recording' && r.stop(), 8000);
     },
     jouer() { if (!micro.url) return; taire(); micro.son.src = micro.url; micro.son.play().catch(() => micro.dire(X.microAbsent)); },
     comparer() { const m = $('.ap-micro .modele'); if (!m || !micro.url) return; micro.son.pause(); jouer(m); const n = tour, avant = lecteur.onended; lecteur.onended = () => { avant?.(); if (n === tour) setTimeout(() => n === tour && micro.jouer(), 350); }; }

@@ -4,13 +4,15 @@ import { REF_VERSET, REF_HADITH, INVOCATIONS, TOUTES } from './imam-document.js'
 // ── LA FICHE ── le lien porte seulement un titre, une date et des références ; ce qui arrive d'un lien est toujours revérifié
 const b64 = o => btoa(String.fromCharCode(...o)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), clair = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
 const net = s => s.replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
+// Le titre d'une fiche ne peut porter ni adresse ni numéro : un lien fabriqué ne doit pas servir à demander de l'argent au nom du site
+const CONTACT = /https?:|www\.|\S@\S|[\p{L}\d-]\.[a-z]{2,}(?![\p{L}])|\+?\p{Nd}(?:[\s().\/-]{0,3}\p{Nd}){7,}/u;
 const couper = (s, n) => [...s].slice(0, n).join('');
 export const blocDe = r => (REF_VERSET.test(r) ? { k: 'v', ref: r } : REF_HADITH.test(r) ? { k: 'h', ref: r } : INVOCATIONS.includes(r) ? { k: 'd', ref: r } : null);
-export const coderFiche = ({ titre, date, refs }) => b64(new TextEncoder().encode([date, refs.slice(0, 40).join(','), couper(net(titre), 90)].join('|')));
+export const coderFiche = ({ titre, date, refs }) => b64(new TextEncoder().encode([date, refs.slice(0, 40).join(','), CONTACT.test(net(titre)) ? '—' : couper(net(titre), 90)].join('|')));
 export function lireFiche(code) {
   try {
     if (!/^[\w-]{12,2400}$/.test(code)) return null; const [date, liste, ...t] = new TextDecoder('utf-8', { fatal: true }).decode(clair(code)).split('|'), titre = couper(net(t.join('|')), 90), refs = [...new Set(liste.split(','))];
-    if (!/^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(date) || isNaN(new Date(date)) || !titre || !refs.length || refs.length > 40 || !refs.every(blocDe)) return null; return { titre, date, refs };
+    if (!/^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(date) || isNaN(new Date(date)) || !titre || CONTACT.test(titre) || !refs.length || refs.length > 40 || !refs.every(blocDe)) return null; return { titre, date, refs };
   } catch (e) { return null; }
 }
 
@@ -55,7 +57,18 @@ export async function texteDocx(tampon) {
 }
 const ENTITES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" }, entites = s => s.replace(/&(?:#x([\da-f]{1,6})|#(\d{1,7})|(\w+));/gi, (t, h, n, e) => { const c = h ? parseInt(h, 16) : +n; return e ? ENTITES[e] ?? t : c < 0x110000 ? String.fromCodePoint(c) : ''; });
 // Le texte supprimé en suivi des modifications (w:delText) n'est pas repris
-export const texteWord = x => (x.match(/<w:p[ >][\s\S]*?<\/w:p>/g) || []).map(p => entites([...p.matchAll(/<w:t(?: [^>]*)?>([^<]*)<\/w:t>|<w:(tab|br|cr)\b[^>]*\/>/g)].map(m => (m[2] ? (m[2] === 'tab' ? ' ' : '\n') : m[1])).join(''))).join('\n').trim();
+// Lu balise par balise, une seule fois : une zone de texte devient son propre paragraphe, sa copie de secours (mc:Fallback) est ignorée
+export function texteWord(x) {
+  const o = [], pile = []; let secours = 0;
+  for (const m of x.split('<').slice(1)) {
+    const f = m.indexOf('>'); if (f < 0) continue; const b = /^(\/?)([\w:]+)/.exec(m); if (!b) continue; const [, fin, nom] = b, seul = m[f - 1] === '/';
+    if (nom === 'mc:Fallback') { if (!seul) secours += fin ? -1 : 1; continue; } if (secours > 0) continue;
+    if (nom === 'w:p') { if (fin) pile.pop(); else { const p = []; o.push(p); if (!seul) pile.push(p); } }
+    else if (nom === 'w:t') { if (!fin && !seul) pile.at(-1)?.push(m.slice(f + 1)); }
+    else if (!fin && /^w:(tab|br|cr)$/.test(nom) && seul) pile.at(-1)?.push(nom === 'w:tab' ? ' ' : '\n');
+  }
+  return o.map(p => entites(p.join(''))).join('\n').trim();
+}
 export async function lireFichier(f) {
   if (f.size > LIMITE) throw new Error('lourd'); const b = await f.arrayBuffer(), o = new Uint8Array(b);
   if (o[0] === 0x50 && o[1] === 0x4b) return texteDocx(b); if (!/\.txt$/i.test(f.name) && !/^text\/plain/.test(f.type)) throw new Error('type');

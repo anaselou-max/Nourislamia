@@ -46,10 +46,11 @@ const JOURS = { lundi: ['MO', 1], mercredi: ['WE', 3], jeudi: ['TH', 4], vendred
 export const RAPPELS = { lundi: [true, '20:00'], mercredi: [true, '20:00'], jeudi: [true, '20:00'], vendredi: [true, '09:00'] };
 const SEMAINE = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
 // perso : les rappels écrits par la personne, [texte, jour de 0 à 6, heure]
+const cle = s => { let n = 5381; for (const c of s) n = (n * 33 ^ c.codePointAt(0)) >>> 0; return n.toString(36); };      // le même rappel garde le même nom dans l'agenda, même si un autre est retiré
 export function agenda(choix, u, adresse, maintenant = new Date(), perso = []) {
   const net = s => s.replace(/[\\;,]/g, '\\$&').replace(/\n/g, '\\n'), plier = l => { const o = []; let x = '', n = 0; for (const c of l) { const t = new TextEncoder().encode(c).length; if (n + t > 73) { o.push(x); x = ' '; n = 1; } x += c; n += t; } return [...o, x].join('\r\n'); };
   const l = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nour Islamia//Espace Imam//FR', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:' + net(u.calendrier.nom)], tampon = maintenant.toISOString().replace(/[-:]|\.\d+/g, '');
-  const l1 = [...Object.entries(JOURS).filter(([k]) => choix[k][0]).map(([k, [code, rang]]) => [k, code, rang, choix[k][1], u.rappels[k]]), ...perso.map(([t, j, h], i) => ['perso' + i, SEMAINE[j], j, h, t])];
+  const l1 = [...Object.entries(JOURS).filter(([k]) => choix[k][0]).map(([k, [code, rang]]) => [k, code, rang, choix[k][1], u.rappels[k]]), ...perso.map(([t, j, h]) => ['perso-' + cle(t + j + h), SEMAINE[j], j, h, t])];
   for (const [k, code, rang, heure, texte] of l1) {
     const [h, m] = heure.split(':').map(Number), d = new Date(maintenant); d.setDate(d.getDate() + (rang - d.getDay() + 7) % 7); d.setHours(h, m, 0, 0); if (d <= maintenant) d.setDate(d.getDate() + 7);
     const jour = isoLocal(d).replace(/-/g, ''), titre = net(texte);
@@ -361,7 +362,8 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
   async function qr() {
     const p = P, refs = refsDe(p), lien = new URL('./#jumua=' + coderFiche({ titre: p.titre, date: p.date, refs }), BASE).href;
     if (!refs.length) { R.innerHTML = page(X.qr, `<p class="im-vide">${esc(X.qrVide)}</p>`); return; }
-    const { default: faire } = await import(new URL('assets/plus/qrcode.js', BASE).href), q = faire(0, 'M'); q.addData(lien, 'Byte'); q.make(); if (vue().v !== 'qr') return;
+    let faire; try { ({ default: faire } = await import(new URL('assets/plus/qrcode.js', BASE).href)); } catch (e) { if (!fini && vue().v === 'qr') R.innerHTML = page(X.qr, `<p class="im-vide"><span>${esc(u.erreurs.panneImam)}</span><button class="im-clair" data-im="encore">${esc(L.encore)}</button></p>`); return; }
+    const q = faire(0, 'M'); q.addData(lien, 'Byte'); q.make(); if (vue().v !== 'qr') return;
     const n = q.getModuleCount(), m = 4, pas = Math.max(8, Math.floor(1000 / (n + 2 * m))), c = document.createElement('canvas'), L1 = c.width = (n + 2 * m) * pas, g = c.getContext('2d'), rtl = N.rtl(p.lang), police = getComputedStyle(R).fontFamily;
     g.font = `600 ${L1 / 20}px ${police}`; const lignes = []; let x = ''; for (const w of p.titre.split(' ')) { if (x && g.measureText(x + ' ' + w).width > L1 * .86) { lignes.push(x); x = w; } else x = x ? x + ' ' + w : w; } lignes.push(x); if (lignes.length > 3) { lignes.length = 3; lignes[2] += '…'; }
     const tete = L1 / 11 + lignes.length * L1 / 14; c.height = L1 + tete + L1 / 8; g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.fillStyle = '#12211C'; g.textAlign = 'center'; g.direction = rtl ? 'rtl' : 'ltr'; g.font = `600 ${L1 / 20}px ${police}`;
@@ -373,11 +375,11 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
   // Ce que voit celui qui a scanné le code : ni compte, ni IA ; chaque texte est redemandé au serveur, dans sa langue
   async function fiche() {
     const f = lireFiche(vue().c || ''); if (!f) { R.innerHTML = page(X.ficheTitre, `<p class="im-vide">${esc(X.ficheFausse)}</p>`); return; }
-    const p = { titre: f.titre, sujet: '', public: 'tous', contexte: '', date: f.date, duree: 15, rythme: 'normal', lang: langue, corps: { preuves: f.refs.map(blocDe).map(b => (b.k === 'h' ? { ...b, sens: '' } : b)) }, refs: {} }, tete = `<div class="im-tete"><h2 class="im-ftitre" dir="auto">${esc(f.titre)}</h2><p class="im-date">${dates(f.date)}</p></div><p class="im-aide">${esc(X.ficheAide)}</p>`;
+    const p = { titre: f.titre, sujet: '', public: 'tous', contexte: '', date: f.date, duree: 15, rythme: 'normal', lang: langue, corps: { preuves: f.refs.map(blocDe).map(b => (b.k === 'h' ? { ...b, sens: '' } : b)) }, refs: {} }, tete = `<div class="im-tete"><h2 class="im-ftitre" dir="auto">${esc(f.titre)}</h2><p class="im-date">${dates(f.date)}</p><p class="im-aide">${esc(X.ficheAvis)}</p></div><p class="im-aide">${esc(X.ficheAide)}</p>`;
     R.innerHTML = page(X.ficheTitre, `${tete}<p class="im-vide" role="status"><span class="im-tour">${I.sablier}</span>${esc(L.attente)}</p>`);
     try { p.refs = (await (await appel({ action: 'resoudre', preche: envoi(p) })).json()).refs; } catch (e) { if (!fini && vue().v === 'fiche') $('.im-vide').innerHTML = `<span>${esc(e.dit || u.erreurs.panneImam)}</span><button class="im-clair" data-im="encore">${esc(L.encore)}</button>`; return; }
     if (fini || vue().v !== 'fiche') return;
-    R.innerHTML = page(X.ficheTitre, `${tete}${p.corps.preuves.map(b => `<article class="im-carte"><div class="im-texte" ${zone(p)}>${citation(b, p)}</div>${b.k === 'h' && p.refs[D.cle(b)] ? `${langue === 'ar' ? '' : `<p class="im-aide">${esc(X.ficheSens)}</p>`}<a class="im-lien" href="https://sunnah.com/${b.ref}" target="_blank" rel="noopener noreferrer">${esc(X.ouvrirSunnah)}</a>` : ''}</article>`).join('')}<p class="im-note">${esc(X.ficheAvis)}</p>`);
+    R.innerHTML = page(X.ficheTitre, `${tete}${p.corps.preuves.map(b => `<article class="im-carte"><div class="im-texte" ${zone(p)}>${citation(b, p)}</div>${b.k === 'h' && p.refs[D.cle(b)] ? `${langue === 'ar' ? '' : `<p class="im-aide">${esc(X.ficheSens)}</p>`}<a class="im-lien" href="https://sunnah.com/${b.ref}" target="_blank" rel="noopener noreferrer">${esc(X.ouvrirSunnah)}</a>` : ''}</article>`).join('')}`);
   }
 
   // ── IMPORTER ── le texte de la personne, rangé dans la structure commune, puis contrôlé comme les autres
@@ -394,8 +396,9 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
     $('.im-fichier input').addEventListener('change', async i => { const f = i.target.files[0]; i.target.value = ''; if (!f) return; try { const t = await lireFichier(f); if (!t.trim()) throw new Error('vide'); if (t.length > 56000) throw new Error('lourd'); const [a, b] = separer(t); if (vue() !== v) return; Object.assign(x, { un: a.slice(0, 28000), deux: b.slice(0, 28000), titre: x.titre || f.name.replace(/\.\w+$/, '').slice(0, 200) }); if (a.length > 28000 || b.length > 28000) toast(X.fichierLourd); for (const k of ['un', 'deux', 'titre']) champ(k).value = x[k]; champ('titre').focus(); } catch (err) { toast(err.message === 'lourd' ? X.fichierLourd : X.fichierPanne); } });
     e.addEventListener('submit', async s => {
       s.preventDefault(); if (!x.titre.trim() || !x.un.trim()) { toast(X.texteManque); champ(x.titre.trim() ? 'un' : 'titre').focus(); return; } if (!champ('droit').checked) { toast(X.droitManque); champ('droit').focus(); return; }
+      const b = $('.im-forme [type=submit]'); if (b.disabled) return; b.disabled = true; b.innerHTML = `<span class="im-tour">${I.sablier}</span>${esc(L.attente)}`;
       const p = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), v: 1, cree: Date.now(), titre: uni(x.titre).slice(0, 200), sujet: uni(x.titre).slice(0, 200), theme: '', public: 'tous', contexte: x.source.trim(), duree: 15, rythme: garde.rythme || 'normal', lang: x.lang, date: x.date, corps: ranger(x.un, x.deux), refs: {} };
-      await charger(p); const m = D.duree(p, p.refs, F, T[p.lang]).total / 60; p.duree = m < 12.5 ? 10 : m < 17.5 ? 15 : 20; await compteConnu; await garder(p); if (vue() !== v) return; P = p; toast(X.importe, 5000); remplacer({ v: 'preche' });
+      await charger(p); const m = D.duree(p, p.refs, F, T[p.lang]).total / 60; p.duree = m < 12.5 ? 10 : m < 17.5 ? 15 : 20; await compteConnu; await garder(p); if (fini || vue() !== v) return; P = p; toast(X.importe, 5000); remplacer({ v: 'preche' });
     });
   }
 

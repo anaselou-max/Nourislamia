@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { deflateRawSync } from 'node:zlib';
 import '../langues.js';
-import { recueil, verset, formules } from '../api/_imam.js';
+import { recueil, verset, formules, controler } from '../api/_imam.js';
 import { coderFiche, lireFiche, ranger, separer, paragraphes, texteWord, texteDocx, lireFichier } from '../imam-plus.js';
 import { TOUTES } from '../imam-document.js';
 import { agenda, RAPPELS } from '../imam.js';
@@ -52,6 +52,16 @@ test('import : aucun mot perdu, deux khutbas séparées, .docx lu sans le texte 
   const zip = (nom, o) => { const d = deflateRawSync(o), n = Buffer.from(nom), l = Buffer.alloc(30), e = Buffer.alloc(46), f = Buffer.alloc(22); l.writeUInt32LE(0x04034b50); l.writeUInt16LE(n.length, 26); e.writeUInt32LE(0x02014b50); e.writeUInt16LE(8, 10); e.writeUInt32LE(d.length, 20); e.writeUInt16LE(n.length, 28); f.writeUInt32LE(0x06054b50); f.writeUInt16LE(1, 10); f.writeUInt32LE(30 + n.length + d.length, 16); const b = Buffer.concat([l, n, d, e, n, f]); return b.buffer.slice(b.byteOffset, b.byteOffset + b.length); };
   assert.equal(await texteDocx(zip('word/document.xml', Buffer.from(xml))), 'Bonjour & paix\nالصبر'); await assert.rejects(texteDocx(zip('autre.xml', Buffer.from(xml)))); await assert.rejects(texteDocx(zip('word/document.xml', Buffer.alloc(13e6))), /lourd/); await assert.rejects(texteDocx(new ArrayBuffer(50)));
   await assert.rejects(lireFichier({ size: 5e6 }), /lourd/); await assert.rejects(lireFichier(new File(['MZ'], 'a.exe')), /type/); assert.equal(await lireFichier(new File(['été'], 'a.txt')), 'été');
+});
+test('import : un verset ou un hadith coupé en petites lignes empêche encore de valider ; une zone de texte Word reste entière', async () => {
+  const u = json('assets/imam/textes/fr.json'), coran = async (lang, un) => { const p = { titre: 't', sujet: '', public: 'tous', contexte: '', duree: 10, rythme: 'normal', lang, date: '2027-01-01', corps: ranger(un, 'أ.') }; return (await controler(p, {}, u)).filter(x => x.gravite === 'bloquer').map(x => x.code); };
+  const kursi = 'الله لا إله إلا هو الحي القيوم لا تأخذه سنة ولا نوم له ما في السماوات وما في الأرض'.split(' '), lignes = n => Array.from({ length: Math.ceil(kursi.length / n) }, (_, i) => kursi.slice(i * n, i * n + n).join(' ')).join('\n');
+  for (const n of [1, 2, 3, 4, 6]) for (const l of ['ar', 'fr', 'ur']) assert.ok((await coran(l, 'مقدمة\n' + lignes(n))).length, l + n); assert.ok((await coran('ar', 'قل هو الله أحد\nالله الصمد\nلم يلد ولم يولد\nولم يكن له كفوا أحد')).length); assert.ok((await coran('ar', 'إنا أعطيناك الكوثر فصل لربك وانحر إن شانئك هو الأبتر')).length);
+  assert.deepEqual(await coran('ar', 'أيها الناس اتقوا ربكم\nوأصلحوا بيوتكم بالصبر\nثم تعاونوا على الخير بينكم\nوأكرموا الجار واليتيم'), []); assert.deepEqual(await coran('fr', 'Le mot الصبر est beau.\nLe mot الشكر aussi.\nLe mot الرحمة encore.\nLe mot الصدق enfin.'), []);
+  const z = '<w:p><w:r><w:t>AVANT </w:t><mc:AlternateContent><mc:Choice><w:p><w:t>ZONE</w:t></w:p></mc:Choice><mc:Fallback><w:p><w:t>ZONE</w:t></w:p></mc:Fallback></mc:AlternateContent><w:tab/><w:t>APRÈS</w:t></w:r></w:p>'; assert.equal(texteWord(z), 'AVANT  APRÈS\nZONE');
+  const debut = performance.now(); texteWord('<w:p '.repeat(400000)); assert.ok(performance.now() - debut < 1500);
+  for (const titre of ['Don au 06 12 34 56 78', 'Va sur site.com', 'ecris a x@y.z', 'WhatsApp +33612345678', 'https://a.b']) { assert.equal(lireFiche(Buffer.from('2027-01-01|2:153|' + titre).toString('base64url')), null, titre); assert.equal(lireFiche(coderFiche({ titre, date: '2027-01-01', refs: ['2:153'] })).titre, '—'); }
+  for (const titre of ['Le Hajj 2027', 'Foi, prière. Et patience', 'رمضان ١٤٤٨']) assert.equal(lireFiche(coderFiche({ titre, date: '2027-01-01', refs: ['2:153'] })).titre, titre);
 });
 test('rappels personnels : ajoutés au fichier d\'agenda, sans pouvoir y glisser autre chose', () => {
   const u = json('assets/imam/textes/fr.json'), s = agenda(RAPPELS, u, 'https://exemple.test/', new Date(2026, 11, 26, 12), [['Appeler\nBEGIN:VALARM; les familles', 0, '18:05']]).replace(/\r\n /g, '');

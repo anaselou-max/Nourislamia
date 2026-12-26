@@ -28,7 +28,7 @@ const coran = unefois(async () => {
   const ix = await lire('assets/coran/index.json'), pages = (await Promise.all(Array.from({ length: 31 }, (_, i) => lire(`assets/coran/texte/${deux(i + 1)}.json`)))).flat(), textes = []; let l = [], n = 0;
   for (const p of pages) for (const ligne of p) if (ligne[0] !== '#' && ligne !== '*') for (const m of ligne.split(' ')) if (/^[٠-٩]+$/.test(m)) { textes.push([l.join(' '), m]); l = []; } else l.push(m);
   const debuts = ix.sourates.map(s => (n += s.v) - s.v); if (textes.length !== 6236) throw new Error('mushaf incomplet : ' + textes.length);
-  return { ix, textes, debuts, plat: textes.map(t => os(t[0])).join('|') };
+  return { ix, textes, debuts, plat: textes.map((t, i) => (debuts.includes(i) ? '|' : '') + os(t[0])).join('') };      // les versets d'une sourate se suivent : une citation peut passer de l'un à l'autre
 });
 // L'édition publiée de la langue ; sinon la première langue de secours qui en a une, et le document le dit
 export const editionDe = l => [N.LANGUES[l].coran, ...N.LANGUES[l].secours, 'en'].find(x => x && N.LANGUES[x]?.coran === x);
@@ -137,6 +137,16 @@ export async function controler(p, refs, u) {
       if (N.rtl(p.lang) && !lus && await motsDuRecueil(b.x) >= 6) dit('paroleLibre', 'bloquer', s, b.x);
     } else if (b.k !== 'd' && !refs[cle(b)]) dit('inconnue', 'bloquer', s, b.ref, { ref: b.ref });
     else if (b.k === 'h' && !b.sens && p.lang !== 'ar') dit('sansSens', 'verifier', s, b.ref, { ref: b.ref });
+  }
+  // Un verset coupé en petites lignes : les paragraphes voisins sont relus ensemble, d'une partie à l'autre aussi
+  let suite = []; const deja = new Set(l.filter(x => x.gravite === 'bloquer').map(x => x.partie + x.extrait));
+  for (const s of TOUTES) for (const b of p.corps[s]) {
+    const x = b.k === 'texte' ? b.x.replace(/[^\p{L}\p{M}\s]+/gu, ' ').trim() : ''; if (!/[\u0600-\u06ff]/.test(x) || deja.has(s + b.x.slice(0, 240))) { if (x || b.k !== 'texte') suite = []; continue; }
+    suite.push(x); if (suite.length > 14) suite.shift(); if (suite.length < 2) continue;
+    // Les quatorze derniers mots de ce qui précède, puis le début de ce paragraphe
+    const avant = suite.slice(0, -1).join(' ').split(/\s+/).slice(-14), ici = x.split(/\s+/).slice(0, 14), t = [...avant, ...ici].join(' '), arabes = Math.max(0, ...(t.match(/[\u0600-\u06ff]+(?:\s+[\u0600-\u06ff]+)*/g) || []).map(y => y.split(/\s+/).length));
+    const code = await motsDuCoran(t) >= (p.lang === 'ar' ? 7 : 5) ? 'coranLibre' : !N.rtl(p.lang) && arabes >= 4 ? 'arabeLibre' : N.rtl(p.lang) && await motsDuRecueil(t) >= 6 ? 'paroleLibre' : '';
+    if (code) { dit(code, 'bloquer', s, b.x); suite = []; }
   }
   for (const s of ['intro', 'preuves', 'lecons', 'rappel', 'conseils']) if (!p.corps[s].some(b => b.k === 'texte')) dit('vide', 'verifier', s);
   const c = citations(p); if (!c.some(b => b.k === 'v')) dit('sansVerset', 'verifier', 'preuves'); if (!c.some(b => b.k === 'h')) dit('sansHadith', 'verifier', 'preuves');

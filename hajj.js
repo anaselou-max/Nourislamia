@@ -459,7 +459,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
     const haut3 = v => { vue.vue(v); const b = $z('[data-h=haut]'); b.setAttribute('aria-pressed', v); b.textContent = v ? x.vueSol : x.vueHaut; if (v) { dit.textContent = x.lieu3dAide; Z.querySelectorAll('[data-l]').forEach(l => l.setAttribute('aria-pressed', 'false')); } }, compte3 = () => (tours > 6 ? x.sept : dire(x.toursFaits, { n: chiffre(tours) })), arrete = () => { encours = false; $z('[data-h=tour]').disabled = false; };
     const arrivee = () => { if (encours) { arrete(); tours++; dit.textContent = compte3(); } };
     const lieu3 = k => { arrete(); Z.querySelectorAll('[data-l]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.l === k); if (b.dataset.l === k) b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calme ? 'auto' : 'smooth' }); }); dit.textContent = t.lieux[k][1]; const f = () => { haut3(false); vue.aller(k, vue.estLoin(k)); }; vue.enHaut || vue.estLoin(k) ? bouger(f) : f(); };
-    const avancer3 = m => { arrete(); if (vue.enHaut) haut3(false); vue.pas(m); };
+    const avancer3 = m => { if (encours) return;  if (vue.enHaut) haut3(false); vue.pas(m); };
     const tour3 = () => { if (encours) return; if (tours > 6) tours = 0; const f = () => { encours = true; $z('[data-h=tour]').disabled = true; dit.textContent = dire(x.toursFaits, { n: chiffre(tours) }); vue.tour(); }; vue.enHaut || calme ? f() : bouger(f); };
     try {
       const m = await import(new URL('assets/haram.js', BASE).href); if (fin) return; await new Promise(ok => requestAnimationFrame(() => setTimeout(ok, 30)));
@@ -470,7 +470,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
     C.addEventListener('pointerdown', e => { q = { i: e.pointerId, x: e.clientX, y: e.clientY }; C.setPointerCapture(e.pointerId); }, s);
     C.addEventListener('pointermove', e => { if (q?.i !== e.pointerId) return; const k = 1.5 / Math.min(Z.clientWidth, 700); vue.tourner((e.clientX - q.x) * k, (e.clientY - q.y) * k); q.x = e.clientX; q.y = e.clientY; }, s); for (const n of ['pointerup', 'pointercancel']) C.addEventListener(n, () => { q = null; }, s);
     C.addEventListener('wheel', e => { e.preventDefault(); if (performance.now() > libre) { libre = performance.now() + 500; avancer3(e.deltaY < 0 ? 4 : -4); } }, { passive: false, signal: vie3.signal });
-    Z.addEventListener('click', e => { const b = e.target.closest('[data-l],[data-h]'); if (!b || !vue) return; if (b.dataset.l) return lieu3(b.dataset.l); ({ haut: () => haut3(!vue.enHaut), avancer: () => avancer3(5), reculer: () => avancer3(-5), tour: tour3 })[b.dataset.h](); }, s);
+    Z.addEventListener('click', e => { const b = e.target.closest('[data-l],[data-h]'); if (!b || !vue) return; if (b.dataset.l) return lieu3(b.dataset.l); ({ haut: () => { arrete(); haut3(!vue.enHaut); }, avancer: () => avancer3(5), reculer: () => avancer3(-5), tour: tour3 })[b.dataset.h](); }, s);
     H3.touche = e => { if (e.altKey || e.ctrlKey || e.metaKey) return false; const f = { ArrowUp: () => avancer3(4), ArrowDown: () => avancer3(-4), ArrowLeft: () => vue.tourner(.16, 0), ArrowRight: () => vue.tourner(-.16, 0) }[e.key]; f?.(); return !!f; };
   }
 

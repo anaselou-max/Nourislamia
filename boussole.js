@@ -41,6 +41,7 @@ export function creerConfiance() {
   return {
     vider() { l = []; trouble = false; dernier = null; vif = -1e9; },
     mesurer({ cap, relatif = null, precision = null, horizontale = 3e4, t }) {
+      if (!Number.isFinite(cap)) return { niveau: 'faible', raison: 'sansPrecision' }; if (!Number.isFinite(precision)) precision = null; if (!Number.isFinite(relatif)) relatif = null;
       if (relatif !== null) {
         if (dernier && t > dernier.t && Math.abs(court(relatif - dernier.r)) / (t - dernier.t) * 1000 > LENT) vif = t;
         if (!dernier || t > dernier.t) dernier = { t, r: relatif }; if (t - vif > POSE) l.push({ t, d: tour(cap - relatif) });
