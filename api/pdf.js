@@ -8,7 +8,9 @@ import puppeteer from 'puppeteer-core';
 import '../export.js';
 import { regles, prendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
-import { N, admise, textes, message } from './_langues.js';
+import { N, admise, textes, message, lire as lireJson } from './_langues.js';
+import { propre, resoudre, fixes, formules, controler as controlerPreche } from './_imam.js';
+import { documentPreche, citations } from '../imam-document.js';
 
 const MAX_QUESTION = 9000, MAX_REPONSE = 80000;
 const lire = f => readFile(join(process.cwd(), f)), ecrit = f => readFile(join(process.cwd(), f), 'utf8');
@@ -66,7 +68,21 @@ export async function fabriquer({ lang, question, reponse, jour, origine = '' })
   const gabarit = { hist: [{ role: 'user', content: question }, { role: 'assistant', content: reponse }], L: { ...T, dir: N.rtl(lang) ? 'rtl' : 'ltr' }, lang, note: nourNote(T, lang, origine), date: N.date(lang, d), iso: d.toISOString().slice(0, 10), imprime: false, css: '', entete: '', rosace: '' };
   const lettres = nourDocument(gabarit).replace(/<[^>]*>/g, '');                                       // le texte du document, libellés compris
   const [css, entete, rosace] = await Promise.all([polices(lang, lettres, reponse), image('assets/marque/nour-islamia-entete.svg'), image('assets/marque/nour-islamia-rosace.svg')]);
-  const html = nourDocument({ ...gabarit, css: `<style>${css}</style>`, entete, rosace });
+  return imprimer(nourDocument({ ...gabarit, css: `<style>${css}</style>`, entete, rosace }));
+}
+
+// Le prêche de l'Espace Imam : les versets et les hadiths sont relus ici dans les fichiers contrôlés, jamais repris de la demande.
+// Rend null si une citation n'existe pas ou si un passage du Coran est écrit à la main.
+export async function fabriquerPreche(recu) {
+  const p = propre(recu); if (!p || !admise(p.lang)) return null;
+  const { refs, manquent } = await resoudre(citations(p), p.lang), tous = { ...await fixes(p.lang), ...refs }, F = await formules(), u = await lireJson(`assets/imam/textes/${N.disponible('imam', p.lang)}.json`);
+  if (manquent.length || (await controlerPreche(p, tous, u)).some(x => x.gravite === 'bloquer')) return null;
+  const brut = documentPreche({ p, refs: tous, F, u }), lettres = brut.slice(brut.indexOf('</style>')).replace(/<[^>]*>/g, '');
+  const [css, entete, rosace] = await Promise.all([polices(p.lang, lettres, lettres), image('assets/marque/nour-islamia-entete.svg'), image('assets/marque/nour-islamia-rosace.svg')]);
+  return imprimer(documentPreche({ p, refs: tous, F, u, css: `<style>${css}</style>`, entete, rosace }));
+}
+
+async function imprimer(html) {
   const b = await ouvrir(), contexte = await b.createBrowserContext();
   try {
     const page = await contexte.newPage();
@@ -89,7 +105,8 @@ export default async function handler(req, res) {
   if (!/^application\/json\b/i.test(req.headers['content-type'] || '')) return refuser(415, 'panne');
   let body;
   try { body = req.body; } catch (e) { return refuser(400, 'panne'); }
-  if (!controler(body)) return refuser(400, 'panne');
+  const preche = body && admise(body.lang) && body.preche;
+  if (!preche && !controler(body)) return refuser(400, 'panne');
   lang = body.lang;
 
   const ip = req.headers['x-vercel-forwarded-for'] || req.headers['x-real-ip'] || (req.socket && req.socket.remoteAddress);
@@ -100,7 +117,8 @@ export default async function handler(req, res) {
   if (limite) return refuser(429, 'limite');
 
   try {
-    const pdf = await fabriquer(body);
+    const pdf = preche ? await fabriquerPreche(preche) : await fabriquer(body);
+    if (!pdf) return refuser(422, 'panne');
     res.setHeader('Content-Type', 'application/pdf');
     res.setHeader('Content-Disposition', 'attachment; filename="Nour Islamia.pdf"');
     res.status(200).send(pdf);

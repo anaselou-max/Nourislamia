@@ -146,6 +146,9 @@ button{cursor:pointer}
 .cat-btn{width:100%;min-height:46px;padding:8px 10px;background:none;border:0;border-radius:var(--r);display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:400;color:var(--ink);text-align:start}
 .cat-btn:hover{background:var(--stone)}
 .cat-btn.on{background:var(--stone);font-weight:550}
+/* L'Espace Imam : encadré d'or, à part des autres entrées */
+.cat-imam{min-height:58px;margin-top:6px;padding:10px 12px;border:1.5px solid #B08D45;border-radius:var(--r2);background:linear-gradient(120deg,rgba(235,209,149,.34),rgba(255,254,252,.72) 55%,rgba(235,209,149,.26));box-shadow:inset 0 0 0 3px rgba(255,254,252,.75),0 1px 3px rgba(122,94,36,.18);font-weight:550;color:var(--noir)}
+.cat-imam:hover{background:linear-gradient(120deg,rgba(235,209,149,.5),rgba(255,254,252,.72) 55%,rgba(235,209,149,.42))}
 .cat-ico,.folder-ico{font-size:1.02rem;display:flex;flex-shrink:0}
 .cat-count,.folder-count{margin-inline-start:auto;font-size:.8125rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
 .folder-ico{align-items:center}

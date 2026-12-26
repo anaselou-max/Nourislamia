@@ -38,6 +38,15 @@ export function regles({ mode, ip, email }, date = new Date()) {
     { nom: 'jour', cle: 'sav:' + qui, max: nombre('LIMIT_SAVANTS_DAY', 30), duree: JOUR },
     { nom: 'total', cle: 'savtotal', max: nombre('LIMIT_SAVANTS_TOTAL_DAY', 120), duree: JOUR }
   ];
+  // Espace Imam : les prêches écrits, puis les contrôles, reprises et recherches, sans entamer les questions du mois
+  if (mode === 'imam' || mode === 'imamplus') {
+    const plus = mode === 'imamplus', nom = plus ? 'IMAM_PLUS' : 'IMAM', tete = plus ? 'imp' : 'ima';
+    return [
+      { nom: 'minute', cle: tete + 'min:' + qui, max: nombre(`LIMIT_${nom}_MINUTE`, plus ? 8 : 2), duree: MINUTE },
+      email ? { nom: 'mois', cle: tete + ':' + qui + ':' + date.toISOString().slice(0, 7), max: nombre(`LIMIT_${nom}_MONTH`, plus ? 120 : 12), duree: 0 } : { nom: 'jour', cle: tete + ':' + qui, max: nombre(`LIMIT_${nom}_GUEST_DAY`, plus ? 40 : 8), duree: JOUR },
+      { nom: 'total', cle: tete + 'total', max: nombre(`LIMIT_${nom}_TOTAL_DAY`, plus ? 600 : 80), duree: JOUR }
+    ];
+  }
   const principale = mode === 'translate' ? { nom: 'jour', cle: 'translate:' + qui, max: nombre('LIMIT_TRANSLATE_DAY', 60), duree: JOUR }
     : email ? { nom: 'mois', cle: 'chat:' + qui + ':' + date.toISOString().slice(0, 7), max: questionsDuMois(), duree: 0 }
     : { nom: 'jour', cle: 'chat:' + qui, max: nombre('LIMIT_GUEST_DAY', 15), duree: JOUR };

@@ -31,6 +31,7 @@
     Object.keys(localStorage).forEach(k => {
       if (k.startsWith('nour_') && !k.startsWith('nour_trad_') && k !== K.auth) localStorage.removeItem(k);
     });
+    try { indexedDB.deleteDatabase('nour_imam'); } catch (e) {}      // les prêches de l'Espace Imam (imam-garde.js)
     STORE.recents = []; STORE.folders = [];
     if (window.oublierAnnulation) oublierAnnulation();
     APP_PRAYER.method = 'MWL'; APP_PRAYER.asr = 'standard'; APP_PRAYER.loc = null;
@@ -442,6 +443,8 @@
   window.NourAccount = {
     touch: () => { if (dessinee !== APP.lang) draw(); else drawStatus(); touch(); },
     // Jeton de connexion, pour que le serveur applique la limite du compte ; null sans compte
+    // Accès à ses propres lignes, pour la sauvegarde des prêches ; null sans compte ouvert
+    acces: async () => { await started; const s = sb && await session(); return s ? { sb, id: s.user.id } : null; },
     token: async () => { const s = sb && await session(); return s ? s.access_token : null; },
     // Vrai s'il faut d'abord un compte : l'écran d'inscription s'ouvre alors
     async needed() {

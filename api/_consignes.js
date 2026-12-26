@@ -80,7 +80,7 @@ const TERMES = ['obligatoire', 'recommande', 'permis', 'deconseille', 'interdit'
 // La flèche d'une chaîne pointe vers celui qui a consigné le hadith, comme sur les fiches (contenus.js)
 const FLECHE = c => (N.rtl(c) ? '→' : '←');
 
-async function langueDe(c) {
+export async function langueDe(c) {
   const [fr, G] = await Promise.all([lire('langues/fr.json'), lire('langues/glossaire.json')]);
   const nom = fr.langues[c] + (c === 'fr' ? '' : ` (${N.LANGUES[c].nom})`), mots = c === 'fr' ? '' : '\n- Glossaire, français = ' + fr.langues[c] + ' : ' + TERMES.map(k => `${G[k].fr} = ${G[k][c]}`).join(' ; ') + '.';
   return {
