@@ -84,6 +84,8 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Recueil : `outils/imam/hadiths.py`, jamais à la main. Au moindre doute, le hadith est écarté. Sources et numéros écartés : `assets/imam/LISEZMOI.md`.
 - Règles des quatre écoles et textes des 20 langues : écrits par IA, sans relecture humaine, et l'app le dit. L'app ne vérifie pas que la personne est imam.
 - Rappels : un fichier pour l'agenda du téléphone, pas de notifications envoyées. Limite choisie : 12 prêches par mois et par compte.
+- Chaque prêche garde le compte qui l'a écrit : après une déconnexion, il reste sur l'appareil, invisible pour un autre compte. Quitter la page n'arrête pas l'écriture : le prêche est enregistré et annoncé.
+- La vraie IA n'a pas encore écrit de prêche : la version d'essai demande la connexion Vercel. À vérifier avant la mise en ligne.
 - Migration `006_preches.sql` : à appliquer après accord, avant la mise en ligne. Sans elle, la sauvegarde dans le compte échoue, le reste marche.
 
 ## Direction artistique
