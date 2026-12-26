@@ -197,7 +197,7 @@
  "hadithsSub": "{n} authentische Hadithe mit Isnad",
  "hadithsIntro": "Die grundlegenden authentischen Hadithe — arabischer Text, Übersetzung und Überlieferungskette (Isnad). Sofort verfügbar.",
  "aiName": "Nour Islamia",
- "badge": "Nachprüfbar — vollständiger Isnad",
+ "badge": "Antwort einer KI — bitte prüfen",
  "copy": "Kopieren",
  "copied": "Kopiert ✓",
  "share": "Teilen",
@@ -225,7 +225,7 @@
  "expQuestion": "Frage",
  "expAnswer": "Antwort mit Quellen",
  "expFooter": "Authentische Quellen mit nachprüfbaren Überlieferungsketten",
- "expVerify": "Jede Antwort stützt sich auf authentische Quellen (Koran, Sunna, anerkannte Gelehrte) mit nachprüfbarem Isnad.",
+ "expVerify": "Antwort einer KI. Nur die Verse und die Hadithe mit einem Link zu sunnah.com stammen aus geprüften Texten; alles andere ist bei einer Person des Wissens zu prüfen.",
  "priere": {
   "title": "Gebetszeiten",
   "fajr": "Fadschr",

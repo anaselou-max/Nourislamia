@@ -4,40 +4,12 @@ import { langueDe } from './_consignes.js';
 import { admise, lire, message, N } from './_langues.js';
 import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
+import { MODELE, ia, ecrit, structure, objet, CHAINE, LISTE } from './_ia.js';
 import { propre, resoudre, fixes, formules, verset, recueil, chercherHadiths, chercherVersets, chercherDansSens, controler } from './_imam.js';
 import { TOUTES, INVOCATIONS, REF_VERSET, VERSETS_FIXES, lireLigne, cle, citations, duree, debit, sensVerset } from '../imam-document.js';
 
-const MODELE = 'claude-sonnet-5-6', PUBLICS = { tous: 'une assemblée de tous âges et de tous niveaux', debutants: 'des personnes qui découvrent leur religion', jeunes: 'une assemblée où les jeunes sont nombreux', avertis: 'des fidèles qui ont déjà étudié' };
+const PUBLICS = { tous: 'une assemblée de tous âges et de tous niveaux', debutants: 'des personnes qui découvrent leur religion', jeunes: 'une assemblée où les jeunes sont nombreux', avertis: 'des fidèles qui ont déjà étudié' };
 export const textesImam = async l => { const c = N.disponible('imam', l); return lire(`assets/imam/textes/${c}.json`); };
-
-// ── APPELS À L'IA ──
-async function ia(corps, signal) {
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },
-    body: JSON.stringify({ model: MODELE, max_tokens: 16000, stream: true, fallbacks: 'default', ...corps })
-  });
-  if (!r.ok) { const d = await r.json().catch(() => ({})); throw new Error('Anthropic ' + r.status + ' ' + (d.error && d.error.type)); }
-  return r.body;
-}
-// Le texte au fil de l'écriture ; une réponse coupée ou refusée est une erreur
-async function* ecrit(flux) {
-  const dec = new TextDecoder(); let reste = '', motif = '';
-  for await (const m of flux) {
-    const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop();
-    for (const x of l) {
-      if (!x.startsWith('data:')) continue; const e = JSON.parse(x.slice(5));
-      if (e.type === 'error') throw new Error('flux ' + (e.error && e.error.type));
-      if (e.type === 'message_delta') motif = e.delta.stop_reason || motif;
-      if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') yield e.delta.text;
-    }
-  }
-  if (motif !== 'end_turn') throw new Error('réponse écartée (' + motif + ')');
-}
-const objet = proprietes => ({ type: 'object', additionalProperties: false, required: Object.keys(proprietes), properties: proprietes }), CHAINE = { type: 'string' }, LISTE = { type: 'array', items: CHAINE };
-async function structure(corps, schema, signal) {
-  let t = ''; for await (const x of ecrit(await ia({ ...corps, output_config: { effort: 'low', ...corps.output_config, format: { type: 'json_schema', schema } } }, signal))) t += x;
-  return JSON.parse(t);
-}
 
 // ── CONSIGNES ──
 const REGLES = `RÈGLES ABSOLUES

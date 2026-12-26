@@ -10,8 +10,14 @@ const { N: NL, LANGUES: CODES } = await import('../api/_langues.js');
 const json = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url))), COMMUN = json('contenus/commun.json'), GLOSSAIRE = json('langues/glossaire.json');
 
 let appels = [], repondre;
-const sse = 'data: {"type":"content_block_delta","delta":{"text":"Salam"}}\n\n';
-globalThis.fetch = async (url, o = {}) => { appels.push({ url: String(url), o }); return repondre(String(url), o); };
+const flux = t => t.match(/[\s\S]{1,7}/g).map(x => `data: ${JSON.stringify({ type: 'content_block_delta', delta: { type: 'text_delta', text: x } })}\n\n`).join('') + 'data: {"type":"message_delta","delta":{"stop_reason":"end_turn"},"usage":{"output_tokens":1}}\n\n';
+const sse = flux('Salam'), lu = r => r.corps.split('\n').filter(l => l.startsWith('data:')).map(l => JSON.parse(l.slice(5)).delta?.text || '').join('');
+// La première IA prépare la recherche dans le recueil (forme imposée) ; elle est simulée à part
+let plan = { recherches: [], references: [] }, recherches = [];
+globalThis.fetch = async (url, o = {}) => {
+  if (String(url).includes('anthropic') && JSON.parse(o.body).output_config?.format) { recherches.push(o.body); return new Response(flux(JSON.stringify(plan)), { status: 200 }); }
+  appels.push({ url: String(url), o }); return repondre(String(url), o);
+};
 const ia = () => new Response(sse, { status: 200 });
 let n = 0;
 const Q = { mode: 'chat', lang: 'fr', messages: [{ role: 'user', content: 'Question ?' }] };
@@ -24,11 +30,11 @@ async function appeler(body = Q, h = {}, method = 'POST') {
   await handler({ method, headers, body }, res);
   return res;
 }
-test.beforeEach(() => { appels = []; repondre = ia; for (const k of ['SUPABASE_URL', 'SUPABASE_SECRET_KEY', 'SUPABASE_PUBLISHABLE_KEY', 'ALLOWED_ORIGINS', 'LIMIT_TOTAL_DAY']) delete process.env[k]; });
+test.beforeEach(() => { appels = []; plan = { recherches: [], references: [] }; recherches = []; repondre = ia; for (const k of ['SUPABASE_URL', 'SUPABASE_SECRET_KEY', 'SUPABASE_PUBLISHABLE_KEY', 'ALLOWED_ORIGINS', 'LIMIT_TOTAL_DAY']) delete process.env[k]; });
 
 test('une question normale est relayée en direct', async () => {
   const r = await appeler();
-  assert.equal(r.corps, sse); assert.ok(r.fini);
+  assert.equal(lu(r), 'Salam'); assert.ok(r.fini);
   assert.equal(r.h['Access-Control-Allow-Origin'], undefined);
 });
 test('la page ne peut pas imposer ses consignes, son modèle ou sa longueur', async () => {
@@ -64,17 +70,46 @@ test('une réponse écrite dans une autre langue se traduit aussi en français',
 });
 test('l\'IA pose un repère à la place des versets, et chaque rubrique garde son périmètre', async () => {
   const consignes = async o => { appels = []; await appeler({ ...Q, ...o }); return JSON.parse(appels[0].o.body).system; };
-  assert.ok(!(await consignes({})).includes('[[2:255]]'));                       // page ouverte avant la mise à jour : elle ne sait pas remplacer un repère
+  assert.match(await consignes({}), /N'écris jamais le texte arabe d'un verset/);
   assert.match(await consignes({ versets: 1 }), /N'écris jamais le texte arabe d'un verset/);
   const prophetes = await consignes({ rubrique: 'anbiya' }); for (const l of COMMUN.sources.anbiya) assert.ok(prophetes.includes(l[0]), l[0]); assert.match(prophetes, /UNIQUEMENT/);
   assert.match(await consignes({ rubrique: 'fiqh' }), /hanafite, malikite, chafi'ite, hanbalite/); assert.ok(!(await consignes({})).includes('RUBRIQUE CHOISIE'));
   assert.match(await consignes({}), new RegExp(`UNIQUEMENT depuis ${Object.values(COMMUN.sources).flat().length} sources`));
 });
-test('la flèche d\'une chaîne pointe vers celui qui a consigné le hadith, comme sur les fiches, dans les deux sens de lecture', async () => {
-  for (const [lang, oui, non] of [['fr', '←', '→'], ['zh-Hant', '←', '→'], ['ar', '→', '←'], ['ur', '→', '←'], ['fa', '→', '←']]) for (const mode of ['chat', 'translate']) {
-    appels = []; await appeler({ ...Q, lang, mode }); const s = JSON.parse(appels[0].o.body).system, regle = s.split('\n').filter(l => /[←→]/.test(l) && !l.includes('Hors sources →')).join('\n');
-    if (mode === 'chat') assert.ok(regle.includes(`Imam ${oui} rapporteur ${oui} Compagnon`), lang); assert.ok(regle.includes(oui), lang + mode); if (mode === 'chat') assert.ok(!regle.includes(non), lang);
+test('la flèche d\'une chaîne traduite garde son sens de lecture', async () => {
+  for (const [lang, oui, non] of [['fr', '←', '→'], ['zh-Hant', '←', '→'], ['ar', '→', '←'], ['ur', '→', '←'], ['fa', '→', '←']]) {
+    appels = []; await appeler({ ...Q, lang, mode: 'translate' }); const regle = JSON.parse(appels[0].o.body).system.split('\n').filter(l => /[←→]/.test(l)).join('\n');
+    assert.ok(regle.includes(oui), lang); assert.ok(!regle.includes(non), lang);
   }
+});
+const { recueil } = await import('../api/_imam.js'), { par } = await recueil(), { poser, replier } = await import('../api/_preuves.js');
+const H1 = par.get('bukhari:1');
+test('un hadith vient du recueil contrôlé, mot pour mot, avec sa chaîne, son degré et sa référence', async () => {
+  plan = { recherches: ['الأعمال بالنيات'], references: ['muslim:2564a', 'bukhari:99999'] };
+  repondre = () => new Response(flux('Voici.\n\n[[h:bukhari:1]]\n\n**Sens :** on est jugé sur l’intention.\n\nSuite.'), { status: 200 });
+  const r = await appeler(), t = lu(r), consigne = JSON.parse(appels[0].o.body).system;
+  assert.ok(consigne.includes(`[[h:bukhari:1]] ${H1.t}`)); assert.ok(!consigne.includes('bukhari:99999'));
+  assert.ok(t.includes(`«\u00a0${H1.t}\u00a0»`)); assert.ok(t.includes(H1.c.slice(0, 80))); assert.match(t, /\*\*Degré :\*\* authentique/); assert.match(t, /sunnah\.com\/bukhari:1\)/);
+  assert.ok(t.indexOf('« ') < t.indexOf('**Sens') && t.indexOf('**Sens') < t.indexOf('**Degré') && t.indexOf('**Degré') < t.indexOf('Suite.')); assert.ok(!t.includes('[[h:'));
+  assert.equal(replier(t).trim().replace(/\n+/g, '\n'), 'Voici.\n[[h:bukhari:1]]\n**Sens :** on est jugé sur l’intention.\nSuite.');
+});
+test('un hadith absent de la liste ne s\'affiche jamais, ni son sens, ni un texte arabe tapé par l\'IA', async () => {
+  const passer = async (t, pas, lang = 'fr') => { const p = poser(new Map([['bukhari:1', H1]]), lang); let r = ''; for (let i = 0; i < t.length; i += pas) r += await p.ajouter(t.slice(i, i + pas)); return r + await p.finir(); };
+  const faux = 'Début.\n\n> [[h:muslim:9999]]\n**Sens :** inventé.\n\nEt [[h:bukhari:1]] dans une phrase, [[2:255]] reste. ' + 'كلام طويل جدا لا يوجد في أي كتاب معروف' + '. سبحان الله وبحمده fin';
+  const ref = await passer(faux, 1);
+  for (const pas of [1, 2, 3, 5, 11, 400]) assert.equal(await passer(faux, pas), ref, String(pas));
+  assert.ok(!ref.includes('inventé') && !ref.includes('9999') && !ref.includes('كلام')); assert.ok(ref.includes('Sahih al-Bukhari') && ref.includes('[[2:255]]') && ref.includes('سبحان الله وبحمده fin'));
+  for (const lang of CODES) for (const pas of [1, 9]) { const t = await passer('[[h:bukhari:1]]', pas, lang); assert.ok(t.includes(H1.t) && t.includes('sunnah.com/bukhari:1') && !/undefined|\{\w\}/.test(t), lang); }
+});
+test('sans recherche possible, l\'IA n\'a aucun hadith à citer ; les sujets réservés à un savant ne lui sont pas donnés', async () => {
+  plan = null; await appeler(); assert.match(JSON.parse(appels[0].o.body).system, /aucun n'a été trouvé/);
+  const m = [...par.values()].find(h => h.m); appels = []; plan = { recherches: [], references: [m.i] }; await appeler(); assert.ok(!JSON.parse(appels[0].o.body).system.includes(m.t));
+});
+test('traduire une réponse ne fait jamais passer un hadith par l\'IA', async () => {
+  const p = poser(new Map([['bukhari:1', H1]]), 'fr'), t = await p.ajouter('[[h:bukhari:1]]\n**Sens :** x\n') + await p.finir();
+  repondre = (u, o) => new Response(flux(JSON.parse(o.body).messages[0].content), { status: 200 });
+  const r = await appeler({ mode: 'translate', lang: 'en', messages: [{ role: 'user', content: t }] });
+  assert.ok(!appels[0].o.body.includes('إِنَّمَا')); assert.equal(lu(r), t);
 });
 test('chaque langue a sa consigne et son glossaire ; une langue en attente n\'existe pas sur le site en ligne', async () => {
   for (const lang of CODES) {

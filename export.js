@@ -47,6 +47,7 @@ function texte(brut,rtl){
   for(const m of h.matchAll(CITE)){
     const nue=!/^[﴿«"“]/.test(m[0]);
     const n=mots(m[0]), voyelles=/[\u064B-\u0652]/.test(m[0]);
+    if(nue&&h[m.index-1]==='\u2067') continue;                 // une chaîne posée par le serveur (api/_preuves.js) reste dans sa ligne
     if(rtl ? nue||n<4||!voyelles : n<(!nue&&voyelles?2:4)) continue;
     pousse(fin,m.index); blocs.push({ar:m[0]}); fin=m.index+m[0].length;
   }
@@ -162,14 +163,14 @@ const titreDoc = q => { const t=q.replace(/[\\/:*?"<>|\u0000-\u001f]+/g,' ').rep
 function nourDocument({hist,L,lang,date,iso,css,entete,rosace,note='',imprime=true}){
   const rtl=L.dir==='rtl'; let n=0;
   const blocs=hist.map(m=>{
-    if(m.role!=='user') return `<section class="reponse"><p class="etiquette"><img src="${rosace}" alt="" width="512" height="512"><b>${esc(L.aiName||'Nour Islamia')}</b> <span>${esc(sansPicto(L.expAnswer||'Réponse authentifiée'))}</span></p>${note?`<p class="avis">${sens(esc(note),rtl)}</p>`:''}${corps(m.content,rtl)}</section>`;
+    if(m.role!=='user') return `<section class="reponse"><p class="etiquette"><img src="${rosace}" alt="" width="512" height="512"><b>${esc(L.aiName||'Nour Islamia')}</b> <span>${esc(sansPicto(L.expAnswer||'Réponse avec sources'))}</span></p>${note?`<p class="avis">${sens(esc(note),rtl)}</p>`:''}${corps(m.content,rtl)}</section>`;
     const t=n++?'h2':'h1', q=esc(m.content.trim());
     return `<header class="question${n>1?' suite':''}"><p class="etiquette">${esc(sansPicto(L.expQuestion||'Question'))}</p><${t} class="q${q.length>110?' longue':''}" dir="auto">${q}</${t}></header>`;
   }).join('\n');
   return `<!DOCTYPE html><html lang="${lang}" dir="${L.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titreDoc((hist.find(m=>m.role==='user')||{content:''}).content))}</title>${css}</head><body><div class="page">
 <header class="tete"><img src="${entete}" alt="Nour Islamia" width="1326" height="240"><time datetime="${iso}">${esc(date)}</time></header>
 <main>${blocs}</main>
-<footer class="pied"><img src="${rosace}" alt="" width="512" height="512"><p><strong>Nour Islamia</strong> — ${esc(L.expFooter||'Sources authentiques avec chaînes de transmission vérifiables')}</p><p>${esc(sansPicto(L.expVerify||'Chaque réponse provient de sources authentiques (Coran, Sunna, savants reconnus) avec Isnad vérifiable.'))}</p></footer>
+<footer class="pied"><img src="${rosace}" alt="" width="512" height="512"><p><strong>Nour Islamia</strong> — ${esc(L.expFooter||'Sources authentiques avec chaînes de transmission vérifiables')}</p><p>${esc(sansPicto(L.expVerify||"Réponse rédigée par une IA, à vérifier."))}</p></footer>
 </div>
 ${imprime?`<script>
 // Imprime une fois le logo et les polices réellement chargés (4 s au plus)

@@ -378,6 +378,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .m-ai-b td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .m-ai-b ul{padding-inline-start:22px;margin:8px 0 16px}
 .m-ai-b li{margin-bottom:6px}
+.m-ai-b li>a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
 .m-ai-b li::marker{color:var(--accent)}
 .m-acts{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:8px;margin-inline-start:-10px}
 .m-act{min-height:44px;padding:0 10px;background:none;border:0;border-radius:var(--r);font-size:.86rem;font-weight:450;color:var(--ink-2)}

@@ -197,7 +197,7 @@
  "hadithsSub": "{n} hadis sahih dengan sanad",
  "hadithsIntro": "Hadis-hadis pokok yang sahih — teks Arab, terjemahan, dan rantai periwayatan (sanad). Langsung tampil.",
  "aiName": "Nour Islamia",
- "badge": "Dapat diperiksa — Sanad lengkap",
+ "badge": "Jawaban AI — perlu diperiksa",
  "copy": "Salin",
  "copied": "Disalin ✓",
  "share": "Bagikan",
@@ -225,7 +225,7 @@
  "expQuestion": "Pertanyaan",
  "expAnswer": "Jawaban dengan rujukan",
  "expFooter": "Sumber autentik dengan rantai periwayatan yang dapat diperiksa",
- "expVerify": "Setiap jawaban berasal dari sumber autentik (Al-Qur'an, Sunnah, ulama yang diakui) dengan sanad yang dapat diperiksa.",
+ "expVerify": "Jawaban ini ditulis oleh AI. Hanya ayat dan hadis yang diikuti tautan sunnah.com yang berasal dari teks yang telah diperiksa; selebihnya perlu diperiksa kepada orang yang berilmu.",
  "priere": {
   "title": "Jadwal salat",
   "fajr": "Subuh",

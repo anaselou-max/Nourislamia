@@ -197,7 +197,7 @@
  "hadithsSub": "{n} authentieke hadiths met isnad",
  "hadithsIntro": "De fundamentele authentieke hadiths — Arabische tekst, vertaling en overleveringsketen (isnad). Meteen zichtbaar.",
  "aiName": "Nour Islamia",
- "badge": "Zelf na te gaan — volledige isnad",
+ "badge": "Antwoord van een AI — controleer het",
  "copy": "Kopiëren",
  "copied": "Gekopieerd ✓",
  "share": "Delen",
@@ -226,7 +226,7 @@
  "expQuestion": "Vraag",
  "expAnswer": "Antwoord met bronnen",
  "expFooter": "Authentieke bronnen met overleveringsketens die je kunt nagaan",
- "expVerify": "Elk antwoord komt uit authentieke bronnen (Koran, Soenna, erkende geleerden) met een isnad die je kunt nagaan.",
+ "expVerify": "Antwoord geschreven door een AI. Alleen de verzen en de hadiths met een link naar sunnah.com komen uit gecontroleerde teksten; de rest moet je nagaan bij iemand met kennis.",
  "priere": {
   "title": "Gebedstijden",
   "fajr": "Fadjr",

@@ -197,7 +197,7 @@
  "hadithsSub": "İsnadıyla {n} sahih hadis",
  "hadithsIntro": "Temel sahih hadisler — Arapça metin, çeviri ve rivayet zinciri (isnad). Hemen görüntülenir.",
  "aiName": "Nour Islamia",
- "badge": "Doğrulanabilir — Tam isnad",
+ "badge": "Yapay zekâ cevabı — doğrulayın",
  "copy": "Kopyala",
  "copied": "Kopyalandı ✓",
  "share": "Paylaş",
@@ -225,7 +225,7 @@
  "expQuestion": "Soru",
  "expAnswer": "Kaynaklı cevap",
  "expFooter": "Doğrulanabilir rivayet zincirleriyle güvenilir kaynaklar",
- "expVerify": "Her cevap, doğrulanabilir isnadla güvenilir kaynaklardan (Kur'an, Sünnet, tanınmış âlimler) gelir.",
+ "expVerify": "Bu cevabı bir yapay zekâ yazdı. Yalnızca ayetler ve ardından sunnah.com bağlantısı gelen hadisler denetlenmiş metinlerden alınır; gerisi ilim sahibi birine danışılarak doğrulanmalıdır.",
  "priere": {
   "title": "Namaz vakitleri",
   "fajr": "İmsak",

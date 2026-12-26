@@ -4,6 +4,8 @@ import { consignes, RUBRIQUES } from './_consignes.js';
 import { admise, message } from './_langues.js';
 import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
+import { ia } from './_ia.js';
+import { chercher, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
@@ -61,29 +63,38 @@ export default async function handler(req, res) {
   const arret = new AbortController();
   res.on('close', () => arret.abort());
   try {
-    const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', versets: !!body.versets });
-    const upstream = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: 'claude-sonnet-5-6', max_tokens: 16000, stream: true, system, messages }),
-      signal: arret.signal
-    });
-    if (!upstream.ok) {
-      const d = await upstream.json().catch(() => ({}));
-      console.error('[chat] Anthropic', upstream.status, d.error && d.error.type);      // le détail reste dans les journaux
-      if (actif) await rendre(liste);
-      return refuser(503, 'panne');
-    }
+    let filtre, hadiths = '';
+    if (question) {
+      for (const m of messages) if (m.role === 'assistant') m.content = replier(m.content);
+      // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
+      const trouves = await chercher(messages, arret.signal).catch(e => { if (arret.signal.aborted) throw e; console.error('[chat] recherche', e.message); return new Map(); });
+      hadiths = fiches(trouves); filtre = poser(trouves, lang);
+    } else { const c = mettreDeCote(messages[0].content); messages[0].content = c.texte; filtre = remettre(c.l); }
+    const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths });
+    const flux = await ia({ system, messages }, arret.signal);
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
     res.setHeader('Connection', 'keep-alive');
-    for await (const morceau of upstream.body) res.write(morceau);
+    const ecrire = e => res.write(`data: ${JSON.stringify(e)}\n\n`), dire = t => { if (t) ecrire({ type: 'content_block_delta', delta: { type: 'text_delta', text: t } }); };
+    const dec = new TextDecoder(); let reste = '';
+    for await (const m of flux) {
+      const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop();
+      for (const x of l) {
+        if (!x.startsWith('data:')) continue;
+        const e = JSON.parse(x.slice(5));
+        if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') dire(await filtre.ajouter(e.delta.text)); }
+        else if (e.type === 'message_start') ecrire({ type: e.type, message: { usage: e.message?.usage } });
+        else if (e.type === 'message_delta') { dire(await filtre.finir()); ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
+        else if (e.type === 'error') throw new Error('flux ' + e.error?.type);
+      }
+    }
+    dire(await filtre.finir());
     res.end();
   } catch (e) {
     if (arret.signal.aborted) return;
     console.error('[chat]', e.message);
     if (res.headersSent) return res.end();
     if (actif) await rendre(liste);
-    return refuser(502, 'panne');
+    return refuser(e.statut ? 503 : 502, 'panne');
   }
 }

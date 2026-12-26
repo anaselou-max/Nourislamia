@@ -197,7 +197,7 @@
  "hadithsSub": "{n} 则可靠圣训，附传述系统",
  "hadithsIntro": "基本的可靠圣训——阿拉伯语原文、译文和传述系统（伊斯纳德）。即时查阅。",
  "aiName": "Nour Islamia",
- "badge": "可核实——完整传述系统",
+ "badge": "AI 回答——请核实",
  "copy": "复制",
  "copied": "已复制 ✓",
  "share": "分享",
@@ -225,7 +225,7 @@
  "expQuestion": "问题",
  "expAnswer": "附出处的回答",
  "expFooter": "可靠典籍，传述系统可核实",
- "expVerify": "每个回答都出自可靠典籍（《古兰经》、圣行、公认的学者），并附可核实的传述系统。",
+ "expVerify": "本回答由 AI 撰写。只有经文和附有 sunnah.com 链接的圣训取自经过核对的文本，其余内容请向有学识的人核实。",
  "priere": {
   "title": "礼拜时间",
   "fajr": "晨礼",

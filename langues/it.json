@@ -197,7 +197,7 @@
  "hadithsSub": "{n} hadith autentici con isnad",
  "hadithsIntro": "Gli hadith autentici fondamentali — testo arabo, traduzione e catena di trasmissione (isnad). Consultazione immediata.",
  "aiName": "Nour Islamia",
- "badge": "Verificabile — isnad completo",
+ "badge": "Risposta di un'IA — da verificare",
  "copy": "Copia",
  "copied": "Copiato ✓",
  "share": "Condividi",
@@ -225,7 +225,7 @@
  "expQuestion": "Domanda",
  "expAnswer": "Risposta con le fonti",
  "expFooter": "Fonti autentiche con catene di trasmissione verificabili",
- "expVerify": "Ogni risposta proviene da fonti autentiche (Corano, Sunna, sapienti riconosciuti) con un isnad verificabile.",
+ "expVerify": "Risposta scritta da un'IA. Solo i versetti e gli hadith seguiti da un link sunnah.com provengono da testi controllati; il resto va verificato con una persona di scienza.",
  "priere": {
   "title": "Orari di preghiera",
   "fajr": "Fajr",
