@@ -197,6 +197,7 @@
  "hadithsSub": "{n} authentieke hadiths met isnad",
  "hadithsIntro": "De fundamentele authentieke hadiths — Arabische tekst, vertaling en overleveringsketen (isnad). Meteen zichtbaar.",
  "aiName": "Nour Islamia",
+ "taille": {"titre": "Tekstgrootte", "a": "Normaal", "b": "Groot", "c": "Zeer groot"},
  "badge": "Antwoord van een AI — controleer het",
  "copy": "Kopiëren",
  "copied": "Gekopieerd ✓",

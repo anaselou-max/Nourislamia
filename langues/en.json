@@ -197,6 +197,7 @@
  "hadithsSub": "{n} authentic hadiths with Isnad",
  "hadithsIntro": "Essential authentic hadiths — Arabic text, translation and chain of transmission (Isnad). Instant display.",
  "aiName": "Nour Islamia",
+ "taille": {"titre": "Text size", "a": "Normal", "b": "Large", "c": "Very large"},
  "badge": "AI answer — please verify",
  "copy": "Copy",
  "copied": "Copied ✓",

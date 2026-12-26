@@ -19,7 +19,7 @@ AVIS = ['Juste · OK', 'À corriger · Fix']
 ECRANS = [
     ('Accueil · Home', 'new subT wAr desc verify sugLabel dom status ph hint ouvrirMenu effacer envoyer minis caps sec1 sec2 sec3 sugs'),
     ('Choix de la langue · Language menu', 'langL langChercher langRien langRetiree langues etats avisEtat pasTraduit'),
-    ('Menu et rubriques · Menu and topics', 'menu cats catIntros catDetailDesc askCatBtn clickDetail mTitle mDesc'),
+    ('Menu et rubriques · Menu and topics', 'menu taille cats catIntros catDetailDesc askCatBtn clickDetail mTitle mDesc'),
     ('Fiche d’une source · Source sheet', 'dPresentation dMethod dChain dProof dSearch dAskAI dAsk translating sensNote chaineAbregee'),
     ('35 hadiths', 'hadithsTitle hadithsSub hadithsIntro'),
     ('Réponse de Nour · Nour’s answer', 'aiName badge copy copied share continue continuer exc tok prete lireVerset repGardee repReposer repTraduire repOriginal repTraduite'),

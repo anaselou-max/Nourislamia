@@ -197,6 +197,7 @@
  "hadithsSub": "{n} hadiths autênticos com Isnad",
  "hadithsIntro": "Hadiths essenciais autênticos — texto árabe, tradução e cadeia de transmissão (Isnad). Exibição instantânea.",
  "aiName": "Nour Islamia",
+ "taille": {"titre": "Tamanho do texto", "a": "Normal", "b": "Grande", "c": "Muito grande"},
  "badge": "Resposta de uma IA — verifique",
  "copy": "Copiar",
  "copied": "Copiado ✓",

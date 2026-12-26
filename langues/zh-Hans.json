@@ -197,6 +197,7 @@
  "hadithsSub": "{n} 则可靠圣训，附传述系统",
  "hadithsIntro": "基本的可靠圣训——阿拉伯语原文、译文和传述系统（伊斯纳德）。即时查阅。",
  "aiName": "Nour Islamia",
+ "taille": {"titre": "文字大小", "a": "标准", "b": "大", "c": "特大"},
  "badge": "AI 回答——请核实",
  "copy": "复制",
  "copied": "已复制 ✓",

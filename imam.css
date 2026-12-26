@@ -58,6 +58,8 @@
 .im-pour::after,.im[dir=rtl] .im-pour::before{transform:scaleX(-1)}
 .im[dir=rtl] .im-pour::after{transform:none}
 /* Le titre : du laiton poli incrusté dans le marbre */
+/* Texte agrandi : le bloc monte jusqu'au minbar, la mention prend un fond clair pour rester lisible */
+:root:is([data-taille=b],[data-taille=c]) .im-pour{padding:2px 14px;border-radius:99px;background:rgba(255,254,252,.86)}:root:is([data-taille=b],[data-taille=c]) .im-pour::before,:root:is([data-taille=b],[data-taille=c]) .im-pour::after{content:none}
 .im-entree h1{padding:.12em .1em .34em;margin:-.06em 0 -.24em;font:600 min(2.9rem,12.6vw)/1.22 var(--kufi);word-spacing:var(--gap);color:#7D5A1B;filter:drop-shadow(0 1px 0 #fff) drop-shadow(0 2px 3px rgba(90,62,16,.22))}
 @supports (background-clip:text) or (-webkit-background-clip:text){.im-entree h1{background:linear-gradient(168deg,#5E420F 8%,#94691F 32%,#A97D2D 46%,#6B4B12 60%,#8C6520 82%,#5E420F);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}}
 .im-entree p{max-width:42ch;font-size:1.03rem;font-weight:400;line-height:1.5;color:#1E1A14;text-wrap:balance}

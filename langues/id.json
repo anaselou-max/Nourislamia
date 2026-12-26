@@ -197,6 +197,7 @@
  "hadithsSub": "{n} hadis sahih dengan sanad",
  "hadithsIntro": "Hadis-hadis pokok yang sahih — teks Arab, terjemahan, dan rantai periwayatan (sanad). Langsung tampil.",
  "aiName": "Nour Islamia",
+ "taille": {"titre": "Ukuran teks", "a": "Normal", "b": "Besar", "c": "Sangat besar"},
  "badge": "Jawaban AI — perlu diperiksa",
  "copy": "Salin",
  "copied": "Disalin ✓",

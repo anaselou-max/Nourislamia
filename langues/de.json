@@ -197,6 +197,7 @@
  "hadithsSub": "{n} authentische Hadithe mit Isnad",
  "hadithsIntro": "Die grundlegenden authentischen Hadithe — arabischer Text, Übersetzung und Überlieferungskette (Isnad). Sofort verfügbar.",
  "aiName": "Nour Islamia",
+ "taille": {"titre": "Textgröße", "a": "Normal", "b": "Groß", "c": "Sehr groß"},
  "badge": "Antwort einer KI — bitte prüfen",
  "copy": "Kopieren",
  "copied": "Kopiert ✓",
