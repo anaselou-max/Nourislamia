@@ -14,7 +14,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 005 appliquées ; 006 (prêches) prête, pas encore appliquée.
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 006 appliquées (006, prêches, le 26/12/2026).
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
@@ -87,7 +87,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Rappels : un fichier pour l'agenda du téléphone, pas de notifications envoyées. Limite choisie : 12 prêches par mois et par compte.
 - Chaque prêche garde le compte qui l'a écrit : après une déconnexion, il reste sur l'appareil, invisible pour un autre compte. Quitter la page n'arrête pas l'écriture : le prêche est enregistré et annoncé.
 - Essai de la vraie IA le 26/12/2026 (français, arabe, anglais) : écriture en 25 à 35 secondes, contrôle, validation, PDF et minbar vérifiés. Aucun imam n'a encore relu.
-- Migration `006_preches.sql` : à appliquer après accord, avant la mise en ligne. Sans elle, la sauvegarde dans le compte échoue, le reste marche.
+- En ligne depuis le 26/12/2026. La migration `006_preches.sql` est appliquée.
 
 ## Direction artistique
 - Les neuf thèmes de l'accueil : deux colonnes sur téléphone, trois fois trois au-delà. Ni mot coupé ni case vide, dans aucune langue.
