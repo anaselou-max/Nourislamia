@@ -68,6 +68,7 @@ test('un verset présenté dans une fiche ou un thème porte sa référence, don
   const os = x => x.replace(/[^\u0621-\u064A]/g, '').replace(/[ءآأؤإئاىويـ]/g, '').replace(/ة/g, 'ه');
   const tout = versets.map(v => os(v.texte)).join('|'), { fiches, sujets } = json('contenus/commun.json'), oublis = [];
   for (const [nom, f] of [...Object.entries(fiches), ...Object.entries(sujets)]) {
+    if (!f.ar) continue;      // une fiche sans texte arabe cité
     const cite = tout.includes(os(f.ar)); if (cite && !f.v && !f.chaine) oublis.push(nom);
     if (f.v && !f.chaine) { const [s, a] = f.v.split(/[:-]/).map(Number); assert.ok(os(versets.find(v => v.s === s && v.a === a).texte).includes(os(f.ar)), nom + ' : ' + f.v); }
   }

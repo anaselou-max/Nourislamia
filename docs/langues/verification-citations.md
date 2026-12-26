@@ -2,7 +2,7 @@
 
 Contrôle du 24/12/2026. Chaque texte arabe du site a été cherché, lettre par lettre et sans les voyelles, dans une base de 50 508 hadiths (Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah, Muwatta, Ahmad, Al-Adab al-Mufrad, Riyad as-Salihin, Bulugh al-Maram…). Les versets ont été comparés au mushaf de Médine : tous sont exacts.
 
-**Rien n'a été changé.** Les textes, les chaînes et les références ci-dessous sont ceux du site en ligne. Une correction religieuse se décide avec une personne compétente ; la colonne de droite dit ce que la base montre.
+**Rien n'a été changé, sauf la fiche Bidayat al-Mujtahid (voir plus bas).** Les textes, les chaînes et les références ci-dessous sont ceux du site en ligne. Une correction religieuse se décide avec une personne compétente ; la colonne de droite dit ce que la base montre.
 
 ## 35 Hadiths
 
@@ -40,7 +40,7 @@ Les 24 autres sont conformes à la référence indiquée.
 | Riwayat Warsh | Bukhari 4991, Umar, « أُنْزِلَ القُرْآنُ عَلَى سَبْعَةِ أَحْرُفٍ » | Bukhari 4991 est d'Ibn Abbas ; celui de Umar est 4992. La formule exacte est dans An-Nasa'i 940. |
 | Tahqiq al-Arnaout | Tirmidhi 2657 | La formule exacte est dans Ibn Majah 232 ; Tirmidhi 2657 dit « سَمِعَ مِنَّا شَيْئًا فَبَلَّغَهُ كَمَا سَمِعَ ». |
 | Al-Mudawwana | « الْمَدِينَةُ تَنْفِي خَبَثَهَا » | Le hadith dit « الْمَدِينَةُ كَالْكِيرِ تَنْفِي خَبَثَهَا » (Bukhari 1883, Muslim 1383). |
-| Bidayat al-Mujtahid | « وَاخْتِلَافُ أُمَّتِي رَحْمَةٌ » | Absent de tous les recueils de la base. Les spécialistes du hadith ne lui connaissent pas de chaîne établie : à ne pas présenter comme une parole prophétique. |
+| Bidayat al-Mujtahid | « وَاخْتِلَافُ أُمَّتِي رَحْمَةٌ » | Absent de tous les recueils de la base. Les spécialistes du hadith ne lui connaissent pas de chaîne établie : à ne pas présenter comme une parole prophétique. **Retiré le 26/12/2026, avec l'accord du propriétaire, dans les 20 choix de langue :** l'arabe, sa traduction et la mention de chaînes faibles. À remettre seulement sur avis d'une personne compétente. |
 
 ## Le sens dit plus que l'arabe affiché
 

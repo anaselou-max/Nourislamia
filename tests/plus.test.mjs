@@ -76,3 +76,7 @@ test('Mosquée en 3D : aucune écriture, sens du tawaf, Kaaba infranchissable, l
   const s = lire('scene/haram.js'); assert.ok(!/fillText|strokeText|[\u0600-\u06ff]/.test(s)); assert.ok(s.includes('tient(d - 2 * PI')); assert.ok(lire('assets/haram.js').length > 5000);
   const F = json('assets/rites/fr.json').lieux; for (const k of ['kaaba', 'pierre', 'porte', 'maqamlieu', 'hijr', 'yemenite', 'safa', 'reperes', 'marwa']) assert.ok(F[k] && s.includes(k + ':'), k);
 });
+test('fiche Bidayat al-Mujtahid : la parole sans chaîne établie n\'est plus montrée, ni en arabe ni comme rapportée', () => {
+  const nom = 'Bidayat al-Mujtahid (Malikite)', nu = s => s.replace(/[\u064b-\u0652]/g, ''); assert.equal(json('contenus/commun.json').fiches[nom].ar, undefined); assert.ok(!/اختلاف أمتي/.test(nu(lire('contenus/commun.json'))));
+  for (const l of CODES) { const f = json(`contenus/fiches/${l}.json`)[nom]; assert.equal(f[6], '', l); assert.ok(f[3].length > 15 && !/ma communauté|my community|أمتي|میری امت|امت من|umatku|Ümmetimin/i.test(nu(f[3])), l); }
+});

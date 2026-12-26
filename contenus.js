@@ -86,8 +86,8 @@ export async function source(nom, { langue, L }) {
     titre: O.nom(nom), desc: `${O.auteur(s)} · ${O.T.siecles[s[4]]}`,
     html: `<div class="detail-view">${F.avis}${section(L.dPresentation, intro)}${section(L.dMethod, methode)}
       <div class="detail-hadith"><div class="detail-hadith-title"${F.sens}>${esc(k.nu ? titre : O.dire(O.M.exemple, { t: titre }))}</div>
-        ${k.v ? await verset(k.v, langue, L) + (sens ? `<p class="detail-text"${F.sens}>${esc(sens)}</p>` : '') : `${arabe(k.ar)}<div class="detail-trad"${F.sens}>${O.cite(sens)}</div>`}
-        ${boite(L, chaine, abregee)}<div class="detail-ref"${F.sens}>${esc(ref)}</div></div>
+        ${!k.v && !k.ar ? `<p class="detail-text"${F.sens}>${esc(sens)}</p>` : k.v ? await verset(k.v, langue, L) + (sens ? `<p class="detail-text"${F.sens}>${esc(sens)}</p>` : '') : `${arabe(k.ar)}<div class="detail-trad"${F.sens}>${O.cite(sens)}</div>`}
+        ${chaine ? boite(L, chaine, abregee) : ''}<div class="detail-ref"${F.sens}>${esc(ref)}</div></div>
       ${section(L.dSearch, chercher)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askSource" data-arg="${encodeURIComponent(O.nom(nom))}">${esc(L.dAskAI)}</button></div></div>`
   };
 }

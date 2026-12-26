@@ -55,7 +55,7 @@ function parties(code, commun, fr, ffr) {
     }
     for (const n of Object.keys(c.noms || {})) if (!connus(commun).has(n)) e.push(`contenus/${code}.json : nom inconnu « ${n} »`);
   }
-  if (f) { if (memesCles(commun.fiches, f) && Object.entries(f).every(([k, x]) => x.length === (commun.fiches[k].chaine ? 6 : 7) && x.every((y, i) => plein(y) !== (i === 3 && !ffr[k][3])))) p.push('fiches'); else e.push(`contenus/fiches/${code}.json : fiches incomplètes`); }
+  if (f) { if (memesCles(commun.fiches, f) && Object.entries(f).every(([k, x]) => x.length === (commun.fiches[k].chaine ? 6 : 7) && x.every((y, i) => plein(y) !== ((i === 3 || i === 6) && !ffr[k][i])))) p.push('fiches'); else e.push(`contenus/fiches/${code}.json : fiches incomplètes`); }
   if (r) {                                                  // en arabe, les hadiths et les invocations se lisent sans traduction, et un verset porte le nom de sa sourate
     const sans = ({ sens, paroles, sourates, ...o }) => o, entier = json('assets/rites/fr.json'), m = code === 'ar' ? sans(entier) : entier, x = code === 'ar' ? sans(r) : r;
     const forme = o => (o && typeof o === 'object' ? (Array.isArray(o) ? '[' + o.map(forme) + ']' : '{' + Object.keys(o).sort().map(k => k + ':' + forme(o[k])) + '}') : 's'); if (forme(m) === forme(x)) p.push('rites'); else e.push(`assets/rites/${code}.json : structure différente du français`);
