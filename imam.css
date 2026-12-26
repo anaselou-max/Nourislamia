@@ -250,8 +250,9 @@
 .im-barres .haut span:last-child{display:flex;gap:8px}
 .im-chrono{font-size:1rem;font-variant-numeric:tabular-nums;color:var(--ink-2)}
 .im-minbar.seul .bas,.im-minbar.seul .haut button{opacity:0;visibility:hidden}
-.im-minbar.seul .haut{background:none;pointer-events:none}
-.im-minbar.seul .im-chrono{padding:2px 10px;border-radius:99px;background:rgba(251,246,234,.92)}
+.im-minbar.seul .haut{pointer-events:none;padding-top:env(safe-area-inset-top,0px);padding-bottom:12px;background:linear-gradient(#FBF6EA 72%,rgba(251,246,234,0))}
+.im-minbar.seul .haut button{height:32px;min-height:0;padding-block:0;overflow:hidden}
+.im-minbar.seul .im-chrono{font-size:.9rem}
 
 .im:is([lang=ur],[lang=fa]) :is(p,small,.im-q,button,label){line-height:1.95}
 .im .im-texte[lang=ur]{line-height:2.2}

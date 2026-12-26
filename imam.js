@@ -176,13 +176,14 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     R.innerHTML = page(u.creer.titre, `<form class="im-forme" novalidate>
       <label class="im-q" for="imSujet">${esc(u.creer.sujet)}</label><textarea id="imSujet" name="sujet" rows="2" maxlength="300" dir="auto" placeholder="${esc(u.creer.sujetExemple)}">${esc(f.sujet)}</textarea>
       <details class="im-plus"${f.sujet ? '' : ' open'}><summary>${esc(u.creer.idees)}</summary><div class="im-choix">${idees(f.date, 8).map(k => `<button type="button" data-im="prendre" data-k="${k}">${esc(u.themes[k])}</button>`).join('')}</div></details>
-      <label class="im-q" for="imDate">${esc(u.creer.date)}</label><select id="imDate" name="date">${v.map(d => { const x = D.dates(d, langue, u); return `<option value="${d}"${d === f.date ? ' selected' : ''}>${esc(x.gregorien)} · ${esc(x.hegire)}</option>`; }).join('')}</select><p class="im-aide">${esc(u.dateHegireAide)}</p>
+      <label class="im-q" for="imDate">${esc(u.creer.date)}</label><select id="imDate" name="date">${v.map(d => { const x = D.dates(d, langue, u); return `<option value="${d}"${d === f.date ? ' selected' : ''}>${esc(x.gregorien)}</option>`; }).join('')}</select><p class="im-aide"><b id="imHegire">${esc(D.dates(f.date, langue, u).hegire)}</b><br>${esc(u.dateHegireAide)}</p>
       <p class="im-q">${esc(u.creer.duree)}</p>${choix('duree', [10, 15, 20].map(n => [n, N.pluriel(langue, u.minutes, n)]), f.duree)}
       <p class="im-q">${esc(u.creer.public)}</p>${choix('public', Object.entries(u.publics), f.public)}
       <label class="im-q" for="imLangue">${esc(u.creer.langue)}</label><select id="imLangue" name="lang">${N.offertes(false).filter(l => N.disponible('imam', l) === l).map(l => `<option value="${l}"${l === f.lang ? ' selected' : ''}>${esc(L.langues[l])}</option>`).join('')}</select>
       <label class="im-q" for="imContexte">${esc(u.creer.contexte)}</label><textarea id="imContexte" name="contexte" rows="2" maxlength="600" dir="auto" placeholder="${esc(u.creer.contexteExemple)}">${esc(f.contexte)}</textarea><p class="im-aide">${esc(u.creer.contexteAide)}</p>
       <button class="im-or" type="submit">${I.plume}${esc(u.creer.ecrire)}</button></form>`);
     const e = $('.im-forme'), lire = () => { const x = Object.fromEntries(new FormData(e)); noter({ forme: { ...x, duree: +x.duree, theme: garde.forme?.theme && u.themes[garde.forme.theme] === x.sujet.trim() ? garde.forme.theme : Object.keys(u.themes).find(k => u.themes[k] === x.sujet.trim()) || '' } }); return garde.forme; };
+    $('#imDate').addEventListener('change', x => { $('#imHegire').textContent = D.dates(x.target.value, langue, u).hegire; });
     e.addEventListener('input', lire); e.addEventListener('submit', async x => {
       x.preventDefault(); const o = lire(); if (!o.sujet.trim()) { toast(u.creer.vide); $('#imSujet').focus(); return; }
       if (navigator.onLine === false) return toast(u.erreurs.horsLigne); if (await window.NourAccount?.needed?.()) { fermer(); return; }

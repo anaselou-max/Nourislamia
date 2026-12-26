@@ -102,9 +102,10 @@ body{color:#161D1C;font:400 1rem/1.55 var(--read);orphans:3;widows:3}
 .pr h2 span{font:400 .7rem/1.4 var(--ui);color:#4B5A56}
 .pr h3{margin:5mm 0 1.5mm;font:600 .82rem/1.4 var(--ui);color:#7A5E24;break-after:avoid}
 .pr-k2{break-before:page}
-.pr p.t{margin-top:2.8mm;text-align:start}
-.pr h3+p.t{margin-top:0}
-.pr-c{margin:3.2mm 0;padding-inline-start:4.5mm;border-inline-start:.7mm solid #B08D45;break-inside:avoid}
+.pr p.t{margin-top:1.4mm;padding-top:1.4mm;text-align:start}
+.pr p.an{break-after:avoid}
+.pr h3+p.t{margin-top:0;padding-top:0}
+.pr-c{margin:1.6mm 0 3.2mm;padding:1.6mm 0 0;padding-inline-start:4.5mm;border-inline-start:.7mm solid #B08D45;break-inside:avoid}
 .pr-c.long{break-inside:auto}
 .pr-c .ar{font:400 1.42rem/1.78 var(--naskh);text-align:right;color:#0A0A0A}
 .pr-c.v .ar{font:400 1.5rem/1.95 var(--mushaf)}
@@ -113,22 +114,24 @@ body{color:#161D1C;font:400 1rem/1.55 var(--read);orphans:3;widows:3}
 .pr-c .l{margin-top:.8mm;font:400 .66rem/1.5 var(--ui);color:#4B5A56}
 .pr-c.d{border-inline-start-color:#32665C}
 .pr-pause{margin:6mm 0 0;padding:3mm 6mm;border-radius:2.5mm;background:#EEF1EC;font:600 .84rem/1.5 var(--ui);color:#264F47;text-align:center;break-inside:avoid}
-.pr-refs{margin-top:10mm;font-size:.72rem}
+.pr-refs{margin-top:7mm;font-size:.72rem}
 .pr-refs ol{list-style:none;padding:0}
-.pr-refs li{padding:1.5mm 0;border-bottom:.2mm solid #D9D3C4;break-inside:avoid;line-height:1.45}
+.pr-refs li{padding:1.1mm 0;border-bottom:.2mm solid #D9D3C4;break-inside:avoid;line-height:1.45}
 .pr-refs b{font-weight:600}
 .pr-refs .ch{margin-top:.8mm;font:400 .98rem/1.6 var(--naskh);text-align:right;color:#33403D}
-.pr-refs>p{margin-top:5mm;line-height:1.65;color:#33403D}
-.pr-fin{margin-top:6mm;break-inside:avoid;text-align:center;font:400 .66rem/1.6 var(--ui);color:#4B5A56}
-.pr-fin img{display:block;width:9mm;height:9mm;margin:0 auto 2mm}
+.pr-fin{display:flex;align-items:center;gap:4mm;margin-top:5mm;break-inside:avoid;font-size:.72rem;line-height:1.6;color:#33403D}
+.pr-fin img{flex:none;display:block;width:9mm;height:9mm}
+.pr-refs li:last-child{break-after:avoid}
+.pr:is(:lang(ar),:lang(fa)) p.t{font-size:1.24rem;line-height:1.8}
 .pr:lang(ur){line-height:2.15}
+.pr:lang(ur) p.t{font-size:1.12rem}
 @media screen{html{font-size:17px}.pr{padding:24px 20px 48px}}`;
 
 export function documentPreche({ p, refs, F, u, lang = p.lang, css = '', entete = '', rosace = '', imprimer = false }) {
   const L = N(), rtl = L.rtl(lang), D = duree(p, refs, F, u), K = derouler(p, refs, F), j = dates(p.date, lang, u), min = s => L.pluriel(lang, u.minutes, minutes(s));
   const arabe = (t, c = '') => `<p class="ar" lang="ar" dir="rtl">${esc(t)}</p>${c}`;
   const bloc = b => {
-    if (b.k === 'texte') return `<p class="t">${esc(b.x)}</p>`;
+    if (b.k === 'texte') return `<p class="t${/[:：]\s*$/.test(b.x) ? ' an' : ''}">${esc(b.x)}</p>`;
     if (b.k === 'v') { const s = sensVerset(b.r, b.r.langue), ar = arabeVerset(b.r); return `<div class="pr-c v${ar.length + s.length > 1500 ? ' long' : ''}">${arabe(ar)}${lang === 'ar' ? '' : `<p class="s"${b.r.langue === lang ? '' : ` lang="${b.r.langue}" dir="${L.rtl(b.r.langue) ? 'rtl' : 'ltr'}"`}>${esc(s)}</p>`}<p class="l">${esc(lieu(b, lang, u))}</p></div>`; }
     const t = b.k === 'h' ? b.r.t : b.f.t, s = lang === 'ar' ? '' : b.k === 'h' ? b.sens : u.formules[b.ref];
     return `<div class="pr-c ${b.k}${t.length + (s || '').length > 1500 ? ' long' : ''}">${arabe(b.k === 'h' ? `« ${t} »` : t)}${s ? `<p class="s${b.fixe ? ' petit' : ''}">${esc(s)}</p>` : ''}<p class="l">${esc(lieu(b, lang, u))}</p></div>`;
@@ -141,8 +144,8 @@ export function documentPreche({ p, refs, F, u, lang = p.lang, css = '', entete 
 <div class="pr-titre"><small>${esc(u.precheVendredi)}</small><h1 dir="auto">${esc(p.titre)}</h1><p>${esc(n(u.dureeEstimee, { d: min(D.total) }))}</p></div>
 ${p.valide ? '' : `<p class="pr-avis">${esc(u.brouillonPdf)}</p>`}
 <main>${K.map(khutba).join('')}
-<section class="pr-refs"><h2>${esc(u.references)}</h2><ol>${toutes.map(reference).join('')}</ol><p>${esc(u.notePdf)}</p></section></main>
-<footer class="pr-fin"><img src="${rosace}" alt="" width="512" height="512">Nour Islamia</footer></div>${imprimer ? '<script>onload=()=>document.fonts.ready.then(()=>setTimeout(()=>print(),500))<\/script>' : ''}</body></html>`;
+<section class="pr-refs"><h2>${esc(u.references)}</h2><ol>${toutes.map(reference).join('')}</ol></section></main>
+<footer class="pr-fin"><img src="${rosace}" alt="" width="512" height="512"><p>${esc(u.notePdf)}</p></footer></div>${imprimer ? '<script>onload=()=>document.fonts.ready.then(()=>setTimeout(()=>print(),500))<\/script>' : ''}</body></html>`;
 }
 // Le même prêche en texte simple, pour le partager
 export function texteSimple({ p, refs, F, u, lang = p.lang }) {
