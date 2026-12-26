@@ -434,7 +434,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     const b = e.target.closest('[data-cr]'), v = e.target.closest('.cr-v'); if (v && !b) { if (e.target.closest('.cr-note')) return; if (!getSelection().toString()) { choisir(+v.dataset.v, true); lireAilleurs(+v.dataset.v); } return; } if (!b) return;
     const faire = { fermer, relancer: demarrer, ouvrir: () => ouvrir(), debut: () => ouvrir(1), suivante: () => livre.tourner(1), precedente: () => livre.tourner(-1), masquer: () => panneau(''),
       sourates: () => panneau(vue === 'sourates' ? '' : 'sourates'), traduire: () => panneau(vue === 'traduire' ? '' : 'traduire'), savants: () => panneau(vue === 'savants' ? '' : 'savants', sourates()[0]),
-      taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), edition: () => { noter({ l: b.dataset.l }); $('.cr-outils').innerHTML = ''; editionChangee(); return traduction(); }, encoretrad: traduction, encoresavants: () => savants(E.savant), ...gestesSon(b) }[b.dataset.cr];
+      taille: () => { haut = !haut; placerPanneau(); }, verset: () => choisir(+b.dataset.v, true), page: () => aller(+b.dataset.p), expliquer: () => panneau('savants', +b.dataset.s), citation: () => citer(b), edition: () => { noter({ l: b.dataset.l, pour: langue }); $('.cr-outils').innerHTML = ''; editionChangee(); return traduction(); }, encoretrad: traduction, encoresavants: () => savants(E.savant), ...gestesSon(b) }[b.dataset.cr];
     if (faire) Promise.resolve(faire()).catch(() => {});
   });
 
@@ -472,7 +472,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
   }
 
   // ── Traduction de la page ──
-  const editions = () => Object.keys(index.traductions), langueTrad = () => [garder.l, N.LANGUES[langue].coran].find(x => index.traductions[x]);      // le choix du lecteur, sinon l'édition de sa langue
+  const editions = () => Object.keys(index.traductions), langueTrad = () => [garder.pour === langue && garder.l, N.LANGUES[langue].coran].find(x => index.traductions[x]);      // l'édition de la langue de l'app ; un autre choix ne vaut que tant que cette langue ne change pas
   // Aucune édition autorisée dans cette langue : on le dit, et le lecteur choisit
   function sansEdition() {
     const proches = [...new Set([...N.LANGUES[langue].secours, 'en', 'ar'])].filter(x => index.traductions[x]), dehors = N.LANGUES[langue].consulter, l = L.langues[langue];
@@ -484,7 +484,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '' 
     if (!$('.cr-outils select')) {
       const tri = editions().map(k => [k, nomEdition(k, L, langue)]).sort((a, b) => (langueEd(b[0]) === langue) - (langueEd(a[0]) === langue) || a[1].localeCompare(b[1], N.LANGUES[langue].loc));
       $('.cr-outils').innerHTML = `<label class="cr-choix"><span class="cr-cache">${esc(t.langue)}</span><b aria-hidden="true"></b><select>${l ? '' : `<option value="" selected disabled>${esc(t.langue)}</option>`}${tri.map(([k, n]) => `<option value="${k}"${k === l ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>`;
-      $('.cr-outils select').onchange = e => { noter({ l: e.target.value }); editionChangee(); traduction(); };
+      $('.cr-outils select').onchange = e => { noter({ l: e.target.value, pour: langue }); editionChangee(); traduction(); };
     }
     $('.cr-choix b').textContent = l ? nomCourt(l, L, langue) : t.langue; titreVisible();  // le nom seul ; la liste donne aussi l'écriture d'origine
     if (!l) { corps.innerHTML = sansEdition(); corps.scrollTop = 0; return; }

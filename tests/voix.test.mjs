@@ -52,3 +52,7 @@ test('les éditions lues en direct attendent le sommaire : le registre des voix 
   const { readFile } = await import('node:fs/promises'), code = await readFile(new URL('../coran.js', import.meta.url), 'utf8');
   assert.match(code, /const sons = .*Promise\.all\(\[lire\('voix\.json'\), donnees\(\)\]\).*ajouterDirectes\(\)/);
 });
+test('la traduction du Coran suit la langue de l\'app : un autre choix est noté avec la langue où il a été fait', async () => {
+  const { readFile } = await import('node:fs/promises'), code = await readFile(new URL('../coran.js', import.meta.url), 'utf8');
+  assert.match(code, /langueTrad = \(\) => \[garder\.pour === langue && garder\.l, N\.LANGUES\[langue\]\.coran\]/); assert.equal((code.match(/noter\(\{ l: /g) || []).length, (code.match(/noter\(\{ l: [^}]+, pour: langue \}\)/g) || []).length);
+});
