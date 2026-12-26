@@ -116,11 +116,13 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entre
     R.innerHTML = `<p class="ap-etat" role="status">${esc(L.attente)}</p>`; R.classList.add('vu');
     try { const [p] = await Promise.all([preparer(choisie), new Promise((ok, non) => { if (document.querySelector('link[href$="arabe.css"]')) return ok(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL('arabe.css', BASE).href; l.onload = ok; l.onerror = () => { l.remove(); non(new Error('arabe.css')); }; document.head.append(l); }), document.fonts.load('32px "Naskh"', 'بَ').catch(() => {})]); d = p.d; u = p.t; } catch (e) { panne(demarrer); return entree.pret(); }
     if (fini) return; if (garder.faites?.length) retenir(garder.faites, true);      // leçons finies avant les révisions : leurs lettres sont à revoir dès aujourd'hui
-    for (const p of entree.suite.splice(0)) {        // page rechargée : les vues d'avant reprennent leur place
+    let coupe = null; for (const p of entree.suite.splice(0)) {        // page rechargée : les vues d'avant reprennent leur place
       if (!Parcours.a(p)) continue; const v = pile.at(-1);
       if (!p.d.e) { pile.push({ ...p.d.x, pas: p }); p.defaire = defaire; }
+      else if (v.k === 'jour') coupe ||= p;        // les révisions déjà jugées ne se refont pas : la séance reprend avec celles qui restent
       else if (v.v === 'lecon') { const n = (v.etapes ||= []).push(p); p.defaire = () => { v.etapes.pop(); v.i = Math.max(0, (v.i || n) - 1); montrer(true); }; }
     }
+    if (coupe) Parcours.retirer(coupe);
     R.innerHTML = `<header class="ap-haut">${Parcours.bouton(esc(L.retour), 'data-ap="reculer"')}<h1></h1><button class="ap-b" data-ap="fermer" aria-label="${esc(L.fermer)}">${I.fermer}</button></header><main class="ap-page" tabindex="-1"></main>`;
     await montrer(); entree.pret();
   }

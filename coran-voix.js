@@ -110,7 +110,7 @@ export function motEntendu(segments, ms, combien) {
 export function creerSuiveur({ audio, verset, combien, montrer, chercher = minutage }) {
   let battement = 0, r = -1, vu = 0, segments = null, n = 0;
   const oublier = () => { clearInterval(battement); battement = 0; const de = r, avait = vu; r = -1; vu = 0; segments = null; if (avait) montrer(de, 0); };
-  const battre = () => { const i = motEntendu(segments, audio.currentTime * 1000, n); if (i !== vu && i) { vu = i; montrer(r, i); } };
+  const battre = () => { n ||= combien(r); const i = motEntendu(segments, audio.currentTime * 1000, n); if (i !== vu && i) { vu = i; montrer(r, i); } };
   return {
     sur(e) {
       const recite = e.r >= 0 && e.genre === 'ar' && !e.basmala, reste = recite && e.r === r && (e.etat === 'pause' || e.etat === 'charge');

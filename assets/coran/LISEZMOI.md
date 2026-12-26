@@ -62,5 +62,5 @@ Fabrication : `outils/coran/construire.mjs` (texte) et `outils/coran/traductions
 ## Mots suivis pendant la récitation
 
 - Les minutages viennent de l'API publique de Quran Foundation (`api.quran.com`, récitation 6, Al-Husary), demandés verset par verset au moment de l'écoute. Ils ne sont jamais copiés dans ce dépôt.
-- Contrôle du 26/12/2026 sur les 6 236 versets : pour 6 230, le compte des mots est celui de notre mushaf. Pour les six autres (2:181, 8:6, 12:1, 13:37, 15:1, 15:7), l'app n'éclaire aucun mot, seulement le verset entier. De même sans réseau ou si la réponse est mal formée.
+- Contrôle du 26/12/2026 sur les 6 236 versets : pour 6 230, le compte des mots est celui de notre mushaf. Pour les six autres (2:181, 8:6, 12:1, 13:37, 15:1, 15:7), l'app n'éclaire aucun mot, seulement le verset entier. De même sans réseau ou si la réponse est mal formée, et sur le livre à plat (animations réduites, « Affichage léger »).
 - L'exactitude du moment, mot par mot, dépend de cette source : seul le compte des mots a été contrôlé, aucune personne ne l'a écoutée.

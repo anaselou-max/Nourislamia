@@ -686,7 +686,7 @@ export function creerVitrine(toile, { relief, matieres = {}, HC, pixels = 2, con
     const t = img ? new Texture(img) : new DataTexture(new Uint8Array([...gris, 255]), 1, 1); textures.push(t);
     Object.assign(t, { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, anisotropy: aniso, magFilter: LinearFilter, minFilter: img ? LinearMipmapLinearFilter : LinearFilter, generateMipmaps: !!img }); t.needsUpdate = true; return t;
   };
-  const commun = { lumiere: { value: LUMIERE }, reflet: { value: new Vector2() } }, h = HC / 1000, L = 1 + DEBORD, HT = h + 2 * DEBORD;
+  const commun = { lumiere: { value: LUMIERE }, reflet: { value: new Vector2() }, soir: { value: new Vector3(1, 1, 1) } }, h = HC / 1000, L = 1 + DEBORD, HT = h + 2 * DEBORD;
   const peau = motif(matieres.plat, [38, 56, 45]), or = motif(matieres.or, [128, 128, 128]), papiers = motif(matieres.tranche, [204, 190, 168]), dessin = motif(relief);
   const matiere = (fragment, uniforms) => new ShaderMaterial({ defines: { VITRINE: 1 }, vertexShader: SOMMET, fragmentShader: COMMUN + fragment, uniforms: { ...commun, ...uniforms } });
   const cuir = (orne, l) => matiere(CUIR, { relief: { value: dessin }, peau: { value: peau }, feuille: { value: or }, taille: { value: new Vector2(l, HT) }, orne: { value: orne } });

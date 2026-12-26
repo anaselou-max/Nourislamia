@@ -123,7 +123,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Fiche « Coran & Tafsir » : le livre en miniature, en tête, ouvre le lecteur ; le refermer ramène à la fiche. Demande du 25/12/2026 : ce livre pivote doucement de gauche à droite en 3D (`creerVitrine`, `scene/livre.js`), avec exactement le cuir et la lumière du lecteur ; un vert plus clair et un cuir malachite veiné ont été refusés. Image fixe d'attente tirée par `outils/coran/miniature.mjs`, gardée seule si les animations sont réduites ou la 3D impossible. « Poser une question » reste collé en bas de l'écran dans toutes les fiches.
 - Accueil : présentation, titres et descriptions des thèmes en noir (`--noir`), à sa demande.
 - Zones tactiles de 44 px minimum. Arabe, ourdou et persan se lisent de droite à gauche. Tout nouveau texte existe dans toutes les langues complètes.
-- Sous « Taille du texte » (26/12/2026) : « Lecture facile » (lettres, mots et lignes espacés) et « Affichage léger » (`nourLeger` : photographies à la place de toute 3D). Une nouvelle 3D doit respecter ce choix.
+- Sous « Taille du texte » (26/12/2026) : « Lecture facile » (mots et lignes espacés, jamais les lettres : cela couperait l'arabe) et « Affichage léger » (`nourLeger` : photographies à la place de toute 3D). Une nouvelle 3D doit respecter ce choix.
 - Pas de fenêtre système (`prompt`, `confirm`) dans les parcours de l'app.
 
 ## Vérifier et publier

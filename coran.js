@@ -195,9 +195,9 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
     peindre(pc, cle, k, clair?.page === cle && clair.versets); ctx.drawImage(page, x, y, a.l, a.h);
   };
   function tracer() {
-    ctx.setTransform(pixels, 0, 0, pixels, 0, 0); ctx.fillStyle = PAPIER; ctx.fillRect(0, 0, l, ht);
+    ctx.setTransform(pixels, 0, 0, pixels, 0, 0); const nuit = E.R.classList.contains('nuit'); ctx.fillStyle = nuit ? '#1A1815' : '#E9E4D9'; ctx.fillRect(0, 0, l, ht);
     const a = place(), n = double && ouvert ? 2 : 1, pierre = matieres?.travertin;
-    if (pierre) { const w = Math.max(l, ht * .75, a.l * 2.25), v = w / .75; ctx.drawImage(pierre, (l - w) / 2, (ht - v) / 2, w, v); if (E.R.classList.contains('nuit')) { ctx.fillStyle = 'rgba(16,14,11,.82)'; ctx.fillRect(0, 0, l, ht); } }
+    if (pierre) { const w = Math.max(l, ht * .75, a.l * 2.25), v = w / .75; ctx.drawImage(pierre, (l - w) / 2, (ht - v) / 2, w, v); if (nuit) { ctx.fillStyle = 'rgba(16,14,11,.82)'; ctx.fillRect(0, 0, l, ht); } }
     ctx.save(); ctx.shadowColor = 'rgba(66,52,36,.38)'; ctx.shadowBlur = 34 * pixels; ctx.shadowOffsetX = 8 * pixels; ctx.shadowOffsetY = 14 * pixels; ctx.fillStyle = '#103D35'; ctx.fillRect(a.x - 4, a.y - 4, a.l * n + 8, a.h + 8); ctx.restore();
     if (!ouvert) return montrerPage('couverture', a.x, a.y, a);
     pages().forEach((q, i) => montrerPage(q, a.x + (n === 2 && !i ? a.l : 0), a.y, a));
@@ -240,7 +240,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
 
   function fermer() {
     if (fini) return; fini = true;
-    Parcours.retirer(porte.pas); porte.pret(); removeEventListener('keydown', touche, true); observateur?.disconnect(); arretSavants?.abort(); vie?.abort(); son.arreter();
+    Parcours.retirer(porte.pas); porte.pret(); removeEventListener('keydown', touche, true); observateur?.disconnect(); arretSavants?.abort(); vie?.abort(); son.arreter(); suiveur.arreter();
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); if (teinte) teinte.content = couleur;
     setTimeout(() => { livre?.dispose(); R.remove(); E = null; }, 260);
     (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
@@ -257,7 +257,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   // ── Ossature ──
   async function demarrer() {
     vie?.abort(); vie = new AbortController();
-    R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:#536460">${esc(t.attente)}</p>`; R.classList.add('vu');
+    R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:var(--ink-2)">${esc(t.attente)}</p>`; R.classList.add('vu');
     let cible = null;
     try { await preparer(langue); if (ou) { cible = situerPassage(ou).r; page = pageDe(cible); } await Promise.all([bloc('texte', page), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
     if (fini) return; E.matieres = await matieres();
@@ -290,7 +290,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   }
   function panne(e) {
     if (fini) return; console.error('[coran]', e); porte.pret(); if (pasPanneaux[0]) Parcours.retirer(pasPanneaux[0]); pasPanneaux = []; if (pasLivre && pasLivre !== porte.pas) Parcours.retirer(pasLivre); pasLivre = null;
-    livre?.dispose(); livre = toile = null; observateur?.disconnect(); arretSavants?.abort(); son.arreter(); vue = ''; choisi = -1; E.ouvre = 0; E.son = null; R.className = 'cr vu';
+    livre?.dispose(); livre = toile = null; observateur?.disconnect(); arretSavants?.abort(); son.arreter(); vue = ''; choisi = -1; E.ouvre = 0; E.son = null; R.className = 'cr vu'; fond();
     R.innerHTML = `<div class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;padding:32px;text-align:center"><p>${esc(e.altere ? t.altere : t.panne)}</p><button data-cr="relancer" style="min-height:48px;padding:0 22px;border:0;border-radius:10px;background:#32665C;color:#fff">${esc(t.encore)}</button><button data-cr="fermer" style="min-height:44px;padding:0 16px;border:0;background:none">${esc(t.fermer)}</button></div>`;
     $('button').focus();
   }
