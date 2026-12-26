@@ -137,7 +137,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
 
   // ── ENTRÉE ── la salle prend sa profondeur (salle.js)
   // Deux prises de vue de la même salle, en hauteur et en largeur ; vise : ce qui reste immobile et au milieu
-  const VUES_ENTREE = { hauteur: { f: 'mosquee', ratio: 16 / 9, vise: [.6, .56] }, largeur: { f: 'mosquee-large', ratio: 9 / 16, vise: [.55, .5], droite: true } };
+  const VUES_ENTREE = { hauteur: { f: 'mosquee', ratio: 3227 / 1500, vise: [.6, .6], pied: .652, marche: [.648, .019] }, largeur: { f: 'mosquee-large', ratio: 9 / 16, vise: [.55, .5], droite: true, marche: [.828, .05] } };
   async function seuil() {
     const V = VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur'], RATIO = V.ratio, VISE = V.vise;
     R.innerHTML = `<div class="im-seuil"><div class="im-photo"><div><img class="leger" src="${new URL(`assets/imam/photos/${V.f}-leger.webp`, BASE)}" alt=""></div></div>
@@ -145,18 +145,18 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
       <div class="im-entree"><span class="im-pour">${esc(u.seuil.pour)}</span><h1>${esc(u.titre)}</h1><p>${esc(u.seuil.phrase)}</p>${langue === choisie ? '' : `<p class="im-petit" lang="${choisie}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<button class="im-or" data-im="entrer">${esc(u.seuil.entrer)}${I.suite}</button></div></div>`;
     const S0 = $('.im-seuil'), photo = $('.im-photo'), plan = photo.firstChild, vie = new AbortController(), s = { signal: vie.signal }; let place, moteur = null, id = 0, debut = 0, avant = 0, main = null, geste = performance.now();
     const cam = { x: 0, y: 0, z: 0 }, tire = { x: 0, y: 0 }, penche = { x: 0, y: 0, a: null, b: null };
-    const poser = () => { const l = photo.clientWidth, h = photo.clientHeight, W = Math.max(l, h / RATIO), H = W * RATIO; place = { W, H }; plan.style.cssText = `left:${V.droite ? l - W : borne(l / 2 - VISE[0] * W, l - W, 0)}px;top:${borne(h / 2 - VISE[1] * H, h - H, 0)}px;width:${W}px;height:${H}px`; if (moteur) rendre(); };
+    const poser = () => { const l = photo.clientWidth, h = photo.clientHeight, W = Math.max(l, h / RATIO), H = W * RATIO; place = { W, H }; plan.style.cssText = `left:${V.droite ? l - W : borne(l / 2 - VISE[0] * W, l - W, 0)}px;top:${borne(V.pied ? $('.im-entree').offsetTop - V.pied * H : h / 2 - VISE[1] * H, h - H, 0)}px;width:${W}px;height:${H}px`; if (moteur) rendre(); };
     const rendre = () => { const l = Math.min(2200, Math.round(place.W * Math.min(devicePixelRatio || 1, 2))); moteur.dessiner(cam, l, Math.round(l * RATIO)); };
     function boucle(t) {
       id = 0; if (!moteur || !S0.isConnected || document.hidden) { avant = 0; return; }
       const dt = avant ? Math.min(60, t - avant) : 16; avant = t; debut ||= t; const age = (t - debut) / 1000, repos = !main && t - geste > 16e3, vague = borne(age / 3, 0, 1) * (repos ? 0 : 1), k = 1 - Math.exp(-dt / 130);
       if (!main) { const m = Math.exp(-dt / 900); tire.x *= m; tire.y *= m; }
-      cam.x += (tire.x + penche.x + Math.sin(age * .55) * .013 * vague - cam.x) * k; cam.y += (tire.y + penche.y + Math.sin(age * .41 + 1) * .006 * vague - cam.y) * k; cam.z = .12 * (1 - (1 - borne(age / 4.5, 0, 1)) ** 3); rendre();
+      cam.x += (tire.x + penche.x + Math.sin(age * .55) * .019 * vague - cam.x) * k; cam.y += (tire.y + penche.y + Math.sin(age * .41 + 1) * .008 * vague - cam.y) * k; cam.z = .16 * (1 - (1 - borne(age / 4.5, 0, 1)) ** 3); rendre();
       if (repos && Math.abs(cam.x - penche.x) + Math.abs(cam.y - penche.y) < .0012) avant = 0; else id = requestAnimationFrame(boucle);
     }
     const reveiller = () => { geste = performance.now(); if (moteur && !id) id = requestAnimationFrame(boucle); }, doux = (v, m) => m * Math.tanh(v / m);
     S0.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; main = { i: e.pointerId, x: e.clientX, y: e.clientY, a: tire.x, b: tire.y }; reveiller(); }, s);
-    addEventListener('pointermove', e => { if (main?.i !== e.pointerId) return; tire.x = doux(main.a + (e.clientX - main.x) / photo.clientWidth * .13, .05); tire.y = doux(main.b + (e.clientY - main.y) / photo.clientWidth * .09, .027); reveiller(); }, s);
+    addEventListener('pointermove', e => { if (main?.i !== e.pointerId) return; tire.x = doux(main.a + (e.clientX - main.x) / photo.clientWidth * .16, .064); tire.y = doux(main.b + (e.clientY - main.y) / photo.clientWidth * .1, .032); reveiller(); }, s);
     for (const n of ['pointerup', 'pointercancel']) addEventListener(n, e => { if (main?.i === e.pointerId) { main = null; reveiller(); } }, s);
     if (!calme && typeof DeviceOrientationEvent !== 'undefined' && !DeviceOrientationEvent.requestPermission) addEventListener('deviceorientation', e => {
       if (e.gamma == null || !moteur) return; const droit = !(screen.orientation?.angle % 180), g = droit ? e.gamma : e.beta, b = droit ? e.beta : e.gamma; penche.a ??= g; penche.b ??= b; penche.a += (g - penche.a) * .01; penche.b += (b - penche.b) * .01;
@@ -166,7 +166,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     quitterVue = () => { vie.abort(); cancelAnimationFrame(id); moteur?.dispose?.(); moteur = null; }; poser();
     const net = await image(`photos/${V.f}.webp`).catch(() => null); if (!net || !S0.isConnected) return; const i = net.cloneNode(); i.className = 'net'; plan.append(i); requestAnimationFrame(() => i.classList.add('la'));
     if (calme) return; const [m, ...c] = await Promise.all([import(new URL('salle.js', BASE).href), ...['salle', 'objets', 'loin', 'pres'].map(n => image(`relief/${V.f}-${n}.webp`))]).catch(() => []); if (!m || !S0.isConnected) return;
-    moteur = m.creerSalle(c, VISE); if (!moteur) return; rendre(); plan.append(moteur.toile); reveiller();
+    moteur = m.creerSalle(c, VISE, V.marche); if (!moteur) return; rendre(); plan.append(moteur.toile); reveiller();
   }
 
   // ── ACCUEIL ──

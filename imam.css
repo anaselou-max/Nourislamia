@@ -40,39 +40,52 @@
 .im-lien svg{width:18px;height:18px}
 .im-ib{display:grid;place-content:center;width:44px;height:44px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);color:var(--accent)}
 
-/* Entrée */
-.im-seuil{position:absolute;inset:0;overflow:hidden;background:#0D0C0E;touch-action:none}
-/* La salle remplit l'écran ; son tapis sombre se fond dans le bas, où se lit le texte */
-.im-photo{position:absolute;inset:0 0 11%;overflow:hidden;-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
+/* Entrée : la salle remplit l'écran, son sol de marbre blanc descend jusqu'en bas et porte le texte */
+.im-seuil{position:absolute;inset:0;overflow:hidden;background:#E9E6E1;touch-action:none}
+.im-photo{position:absolute;inset:0;overflow:hidden}
 .im-photo>div{position:absolute}
 .im-photo :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none}
 .im-photo .leger{filter:blur(5px)}
 .im-photo .net{opacity:0;transition:opacity .6s}
 .im-photo .net.la{opacity:1}
 .im-b.clair{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);inset-inline-end:10px;z-index:2;justify-content:center;width:46px;height:46px;border-radius:50%;background:rgba(255,254,252,.88);box-shadow:0 1px 6px rgba(60,45,15,.25)}
-.im-entree{position:absolute;inset:auto 0 0;display:grid;justify-items:center;gap:7px;padding:64px 22px calc(env(safe-area-inset-bottom,0px) + 24px);text-align:center;isolation:isolate}
-.im-entree::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent,rgba(13,12,14,.82) 38%,#0D0C0E 80%)}
-.im-pour{padding:4px 14px;border:1px solid #C9A862;border-radius:99px;background:rgba(13,12,14,.55);font-size:.86rem;font-weight:500;color:#EBD6A4}
-.im-entree h1{font:500 min(2.35rem,11vw)/1.25 var(--kufi);word-spacing:var(--gap);color:#FFFDF8}
-.im-entree p{max-width:34ch;font-size:1.02rem;line-height:1.55;color:#E9E3D8;text-wrap:balance}
-.im-entree .im-petit{font-size:.88rem;color:#CFC7B8}
-.im-entree .im-or{min-width:min(300px,100%);margin-top:10px}
+.im-entree{position:absolute;inset:auto 0 0;display:grid;justify-items:center;gap:6px;padding:10px 20px calc(env(safe-area-inset-bottom,0px) + 26px);text-align:center;isolation:isolate}
+/* Une lumière douce sur le marbre, sous les mots */
+.im-entree::before{content:'';position:absolute;inset:-6% -12% -20%;z-index:-1;background:radial-gradient(closest-side,rgba(255,254,252,.6) 30%,rgba(255,254,252,.34) 65%,transparent)}
+.im-pour{display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:500;line-height:1.5;color:#6A4E17}
+.im-pour::before,.im-pour::after{content:'';flex:none;width:34px;height:1.5px;background:linear-gradient(90deg,transparent,#A67C2E)}
+.im-pour::after,.im[dir=rtl] .im-pour::before{transform:scaleX(-1)}
+.im[dir=rtl] .im-pour::after{transform:none}
+/* Le titre : du laiton poli incrusté dans le marbre */
+.im-entree h1{padding:.12em .1em .34em;margin:-.06em 0 -.24em;font:600 min(2.9rem,12.6vw)/1.22 var(--kufi);word-spacing:var(--gap);color:#7D5A1B;filter:drop-shadow(0 1px 0 #fff) drop-shadow(0 2px 3px rgba(90,62,16,.22))}
+@supports (background-clip:text) or (-webkit-background-clip:text){.im-entree h1{background:linear-gradient(168deg,#5E420F 8%,#94691F 32%,#A97D2D 46%,#6B4B12 60%,#8C6520 82%,#5E420F);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}}
+.im-entree p{max-width:42ch;font-size:1.03rem;font-weight:400;line-height:1.5;color:#1E1A14;text-wrap:balance}
+.im-entree .im-petit{font-size:.88rem;color:#4A4237}
+/* Le bouton : émail vert profond serti d'or, sa flèche dans une pastille d'or ; un reflet y passe de temps en temps */
+.im-entree .im-or{position:relative;overflow:hidden;gap:16px;width:min(100%,330px);min-height:64px;margin-top:12px;padding:8px 10px 8px 26px;border:2px solid #B88E3C;border-radius:99px;background:linear-gradient(180deg,#1F6153,#134438 55%,#0E362C);color:#FFFBF0;font-size:1.22rem;font-weight:500;letter-spacing:.01em;box-shadow:inset 0 0 0 2px #0C2F27,inset 0 0 0 3px rgba(226,194,122,.55),inset 0 12px 14px -8px rgba(255,255,255,.22),0 2px 3px rgba(40,30,10,.3),0 14px 26px -8px rgba(18,62,51,.55);transition:transform .16s,box-shadow .16s}
+.im[dir=rtl] .im-entree .im-or{padding:8px 26px 8px 10px}
+.im-entree .im-or>svg{width:44px;height:44px;margin-inline-start:auto;padding:11px;border-radius:50%;background:linear-gradient(150deg,#F3DDA2,#C79C46 55%,#A67A28);color:#12392F;box-shadow:inset 0 1px 1px rgba(255,255,255,.7),0 1px 3px rgba(0,0,0,.35)}
+.im-entree .im-or::before{content:'';width:18px;margin-inline-end:auto}
+.im-entree .im-or::after{content:'';position:absolute;inset:0 auto 0 -40%;width:34%;background:linear-gradient(90deg,transparent,rgba(255,246,214,.38),transparent);transform:skewX(-18deg);animation:im-reflet 5.5s ease-in-out 2.2s infinite}
+@media (hover:hover){.im-entree .im-or:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 2px #0C2F27,inset 0 0 0 3px rgba(226,194,122,.8),inset 0 12px 14px -8px rgba(255,255,255,.28),0 3px 4px rgba(40,30,10,.3),0 20px 32px -8px rgba(18,62,51,.6)}}
+.im-entree .im-or:active{transform:scale(.975);background:linear-gradient(180deg,#134438,#0E362C)}
+.im-entree .im-or:focus-visible{outline-offset:4px}
+@keyframes im-reflet{0%{left:-40%}24%,to{left:115%}}
 .im.vu .im-entree>*{animation:im-leve .8s cubic-bezier(.2,.7,.2,1) .35s backwards}
 .im.vu .im-entree>p{animation-delay:.5s}
 .im.vu .im-entree>.im-or{animation-delay:.65s}
 @keyframes im-leve{from{opacity:0;transform:translateY(18px)}}
-@media (min-width:760px) and (orientation:portrait){.im-entree h1{font-size:3.2rem}.im-entree p{max-width:60ch;font-size:1.15rem}}
+@media (max-height:620px) and (orientation:portrait){.im-entree{gap:3px;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 14px)}.im-entree h1{font-size:min(2.3rem,11vw)}.im-entree p{font-size:1rem;line-height:1.42}.im-entree .im-or{min-height:58px;margin-top:8px}.im-entree .im-or>svg{width:38px;height:38px;padding:9px}}
+@media (min-width:760px) and (orientation:portrait){.im-entree{gap:10px;padding-bottom:44px}.im-entree h1{font-size:4rem}.im-entree p{max-width:60ch;font-size:1.25rem}.im-pour{font-size:1.05rem}.im-entree .im-or{margin-top:16px}}
 /* En largeur, le texte se pose sur le mur libre, à droite du minbar, dans toutes les langues */
 @media (orientation:landscape){
-  .im-photo{bottom:0;-webkit-mask:none;mask:none}
-  .im-entree{inset:0 0 auto auto;width:max(27.5vw,48.9vh);height:78%;align-content:center;padding:20px max(2.4vw,16px)}
-  .im-entree::before{display:none}
-  .im-pour{background:rgba(255,254,252,.8);border-color:var(--or);color:var(--or-d)}
-  .im-entree h1{font-size:clamp(1.5rem,3.1vw,3.3rem);color:var(--noir)}
-  .im-entree p,.im-entree .im-petit{font-size:clamp(.92rem,1.3vw,1.2rem);color:var(--ink)}
-  .im-entree .im-or{min-width:min(260px,100%)}
+  .im-entree{inset:0 0 auto auto;width:max(27.5vw,48.9vh);height:78%;align-content:center;padding:20px max(2vw,14px)}
+  .im-entree::before{inset:8% -6% 4%;background:radial-gradient(closest-side,rgba(255,252,246,.42),transparent)}
+  .im-entree h1{font-size:clamp(1.6rem,3.5vw,3.9rem)}
+  .im-entree p,.im-entree .im-petit{font-size:clamp(.92rem,1.3vw,1.25rem)}
 }
-@media (orientation:landscape) and (max-height:560px){.im-entree{height:88%;gap:4px;padding-block:8px}.im-entree p{line-height:1.4}.im-entree .im-or{margin-top:4px}}
+@media (orientation:landscape) and (max-height:560px){.im-entree{height:88%;gap:3px;padding-block:8px}.im-entree p{line-height:1.36}.im-pour{white-space:nowrap;font-size:.86rem}.im-pour::before,.im-pour::after{display:none}.im-entree .im-or{min-height:52px;margin-top:4px;font-size:1.08rem}.im-entree .im-or>svg{width:34px;height:34px;padding:8px}}
+@media (prefers-reduced-motion:reduce){.im-entree .im-or::after{display:none}}
 
 /* Accueil */
 .im-jour{position:relative;display:grid;gap:12px;justify-items:center;padding:24px 18px;border:1.5px solid var(--or);border-radius:18px;background:var(--calme-im);box-shadow:inset 0 0 0 4px rgba(255,254,252,.9),inset 0 0 0 5px rgba(176,141,69,.35);text-align:center}
