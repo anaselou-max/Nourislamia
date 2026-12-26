@@ -1,0 +1,72 @@
+{
+ "intro": "Kur'an'ı ayet ayet ezberle, sonra unutmamak için doğru zamanda tekrar et.",
+ "choisir": "Ezberleyeceğimi seç",
+ "seance": "Dersime başla",
+ "plus": "Başka ayetler ezberle",
+ "nouveaux": {
+  "other": "{n} yeni ayet"
+ },
+ "revisions": {
+  "other": "Tekrar edilecek {n} ayet"
+ },
+ "versets": {
+  "other": "{n} ayet"
+ },
+ "bilan": {
+  "other": "{n} ayet okundu"
+ },
+ "fini": "Bugünlük tamam.",
+ "prochaine": "Sonraki tekrar: {d}",
+ "programme": "Programım",
+ "avance": "Ezberlenen: {n} / {m}",
+ "ajouter": "Bir sure seç",
+ "rythme": "Günlük yeni ayet sayısı",
+ "ecoutes": "Her ayet kaç kez dinlensin",
+ "compte": "İlerlememi hesabımda sakla",
+ "compteAide": "İlerlemen çevrimiçi saklanır ve diğer cihazlarında da bulunur. Dinî inancını ortaya koyabilir. Bu seçeneği kapatmak onu hesabından siler, bu telefondan silmez.",
+ "compteOk": "İlerleme kaydedildi.",
+ "compteNon": "Hesaba kaydedilemedi. İlerlemen bu cihazda duruyor.",
+ "compteSans": "Önce menüden hesabına giriş yap.",
+ "limite": "Uygulama okuyuşunu dinlemez. Seni düzeltebilecek birine de oku.",
+ "sansMemoire": "Bu tarayıcı ilerlemeni saklayamıyor.",
+ "chercher": "Sure ara",
+ "rien": "Sure bulunamadı.",
+ "courtes": "Başlangıç için",
+ "toutes": "Bütün sureler",
+ "duVerset": "Başlangıç ayeti",
+ "auVerset": "Bitiş ayeti",
+ "apprendre": "Bu ayetleri ezberle",
+ "connais": "Zaten ezberimde: tekrar et",
+ "ajoute": "Programına eklendi.",
+ "retirer": "Programımdan çıkar",
+ "retirerAide": "Bu ayetlerdeki ilerlemen silinecek.",
+ "retirerOui": "Çıkar",
+ "annuler": "Vazgeç",
+ "verset": "{n}. ayet",
+ "etapes": {
+  "ecouter": "Dinle ve tekrarla",
+  "cacher": "Oku: bazı kelimeler gizli",
+  "coeur": "Ezberden oku",
+  "enchainer": "İki ayeti art arda oku",
+  "reviser": "Bu ayeti ezberden oku"
+ },
+ "avant": "Önceki ayet",
+ "debut": "Surenin başı",
+ "toucher": "Görmek için gizli kelimeye dokun.",
+ "motCache": "Gizli kelime",
+ "indice": "Sonraki kelimeyi göster",
+ "montrer": "Kontrol et",
+ "continuer": "Devam et",
+ "question": "Okuyuşun nasıldı?",
+ "su": "Ezberimde",
+ "hesite": "Duraksadım",
+ "revoir": "Tekrar lazım",
+ "ecouter": "Dinle",
+ "arreter": "Dinlemeyi durdur",
+ "ecouteN": "Dinleme {n} / {m}",
+ "sens": "Anlamını gör",
+ "sansVoix": "Tilavet çalınamadı. Bağlantını kontrol et, sonra yeniden dene.",
+ "recitateur": "Tilavet: {n}",
+ "bravo": "Ders tamamlandı",
+ "accueil": "Programıma dön"
+}

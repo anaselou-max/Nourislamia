@@ -1,0 +1,72 @@
+{
+ "intro": "逐節背誦古蘭經，再在合適的時間複習，以免忘記。",
+ "choisir": "選擇要背誦的內容",
+ "seance": "開始今天的學習",
+ "plus": "再背幾節",
+ "nouveaux": {
+  "other": "{n} 節新經文"
+ },
+ "revisions": {
+  "other": "{n} 節待複習"
+ },
+ "versets": {
+  "other": "{n} 節"
+ },
+ "bilan": {
+  "other": "已誦讀 {n} 節"
+ },
+ "fini": "今天的進度完成了。",
+ "prochaine": "下次複習：{d}",
+ "programme": "我的計畫",
+ "avance": "已背會：{n} / {m}",
+ "ajouter": "選擇一章",
+ "rythme": "每天新學的節數",
+ "ecoutes": "每節收聽次數",
+ "compte": "將進度儲存在我的帳號中",
+ "compteAide": "進度會線上儲存，在你的其他裝置上也能看到。它可能會透露你的宗教信仰。關閉此選項會從你的帳號中刪除進度，但不會從這支手機上刪除。",
+ "compteOk": "進度已儲存。",
+ "compteNon": "未能儲存到帳號。你的進度仍在這台裝置上。",
+ "compteSans": "請先從選單登入你的帳號。",
+ "limite": "本應用程式不會聽你的誦讀。也請讀給能糾正你的人聽。",
+ "sansMemoire": "此瀏覽器無法儲存你的進度。",
+ "chercher": "搜尋章名",
+ "rien": "找不到相應的章。",
+ "courtes": "從這裡開始",
+ "toutes": "所有章",
+ "duVerset": "從第幾節",
+ "auVerset": "到第幾節",
+ "apprendre": "背誦這些經文",
+ "connais": "我已經會背：直接複習",
+ "ajoute": "已加入你的計畫。",
+ "retirer": "從我的計畫中移除",
+ "retirerAide": "你在這些經文上的進度將被刪除。",
+ "retirerOui": "移除",
+ "annuler": "取消",
+ "verset": "第 {n} 節",
+ "etapes": {
+  "ecouter": "聽並跟讀",
+  "cacher": "誦讀：部分詞語已隱藏",
+  "coeur": "憑記憶誦讀",
+  "enchainer": "連續誦讀這兩節",
+  "reviser": "憑記憶誦讀這一節"
+ },
+ "avant": "上一節",
+ "debut": "本章開頭",
+ "toucher": "輕觸隱藏的詞語即可查看。",
+ "motCache": "隱藏的詞語",
+ "indice": "顯示下一個詞",
+ "montrer": "核對",
+ "continuer": "繼續",
+ "question": "你誦讀得怎麼樣？",
+ "su": "會背了",
+ "hesite": "有些猶豫",
+ "revoir": "需再複習",
+ "ecouter": "收聽",
+ "arreter": "停止收聽",
+ "ecouteN": "第 {n} 遍，共 {m} 遍",
+ "sens": "查看含義",
+ "sansVoix": "無法播放誦讀。請檢查網路連線後重試。",
+ "recitateur": "誦讀：{n}",
+ "bravo": "學習完成",
+ "accueil": "返回我的計畫"
+}

@@ -1,0 +1,72 @@
+{
+ "intro": "逐节背诵古兰经，再在合适的时间复习，以免忘记。",
+ "choisir": "选择要背诵的内容",
+ "seance": "开始今天的学习",
+ "plus": "再背几节",
+ "nouveaux": {
+  "other": "{n} 节新经文"
+ },
+ "revisions": {
+  "other": "{n} 节待复习"
+ },
+ "versets": {
+  "other": "{n} 节"
+ },
+ "bilan": {
+  "other": "已诵读 {n} 节"
+ },
+ "fini": "今天的任务完成了。",
+ "prochaine": "下次复习：{d}",
+ "programme": "我的计划",
+ "avance": "已背会：{n} / {m}",
+ "ajouter": "选择一章",
+ "rythme": "每天新学的节数",
+ "ecoutes": "每节收听次数",
+ "compte": "将进度保存在我的账户中",
+ "compteAide": "进度会在线保存，在你的其他设备上也能看到。它可能会透露你的宗教信仰。关闭此选项会从你的账户中删除进度，但不会从这部手机上删除。",
+ "compteOk": "进度已保存。",
+ "compteNon": "未能保存到账户。你的进度仍在这台设备上。",
+ "compteSans": "请先从菜单登录你的账户。",
+ "limite": "本应用不会听你的诵读。也请读给能纠正你的人听。",
+ "sansMemoire": "此浏览器无法保存你的进度。",
+ "chercher": "搜索章名",
+ "rien": "未找到相应的章。",
+ "courtes": "从这里开始",
+ "toutes": "所有章",
+ "duVerset": "从第几节",
+ "auVerset": "到第几节",
+ "apprendre": "背诵这些经文",
+ "connais": "我已经会背：直接复习",
+ "ajoute": "已加入你的计划。",
+ "retirer": "从我的计划中移除",
+ "retirerAide": "你在这些经文上的进度将被删除。",
+ "retirerOui": "移除",
+ "annuler": "取消",
+ "verset": "第 {n} 节",
+ "etapes": {
+  "ecouter": "听并跟读",
+  "cacher": "诵读：部分词语已隐藏",
+  "coeur": "凭记忆诵读",
+  "enchainer": "连续诵读这两节",
+  "reviser": "凭记忆诵读这一节"
+ },
+ "avant": "上一节",
+ "debut": "本章开头",
+ "toucher": "轻触隐藏的词语即可查看。",
+ "motCache": "隐藏的词语",
+ "indice": "显示下一个词",
+ "montrer": "核对",
+ "continuer": "继续",
+ "question": "你诵读得怎么样？",
+ "su": "会背了",
+ "hesite": "有些犹豫",
+ "revoir": "需再复习",
+ "ecouter": "收听",
+ "arreter": "停止收听",
+ "ecouteN": "第 {n} 遍，共 {m} 遍",
+ "sens": "查看含义",
+ "sansVoix": "无法播放诵读。请检查网络连接后重试。",
+ "recitateur": "诵读：{n}",
+ "bravo": "学习完成",
+ "accueil": "返回我的计划"
+}

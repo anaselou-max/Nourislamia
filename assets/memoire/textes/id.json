@@ -1,0 +1,72 @@
+{
+ "intro": "Hafalkan Al-Qur'an ayat demi ayat, lalu murajaah pada waktu yang tepat agar tidak lupa.",
+ "choisir": "Pilih yang akan dihafal",
+ "seance": "Mulai sesi saya",
+ "plus": "Hafalkan ayat lain",
+ "nouveaux": {
+  "other": "{n} ayat baru"
+ },
+ "revisions": {
+  "other": "{n} ayat untuk murajaah"
+ },
+ "versets": {
+  "other": "{n} ayat"
+ },
+ "bilan": {
+  "other": "{n} ayat dibaca"
+ },
+ "fini": "Selesai untuk hari ini.",
+ "prochaine": "Murajaah berikutnya: {d}",
+ "programme": "Program saya",
+ "avance": "Sudah hafal: {n} dari {m}",
+ "ajouter": "Pilih surah",
+ "rythme": "Ayat baru per hari",
+ "ecoutes": "Berapa kali setiap ayat didengarkan",
+ "compte": "Simpan kemajuan saya di akun",
+ "compteAide": "Kemajuan Anda akan disimpan secara daring dan tersedia di perangkat Anda yang lain. Data ini dapat mengungkapkan keyakinan agama Anda. Mematikan pilihan ini menghapusnya dari akun, bukan dari ponsel ini.",
+ "compteOk": "Kemajuan tersimpan.",
+ "compteNon": "Penyimpanan ke akun gagal. Kemajuan Anda tetap ada di perangkat ini.",
+ "compteSans": "Masuk dulu ke akun Anda melalui menu.",
+ "limite": "Aplikasi ini tidak mendengarkan bacaan Anda. Setorkan juga bacaan Anda kepada orang yang mampu membetulkannya.",
+ "sansMemoire": "Peramban ini tidak dapat menyimpan kemajuan Anda.",
+ "chercher": "Cari surah",
+ "rien": "Surah tidak ditemukan.",
+ "courtes": "Untuk memulai",
+ "toutes": "Semua surah",
+ "duVerset": "Dari ayat",
+ "auVerset": "Sampai ayat",
+ "apprendre": "Hafalkan ayat-ayat ini",
+ "connais": "Sudah hafal: murajaah saja",
+ "ajoute": "Ditambahkan ke program Anda.",
+ "retirer": "Hapus dari program saya",
+ "retirerAide": "Kemajuan Anda pada ayat-ayat ini akan dihapus.",
+ "retirerOui": "Hapus",
+ "annuler": "Batal",
+ "verset": "Ayat {n}",
+ "etapes": {
+  "ecouter": "Dengarkan dan ulangi",
+  "cacher": "Bacalah: beberapa kata disembunyikan",
+  "coeur": "Bacalah dari hafalan",
+  "enchainer": "Bacalah kedua ayat secara berurutan",
+  "reviser": "Bacalah ayat ini dari hafalan"
+ },
+ "avant": "Ayat sebelumnya",
+ "debut": "Awal surah",
+ "toucher": "Sentuh kata yang tersembunyi untuk melihatnya.",
+ "motCache": "Kata tersembunyi",
+ "indice": "Tampilkan kata berikutnya",
+ "montrer": "Periksa",
+ "continuer": "Lanjutkan",
+ "question": "Bagaimana bacaan Anda?",
+ "su": "Sudah hafal",
+ "hesite": "Sempat ragu",
+ "revoir": "Perlu diulang",
+ "ecouter": "Dengarkan",
+ "arreter": "Hentikan",
+ "ecouteN": "Simakan {n} dari {m}",
+ "sens": "Lihat maknanya",
+ "sansVoix": "Bacaan tidak dapat diputar. Periksa koneksi Anda, lalu coba lagi.",
+ "recitateur": "Tilawah: {n}",
+ "bravo": "Sesi selesai",
+ "accueil": "Kembali ke program saya"
+}

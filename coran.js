@@ -171,6 +171,13 @@ export function citation(p, { langue, L }) {
   return lignes.flatMap((x, i) => (i ? [''] : []).concat(x.split('\n'))).map(x => (x ? '> ' + x : '>')).join('\n');
 }
 
+// Pour « Mémoriser » (memoire.js) : les sourates, la place d'un verset et son enregistrement
+export async function sommaire(langue) {
+  await Promise.all([donnees(), police(), noms(langue), sons().catch(() => {})]);
+  const situer = r => { const s = sourateDe(r); return { s, a: r - debuts[s - 1] + 1 }; };
+  return { sourates: index.sourates.map((s, i) => ({ n: i + 1, v: s.v, d: debuts[i], ar: s.n[0], ...nommer(i + 1, langue) })), situer, recitation: voix?.recitation, son: r => (voix ? piste(voix, 'ar', situer(r)) : null) };
+}
+
 // ── LIVRE À PLAT ── pour les appareils sans 3D et pour qui préfère moins de mouvement
 function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
   const ctx = toile.getContext('2d', { alpha: false }), page = document.createElement('canvas'), pc = page.getContext('2d', { alpha: false });

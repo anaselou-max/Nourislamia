@@ -1,0 +1,72 @@
+{
+ "intro": "Hafaz Al-Quran ayat demi ayat, kemudian ulang kaji pada masa yang sesuai supaya tidak lupa.",
+ "choisir": "Pilih apa yang hendak dihafaz",
+ "seance": "Mulakan sesi saya",
+ "plus": "Hafaz ayat lain",
+ "nouveaux": {
+  "other": "{n} ayat baharu"
+ },
+ "revisions": {
+  "other": "{n} ayat untuk diulang"
+ },
+ "versets": {
+  "other": "{n} ayat"
+ },
+ "bilan": {
+  "other": "{n} ayat dibaca"
+ },
+ "fini": "Selesai untuk hari ini.",
+ "prochaine": "Ulangan seterusnya: {d}",
+ "programme": "Program saya",
+ "avance": "Sudah dihafaz: {n} daripada {m}",
+ "ajouter": "Pilih surah",
+ "rythme": "Ayat baharu setiap hari",
+ "ecoutes": "Berapa kali setiap ayat didengar",
+ "compte": "Simpan kemajuan saya dalam akaun",
+ "compteAide": "Kemajuan anda akan disimpan dalam talian dan boleh didapati pada peranti anda yang lain. Data ini mungkin mendedahkan kepercayaan agama anda. Mematikan pilihan ini memadamkannya daripada akaun, bukan daripada telefon ini.",
+ "compteOk": "Kemajuan disimpan.",
+ "compteNon": "Simpanan ke akaun tidak berjaya. Kemajuan anda kekal pada peranti ini.",
+ "compteSans": "Log masuk ke akaun anda dahulu melalui menu.",
+ "limite": "Aplikasi ini tidak mendengar bacaan anda. Baca juga di hadapan orang yang mampu membetulkannya.",
+ "sansMemoire": "Pelayar ini tidak dapat menyimpan kemajuan anda.",
+ "chercher": "Cari surah",
+ "rien": "Tiada surah ditemui.",
+ "courtes": "Untuk bermula",
+ "toutes": "Semua surah",
+ "duVerset": "Dari ayat",
+ "auVerset": "Hingga ayat",
+ "apprendre": "Hafaz ayat-ayat ini",
+ "connais": "Saya sudah hafaz: ulang sahaja",
+ "ajoute": "Ditambah ke program anda.",
+ "retirer": "Buang daripada program saya",
+ "retirerAide": "Kemajuan anda bagi ayat-ayat ini akan dipadam.",
+ "retirerOui": "Buang",
+ "annuler": "Batal",
+ "verset": "Ayat {n}",
+ "etapes": {
+  "ecouter": "Dengar dan ulang",
+  "cacher": "Baca: beberapa perkataan disembunyikan",
+  "coeur": "Baca daripada hafazan",
+  "enchainer": "Baca kedua-dua ayat berturut-turut",
+  "reviser": "Baca ayat ini daripada hafazan"
+ },
+ "avant": "Ayat sebelumnya",
+ "debut": "Permulaan surah",
+ "toucher": "Sentuh perkataan tersembunyi untuk melihatnya.",
+ "motCache": "Perkataan tersembunyi",
+ "indice": "Tunjukkan perkataan seterusnya",
+ "montrer": "Semak",
+ "continuer": "Teruskan",
+ "question": "Bagaimana bacaan anda?",
+ "su": "Sudah hafaz",
+ "hesite": "Saya teragak-agak",
+ "revoir": "Perlu diulang",
+ "ecouter": "Dengar",
+ "arreter": "Hentikan",
+ "ecouteN": "Dengaran {n} daripada {m}",
+ "sens": "Lihat maknanya",
+ "sansVoix": "Bacaan tidak dapat dimainkan. Semak sambungan anda, kemudian cuba lagi.",
+ "recitateur": "Bacaan: {n}",
+ "bravo": "Sesi selesai",
+ "accueil": "Kembali ke program saya"
+}

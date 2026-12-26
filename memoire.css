@@ -1,0 +1,59 @@
+/* memoire.css — « Mémoriser ». S'ajoute à arabe.css, dont la rubrique reprend les cartes et les boutons. */
+.mm .mm-tete{justify-items:center;text-align:center;gap:16px;padding:22px 16px}
+.mm-jour{display:grid;gap:4px;font-size:1.15rem;line-height:1.5;color:var(--noir)}
+.mm-tete .ap-plein{width:100%;max-width:360px}
+.mm-limite{text-align:center;text-wrap:balance}
+.mm-avis,.mm-panne{color:var(--mal);font-size:.95rem;line-height:1.5}
+.mm-nom,.mm-grandnom,.mm-verset{font-family:var(--mushaf);color:var(--noir)}
+.mm-nom{flex:none;max-width:40%;font-size:1.35rem;line-height:1.9;text-align:center}
+.mm-grandnom{font-size:2.3rem;line-height:1.8}
+.mm-passage .ap-avance{display:block;margin-top:5px;height:6px}
+.mm .ap-avance{height:6px}
+.mm ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.mm ul .ap-porte{min-height:68px;padding:8px 14px}
+.mm-num{flex:none;min-width:2.2em;text-align:center;font-weight:500;color:var(--accent)}
+.mm-courtes{display:grid;gap:10px;margin-bottom:8px}
+.mm-cherche{display:grid;gap:7px;font-size:.98rem;color:var(--noir)}
+.mm-cherche input{width:100%;min-height:52px;padding:8px 14px;border:1px solid var(--line-2);border-radius:var(--r2);background:var(--surface);color:var(--ink);font:400 max(16px,1rem) var(--ui)}
+.mm-rien{text-align:center;color:var(--ink-2)}
+.mm-choix{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+.mm-choix button{min-height:48px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);font-size:1.05rem;color:var(--ink)}
+.mm-choix [aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:550}
+.mm-deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}
+.mm-deux label{display:grid;gap:6px;font-size:.95rem;color:var(--ink-2)}
+.mm-deux select{min-height:48px;width:100%;padding:0 10px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);color:var(--ink);font:400 max(16px,1.05rem) var(--ui)}
+.mm-deja small{color:var(--ink-2);font-size:.92rem}
+.mm-deja strong{color:var(--noir);font-weight:550}
+.mm-deja .ap-lien{justify-self:start;padding-inline:0}
+.mm .mm-mal{border-color:var(--mal);color:var(--mal)}
+.mm-bascule{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:48px;padding:0;border:0;background:none;font-size:1.02rem;font-weight:500;line-height:1.4;text-align:start;color:var(--noir)}
+.mm-bascule i{flex:none;width:50px;height:30px;padding:3px;border-radius:30px;background:var(--line-2);transition:background .2s}
+.mm-bascule i::after{content:'';display:block;width:24px;height:24px;border-radius:50%;background:#fff;transition:margin .2s}
+.mm-bascule[aria-checked=true] i{background:var(--accent)}
+.mm-bascule[aria-checked=true] i::after{margin-inline-start:20px}
+.mm-bascule:disabled{opacity:.6}
+
+/* Séance */
+.mm-seance{min-height:100%;grid-template-rows:auto auto 1fr auto;padding-bottom:0}
+.mm-ou{display:flex;justify-content:space-between;gap:12px;font-size:.98rem;color:var(--ink-2)}
+.mm-ou strong{font-weight:500;color:var(--noir)}
+.mm-ou span{flex:none}
+.mm-seance .ap-carte{align-content:center}
+.mm-verset{width:100%;font-size:1.85rem;line-height:2.15;text-wrap:balance;text-align:center}
+.mm-avant{width:100%;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.mm-avant small,.mm-debut{font-size:.92rem;color:var(--ink-2)}
+.mm-avant .mm-verset{font-size:1.35rem;line-height:2;color:var(--ink-2)}
+/* Le mot caché garde sa largeur, ou celle d'un doigt s'il est plus court */
+.mm-cache{display:inline;padding:0;border:0;border-radius:7px;background:var(--stone);box-shadow:inset 0 0 0 1px var(--line-2);font:inherit;line-height:1.2;-webkit-user-select:none;user-select:none}
+.mm-cache>span{visibility:hidden}
+button.mm-cache{position:relative;cursor:pointer;display:inline-block;min-width:44px;min-height:44px}
+.mm-sens{width:100%;text-align:start}
+.mm-sens summary{min-height:44px;display:grid;place-content:center;cursor:pointer;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--line-2)}
+.mm .ap-voix small{font-size:.88rem;font-weight:400}
+.mm-bas{position:sticky;bottom:0;display:grid;gap:10px;margin-inline:-16px;padding:24px 16px calc(env(safe-area-inset-bottom,0px) + 14px);background:linear-gradient(transparent,var(--pearl) 20px)}
+.mm-bas p{text-align:center;font-size:1rem;color:var(--noir)}
+.mm-avisd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mm-avisd .ap-clair{padding:8px 4px;font-size:min(.95rem,4.1vw);overflow-wrap:break-word;hyphens:auto}
+.mm-avisd .mm-su{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.mm-seance .ap-source{padding-bottom:16px}
+@media(min-width:700px){.mm-verset{font-size:2.2rem}}

@@ -58,6 +58,12 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - `assets/livre/` : peau du plat, travertin (un aperçu léger d'abord, la version nette ensuite), or et tranche, photographies Higgsfield sans inscription. Le livre s'ouvre aussi sans elles.
 - Écoute (demande du 25/12/2026, en ligne depuis le 26/12/2026) : « Écouter ce verset », mini-lecteur, trois lectures (arabe, traduction, arabe puis traduction), « Pause après chaque verset ». L'arabe est toujours Al-Husary, enregistrement authentique : aucune synthèse ni imitation. La traduction entendue est celle affichée, même édition et même version, sinon le lecteur le dit. L'ourdou a deux choix : Junagarhi, sans voix, et Jalandhari avec voix, ajouté et gardé à sa demande ; son texte est lu en direct, jamais copié dans ce dépôt. La traduction suit toujours la langue de l'app ; un autre choix ne vaut que tant que cette langue ne change pas (demande du 26/12/2026). Sources, manques et contrôles : partie « Écoute » de `assets/coran/LISEZMOI.md`. Aucun essai sur un vrai téléphone n'a été rapporté.
 
+## Mémoriser
+- Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. En attente de son accord : pas encore en ligne.
+- Écouter Al-Husary, réciter avec des mots cachés, réciter de mémoire, enchaîner avec le verset d'avant, se juger. Révisions à 1, 3, 7, 14, 30 puis 60 jours. Ni IA, ni chronomètre, ni points, ni série. L'app n'écoute pas la récitation, et le dit.
+- La progression reste sur l'appareil ; elle ne va dans le compte que si la personne l'active, car l'accord du compte ne parle que des recherches, dossiers et réglages. `supabase/008_memoire.sql` est à appliquer avant la mise en ligne, avec son accord.
+- Textes des 20 langues écrits par IA, sans relecture humaine.
+
 ## Apprendre l'arabe
 - Demande du 25/12/2026 : rubrique « Apprendre » dans la colonne, pour l'enfant accompagné, l'adulte débutant et le lecteur qui cherche un mot. Alphabet à toucher et à écouter, leçons courtes sans chronomètre, dictionnaire multilingue. En ligne depuis le 26/12/2026.
 - `arabe.js`, `arabe.css`, `assets/arabe/` ; sources, licences et contrôle des voix dans `assets/arabe/LISEZMOI.md`. Dictionnaire écrit par `outils/arabe/dictionnaire.py`, sous CC BY-SA 4.0 : ne jamais le corriger à la main, ni inventer une entrée, une traduction ou une racine.
