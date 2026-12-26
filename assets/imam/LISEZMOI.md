@@ -1,5 +1,7 @@
 # Espace Imam : textes, sources et contrôles
 
+Le même recueil sert aux réponses de Nour (`api/_preuves.js`).
+
 **L'IA n'écrit jamais un verset ni un hadith.** Elle pose un repère (`[[2:153]]`, `[[h:bukhari:13]]`, `[[d:aide]]`) choisi dans une liste ; l'app met le texte exact à sa place. Un repère absent de la liste est retiré, et l'imam en est prévenu.
 
 ## Recueil (`hadiths.json.gz`)

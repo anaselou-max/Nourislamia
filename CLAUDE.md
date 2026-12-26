@@ -21,6 +21,16 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Un sous-dossier ne contient que des recherches : un seul niveau, par choix de simplicité.
 - Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus. Celui de l'en-tête est écrit dans `index.html` pour s'afficher même si le réseau coupe. Polices et logo restent 30 jours dans le navigateur : si un de ces fichiers change, change aussi son nom.
 
+## Réponses de Nour, sécurité, sans connexion
+- Demande du 26/12/2026 : viser l'excellence, chaque progrès prouvé par un essai, sans rien retirer. Ne jamais prétendre dépasser une autre app ni se donner la note maximale sans preuve. Ces changements sont sur la branche, pas encore en ligne.
+- Règle absolue, comme pour l'Espace Imam : dans une réponse, l'IA n'écrit ni hadith, ni chaîne, ni degré, ni référence. Elle pose `[[h:bukhari:1]]` et le serveur met le texte du recueil (`api/_preuves.js`). Le lien `sunnah.com` n'apparaît que sur un texte contrôlé : c'est le signe donné au lecteur. Un hadith absent du recueil n'est pas affiché, et la réponse le dit.
+- Un texte arabe long écrit par l'IA est retiré s'il n'est pas dans nos textes. Les paroles rituelles que tout le monde écrit sont dans `RITUELLES` : elles servent à reconnaître, jamais à afficher.
+- Lien reçu par email : accepté seulement dans le navigateur qui l'a demandé (`lienRecu`, `account.js`), pour qu'un lien envoyé par un inconnu n'ouvre pas son compte à lui. Ne pas remettre `detectSessionInUrl`.
+- Règles de sécurité du navigateur dans `vercel.json` ; leurs empreintes sont calculées par `construire.mjs`, à relancer après tout changement d'un script de `index.html`.
+- `sw.js` : réseau d'abord, copie sinon. L'app s'installe ; le Coran (avec la traduction choisie) et les guides s'ouvrent sans connexion après une première ouverture. Jamais les réponses, le compte ni les voix.
+- « Taille du texte » dans la colonne : trois tailles, gardées sur l'appareil. Une nouvelle taille de texte à lire s'écrit en `rem`, jamais en `px`.
+- `supabase/007_limites.sql` (place maximale par compte) : écrite et essayée, **pas encore appliquée**.
+
 ## Les langues
 - Souhait : 19 langues (20 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
 - Vingt choix de lecture sont en ligne (24/12/2026), dont quinze sur décision du propriétaire, sans relecture humaine : c'est noté dans `docs/langues/relectures.json`. Bambara et soninké ont été retirés partout à sa demande (25/12/2026) ; textes gardés dans `docs/langues/retirees/`, la base accepte encore leurs codes. Ne jamais dire qu'une personne a relu sans preuve.

@@ -22,11 +22,14 @@ Explications des savants (`LIMIT_SAVANTS_MINUTE` 5, `LIMIT_SAVANTS_DAY` 30 par l
 Tests : `node --test`.
 
 ## Fichiers
-- `api/chat.js` : contrôle, compte puis relaie les demandes à l'IA. `api/_consignes.js` : consignes de l'IA. `api/_quota.js` : limites.
+- `api/chat.js` : contrôle, compte puis relaie les demandes à l'IA. `api/_consignes.js` : consignes de l'IA. `api/_quota.js` : limites. `api/_ia.js` : appel à l'IA, partagé avec l'Espace Imam.
+- `api/_preuves.js` : cherche les hadiths du recueil pour une question, puis remplace chaque repère de l'IA par le texte, la chaîne, le degré et la référence contrôlés ; retire ce que l'IA aurait écrit elle-même.
 - `bibliotheque.js` : « Mes recherches » : dossiers, sous-dossiers (un seul niveau) et recherches récentes. Les réponses restent sur l'appareil, avec leur langue : une recherche se rouvre avec sa réponse.
 - `account.js` : écran de compte et synchronisation (dossiers, recherches, langue, réglages de prière).
 - `api/config.js` : transmet l'adresse et la clé publique ; refuse une clé secrète.
 - `supabase/003_sous_dossiers.sql` : colonne facultative `parent_id` (dossier parent).
+- `supabase/007_limites.sql` : place maximale par compte. Rejouable, sans effet sur les données déjà là.
+- `assets/supabase-*.js` : la bibliothèque des comptes, copiée du paquet npm officiel, pour ne dépendre d'aucun autre site.
 - `supabase/005_langues.sql` : les langues acceptées par la base. À appliquer avant de publier une langue de plus.
 - `priere.js` : ville, horaires de prière et relèvement de la Qibla.
 - `boussole.js` : lecture des capteurs, guidage, dessin du cadran et version photographique (affichée d'abord, et seule sans 3D). `scene/boussole.js` : la boussole en 3D, compilée dans `assets/boussole.js`. `assets/boussole/travertin-creme.webp` : la pierre, image Higgsfield ; `photo`, `kaaba` et `verre.webp` sont tirées de la scène 3D par `outils/boussole/photo.mjs`, à relancer après chaque changement de la scène.
@@ -64,7 +67,7 @@ Tests : `node --test`.
 
 ## Espace Imam
 - `imam.js` / `imam.css` : l'entrée, la préparation du prêche, le contrôle, le mode Minbar, la bibliothèque et les rappels, chargés à l'ouverture. `imam-document.js` : structure, durée, dates et document (écran, impression et PDF).
-- `imam-garde.js` : prêches enregistrés sur l'appareil ; sauvegarde dans le compte seulement si l'imam l'active. `sw.js` : ouverture sans connexion, réseau d'abord ; il n'est installé que par l'Espace Imam.
+- `imam-garde.js` : prêches enregistrés sur l'appareil ; sauvegarde dans le compte seulement si l'imam l'active. `sw.js` : ouverture sans connexion de toute l'app, réseau d'abord ; `manifest.webmanifest` permet de l'installer.
 - `api/imam.js` : écriture, réécriture d'une partie, contrôle par une seconde IA, recherche. `api/_imam.js` : textes exacts et contrôles sans IA. `api/pdf.js` fabrique aussi le PDF du Jumu'a.
 - `assets/imam/` : recueil de hadiths, formules, textes et image d'entrée. Sources, licences et règles dans `LISEZMOI.md`. Le recueil est écrit par `outils/imam/hadiths.py`, jamais à la main.
 - `supabase/006_preches.sql` : la sauvegarde des prêches. À appliquer avant la mise en ligne.
