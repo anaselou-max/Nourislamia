@@ -209,21 +209,23 @@
   // Un lien reçu par email n'est accepté que sur l'appareil qui l'a demandé, et pour la même adresse, pendant 24 heures.
   // Sinon, un lien piégé pourrait connecter quelqu'un au compte d'un autre, sans qu'il le voie.
   const lienDemande = email => { try { localStorage.setItem(K.lien, JSON.stringify({ e: email.toLowerCase(), t: Date.now() })); } catch (e) {} };
+  // Rend les deux jetons d'un lien accepté. L'adresse est nettoyée dans tous les cas ; Supabase ne la lit jamais lui-même (detectSessionInUrl)
   function lienRecu() {
-    const h = new URLSearchParams(location.hash.slice(1)), jeton = h.get('access_token'); if (!jeton) return false;
-    let bon = false;
+    const h = new URLSearchParams(location.hash.slice(1)), q = new URLSearchParams(location.search);
+    if (!h.has('access_token') && !q.has('access_token')) return null;
+    const jetons = h.getAll('access_token'), suite = h.getAll('refresh_token'); let bon = false;
     try {
-      const d = JSON.parse(localStorage.getItem(K.lien)), o = Uint8Array.from(atob(jeton.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
-      bon = Date.now() - d.t < 864e5 && JSON.parse(new TextDecoder().decode(o)).email.toLowerCase() === d.e;
+      const d = JSON.parse(localStorage.getItem(K.lien)), o = Uint8Array.from(atob(jetons[0].split('.')[1].replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+      bon = jetons.length === 1 && suite.length === 1 && !q.has('access_token') && Date.now() - d.t < 864e5 && JSON.parse(new TextDecoder().decode(o)).email.toLowerCase() === d.e;
     } catch (e) {}
-    if (bon) { if (h.get('type') === 'recovery') recovery = true; return true; }
-    history.replaceState(history.state, '', location.pathname + location.search);
-    note = { err: true, t: tx('eLink') }; open('login'); return false;
+    history.replaceState(history.state, '', location.pathname);
+    if (bon) return { access_token: jetons[0], refresh_token: suite[0], recuperation: h.get('type') === 'recovery' };
+    note = { err: true, t: tx('eLinkIci') }; open('login'); return null;
   }
   function loadSdk() {
     if (sb) return Promise.resolve(sb);
     if (sbLoading) return sbLoading;
-    if (location.hash.includes('access_token')) lienRecu();
+    const lien = lienRecu();
     sbLoading = new Promise((resolve, reject) => {
       const s = document.createElement('script');
       s.src = SDK.src; s.integrity = SDK.integrity; s.crossOrigin = 'anonymous';
@@ -232,11 +234,15 @@
       document.head.appendChild(s);
     }).then(() => {
       sb = window.supabase.createClient(cfg.url, cfg.key, {
-        auth: { storageKey: K.auth, flowType: 'implicit', persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+        auth: { storageKey: K.auth, flowType: 'implicit', persistSession: true, autoRefreshToken: true, detectSessionInUrl: false }
       });
       // Ne jamais appeler Supabase directement dans ce rappel (risque de blocage) : on sort d'abord
       sb.auth.onAuthStateChange((event, session) => setTimeout(() => onAuth(event, session), 0));
-      return sb;
+      if (!lien) return sb;
+      return sb.auth.setSession(lien).then(({ error }) => {
+        if (error) { note = { err: true, t: message(error) }; open('login'); } else if (lien.recuperation) { recovery = true; open('newpw'); }
+        return sb;
+      });
     }).catch(e => { sbLoading = null; throw e; });
     return sbLoading;
   }
@@ -504,7 +510,7 @@
       history.replaceState(null, '', location.pathname);
       note = { err: true, t: message({ code: 'otp_expired' }) }; open('login');
     }
-    if ((hash.get('access_token') && lienRecu()) || localStorage.getItem(K.auth)) {
+    if (location.hash.includes('access_token') || location.search.includes('access_token') || localStorage.getItem(K.auth)) {
       try { await loadSdk(); } catch (e) { setStatus('error'); }
     }
   })();

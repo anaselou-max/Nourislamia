@@ -5,7 +5,7 @@ import { admise, message } from './_langues.js';
 import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
 import { ia } from './_ia.js';
-import { chercher, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
+import { chercher, connus, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
@@ -69,7 +69,10 @@ export default async function handler(req, res) {
       // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
       const trouves = await chercher(messages, arret.signal).catch(e => { if (arret.signal.aborted) throw e; console.error('[chat] recherche', e.message); return new Map(); });
       hadiths = fiches(trouves); filtre = poser(trouves, lang);
-    } else { const c = mettreDeCote(messages[0].content); messages[0].content = c.texte; filtre = remettre(c.l); }
+    } else {      // les hadiths repassent par leur repère : le texte, le degré et la référence sont posés de nouveau, dans la langue demandée
+      const texte = replier(messages[0].content), c = mettreDeCote(texte), a = remettre(c.l), b = poser(await connus(texte), lang, true); messages[0].content = c.texte;
+      filtre = { ajouter: async t => b.ajouter(await a.ajouter(t)), finir: async () => await b.ajouter(await a.finir()) + await b.finir() };
+    }
     const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths });
     const flux = await ia({ system, messages }, arret.signal);
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');

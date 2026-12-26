@@ -9,7 +9,7 @@ const marque = r => r.headers.get('etag') || r.headers.get('last-modified') || '
 async function ranger(c, u, r) {
   if (!r.ok || r.type !== 'basic') return;
   const deja = await c.match(u); if (deja && marque(r) && marque(deja) === marque(r)) return;
-  await c.delete(u, { ignoreSearch: true }); await c.put(u, r);
+  await c.put(u, r); for (const k of await c.keys(u, { ignoreSearch: true })) if (k.url !== u) await c.delete(k);      // la nouvelle d'abord : si la place manque, l'ancienne reste
 }
 self.addEventListener('message', e => {
   const l = e.data && e.data.garder; if (!Array.isArray(l)) return;
@@ -20,18 +20,22 @@ self.addEventListener('message', e => {
     if (e.source) e.source.postMessage({ horsConnexion: !manque });
   }));
 });
+// Les pages ouvertes depuis la copie : elles seules reçoivent des fichiers copiés quand le réseau tarde. Une page neuve attend des fichiers neufs
+const copiees = new Set();
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin || SANS.test(u.pathname) || e.request.headers.has('range')) return;
   const page = e.request.mode === 'navigate', accueil = new URL('./', self.registration.scope).href, cle = page ? accueil : e.request.url;
   if (page && u.pathname !== new URL(accueil).pathname && !/\/index\.html$/.test(u.pathname)) return;
   e.respondWith((async () => {
-    const copie = () => caches.open(CACHE).then(c => c.match(cle, { ignoreSearch: true }));
+    // Une adresse avec empreinte (?v=) n'accepte jamais la copie d'une autre version
+    const copie = async () => { const c = await caches.open(CACHE), r = await c.match(cle); if (r) return r; const x = await c.match(cle, { ignoreSearch: true }); return x && !(/[?&]v=/.test(cle) && /[?&]v=/.test(x.url)) ? x : undefined; };
+    const rendre = r => { if (page && r) copiees.add(e.resultingClientId); return r; };
     const reseau = fetch(e.request); let delai;
     e.waitUntil(reseau.then(r => { const d = r.clone(); return caches.open(CACHE).then(c => ranger(c, cle, d)); }).catch(() => {}));
-    const tard = new Promise(ok => { delai = setTimeout(() => copie().then(r => r && ok(r)), ATTENTE); });
+    const tard = new Promise(ok => { delai = setTimeout(() => { if (page || copiees.has(e.clientId)) copie().then(r => r && ok(rendre(r))); }, ATTENTE); });
     try { return await Promise.race([reseau, tard]); }
-    catch (x) { const r = await copie(); if (r) return r; throw x; }
+    catch (x) { const r = await copie(); if (r) return rendre(r); throw x; }
     finally { clearTimeout(delai); }
   })());
 });

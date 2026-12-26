@@ -95,7 +95,7 @@ test('un hadith vient du recueil contrôlé, mot pour mot, avec sa chaîne, son 
 });
 test('un hadith absent de la liste ne s\'affiche jamais, ni son sens, ni un texte arabe tapé par l\'IA', async () => {
   const passer = async (t, pas, lang = 'fr') => { const p = poser(new Map([['bukhari:1', H1]]), lang); let r = ''; for (let i = 0; i < t.length; i += pas) r += await p.ajouter(t.slice(i, i + pas)); return r + await p.finir(); };
-  const faux = 'Début.\n\n> [[h:muslim:9999]]\n**Sens :** inventé.\n\nEt [[h:bukhari:1]] dans une phrase, [[2:255]] reste. ' + 'كلام طويل جدا لا يوجد في أي كتاب معروف' + '. سبحان الله وبحمده fin';
+  const faux = 'Début.\n\n> [[h:muslim:9999]]\n**Sens :** inventé.\n\nEt [[h:bukhari:1]] dans une phrase, [[2:255]] reste. ' + 'كلام طويل جدا لا يوجد في أي كتاب معروف' + ' puis سبحان الله وبحمده fin';
   const ref = await passer(faux, 1);
   for (const pas of [1, 2, 3, 5, 11, 400]) assert.equal(await passer(faux, pas), ref, String(pas));
   assert.ok(!ref.includes('inventé') && !ref.includes('9999') && !ref.includes('كلام')); assert.ok(ref.includes('Sahih al-Bukhari') && ref.includes('[[2:255]]') && ref.includes('سبحان الله وبحمده fin'));
@@ -109,7 +109,7 @@ test('traduire une réponse ne fait jamais passer un hadith par l\'IA', async ()
   const p = poser(new Map([['bukhari:1', H1]]), 'fr'), t = await p.ajouter('[[h:bukhari:1]]\n**Sens :** x\n') + await p.finir();
   repondre = (u, o) => new Response(flux(JSON.parse(o.body).messages[0].content), { status: 200 });
   const r = await appeler({ mode: 'translate', lang: 'en', messages: [{ role: 'user', content: t }] });
-  assert.ok(!appels[0].o.body.includes('إِنَّمَا')); assert.equal(lu(r), t);
+  assert.ok(!appels[0].o.body.includes('إِنَّمَا')); const e = lu(r); assert.ok(e.includes(`«\u00a0${H1.t}\u00a0»`) && e.includes(H1.c.slice(0, 80)) && /\*\*Grade :\*\* authentic/.test(e) && e.includes('(sunnah.com/bukhari:1)'));
 });
 test('chaque langue a sa consigne et son glossaire ; une langue en attente n\'existe pas sur le site en ligne', async () => {
   for (const lang of CODES) {
@@ -178,4 +178,15 @@ test('une panne ne révèle rien', async () => {
 test('page fermée : la génération est arrêtée', async () => {
   let signal; repondre = (u, o) => { signal = o.signal; return ia(); };
   const r = await appeler(); r.emit('close'); assert.ok(signal.aborted);
+});
+
+test('l\'IA ne peut pas imiter une preuve ; les paroles rituelles et les phrases voisines restent', async () => {
+  const passer = async (t, lang = 'fr', pas = 3) => { const p = poser(new Map([['bukhari:1', H1]]), lang); let r = ''; for (let i = 0; i < t.length; i += pas) r += await p.ajouter(t.slice(i, i + pas)); return r + await p.finir(); };
+  const faux = '- **Isnad :** Untel\n- **Degré :** sahih\n- **Référence :** Bukhari n° 9999 (sunnah.com/bukhari:9999)\nSuite https://sunnah.com/bukhari:12 fin';
+  for (const pas of [1, 4, 999]) { const r = await passer(faux, 'fr', pas); assert.ok(!/sunnah|9999|Untel|sahih/.test(r) && r.includes('Suite') && r.includes('fin'), r); }
+  assert.equal(await passer('[[h:muslim:9]]\n**Hanafites :** phrase.\n[[h:muslim:9]]\n- **Sens :** faux\nok'), '**Hanafites :** phrase.\nok');
+  for (const t of ['أشهد أن لا إله إلا الله وأشهد أن محمداً رسول الله', 'الله أكبر الله أكبر، أشهد أن لا إله إلا الله', 'سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك', 'شمس الدين محمد بن أحمد الذهبي الدمشقي']) assert.equal(await passer(t), t);
+  assert.ok(!/سبعين/.test(await passer('من قرأ هذا الدعاء, سبعين مرة - غفر الله له, كل ذنب')));
+  assert.ok(!/سبعين/.test(await passer('قال «من قرأ هذا الدعاء سبعين مرة غفر الله له كل ذنب» انتهى', 'ar')));
+  assert.ok((await passer('1. [[h:bukhari:1]]')).includes(H1.t)); assert.ok(!(await passer('voir [[h:… et [[h:x]] fin')).includes('[['));
 });

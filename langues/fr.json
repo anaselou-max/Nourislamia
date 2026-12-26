@@ -387,6 +387,7 @@
   "eMail": "Adresse email refusée. Vérifie-la.",
   "eNet": "Connexion impossible. Vérifie Internet et réessaie.",
   "eLink": "Ce lien a expiré ou a déjà servi. Demande-en un nouveau.",
+  "eLinkIci": "Ouvre ce lien dans le navigateur où tu l'as demandé, ou demande-en un nouveau ici.",
   "eOther": "Une erreur est survenue. Réessaie."
  },
  "biblio": {
