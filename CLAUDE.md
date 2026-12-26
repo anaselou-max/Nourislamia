@@ -61,7 +61,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 ## Mémoriser
 - Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.
 - Écouter Al-Husary, réciter avec des mots cachés, réciter de mémoire, enchaîner avec le verset d'avant, se juger. Révisions à 1, 3, 7, 14, 30 puis 60 jours. Ni IA, ni chronomètre, ni points, ni série. L'app n'écoute pas la récitation, et le dit.
-- La progression reste sur l'appareil ; elle ne va dans le compte que si la personne l'active, car l'accord du compte ne parle que des recherches, dossiers et réglages. La migration `008_memoire.sql` est appliquée. La sauvegarde n'a été essayée qu'en simulation, et le son jamais sur un vrai téléphone.
+- La progression reste sur l'appareil ; elle ne va dans le compte que si la personne l'active, car l'accord du compte ne parle que des recherches, dossiers et réglages. La migration `008_memoire.sql` est appliquée. Le propriétaire a confirmé le 26/12/2026 que le son et la sauvegarde dans le compte marchent.
 - Textes des 20 langues écrits par IA, sans relecture humaine.
 
 ## Apprendre l'arabe
