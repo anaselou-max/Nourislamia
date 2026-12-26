@@ -361,7 +361,7 @@
 
   const box = document.createElement('div');
   box.className = 'overlay'; box.id = 'accOverlay'; box.inert = true;
-  box.innerHTML = '<div class="modal" role="dialog" aria-modal="true" aria-labelledby="accTitle"><div class="modal-hdr"><span class="modal-title" id="accTitle"></span><button class="modal-close" type="button" data-acc="close"></button></div><div class="acc" id="accBody"></div></div>';
+  box.innerHTML = '<div class="modal" role="dialog" aria-modal="true" aria-labelledby="accTitle"><div class="modal-hdr"><button class="nr" type="button" data-acc="retour"></button><span class="modal-title" id="accTitle"></span><button class="modal-close" type="button" data-acc="close"></button></div><div class="acc" id="accBody"></div></div>';
   document.body.appendChild(box);
 
   const field = (name, label, type, ac, val) => `<label class="f">${label}<input name="${name}" type="${type}" autocomplete="${ac}" required value="${esc(val || '')}"${type === 'email' ? ' inputmode="email" autocapitalize="none" spellcheck="false" dir="ltr"' : ' dir="ltr"'}></label>`;
@@ -412,16 +412,26 @@
     dessinee = APP.lang;
     if (['account', 'partir', 'effacer'].includes(view) && !user) view = 'login';
     $('accTitle').textContent = tx(TITLES[view]);
-    box.querySelector('.modal-close').textContent = '✕ ' + L.fermer;
+    box.querySelector('.modal-close').textContent = '✕ ' + L.fermer; box.querySelector('.nr').innerHTML = Parcours.dedans(esc(L.retour));
     $('accBody').innerHTML = '<div id="accNote" role="status"></div>' + VIEWS[view]();
     drawNote(); drawStatus();
   }
   function open(v) {
     view = recovery ? 'newpw' : v || (user ? 'account' : view === 'mail' ? 'mail' : 'login');
-    closeSidebar(); box.inert = false; box.classList.add('open'); draw();
+    closeSidebar(); if (!Parcours.a(pasCompte)) pasCompte = Parcours.ouvrir({ defaire: close });
+    box.inert = false; box.classList.add('open'); draw();
     box.querySelector('.modal-close').focus();
   }
-  function close() { box.classList.remove('open'); box.inert = true; note = null; }
+  let pasCompte = null;
+  function close() { Parcours.retirer(pasCompte); vues = []; box.classList.remove('open'); box.inert = true; note = null; }
+  // Une page du compte vers une autre : « Retour » revient à la précédente, sauf si la connexion a eu lieu entre-temps
+  let vues = [];
+  function aller(v) {
+    const avant = view; if (avant === v) return; if (vues.at(-1) === v) return Parcours.reculer();
+    vues.push(avant);
+    Parcours.ouvrir({ defaire() { vues.pop(); if (user && !['account', 'partir', 'effacer'].includes(avant)) return close(); view = avant; note = null; draw(); } });
+    view = v; note = null; draw();
+  }
 
   $('accBtn').addEventListener('click', () => { open(); loadSdk().catch(e => { note = { err: true, t: message(e) }; drawNote(); }); });
   box.addEventListener('click', e => {
@@ -429,10 +439,11 @@
     const el = e.target.closest('[data-acc]'); if (!el) return;
     const a = el.dataset.acc;
     if (a === 'close') close();
+    else if (a === 'retour') Parcours.reculer();
     else if (a === 'showpw') box.querySelectorAll('input[name^="pw"]').forEach(i => { i.type = el.checked ? 'text' : 'password'; });
     else if (a.startsWith('v:')) {
       const em = box.querySelector('input[name="email"]'); if (em) pendingEmail = em.value.trim();
-      view = a.slice(2); note = null; draw();
+      aller(a.slice(2));
     } else run(a, null, el);
   });
   box.addEventListener('submit', e => {

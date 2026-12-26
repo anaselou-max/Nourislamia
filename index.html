@@ -74,6 +74,7 @@
     <button class="menu-btn" id="menuBtn" data-action="openSidebar" aria-label="Ouvrir le menu">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
     </button>
+    <button type="button" class="nr" id="retourBtn" data-action="retour" aria-label="Retour" hidden></button>
     <div class="topbar-brand">
       <svg class="marque" role="img" aria-label="Nour Islamia" width="1326" height="240" viewBox="0 0 1326 240"><use href="#marque"/></svg>
     </div>
@@ -139,6 +140,7 @@
 <div class="overlay" id="overlay" data-action="closeModalOut">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-hdr">
+      <button type="button" class="nr" id="mRetour" data-action="retour" aria-label="Retour"></button>
       <span class="modal-title" id="modalTitle"></span>
       <button class="modal-close" data-action="closeModal" id="tMClose">✕ Fermer</button>
     </div>
@@ -187,7 +189,7 @@
   };
   const CODES = Object.keys(LANGUES);
   // Écrit par outils/langues/construire.mjs : empreinte de chaque fichier et parties traduites. Ne pas modifier à la main.
-  /*<fichiers>*/const FICHIERS = {"commun":"d6e63dc8","nombres":{"sources":82,"hadiths":35,"tafsirs":6,"coran":10,"sira":7,"anbiya":3,"hadith":21,"fiqh":14,"aqida":10,"akhlaq":5,"tibb":3,"isnad":9},"fr":{"t":"9a80f18a","c":"6d2be9ca","f":"80932312","r":"45922ed4","a":"4598da92","i":"490b995d","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"en":{"t":"3493e475","c":"193b2f8d","f":"c7d5a663","r":"b15bd468","a":"ecbf56a9","i":"0570683c","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"ar":{"t":"bf268990","c":"d9a7127c","f":"ef40050a","r":"fd8b095e","a":"25b71ca4","i":"a7d506b0","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"es":{"t":"d4f296f5","c":"a47c9ad4","f":"0d6e769d","r":"774f8533","a":"3f3c0575","i":"186e9f31","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"pt":{"t":"e4cfed0d","c":"3ee1d310","f":"bc0c8691","r":"90eb9534","a":"7cb7cc74","i":"94d8550e","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"id":{"t":"3bc3ef32","c":"84a21bec","f":"0748e7dd","r":"7c22262d","a":"ce95a005","i":"ac9dbf3a","s":"a237f582","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ur":{"t":"95248f9c","c":"0f919d85","f":"8efb9927","r":"584025b1","a":"f61d44c2","i":"fb07ca2a","s":"da522074","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"bn":{"t":"fdc358ad","c":"5b9483cb","f":"be22aade","r":"6e1a9529","a":"507c1658","i":"f67094a1","s":"d666babe","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ms":{"t":"4d22b43f","c":"1bd11281","f":"369b970a","r":"8232398c","a":"b2af20e8","i":"9e11ed8a","s":"d6ec7422","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ha":{"t":"9a9e054c","c":"5603b81e","f":"eb7e9a21","r":"1d66f33d","a":"d3571c5d","i":"aec0d254","s":"9430eae9","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"hi":{"t":"01808df7","c":"63dca05e","f":"970fe027","r":"67515b36","a":"3a623980","i":"dc8b9f15","s":"720ad027","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"tr":{"t":"6c73593f","c":"e2f67425","f":"8e669804","r":"97bdd701","a":"79548c5a","i":"71537a26","s":"a02e2446","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"fa":{"t":"ef542fd3","c":"26a4b788","f":"2f895d7c","r":"1afe4222","a":"e9ab2aab","i":"68aef306","s":"322306da","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"sw":{"t":"6165ba58","c":"9642ef3f","f":"99b2cc82","r":"1de9849d","a":"d480ca32","i":"b9eef9ce","s":"9846b973","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"zh-Hans":{"t":"56f19fb9","c":"2eab8f60","f":"5d3cc4fa","r":"9c1d7cc2","a":"41c47b70","i":"f0c8cd4f","s":"f4473fd9","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"zh-Hant":{"t":"93d5be5c","c":"dda5afa2","f":"6e574f4c","r":"8731d6e1","a":"0aaadfc7","i":"c357809f","s":"cc8f3f79","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ru":{"t":"b939000c","c":"12d07680","f":"b16ee251","r":"2cb49c35","a":"2b1a335f","i":"551fd631","s":"3018ef60","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"de":{"t":"c7d9530c","c":"34ea447f","f":"3d8b297f","r":"2779dd79","a":"435afbe2","i":"bfdea38a","s":"1f8659cb","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"nl":{"t":"05f7b847","c":"6847d8ea","f":"5bde338f","r":"036bc883","a":"685d99b1","i":"d3b328c3","s":"bc69e65a","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"it":{"t":"b0d9329b","c":"910f2f73","f":"7430b24c","r":"c7301245","a":"891369e4","i":"fd664bc3","s":"dd6d5022","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]}};/*<\/fichiers>*/
+  /*<fichiers>*/const FICHIERS = {"commun":"d6e63dc8","nombres":{"sources":82,"hadiths":35,"tafsirs":6,"coran":10,"sira":7,"anbiya":3,"hadith":21,"fiqh":14,"aqida":10,"akhlaq":5,"tibb":3,"isnad":9},"fr":{"t":"f3a1d6d3","c":"6d2be9ca","f":"80932312","r":"45922ed4","a":"4598da92","i":"490b995d","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"en":{"t":"f2bb3aa6","c":"193b2f8d","f":"c7d5a663","r":"b15bd468","a":"ecbf56a9","i":"0570683c","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"ar":{"t":"9e07a37b","c":"d9a7127c","f":"ef40050a","r":"fd8b095e","a":"25b71ca4","i":"a7d506b0","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"es":{"t":"efe52895","c":"a47c9ad4","f":"0d6e769d","r":"774f8533","a":"3f3c0575","i":"186e9f31","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"pt":{"t":"70c932cb","c":"3ee1d310","f":"bc0c8691","r":"90eb9534","a":"7cb7cc74","i":"94d8550e","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam"]},"id":{"t":"3c5d2c30","c":"84a21bec","f":"0748e7dd","r":"7c22262d","a":"ce95a005","i":"ac9dbf3a","s":"a237f582","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ur":{"t":"d8a026bf","c":"0f919d85","f":"8efb9927","r":"584025b1","a":"f61d44c2","i":"fb07ca2a","s":"da522074","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"bn":{"t":"6ba75049","c":"5b9483cb","f":"be22aade","r":"6e1a9529","a":"507c1658","i":"f67094a1","s":"d666babe","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ms":{"t":"578e0117","c":"1bd11281","f":"369b970a","r":"8232398c","a":"b2af20e8","i":"9e11ed8a","s":"d6ec7422","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ha":{"t":"85355b5b","c":"5603b81e","f":"eb7e9a21","r":"1d66f33d","a":"d3571c5d","i":"aec0d254","s":"9430eae9","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"hi":{"t":"46b53e9e","c":"63dca05e","f":"970fe027","r":"67515b36","a":"3a623980","i":"dc8b9f15","s":"720ad027","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"tr":{"t":"008d2c30","c":"e2f67425","f":"8e669804","r":"97bdd701","a":"79548c5a","i":"71537a26","s":"a02e2446","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"fa":{"t":"58dde8b5","c":"26a4b788","f":"2f895d7c","r":"1afe4222","a":"e9ab2aab","i":"68aef306","s":"322306da","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"sw":{"t":"63aa82f5","c":"9642ef3f","f":"99b2cc82","r":"1de9849d","a":"d480ca32","i":"b9eef9ce","s":"9846b973","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"zh-Hans":{"t":"400c882b","c":"2eab8f60","f":"5d3cc4fa","r":"9c1d7cc2","a":"41c47b70","i":"f0c8cd4f","s":"f4473fd9","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"zh-Hant":{"t":"541cf1bc","c":"dda5afa2","f":"6e574f4c","r":"8731d6e1","a":"0aaadfc7","i":"c357809f","s":"cc8f3f79","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"ru":{"t":"186c8b21","c":"12d07680","f":"b16ee251","r":"2cb49c35","a":"2b1a335f","i":"551fd631","s":"3018ef60","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"de":{"t":"d4828c4e","c":"34ea447f","f":"3d8b297f","r":"2779dd79","a":"435afbe2","i":"bfdea38a","s":"1f8659cb","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"nl":{"t":"f5df4676","c":"6847d8ea","f":"5bde338f","r":"036bc883","a":"685d99b1","i":"d3b328c3","s":"bc69e65a","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]},"it":{"t":"00fa0673","c":"910f2f73","f":"7430b24c","r":"c7301245","a":"891369e4","i":"fd664bc3","s":"dd6d5022","parties":["textes","mots","hadiths","sources","sujets","fiches","rites","arabe","imam","sourates"]}};/*<\/fichiers>*/
 
   const connue = c => Object.hasOwn(LANGUES, c);
   const rtl = c => !!LANGUES[c]?.rtl;
@@ -236,7 +238,7 @@
 <script>
 'use strict';
 // Textes français : copie de langues/fr.json, écrite par outils/langues/construire.mjs. Les autres langues se chargent au besoin.
-/*<fr>*/const FR = {"new":"Nouvelle conversation","langL":"Langue","langChercher":"Chercher une langue","langRien":"Aucune langue ne correspond.","langRetiree":"Cette langue n'est plus proposée. Choisis ta langue.","langues":{"fr":"français","en":"anglais","ar":"arabe","es":"espagnol","pt":"portugais","id":"indonésien","ur":"ourdou","bn":"bengali","ms":"malais","ha":"haoussa","hi":"hindi","tr":"turc","fa":"persan","sw":"swahili","zh-Hans":"chinois simplifié","zh-Hant":"chinois traditionnel","ru":"russe","de":"allemand","nl":"néerlandais","it":"italien"},"etats":{"relecture":"À relire","ebauche":"Ébauche"},"avisEtat":"Traduction en attente de relecture humaine. Le texte arabe et les références font foi.","pasTraduit":"Ce texte n'est pas encore traduit en {l}. Il s'affiche en {m}.","fermer":"Fermer","attente":"Chargement…","panne":"Le chargement a échoué. Vérifie ta connexion, puis réessaie.","encore":"Réessayer","menu":{"sources":"Toutes les sources","coran":"Le Coran","rites":"Hajj · Omra","hadiths":"{n} Hadiths","qibla":"Qibla · Horaires","apprendre":"Apprendre","arabe":"Apprendre l'arabe","imam":"Espace Imam"},"coranPanne":"Le Coran n'a pas pu s'ouvrir. Vérifie ta connexion, puis réessaie.","ritesPanne":"Le guide n'a pas pu s'ouvrir. Vérifie ta connexion, puis réessaie.","subT":"عِلْم — le savoir","wAr":"عِلْم — le savoir authentique","desc":"Pose ta question sur l'Islam. <strong>Nour<\/strong> répond avec les sources exactes, les degrés d'authenticité et les <strong>chaînes de transmission complètes<\/strong> — que tu peux vérifier toi-même.","verify":"Chaque réponse est vérifiable par toi-même","sugLabel":"Par où commencer","dom":"Domaines","status":"{n} sources authentiques","ph":"Pose ta question sur l'Islam...","hint":"↵ Envoyer · ⇧↵ Saut de ligne","ouvrirMenu":"Ouvrir le menu","effacer":"Effacer le texte","envoyer":"Envoyer","cats":{"toutes":"Toutes les sources","coran":"Coran & Tafsir","sira":"Sira du Prophète ﷺ","anbiya":"Les 25 Prophètes","hadith":"Hadiths & Sunna","fiqh":"Fiqh & Jurisprudence","aqida":"Aqida & Croyance","akhlaq":"Akhlaq & Comportement","tibb":"Médecine Prophétique","isnad":"Isnad & Authenticité"},"minis":["Tout","Coran","Sira","Prophètes","Hadith","Fiqh","Aqida","Médecine","Isnad"],"caps":[["Coran & Tafsir","{n} Tafsirs · Hafs + Warsh · Asbab an-Nuzul"],["Sira du Prophète ﷺ","Ibn Hicham · Ibn Kathir · Nectar Cacheté"],["Les 25 Prophètes","Qisas al-Anbiya (Ibn Kathir) uniquement"],["Hadiths & Sunna","Kutub as-Sittah · Isnad complet vérifiable"],["Fiqh 4 Écoles","Hanafi · Maliki · Shafi'i · Hanbali"],["Aqida & Croyance","Tawhid · Noms et Attributs · Foi"],["Akhlaq & Comportement","Éthique · Purification de l'âme"],["Médecine Prophétique","Remèdes · Hygiène · Guérison"],["Isnad & Authenticité","Chaînes · Rapporteurs · Degrés"]],"sec1":"Fondements de la foi","sec2":"Les 5 Piliers","sec3":"Pratique quotidienne","sugs":["Qu'est-ce que le Tawhid ? Les 3 catégories avec preuves du Coran","Les 6 piliers de la foi (Iman) et leurs preuves authentiques","La Chahada — son sens profond, ses conditions et ses exigences","Les 99 Noms d'Allah avec leurs preuves coraniques","La Chahada — l'attestation de foi, premier pilier de l'Islam","La Salat — comment prier les 5 prières selon la Sunna","La Zakat — conditions, nisab et montants selon les 4 écoles","Le Sawm — ce qui invalide le jeûne avec preuves authentiques","Le Hajj — les rites complets et leurs conditions","Le Wudu — étapes complètes selon la Sunna authentique","Les Dhikr du matin et du soir avec Isnad complet","Comment faire la Du'a — conditions et moments bénis","Qui est le Prophète Muhammad ﷺ — sa vie et son caractère"],"catIntros":{"coran":["Coran & Tafsir","Les exégèses qui expliquent le sens des versets, leurs circonstances de révélation et leurs enseignements."],"sira":["Sira","La biographie authentique du Prophète ﷺ, de sa naissance à sa mort."],"anbiya":["Les Prophètes","Les récits authentiques tirés uniquement d'Ibn Kathir, sans légendes."],"hadith":["Hadiths","Les paroles et actes du Prophète ﷺ, avec leurs chaînes de transmission vérifiables."],"fiqh":["Fiqh","La jurisprudence des 4 écoles avec leurs preuves."],"aqida":["Aqida","Les fondements de la croyance islamique."],"akhlaq":["Akhlaq","Le comportement et l'éthique selon la Sunna."],"tibb":["Médecine Prophétique","Les remèdes et conseils de santé du Prophète ﷺ."],"isnad":["Isnad","La science de vérification des chaînes de transmission."]},"catDetailDesc":"Voici les sources authentiques que l'IA utilise pour ce domaine. Clique en bas pour poser ta question.","askCatBtn":"Poser une question sur ce domaine","clickDetail":"Cliquer pour le détail complet + Isnad","mTitle":"Les {n} Sources Intégrées","mDesc":"Sources validées par le consensus des grands savants islamiques sur 14 siècles.","dPresentation":"Présentation","dMethod":"Méthode & Authenticité","dChain":"Chaîne de transmission (Isnad)","dProof":"Preuve prophétique","dSearch":"Ce que tu peux y chercher","dAskAI":"Approfondir avec l'IA","dAsk":"Parle-moi en détail du livre {n} avec des exemples de hadiths et leurs chaînes de transmission.","translating":"Traduction en cours...","sensNote":"Sens traduit pour Nour Islamia. Le texte arabe fait foi.","chaineAbregee":"Chaîne abrégée : tous les rapporteurs ne sont pas cités.","hadithsTitle":"Hadiths essentiels","hadithsSub":"{n} hadiths authentiques avec Isnad","hadithsIntro":"Hadiths essentiels authentiques — texte arabe, traduction et chaîne de transmission (Isnad). Affichage instantané.","aiName":"Nour Islamia","badge":"Vérifiable — Isnad complet","copy":"Copier","copied":"Copié ✓","share":"Partager","continue":"Continuer la réponse","continuer":"Continue ta réponse exactement là où tu t'es arrêté, sans rien répéter.","exc":{"one":"{n} échange","other":"{n} échanges"},"tok":{"one":"{n} token","other":"{n} tokens"},"prete":"Ta réponse est prête","lireVerset":"Lire dans le Coran, page {p}","repGardee":"Réponse gardée sur cet appareil, {d}.","repReposer":"Poser à nouveau la question","repTraduire":"Traduire en {l}","repOriginal":"Voir l'original","repTraduite":"Traduction automatique d'une réponse écrite en {l}. L'original est conservé.","pdfDl":"Télécharger en PDF","pdfPrep":"Préparation du PDF…","pdfPret":"PDF téléchargé","pdfPanne":"PDF indisponible. Touche encore le bouton pour ouvrir le document.","exported":"Exporté","expQuestion":"Question","expAnswer":"Réponse authentifiée","expFooter":"Sources authentiques avec chaînes de transmission vérifiables","expVerify":"Chaque réponse provient de sources authentiques (Coran, Sunna, savants reconnus) avec Isnad vérifiable.","priere":{"title":"Horaires de prière","fajr":"Fajr","sunrise":"Lever","dhuhr":"Dhouhr","asr":"Asr","maghrib":"Maghrib","isha":"Isha","next":"Prochaine prière","in":"dans {t}","offline":"Hors ligne","heure":"Heure locale : {v}","locPlaceholder":"Entre ta ville...","useGeo":"Ma position","noLoc":"Choisis une ville ou active la géolocalisation","searching":"Recherche...","notFound":"Ville introuvable, réessaie","locating":"Localisation...","geoFail":"Géolocalisation impossible. Entre ta ville manuellement.","qibla":"Qibla","dist":"Distance vers la Kaaba","method":"Méthode de calcul","methodes":{"MWL":"Ligue islamique mondiale","ISNA":"ISNA (Amérique du Nord)","Egypt":"Autorité égyptienne","Makkah":"Umm al-Qura (Arabie)","Karachi":"Karachi (Pakistan)","Tehran":"Téhéran","Jafari":"Jafari (chiite)"},"asrLabel":"École (Asr)","standard":"Standard (Shafi'i)","hanafi":"Hanafite","points":["N","NE","E","SE","S","SO","O","NO"],"choisir":"Choisir une ville"},"boussole":{"activate":"Activer la boussole","active":"Tournez-vous doucement…","aligned":"Vous êtes orienté vers la Qibla","denied":"Autorisez l'accès à la boussole","unavail":"Boussole non disponible sur cet appareil","https":"La boussole nécessite HTTPS (fonctionne une fois en ligne)","turn":"Écart : {n}°","stop":"Arrêter la boussole","droite":"Tournez à droite","droitePeu":"Tournez légèrement à droite","gauche":"Tournez à gauche","gauchePeu":"Tournez légèrement à gauche","demi":"Faites demi-tour","manuel":"Orientation manuelle","nordHaut":"Nord en haut du cadran. L'aiguille indique la Qibla.","nordVrai":"par rapport au nord vrai","ville":"Ville utilisée : {v}","plat":"Tenez votre téléphone à plat, en mode portrait","calibre":"Boussole imprécise : dessinez un 8 avec votre téléphone","conseil":"Restez loin des aimants et du métal"},"villes":{"mecque":"La Mecque","medine":"Médine","paris":"Paris","marseille":"Marseille","lyon":"Lyon","londres":"Londres","bruxelles":"Bruxelles","caire":"Le Caire","istanbul":"Istanbul","dubai":"Dubaï","riyad":"Riyad","casablanca":"Casablanca","rabat":"Rabat","alger":"Alger","tunis":"Tunis","kualalumpur":"Kuala Lumpur","jakarta":"Jakarta","karachi":"Karachi","newyork":"New York","toronto":"Toronto","sydney":"Sydney","perth":"Perth","karratha":"Karratha","melbourne":"Melbourne","doha":"Doha","amman":"Amman","beyrouth":"Beyrouth","bagdad":"Bagdad","damas":"Damas","jerusalem":"Jérusalem","dakar":"Dakar","lagos":"Lagos","madrid":"Madrid","rome":"Rome","berlin":"Berlin","lisbonne":"Lisbonne","saopaulo":"São Paulo"},"compte":{"need":"Inscris-toi gratuitement pour envoyer ta question. Elle reste écrite dans le champ.","code":"Code reçu par email","verify":"Valider","eCode":"Code incorrect ou expiré. Vérifie-le ou demande un nouvel email.","opt":"Facultatif :","acc":"Mon compte","out":"Non connecté","login":"Se connecter","signup":"Créer un compte","email":"Email","pw":"Mot de passe","pw2":"Confirme le mot de passe","pwNew":"Nouveau mot de passe","forgot":"Mot de passe oublié ?","back":"Retour","sendReset":"Recevoir le lien","savePw":"Enregistrer","show":"Afficher le mot de passe","intro":"Crée ton compte gratuit pour poser tes questions : {n} par mois. Tu peux aussi y retrouver tes dossiers, tes recherches et tes réglages de prière sur tous tes appareils.","consent":"J'accepte que mes recherches, dossiers et réglages soient enregistrés en ligne dans mon compte. Ils peuvent révéler mes convictions religieuses. Je peux tout supprimer à tout moment.","merge":"Les données de ce téléphone seront ajoutées à ton compte.","consentNeed":"Coche la case d'accord pour continuer.","consentBtn":"Activer la sauvegarde","pwShort":"8 caractères minimum.","pwDiff":"Les deux mots de passe sont différents.","checkMail":"Un code vient d'être envoyé à {e}. Saisis-le ici. Regarde aussi dans les spams.","resetSent":"Si un compte existe pour {e}, un lien vient d'être envoyé. Regarde aussi dans les spams.","pwSaved":"Mot de passe enregistré.","synced":"Sauvegardé","syncing":"Sauvegarde…","syncErr":"Sauvegarde en attente","syncOff":"Sauvegarde désactivée","syncNow":"Sauvegarder maintenant","logout":"Se déconnecter","logoutNote":"La déconnexion retire tes recherches et dossiers de ce téléphone. Ils restent dans ton compte.","logoutLoss":"Des changements ne sont pas encore sauvegardés et seront perdus. Te déconnecter quand même ?","del":"Supprimer mon compte","delAsk":"Supprimer définitivement ton compte et toutes ses données, en ligne et sur ce téléphone ? C'est irréversible.","delDone":"Compte supprimé.","resend":"Renvoyer l'email","resent":"Email renvoyé.","eCred":"Email ou mot de passe incorrect.","eConfirm":"Confirme d'abord ton email avec le code reçu.","eRate":"Trop de tentatives. Réessaie dans quelques minutes.","eMailRate":"Trop d'emails envoyés. Réessaie dans une heure.","eWeak":"Mot de passe trop simple. Choisis-en un plus long.","eSame":"Choisis un mot de passe différent de l'ancien.","eExists":"Un compte existe déjà avec cet email. Connecte-toi ou réinitialise le mot de passe.","eMail":"Adresse email refusée. Vérifie-la.","eNet":"Connexion impossible. Vérifie Internet et réessaie.","eLink":"Ce lien a expiré ou a déjà servi. Demande-en un nouveau.","eOther":"Une erreur est survenue. Réessaie."},"biblio":{"titre":"Mes recherches","desc":"Range tes questions par thème, dans des dossiers et des sous-dossiers.","dossiers":"Mes dossiers","recentes":"Recherches récentes","nouveau":"Nouveau dossier","nouveauSous":"Nouveau sous-dossier","unSous":"Sous-dossier","sous":"Sous-dossiers","dedans":"Recherches","tout":"Tout voir","nom":"Nom du dossier","nomSous":"Nom du sous-dossier","ex":"Ex. : Famille","exSous":"Ex. : Éducation","creer":"Créer","creerRanger":"Créer et ranger ici","enregistrer":"Enregistrer","annuler":"Annuler","remettre":"Annuler","renommer":"Renommer","supprimer":"Supprimer","ranger":"Ranger","rangerDans":"Ranger dans un dossier","choisir":"Choisis un dossier :","deplacer":"Déplacer","retirer":"Retirer","ici":"Rangée ici","range":"Rangée dans {d}","retiree":"Retirée du dossier","cree":"Dossier créé","supprime":"Dossier supprimé","toutSup":"Tout supprimer","supR":"Supprimer la recherche","supRok":"Recherche supprimée","viderT":"Vider les recherches récentes ?","viderD":"Seront supprimées : {c}. Celles que tu as rangées dans un dossier y restent.","viderOk":"Recherches récentes supprimées","existe":"Ce nom existe déjà ici. Choisis-en un autre.","vide":"Tes prochaines questions apparaîtront ici.","videDossier":"Aucune recherche ici pour le moment. Dans tes recherches récentes, touche « Ranger » pour en ajouter.","voirRecentes":"Voir mes recherches récentes","supTitre":"Supprimer « {d} » ?","supVide":"Ce dossier est vide.","supPlein":"Son contenu sera aussi supprimé : {c}.","relancer":"Touche Envoyer pour relancer la question.","nR":{"one":"{n} recherche","other":"{n} recherches"},"nS":{"one":"{n} sous-dossier","other":"{n} sous-dossiers"}},"coran":{"sourates":"Sourates","titre":"Le Coran","sous":"Mushaf de Médine, 604 pages","ouvrir":"Ouvrir le Coran","reprendre":"Reprendre à la page {p}","debut":"Revenir à la première page","abrege":"p. {p}","page":"Page {p}","pages":"Pages {a} et {b}","traduire":"Traduire la page","masquer":"Masquer","savants":"Explication des savants","etiquette":"Savants","suivante":"Page suivante","precedente":"Page précédente","geste":"Glisse vers la droite pour tourner la page","chercher":"Chercher une sourate","aller":"Aller à la page","va":"Aller","rien":"Aucune sourate ne porte ce nom.","versets":"{n} versets","langue":"Langue de la traduction","taille":"Agrandir ou réduire","altere":"Cette page ne correspond pas au texte vérifié. Elle n'est donc pas affichée.","sens":"Traduction du sens des versets par {t}. Elle ne remplace pas le texte arabe.","simple":"Explication simple des versets : At-Tafsir Al-Muyassar, Complexe du Roi Fahd. Elle ne remplace pas le texte du Coran.","source":"Source : {s}","edition":"{s}, version {v}","montrer":"Verset {n}, montrer sur la page","note":"Note du traducteur","lecture":"L'IA lit les tafsirs de la sourate…","methode":"Synthèse écrite par une IA à partir des tafsirs ci-dessous. Chaque numéro ouvre le passage du savant.","references":"Tafsirs lus","extraits":"extraits","credit":"Texte et police du Complexe du Roi Fahd pour l'impression du Saint Coran, Médine. Lecture de Hafs, contrôlée lettre par lettre.","verset":"verset {a}","deverset":"versets {a} à {b}","savSynthese":"Synthèse rédigée par Nour, une IA","savCitations":"Citations des ouvrages","savEdition":"Versets numérotés selon la lecture de Hafs (mushaf de Médine).","absente":"Aucune traduction du sens des versets, publiée et autorisée, n'est disponible ici en {l}. Choisis une autre édition.","consulter":"Lire une édition en {l} sur QuranEnc.com","remplace":"Pas encore d’édition autorisée en {l} : sens donné en {m}.","son":{"fermer":"Arrêter l'écoute","lecteur":"Lecteur audio","ecouter":"Écouter ce verset","lire":"Lecture","suspendre":"Pause","continuer":"Continuer","precedent":"Précédent","suivant":"Suivant","relire":"Réécouter","reglages":"Réglages","mode":"Ce que tu écoutes","bi":"Arabe puis traduction","ar":"Arabe","tr":"Traduction","pause":"Pause après chaque verset","vitesse":"Vitesse","revenir":"Revenir au verset écouté","recitation":"Récitation","sans":"Aucun enregistrement vérifié de cette traduction ({l}) pour le moment. Tu peux lire le texte.","absent":"Audio indisponible pour ce verset.","enArabe":"Écouter l'arabe","attente":"En pause pour te laisser relire.","fin":"Fin du Coran.","creditAr":"Récitation de {n}, lecture de Hafs. Source : {s}","creditTr":"Traduction de {t}, version {v}. Source : {s}","narrateur":"Lue par {n}."}},"rites":{"titre":"Hajj et Omra"},"serveur":{"forme":"Demande invalide.","origine":"Demande refusée.","compte":"Crée un compte gratuit ou connecte-toi pour poser ta question.","mois":"Tu as utilisé tes questions gratuites du mois. Elles reviennent le 1er du mois prochain.","minute":"Trop de demandes à la suite. Réessaie dans une minute.","jour":"Tu as atteint la limite du jour. Reviens demain.","total":"Le service a atteint sa limite du jour. Reviens demain.","long":"Ta question est trop longue. Raccourcis-la.","panne":"Le service est indisponible pour le moment. Réessaie plus tard.","pdfCompte":"Connecte-toi pour télécharger le PDF.","pdfLimite":"Trop de PDF à la suite. Réessaie plus tard.","pdfPanne":"PDF indisponible pour le moment.","savSources":"Les tafsirs sont injoignables pour le moment. Réessaie plus tard.","savPanne":"L'explication n'a pas pu être terminée. Réessaie dans un instant."}};/*</fr>*/
+/*<fr>*/const FR = {"new":"Nouvelle conversation","langL":"Langue","langChercher":"Chercher une langue","langRien":"Aucune langue ne correspond.","langRetiree":"Cette langue n'est plus proposée. Choisis ta langue.","langues":{"fr":"français","en":"anglais","ar":"arabe","es":"espagnol","pt":"portugais","id":"indonésien","ur":"ourdou","bn":"bengali","ms":"malais","ha":"haoussa","hi":"hindi","tr":"turc","fa":"persan","sw":"swahili","zh-Hans":"chinois simplifié","zh-Hant":"chinois traditionnel","ru":"russe","de":"allemand","nl":"néerlandais","it":"italien"},"etats":{"relecture":"À relire","ebauche":"Ébauche"},"avisEtat":"Traduction en attente de relecture humaine. Le texte arabe et les références font foi.","pasTraduit":"Ce texte n'est pas encore traduit en {l}. Il s'affiche en {m}.","retour":"Retour","fermer":"Fermer","attente":"Chargement…","panne":"Le chargement a échoué. Vérifie ta connexion, puis réessaie.","encore":"Réessayer","menu":{"sources":"Toutes les sources","coran":"Le Coran","rites":"Hajj · Omra","hadiths":"{n} Hadiths","qibla":"Qibla · Horaires","apprendre":"Apprendre","arabe":"Apprendre l'arabe","imam":"Espace Imam"},"coranPanne":"Le Coran n'a pas pu s'ouvrir. Vérifie ta connexion, puis réessaie.","ritesPanne":"Le guide n'a pas pu s'ouvrir. Vérifie ta connexion, puis réessaie.","subT":"عِلْم — le savoir","wAr":"عِلْم — le savoir authentique","desc":"Pose ta question sur l'Islam. <strong>Nour<\/strong> répond avec les sources exactes, les degrés d'authenticité et les <strong>chaînes de transmission complètes<\/strong> — que tu peux vérifier toi-même.","verify":"Chaque réponse est vérifiable par toi-même","sugLabel":"Par où commencer","dom":"Domaines","status":"{n} sources authentiques","ph":"Pose ta question sur l'Islam...","hint":"↵ Envoyer · ⇧↵ Saut de ligne","ouvrirMenu":"Ouvrir le menu","effacer":"Effacer le texte","envoyer":"Envoyer","cats":{"toutes":"Toutes les sources","coran":"Coran & Tafsir","sira":"Sira du Prophète ﷺ","anbiya":"Les 25 Prophètes","hadith":"Hadiths & Sunna","fiqh":"Fiqh & Jurisprudence","aqida":"Aqida & Croyance","akhlaq":"Akhlaq & Comportement","tibb":"Médecine Prophétique","isnad":"Isnad & Authenticité"},"minis":["Tout","Coran","Sira","Prophètes","Hadith","Fiqh","Aqida","Médecine","Isnad"],"caps":[["Coran & Tafsir","{n} Tafsirs · Hafs + Warsh · Asbab an-Nuzul"],["Sira du Prophète ﷺ","Ibn Hicham · Ibn Kathir · Nectar Cacheté"],["Les 25 Prophètes","Qisas al-Anbiya (Ibn Kathir) uniquement"],["Hadiths & Sunna","Kutub as-Sittah · Isnad complet vérifiable"],["Fiqh 4 Écoles","Hanafi · Maliki · Shafi'i · Hanbali"],["Aqida & Croyance","Tawhid · Noms et Attributs · Foi"],["Akhlaq & Comportement","Éthique · Purification de l'âme"],["Médecine Prophétique","Remèdes · Hygiène · Guérison"],["Isnad & Authenticité","Chaînes · Rapporteurs · Degrés"]],"sec1":"Fondements de la foi","sec2":"Les 5 Piliers","sec3":"Pratique quotidienne","sugs":["Qu'est-ce que le Tawhid ? Les 3 catégories avec preuves du Coran","Les 6 piliers de la foi (Iman) et leurs preuves authentiques","La Chahada — son sens profond, ses conditions et ses exigences","Les 99 Noms d'Allah avec leurs preuves coraniques","La Chahada — l'attestation de foi, premier pilier de l'Islam","La Salat — comment prier les 5 prières selon la Sunna","La Zakat — conditions, nisab et montants selon les 4 écoles","Le Sawm — ce qui invalide le jeûne avec preuves authentiques","Le Hajj — les rites complets et leurs conditions","Le Wudu — étapes complètes selon la Sunna authentique","Les Dhikr du matin et du soir avec Isnad complet","Comment faire la Du'a — conditions et moments bénis","Qui est le Prophète Muhammad ﷺ — sa vie et son caractère"],"catIntros":{"coran":["Coran & Tafsir","Les exégèses qui expliquent le sens des versets, leurs circonstances de révélation et leurs enseignements."],"sira":["Sira","La biographie authentique du Prophète ﷺ, de sa naissance à sa mort."],"anbiya":["Les Prophètes","Les récits authentiques tirés uniquement d'Ibn Kathir, sans légendes."],"hadith":["Hadiths","Les paroles et actes du Prophète ﷺ, avec leurs chaînes de transmission vérifiables."],"fiqh":["Fiqh","La jurisprudence des 4 écoles avec leurs preuves."],"aqida":["Aqida","Les fondements de la croyance islamique."],"akhlaq":["Akhlaq","Le comportement et l'éthique selon la Sunna."],"tibb":["Médecine Prophétique","Les remèdes et conseils de santé du Prophète ﷺ."],"isnad":["Isnad","La science de vérification des chaînes de transmission."]},"catDetailDesc":"Voici les sources authentiques que l'IA utilise pour ce domaine. Clique en bas pour poser ta question.","askCatBtn":"Poser une question sur ce domaine","clickDetail":"Cliquer pour le détail complet + Isnad","mTitle":"Les {n} Sources Intégrées","mDesc":"Sources validées par le consensus des grands savants islamiques sur 14 siècles.","dPresentation":"Présentation","dMethod":"Méthode & Authenticité","dChain":"Chaîne de transmission (Isnad)","dProof":"Preuve prophétique","dSearch":"Ce que tu peux y chercher","dAskAI":"Approfondir avec l'IA","dAsk":"Parle-moi en détail du livre {n} avec des exemples de hadiths et leurs chaînes de transmission.","translating":"Traduction en cours...","sensNote":"Sens traduit pour Nour Islamia. Le texte arabe fait foi.","chaineAbregee":"Chaîne abrégée : tous les rapporteurs ne sont pas cités.","hadithsTitle":"Hadiths essentiels","hadithsSub":"{n} hadiths authentiques avec Isnad","hadithsIntro":"Hadiths essentiels authentiques — texte arabe, traduction et chaîne de transmission (Isnad). Affichage instantané.","aiName":"Nour Islamia","badge":"Vérifiable — Isnad complet","copy":"Copier","copied":"Copié ✓","share":"Partager","continue":"Continuer la réponse","continuer":"Continue ta réponse exactement là où tu t'es arrêté, sans rien répéter.","exc":{"one":"{n} échange","other":"{n} échanges"},"tok":{"one":"{n} token","other":"{n} tokens"},"prete":"Ta réponse est prête","lireVerset":"Lire dans le Coran, page {p}","repGardee":"Réponse gardée sur cet appareil, {d}.","repReposer":"Poser à nouveau la question","repTraduire":"Traduire en {l}","repOriginal":"Voir l'original","repTraduite":"Traduction automatique d'une réponse écrite en {l}. L'original est conservé.","pdfDl":"Télécharger en PDF","pdfPrep":"Préparation du PDF…","pdfPret":"PDF téléchargé","pdfPanne":"PDF indisponible. Touche encore le bouton pour ouvrir le document.","exported":"Exporté","expQuestion":"Question","expAnswer":"Réponse authentifiée","expFooter":"Sources authentiques avec chaînes de transmission vérifiables","expVerify":"Chaque réponse provient de sources authentiques (Coran, Sunna, savants reconnus) avec Isnad vérifiable.","priere":{"title":"Horaires de prière","fajr":"Fajr","sunrise":"Lever","dhuhr":"Dhouhr","asr":"Asr","maghrib":"Maghrib","isha":"Isha","next":"Prochaine prière","in":"dans {t}","offline":"Hors ligne","heure":"Heure locale : {v}","locPlaceholder":"Entre ta ville...","useGeo":"Ma position","noLoc":"Choisis une ville ou active la géolocalisation","searching":"Recherche...","notFound":"Ville introuvable, réessaie","locating":"Localisation...","geoFail":"Géolocalisation impossible. Entre ta ville manuellement.","qibla":"Qibla","dist":"Distance vers la Kaaba","method":"Méthode de calcul","methodes":{"MWL":"Ligue islamique mondiale","ISNA":"ISNA (Amérique du Nord)","Egypt":"Autorité égyptienne","Makkah":"Umm al-Qura (Arabie)","Karachi":"Karachi (Pakistan)","Tehran":"Téhéran","Jafari":"Jafari (chiite)"},"asrLabel":"École (Asr)","standard":"Standard (Shafi'i)","hanafi":"Hanafite","points":["N","NE","E","SE","S","SO","O","NO"],"choisir":"Choisir une ville"},"boussole":{"activate":"Activer la boussole","active":"Tournez-vous doucement…","aligned":"Vous êtes orienté vers la Qibla","denied":"Autorisez l'accès à la boussole","unavail":"Boussole non disponible sur cet appareil","https":"La boussole nécessite HTTPS (fonctionne une fois en ligne)","turn":"Écart : {n}°","stop":"Arrêter la boussole","droite":"Tournez à droite","droitePeu":"Tournez légèrement à droite","gauche":"Tournez à gauche","gauchePeu":"Tournez légèrement à gauche","demi":"Faites demi-tour","manuel":"Orientation manuelle","nordHaut":"Nord en haut du cadran. L'aiguille indique la Qibla.","nordVrai":"par rapport au nord vrai","ville":"Ville utilisée : {v}","plat":"Tenez votre téléphone à plat, en mode portrait","calibre":"Boussole imprécise : dessinez un 8 avec votre téléphone","conseil":"Restez loin des aimants et du métal"},"villes":{"mecque":"La Mecque","medine":"Médine","paris":"Paris","marseille":"Marseille","lyon":"Lyon","londres":"Londres","bruxelles":"Bruxelles","caire":"Le Caire","istanbul":"Istanbul","dubai":"Dubaï","riyad":"Riyad","casablanca":"Casablanca","rabat":"Rabat","alger":"Alger","tunis":"Tunis","kualalumpur":"Kuala Lumpur","jakarta":"Jakarta","karachi":"Karachi","newyork":"New York","toronto":"Toronto","sydney":"Sydney","perth":"Perth","karratha":"Karratha","melbourne":"Melbourne","doha":"Doha","amman":"Amman","beyrouth":"Beyrouth","bagdad":"Bagdad","damas":"Damas","jerusalem":"Jérusalem","dakar":"Dakar","lagos":"Lagos","madrid":"Madrid","rome":"Rome","berlin":"Berlin","lisbonne":"Lisbonne","saopaulo":"São Paulo"},"compte":{"need":"Inscris-toi gratuitement pour envoyer ta question. Elle reste écrite dans le champ.","code":"Code reçu par email","verify":"Valider","eCode":"Code incorrect ou expiré. Vérifie-le ou demande un nouvel email.","opt":"Facultatif :","acc":"Mon compte","out":"Non connecté","login":"Se connecter","signup":"Créer un compte","email":"Email","pw":"Mot de passe","pw2":"Confirme le mot de passe","pwNew":"Nouveau mot de passe","forgot":"Mot de passe oublié ?","back":"Retour","sendReset":"Recevoir le lien","savePw":"Enregistrer","show":"Afficher le mot de passe","intro":"Crée ton compte gratuit pour poser tes questions : {n} par mois. Tu peux aussi y retrouver tes dossiers, tes recherches et tes réglages de prière sur tous tes appareils.","consent":"J'accepte que mes recherches, dossiers et réglages soient enregistrés en ligne dans mon compte. Ils peuvent révéler mes convictions religieuses. Je peux tout supprimer à tout moment.","merge":"Les données de ce téléphone seront ajoutées à ton compte.","consentNeed":"Coche la case d'accord pour continuer.","consentBtn":"Activer la sauvegarde","pwShort":"8 caractères minimum.","pwDiff":"Les deux mots de passe sont différents.","checkMail":"Un code vient d'être envoyé à {e}. Saisis-le ici. Regarde aussi dans les spams.","resetSent":"Si un compte existe pour {e}, un lien vient d'être envoyé. Regarde aussi dans les spams.","pwSaved":"Mot de passe enregistré.","synced":"Sauvegardé","syncing":"Sauvegarde…","syncErr":"Sauvegarde en attente","syncOff":"Sauvegarde désactivée","syncNow":"Sauvegarder maintenant","logout":"Se déconnecter","logoutNote":"La déconnexion retire tes recherches et dossiers de ce téléphone. Ils restent dans ton compte.","logoutLoss":"Des changements ne sont pas encore sauvegardés et seront perdus. Te déconnecter quand même ?","del":"Supprimer mon compte","delAsk":"Supprimer définitivement ton compte et toutes ses données, en ligne et sur ce téléphone ? C'est irréversible.","delDone":"Compte supprimé.","resend":"Renvoyer l'email","resent":"Email renvoyé.","eCred":"Email ou mot de passe incorrect.","eConfirm":"Confirme d'abord ton email avec le code reçu.","eRate":"Trop de tentatives. Réessaie dans quelques minutes.","eMailRate":"Trop d'emails envoyés. Réessaie dans une heure.","eWeak":"Mot de passe trop simple. Choisis-en un plus long.","eSame":"Choisis un mot de passe différent de l'ancien.","eExists":"Un compte existe déjà avec cet email. Connecte-toi ou réinitialise le mot de passe.","eMail":"Adresse email refusée. Vérifie-la.","eNet":"Connexion impossible. Vérifie Internet et réessaie.","eLink":"Ce lien a expiré ou a déjà servi. Demande-en un nouveau.","eOther":"Une erreur est survenue. Réessaie."},"biblio":{"titre":"Mes recherches","desc":"Range tes questions par thème, dans des dossiers et des sous-dossiers.","dossiers":"Mes dossiers","recentes":"Recherches récentes","nouveau":"Nouveau dossier","nouveauSous":"Nouveau sous-dossier","unSous":"Sous-dossier","sous":"Sous-dossiers","dedans":"Recherches","tout":"Tout voir","nom":"Nom du dossier","nomSous":"Nom du sous-dossier","ex":"Ex. : Famille","exSous":"Ex. : Éducation","creer":"Créer","creerRanger":"Créer et ranger ici","enregistrer":"Enregistrer","annuler":"Annuler","remettre":"Annuler","renommer":"Renommer","supprimer":"Supprimer","ranger":"Ranger","rangerDans":"Ranger dans un dossier","choisir":"Choisis un dossier :","deplacer":"Déplacer","retirer":"Retirer","ici":"Rangée ici","range":"Rangée dans {d}","retiree":"Retirée du dossier","cree":"Dossier créé","supprime":"Dossier supprimé","toutSup":"Tout supprimer","supR":"Supprimer la recherche","supRok":"Recherche supprimée","viderT":"Vider les recherches récentes ?","viderD":"Seront supprimées : {c}. Celles que tu as rangées dans un dossier y restent.","viderOk":"Recherches récentes supprimées","existe":"Ce nom existe déjà ici. Choisis-en un autre.","vide":"Tes prochaines questions apparaîtront ici.","videDossier":"Aucune recherche ici pour le moment. Dans tes recherches récentes, touche « Ranger » pour en ajouter.","voirRecentes":"Voir mes recherches récentes","supTitre":"Supprimer « {d} » ?","supVide":"Ce dossier est vide.","supPlein":"Son contenu sera aussi supprimé : {c}.","relancer":"Touche Envoyer pour relancer la question.","nR":{"one":"{n} recherche","other":"{n} recherches"},"nS":{"one":"{n} sous-dossier","other":"{n} sous-dossiers"}},"coran":{"sourates":"Sourates","titre":"Le Coran","sous":"Mushaf de Médine, 604 pages","ouvrir":"Ouvrir le Coran","reprendre":"Reprendre à la page {p}","debut":"Revenir à la première page","abrege":"p. {p}","page":"Page {p}","pages":"Pages {a} et {b}","traduire":"Traduire la page","masquer":"Masquer","savants":"Explication des savants","etiquette":"Savants","suivante":"Page suivante","precedente":"Page précédente","geste":"Glisse vers la droite pour tourner la page","chercher":"Chercher une sourate","aller":"Aller à la page","va":"Aller","rien":"Aucune sourate ne porte ce nom.","versets":"{n} versets","langue":"Langue de la traduction","taille":"Agrandir ou réduire","altere":"Cette page ne correspond pas au texte vérifié. Elle n'est donc pas affichée.","sens":"Traduction du sens des versets par {t}. Elle ne remplace pas le texte arabe.","simple":"Explication simple des versets : At-Tafsir Al-Muyassar, Complexe du Roi Fahd. Elle ne remplace pas le texte du Coran.","source":"Source : {s}","edition":"{s}, version {v}","montrer":"Verset {n}, montrer sur la page","note":"Note du traducteur","lecture":"L'IA lit les tafsirs de la sourate…","methode":"Synthèse écrite par une IA à partir des tafsirs ci-dessous. Chaque numéro ouvre le passage du savant.","references":"Tafsirs lus","extraits":"extraits","credit":"Texte et police du Complexe du Roi Fahd pour l'impression du Saint Coran, Médine. Lecture de Hafs, contrôlée lettre par lettre.","verset":"verset {a}","deverset":"versets {a} à {b}","savSynthese":"Synthèse rédigée par Nour, une IA","savCitations":"Citations des ouvrages","savEdition":"Versets numérotés selon la lecture de Hafs (mushaf de Médine).","absente":"Aucune traduction du sens des versets, publiée et autorisée, n'est disponible ici en {l}. Choisis une autre édition.","consulter":"Lire une édition en {l} sur QuranEnc.com","remplace":"Pas encore d’édition autorisée en {l} : sens donné en {m}.","son":{"fermer":"Arrêter l'écoute","lecteur":"Lecteur audio","ecouter":"Écouter ce verset","lire":"Lecture","suspendre":"Pause","continuer":"Continuer","precedent":"Précédent","suivant":"Suivant","relire":"Réécouter","reglages":"Réglages","mode":"Ce que tu écoutes","bi":"Arabe puis traduction","ar":"Arabe","tr":"Traduction","pause":"Pause après chaque verset","vitesse":"Vitesse","revenir":"Revenir au verset écouté","recitation":"Récitation","sans":"Aucun enregistrement vérifié de cette traduction ({l}) pour le moment. Tu peux lire le texte.","absent":"Audio indisponible pour ce verset.","enArabe":"Écouter l'arabe","attente":"En pause pour te laisser relire.","fin":"Fin du Coran.","creditAr":"Récitation de {n}, lecture de Hafs. Source : {s}","creditTr":"Traduction de {t}, version {v}. Source : {s}","narrateur":"Lue par {n}."}},"rites":{"titre":"Hajj et Omra"},"serveur":{"forme":"Demande invalide.","origine":"Demande refusée.","compte":"Crée un compte gratuit ou connecte-toi pour poser ta question.","mois":"Tu as utilisé tes questions gratuites du mois. Elles reviennent le 1er du mois prochain.","minute":"Trop de demandes à la suite. Réessaie dans une minute.","jour":"Tu as atteint la limite du jour. Reviens demain.","total":"Le service a atteint sa limite du jour. Reviens demain.","long":"Ta question est trop longue. Raccourcis-la.","panne":"Le service est indisponible pour le moment. Réessaie plus tard.","pdfCompte":"Connecte-toi pour télécharger le PDF.","pdfLimite":"Trop de PDF à la suite. Réessaie plus tard.","pdfPanne":"PDF indisponible pour le moment.","savSources":"Les tafsirs sont injoignables pour le moment. Réessaie plus tard.","savPanne":"L'explication n'a pas pu être terminée. Réessaie dans un instant."}};/*</fr>*/
 
 const N = NOUR_LANGUES, $ = id => document.getElementById(id);
 // Version d'essai : elle propose aussi les langues qui attendent une relecture, avec leur état
@@ -246,6 +248,41 @@ const MINI_IDS = ['','coran','sira','anbiya','hadith','fiqh','aqida','tibb','isn
 const PICTO = {'':'🌟',coran:'📖',sira:'🕌',anbiya:'⭐',hadith:'📜',fiqh:'⚖️',aqida:'🌙',akhlaq:'💎',tibb:'🌿',isnad:'🔗'};
 // Questions de l'accueil : pictogramme, sujet, section
 const SUGS = [['☝️','tawhid',1],['🌙','iman',1],['📖','chahada',1],['✨','asma',1],['🕋','chahada',2],['1️⃣','salat',2],['2️⃣','zakat',2],['3️⃣','sawm',2],['4️⃣','hajj',2],['💧','wudu',3],['📿','dhikr',3],['🤲','dua',3],['💎','prophet',3]];
+
+// ── PARCOURS ──────────────────────────────────────
+// Chaque écran ouvert est un pas. Le bouton « Retour » de l'app et celui du téléphone défont le dernier, jamais plus.
+// L'historique du navigateur ne fait que suivre le nombre de pas ; une page rechargée retrouve les siens (d : de quoi rouvrir l'écran).
+/*<parcours>*/
+const Parcours = window.Parcours = (() => {
+  const pas = [], CLE = 'nour_parcours', reel = () => (history.state && history.state.nour) | 0;
+  let vol = null, prevu = 0;                                // vol : profondeur attendue d'un retour demandé par la page
+  const noter = () => { try{ sessionStorage.setItem(CLE, JSON.stringify(pas.map(p => p.d || null))); }catch(e){} };
+  function accorder(){
+    if(vol!==null) return;
+    if(reel()<pas.length) for(let i=reel()+1;i<=pas.length;i++) history.pushState({nour:i},'');
+    // Un écran fermé puis un autre ouvert dans la foulée : l'historique ne bouge pas
+    else if(reel()>pas.length && !prevu) prevu = setTimeout(()=>{ prevu = 0; if(vol===null && reel()>pas.length){ vol = pas.length; history.go(vol-reel()); } },0);
+  }
+  const defaire = () => { const p = pas.pop(); noter(); if(p.defaire) p.defaire(); };
+  addEventListener('popstate',()=>{
+    const n = reel(), voulu = vol; vol = null;
+    if(voulu===null || n<voulu) while(pas.length>n) defaire();
+    accorder();
+  });
+  return {
+    ouvrir(p){ pas.push(p); accorder(); noter(); return p; },
+    reculer(){ if(pas.length){ defaire(); accorder(); } },
+    // Ferme ce pas et ceux ouverts par-dessus, sans rien réafficher : l'appelant s'en charge
+    retirer(p){ const i = pas.indexOf(p); if(i<0) return; pas.splice(i); noter(); accorder(); },
+    vider(){ if(pas.length) this.retirer(pas[0]); },
+    a: p => pas.includes(p), noter, accorder,
+    // Les pas d'avant le rechargement, s'ils correspondent encore à l'historique
+    gardes(){ try{ const l = JSON.parse(sessionStorage.getItem(CLE)) || []; return l.length===reel() ? l : []; }catch(e){ return []; } },
+    bouton: (texte,attributs) => `<button type="button" class="nr" ${attributs}>${Parcours.dedans(texte)}</button>`,
+    dedans: texte => `<i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></i><span>${texte}</span>`
+  };
+})();
+/*</parcours>*/
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 const lsLire = (cle,defaut) => { try{ return JSON.parse(localStorage.getItem(cle)) ?? defaut; }catch(e){ return defaut; } };
@@ -329,10 +366,12 @@ function renderLangue(){
       return `<button class="lg-choix" type="button" aria-current="${c===ici}" data-action="choisirLangue" data-arg="${c}" data-cles="${esc(cles([R[c].nom,nom(c),c].join(' '))).replace(/"/g,'')}"><span class="lg-nom" lang="${c}" dir="auto">${R[c].nom}</span><span class="lg-cote">${c===ici&&!longue?'':`<span class="lg-trad">${esc(nom(c))}</span>`}${etat?`<small class="lg-etat">${esc(etat)}</small>`:''}</span>${c===ici?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>':''}</button>`;
     }).join('')+`</div><p class="lg-rien" role="status" hidden>${esc(L.langRien)}</p>`;
 }
+let pasLangue = null;
 function menuLangue(ouvrir, rendre){
   const deja = $('langue').classList.contains('open');
   if(ouvrir===deja) return;
   $('langue').classList.toggle('open',ouvrir);
+  if(ouvrir) pasLangue = Parcours.ouvrir({defaire:()=>menuLangue(false)}); else Parcours.retirer(pasLangue);
   $('lgBtn').setAttribute('aria-expanded',ouvrir);
   $('lgMenu').inert = !ouvrir;
   if(ouvrir){
@@ -363,6 +402,7 @@ function render(){
   renderLangue();
   const t = {tNew:L.new,tDomLabel:L.dom,tStatus:L.status,tHint:L.hint,tVerify:L.verify,tSugLabel:L.sugLabel,tMClose:'✕ '+L.fermer,tWAr:L.wAr,tSub:L.subT};
   for(const id in t) $(id).textContent = t[id];
+  for(const id of ['retourBtn','mRetour']) { $(id).innerHTML = Parcours.dedans(esc(L.retour)); $(id).setAttribute('aria-label',L.retour); }
   $('tDesc').innerHTML = L.desc;
   $('menuBtn').setAttribute('aria-label',L.ouvrirMenu); $('clrBtn').setAttribute('aria-label',L.effacer); $('sendBtn').setAttribute('aria-label',L.envoyer);
   qi.placeholder = L.ph; sensSaisie();
@@ -386,25 +426,39 @@ function renderCats(){
   $('tApprendre').textContent = m.apprendre; $('apprendreWrap').innerHTML = ligne('menuArabe','📚',m.arabe);
   $('imamWrap').innerHTML = ligne('menuImam','🕌',m.imam,0,'cat-imam');
 }
-// Le lecteur du Coran (coran.js) et les guides (hajj.js) ne sont chargés qu'à la demande
-const moduleCoran = () => import('./coran.js'), moduleRites = () => import('./hajj.js');
-function menuCoran(ou){
+// ── RUBRIQUES ─────────────────────────────────────
+// Le lecteur du Coran, les guides, « Apprendre » et l'Espace Imam ne sont chargés qu'à la demande.
+// La rubrique s'ouvre dès l'appui, avec son « Retour » ; elle se charge ensuite, à sa place.
+const moduleCoran = () => import('./coran.js'), moduleRites = () => import('./hajj.js'), moduleImam = () => import('./imam.js');
+const RUBRIQUES = {
+  coran: { titre:()=>L.menu.coran, panne:()=>L.coranPanne, charger:moduleCoran, ouvrir:(m,o)=>m.ouvrirCoran({...o,toast}) },
+  rites: { titre:()=>L.menu.rites, panne:()=>L.ritesPanne, charger:moduleRites, ouvrir:(m,o)=>m.ouvrirRites(o) },
+  arabe: { titre:()=>L.menu.arabe, panne:()=>L.panne, charger:()=>import('./arabe.js'), ouvrir:(m,o)=>m.ouvrirArabe({...o,lireVerset:menuCoran}) },
+  imam:  { titre:()=>L.menu.imam, panne:()=>L.panne, charger:moduleImam, ouvrir:(m,o)=>m.ouvrirImam({...o,toast,entetes:apiHeaders}) }
+};
+// ou : passage demandé ; suite : écrans à rouvrir dans la rubrique après un rechargement
+function entrer(k, {ou}={}, suite=[]){
+  if($('sas')) return;
+  const S = RUBRIQUES[k], focus = document.activeElement, sas = document.createElement('div'); let ferme = false;
   closeSidebar();
-  moduleCoran().then(m => m.ouvrirCoran({ langue:APP.lang, L, toast, ou })).catch(() => toast(L.coranPanne));
+  Object.assign(sas,{id:'sas',className:'sas sas-'+k});
+  const attendre = () => { sas.innerHTML = `${Parcours.bouton(esc(L.retour),'data-action="retour"')}<div role="status"><div class="nour-logo" aria-hidden="true"></div><strong>${esc(S.titre())}</strong><span>${esc(L.attente)}</span></div>`; };
+  const entree = { focus, fermer:null, pret(){ if(sas.classList.contains('part')) return; sas.classList.add('part'); sas.removeAttribute('id'); setTimeout(()=>sas.remove(),280); } };
+  entree.pas = Parcours.ouvrir({ d:{k,ou}, defaire(){ ferme = true; entree.pret(); if(entree.fermer) entree.fermer(); } });
+  entree.suite = suite.map(d=>Parcours.ouvrir({d}));
+  attendre(); document.body.append(sas);
+  const essayer = () => S.charger().then(m=>{ if(!ferme) return S.ouvrir(m,{langue:APP.lang,L,ou,entree}); }).catch(e=>{
+    console.error('[nour]',e); if(ferme) return;
+    sas.lastChild.innerHTML = `<p>${esc(S.panne())}</p><button type="button" class="ask-cat-btn">${esc(L.encore)}</button>`;
+    sas.lastChild.lastChild.onclick = () => { attendre(); essayer(); };
+  });
+  essayer();
 }
-function menuRites(){
-  closeSidebar();
-  moduleRites().then(m => m.ouvrirRites({ langue:APP.lang, L, toast })).catch(() => toast(L.ritesPanne));
-}
-function menuArabe(){
-  closeSidebar();
-  import('./arabe.js').then(m => m.ouvrirArabe({ langue:APP.lang, L, lireVerset:menuCoran })).catch(() => toast(L.panne));
-}
-// L'Espace Imam (imam.js) : préparer et lire le prêche du vendredi
-function menuImam(){
-  closeSidebar();
-  import('./imam.js').then(m => m.ouvrirImam({ langue:APP.lang, L, toast, entetes:apiHeaders })).catch(() => toast(L.panne));
-}
+function menuCoran(ou){ entrer('coran',{ou}); }
+function menuRites(){ entrer('rites'); }
+function menuArabe(){ entrer('arabe'); }
+function menuImam(){ entrer('imam'); }      // préparer et lire le prêche du vendredi
+const preparerImam = () => moduleImam().then(m=>m.preparer(APP.lang)).catch(()=>{});
 for(const zone of [$('catWrap'),$('modalBody')]) zone.addEventListener('pointerover', e => {
   if(e.target.closest('[data-action=menuCoran]')) moduleCoran().then(m => m.preparer(APP.lang)).catch(() => {});
   if(e.target.closest('[data-action=menuRites]')) moduleRites().then(m => m.preparer(APP.lang)).catch(() => {});
@@ -414,18 +468,41 @@ function renderMini(){
     MINI_IDS.map((id,i)=>`<button class="mc-btn ${APP.cat===id?'on':''}" data-action="selCat" data-arg="${id}">${esc(L.minis[i])}</button>`).join('');
 }
 function choisirCat(id){ APP.cat = id; renderCats(); renderMini(); closeSidebar(); }
-function selCat(id){ choisirCat(id); if(id) ecran(L.cats[id], L.catDetailDesc, m => m.categorie(id,{langue:APP.lang,L})); }
+function selCat(id){ choisirCat(id); if(id) FICHES.cat(id); }
 
 // ── FENÊTRE ───────────────────────────────────────
 // Elle s'ouvre aussitôt, puis se remplit. Refermée ou remplacée entre-temps, elle ne revient pas.
 let tourEcran = 0, refaire = null, fermerEcran = null;
 const moduleContenus = () => import('./contenus.js');
+// Les fiches ouvertes, la dernière au-dessus : « Retour » réaffiche celle d'avant, à l'endroit où on l'a laissée
+let fiches = [];
+const zoneFiche = document.querySelector('#overlay .modal');
+// d : de quoi la rouvrir ; cle : une fiche déjà ouverte sous cette clé reprend sa place ; remplace : prend la place de la dernière
+function fiche(dessine, d, {cle,remplace}={}){
+  const i = cle ? fiches.findIndex(f=>f.cle===cle) : -1;
+  if(i>=0){
+    if(fiches[i+1]) Parcours.retirer(fiches[i+1].pas);
+    fiches.length = i+1; fiches[i].dessine = dessine; return montrerFiche(fiches[i],true);
+  }
+  if(remplace && fiches.length) Parcours.retirer(fiches.pop().pas);
+  if(fiches.length) fiches.at(-1).y = zoneFiche.scrollTop;
+  const f = {dessine,cle,y:0};
+  f.pas = Parcours.ouvrir({d,defaire(){ fiches.pop(); if(fiches.length) montrerFiche(fiches.at(-1),true); else cacherFiches(); }});
+  fiches.push(f); return montrerFiche(f);
+}
+async function montrerFiche(f, retour){
+  cacherFiches(); $('overlay').classList.add('open');
+  await f.dessine(); if(fiches.at(-1)===f) zoneFiche.scrollTop = retour ? f.y : 0;
+}
+function cacherFiches(){
+  tourEcran++;
+  if(fermerEcran){fermerEcran();fermerEcran=null;}         // arrête la boussole
+  $('overlay').classList.remove('open');
+}
 async function ecran(titre, desc, faire){
-  closeModal();
   const moi = ++tourEcran, corps = $('modalBody'), langue = APP.lang;
   $('modalTitle').textContent = titre; $('modalDesc').textContent = desc;
   corps.innerHTML = `<div class="trad-loading" role="status">${esc(L.attente)}</div>`;
-  $('overlay').classList.add('open');
   try{
     const e = await faire(await moduleContenus());
     if(moi!==tourEcran) return;
@@ -437,20 +514,28 @@ async function ecran(titre, desc, faire){
   }
 }
 function menuSources(){ choisirCat(''); showAllSources(); }
-function showAllSources(){ ecran(L.mTitle, L.mDesc, m => m.sources({langue:APP.lang,L})); }
-function showHadiths(){ ecran(L.hadithsTitle, '', m => m.hadiths({langue:APP.lang,L})); }
+const FICHES = {
+  cat: id => fiche(()=>ecran(L.cats[id], L.catDetailDesc, m => m.categorie(id,{langue:APP.lang,L})), {k:'cat',a:[id]}),
+  sources: () => fiche(()=>ecran(L.mTitle, L.mDesc, m => m.sources({langue:APP.lang,L})), {k:'sources'}),
+  hadiths: () => fiche(()=>ecran(L.hadithsTitle, '', m => m.hadiths({langue:APP.lang,L})), {k:'hadiths'}),
+  source: enc => fiche(()=>ecran(decodeURIComponent(enc), '', m => m.source(decodeURIComponent(enc),{langue:APP.lang,L})), {k:'source',a:[enc]}),
+  sujet: (cle,q) => fiche(()=>ecran(q, '', m => m.sujet(cle, q, {langue:APP.lang,L})), {k:'sujet',a:[cle,q]}),
+  priere: () => fiche(ecranPriere, {k:'priere'}),
+  bib: v => window.rouvrirBib(v)
+};
+function showAllSources(){ FICHES.sources(); }
+function showHadiths(){ FICHES.hadiths(); }
 function menuHadiths(){ closeSidebar(); showHadiths(); }
-function showSourceDetail(enc){ ecran(decodeURIComponent(enc), '', m => m.source(decodeURIComponent(enc),{langue:APP.lang,L})); }
-function showTopic(cle, q){ ecran(q, '', m => m.sujet(cle, q, {langue:APP.lang,L})); }
+function showSourceDetail(enc){ FICHES.source(enc); }
+function showTopic(cle, q){ FICHES.sujet(cle, q); }
 
 // Qibla et horaires (priere.js) : la ville et les réglages appartiennent au lecteur, pas à la langue
 const APP_PRAYER = { method:localStorage.getItem('nour_pmethod')||'MWL', asr:localStorage.getItem('nour_asr')||'standard', loc:lsLire('nour_loc',null) };
-async function menuPrayer(){
-  closeSidebar(); closeModal();
+function menuPrayer(){ closeSidebar(); FICHES.priere(); }
+async function ecranPriere(){
   const moi = ++tourEcran, titre = '🕋 '+L.menu.qibla;
   $('modalTitle').textContent = titre; $('modalDesc').textContent = '';
   $('modalBody').innerHTML = `<div class="trad-loading" role="status">${esc(L.attente)}</div>`;
-  $('overlay').classList.add('open');
   try{
     const m = await import('./priere.js'); if(moi!==tourEcran) return;
     fermerEcran = m.arreter;
@@ -458,14 +543,23 @@ async function menuPrayer(){
       garder(cle){ if(cle==='loc') localStorage.setItem('nour_loc',JSON.stringify(APP_PRAYER.loc)); else localStorage.setItem({method:'nour_pmethod',asr:'nour_asr'}[cle],APP_PRAYER[cle]); nourTouch(); } });
   }catch(e){
     if(moi!==tourEcran) return;
-    refaire = menuPrayer; $('modalBody').innerHTML = `<p class="detail-text">${esc(L.panne)}</p><button class="ask-cat-btn" data-action="refaire">${esc(L.encore)}</button>`;
+    refaire = ecranPriere; $('modalBody').innerHTML = `<p class="detail-text">${esc(L.panne)}</p><button class="ask-cat-btn" data-action="refaire">${esc(L.encore)}</button>`;
   }
 }
 
 // Boutons « Poser une question » et « Approfondir »
-function askCat(id){ choisirCat(id); closeModal(); qi.focus(); }
-function askSource(enc){ closeModal(); poser(N.dire(APP.lang,L.dAsk,{n:decodeURIComponent(enc)})); }
-function askTopic(enc){ closeModal(); poser(decodeURIComponent(enc)); send(); }
+// La fiche attend dessous : « Retour » la rouvre
+let enChat = null, pasQuestion = null;                      // pas de la conversation affichée, pas d'une question posée depuis une fiche
+const boutonRetour = () => { $('retourBtn').hidden = !(enChat||pasQuestion); };
+function versQuestion(){
+  if(!fiches.length) return;
+  const sous = fiches, avant = pasQuestion; sous.at(-1).y = zoneFiche.scrollTop; cacherFiches(); fiches = [];
+  const p = pasQuestion = Parcours.ouvrir({defaire(){ if(enChat===p) cacherChat(); pasQuestion = avant; fiches = sous; boutonRetour(); montrerFiche(sous.at(-1),true); }});
+  boutonRetour();
+}
+function askCat(id){ choisirCat(id); versQuestion(); qi.focus(); }
+function askSource(enc){ versQuestion(); poser(N.dire(APP.lang,L.dAsk,{n:decodeURIComponent(enc)})); }
+function askTopic(enc){ versQuestion(); poser(decodeURIComponent(enc)); send(); }
 function poser(q){ qi.value = q; resizeQi(); qi.focus(); }
 
 // ── ACCUEIL ───────────────────────────────────────
@@ -546,10 +640,18 @@ function md(text,langue=APP.lang){
 // Ce que contient chaque bulle : { q question, r réponse d'origine, l sa langue, t sa date, vue langue affichée, tr traductions }
 const BULLES = new WeakMap(), bulleDe = el => BULLES.get(el.closest('.m-ai'));
 const affichee = b => b.vue ? b.tr[b.vue] : b.r, langueDe = b => b.vue||b.l;
-function showMsgs(){welcome.style.display='none';msgs.style.display='flex'}
+// La conversation est un pas : « Retour » montre l'accueil ou la fiche d'où vient la question, sans rien effacer
+function showMsgs(q,garder){
+  if(!enChat){ if(!garder) viderChat(); enChat = pasQuestion || Parcours.ouvrir({defaire:cacherChat}); boutonRetour(); }
+  enChat.d = {k:'chat',q}; Parcours.noter(); POSEES.add(q);
+  welcome.style.display='none';msgs.style.display='flex';compteur();
+}
+const POSEES = new Set();                                   // les questions de la conversation en cours
+function viderChat(){ APP.hist=[];APP.tokens=0;APP.exch=0;msgs.innerHTML='';POSEES.clear();compteur(); }
+function cacherChat(){ enChat=null;msgs.style.display='none';welcome.style.display='block';$('iTok').textContent='';boutonRetour(); }
 function scrollBot(){requestAnimationFrame(()=>{msgsWrap.scrollTop=msgsWrap.scrollHeight})}
 function addUser(text){
-  showMsgs();
+  showMsgs(text);
   const d=document.createElement('div');d.className='m-user';
   d.innerHTML=`<div class="m-user-b" dir="auto">${esc(text).replace(/\n/g,'<br>')}</div>`;
   msgs.appendChild(d);scrollBot();
@@ -702,8 +804,9 @@ function garderReponse({q,r,l,t,tr}){ if(r) ecrireReponses([{q,r,l,t,tr},...repo
 const menageReponses=()=>{ const l=reponses(); if(l.length) ecrireReponses(l); };
 // Rouvre une recherche : la question, sa réponse d'origine, et la conversation peut reprendre
 function rouvrir(q){
+  if(!enChat&&POSEES.has(q)&&msgs.childElementCount){ showMsgs(q,true); scrollBot(); return true; }      // restée ouverte derrière l'accueil, même en cours d'écriture
   const x=reponses().find(r=>r.q===q); if(!x||APP.busy||!N.connue(x.l)) return false;
-  newChat(); addUser(q);
+  viderChat(); addUser(q);
   const d=addAI({...x,tr:x.tr||{},ancienne:true}); ecrireBulle(d);
   APP.hist=[{role:'user',content:q},{role:'assistant',content:x.r}];
   requestAnimationFrame(()=>{msgsWrap.scrollTop=0});
@@ -764,20 +867,16 @@ async function pdfMsg(btn){
 
 // ── NAV ───────────────────────────────────────────
 function newChat(){
-  APP.hist=[];APP.tokens=0;APP.exch=0;compteur();
-  msgs.innerHTML='';msgs.style.display='none';
-  welcome.style.display='block';
+  closeSidebar();Parcours.vider();fiches=[];pasQuestion=null;cacherFiches();viderChat();cacherChat();
   welcome.style.animation='none';
   requestAnimationFrame(()=>{welcome.style.animation='fadeUp .5s cubic-bezier(.22,1,.36,1) both'});
-  closeSidebar();qi.focus();
+  qi.focus();
 }
-function openSidebar(){$('sidebar').classList.add('open');$('sOverlay').classList.add('open')}
-function closeSidebar(){$('sidebar').classList.remove('open');$('sOverlay').classList.remove('open')}
-function closeModal(){
-  tourEcran++;
-  if(fermerEcran){fermerEcran();fermerEcran=null;}         // arrête la boussole
-  $('overlay').classList.remove('open');
-}
+let pasMenu = null;
+function openSidebar(){$('sidebar').classList.add('open');$('sOverlay').classList.add('open');if(!Parcours.a(pasMenu))pasMenu=Parcours.ouvrir({defaire:closeSidebar});preparerImam()}
+function closeSidebar(){$('sidebar').classList.remove('open');$('sOverlay').classList.remove('open');Parcours.retirer(pasMenu)}
+// « Fermer » : toutes les fiches ouvertes l'une sur l'autre
+function closeModal(){ if(fiches.length) Parcours.retirer(fiches[0].pas); fiches=[]; cacherFiches(); }
 
 // ── MESSAGE BREF ──────────────────────────────────
 let toastT;
@@ -806,6 +905,7 @@ document.addEventListener('click', function(e){
     case 'menuLangue':   menuLangue(!$('langue').classList.contains('open')); break;
     case 'choisirLangue': setLang(arg); menuLangue(false,true); break;
     case 'selCat':       selCat(arg); break;
+    case 'retour':       Parcours.reculer(); break;
     case 'closeModal':   closeModal(); break;
     case 'closeModalOut':if(e.target===el) closeModal(); break;
     case 'openSidebar':  openSidebar(); break;
@@ -827,7 +927,7 @@ document.addEventListener('click', function(e){
     case 'askSource':    askSource(arg); break;
     case 'showTopic':    showTopic(arg, decodeURIComponent(el.dataset.q)); break;
     case 'askTopic':     askTopic(arg); break;
-    case 'lireVerset':   closeModal(); menuCoran(arg); break;
+    case 'lireVerset':   menuCoran(arg); break;
     case 'menuSources':  menuSources(); break;
     case 'menuCoran':    menuCoran(); break;
     case 'menuRites':    menuRites(); break;
@@ -859,13 +959,26 @@ function addRecent(question){
 // ── DÉMARRAGE ─────────────────────────────────────
 appliquer(APP.lang, depart===APP.lang); menageReponses(); qi.focus();
 if(RETIREE){ menuLangue(true); toast(L.langRetiree,6000); }
+let pretes = Promise.resolve();
 if(depart!==APP.lang){
   // Première visite dans cette langue : la page attend ses textes (3 s au plus) au lieu de passer par le français
   const voile = document.documentElement.classList; voile.add('attente');
-  Promise.race([setLang(depart),new Promise(ok=>setTimeout(ok,3000))]).then(()=>voile.remove('attente'));
+  pretes = Promise.race([setLang(depart),new Promise(ok=>setTimeout(ok,3000))]).then(()=>voile.remove('attente'));
 }
 // Les fiches de la langue se préparent quand le navigateur n'a plus rien à faire
-addEventListener('load',()=>setTimeout(()=>moduleContenus().then(m=>m.preparer(APP.lang)).catch(()=>{}),2500));
+addEventListener('load',()=>setTimeout(()=>{ moduleContenus().then(m=>m.preparer(APP.lang)).catch(()=>{}); preparerImam(); },2500));
+// Page rechargée : on retrouve l'écran où l'on était, avec les pas d'avant
+function reprendre(){
+  const l = Parcours.gardes();
+  for(let i=0;i<l.length;i++){
+    const d = l[i]; if(!d) break;
+    if(RUBRIQUES[d.k]){ const suite = []; while(l[i+1]&&l[i+1].s) suite.push(l[++i]); entrer(d.k,d,suite); break; }
+    if(d.k==='chat'){ if(!reponses().some(r=>r.q===d.q)) break; versQuestion(); if(!rouvrir(d.q)) break; }
+    else if(Object.hasOwn(FICHES,d.k)) FICHES[d.k](...(d.a||[])); else break;
+  }
+  Parcours.accorder();
+}
+document.addEventListener('DOMContentLoaded',()=>pretes.then(reprendre));
 </script>
 <script src="bibliotheque.js" defer></script>
 <script src="/account.js" defer></script>

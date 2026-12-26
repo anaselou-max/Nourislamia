@@ -597,6 +597,31 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .s-overlay{display:none;position:fixed;inset:0;background:var(--veil);z-index:49}
 .s-overlay.open{display:block}
 
+/* ═══ RETOUR ════════════════════════════════════
+   Le même bouton dans toute l'app : chaux cirée cerclée d'or, flèche sur un émail vert */
+.nr{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;min-height:44px;padding:4px 15px 4px 5px;border:1px solid #BF9F57;border-radius:999px;background:linear-gradient(#FFFEFC,#F7F2E7);box-shadow:0 1px 5px rgba(60,45,15,.16),inset 0 1px #fff;color:#1D4F43;font:500 .95rem/1.2 var(--ui);white-space:nowrap;cursor:pointer;z-index:4}
+.nr[hidden]{display:none}
+.nr i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(160deg,#3B7E70,#1B5145);box-shadow:inset 0 0 0 1.5px #D8BC78,inset 0 2px 3px rgba(255,255,255,.22);transition:translate .18s}
+.nr svg{width:19px;height:19px;fill:none;stroke:#F6E7BF;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+[dir="rtl"] .nr{padding:4px 5px 4px 15px}[dir="rtl"] .nr svg{transform:scaleX(-1)}
+.nr:active{background:#EFE7D5}
+@media(hover:hover){.nr:hover i{translate:-2px 0}[dir="rtl"] .nr:hover i{translate:2px 0}}
+#accOverlay{z-index:260}                                    /* demandé depuis une rubrique, le compte s'ouvre devant elle */
+/* La rubrique s'ouvre dès l'appui, puis se charge à sa place */
+.sas{position:fixed;inset:0;z-index:251;display:grid;place-items:center;background:var(--mur) center/cover,var(--pearl);animation:fadeUp .16s;transition:opacity .26s}
+.sas.part{opacity:0;pointer-events:none}
+.sas>.nr{position:absolute;top:calc(env(safe-area-inset-top,0px) + 6px);inset-inline-start:8px}
+.sas>div{display:grid;justify-items:center;gap:12px;padding:24px;text-align:center;color:var(--ink)}
+.sas .nour-logo{width:64px;height:64px;animation:tourne 6s linear infinite}
+.sas strong{font:500 1.5rem/1.3 var(--kufi);word-spacing:var(--gap)}
+.sas span{color:var(--ink-2)}
+.sas .nr span{color:inherit}
+.sas-coran,.sas-rites{background:#E9E4D9}
+.sas-imam{background:url(assets/imam/photos/mosquee-leger.webp) 60% 40%/cover,#E9E1D3}
+.sas-imam>div{align-self:end;margin-bottom:12vh;padding:20px 34px;border-radius:24px;background:rgba(255,254,252,.86)}
+@media(orientation:landscape){.sas-imam{background-image:url(assets/imam/photos/mosquee-large-leger.webp)}}
+@keyframes tourne{to{rotate:1turn}}
+
 /* ═══ MOUVEMENT ═════════════════════════════════ */
 @keyframes fadeUp{from{opacity:0}to{opacity:1}}
 @keyframes blink{50%{opacity:0}}
@@ -619,8 +644,9 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
   .modal{--cote:20px;--pied:calc(32px + env(safe-area-inset-bottom));max-width:none;height:100%;max-height:none;border-radius:0;box-shadow:none;padding:0 20px calc(32px + env(safe-area-inset-bottom))}
   body #accOverlay .modal{max-width:none;max-height:none}
   .qibla-scene{margin-inline:-20px}
-  .modal-hdr{margin:0 -20px;padding:8px 6px 24px 20px}
-  [dir="rtl"] .modal-hdr{padding:8px 20px 24px 6px}
+  .modal-hdr,[dir="rtl"] .modal-hdr{margin:0 -20px;padding:8px 12px 24px}
+  .modal-hdr .modal-title{order:3;flex-basis:100%;padding-inline:8px}
+  .topbar:has(>.nr:not([hidden])) .topbar-brand{display:none}
 }
 @media(min-width:769px){
   .sheet,.stage-text{padding-inline:40px}

@@ -83,14 +83,14 @@ function jouer(b) {
 }
 
 let ouvert = null;
-export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, ou }) {
+export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, entree }) {
   if (ouvert) return; ouvert = true;
   const garder = (() => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } })();
   const noter = o => { Object.assign(garder, o); try { localStorage.setItem(CLE, JSON.stringify(garder)); } catch (e) {} };
-  const rendreLeFocus = document.activeElement, R = document.createElement('section'), langue = N.disponible('arabe', choisie), rtl = N.rtl(langue);
+  const rendreLeFocus = entree.focus, R = document.createElement('section'), langue = N.disponible('arabe', choisie), rtl = N.rtl(langue);
   Object.assign(R, { id: 'arabe', className: 'ap', dir: rtl ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', L.menu.arabe);
   R.style.cssText = 'position:fixed;inset:0;z-index:250;background:#FCFBF9'; document.body.append(R);
-  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && e.id !== 'toast'); autour.forEach(e => { e.inert = true; });
+  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && !/^(toast|sas)$/.test(e.id)); autour.forEach(e => { e.inert = true; });
   let fini = false, d, u, pile = [{ v: 'accueil' }], dessin = 0;
   const $ = s => R.querySelector(s), dire = (s, v) => esc(N.dire(langue, s, v)), chiffre = n => N.chiffres(langue, n);
   // La langue du sens suit l'app ; un autre choix est retenu, tant que l'app reste dans la même langue
@@ -98,28 +98,35 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, ou })
   const nomLangue = l => L.langues[l];
 
   function fermer() {
-    if (fini) return; fini = true; taire(); removeEventListener('popstate', retour); removeEventListener('keydown', touche, true); removeEventListener('resize', colorier);
+    if (fini) return; fini = true; taire(); Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); removeEventListener('resize', colorier);
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); setTimeout(() => { R.remove(); ouvert = null; }, 220);
-    if (history.state?.arabe) history.back(); (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
+    (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
   }
-  function reculer() { if (pile.length > 1) { pile.pop(); montrer(true); return true; } fermer(); }
-  function retour() { if (reculer()) history.pushState({ arabe: 1 }, ''); }
-  history.pushState({ arabe: 1 }, ''); addEventListener('popstate', retour); addEventListener('keydown', touche, true); addEventListener('resize', colorier);
-  const aller = v => { pile.at(-1).y = $('.ap-page')?.scrollTop || 0; pile.push(v); montrer(); };
-  const remplacer = v => { pile[pile.length - 1] = v; montrer(); };
+  // Chaque vue est un pas du parcours commun (index.html) ; dans une leçon, chaque étape aussi
+  const reculer = () => Parcours.reculer(), defaire = () => { pile.pop(); montrer(true); };
+  const net = v => ({ v: v.v, l: v.l, k: v.k, id: v.id, q: v.q }), pousser = v => { v.pas = Parcours.ouvrir({ d: { s: 1, x: net(v) }, defaire }); };
+  const avancer = v => { const de = v.i; (v.etapes ||= []).push(Parcours.ouvrir({ d: { s: 1, e: 1 }, defaire() { v.etapes.pop(); v.i = de; montrer(true); } })); };
+  const rassembler = () => { const v = pile.at(-1); if (v.etapes?.length) Parcours.retirer(v.etapes[0]); v.etapes = []; };
+  entree.fermer = fermer; addEventListener('keydown', touche, true); addEventListener('resize', colorier);
+  const aller = v => { pile.at(-1).y = $('.ap-page')?.scrollTop || 0; pile.push(v); pousser(v); montrer(); };
+  const remplacer = v => { rassembler(); v.pas = pile.at(-1).pas; if (v.pas) v.pas.d.x = net(v); pile[pile.length - 1] = v; Parcours.noter(); montrer(); };
 
   async function demarrer() {
     R.innerHTML = `<p class="ap-etat" role="status">${esc(L.attente)}</p>`; R.classList.add('vu');
-    try { const [p] = await Promise.all([preparer(choisie), new Promise((ok, non) => { if (document.querySelector('link[href$="arabe.css"]')) return ok(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL('arabe.css', BASE).href; l.onload = ok; l.onerror = () => { l.remove(); non(new Error('arabe.css')); }; document.head.append(l); }), document.fonts.load('32px "Naskh"', 'بَ').catch(() => {})]); d = p.d; u = p.t; } catch (e) { return panne(demarrer); }
-    if (fini) return; if (ou) pile.push(ou);
-    R.innerHTML = `<header class="ap-haut"><button class="ap-b" data-ap="reculer" hidden>${I.retour}<span>${esc(u.retour)}</span></button><h1></h1><button class="ap-b" data-ap="fermer">${I.fermer}<span>${esc(L.fermer)}</span></button></header><main class="ap-page" tabindex="-1"></main>`;
-    montrer();
+    try { const [p] = await Promise.all([preparer(choisie), new Promise((ok, non) => { if (document.querySelector('link[href$="arabe.css"]')) return ok(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL('arabe.css', BASE).href; l.onload = ok; l.onerror = () => { l.remove(); non(new Error('arabe.css')); }; document.head.append(l); }), document.fonts.load('32px "Naskh"', 'بَ').catch(() => {})]); d = p.d; u = p.t; } catch (e) { panne(demarrer); return entree.pret(); }
+    if (fini) return; for (const p of entree.suite.splice(0)) {        // page rechargée : les vues d'avant reprennent leur place
+      if (!Parcours.a(p)) continue; const v = pile.at(-1);
+      if (!p.d.e) { pile.push({ ...p.d.x, pas: p }); p.defaire = defaire; }
+      else if (v.v === 'lecon') { const n = (v.etapes ||= []).push(p); p.defaire = () => { v.etapes.pop(); v.i = Math.max(0, (v.i || n) - 1); montrer(true); }; }
+    }
+    R.innerHTML = `<header class="ap-haut">${Parcours.bouton(esc(L.retour), 'data-ap="reculer"')}<h1></h1><button class="ap-b" data-ap="fermer" aria-label="${esc(L.fermer)}">${I.fermer}</button></header><main class="ap-page" tabindex="-1"></main>`;
+    await montrer(); entree.pret();
   }
   function panne(encore) { const e = $('.ap-page') || R; e.innerHTML = `<div class="ap-etat"><p>${esc(L.panne)}</p><button class="ap-plein" data-ap="encore">${esc(L.encore)}</button>${e === R ? `<button class="ap-clair" data-ap="fermer">${esc(L.fermer)}</button>` : ''}</div>`; R.encore = encore; }
 
   async function montrer(retourne) {
     taire(); const moi = ++dessin, ici = pile.at(-1), p = $('.ap-page'); let h;
-    $('[data-ap=reculer]').hidden = pile.length < 2; $('.ap-haut h1').textContent = titres[ici.v]?.(ici) ?? u.titre; $('.ap-haut h1').classList.toggle('ar', ici.v === 'lettre');
+    $('.ap-haut h1').textContent = titres[ici.v]?.(ici) ?? u.titre; $('.ap-haut h1').classList.toggle('ar', ici.v === 'lettre');
     const attendre = setTimeout(() => { if (moi === dessin) p.innerHTML = `<p class="ap-etat" role="status">${esc(L.attente)}</p>`; }, 250);
     try { h = await vues[ici.v](ici); } catch (e) { clearTimeout(attendre); if (moi === dessin && !fini) panne(() => montrer(retourne)); return; }
     clearTimeout(attendre); if (moi !== dessin || fini) return;
@@ -228,7 +235,7 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, ou })
   }
   const apres = {
     lecon(v) { if (v.E[v.i]?.[0] === 'entendre') { const b = $('.rejoue'); if (b) jouer(b); } },
-    dico(v, retourne) { const f = $('.ap-cherche'); if (!v.q && !retourne) f.q.focus({ preventScroll: true }); f.addEventListener('submit', e => { e.preventDefault(); const q = f.q.value.trim(); if (!q) return f.q.focus(); f.q.blur(); pile.at(-1).q = q; montrer(); }); }
+    dico(v, retourne) { const f = $('.ap-cherche'); if (!v.q && !retourne) f.q.focus({ preventScroll: true }); f.addEventListener('submit', e => { e.preventDefault(); const q = f.q.value.trim(); if (!q) return f.q.focus(); f.q.blur(); if (v.q && v.q !== q) aller({ v: 'dico', q }); else remplacer({ ...v, q }); }); }
   };
   function repondre(b) {
     const v = pile.at(-1), [g, l] = v.E[v.i], zone = $('.ap-retour'); if (v.fait) return; const dif = { ...(garder.difficiles || {}) };
@@ -250,11 +257,12 @@ export async function ouvrirArabe({ langue: choisie = 'fr', L, lireVerset, ou })
     if (ap === 'voix') jouer(b); else if (ap === 'fermer') fermer(); else if (ap === 'reculer') reculer(); else if (ap === 'encore') R.encore?.();
     else if (ap === 'lettre') aller({ v: 'lettre', l }); else if (ap === 'voisine') remplacer({ v: 'lettre', l }); else if (ap === 'mot') aller({ v: 'mot', id });
     else if (ap === 'lecon') { const v = { v: 'lecon', k: k === 'revoir' ? k : +k }; if (pile.at(-1).v === 'lecon') remplacer(v); else aller(v); }
-    else if (ap === 'etape') { pile.at(-1).i++; montrer(); } else if (ap === 'repondre') repondre(b); else if (ap === 'autreLangue') choisirLangue(l);
-    else if (ap === 'lecons' && pile.at(-1).v === 'lecon') { if (pile.at(-2)?.v === 'lecons') reculer(); else remplacer({ v: 'lecons' }); }
-    else if (ap === 'verset') { const ref = b.dataset.ref; fermer(); setTimeout(() => lireVerset(ref), 260); } else aller({ v: ap });
+    else if (ap === 'etape') { const v = pile.at(-1); avancer(v); v.i++; montrer(); } else if (ap === 'repondre') repondre(b); else if (ap === 'autreLangue') choisirLangue(l);
+    else if (ap === 'lecons' && pile.at(-1).v === 'lecon') { if (pile.at(-2)?.v === 'lecons') { rassembler(); reculer(); } else remplacer({ v: 'lecons' }); }
+    else if (ap === 'verset') lireVerset(b.dataset.ref); else aller({ v: ap });
   });
   function touche(e) {
+    if (R.inert) return;                                     // le lecteur du Coran est ouvert par-dessus
     if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); return reculer(); }
     if (e.key !== 'Tab') return; const L2 = [...R.querySelectorAll('button,a[href],input,select')].filter(b => !b.disabled && b.getClientRects().length); if (!L2.length) return;
     const i = L2.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === L2.length - 1) { e.preventDefault(); L2[e.shiftKey ? L2.length - 1 : 0].focus(); }

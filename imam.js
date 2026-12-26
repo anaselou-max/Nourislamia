@@ -64,31 +64,36 @@ const image = f => une('i' + f, async () => { const i = new Image(); i.alt = '';
 const style = () => une('style', async () => { const e = document.createElement('link'); e.rel = 'stylesheet'; e.href = new URL('imam.css', BASE).href; document.head.append(e); await new Promise((ok, non) => { e.onload = ok; e.onerror = () => { e.remove(); non(new Error('imam.css')); }; }); });
 
 let ouvert = false;
-export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) {
+// Avant même l'appui : textes, mise en page et première image de l'entrée
+export const preparer = l => Promise.all([textes(N.disponible('imam', l)), formules(), style(), image(`photos/mosquee${innerWidth > innerHeight ? '-large' : ''}-leger.webp`)]);
+export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, entree }) {
   if (ouvert) return; ouvert = true;
   const garde = (() => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } })(), noter = o => { Object.assign(garde, o); try { localStorage.setItem(CLE, JSON.stringify(garde)); } catch (e) {} };
-  const focus = document.activeElement, R = document.createElement('section'), langue = N.disponible('imam', choisie), calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const focus = entree.focus, R = document.createElement('section'), langue = N.disponible('imam', choisie), calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
   Object.assign(R, { id: 'imam', className: 'im', dir: N.rtl(langue) ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', L.menu.imam);
   R.style.cssText = 'position:fixed;inset:0;z-index:250;background:#FCFBF9'; document.body.append(R);
-  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && e.id !== 'toast'); autour.forEach(e => { e.inert = true; });
+  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && !/^(toast|sas)$/.test(e.id)); autour.forEach(e => { e.inert = true; });
   let u, F, T = {}, fini = false, pile = [{ v: 'seuil' }], dessin = 0, P = null, quitterVue = null, course = null, copiee = false;
   const $ = s => R.querySelector(s), $$ = s => [...R.querySelectorAll(s)], dire = (s, v) => N.dire(langue, s, v), minutes = s => N.pluriel(langue, u.minutes, D.minutes(s));
-  const vue = () => pile.at(-1), aller = v => { vue().y = $('.im-page')?.scrollTop || 0; pile.push(v); montrer(); }, remplacer = v => { pile[pile.length - 1] = v; montrer(); };
+  const vue = () => pile.at(-1), defaire = () => { pile.pop(); montrer(true); };
+  // Chaque vue est un pas du parcours commun (index.html). Ce qui en est gardé suffit à la rouvrir après un rechargement
+  const net = v => ({ v: v.v === 'ecrire' ? 'creer' : v.v, s: v.s, citer: v.citer, q: v.q, f: v.f, k: v.k, id: P?.id });
+  const aller = v => { vue().y = $('.im-page')?.scrollTop || 0; pile.push(v); v.pas = Parcours.ouvrir({ d: { s: 1, x: net(v) }, defaire }); montrer(); }, remplacer = v => { v.pas = vue().pas; pile[pile.length - 1] = v; montrer(); };
+  const couper = n => { if (pile[n]) { Parcours.retirer(pile[n].pas); pile.length = n; } }, reculer = () => Parcours.reculer(); entree.fermer = fermer;
 
   function fermer() {
-    if (fini) return; fini = true; course?.abort(); quitterVue?.(); removeEventListener('popstate', retour); removeEventListener('keydown', touche, true); if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    if (fini) return; fini = true; course?.abort(); quitterVue?.(); Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); setTimeout(() => { R.remove(); ouvert = false; }, 220);
-    if (history.state?.imam) history.back(); (focus?.getClientRects().length && focus !== document.body ? focus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
+    (focus?.getClientRects().length && focus !== document.body ? focus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
   }
-  function reculer() { if (pile.length > 1 && pile.at(-2).v !== 'seuil') { pile.pop(); montrer(true); return true; } fermer(); }
-  function retour() { if (reculer()) history.pushState({ imam: 1 }, ''); }
   function touche(e) {
+    if (R.inert || document.querySelector('#accOverlay.open')) return;      // le compte est ouvert par-dessus
     if (vue().v === 'minbar' && quitterVue?.touche?.(e)) { e.preventDefault(); return; }
     if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); reculer(); }
     if (e.key !== 'Tab') return; const l = $$('button,select,input,textarea,a[href],summary').filter(x => !x.disabled && x.getClientRects().length); if (!l.length) return;
     if (e.shiftKey && (document.activeElement === l[0] || !R.contains(document.activeElement))) { e.preventDefault(); l.at(-1).focus(); } else if (!e.shiftKey && (document.activeElement === l.at(-1) || !R.contains(document.activeElement))) { e.preventDefault(); l[0].focus(); }
   }
-  history.pushState({ imam: 1 }, ''); addEventListener('popstate', retour); addEventListener('keydown', touche, true);
+  addEventListener('keydown', touche, true);
 
   const compteConnu = Promise.race([G.compte().then(c => G.suis(c?.id)), new Promise(ok => setTimeout(ok, 4000))]).catch(() => {});
 
@@ -97,7 +102,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     if (navigator.onLine === false) throw Object.assign(new Error('hors ligne'), { dit: u.erreurs.horsLigne });
     let r; try { r = await fetch('/api/imam', { method: 'POST', headers: await entetes(), body: JSON.stringify({ lang: langue, ...corps }), signal }); } catch (e) { if (signal?.aborted) throw e; throw Object.assign(e, { dit: u.erreurs.panneImam }); }
     if (r.ok) return r; const e = await r.json().catch(() => ({}));
-    if (r.status === 401) { toast(e.error?.message || u.erreurs.compteImam); fermer(); window.NourAccount?.needed?.(); throw Object.assign(new Error('compte'), { muet: true }); }
+    if (r.status === 401) { toast(e.error?.message || u.erreurs.compteImam); window.NourAccount?.needed?.(); throw Object.assign(new Error('compte'), { muet: true }); }
     throw Object.assign(new Error('HTTP ' + r.status), { dit: e.error?.message || u.erreurs.panneImam });
   }
   // Une ligne = un objet ; sans la ligne de fin, l'écriture est incomplète
@@ -121,8 +126,8 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'salle.js', 'assets/imam/formules.json', ...['', '-large'].flatMap(x => [`assets/imam/photos/mosquee${x}.webp`, `assets/imam/photos/mosquee${x}-leger.webp`, ...['salle', 'objets'].map(n => `assets/imam/relief/mosquee${x}-${n}.webp`)]), 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
 
   // ── MORCEAUX COMMUNS ──
-  const haut = (titre, seul) => `<header class="im-haut">${seul ? '' : `<button class="im-b" data-im="retour">${I.retour}<span>${esc(u.retour)}</span></button>`}<h1>${esc(titre)}</h1><button class="im-b fin" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button></header>`;
-  const page = (titre, contenu, plus = '') => `${haut(titre, vue().v === 'accueil')}<div class="im-page" tabindex="-1"><div class="im-col ${plus}">${contenu}</div></div>`;
+  const haut = titre => `<header class="im-haut">${Parcours.bouton(esc(L.retour), 'data-im="retour"')}<h1>${esc(titre)}</h1><button class="im-b fin" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button></header>`;
+  const page = (titre, contenu, plus = '') => `${haut(titre)}<div class="im-page" tabindex="-1"><div class="im-col ${plus}">${contenu}</div></div>`;
   const dates = iso => { const d = D.dates(iso, langue, u); return `<span>${esc(d.gregorien)}</span> <span class="im-heg">${esc(d.hegire)}</span>`; };
   const zone = p => `lang="${p.lang}" dir="${N.rtl(p.lang) ? 'rtl' : 'ltr'}"`;
   const pastille = p => { const e = etat(p); return `<span class="im-etat ${e}">${e === 'valide' ? I.ok : ''}${esc(u.etats[e])}</span>`; };
@@ -147,7 +152,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   async function seuil() {
     const V = VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur'], RATIO = V.ratio, VISE = V.vise;
     R.innerHTML = `<div class="im-seuil"><div class="im-photo"><div><img class="leger" src="${new URL(`assets/imam/photos/${V.f}-leger.webp`, BASE)}" alt=""></div></div>
-      <button class="im-b clair" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button>
+      ${Parcours.bouton(esc(L.retour), 'data-im="retour"')}
       <div class="im-entree"><span class="im-pour">${esc(u.seuil.pour)}</span><h1>${esc(u.titre)}</h1><p>${esc(u.seuil.phrase)}</p>${langue === choisie ? '' : `<p class="im-petit" lang="${choisie}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<button class="im-or" data-im="entrer">${esc(u.seuil.entrer)}${I.suite}</button></div></div>`;
     const S0 = $('.im-seuil'), photo = $('.im-photo'), plan = photo.firstChild, vie = new AbortController(), s = { signal: vie.signal }; let place, moteur = null, id = 0, age = 0, avant = 0, main = null, geste = performance.now();
     const cam = { x: 0, y: 0, z: 0 }, elan = { x: 0, y: 0 }, tire = { x: 0, y: 0 }, penche = { x: 0, y: 0, a: null, b: null };
@@ -207,7 +212,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     $('#imDate').addEventListener('change', x => { $('#imHegire').textContent = D.dates(x.target.value, langue, u).hegire; });
     e.addEventListener('input', lire); e.addEventListener('submit', async x => {
       x.preventDefault(); const o = lire(); if (!o.sujet.trim()) { toast(u.creer.vide); $('#imSujet').focus(); return; }
-      if (navigator.onLine === false) return toast(u.erreurs.horsLigne); if (await window.NourAccount?.needed?.()) { fermer(); return; }
+      if (navigator.onLine === false) return toast(u.erreurs.horsLigne); if (await window.NourAccount?.needed?.()) return;
       ecrire({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), v: 1, cree: Date.now(), titre: '', rythme: garde.rythme || 'normal', ...o, sujet: o.sujet.trim(), contexte: o.contexte.trim(), corps: Object.fromEntries(D.TOUTES.map(s => [s, []])), refs: {} });
     });
   }
@@ -232,7 +237,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
       // Parti voir autre chose pendant l'écriture : le prêche est enregistré et annoncé, sans rien remplacer à l'écran
       if (moi.signal.aborted) return; await compteConnu; await garder(p); copier(p.lang); if (!la()) return toast(`✓ ${p.titre}`, 5000);
       noter({ forme: { ...garde.forme, sujet: '', theme: '', contexte: '' } }); P = p; if (retires) toast(u.ecriture.retires); remplacer({ v: 'preche' });
-    } catch (e) { if (moi.signal.aborted) return; echec(e); if (!e.muet && la()) remplacer({ v: 'creer' }); } finally { lacher(); }
+    } catch (e) { if (moi.signal.aborted) return; echec(e); if (la()) remplacer({ v: 'creer' }); } finally { lacher(); }
   }
 
   // ── LE PRÊCHE ──
@@ -388,12 +393,12 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   // ── NAVIGATION ──
   const VUES = { seuil, accueil, creer, preche, partie, chercher, biblio, rappels, regles, minbar, ecrire: () => {} };
   async function montrer(garderPlace, y) {
-    const moi = ++dessin; quitterVue?.(); quitterVue = null; const v = vue(); R.dataset.v = v.v; await VUES[v.v]();
+    const moi = ++dessin; quitterVue?.(); quitterVue = null; const v = vue(); R.dataset.v = v.v; if (v.pas) { v.pas.d.x = net(v); Parcours.noter(); } await VUES[v.v]();
     if (moi !== dessin || fini) return; const g = $('.im-page'); if (g) { g.scrollTop = garderPlace ? y ?? v.y ?? 0 : 0; if (!garderPlace) g.focus({ preventScroll: true }); } else if (v.v === 'seuil') $('[data-im=entrer]')?.focus({ preventScroll: true });
   }
   const point = b => P.controle.points[+b.dataset.i];
   const ACTIONS = {
-    retour: () => reculer(), fermer, entrer: () => { pile = [{ v: 'accueil' }]; montrer(); }, creer: () => aller({ v: 'creer' }), biblio: () => { supprime = null; aller({ v: 'biblio' }); }, chercher: () => aller({ v: 'chercher' }), rappels: () => aller({ v: 'rappels' }), regles: () => aller({ v: 'regles' }),
+    retour: () => reculer(), fermer, entrer: () => aller({ v: 'accueil' }), creer: () => aller({ v: 'creer' }), biblio: () => { supprime = null; aller({ v: 'biblio' }); }, chercher: () => aller({ v: 'chercher' }), rappels: () => aller({ v: 'rappels' }), regles: () => aller({ v: 'regles' }),
     idee: b => { noter({ forme: { ...forme(), sujet: u.themes[b.dataset.k], theme: b.dataset.k } }); aller({ v: 'creer' }); },
     prendre: b => { $('#imSujet').value = u.themes[b.dataset.k]; $('#imSujet').dispatchEvent(new Event('input', { bubbles: true })); $('.im-plus').open = false; $('#imSujet').focus(); },
     arreter: () => { vue().course?.abort(); remplacer({ v: 'creer' }); },
@@ -404,8 +409,8 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     partie: b => { annuler = null; aller({ v: 'partie', s: b.dataset.s }); }, monter: b => changer('', '', l => { const i = +b.dataset.i; l.splice(i - 1, 0, l.splice(i, 1)[0]); }, -1), descendre: b => changer('', '', l => { const i = +b.dataset.i; l.splice(i + 1, 0, l.splice(i, 1)[0]); }, 1),
     enlever: async b => { const i = +b.dataset.i, s = vue().s; annuler = { dit: u.editer.retireFait, bouton: u.editer.annule, s, i, bloc: P.corps[s].splice(i, 1)[0] }; await garder(P); rafraichir(); }, annuler: async () => { if (annuler.bloc) P.corps[annuler.s].splice(annuler.i, 0, annuler.bloc); else P.corps[annuler.s] = annuler.avant; annuler = null; await garder(P); rafraichir(); },
     paragraphe: async () => { await changer('', '', l => { l.push({ k: 'texte', x: '' }); }); $$('.im-blocs textarea').at(-1)?.focus(); }, citer: () => aller({ v: 'chercher', citer: vue().s }), refaire, terminer: async () => { P.corps[vue().s] = P.corps[vue().s].filter(b => b.k !== 'texte' || b.x.trim()); await garder(P); annuler = null; reculer(); },
-    ajouter: async b => { const [k, ...r] = b.dataset.k.split('|'), ref = r.join('|'), x = vue().X.find(y => y[0] === k && y[1] === ref), s = vue().citer; P.refs[b.dataset.k] = x[2]; P.corps[s].push(k === 'h' ? { k, ref, sens: '' } : { k, ref }); await garder(P); toast(u.chercher.ajoute); annuler = null; pile.pop(); montrer(true); },
-    supprimer: async b => { const p = await G.lire(b.dataset.id); supprime = p; await G.effacer(p.id); P = null; pile = [{ v: 'accueil' }, { v: 'biblio' }]; montrer(); }, restaurer: async () => { await garder(supprime); supprime = null; montrer(true); },
+    ajouter: async b => { const [k, ...r] = b.dataset.k.split('|'), ref = r.join('|'), x = vue().X.find(y => y[0] === k && y[1] === ref), s = vue().citer; P.refs[b.dataset.k] = x[2]; P.corps[s].push(k === 'h' ? { k, ref, sens: '' } : { k, ref }); await garder(P); toast(u.chercher.ajoute); annuler = null; reculer(); },
+    supprimer: async b => { const p = await G.lire(b.dataset.id); supprime = p; await G.effacer(p.id); P = null; const i = pile.findIndex(v => v.v === 'biblio'); couper(i > 0 ? i + 1 : 2); if (i > 0) montrer(); else aller({ v: 'biblio' }); }, restaurer: async () => { await garder(supprime); supprime = null; montrer(true); },
     reutiliser: async () => { const pris = new Set((await G.tous()).map(p => p.date)), date = vendredis().find(d => !pris.has(d)) || vendredis()[0], p = JSON.parse(JSON.stringify(P)); Object.assign(p, { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), cree: Date.now(), date, valide: '', controle: null }); await garder(p); P = p; toast(dire(u.preche.copieDe, { d: D.dates(date, langue, u).gregorien })); montrer(); },
     theme: b => { vue().k = b.dataset.k; montrer(true); }, agenda: () => { const c = { ...RAPPELS, ...garde.rappels }; if (!Object.values(c).some(x => x[0])) return toast(u.rappels.aucun); telecharger(agenda(c, u, BASE.href), 'text/calendar;charset=utf-8', 'nour-islamia-imam.ics'); toast(u.rappels.fait); }
   };
@@ -413,8 +418,13 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
 
   const demarrer = async () => {
     try { [u, F] = await Promise.all([textes(langue), formules(), style()]); police().catch(() => {}); T[langue] = u; }
-    catch (e) { if (fini) return; const a = 'min-height:48px;padding:0 20px;margin:8px;border:1px solid #CDBF9F;border-radius:12px;background:#fff;font:inherit'; R.innerHTML = `<div style="display:grid;place-content:center;justify-items:center;height:100%;padding:24px;text-align:center"><p>${esc(L.panne)}</p><div><button style="${a}" class="im-encore">${esc(L.reessayer || '↻')}</button><button style="${a}" class="im-ferme">✕</button></div></div>`; $('.im-encore').onclick = demarrer; $('.im-ferme').onclick = fermer; R.classList.add('vu'); R.style.opacity = 1; return; }
-    R.style.opacity = ''; await montrer(); requestAnimationFrame(() => R.classList.add('vu'));
+    catch (e) { if (fini) return; const a = 'min-height:48px;padding:0 20px;margin:8px;border:1px solid #CDBF9F;border-radius:12px;background:#fff;font:inherit'; R.innerHTML = `<div style="display:grid;place-content:center;justify-items:center;height:100%;padding:24px;text-align:center"><p>${esc(L.panne)}</p><div><button style="${a}" class="im-encore">${esc(L.reessayer || '↻')}</button><button style="${a}" class="im-ferme">✕</button></div></div>`; entree.pret(); $('.im-encore').onclick = demarrer; $('.im-ferme').onclick = fermer; R.classList.add('vu'); R.style.opacity = 1; return; }
+    for (const p of entree.suite.splice(0)) {              // page rechargée : les vues d'avant reprennent leur place
+      if (!Parcours.a(p)) continue; const { id, ...x } = p.d.x;
+      if (/^(preche|partie|minbar)$/.test(x.v) || x.citer) { const q = P?.id === id ? P : id && await G.lire(id); if (!q) { Parcours.retirer(p); break; } if (q !== P) P = await charger(q); }
+      pile.push({ ...x, pas: p }); p.defaire = defaire;
+    }
+    if (fini) return; R.style.opacity = ''; const vu = () => { R.classList.add('vu'); entree.pret(); }; if (pile.length > 1) await montrer(); else montrer(); requestAnimationFrame(vu);
   };
   await demarrer();
 }

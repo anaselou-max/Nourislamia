@@ -184,16 +184,16 @@ function creerPhotos(zone, { calme, surImage, decrire, surRegard }) {
 // ── GUIDE ─────────────────────────────────────────
 let E = null;                                              // guide ouvert
 
-export async function ouvrirRites({ langue: choisie = 'fr', L }) {
+export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   if (E) return; const langue = ecrite(choisie);
-  const mots = { titre: L.rites.titre, fermer: L.fermer, attente: L.attente, panne: L.panne, encore: L.encore }, rtl = N.rtl(langue), arabe = langue === 'ar', rendreLeFocus = document.activeElement, calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mots = { titre: L.rites.titre, fermer: L.fermer, attente: L.attente, panne: L.panne, encore: L.encore }, rtl = N.rtl(langue), arabe = langue === 'ar', rendreLeFocus = entree.focus, calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const garder = (() => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } })();
   const noter = o => { Object.assign(garder, o); try { localStorage.setItem(CLE, JSON.stringify(garder)); } catch (e) {} };
   const R = document.createElement('section');
   Object.assign(R, { id: 'rites', className: 'cr hj', dir: rtl ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', mots.titre);
   R.style.cssText = 'position:fixed;inset:0;z-index:250;background-color:#EFE9DC';
   E = { R }; document.body.append(R);
-  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && e.id !== 'toast');
+  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && !/^(toast|sas)$/.test(e.id));
   autour.forEach(e => { e.inert = true; });
   const teinte = document.querySelector('meta[name=theme-color]'), couleur = teinte?.content;
 
@@ -206,16 +206,18 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
 
   function fermer() {
     if (fini) return; fini = true;
-    removeEventListener('popstate', retour); removeEventListener('keydown', touche, true); observateur?.disconnect(); vie?.abort();
+    Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); observateur?.disconnect(); vie?.abort();
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); if (teinte) teinte.content = couleur;
     setTimeout(() => { maq?.dispose(); R.remove(); E = null; }, 260);
-    if (history.state?.rites) history.back();
     (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
   }
-  // « Retour » : referme ce qui est ouvert, puis revient aux deux guides, puis quitte
-  function reculer() { if (pile.length) panneau(pile.slice(0, -1)); else if (guide) seuil(); else return fermer(); return true; }
-  function retour() { if (reculer()) history.pushState({ rites: 1 }, ''); }
-  history.pushState({ rites: 1 }, ''); addEventListener('popstate', retour);
+  // « Retour » : ce qui est ouvert dans le panneau, puis chaque étape parcourue, puis les deux guides, puis la sortie (parcours commun, index.html)
+  let pasGuide = null, pasPanneaux = [], pasEtapes = [];
+  const reculer = () => Parcours.reculer(); entree.fermer = fermer;
+  function avancer(n) {                                    // revenir à l'étape d'où l'on vient n'ajoute pas un pas
+    if (n === rang) return; if (pasEtapes.at(-1)?.de === n) return reculer();
+    const de = rang; pasEtapes.push(Object.assign(Parcours.ouvrir({ d: { s: 1, e: n }, defaire: () => { pasEtapes.pop(); etape(de); } }), { de })); etape(n);
+  }
 
   // ── Ossature ──
   async function demarrer() {
@@ -229,7 +231,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
         <article class="hj-papier" inert><div class="hj-page"></div><nav class="hj-bas"><button class="cr-clair" data-cr="precedente"></button><button class="cr-plein" data-cr="suivante"></button></nav></article>
       </div>
       <header class="cr-haut">
-        <button class="cr-b" data-cr="fermer">${ICONES.fermer}<span>${esc(mots.fermer)}</span></button>
+        ${Parcours.bouton(esc(L.retour), 'data-cr="reculer"')}
         <button class="cr-b hj-liste" data-cr="etapes" aria-expanded="false">${ICONES.liste}<span>${esc(u.liste)}</span></button>
         <p class="cr-ou" aria-live="polite"><strong></strong><span></span></p>
       </header>
@@ -238,10 +240,16 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     entrees(); mesurer(); monter(); observateur = new ResizeObserver(ajuster); observateur.observe(R);
     tirer($('.cr-ptete')); $('.hj-defile').addEventListener('scroll', lecture, { passive: true });
     if (!leve && !calme) R.classList.add('aube'); regarder(!leve); leve = true;
-    $('.hj-guide').focus({ preventScroll: true });
+    $('.hj-guide').focus({ preventScroll: true }); entree.pret();
+    const [g, ...suite] = entree.suite.splice(0).filter(Parcours.a);      // page rechargée : même guide, même étape
+    if (g) {
+      pasGuide = g; g.defaire = seuil; ouvrir(g.d.g); let de = g.d.n;
+      for (const p of suite) { if (p.d.e === undefined) { Parcours.retirer(p); break; } const d = de; p.de = d; p.defaire = () => { pasEtapes.pop(); etape(d); }; pasEtapes.push(p); de = p.d.e; }
+      if (de !== rang) etape(de);
+    }
   }
   function panne(e) {
-    if (fini) return; console.error('[rites]', e);
+    if (fini) return; entree.pret(); console.error('[rites]', e);
     R.innerHTML = `<div class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;padding:32px;text-align:center"><p>${esc(mots.panne)}</p><button data-cr="relancer" style="min-height:48px;padding:0 22px;border:0;border-radius:10px;background:#32665C;color:#fff">${esc(mots.encore)}</button><button data-cr="fermer" style="min-height:44px;padding:0 16px;border:0;background:none">${esc(mots.fermer)}</button></div>`;
     R.querySelector('button').focus();
   }
@@ -319,10 +327,10 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   }
   // ── Étapes ──
   function ouvrir(g) {
-    guide = g; R.classList.remove('aube'); R.classList.add('ouvert'); $('.hj-seuil').inert = true; $('.hj-papier').inert = false; etape(borne(garder[g] | 0, 0, plan[g].length - 1));
+    guide = g; pasGuide ||= Parcours.ouvrir({ d: { s: 1, g, n: borne(garder[g] | 0, 0, plan[g].length - 1) }, defaire: seuil }); R.classList.remove('aube'); R.classList.add('ouvert'); $('.hj-seuil').inert = true; $('.hj-papier').inert = false; etape(borne(garder[g] | 0, 0, plan[g].length - 1));
   }
   function seuil() {
-    guide = ''; panneau([]); R.classList.remove('ouvert', 'lu'); $('.hj-papier').inert = true; $('.hj-seuil').inert = false; $('.hj-defile').scrollTop = 0; entrees(); regarder(); $('.hj-guide').focus({ preventScroll: true });
+    const p = pasGuide; pasGuide = null; pasPanneaux = []; pasEtapes = []; Parcours.retirer(p); guide = ''; panneau([]); R.classList.remove('ouvert', 'lu'); $('.hj-papier').inert = true; $('.hj-seuil').inert = false; $('.hj-defile').scrollTop = 0; entrees(); regarder(); $('.hj-guide').focus({ preventScroll: true });
   }
   // Le texte et le lieu changent ensemble, dès l'appui
   function etape(n) {
@@ -336,8 +344,8 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
     $('.hj-bas [data-cr=precedente]').innerHTML = `${fleche(rtl)}<span>${esc(n ? u.precedente : u.guides)}</span>`; $('.hj-bas [data-cr=suivante]').innerHTML = `<span>${esc(fin ? u.terminer : u.suivante)}</span>${fin ? '' : fleche(!rtl)}`;
     remonter(); regarder(false, true); if (!calme) $('.hj-page').animate([{ opacity: .2 }, { opacity: 1 }], 220); editions(); $('.hj-page h2').focus({ preventScroll: true });
   }
-  const suivante = () => { if (rang < plan[guide].length - 1) etape(rang + 1); else { noter({ [guide]: 0, c: Object.fromEntries(Object.entries(garder.c || {}).filter(([k]) => !k.startsWith(guide + '/'))) }); seuil(); } };
-  const precedente = () => (rang ? etape(rang - 1) : seuil());
+  const suivante = () => { if (rang < plan[guide].length - 1) avancer(rang + 1); else { noter({ [guide]: 0, c: Object.fromEntries(Object.entries(garder.c || {}).filter(([k]) => !k.startsWith(guide + '/'))) }); seuil(); } };
+  const precedente = () => (rang ? pasEtapes.length ? avancer(rang - 1) : etape(rang - 1) : seuil());
 
   // La feuille redescend et découvre la photo
   let montee = 0;
@@ -395,7 +403,10 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
 
   // ── Panneau ── étapes, source, lieu, rappel
   function panneau(l) {
-    const avant = pile.length; pile = l; const p = $('.cr-panneau'), v = l.at(-1); p.inert = !v; R.classList.toggle('panneau', !!v); $('.hj-liste').setAttribute('aria-expanded', v?.[0] === 'etapes');
+    const avant = pile.length;
+    if (pasPanneaux.length > l.length) { Parcours.retirer(pasPanneaux[l.length]); pasPanneaux.length = l.length; }
+    while (pasPanneaux.length < l.length) pasPanneaux.push(Parcours.ouvrir({ d: { s: 1 }, defaire: () => { pasPanneaux.pop(); panneau(pile.slice(0, -1)); } }));
+    pile = l; const p = $('.cr-panneau'), v = l.at(-1); p.inert = !v; R.classList.toggle('panneau', !!v); $('.hj-liste').setAttribute('aria-expanded', v?.[0] === 'etapes');
     if (!v) { if (avant) { p.style.setProperty('--y', '100%'); (ouvreur?.isConnected && ouvreur.getClientRects().length ? ouvreur : $(guide ? '.hj-page h2' : '.hj-guide'))?.focus({ preventScroll: true }); } return; }
     const [titre, h] = { etapes, source, lieu, voir: rappel, sources }[v[0]](...v.slice(1)); p.dataset.vue = v[0];
     $('#hjTitre').textContent = titre; $('.hj-contenu').innerHTML = h; editions(); $('.cr-corps').scrollTop = 0; $('.hj-retour').hidden = l.length < 2; haut = false; placerPanneau(); $('#hjTitre').focus({ preventScroll: true });
@@ -439,10 +450,11 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   const policeCoran = () => { if ([...document.fonts].some(f => f.family.replace(/"/g, '') === 'Coran')) return; const f = new FontFace('Coran', `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`); document.fonts.add(f); f.load().then(() => { if (!fini && pile.length) placerPanneau(); }, () => document.fonts.delete(f)); };
 
   function touche(e) {
+    if (R.inert) return;
     if (e.key === 'Escape') { e.stopPropagation(); return reculer(); }
     if (e.key === 'Tab') return cercle(e);
     if (!guide || pile.length || e.altKey || e.ctrlKey || e.metaKey) return; const s = { ArrowRight: rtl ? -1 : 1, ArrowLeft: rtl ? 1 : -1 }[e.key];
-    if (s > 0 && rang < plan[guide].length - 1 || s < 0 && rang) { e.preventDefault(); etape(rang + s); }
+    if (s > 0 && rang < plan[guide].length - 1 || s < 0 && rang) { e.preventDefault(); s > 0 ? suivante() : precedente(); }
   }
   function cercle(e) {                                     // la tabulation reste dans le guide
     const l = [...R.querySelectorAll('button,a[href]')].filter(b => !b.disabled && !b.closest('[inert]') && b.getClientRects().length && getComputedStyle(b).visibility !== 'hidden'); if (!l.length) return;
@@ -452,7 +464,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L }) {
   R.addEventListener('click', e => {
     const b = e.target.closest('[data-cr]'); if (!b) return; const d = b.dataset, dedans = b.closest('.cr-panneau');
     const montrer = (...v) => { if (!dedans && !pile.length) ouvreur = b; panneau(dedans ? [...pile, v] : [v]); };
-    ({ fermer, relancer: demarrer, guide: () => ouvrir(d.g), suivante, precedente, guides: seuil, etape: () => { panneau([]); etape(+d.n); }, etapes: () => (pile.at(-1)?.[0] === 'etapes' ? panneau([]) : montrer('etapes')),
+    ({ fermer, relancer: demarrer, guide: () => ouvrir(d.g), suivante, precedente, guides: seuil, etape: () => { panneau([]); avancer(+d.n); }, etapes: () => (pile.at(-1)?.[0] === 'etapes' ? panneau([]) : montrer('etapes')),
       source: () => montrer('source', d.k), sources: () => montrer('sources'), lieu: () => { if (pas()?.lieux?.includes(d.k)) venir(d.k); montrer('lieu', d.k); }, voir: () => montrer('voir', d.g, d.n), venir: () => { venir(d.k); remonter(); },
       compter: () => compter(1), annuler: () => compter(-1), recommencer: () => compter(0), masquer: () => panneau([]), reculer, taille: () => { haut = !haut; placerPanneau(); } })[d.cr]?.();
   });

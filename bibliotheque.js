@@ -153,10 +153,13 @@ function dessiner() {
   document.getElementById('modalDesc').textContent = desc;
   corps().innerHTML = `<div class="bib">${html}</div>`;
 }
-function aller(v) {
-  if (!visible()) { closeModal(); closeSidebar(); }        // arrête aussi la boussole si elle était ouverte
+// Une vue déjà ouverte reprend sa place dans le parcours ; remplace : la vue quittée n'a plus lieu d'être
+function aller(v, remplace) {
+  if (!visible()) closeSidebar();
+  fiche(() => montrer(v), { k: 'bib', a: [v] }, { cle: ['bib', v.v, v.id, v.parent, v.q].join('|'), remplace });
+}
+function montrer(v) {
   vue = v; dessiner();
-  document.getElementById('overlay').classList.add('open');
   const champ = document.getElementById('bNom'), titre = document.getElementById('modalTitle');
   if (champ) { champ.focus(); champ.select(); } else { titre.tabIndex = -1; titre.focus({ preventScroll: true }); }
 }
@@ -171,14 +174,14 @@ const FAIRE = {
   },
   nouveau: id => aller({ v: 'nom', parent: id, retour: visible() ? vue : null, ...(visible() && vue.v === 'choisir' ? { q: vue.q, de: vue.de } : {}) }),
   renommer: id => aller({ v: 'nom', id, retour: vue }),
-  retour: () => (vue.retour ? aller(vue.retour) : closeModal()),
+  retour: () => Parcours.reculer(),
   supprimer: id => aller({ v: 'supprimer', id }),
   supprimerOui: id => {
     const f = dossier(id); if (!f) return FAIRE.racine();
     const p = parentDe(f), partis = new Set([f, ...enfants(f)]);
     STORE.folders = STORE.folders.filter(x => !partis.has(x));
     vue = p ? { v: 'dossier', id: p.id } : { v: 'racine' };
-    enregistrer(); menageReponses(); aller(vue); toast(t().supprime);
+    const v = vue; closeModal(); enregistrer(); menageReponses(); aller(v); toast(t().supprime);
   },
   ranger: id => {
     const f = dossier(id); if (!f) return;
@@ -208,7 +211,7 @@ const FAIRE = {
     toast(t().viderOk);
   },
   // La réponse gardée sur cet appareil se rouvre telle quelle ; sans elle, la question revient dans le champ
-  relancer: (id, q) => { closeModal(); closeSidebar(); if (rouvrir(q)) return; poser(q); toast(t().relancer); }
+  relancer: (id, q) => { versQuestion(); closeSidebar(); if (rouvrir(q)) return; poser(q); toast(t().relancer); }
 };
 // Après un rangement : retour à l'écran d'où l'on venait
 function fini() {
@@ -226,7 +229,7 @@ function valider(form) {
   const d = pareil || { id: neuf('f'), name: nom, parent: parent ? parent.id : null, items: [] };
   if (!pareil) STORE.folders.unshift(d);
   if (vue.q) { ranger(vue.q, d, vue.de && dossier(vue.de)); return fini(); }
-  vue = { v: 'dossier', id: d.id }; enregistrer(); aller(vue); toast(t().cree);
+  enregistrer(); aller({ v: 'dossier', id: d.id }, true); toast(t().cree);
 }
 
 document.addEventListener('click', e => {
@@ -238,6 +241,6 @@ document.addEventListener('submit', e => { if (e.target.matches('.b-form')) { e.
 // Bouton « Ranger » sous chaque réponse
 const boutonRanger = () => `<button type="button" class="m-act m-pdf" data-action="rangerMsg" title="${at(t().rangerDans)}" aria-label="${at(t().rangerDans)}">${ic('plus')}${t().ranger}</button>`;
 
-Object.assign(window, { renderFolders, renderRecents, oublierAnnulation: fermerAnnuler, boutonRanger, rangerQuestion: q => FAIRE.choisir(null, q) });
+Object.assign(window, { renderFolders, renderRecents, oublierAnnulation: fermerAnnuler, boutonRanger, rangerQuestion: q => FAIRE.choisir(null, q), rouvrirBib: aller });
 renderFolders(); renderRecents();
 })();
