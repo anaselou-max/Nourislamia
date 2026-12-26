@@ -14,7 +14,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 006 appliquées (006, prêches, le 26/12/2026).
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 007 appliquées (006, prêches, et 007, limites, le 26/12/2026).
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
@@ -22,7 +22,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Les fichiers SVG du logo sont des tracés refaits d'après des images ; les originaux n'ont pas été reçus. Celui de l'en-tête est écrit dans `index.html` pour s'afficher même si le réseau coupe. Polices et logo restent 30 jours dans le navigateur : si un de ces fichiers change, change aussi son nom.
 
 ## Réponses de Nour, sécurité, sans connexion
-- Demande du 26/12/2026 : viser l'excellence, chaque progrès prouvé par un essai, sans rien retirer. Ne jamais prétendre dépasser une autre app ni se donner la note maximale sans preuve. Ces changements sont sur la branche, pas encore en ligne.
+- Demande du 26/12/2026 : viser l'excellence, chaque progrès prouvé par un essai, sans rien retirer. Ne jamais prétendre dépasser une autre app ni se donner la note maximale sans preuve. Mis en ligne le 26/12/2026, avec son accord.
 - Règle absolue, comme pour l'Espace Imam : dans une réponse, l'IA n'écrit ni hadith, ni chaîne, ni degré, ni référence. Elle pose `[[h:bukhari:1]]` et le serveur met le texte du recueil (`api/_preuves.js`). Le lien `sunnah.com` n'apparaît que sur un texte contrôlé : c'est le signe donné au lecteur. Un hadith absent du recueil n'est pas affiché, et la réponse le dit.
 - Un texte arabe long écrit par l'IA est retiré s'il n'est pas dans nos textes. Les paroles rituelles que tout le monde écrit sont dans `RITUELLES` : elles servent à reconnaître, jamais à afficher.
 - Lien reçu par email : accepté seulement dans le navigateur qui l'a demandé (`lienRecu`, `account.js`), pour qu'un lien envoyé par un inconnu n'ouvre pas son compte à lui. Ne pas remettre `detectSessionInUrl`.
@@ -30,7 +30,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - `sw.js` : réseau d'abord, copie sinon. L'app s'installe ; le Coran (avec la traduction choisie) et les guides s'ouvrent sans connexion après une première ouverture. Jamais les réponses, le compte ni les voix.
 - « Taille du texte » dans la colonne : trois tailles, gardées sur l'appareil. Une nouvelle taille de texte à lire s'écrit en `rem`, jamais en `px`.
 - Clavier et lecteur d'écran : `fond()` (`index.html`) rend inactif ce qui est derrière une fiche ou la colonne, Échap recule d'un pas, l'arrivée d'une réponse est annoncée (`#annonce`). Aucun essai avec un vrai lecteur d'écran.
-- `supabase/007_limites.sql` (place maximale par compte) : écrite et essayée, **pas encore appliquée**.
+- `supabase/007_limites.sql` : place maximale par compte (2 000 recherches, 500 dossiers, 5 000 rangements, 300 prêches).
 
 ## Les langues
 - Souhait : 19 langues (20 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
