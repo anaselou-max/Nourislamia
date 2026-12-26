@@ -151,6 +151,7 @@ def main():
                 g = sorted(([x['name'], x['grade']] for x in l if x['name'] == 'Al-Albani' or x['grade'] in BONS), key=lambda x: x[0] != 'Al-Albani')
             ici = compagnon(chaine)
             k = chapitres.get((col, float(lv or 0), float(ch or 0)), '')
+            if not re.fullmatch(r'\d{1,4}[a-z]{0,2}', n.replace(' ', '')): bilan['numéro double'] += 1; continue
             sortie.append({'i': f"{livre}:{n.replace(' ', '')}", 'c': c, 't': t, 'g': g, 'r': [ici, ''], 'k': re.sub('^ب[\u064b-\u0652]*ا[\u064b-\u0652]*ب[\u064b-\u0652]* ', '', k)[:160]})
             bilan[livre, 'gardés'] += 1
     for h in sortie: a = h['r'][0]; h['r'] = [a, LATIN[a]] if a in LATIN else ['', '']
@@ -169,7 +170,7 @@ def main():
     brut = json.dumps(sortie, ensure_ascii=False, separators=(',', ':')).encode()
     (RACINE / 'assets/imam/hadiths.json.gz').write_bytes(gzip.compress(brut, 9, mtime=0))
     (RACINE / 'assets/imam/formules.json').write_text(json.dumps(formules, ensure_ascii=False, indent=1) + '\n')
-    for k, v in sorted(bilan.items()): print(*k, v)
+    for k, v in sorted(bilan.items(), key=str): print(k, v)
     print(len(sortie), 'hadiths,', len(brut) // 1024, 'ko, nom du compagnon :', sum(1 for h in sortie if h['r'][0]), 'arabe,', sum(1 for h in sortie if h['r'][1]), 'latin')
 
 

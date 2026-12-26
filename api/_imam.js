@@ -9,8 +9,8 @@ import { TOUTES, INVOCATIONS, RYTHMES, VERSETS_FIXES, REF_VERSET, REF_HADITH, cl
 // ── ÉCRITURE ARABE ── pour chercher et comparer seulement ; le texte montré reste celui de la source
 const SIGNES = /[\u0610-\u061a\u0640\u064b-\u065f\u06d6-\u06ed]/g;
 export const nu = s => s.replace(/\u0670/g, 'ا').replace(SIGNES, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/[^\u0621-\u064a]+/g, ' ').trim();
-// Sans les alifs, l'orthographe du mushaf et l'orthographe courante se rejoignent
-const os = s => nu(s).replace(/ا/g, '').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/ء/g, '').replace(/ +/g, ' ').trim();
+// Sans voyelles longues, sans hamza et sans espaces, l'orthographe du mushaf et l'orthographe courante se rejoignent (« يا أيها » et « يَٰٓأَيُّهَا »)
+const os = s => nu(s).replace(/[اويءؤئ\s]/g, '').replace(/ة/g, 'ه');
 function racine(m) {
   let x = m.replace(/^(?:وال|فال|بال|كال|ولل|لل|ال)(?=...)/, ''); if (x === m) x = x.replace(/^[وفبلك](?=....)/, '');
   return x.replace(/(?:هما|كما|تما|هم|هن|كم|نا|ها|وا|ون|ين|ان|ات|تم)$/, y => (x.length - y.length >= 3 ? '' : y)).replace(/[هةيك]$/, y => (x.length > 3 ? '' : y)).replace(/ة$/, 'ه');
@@ -28,7 +28,7 @@ const coran = unefois(async () => {
   const ix = await lire('assets/coran/index.json'), pages = (await Promise.all(Array.from({ length: 31 }, (_, i) => lire(`assets/coran/texte/${deux(i + 1)}.json`)))).flat(), textes = []; let l = [], n = 0;
   for (const p of pages) for (const ligne of p) if (ligne[0] !== '#' && ligne !== '*') for (const m of ligne.split(' ')) if (/^[٠-٩]+$/.test(m)) { textes.push([l.join(' '), m]); l = []; } else l.push(m);
   const debuts = ix.sourates.map(s => (n += s.v) - s.v); if (textes.length !== 6236) throw new Error('mushaf incomplet : ' + textes.length);
-  return { ix, textes, debuts, plat: ' ' + textes.map(t => os(t[0])).join(' | ') + ' ' };
+  return { ix, textes, debuts, plat: textes.map(t => os(t[0])).join('|') };
 });
 // L'édition publiée de la langue ; sinon la première langue de secours qui en a une, et le document le dit
 export const editionDe = l => [N.LANGUES[l].coran, ...N.LANGUES[l].secours, 'en'].find(x => x && N.LANGUES[x]?.coran === x);
@@ -59,11 +59,14 @@ function indexer(docs) {
   const inv = new Map(), longs = docs.map((d, i) => { let n = 0; for (const [t, poids] of d) for (const j of jetons(t)) { n += poids; let m = inv.get(j); if (!m) inv.set(j, m = new Map()); m.set(i, (m.get(i) || 0) + poids); } return n; }), moy = longs.reduce((a, b) => a + b, 0) / docs.length;
   return q => { const s = new Map(); for (const j of new Set(jetons(q))) { const m = inv.get(j); if (!m) continue; const idf = Math.log(1 + (docs.length - m.size + .5) / (m.size + .5)); for (const [i, f] of m) s.set(i, (s.get(i) || 0) + idf * f * 2.2 / (f + 1.2 * (.4 + .6 * longs[i] / moy))); } return s; };
 }
+const suites = unefois(async () => (await recueil()).l.map(h => ' ' + jetons(h.t).join(' ') + ' '));
 const parHadith = unefois(async () => { const { l } = await recueil(); return indexer(l.map(h => [[h.t, 1], [h.k, 1.5]])); });
 const parVerset = unefois(async () => indexer((await coran()).textes.map(t => [[t[0], 1]])));
 const meilleurs = (s, max, bonus = () => 1) => [...s].map(([i, x]) => [i, x * bonus(i)]).sort((a, b) => b[1] - a[1]).slice(0, max);
 export async function chercherHadiths(q, max = 8) {
-  const { l } = await recueil(), vus = [], court = i => { const n = l[i].t.split(' ').length; return (/^(bukhari|muslim)/.test(l[i].i) ? 1.25 : 1) * (n <= 45 ? 1.1 : n > 75 ? .8 : 1); };
+  // Des mots demandés qui se suivent dans le hadith valent bien plus que les mêmes mots épars
+  const { l } = await recueil(), t = await suites(), m = jetons(q), paires = m.slice(1).map((x, i) => ` ${m[i]} ${x} `), vus = [];
+  const court = i => { const n = l[i].t.split(' ').length; return (1 + 1.5 * paires.filter(x => t[i].includes(x)).length / Math.max(1, paires.length)) * (/^(bukhari|muslim)/.test(l[i].i) ? 1.25 : 1) * (n <= 45 ? 1.1 : n > 75 ? .8 : 1); };
   // Le même hadith se trouve souvent dans plusieurs livres : un seul est proposé, le mieux établi d'abord
   for (const [i] of meilleurs((await parHadith())(q), max * 6, court)) { const e = new Set(jetons(l[i].t)); if (vus.some(v => { const c = [...e].filter(x => v.e.has(x)).length; return c / Math.min(e.size, v.e.size) > .72; })) continue; vus.push({ e, h: l[i] }); if (vus.length === max) break; }
   return vus.map(v => v.h);
@@ -95,11 +98,14 @@ export function propre(p) {
   if (total > 60000 || n > 60) return null;
   return { lang: p.lang, titre: p.titre.trim(), sujet: p.sujet, public: p.public, contexte: p.contexte, duree: p.duree, rythme: p.rythme, date: p.date, valide: !!p.valide, corps };
 }
-// Une suite d'au moins cinq mots du Coran, écrite hors d'un repère : elle échapperait au texte contrôlé
-async function morceauDuCoran(x) {
-  const { plat } = await coran(), m = (x.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []).map(os).join(' ').split(' ').filter(Boolean);
-  for (let i = 0; i + 5 <= m.length; i++) { const s = m.slice(i, i + 5).join(' '); if (s.length >= 14 && plat.includes(' ' + s + ' ')) return true; }
-  return false;
+// Le nombre de mots de suite qui se lisent dans le Coran, écrits hors d'un repère : ils échapperaient au texte contrôlé
+async function motsDuCoran(x) {
+  const { plat } = await coran(); let max = 0;
+  for (const suite of x.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []) {
+    const m = nu(suite).split(' ').filter(Boolean);
+    for (let i = 0; i + 5 <= m.length; i++) for (let n = Math.max(5, max + 1); i + n <= m.length; n++) { const s = os(m.slice(i, i + n).join(' ')); if (!plat.includes(s)) break; if (s.length >= 11) max = n; }
+  }
+  return max;
 }
 const REFERENCE = /(?<![\d:])\d{1,3}\s?:\s?\d{1,3}(?![\d:])|(?:bukh[aâā]r[iîī]|mus?lim|tirmi[dḏ]h?[iîī]|abu da[wv][uoû]d|nasa['’]?[iî]|ibn m[aâā]jah?|البخاري|مسلم|الترمذي|أبو داود|النسائي|ابن ماجه)[^.\n]{0,24}\d{1,4}/i;
 // Contrôles qui ne dépendent d'aucune IA. gravite : « bloquer » empêche de valider, « verifier » demande un regard
@@ -108,7 +114,10 @@ export async function controler(p, refs, u) {
   for (const s of TOUTES) for (const b of p.corps[s]) {
     if (b.k === 'texte') {
       const arabes = Math.max(0, ...(b.x.match(/[\u0600-\u06ff]+(?:\s+[\u0600-\u06ff]+)*/g) || []).map(x => x.split(/\s+/).length));
-      if (/[﴿﴾]/.test(b.x) || await morceauDuCoran(b.x)) dit('coranLibre', 'bloquer', s, b.x);
+      // En arabe, quelques mots du Coran entrent dans la langue courante (« إن الله على كل شيء قدير ») : à vérifier, puis bloqué dès sept mots
+      const lus = await motsDuCoran(b.x);
+      if (/[﴿﴾]/.test(b.x) || lus >= (p.lang === 'ar' ? 7 : 5)) dit('coranLibre', 'bloquer', s, b.x);
+      else if (lus) dit('coranLibre', 'verifier', s, b.x);
       else if (!N.rtl(p.lang) && arabes >= 4) dit('arabeLibre', 'bloquer', s, b.x);
       if (REFERENCE.test(b.x)) dit('referenceLibre', 'verifier', s, b.x);
     } else if (b.k !== 'd' && !refs[cle(b)]) dit('inconnue', 'bloquer', s, b.ref, { ref: b.ref });
