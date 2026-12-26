@@ -6,10 +6,10 @@
   'use strict';
 
   const SDK = {
-    src: 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js',
+    src: '/assets/supabase-2.121.0.js',      // copie exacte du paquet npm @supabase/supabase-js (licence MIT), vérifiée par son empreinte
     integrity: 'sha256-TsO36HseQcOxHmL/OloGa7jzXMGKnwbql+A+1YlSt4I='
   };
-  const K = { auth: 'nour_auth', owner: 'nour_owner', shadow: 'nour_sync_shadow', lang: 'Nour Islamia_lang' };
+  const K = { auth: 'nour_auth', owner: 'nour_owner', shadow: 'nour_sync_shadow', lang: 'Nour Islamia_lang', lien: 'nour_lien' };
   const TB = { settings: 'nour_sync_settings', recents: 'nour_sync_recents', folders: 'nour_sync_folders', items: 'nour_sync_items' };
 
   // Textes : langues/<code>.json, partie « compte ». {n} : questions par mois, réglées sur le serveur (api/config.js)
@@ -206,9 +206,24 @@
   });
 
   // ── CONNEXION ─────────────────────────────────────
+  // Un lien reçu par email n'est accepté que sur l'appareil qui l'a demandé, et pour la même adresse, pendant 24 heures.
+  // Sinon, un lien piégé pourrait connecter quelqu'un au compte d'un autre, sans qu'il le voie.
+  const lienDemande = email => { try { localStorage.setItem(K.lien, JSON.stringify({ e: email.toLowerCase(), t: Date.now() })); } catch (e) {} };
+  function lienRecu() {
+    const h = new URLSearchParams(location.hash.slice(1)), jeton = h.get('access_token'); if (!jeton) return false;
+    let bon = false;
+    try {
+      const d = JSON.parse(localStorage.getItem(K.lien)), o = Uint8Array.from(atob(jeton.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+      bon = Date.now() - d.t < 864e5 && JSON.parse(new TextDecoder().decode(o)).email.toLowerCase() === d.e;
+    } catch (e) {}
+    if (bon) { if (h.get('type') === 'recovery') recovery = true; return true; }
+    history.replaceState(history.state, '', location.pathname + location.search);
+    note = { err: true, t: tx('eLink') }; open('login'); return false;
+  }
   function loadSdk() {
     if (sb) return Promise.resolve(sb);
     if (sbLoading) return sbLoading;
+    if (location.hash.includes('access_token')) lienRecu();
     sbLoading = new Promise((resolve, reject) => {
       const s = document.createElement('script');
       s.src = SDK.src; s.integrity = SDK.integrity; s.crossOrigin = 'anonymous';
@@ -235,6 +250,7 @@
       const owner = localStorage.getItem(K.owner);
       if (owner && owner !== user.id) clearLocal();               // jamais de mélange entre deux comptes
       localStorage.setItem(K.owner, user.id);
+      try { localStorage.removeItem(K.lien); } catch (e) {}
       lastSeen = Date.now();
       sync();
     }
@@ -263,14 +279,14 @@
       if (f.pw.value !== f.pw2.value) throw { say: tx('pwDiff') };
       // La sauvegarde en ligne est un choix : on peut avoir un compte sans elle
       const data = f.consent.checked ? { consent_at: new Date().toISOString() } : {};
-      pendingEmail = f.email.value.trim();
+      pendingEmail = f.email.value.trim(); lienDemande(pendingEmail);
       const d = ok(await sb.auth.signUp({ email: pendingEmail, password: f.pw.value,
         options: { emailRedirectTo: home(), data } }));
       if (d.user && d.user.identities && d.user.identities.length === 0) throw { say: tx('eExists') };
       if (!d.session) { view = 'mail'; note = { t: tx('checkMail').replace('{e}', pendingEmail) }; }
     },
     async forgot(f) {
-      pendingEmail = f.email.value.trim();
+      pendingEmail = f.email.value.trim(); lienDemande(pendingEmail);
       ok(await sb.auth.resetPasswordForEmail(pendingEmail, { redirectTo: home() }));
       view = 'login'; note = { t: tx('resetSent').replace('{e}', pendingEmail) };
     },
@@ -292,6 +308,7 @@
       if (error) throw /^(otp_|validation_)/.test(error.code || '') || error.status === 403 ? { say: tx('eCode') } : error;
     },
     async resend() {
+      lienDemande(pendingEmail);
       ok(await sb.auth.resend({ type: 'signup', email: pendingEmail, options: { emailRedirectTo: home() } }));
       view = 'mail'; note = { t: tx('resent') };
     },
@@ -487,8 +504,7 @@
       history.replaceState(null, '', location.pathname);
       note = { err: true, t: message({ code: 'otp_expired' }) }; open('login');
     }
-    if (hash.get('access_token') || localStorage.getItem(K.auth)) {
-      if (hash.get('type') === 'recovery') recovery = true;
+    if ((hash.get('access_token') && lienRecu()) || localStorage.getItem(K.auth)) {
       try { await loadSdk(); } catch (e) { setStatus('error'); }
     }
   })();

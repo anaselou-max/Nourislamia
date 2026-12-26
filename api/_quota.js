@@ -22,10 +22,13 @@ function hacher(texte) {
   return createHmac('sha256', sel).update(texte).digest('hex').slice(0, 32);
 }
 
+// nom+1@… et nom+2@… arrivent dans la même boîte : une seule boîte, un seul compteur
+const boite = e => { const [n, d = ''] = e.trim().toLowerCase().split(/@(?=[^@]*$)/), s = n.split('+')[0] || n; return (/^(gmail|googlemail)\.com$/.test(d) ? s.replace(/\./g, '') + '@gmail.com' : s + '@' + d); };
+
 // Avec un compte : tant de questions par mois civil (UTC). Le compte est tenu par email, sous forme d'empreinte :
 // supprimer puis recréer son compte ne remet pas le compteur à zéro.
 export function regles({ mode, ip, email }, date = new Date()) {
-  const qui = email ? 'u:' + hacher(email.toLowerCase()) : 'v:' + hacher(reseau(ip));
+  const qui = email ? 'u:' + hacher(boite(email)) : 'v:' + hacher(reseau(ip));
   // Les PDF ont leurs propres compteurs : ils n'entament ni les questions du mois, ni la limite du jour
   if (mode === 'pdf') return [
     { nom: 'minute', cle: 'pdfmin:' + qui, max: nombre('LIMIT_PDF_MINUTE', 6), duree: MINUTE },
@@ -53,7 +56,8 @@ export function regles({ mode, ip, email }, date = new Date()) {
   return [
     { nom: 'minute', cle: 'min:' + qui, max: nombre('LIMIT_MINUTE', 6), duree: MINUTE },
     principale,
-    { nom: 'total', cle: 'total', max: nombre('LIMIT_TOTAL_DAY', 500), duree: JOUR }
+    // Les traductions, ouvertes sans compte, ont leur propre total : elles ne peuvent pas couper les questions
+    mode === 'translate' ? { nom: 'total', cle: 'trtotal', max: nombre('LIMIT_TRANSLATE_TOTAL_DAY', 200), duree: JOUR } : { nom: 'total', cle: 'total', max: nombre('LIMIT_TOTAL_DAY', 500), duree: JOUR }
   ];
 }
 

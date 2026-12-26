@@ -9,6 +9,7 @@
 <link rel="icon" href="assets/marque/icones/favicon.ico" sizes="32x32">
 <link rel="icon" href="assets/marque/nour-islamia-rosace.svg" type="image/svg+xml" sizes="any">
 <link rel="icon" href="assets/marque/icones/app-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/marque/icones/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nour Islamia">
@@ -989,6 +990,16 @@ function reprendre(){
   Parcours.accorder();
 }
 document.addEventListener('DOMContentLoaded',()=>pretes.then(reprendre));
+
+// ── SANS CONNEXION ── sw.js garde ce qui a été ouvert. Le Coran et les guides demandent en plus leur suite, sauf si l'appareil économise ses données
+globalThis.nourHorsLigne = async (chemins=[]) => {
+  if(!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol)||navigator.connection?.saveData) return;
+  const ici = new URL('./',location.href).href, lus = performance.getEntriesByType('resource').map(r=>r.name).filter(u=>u.startsWith(ici)&&!/\/(api|assets\/arabe\/voix)\//.test(u));
+  try{ await navigator.serviceWorker.register('sw.js'); const sw=(await navigator.serviceWorker.ready).active;
+    const deja=!!navigator.serviceWorker.controller; sw.postMessage({ garder:[...new Set([...(deja?[]:[ici,...lus]),...chemins.map(c=>new URL(c,ici).href)])] });
+  }catch(e){}
+};
+addEventListener('load',()=>setTimeout(()=>nourHorsLigne(),4000));
 </script>
 <script src="bibliotheque.js" defer></script>
 <script src="/account.js" defer></script>

@@ -327,6 +327,8 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   }
   // ── Étapes ──
   function ouvrir(g) {
+    // À La Mecque, le réseau manque souvent : toutes les photographies des deux guides sont gardées dès qu'un guide est ouvert
+    setTimeout(() => { if (!fini) globalThis.nourHorsLigne?.([...new Set(Object.keys(VUES).map(fichier))].flatMap(n => [`assets/rites/photos/${n}.webp`, `assets/rites/photos/${n}-leger.webp`, `assets/rites/relief/${n}.webp`])); }, 5000);
     guide = g; pasGuide ||= Parcours.ouvrir({ d: { s: 1, g, n: borne(garder[g] | 0, 0, plan[g].length - 1) }, defaire: seuil }); R.classList.remove('aube'); R.classList.add('ouvert'); $('.hj-seuil').inert = true; $('.hj-papier').inert = false; etape(borne(garder[g] | 0, 0, plan[g].length - 1));
   }
   function seuil() {

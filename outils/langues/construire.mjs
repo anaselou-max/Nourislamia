@@ -1,5 +1,6 @@
 // outils/langues/construire.mjs — Contrôle les fichiers de langue, puis met à jour les blocs calculés :
 //   • langues.js : empreinte de chaque fichier (elle change quand le texte change) et parties traduites ;
+//   • vercel.json : empreintes des scripts autorisés ;
 //   • index.html : copie du registre et des textes français, pour que la page s'affiche sans attendre le réseau.
 // À lancer après chaque modification de langues/, contenus/, assets/rites/, assets/arabe/textes/ ou assets/imam/textes/ :
 //   node outils/langues/construire.mjs             écrit
@@ -106,7 +107,11 @@ export function construire() {
   }
   const registre = bloc(lire('langues.js'), 'fichiers', 'const FICHIERS = ' + JSON.stringify(fichiers) + ';');
   const page = bloc(bloc(lire('index.html'), 'registre', '\n' + enScript(registre)), 'fr', 'const FR = ' + enScript(JSON.stringify(fr)) + ';');
-  return { erreurs, manques, fichiers, sorties: { 'langues.js': registre, 'index.html': page } };
+  // Seuls les scripts écrits dans nos pages ont le droit de s'exécuter : leurs empreintes sont dans l'en-tête de sécurité
+  const scripts = [page, lire('export.js'), lire('imam-document.js')].flatMap(t => [...t.matchAll(/<script>([\s\S]*?)<\\?\/script>/g)].map(m => m[1]));
+  const surs = [...new Set(scripts.map(s => `'sha256-${createHash('sha256').update(s).digest('base64')}'`))].join(' ');
+  const vercel = lire('vercel.json').replace(/script-src [^;]*;/, `script-src 'self' ${surs};`);
+  return { erreurs, manques, fichiers, sorties: { 'langues.js': registre, 'index.html': page, 'vercel.json': vercel } };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

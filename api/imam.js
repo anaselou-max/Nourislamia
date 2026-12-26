@@ -213,7 +213,7 @@ export default async function handler(req, res) {
   } catch (e) {
     if (arret.signal.aborted) return;
     console.error('[imam]', b.action, e.message);
-    if (process.env.SUPABASE_SECRET_KEY) await rendre(liste);
+    if (e.gratuit && process.env.SUPABASE_SECRET_KEY) await rendre(liste);      // une fois l'IA payée, la demande reste comptée
     if (!res.headersSent) return refuser(502, 'panneImam');
     dire({ erreur: (await textesImam(lang)).erreurs.panneImam }); res.end();
   }

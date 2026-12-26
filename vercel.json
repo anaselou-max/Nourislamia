@@ -10,6 +10,12 @@
     "api/savants.js": { "includeFiles": "{langues/*.json,contenus/commun.json}" }
   },
   "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "Content-Security-Policy", "value": "default-src 'none'; script-src 'self' 'sha256-WSlzc+Kj9f9+WWWZN7Qi/RVrnNvSltFYIpWQdIbBiu0=' 'sha256-UlK5GB3dg44/t7ziaYfbUsMFjTZE1bhkFERzXNUz0j8=' 'sha256-hXodZHlb9g2Ny4xkndg4/bVr0L2j7QwVADBslwNYtbI=' 'sha256-bQqVj1JitqFffbVS+hOHz9mqKGCYWttp2gXNWUBOkg4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; media-src 'self' blob: https://mirrors.quranicaudio.com https://d.quranenc.com https://everyayah.com; connect-src 'self' https://uxrnecunbubjgshrzwxx.supabase.co https://api.quran.com https://api.aladhan.com https://geocoding-api.open-meteo.com https://mirrors.quranicaudio.com https://d.quranenc.com https://everyayah.com; frame-src 'self' blob:; worker-src 'self'; manifest-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'" },
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), payment=(), geolocation=(self), accelerometer=(self), gyroscope=(self), magnetometer=(self)" }
+    ] },
     { "source": "/assets/(fonts|marque|rites/photos|rites/relief|imam/photos|imam/relief|arabe/voix)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }] },
     { "source": "/(assets/coran|assets/rites|assets/arabe|assets/imam|langues|contenus)/(.*).json", "has": [{ "type": "query", "key": "v" }], "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
     { "source": "/assets/coran/UthmanicHafs-v-3.0.ttf", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }

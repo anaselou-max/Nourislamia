@@ -162,6 +162,8 @@ const titreDoc = q => { const t=q.replace(/[\\/:*?"<>|\u0000-\u001f]+/g,' ').rep
 // note : une ligne sous le nom de Nour, par exemple pour dire que la réponse est traduite
 function nourDocument({hist,L,lang,date,iso,css,entete,rosace,note='',imprime=true}){
   const rtl=L.dir==='rtl'; let n=0;
+  // Des milliers d'espaces ou de signes répétés bloqueraient la mise en page : une suite est ramenée à 16
+  hist=hist.map(m=>({...m,content:String(m.content).replace(/[^\S\n]{17,}/g,x=>x.slice(0,16)).replace(/\n{17,}/g,'\n\n').replace(/([#*_.…!|>\-])\1{40,}/g,x=>x.slice(0,40))}));
   const blocs=hist.map(m=>{
     if(m.role!=='user') return `<section class="reponse"><p class="etiquette"><img src="${rosace}" alt="" width="512" height="512"><b>${esc(L.aiName||'Nour Islamia')}</b> <span>${esc(sansPicto(L.expAnswer||'Réponse avec sources'))}</span></p>${note?`<p class="avis">${sens(esc(note),rtl)}</p>`:''}${corps(m.content,rtl)}</section>`;
     const t=n++?'h2':'h1', q=esc(m.content.trim());

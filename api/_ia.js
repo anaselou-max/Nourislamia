@@ -5,8 +5,8 @@ export async function ia(corps, signal) {
   const r = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },
     body: JSON.stringify({ model: MODELE, max_tokens: 16000, stream: true, fallbacks: 'default', ...corps })
-  });
-  if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error('Anthropic ' + r.status + ' ' + (d.error && d.error.type)), { statut: r.status }); }
+  }).catch(e => { throw Object.assign(e, { gratuit: true }); });
+  if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error('Anthropic ' + r.status + ' ' + (d.error && d.error.type)), { statut: r.status, gratuit: true }); }      // gratuit : l'IA n'a pas travaillé, la demande peut être rendue
   return r.body;
 }
 // Le texte au fil de l'écriture ; une réponse coupée ou refusée est une erreur

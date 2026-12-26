@@ -58,6 +58,8 @@ export const choisirNuage = oui => { try { oui ? localStorage.setItem(CHOIX, '1'
 let delai = 0, course = null;
 const plusTard = () => { clearTimeout(delai); if (nuage()) delai = setTimeout(() => synchroniser().catch(() => {}), 2500); };
 export const compte = async () => (await window.NourAccount?.acces?.().catch(() => null)) || null;
+// Ce qui revient du compte est revérifié : un identifiant ou une langue d'une autre forme n'entre pas sur l'appareil
+export const sain = x => /^[a-z0-9]{1,64}$/.test(x.id) && (!x.d || (/^[a-z]{2,3}(-[A-Z][a-z]{3})?$/.test(x.d.lang) && !!x.d.corps && typeof x.d.corps === 'object'));
 // Fonction pure : ce qu'il faut envoyer et recevoir
 export function comparer(ici, labas) {
   const la = new Map(labas.map(x => [x.id, x.t])), moi = new Map(ici.map(x => [x.id, x.t]));
@@ -68,7 +70,7 @@ export function synchroniser() {
     const c = await compte(); if (!c) throw new Error('compte'); await suis(c.id); const T = c.sb.from('nour_sync_preches'), dire = r => { if (r.error) throw new Error(r.error.message); return r.data; };
     const ici = await tous(true), labas = dire(await T.select('id,t')), { envoyer, recevoir } = comparer(ici, labas);
     for (const id of envoyer) { const p = ici.find(x => x.id === id); dire(await c.sb.from('nour_sync_preches').upsert({ user_id: c.id, id, t: p.t, d: p.efface ? null : p })); }
-    for (let i = 0; i < recevoir.length; i += 20) for (const x of dire(await c.sb.from('nour_sync_preches').select('id,t,d').in('id', recevoir.slice(i, i + 20)))) await garder(x.d ? { ...x.d, id: x.id, t: x.t, qui: c.id } : { id: x.id, t: x.t, efface: true, qui: c.id }, false);
+    for (let i = 0; i < recevoir.length; i += 20) for (const x of dire(await c.sb.from('nour_sync_preches').select('id,t,d').in('id', recevoir.slice(i, i + 20)))) if (sain(x)) await garder(x.d ? { ...x.d, id: x.id, t: x.t, qui: c.id } : { id: x.id, t: x.t, efface: true, qui: c.id }, false);
     return recevoir.length;
   })().finally(() => { course = null; }));
 }

@@ -251,6 +251,8 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     let cible = null;
     try { await preparer(langue); if (ou) { cible = situerPassage(ou).r; page = pageDe(cible); } await Promise.all([bloc('texte', page), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
     if (fini) return; E.matieres = await matieres();
+    // Le mushaf entier et la traduction de la langue restent lisibles sans connexion
+    setTimeout(() => { if (!fini) globalThis.nourHorsLigne?.(['texte', langue].filter(d => index.empreintes[d]).flatMap(d => index.empreintes[d].map((e, i) => `assets/coran/${d}/${nombre(i + 1)}.json?v=${e.slice(0, 12)}`))); }, 5000);
     R.innerHTML = `
       <div class="cr-scene"></div>
       <header class="cr-haut">
