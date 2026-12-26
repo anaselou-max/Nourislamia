@@ -118,7 +118,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   async function garder(p) { await G.garder(p); if (G.sansMemoire) toast(u.biblio.memoire); }
   // Ce que l'impression sans connexion demande : la feuille, ses marques et les polices de la langue
   const feuille = async l => { try { const autres = { bn: /bangla/, hi: /devanagari/, ur: /nastaliq/, fa: /vazirmatn/, ru: /onest/ }, x = await (await fetch(new URL('export.css', BASE))).text(); return ['export.css', 'assets/marque/nour-islamia-entete.svg', 'assets/marque/nour-islamia-rosace.svg', ...[...x.matchAll(/url\((assets\/fonts\/[^)]+)\)/g)].map(m => m[1]).filter(f => autres[l]?.test(f) || !/anek|nastaliq|nko|vazirmatn|onest/.test(f))]; } catch (e) { return []; } };
-  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'relief.js', 'assets/imam/formules.json', 'assets/imam/photos/minbar.webp', 'assets/imam/photos/minbar-leger.webp', 'assets/imam/relief/minbar.webp', 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
+  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'salle.js', 'assets/imam/formules.json', ...['', '-large'].flatMap(x => [`assets/imam/photos/mosquee${x}.webp`, `assets/imam/photos/mosquee${x}-leger.webp`, ...['salle', 'objets', 'loin', 'pres'].map(n => `assets/imam/relief/mosquee${x}-${n}.webp`)]), 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
 
   // ── MORCEAUX COMMUNS ──
   const haut = (titre, seul) => `<header class="im-haut">${seul ? '' : `<button class="im-b" data-im="retour">${I.retour}<span>${esc(u.retour)}</span></button>`}<h1>${esc(titre)}</h1><button class="im-b fin" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button></header>`;
@@ -135,16 +135,18 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   }
   const bloc = (b, p) => (b.k === 'texte' ? `<p>${esc(b.x)}</p>` : citation(b, p));
 
-  // ── ENTRÉE ── la photographie prend sa profondeur (relief.js), comme aux guides du Hajj et de la Omra
-  const VISE = [.62, .5], RATIO = 4 / 3;
+  // ── ENTRÉE ── la salle prend sa profondeur (salle.js)
+  // Deux prises de vue de la même salle, en hauteur et en largeur ; vise : ce qui reste immobile et au milieu
+  const VUES_ENTREE = { hauteur: { f: 'mosquee', ratio: 16 / 9, vise: [.6, .56] }, largeur: { f: 'mosquee-large', ratio: 9 / 16, vise: [.55, .5], droite: true } };
   async function seuil() {
-    R.innerHTML = `<div class="im-seuil"><div class="im-photo"><div><img class="leger" src="${new URL('assets/imam/photos/minbar-leger.webp', BASE)}" alt=""></div></div>
+    const V = VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur'], RATIO = V.ratio, VISE = V.vise;
+    R.innerHTML = `<div class="im-seuil"><div class="im-photo"><div><img class="leger" src="${new URL(`assets/imam/photos/${V.f}-leger.webp`, BASE)}" alt=""></div></div>
       <button class="im-b clair" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button>
       <div class="im-entree"><span class="im-pour">${esc(u.seuil.pour)}</span><h1>${esc(u.titre)}</h1><p>${esc(u.seuil.phrase)}</p>${langue === choisie ? '' : `<p class="im-petit" lang="${choisie}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<button class="im-or" data-im="entrer">${esc(u.seuil.entrer)}${I.suite}</button></div></div>`;
     const S0 = $('.im-seuil'), photo = $('.im-photo'), plan = photo.firstChild, vie = new AbortController(), s = { signal: vie.signal }; let place, moteur = null, id = 0, debut = 0, avant = 0, main = null, geste = performance.now();
     const cam = { x: 0, y: 0, z: 0 }, tire = { x: 0, y: 0 }, penche = { x: 0, y: 0, a: null, b: null };
-    const poser = () => { const l = photo.clientWidth, h = photo.clientHeight, W = Math.max(l, h / RATIO), H = W * RATIO, large = l > h, vx = large ? .5 : VISE[0]; place = { W, H }; plan.style.cssText = `left:${borne(l / 2 - vx * W, l - W, 0)}px;top:${borne(h / 2 - VISE[1] * H, h - H, 0)}px;width:${W}px;height:${H}px`; if (moteur) rendre(); };
-    const rendre = () => { const l = Math.min(1500, Math.round(place.W * Math.min(devicePixelRatio || 1, 2))); moteur.dessiner(cam, l, Math.round(l * RATIO)); };
+    const poser = () => { const l = photo.clientWidth, h = photo.clientHeight, W = Math.max(l, h / RATIO), H = W * RATIO; place = { W, H }; plan.style.cssText = `left:${V.droite ? l - W : borne(l / 2 - VISE[0] * W, l - W, 0)}px;top:${borne(h / 2 - VISE[1] * H, h - H, 0)}px;width:${W}px;height:${H}px`; if (moteur) rendre(); };
+    const rendre = () => { const l = Math.min(2200, Math.round(place.W * Math.min(devicePixelRatio || 1, 2))); moteur.dessiner(cam, l, Math.round(l * RATIO)); };
     function boucle(t) {
       id = 0; if (!moteur || !S0.isConnected || document.hidden) { avant = 0; return; }
       const dt = avant ? Math.min(60, t - avant) : 16; avant = t; debut ||= t; const age = (t - debut) / 1000, repos = !main && t - geste > 16e3, vague = borne(age / 3, 0, 1) * (repos ? 0 : 1), k = 1 - Math.exp(-dt / 130);
@@ -160,11 +162,11 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
       if (e.gamma == null || !moteur) return; const droit = !(screen.orientation?.angle % 180), g = droit ? e.gamma : e.beta, b = droit ? e.beta : e.gamma; penche.a ??= g; penche.b ??= b; penche.a += (g - penche.a) * .01; penche.b += (b - penche.b) * .01;
       const x = borne((g - penche.a) / 22, -1, 1) * .03, y = borne((b - penche.b) / 22, -1, 1) * .016; if (Math.abs(x - penche.x) + Math.abs(y - penche.y) > .0015) { penche.x = x; penche.y = y; reveiller(); }
     }, s);
-    addEventListener('resize', poser, s); document.addEventListener('visibilitychange', () => { if (!document.hidden) reveiller(); }, s);
+    addEventListener('resize', () => { if (V !== VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur']) return montrer(); poser(); }, s); document.addEventListener('visibilitychange', () => { if (!document.hidden) reveiller(); }, s);
     quitterVue = () => { vie.abort(); cancelAnimationFrame(id); moteur?.dispose?.(); moteur = null; }; poser();
-    const net = await image('photos/minbar.webp').catch(() => null); if (!net || !S0.isConnected) return; const i = net.cloneNode(); i.className = 'net'; plan.append(i); requestAnimationFrame(() => i.classList.add('la'));
-    if (calme) return; const [m, c] = await Promise.all([import(new URL('relief.js', BASE).href).then(x => x.creerRelief()), image('relief/minbar.webp')]).catch(() => []); if (!m || m.perdu || !c || !S0.isConnected) return m?.dispose?.();
-    moteur = m; m.charger(net, c, VISE, true); m.toile.className = 'relief'; rendre(); plan.append(m.toile); reveiller();
+    const net = await image(`photos/${V.f}.webp`).catch(() => null); if (!net || !S0.isConnected) return; const i = net.cloneNode(); i.className = 'net'; plan.append(i); requestAnimationFrame(() => i.classList.add('la'));
+    if (calme) return; const [m, ...c] = await Promise.all([import(new URL('salle.js', BASE).href), ...['salle', 'objets', 'loin', 'pres'].map(n => image(`relief/${V.f}-${n}.webp`))]).catch(() => []); if (!m || !S0.isConnected) return;
+    moteur = m.creerSalle(c, VISE); if (!moteur) return; rendre(); plan.append(moteur.toile); reveiller();
   }
 
   // ── ACCUEIL ──

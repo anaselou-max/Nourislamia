@@ -32,4 +32,5 @@ Paroles rapportées du Prophète ﷺ qui ouvrent et ferment chaque prêche, déc
 L'app ne vérifie pas que la personne est imam.
 
 ## Image d'entrée (`photos/`, `relief/`)
-`minbar.webp` : image composée avec Higgsfield (26/12/2026), sans aucune inscription ; ce n'est pas une mosquée réelle. Relief : `python3 outils/rites/relief.py <modele.onnx> imam/minbar`.
+`mosquee.webp` (en hauteur) et `mosquee-large.webp` : images composées avec Higgsfield (26/12/2026) d'après une photo de référence donnée par le propriétaire. Ce n'est pas une mosquée réelle. Le panneau du mihrab, couvert sur la référence d'une écriture illisible, porte un motif géométrique : aucune inscription inventée.
+Relief (`salle.js`) : la même prise de vue avec et sans les objets donne une salle complète (`-salle`), le minbar et les lustres découpés (`-objets`), et leurs distances (`-loin`, `-pres`). Refaire : `python3 outils/imam/salle.py <modele.onnx> <vue> <photo> <salle vide>` ; les contours sont en tête du script et ne valent que pour ces deux photos.
