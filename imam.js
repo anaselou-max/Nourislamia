@@ -118,7 +118,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   async function garder(p) { await G.garder(p); if (G.sansMemoire) toast(u.biblio.memoire); }
   // Ce que l'impression sans connexion demande : la feuille, ses marques et les polices de la langue
   const feuille = async l => { try { const autres = { bn: /bangla/, hi: /devanagari/, ur: /nastaliq/, fa: /vazirmatn/, ru: /onest/ }, x = await (await fetch(new URL('export.css', BASE))).text(); return ['export.css', 'assets/marque/nour-islamia-entete.svg', 'assets/marque/nour-islamia-rosace.svg', ...[...x.matchAll(/url\((assets\/fonts\/[^)]+)\)/g)].map(m => m[1]).filter(f => autres[l]?.test(f) || !/anek|nastaliq|nko|vazirmatn|onest/.test(f))]; } catch (e) { return []; } };
-  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'salle.js', 'assets/imam/formules.json', ...['', '-large'].flatMap(x => [`assets/imam/photos/mosquee${x}.webp`, `assets/imam/photos/mosquee${x}-leger.webp`, ...['salle', 'objets', 'loin', 'pres'].map(n => `assets/imam/relief/mosquee${x}-${n}.webp`)]), 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
+  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'salle.js', 'assets/imam/formules.json', ...['', '-large'].flatMap(x => [`assets/imam/photos/mosquee${x}.webp`, `assets/imam/photos/mosquee${x}-leger.webp`, ...['salle', 'objets'].map(n => `assets/imam/relief/mosquee${x}-${n}.webp`)]), 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
 
   // ── MORCEAUX COMMUNS ──
   const haut = (titre, seul) => `<header class="im-haut">${seul ? '' : `<button class="im-b" data-im="retour">${I.retour}<span>${esc(u.retour)}</span></button>`}<h1>${esc(titre)}</h1><button class="im-b fin" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button></header>`;
@@ -137,36 +137,46 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
 
   // ── ENTRÉE ── la salle prend sa profondeur (salle.js)
   // Deux prises de vue de la même salle, en hauteur et en largeur ; vise : ce qui reste immobile et au milieu
-  const VUES_ENTREE = { hauteur: { f: 'mosquee', ratio: 3227 / 1500, vise: [.6, .6], pied: .652, marche: [.648, .019] }, largeur: { f: 'mosquee-large', ratio: 9 / 16, vise: [.55, .5], droite: true, marche: [.828, .05] } };
+  // Mesures prises sur les photos, en pixels : horizon et focale viennent des points de fuite des deux murs. Distances : voir salle.js.
+  // murs : à gauche, place de l'angle, dans l'angle, à droite ; plafond : hauteur de l'œil ÷ hauteur au-dessus de l'œil ; niche : centre et rayons ;
+  // marche : où elle est, de gauche à droite ; minbar : bord gauche, arête de devant, fond ; lustres : partages (petit | grand | minbar), puis distances
+  const VUES_ENTREE = {
+    hauteur: { f: 'mosquee', ratio: 3227 / 1500, vise: [.6, .6], pied: .652, horizon: 1921, focale: 2247, plafond: 1 / 15.25, murs: [90, 340, 81.5, 132], niche: [830, 1450, 170, 620], marche: [139, .042], minbar: [[738, 147], [945, 159], [1322, 126]], lustres: [265, 620, 130, 162], haut: 175 },
+    largeur: { f: 'mosquee-large', ratio: 9 / 16, vise: [.55, .5], droite: true, horizon: 1057, focale: 1555, plafond: 1 / 10.8, murs: [111, 860, 69, 127], niche: [1290, 790, 130, 380], marche: [63, .047], minbar: [[1318, 117], [1490, 125], [1678, 101]], lustres: [885, 1200, 100, 126], haut: 0 }
+  };
   async function seuil() {
     const V = VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur'], RATIO = V.ratio, VISE = V.vise;
     R.innerHTML = `<div class="im-seuil"><div class="im-photo"><div><img class="leger" src="${new URL(`assets/imam/photos/${V.f}-leger.webp`, BASE)}" alt=""></div></div>
       <button class="im-b clair" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button>
       <div class="im-entree"><span class="im-pour">${esc(u.seuil.pour)}</span><h1>${esc(u.titre)}</h1><p>${esc(u.seuil.phrase)}</p>${langue === choisie ? '' : `<p class="im-petit" lang="${choisie}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<button class="im-or" data-im="entrer">${esc(u.seuil.entrer)}${I.suite}</button></div></div>`;
-    const S0 = $('.im-seuil'), photo = $('.im-photo'), plan = photo.firstChild, vie = new AbortController(), s = { signal: vie.signal }; let place, moteur = null, id = 0, debut = 0, avant = 0, main = null, geste = performance.now();
-    const cam = { x: 0, y: 0, z: 0 }, tire = { x: 0, y: 0 }, penche = { x: 0, y: 0, a: null, b: null };
+    const S0 = $('.im-seuil'), photo = $('.im-photo'), plan = photo.firstChild, vie = new AbortController(), s = { signal: vie.signal }; let place, moteur = null, id = 0, age = 0, avant = 0, main = null, geste = performance.now();
+    const cam = { x: 0, y: 0, z: 0 }, elan = { x: 0, y: 0 }, tire = { x: 0, y: 0 }, penche = { x: 0, y: 0, a: null, b: null };
     const poser = () => { const l = photo.clientWidth, h = photo.clientHeight, W = Math.max(l, h / RATIO), H = W * RATIO; place = { W, H }; plan.style.cssText = `left:${V.droite ? l - W : borne(l / 2 - VISE[0] * W, l - W, 0)}px;top:${borne(V.pied ? $('.im-entree').offsetTop - V.pied * H : h / 2 - VISE[1] * H, h - H, 0)}px;width:${W}px;height:${H}px`; if (moteur) rendre(); };
-    const rendre = () => { const l = Math.min(2200, Math.round(place.W * Math.min(devicePixelRatio || 1, 2))); moteur.dessiner(cam, l, Math.round(l * RATIO)); };
+    let finesse = 2.5, lent = 0; const rendre = () => { const l = Math.min(2560, Math.round(place.W * Math.min(devicePixelRatio || 1, finesse))); moteur.dessiner(cam, l, Math.round(l * RATIO)); };
+    // Une caméra lourde, sur rail : elle avance une fois à l'arrivée, puis respire à peine. Le doigt et l'inclinaison lui donnent une direction, jamais une position : rien ne colle au doigt
     function boucle(t) {
       id = 0; if (!moteur || !S0.isConnected || document.hidden) { avant = 0; return; }
-      const dt = avant ? Math.min(60, t - avant) : 16; avant = t; debut ||= t; const age = (t - debut) / 1000, repos = !main && t - geste > 16e3, vague = borne(age / 3, 0, 1) * (repos ? 0 : 1), k = 1 - Math.exp(-dt / 130);
-      if (!main) { const m = Math.exp(-dt / 900); tire.x *= m; tire.y *= m; }
-      cam.x += (tire.x + penche.x + Math.sin(age * .55) * .019 * vague - cam.x) * k; cam.y += (tire.y + penche.y + Math.sin(age * .41 + 1) * .008 * vague - cam.y) * k; cam.z = .16 * (1 - (1 - borne(age / 4.5, 0, 1)) ** 3); rendre();
-      if (repos && Math.abs(cam.x - penche.x) + Math.abs(cam.y - penche.y) < .0012) avant = 0; else id = requestAnimationFrame(boucle);
+      const reel = avant ? t - avant : 16, dt = Math.min(50, reel); avant = t; age += dt / 1000; const repos = !main && t - geste > 24e3, vague = repos ? 0 : borne(age / 6, 0, 1), k = 1 - Math.exp(-dt / 420), a = borne(age / 7, 0, 1);
+      // Appareil lent : une image moins fine plutôt qu'un mouvement saccadé
+      if (age > 1 && reel < 200) { lent += (reel - lent) * .05; if (lent > 45 && finesse > 1.25) { finesse = finesse > 2 ? 1.8 : 1.25; lent = 0; } }
+      if (!main) { const m = Math.exp(-dt / 1800); tire.x *= m; tire.y *= m; }
+      elan.x += (doux(tire.x + penche.x + Math.sin(age * .34) * .11 * vague, .34) - elan.x) * k; elan.y += (doux(tire.y + penche.y + Math.sin(age * .27 + 1) * .025 * vague, .07) - elan.y) * k;
+      cam.x += (elan.x - cam.x) * k; cam.y += (elan.y - cam.y) * k; cam.z = 1.15 * a * a * a * (a * (6 * a - 15) + 10); rendre();
+      if (repos && Math.abs(cam.x - penche.x) + Math.abs(cam.y - penche.y) < .002) avant = 0; else id = requestAnimationFrame(boucle);
     }
     const reveiller = () => { geste = performance.now(); if (moteur && !id) id = requestAnimationFrame(boucle); }, doux = (v, m) => m * Math.tanh(v / m);
     S0.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; main = { i: e.pointerId, x: e.clientX, y: e.clientY, a: tire.x, b: tire.y }; reveiller(); }, s);
-    addEventListener('pointermove', e => { if (main?.i !== e.pointerId) return; tire.x = doux(main.a + (e.clientX - main.x) / photo.clientWidth * .16, .064); tire.y = doux(main.b + (e.clientY - main.y) / photo.clientWidth * .1, .032); reveiller(); }, s);
+    addEventListener('pointermove', e => { if (main?.i !== e.pointerId) return; tire.x = doux(main.a - (e.clientX - main.x) / photo.clientWidth * .5, .26); tire.y = doux(main.b - (e.clientY - main.y) / photo.clientHeight * .16, .06); reveiller(); }, s);
     for (const n of ['pointerup', 'pointercancel']) addEventListener(n, e => { if (main?.i === e.pointerId) { main = null; reveiller(); } }, s);
     if (!calme && typeof DeviceOrientationEvent !== 'undefined' && !DeviceOrientationEvent.requestPermission) addEventListener('deviceorientation', e => {
       if (e.gamma == null || !moteur) return; const droit = !(screen.orientation?.angle % 180), g = droit ? e.gamma : e.beta, b = droit ? e.beta : e.gamma; penche.a ??= g; penche.b ??= b; penche.a += (g - penche.a) * .01; penche.b += (b - penche.b) * .01;
-      const x = borne((g - penche.a) / 22, -1, 1) * .03, y = borne((b - penche.b) / 22, -1, 1) * .016; if (Math.abs(x - penche.x) + Math.abs(y - penche.y) > .0015) { penche.x = x; penche.y = y; reveiller(); }
+      const x = borne((g - penche.a) / 24, -1, 1) * .2, y = borne((b - penche.b) / 24, -1, 1) * .04; if (Math.abs(x - penche.x) + Math.abs(y - penche.y) > .006) { penche.x = x; penche.y = y; reveiller(); }
     }, s);
     addEventListener('resize', () => { if (V !== VUES_ENTREE[innerWidth > innerHeight ? 'largeur' : 'hauteur']) return montrer(); poser(); }, s); document.addEventListener('visibilitychange', () => { if (!document.hidden) reveiller(); }, s);
     quitterVue = () => { vie.abort(); cancelAnimationFrame(id); moteur?.dispose?.(); moteur = null; }; poser();
     const net = await image(`photos/${V.f}.webp`).catch(() => null); if (!net || !S0.isConnected) return; const i = net.cloneNode(); i.className = 'net'; plan.append(i); requestAnimationFrame(() => i.classList.add('la'));
-    if (calme) return; const [m, ...c] = await Promise.all([import(new URL('salle.js', BASE).href), ...['salle', 'objets', 'loin', 'pres'].map(n => image(`relief/${V.f}-${n}.webp`))]).catch(() => []); if (!m || !S0.isConnected) return;
-    moteur = m.creerSalle(c, VISE, V.marche); if (!moteur) return; rendre(); plan.append(moteur.toile); reveiller();
+    if (calme) return; const [m, ...c] = await Promise.all([import(new URL('salle.js', BASE).href), ...['salle', 'objets'].map(n => image(`relief/${V.f}-${n}.webp`))]).catch(() => []); if (!m || !S0.isConnected) return;
+    moteur = m.creerSalle(c, V); if (!moteur) return; rendre(); plan.append(moteur.toile); reveiller();
   }
 
   // ── ACCUEIL ──
