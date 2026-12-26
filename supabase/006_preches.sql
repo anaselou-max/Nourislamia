@@ -17,11 +17,11 @@ drop policy if exists "proprietaire uniquement" on public.nour_sync_preches;
 create policy "proprietaire uniquement" on public.nour_sync_preches for all to authenticated
   using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
 
--- Une personne garde 300 prêches au plus
+-- Une personne garde 300 prêches au plus ; les traces de suppression comptent à part
 create or replace function public.nour_sync_preches_limite()
 returns trigger language plpgsql security definer set search_path = '' as $$
 begin
-  if (select count(*) from public.nour_sync_preches where user_id = new.user_id) >= 300
+  if (select count(*) filter (where d is not null) >= 300 or count(*) >= 2000 from public.nour_sync_preches where user_id = new.user_id)
      and not exists (select 1 from public.nour_sync_preches where user_id = new.user_id and id = new.id) then
     raise exception 'limite atteinte';
   end if;

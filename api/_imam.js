@@ -106,13 +106,13 @@ function suiteLue(x, plat) {
   let max = 0;
   for (const suite of x.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []) {
     const m = nu(suite).split(' ').filter(Boolean);
-    for (let i = 0; i + 5 <= m.length; i++) for (let n = Math.max(5, max + 1); i + n <= m.length; n++) { const s = os(m.slice(i, i + n).join(' ')); if (!plat.includes(s)) break; if (s.length >= 11) max = n; }
+    for (let i = 0; i + 5 <= m.length; i++) for (let n = Math.max(5, max + 1); n <= 14 && i + n <= m.length; n++) { const s = os(m.slice(i, i + n).join(' ')); if (!s || !plat.includes(s)) break; if (s.length >= 11) max = n; if (max >= 7) return max; }
   }
   return max;
 }
 const REFERENCE = /(?<![\d:])\d{1,3}\s?:\s?\d{1,3}(?![\d:])|\b(?:al-)?b[ou]{1,2}kh[aâāo]r[iîīy]|\btirm[iī][dḏz]h?[iîīy]|\babou? d[aâā][wv]?[ouūû]+d|\b(?:an-)?nas[aâā]['’ʾ]?[iîī]\b|\bibn m[aâā]d?jah?\b|\bm[ou]{1,2}s+lim[^.\n]{0,12}\d{1,4}|البخاري|الترمذي|أبو داود|أبي داود|النسائي|ابن ماجه|مسلم[^.\n]{0,12}[\d٠-٩]{1,4}/i;
 // Le mot « sourate » ou « verset » de chaque langue, suivi d'un numéro
-const parNumero = unefois(async () => { const g = await lire('langues/glossaire.json'), m = [...Object.values(g.sourate), ...Object.values(g.verset)].map(x => x.split(/[（(,،]/)[0].trim()).filter(x => x.length > 1); return new RegExp(`(?:${[...new Set(m)].join('|')})[^.\\n]{0,24}[\\d٠-٩۰-۹]{1,3}`, 'i'); });
+const parNumero = unefois(async () => { const g = await lire('langues/glossaire.json'), m = [...Object.values(g.sourate), ...Object.values(g.verset)].map(x => x.split(/[（(,،]/)[0].trim()).filter(x => x.length > 1); return new RegExp(`(?:${[...new Set(m)].map(x => /\p{Script=Han}/u.test(x) ? x : `(?<!\\p{L})${x}(?!\\p{L})`).join('|')})[^.\\n]{0,24}[\\d٠-٩۰-۹]{1,3}`, 'iu'); });
 // Une parole rapportée après deux points, sans citation contrôlée : « Le Prophète ﷺ a dit : … », « Allah dit : « … » »
 const DEUX_POINTS = /[:：]\s*$/, PAROLE = /ﷺ[^.!?。؟:：\n]{0,60}[:：]\s*\S/, GUILLEMETS = /[«“„"「『‹][^»”“"」』›]{12,}/, ALLAH = /Allah|Аллах|الله|اللہ|আল্লাহ|अल्लाह|安拉|真主/;
 // Constatés par programme sur les textes sacrés : le serveur refuse aussi d'en faire un PDF
@@ -133,7 +133,7 @@ export async function controler(p, refs, u) {
       const suite = p.corps[s][p.corps[s].indexOf(b) + 1];
       if (PAROLE.test(b.x) || (GUILLEMETS.test(b.x) && (b.x.includes('ﷺ') || ALLAH.test(b.x)))) dit('paroleLibre', 'bloquer', s, b.x);
       else if (GUILLEMETS.test(b.x)) dit('paroleLibre', 'verifier', s, b.x);
-      if (DEUX_POINTS.test(b.x) && (!suite || suite.k === 'texte')) dit('annonceSeule', suite ? 'verifier' : 'bloquer', s, b.x);
+      if (DEUX_POINTS.test(b.x) && (!suite || suite.k === 'texte')) dit('annonceSeule', !suite && (b.x.includes('ﷺ') || ALLAH.test(b.x)) ? 'bloquer' : 'verifier', s, b.x);
       if (N.rtl(p.lang) && !lus && await motsDuRecueil(b.x) >= 6) dit('paroleLibre', 'bloquer', s, b.x);
     } else if (b.k !== 'd' && !refs[cle(b)]) dit('inconnue', 'bloquer', s, b.ref, { ref: b.ref });
     else if (b.k === 'h' && !b.sens && p.lang !== 'ar') dit('sansSens', 'verifier', s, b.ref, { ref: b.ref });

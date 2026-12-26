@@ -31,7 +31,6 @@
     Object.keys(localStorage).forEach(k => {
       if (k.startsWith('nour_') && !k.startsWith('nour_trad_') && k !== K.auth) localStorage.removeItem(k);
     });
-    try { indexedDB.deleteDatabase('nour_imam'); } catch (e) {}      // les prêches de l'Espace Imam (imam-garde.js)
     STORE.recents = []; STORE.folders = [];
     if (window.oublierAnnulation) oublierAnnulation();
     APP_PRAYER.method = 'MWL'; APP_PRAYER.asr = 'standard'; APP_PRAYER.loc = null;
@@ -304,6 +303,7 @@
     },
     async partir() {
       const keep = !consented();                                   // rien n'est en ligne : on ne retire rien du téléphone
+      await preches();
       await sb.auth.signOut({ scope: 'local' }).catch(() => {});
       leave(keep);
     },
@@ -311,11 +311,17 @@
       clearTimeout(timer);
       while (running) await running;
       ok(await sb.rpc('nour_sync_delete_account'));
+      await preches(true);
       await sb.auth.signOut({ scope: 'local' }).catch(() => {});
       sessionStorage.setItem('nour_msg', tx('delDone'));
       leave();
     }
   };
+  // Les prêches de l'Espace Imam ne passent jamais d'un compte à l'autre (imam-garde.js)
+  async function preches(effacer) {
+    try { if (localStorage.getItem('nour_imam_qui')) await (await import('./imam-garde.js')).partir(effacer); } catch (e) {}
+    localStorage.removeItem('nour_imam_nuage'); localStorage.removeItem('nour_imam_qui');
+  }
   // Page rechargée : aucune donnée du compte ne reste à l'écran ni en mémoire
   function leave(keepLocal) { user = null; clearTimeout(timer); if (keepLocal) localStorage.removeItem(K.owner); else clearLocal(); localStorage.removeItem(K.auth); location.replace(home()); }
 

@@ -71,7 +71,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   Object.assign(R, { id: 'imam', className: 'im', dir: N.rtl(langue) ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', L.menu.imam);
   R.style.cssText = 'position:fixed;inset:0;z-index:250;background:#FCFBF9'; document.body.append(R);
   const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && e.id !== 'toast'); autour.forEach(e => { e.inert = true; });
-  let u, F, T = {}, fini = false, pile = [{ v: 'seuil' }], dessin = 0, P = null, quitterVue = null, course = null;
+  let u, F, T = {}, fini = false, pile = [{ v: 'seuil' }], dessin = 0, P = null, quitterVue = null, course = null, copiee = false;
   const $ = s => R.querySelector(s), $$ = s => [...R.querySelectorAll(s)], dire = (s, v) => N.dire(langue, s, v), minutes = s => N.pluriel(langue, u.minutes, D.minutes(s));
   const vue = () => pile.at(-1), aller = v => { vue().y = $('.im-page')?.scrollTop || 0; pile.push(v); montrer(); }, remplacer = v => { pile[pile.length - 1] = v; montrer(); };
 
@@ -90,6 +90,8 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   }
   history.pushState({ imam: 1 }, ''); addEventListener('popstate', retour); addEventListener('keydown', touche, true);
 
+  const compteConnu = Promise.race([G.compte().then(c => G.suis(c?.id)), new Promise(ok => setTimeout(ok, 4000))]).catch(() => {});
+
   // ── APPELS ──
   async function appel(corps, signal) {
     if (navigator.onLine === false) throw Object.assign(new Error('hors ligne'), { dit: u.erreurs.horsLigne });
@@ -107,9 +109,16 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   }
   const echec = e => { if (!e.muet && !fini && e.name !== 'AbortError') toast(e.dit || u.erreurs.panneImam); };
   const envoi = p => ({ titre: p.titre, sujet: p.sujet, public: p.public, contexte: p.contexte, date: p.date, duree: p.duree, rythme: p.rythme, lang: p.lang, corps: p.corps });
-  async function charger(p) { T[p.lang] = await textes(p.lang); return p; }
+  async function charger(p) {
+    T[p.lang] = await textes(p.lang);
+    // Prêche ancien, écrit quand les versets fixes étaient autres : leurs textes contrôlés sont redemandés
+    if (D.TOUTES.some(s => p.corps[s].length) && D.manquantes(p, p.refs).length) try { Object.assign(p.refs, (await (await appel({ action: 'resoudre', preche: envoi(p) })).json()).refs); } catch (e) {}
+    return p;
+  }
   async function garder(p) { await G.garder(p); if (G.sansMemoire) toast(u.biblio.memoire); }
-  const copier = () => G.horsConnexion([langue], ['imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'relief.js', 'assets/imam/formules.json', 'assets/imam/photos/minbar.webp', 'assets/imam/photos/minbar-leger.webp', 'assets/imam/relief/minbar.webp', 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, P?.lang || langue].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]);
+  // Ce que l'impression sans connexion demande : la feuille, ses marques et les polices de la langue
+  const feuille = async l => { try { const autres = { bn: /bangla/, hi: /devanagari/, ur: /nastaliq/, fa: /vazirmatn/, ru: /onest/ }, x = await (await fetch(new URL('export.css', BASE))).text(); return ['export.css', 'assets/marque/nour-islamia-entete.svg', 'assets/marque/nour-islamia-rosace.svg', ...[...x.matchAll(/url\((assets\/fonts\/[^)]+)\)/g)].map(m => m[1]).filter(f => autres[l]?.test(f) || !/anek|nastaliq|nko|vazirmatn|onest/.test(f))]; } catch (e) { return []; } };
+  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'relief.js', 'assets/imam/formules.json', 'assets/imam/photos/minbar.webp', 'assets/imam/photos/minbar-leger.webp', 'assets/imam/relief/minbar.webp', 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
 
   // ── MORCEAUX COMMUNS ──
   const haut = (titre, seul) => `<header class="im-haut">${seul ? '' : `<button class="im-b" data-im="retour">${I.retour}<span>${esc(u.retour)}</span></button>`}<h1>${esc(titre)}</h1><button class="im-b fin" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button></header>`;
@@ -191,19 +200,27 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     });
   }
 
+  // L'écran reste allumé (minbar, écriture) ; rend de quoi le relâcher, même si l'autorisation arrive après
+  function eveiller(refus) {
+    let verrou = null, laisse = false; const vie = new AbortController(), prendre = async () => { try { const v = await navigator.wakeLock.request('screen'); laisse ? v.release() : verrou = v; } catch (e) { refus?.(); } };
+    prendre(); document.addEventListener('visibilitychange', () => { if (!document.hidden) prendre(); }, { signal: vie.signal }); return () => { laisse = true; vie.abort(); verrou?.release?.().catch(() => {}); };
+  }
+
   // ── ÉCRITURE EN DIRECT ──
   async function ecrire(p) {
-    remplacer({ v: 'ecrire' }); await charger(p); course = new AbortController(); const moi = course; let partie = '', retires = 0;
+    const ici = { v: 'ecrire' }; remplacer(ici); await charger(p); course = null; const moi = ici.course = new AbortController(), la = () => !fini && vue() === ici, lacher = eveiller(); let partie = '', retires = 0; if (!la()) return lacher();
     R.innerHTML = page(u.ecriture.titre, `<div class="im-attente" role="status"><span class="im-tour">${I.sablier}</span><p><strong>${esc(u.ecriture.sources)}</strong><small>${esc(u.ecriture.patience)}</small></p></div><article class="im-texte vivant" ${zone(p)}></article><button class="im-clair" data-im="arreter">${esc(u.ecriture.arreter)}</button>`);
-    const A = $('.im-texte'), dit = $('.im-attente strong'), ajouter = h => { const g = $('.im-page'), bas = g.scrollHeight - g.scrollTop - g.clientHeight < 160; A.insertAdjacentHTML('beforeend', h); if (bas) g.scrollTo({ top: g.scrollHeight, behavior: calme ? 'auto' : 'smooth' }); };
+    const A = $('.im-texte'), dit = $('.im-attente strong'), ajouter = h => { if (!la()) return; const g = $('.im-page'), bas = g.scrollHeight - g.scrollTop - g.clientHeight < 160; A.insertAdjacentHTML('beforeend', h); if (bas) g.scrollTo({ top: g.scrollHeight, behavior: calme ? 'auto' : 'smooth' }); };
     try {
       await flux({ action: 'rediger', preche: envoi(p) }, o => {
         if (o.refs) p.refs = o.refs; if (o.etape) dit.textContent = o.etape === 'sources' ? u.ecriture.sources : u.ecriture.redaction; if (o.titre) { p.titre = o.titre; ajouter(`<h2>${esc(o.titre)}</h2>`); } if (o.retires) retires = o.retires;
         if (o.b) { p.corps[o.s].push(o.b); if (o.r) p.refs[D.cle(o.b)] = o.r; if (o.s !== partie) { partie = o.s; ajouter(`<h3>${esc(T[p.lang].parties[o.s])}</h3>`); } ajouter(`<div class="im-vient" data-r="${esc(o.b.ref || '')}">${bloc(o.b, p)}</div>`); }
         if (o.sens) { const b = p.corps[o.s].find(x => x.ref === o.ref); if (b) { b.sens = o.sens; const e = A.querySelector(`[data-r="${CSS.escape(o.ref)}"]`); if (e) e.innerHTML = bloc(b, p); } }
       }, moi.signal);
-      if (fini || moi.signal.aborted) return; course = null; P = p; await garder(p); noter({ forme: { ...garde.forme, sujet: '', theme: '', contexte: '' } }); copier(); if (retires) toast(u.ecriture.retires); remplacer({ v: 'preche' });
-    } catch (e) { if (moi.signal.aborted || fini) return; course = null; echec(e); if (!e.muet) remplacer({ v: 'creer' }); }
+      // Parti voir autre chose pendant l'écriture : le prêche est enregistré et annoncé, sans rien remplacer à l'écran
+      if (moi.signal.aborted) return; await compteConnu; await garder(p); copier(p.lang); if (!la()) return toast(`✓ ${p.titre}`, 5000);
+      noter({ forme: { ...garde.forme, sujet: '', theme: '', contexte: '' } }); P = p; if (retires) toast(u.ecriture.retires); remplacer({ v: 'preche' });
+    } catch (e) { if (moi.signal.aborted) return; echec(e); if (!e.muet && la()) remplacer({ v: 'creer' }); } finally { lacher(); }
   }
 
   // ── LE PRÊCHE ──
@@ -235,7 +252,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     const t = $('.im-titre'); t.addEventListener('change', async () => { p.titre = uni(t.value).slice(0, 200) || p.titre; await garder(p); rafraichir(); }); t.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); t.blur(); } });
     $$('[name=rythme]').forEach(r => r.addEventListener('change', async () => { p.rythme = r.value; noter({ rythme: r.value }); await garder(p); const e = document.createElement('div'); e.innerHTML = dureeHtml(p, D.duree(p, p.refs, F, T[p.lang])); const o = $('.im-duree'); o.querySelector('h2').replaceWith(e.querySelector('h2')); o.querySelector('summary').replaceWith(e.querySelector('summary')); o.querySelector('dl').replaceWith(e.querySelector('dl')); }));
   }
-  const rafraichir = () => { const y = $('.im-page')?.scrollTop || 0; montrer(true, y); };
+  const rafraichir = async (d = 0) => { const y = $('.im-page')?.scrollTop || 0, a = document.activeElement?.dataset || {}; await montrer(true, y); if (a.im) { const i = a.i === undefined ? '' : `[data-i="${+a.i + d}"]`; ($(`[data-im="${a.im}"]${i}:not([disabled])`) || $(`${i || '.im-page'}`))?.focus?.({ preventScroll: true }); } };
   async function verifier(btn) {
     const p = P; btn.disabled = true; btn.classList.add('charge'); btn.textContent = u.controle.encours; const e = empreinte(p); course = new AbortController(); const moi = course;
     try { const r = await (await appel({ action: 'verifier', preche: envoi(p) }, moi.signal)).json(); p.controle = { t: Date.now(), empreinte: e, points: r.points.map(x => ({ ...x, trouve: !!porte(p, x.extrait) })) }; p.valide = ''; await garder(p); }
@@ -253,7 +270,15 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   }
   function telecharger(b, type, nom) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([b], { type })); a.download = nom; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
   // Secours, aussi sans connexion : la même feuille, imprimée par l'appareil
-  function imprimer() { const p = P, w = open('', '_blank'); if (!w) return toast(u.preche.pdfPanne); w.document.write(D.documentPreche({ p: { ...p, valide: estValide(p) }, refs: p.refs, F, u: T[p.lang], css: `<base href="${BASE.href}"><link rel="stylesheet" href="export.css">`, entete: 'assets/marque/nour-islamia-entete.svg', rosace: 'assets/marque/nour-islamia-rosace.svg', imprimer: true })); w.document.close(); }
+  async function imprimer() {
+    const p = P, w = open('', '_blank'); if (!w) return toast(u.preche.pdfPanne);
+    // La fenêtre ouverte ne lit pas la copie gardée hors connexion : le style, les marques et les polices lui sont donnés
+    const donner = async f => { try { const r = await fetch(new URL(f, BASE)); return r.ok ? URL.createObjectURL(await r.blob()) : ''; } catch (e) { return ''; } };
+    const [css, entete, rosace] = await Promise.all([fetch(new URL('export.css', BASE)).then(r => r.text()).catch(() => ''), donner('assets/marque/nour-islamia-entete.svg'), donner('assets/marque/nour-islamia-rosace.svg')]);
+    const polices = ['assets/coran/UthmanicHafs-v-3.0.ttf', ...(await feuille(p.lang)).filter(f => f.endsWith('.woff2'))], adresses = new Map(await Promise.all(polices.map(async f => [f, await donner(f)])));
+    const style = css.replace(/url\((assets\/[^)]+)\)/g, (t, f) => `url(${adresses.get(f) || new URL(f, BASE).href})`);
+    if (w.closed) return; w.document.write(D.documentPreche({ p: { ...p, valide: estValide(p) }, refs: p.refs, F, u: T[p.lang], css: `<style>${style}</style>`, entete, rosace, imprimer: true })); w.document.close();
+  }
   async function partager() { const p = P, text = D.texteSimple({ p: { ...p, valide: estValide(p) }, refs: p.refs, F, u: T[p.lang] }); if (navigator.share) { try { await navigator.share({ title: p.titre, text }); return; } catch (e) { if (e.name === 'AbortError') return; } } try { await navigator.clipboard.writeText(text); toast(u.preche.copie); } catch (e) { toast(u.panne); } }
 
   // ── MODIFIER UNE PARTIE ──
@@ -268,7 +293,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
       <button class="im-plein" data-im="terminer">${esc(u.editer.terminer)}</button>`);
     $$('textarea[data-i]').forEach(t => { const b = l[t.dataset.i], pousser = () => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 4 + 'px'; }; pousser(); let delai = 0; t.addEventListener('input', () => { pousser(); b.k === 'texte' ? b.x = t.value : b.sens = t.value; clearTimeout(delai); delai = setTimeout(() => garder(p), 500); }); t.addEventListener('change', () => { clearTimeout(delai); garder(p); }); });
   }
-  const changer = async (dit, bouton, f) => { const s = vue().s, avant = JSON.parse(JSON.stringify(P.corps[s])); await f(P.corps[s]); annuler = dit ? { dit, bouton, s, avant } : null; await garder(P); rafraichir(); };
+  const changer = async (dit, bouton, f, d = 0) => { const s = vue().s, avant = JSON.parse(JSON.stringify(P.corps[s])); await f(P.corps[s]); annuler = dit ? { dit, bouton, s, avant } : null; await garder(P); await rafraichir(d); };
   async function refaire(btn) {
     const p = P, s = vue().s, neuf = []; $$('.im-refaire button').forEach(b => { b.disabled = true; }); btn.classList.add('charge'); course = new AbortController(); const moi = course, refs = {};
     try {
@@ -299,14 +324,14 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
   // ── BIBLIOTHÈQUE ──
   let supprime = null;
   async function biblio() {
-    const v = vue(), l = await G.tous(), c = await G.compte(); if (vue() !== v) return; const themes = [...new Set(l.map(p => p.theme || ''))].sort((a, b) => !a - !b);
+    const v = vue(), l = await G.tous(); if (vue() !== v) return; const themes = [...new Set(l.map(p => p.theme || ''))].sort((a, b) => !a - !b);
     R.innerHTML = page(u.biblio.titre, `${supprime ? `<p class="im-reprise" role="status"><span>${esc(u.biblio.supprime)}</span><button class="im-lien" data-im="restaurer">${esc(u.editer.annule)}</button></p>` : ''}
       ${l.length ? `<input class="im-filtre" type="search" dir="auto" aria-label="${esc(u.biblio.chercher)}" placeholder="${esc(u.biblio.chercher)}" value="${esc(v.f || '')}">${themes.length > 1 ? `<div class="im-choix ligne">${['*', ...themes].map(k => `<button data-im="theme" data-k="${k}" aria-pressed="${(v.k ?? '*') === k}">${esc(k === '*' ? u.biblio.tous : k ? u.themes[k] : u.biblio.libre)}</button>`).join('')}</div>` : ''}<div class="im-liste"></div>` : `<p class="im-vide">${esc(u.biblio.vide)}</p><button class="im-or" data-im="creer">${I.plume}${esc(u.accueil.preparer)}</button>`}
-      <section class="im-nuage"><p>${esc(u.biblio.ici)}</p><label class="im-bascule"><input type="checkbox" role="switch"${G.nuage() && c ? ' checked' : ''}><span><strong>${esc(u.biblio.nuage)}</strong><small>${esc(u.biblio.nuageAide)}</small></span></label><p class="im-aide" role="status"></p></section>`);
+      <section class="im-nuage"><p>${esc(u.biblio.ici)}</p><label class="im-bascule"><input type="checkbox" role="switch"${G.nuage() ? ' checked' : ''}><span><strong>${esc(u.biblio.nuage)}</strong><small>${esc(u.biblio.nuageAide)}</small></span></label><p class="im-aide" role="status"></p></section>`);
     const remplir = () => { const Z = $('.im-liste'); if (!Z) return; const q = uni(v.f || '').toLowerCase(), k = v.k ?? '*', X = l.filter(p => (k === '*' || (p.theme || '') === k) && (!q || [p.titre, p.sujet, ...D.TOUTES.flatMap(s => p.corps[s].map(b => b.x || b.sens || b.ref))].join(' ').toLowerCase().includes(q))); Z.innerHTML = X.length ? X.map(p => `<button class="im-porte" data-im="ouvrir" data-id="${p.id}"><span><strong ${zone(p)}>${esc(p.titre)}</strong><small>${dates(p.date)}</small>${pastille(p)}</span>${I.suite}</button>`).join('') : `<p class="im-vide">${esc(u.biblio.rien)}</p>`; };
     remplir(); $('.im-filtre')?.addEventListener('input', e => { v.f = e.target.value; remplir(); });
     const b = $('.im-bascule input'), dit = $('.im-nuage [role=status]'), envoyer = async () => { dit.textContent = u.biblio.nuageAttente; try { const n = await G.synchroniser(); if (vue() !== v) return; if (n) return montrer(true); dit.textContent = u.biblio.nuageFait; } catch (e) { if (vue() === v) dit.textContent = u.biblio.nuagePanne; } };
-    b.addEventListener('change', () => { if (b.checked && !c) { b.checked = false; dit.textContent = u.biblio.nuageCompte; return; } G.choisirNuage(b.checked); dit.textContent = ''; if (b.checked) envoyer(); }); if (b.checked && !v.vu) { v.vu = true; envoyer(); }
+    b.addEventListener('change', async () => { if (b.checked && !await G.compte()) { b.checked = false; dit.textContent = u.biblio.nuageCompte; return; } G.choisirNuage(b.checked); dit.textContent = ''; if (b.checked) envoyer(); }); if (b.checked && !v.vu) { v.vu = true; envoyer(); }
   }
 
   // ── RAPPELS ET RÈGLES ──
@@ -322,25 +347,29 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
 
   // ── MODE MINBAR ── rien d'autre que le texte ; les commandes s'effacent pendant la lecture
   function minbar() {
-    const p = P, tp = T[p.lang], K = D.derouler(p, p.refs, F), d = D.duree(p, p.refs, F, tp); let i = 0, taille = borne(garde.taille || (innerWidth > 700 ? 34 : 26), 18, 64), vitesse = borne(garde.vitesse || 1, .4, 2.5), va = false, id = 0, avant = 0, y = 0, verrou = null, cache = 0, depart = Date.now(), horloge = 0; const vie = new AbortController(), s = { signal: vie.signal };
+    const p = P, tp = T[p.lang], K = D.derouler(p, p.refs, F), d = D.duree(p, p.refs, F, tp); let i = 0, taille = borne(garde.taille || (innerWidth > 700 ? 34 : 26), 18, 64), vitesse = borne(garde.vitesse || 1, .4, 2.5), va = false, id = 0, avant = 0, y = 0, place = null, note = 0, cache = 0, depart = Date.now(), horloge = 0; const vie = new AbortController(), s = { signal: vie.signal };
     const ib = (a, ic, t) => `<button data-mb="${a}" aria-label="${esc(t)}" title="${esc(t)}">${ic}</button>`;
     R.innerHTML = `<div class="im-minbar"><div class="im-lire" tabindex="0"></div><div class="im-barres"><div class="haut">${ib('quitter', I.fermer, u.minbar.quitter)}<span class="im-chrono" title="${esc(u.minbar.chrono)}"></span><span>${ib('petit', '<b class="a1">A</b>', u.minbar.plusPetit)}${ib('grand', '<b class="a2">A</b>', u.minbar.plusGrand)}</span></div><div class="bas">${ib('lent', '<b>−</b>', u.minbar.lent)}<button class="im-va" data-mb="va"></button>${ib('vite', '<b>+</b>', u.minbar.vite)}</div></div></div>`;
     const M = $('.im-minbar'), Z = $('.im-lire'), B = $('.im-va'), jauge = () => (Z.scrollHeight - Z.clientHeight) / Math.max(30, d.khutba[i]);
     const fil = () => { $('.im-chrono').textContent = `${chrono((Date.now() - depart) / 1000)} / ${chrono(d.total)}`; }, bouton = () => { B.innerHTML = `${va ? I.stop : I.joue}<span>${esc(va ? u.minbar.arreter : u.minbar.defiler)}</span>`; M.classList.toggle('va', va); };
     const montrerBarres = () => { M.classList.remove('seul'); clearTimeout(cache); if (va) cache = setTimeout(() => M.classList.add('seul'), 3500); };
-    function page2(n) { i = n; Z.innerHTML = `<article class="im-texte" ${zone(p)}><h1>${esc(n ? tp.khutba2 : tp.khutba1)}</h1>${n ? '' : `<p class="im-mtitre">${esc(p.titre)}</p>${estValide(p) ? '' : `<p class="im-mavis">${esc(tp.brouillonPdf)}</p>`}`}${K[n].map(x => `<section>${x.blocs.map(b => bloc(b, p)).join('')}</section>`).join('')}</article><div class="im-mfin">${n ? `<p>${esc(u.minbar.fin)}</p><button class="im-clair" data-mb="premiere">${esc(u.minbar.premiere)}</button><button class="im-plein" data-mb="quitter">${esc(u.minbar.quitter)}</button>` : `<p>${esc(u.minbar.versPause)}</p><button class="im-plein" data-mb="assis">${esc(u.minbar.assis)}</button>`}</div>`; Z.scrollTop = y = 0; Z.focus({ preventScroll: true }); }
-    const assis = () => { arreter(); i = -1; Z.innerHTML = `<div class="im-assis"><p>${esc(u.minbar.assis)}</p><button class="im-or" data-mb="seconde">${esc(u.minbar.seconde)}</button></div>`; Z.scrollTop = 0; montrerBarres(); $('.im-assis button').focus(); };
+    function page2(n) { i = n; M.classList.remove('assis'); Z.innerHTML = `<article class="im-texte" ${zone(p)}><h1>${esc(n ? tp.khutba2 : tp.khutba1)}</h1>${n ? '' : `<p class="im-mtitre">${esc(p.titre)}</p>${estValide(p) ? '' : `<p class="im-mavis">${esc(tp.brouillonPdf)}</p>`}`}${K[n].map(x => `<section>${x.blocs.map(b => bloc(b, p)).join('')}</section>`).join('')}</article><div class="im-mfin">${n ? `<p>${esc(u.minbar.fin)}</p><button class="im-clair" data-mb="premiere">${esc(u.minbar.premiere)}</button><button class="im-plein" data-mb="quitter">${esc(u.minbar.quitter)}</button>` : `<p>${esc(u.minbar.versPause)}</p><button class="im-plein" data-mb="assis">${esc(u.minbar.assis)}</button>`}</div>`; Z.scrollTop = y = 0; place = null; Z.focus({ preventScroll: true }); }
+    const assis = () => { arreter(); i = -1; M.classList.add('assis'); Z.innerHTML = `<div class="im-assis"><p>${esc(u.minbar.assis)}</p><button class="im-or" data-mb="seconde">${esc(u.minbar.seconde)}</button></div>`; Z.scrollTop = 0; montrerBarres(); $('.im-assis button').focus(); };
     const arreter = () => { va = false; cancelAnimationFrame(id); id = 0; avant = 0; bouton(); montrerBarres(); };
     const boucle = t => { if (!va) return; const dt = avant ? Math.min(100, t - avant) : 0; avant = t; if (Math.abs(Z.scrollTop - y) > 3) y = Z.scrollTop; y += jauge() * vitesse * dt / 1000; Z.scrollTop = y; if (y >= Z.scrollHeight - Z.clientHeight - 1) return arreter(); id = requestAnimationFrame(boucle); };
     const lancer = () => { if (va) return arreter(); if (i < 0) return; va = true; y = Z.scrollTop; avant = 0; bouton(); montrerBarres(); id = requestAnimationFrame(boucle); };
-    const veiller = async () => { try { verrou = await navigator.wakeLock.request('screen'); } catch (e) { if (!vue().dit) { vue().dit = true; toast(u.minbar.eveil); } } };
-    const regler = () => { const r = Z.scrollHeight > Z.clientHeight ? Z.scrollTop / Z.scrollHeight : 0; M.style.setProperty('--taille', taille + 'px'); Z.scrollTop = y = r * Z.scrollHeight; noter({ taille, vitesse }); };
+    // L'endroit lu : le paragraphe en haut de l'écran. Il y reste quand la taille change ou que l'appareil tourne
+    const HAUT = 72, noterPlace = () => { note = 0; const h = Z.getBoundingClientRect().top + HAUT, e = [...Z.querySelectorAll('h1,p')].find(x => x.getBoundingClientRect().bottom > h); if (e) { const r = e.getBoundingClientRect(); place = [e, (h - r.top) / r.height]; } };
+    const replacer = () => { if (place?.[0].isConnected) { const r = place[0].getBoundingClientRect(); Z.scrollTop += r.top + place[1] * r.height - Z.getBoundingClientRect().top - HAUT; } y = Z.scrollTop; };
+    const regler = () => { noterPlace(); M.style.setProperty('--taille', taille + 'px'); replacer(); noter({ taille, vitesse }); };
     const glisser = q => { arreter(); Z.scrollBy({ top: q * Z.clientHeight * .82, behavior: calme ? 'auto' : 'smooth' }); };
     const faire = { quitter: () => reculer(), petit: () => { taille = borne(taille - 3, 18, 64); regler(); }, grand: () => { taille = borne(taille + 3, 18, 64); regler(); }, lent: () => { vitesse = borne(+(vitesse - .1).toFixed(1), .4, 2.5); noter({ vitesse }); toast(`× ${N.nombre(langue, vitesse)}`); }, vite: () => { vitesse = borne(+(vitesse + .1).toFixed(1), .4, 2.5); noter({ vitesse }); toast(`× ${N.nombre(langue, vitesse)}`); }, va: lancer, assis, seconde: () => page2(1), premiere: () => page2(0) };
     M.addEventListener('click', e => { const b = e.target.closest('[data-mb]'); if (b) { faire[b.dataset.mb](); if (b.dataset.mb !== 'quitter') montrerBarres(); } else montrerBarres(); }, s);
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) veiller(); }, s); M.style.setProperty('--taille', taille + 'px');
-    page2(0); bouton(); fil(); montrerBarres(); horloge = setInterval(fil, 1000); veiller(); R.requestFullscreen?.({ navigationUI: 'hide' }).catch(() => {});
-    quitterVue = () => { vie.abort(); va = false; cancelAnimationFrame(id); clearTimeout(cache); clearInterval(horloge); verrou?.release?.().catch(() => {}); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); };
+    Z.addEventListener('scroll', () => { note ||= setTimeout(noterPlace, 200); }, s); let large = innerWidth; const taillee = new ResizeObserver(() => { if (innerWidth !== large) { large = innerWidth; clearTimeout(note); replacer(); note = 0; } }); taillee.observe(Z);
+    const bulle = document.getElementById('toast'); if (bulle) R.append(bulle);                    // en plein écran, seul ce qui est dans l'Espace Imam se voit
+    M.style.setProperty('--taille', taille + 'px');
+    page2(0); bouton(); fil(); montrerBarres(); horloge = setInterval(fil, 1000); const lacher = eveiller(() => { if (!vue().dit) { vue().dit = true; toast(u.minbar.eveil); } }); R.requestFullscreen?.({ navigationUI: 'hide' }).catch(() => {});
+    quitterVue = () => { vie.abort(); va = false; cancelAnimationFrame(id); clearTimeout(cache); clearInterval(horloge); clearTimeout(note); taillee.disconnect(); lacher(); if (bulle) document.body.append(bulle); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); };
     quitterVue.touche = e => { if (e.target.closest?.('button') && e.key === ' ') return false; const a = { PageDown: () => glisser(1), ArrowRight: () => glisser(N.rtl(p.lang) ? -1 : 1), PageUp: () => glisser(-1), ArrowLeft: () => glisser(N.rtl(p.lang) ? 1 : -1), ' ': lancer }[e.key]; if (a) a(); return !!a; };
   }
 
@@ -355,13 +384,13 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes }) 
     retour: () => reculer(), fermer, entrer: () => { pile = [{ v: 'accueil' }]; montrer(); }, creer: () => aller({ v: 'creer' }), biblio: () => { supprime = null; aller({ v: 'biblio' }); }, chercher: () => aller({ v: 'chercher' }), rappels: () => aller({ v: 'rappels' }), regles: () => aller({ v: 'regles' }),
     idee: b => { noter({ forme: { ...forme(), sujet: u.themes[b.dataset.k], theme: b.dataset.k } }); aller({ v: 'creer' }); },
     prendre: b => { $('#imSujet').value = u.themes[b.dataset.k]; $('#imSujet').dispatchEvent(new Event('input', { bubbles: true })); $('.im-plus').open = false; $('#imSujet').focus(); },
-    arreter: () => { course?.abort(); course = null; remplacer({ v: 'creer' }); },
-    ouvrir: async b => { const p = await G.lire(b.dataset.id); if (!p) return montrer(); await charger(p); P = p; aller({ v: 'preche' }); }, pdf, imprimer, partager, minbar: () => aller({ v: 'minbar' }), verifier,
+    arreter: () => { vue().course?.abort(); remplacer({ v: 'creer' }); },
+    ouvrir: async b => { const p = await G.lire(b.dataset.id); if (!p) return montrer(); await charger(p); P = p; aller({ v: 'preche' }); if (!copiee) copier(); }, pdf, imprimer, partager, minbar: () => aller({ v: 'minbar' }), verifier,
     valider: async () => { if (pointsActifs(P).length || !estControle(P)) return; P.valide = empreinte(P); await garder(P); copier(); montrer(true, 0); }, devalider: async () => { P.valide = ''; await garder(P); rafraichir(); },
     vu: async b => { const x = point(b); if (CERTAINS.includes(x.code)) return; x.vu = true; await garder(P); rafraichir(); }, voir: b => { const x = point(b); annuler = null; aller({ v: 'partie', s: passage(P, x)?.s || x.partie }); },
-    oter: async b => { const q = passage(P, point(b)); if (!q) return rafraichir(); annuler = { dit: u.editer.retireFait, bouton: u.editer.annule, s: q.s, avant: JSON.parse(JSON.stringify(P.corps[q.s])) }; P.corps[q.s].splice(P.corps[q.s].indexOf(q.b), 1); await garder(P); aller({ v: 'partie', s: q.s }); },
-    partie: b => { annuler = null; aller({ v: 'partie', s: b.dataset.s }); }, monter: b => changer('', '', l => { const i = +b.dataset.i; l.splice(i - 1, 0, l.splice(i, 1)[0]); }), descendre: b => changer('', '', l => { const i = +b.dataset.i; l.splice(i + 1, 0, l.splice(i, 1)[0]); }),
-    enlever: b => changer(u.editer.retireFait, u.editer.annule, l => { l.splice(+b.dataset.i, 1); }), annuler: async () => { P.corps[annuler.s] = annuler.avant; annuler = null; await garder(P); rafraichir(); },
+    oter: async b => { const q = passage(P, point(b)); if (!q) return rafraichir(); annuler = { dit: u.editer.retireFait, bouton: u.editer.annule, s: q.s, i: P.corps[q.s].indexOf(q.b), bloc: q.b }; P.corps[q.s].splice(annuler.i, 1); await garder(P); aller({ v: 'partie', s: q.s }); },
+    partie: b => { annuler = null; aller({ v: 'partie', s: b.dataset.s }); }, monter: b => changer('', '', l => { const i = +b.dataset.i; l.splice(i - 1, 0, l.splice(i, 1)[0]); }, -1), descendre: b => changer('', '', l => { const i = +b.dataset.i; l.splice(i + 1, 0, l.splice(i, 1)[0]); }, 1),
+    enlever: async b => { const i = +b.dataset.i, s = vue().s; annuler = { dit: u.editer.retireFait, bouton: u.editer.annule, s, i, bloc: P.corps[s].splice(i, 1)[0] }; await garder(P); rafraichir(); }, annuler: async () => { if (annuler.bloc) P.corps[annuler.s].splice(annuler.i, 0, annuler.bloc); else P.corps[annuler.s] = annuler.avant; annuler = null; await garder(P); rafraichir(); },
     paragraphe: async () => { await changer('', '', l => { l.push({ k: 'texte', x: '' }); }); $$('.im-blocs textarea').at(-1)?.focus(); }, citer: () => aller({ v: 'chercher', citer: vue().s }), refaire, terminer: async () => { P.corps[vue().s] = P.corps[vue().s].filter(b => b.k !== 'texte' || b.x.trim()); await garder(P); annuler = null; reculer(); },
     ajouter: async b => { const [k, ...r] = b.dataset.k.split('|'), ref = r.join('|'), x = vue().X.find(y => y[0] === k && y[1] === ref), s = vue().citer; P.refs[b.dataset.k] = x[2]; P.corps[s].push(k === 'h' ? { k, ref, sens: '' } : { k, ref }); await garder(P); toast(u.chercher.ajoute); annuler = null; pile.pop(); montrer(true); },
     supprimer: async b => { const p = await G.lire(b.dataset.id); supprime = p; await G.effacer(p.id); P = null; pile = [{ v: 'accueil' }, { v: 'biblio' }]; montrer(); }, restaurer: async () => { await garder(supprime); supprime = null; montrer(true); },

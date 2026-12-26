@@ -8,7 +8,7 @@ import * as D from '../imam-document.js';
 import { nu, recueil, formules, verset, resoudre, fixes, propre, controler, chercherHadiths, chercherDansSens } from '../api/_imam.js';
 import { creerLecteur, consignesPreche } from '../api/imam.js';
 import { idees, vendredis, empreinte, estValide, estControle, bloque, etat, agenda, RAPPELS } from '../imam.js';
-import { comparer } from '../imam-garde.js';
+import { comparer, fondre } from '../imam-garde.js';
 
 const lire = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), json = f => JSON.parse(lire(f)), N = globalThis.NOUR_LANGUES, CODES = Object.keys(N.LANGUES);
 const fr = json('assets/imam/textes/fr.json'), T = x => ({ k: 'texte', x });
@@ -57,6 +57,15 @@ test('une parole rapportée sans citation contrôlée est arrêtée, dans plusie
     ['قال النبي ﷺ: اطلبوا العلم ولو في الصين', 'paroleLibre/bloquer', 'ar'], ['وتذكروا أن المسلم من سلم المسلمون من لسانه ويده دائما', 'paroleLibre/bloquer', 'ar'], ['The Prophet ﷺ said: seek knowledge.', 'paroleLibre/bloquer', 'en'], ['先知ﷺ说：求知。', 'paroleLibre/bloquer', 'zh-Hans']])
     assert.ok((await controle(preche({ lecons: [T(x)] }, { lang: lang || 'fr' }))).includes(code), x);
   for (const x of ['Rappelons-nous trois choses : la prière, le jeûne et l\'aumône.', 'Un musulman aide son voisin.', 'Le Prophète ﷺ était le meilleur des hommes envers les siens.']) assert.deepEqual((await controle(preche({ lecons: [T(x)] }))).filter(c => /Libre|annonce/.test(c)), [], x);
+});
+test('un texte répété à l\'infini ne bloque pas le serveur, et de simples mots ne sont pas pris pour des références', async () => {
+  const t = Date.now(); await controle(preche({ lecons: [T('وا '.repeat(1900)), T('قال الله '.repeat(600))] })); assert.ok(Date.now() - t < 5000);
+  for (const x of ['Le croyant assure ses 5 prières.', 'Ayant prié 2 rakas, il repart.']) assert.ok(!(await controle(preche({ lecons: [T(x)] }))).some(c => c.startsWith('reference')), x);
+  assert.ok((await controle(preche({ lecons: [T('Pour patienter, faisons ceci :')] }))).includes('annonceSeule/verifier'));
+});
+test('le même prêche modifié dans deux onglets garde les deux modifications', () => {
+  const corps = (a, b) => ({ intro: [T(a)], conclusion: [T(b)] }), f = (a, b, titre = 'x') => ({ titre, rythme: 'normal', date: 'd', corps: corps(a, b), refs: {} });
+  const p = fondre(f('1', 'b'), f('a', 'b'), f('a', '2', 'neuf')); assert.deepEqual(p.corps, corps('1', '2')); assert.equal(p.titre, 'neuf');
 });
 test('l\'IA ne propose jamais les hadiths de combat ou de peine ; l\'imam peut les chercher', async () => {
   const q = 'قتال اليهود', tous = await chercherHadiths(q, 20), auto = await chercherHadiths(q, 20, true); assert.ok(tous.some(h => h.m)); assert.ok(auto.every(h => !h.m));

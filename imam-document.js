@@ -14,6 +14,7 @@ const FIXES = {
   debut2: [['d', 'louange'], ['d', 'salut'], ['d', 'taqwa'], ['v', '59:18']],
   fin2: [['v', '14:40'], ['v', '14:41']]      // l'invocation d'Ibrahim : deux versets qui se suivent, invocations du premier au dernier mot ; le second demande pardon pour les croyants
 };
+export const manquantes = (p, refs) => [...VERSETS_FIXES.map(ref => ({ k: 'v', ref })), ...citations(p).filter(b => b.k !== 'd')].filter(b => !refs?.[cle(b)]);
 export const VERSETS_FIXES = Object.values(FIXES).flat().filter(x => x[0] === 'v').map(x => x[1]);
 export const INVOCATIONS = ['guidee', 'religion', 'ame', 'aide', 'misericorde'];
 export const RYTHMES = { pose: .85, normal: 1, vif: 1.15 };
@@ -128,7 +129,7 @@ body{color:#161D1C;font:400 1rem/1.55 var(--read);orphans:3;widows:3}
 @media screen{html{font-size:17px}.pr{padding:24px 20px 48px}}`;
 
 export function documentPreche({ p, refs, F, u, lang = p.lang, css = '', entete = '', rosace = '', imprimer = false }) {
-  const L = N(), rtl = L.rtl(lang), D = duree(p, refs, F, u), K = derouler(p, refs, F), j = dates(p.date, lang, u), min = s => L.pluriel(lang, u.minutes, minutes(s));
+  const L = N(), rtl = L.rtl(lang), D = duree(p, refs, F, u), K = derouler(p, refs, F).map(k => k.map(x => ({ ...x, blocs: x.blocs.filter(b => b.k === 'texte' || b.f || b.r) })).filter(x => x.blocs.length)), j = dates(p.date, lang, u), min = s => L.pluriel(lang, u.minutes, minutes(s));
   const arabe = (t, c = '') => `<p class="ar" lang="ar" dir="rtl">${esc(t)}</p>${c}`;
   const bloc = b => {
     if (b.k === 'texte') return `<p class="t${/[:：]\s*$/.test(b.x) ? ' an' : ''}">${esc(b.x)}</p>`;
