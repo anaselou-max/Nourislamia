@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Sık yapılan hatalar",
+  "faux": "Hata",
+  "juste": "Doğrusu",
+  "ecoles": "Mezhebinize göre",
+  "ecolesAide": "Mezheplerin bilinen öğretilerine göre yapay zekâ ile hazırlanmış özettir; hiçbir insan tarafından gözden geçirilmemiştir. Mezhebinizden bir âlime danışarak doğrulayın.",
+  "toutes": "Dört mezhep",
+  "noms": [
+   "Hanefî",
+   "Mâlikî",
+   "Şâfiî",
+   "Hanbelî"
+  ],
+  "ecouter": "Bu adımı dinle",
+  "arreter": "Sesi durdur",
+  "voixAide": "Bu, telefonunuzun sesidir. Arapça sözleri ekrandan okuyun: bu ses onları okumaz.",
+  "sansVoix": "Telefonunuzda şu dil için ses yok: {l}.",
+  "lieu3d": "3D olarak gez",
+  "lieu3dAide": "Mescid-i Harâm, sadeleştirilmiş görünüm",
+  "avertit": "Yapılacakları öğrenmek için sadeleştirilmiş bir görünümdür. Ne ziyaretin ne de hac ve umrenin yerini tutar.",
+  "marcher": "Bakmak için parmağınızı kaydırın. Bir yere gitmek için oraya dokunun.",
+  "avancer": "İlerle",
+  "reculer": "Geri git",
+  "faireTour": "Bir şavt yap",
+  "toursFaits": "{n} / 7",
+  "sept": "Yedi şavt: tavaf tamamlandı.",
+  "vueHaut": "Yukarıdan görünüm",
+  "vueSol": "Yerden görünüm",
+  "sans3d": "Bu cihaz 3D görüntüleyemiyor.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "“Varınca ihrama girerim” diyerek mikatı ihramsız geçmek.",
+     "Hac veya umre için geliyorsanız mikatta ya da uçak üzerinden geçmeden önce ihrama girin. Mikatı geçtiyseniz oraya dönün ve bir âlime danışın."
+    ],
+    [
+     "İhramın iki parça kumaştan ibaret olduğunu sanmak.",
+     "İhram, umreye veya hacca başlama niyetidir. Kumaşlar onun kıyafetidir."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Âdet gören kadının ihrama giremeyeceğini sanmak.",
+     "O da yıkanır ve diğerleri gibi ihrama girer. Tavaf için temizlenmeyi bekler; sa'yi de tavaftan sonra yapar."
+    ],
+    [
+     "Erkek: mikattan itibaren, namazda bile sağ omzu açık tutmak.",
+     "Âlimlerin çoğuna göre omuz yalnızca umre tavafında veya kudüm tavafında açılır. Namaz için iki omzunuzu da örtün."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Erkek: takkeyle veya başına battaniye çekerek uyumak.",
+     "Baş gece de açık kalır. Güneşten korunmak için şemsiye veya çadır altında gölgelenmek caizdir."
+    ],
+    [
+     "İhram bozulur korkusuyla yıkanmayı bırakmak.",
+     "Yıkanabilirsiniz, başınızı da yıkayabilirsiniz."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Girince tavaftan önce iki rek'at namaz kılmak.",
+     "Peygamber ﷺ vardığında tavafla başladı."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Hacerülesved'i öpmek için başkalarını itmek.",
+     "Uzaktan “Allâhu ekber” diyerek işaret edin: Peygamber ﷺ böyle yapmıştır."
+    ],
+    [
+     "Hicr'in içinden, duvar ile Kâbe'nin arasından geçmek.",
+     "Hicr, Kâbe'nin bir parçasıdır. Dışından geçin, yoksa şavtınız eksik kalır."
+    ],
+    [
+     "Kâbe'nin bütün köşelerine ve duvarlarına dokunmak.",
+     "Peygamber ﷺ yalnızca Hacerülesved'e ve Rükn-i Yemânî'ye dokundu."
+    ],
+    [
+     "Her şavt için zorunlu bir dua olduğunu sanmak.",
+     "Şavtlara göre belirlenmiş bir dua yoktur. Allah'a kendi sözlerinizle dua edin."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Makam-ı İbrâhim'in tam arkasında namaz kılmak için kalabalığın önünü kapatmak.",
+     "Daha uzakta kılın: Ümmü Seleme namazını ancak dışarı çıktıktan sonra kıldı."
+    ],
+    [
+     "Makam-ı İbrâhim'e dokunmak veya onu öpmek.",
+     "Ayet orada namaz kılmayı ister. Ona dokunmayı isteyen hiçbir nas yoktur."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Gidiş dönüşü tek şavt saymak.",
+     "Gidiş bir, dönüş iki sayılır. Merve'de bitirirsiniz."
+    ],
+    [
+     "Erkek: bir uçtan öbür uca koşmak.",
+     "Yalnızca yeşil işaretler arasında adımlarınızı hızlandırın. Yolun kalanını normal yürüyün."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Yalnızca iki üç tutam saç kesmek.",
+     "Peygamber ﷺ önce sağ, sonra sol tarafını tıraş ettirdi: yani başının tamamını. En az ne kadar kesileceğinde mezhepler ihtilaf etmiştir."
+    ],
+    [
+     "Sa'y bitmeden saç kesmek veya normal kıyafet giymek.",
+     "Saç, yedinci şavttan sonra kesilir. İhramdan o zaman çıkarsınız."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Haccı birkaç kez yapmak gerektiğini sanmak.",
+     "Hac, gücü yetene ömürde yalnızca bir kez farzdır."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "8'ini 9'una bağlayan gece Mina'da kalmayınca haccın boşa gittiğini sanmak.",
+     "Âlimlerin çoğuna göre bu gece sünnettir. Hac geçerliliğini korur."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Farkında olmadan günü Arafat sınırının dışında geçirmek.",
+     "Levhaları kontrol edin. Arafat'ın içinde bir süre bulunmadan hac olmaz."
+    ],
+    [
+     "Ne pahasına olursa olsun tepeye çıkmak.",
+     "Arafat ovasının tamamı vakfe yeridir."
+    ],
+    [
+     "Güneş batmadan ayrılmak.",
+     "Peygamber ﷺ güneş kayboluncaya kadar orada kaldı."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Varır varmaz, namazdan önce taş toplamak.",
+     "Akşam ve yatsı namazlarıyla başlayın. Taşlar için vaktiniz var."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Öfkeyle atmak veya terlik ve iri taş fırlatmak.",
+     "Bu bir ibadettir: küçük taşlar ve her birinde “Allâhu ekber”."
+    ],
+    [
+     "Yedi taşı birden atmak.",
+     "Taşları teker teker atın."
+    ],
+    [
+     "Taşın sütuna değmesi gerektiğini sanmak.",
+     "Havuzun içine düşmesi yeterlidir."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "10. günün işlerinde sıra değişti diye kaygılanmak.",
+     "O gün sırayı değiştirenlere Peygamber ﷺ sakıncası olmadığını söyledi. Yine de bazı mezhepler bazı durumlarda kurban gerekli görür."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Bu tavafı yapmadan evine dönmek.",
+     "O olmadan hac tamamlanmaz. Âlimlere göre hiçbir kurban onun yerini tutmaz."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "11, 12 ve 13. günlerde sabahleyin taş atmak.",
+     "Güneşin tepe noktasından batıya kaymasını bekleyin. Ebû Hanîfe, ayrılış günü daha erken atmaya izin vermiştir."
+    ],
+    [
+     "Akabe'den başlamak.",
+     "Sıra şöyledir: küçük cemre, orta cemre, sonra Akabe."
+    ],
+    [
+     "Gerçek bir sebep olmadan taşlarını başkasına attırmak.",
+     "Bu; hasta, çok yaşlı veya gerçekten atamayacak durumda olan içindir."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Veda tavafını yapıp bir gün daha kalmak.",
+     "Onu yola çıkmadan hemen önce yapın."
+    ],
+    [
+     "Medine ziyaretinin haccın bir parçası olduğunu sanmak.",
+     "Bu ziyaret, yılın her zamanında müstehaptır."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "Ömürde bir kez umre",
+   "ablutions": "Tavaf sırasında abdest",
+   "deux": "Tavaftan sonraki iki rek'at",
+   "say": "Sa'y",
+   "cheveux": "Erkek için kesilecek en az miktar",
+   "forme": "Tercih edilen hac şekli",
+   "mahram": "Farz hac için mahremsiz kadın",
+   "coucher": "Güneş batıncaya kadar Arafat'ta kalmak",
+   "muzdalifa": "Müzdelife'de en az kalış",
+   "saiqiran": "Kıran haccı yapanın sa'yi",
+   "nuits": "Geceleri Mina'da geçirmek",
+   "adieu": "Veda tavafı"
+  },
+  "avis": {
+   "sunna": "Sünnet: müstehap",
+   "obligatoire": "Zorunlu",
+   "reparable": "Vacip; terk edilirse genellikle kurbanla telafi edilir",
+   "condition": "Şart: abdestsiz tavaf geçerli değildir",
+   "pilier": "Rükün: hiçbir şey yerini tutmaz",
+   "deuxavis": "Mezhepte iki görüş var: vacip veya sünnet",
+   "quart": "Başın dörtte biri",
+   "tete": "Başın tamamı",
+   "trois": "Üç tel saç",
+   "qiran": "Kıran",
+   "ifrad": "İfrad",
+   "tamattu": "Temettu",
+   "mahramoui": "Mahrem şarttır",
+   "groupe": "Güvenli bir grupla caizdir",
+   "nuit": "Rükün: güneş battıktan sonra bir süre orada bulunmak",
+   "apresaube": "Fecirden sonra bir süre orada bulunmak",
+   "halte": "Eşyasını indirecek kadar bir süre orada konaklamak",
+   "apresminuit": "Gece yarısından sonra bir süre orada bulunmak",
+   "deuxsai": "İki sa'y: biri umre, biri hac için",
+   "unsai": "Bir sa'y yeterlidir",
+   "groupefemmes": "Güvenilir kadınlardan oluşan bir grupla caizdir"
+  }
+ },
+ "imam": {
+  "qr": "QR kodla paylaş",
+  "qrTitre": "Hutbede geçen metinler",
+  "qrAide": "Bu kodu caminin çıkışına asın. Cemaat, hutbede geçen ayet ve hadisleri kendi dilinde bulur.",
+  "qrContenu": "Kodda yalnızca başlık, tarih ve kaynaklar vardır. Metniniz paylaşılmaz.",
+  "qrTelecharger": "Görseli indir",
+  "qrLien": "Bağlantıyı kopyala",
+  "qrCopie": "Bağlantı kopyalandı.",
+  "qrVide": "Bu hutbede henüz ayet veya hadis yok.",
+  "ficheTitre": "Hutbede geçen metinler",
+  "ficheAide": "Bu hutbede okunan ayetler ve hadisler. Uygulamanın doğrulanmış metinlerinden alınmıştır.",
+  "ficheAvis": "Başlığı hutbeyi hazırlayan yazmıştır. Uygulama onun kim olduğunu doğrulamaz.",
+  "ficheFausse": "Bu bağlantı eksik veya bozuk. Kodu yeniden tarayın.",
+  "ficheSens": "Derlemede bu hadis Arapça olarak yer alıyor. Anlamını imamınıza sorun.",
+  "ouvrirSunnah": "sunnah.com'da kontrol et",
+  "importer": "Hutbe içe aktar",
+  "importerAide": "Kendi hutbeniz veya kurumunuzun okumanıza izin verdiği bir hutbe",
+  "importerIntro": "Metni yapıştırın veya bir dosya seçin. Uygulama onu bölümlerine yerleştirir, sonra diğer hutbeler gibi kontrol ettirirsiniz.",
+  "titre": "Başlık",
+  "premiere": "Birinci hutbe",
+  "seconde": "İkinci hutbe",
+  "fichier": "Dosya seç (.docx veya .txt)",
+  "fichierPanne": "Bu dosya okunamadı. Bunun yerine metni yapıştırın.",
+  "fichierLourd": "Bu dosya çok büyük.",
+  "droit": "Bu metni kullanma hakkım var.",
+  "droitManque": "Bu metni kullanma hakkınız olduğunu onaylayın.",
+  "texteManque": "Bir başlık ve birinci hutbenin metnini ekleyin.",
+  "importerSource": "Nereden alındı? (isteğe bağlı)",
+  "importerSourceExemple": "Örnek: bakanlık, federasyon, eski hutbem",
+  "importerCoran": "Elle yazılmış ayetler kontrolde işaretlenir: yerlerine doğrulanmış metni koyarsınız.",
+  "importerBouton": "Bu hutbeyi ekle",
+  "importe": "Hutbe içe aktarıldı. Okuyun, sonra kontrol ettirin.",
+  "formation": "Hutbe eğitimi",
+  "formationAide": "Hutbe hazırlamak ve okumak için altı kısa ders",
+  "formationNote": "Öneriler yapay zekâ ile yazıldı, hiçbir insan tarafından gözden geçirilmedi. Arapça metin doğrulanmış derlemelerden gelir.",
+  "aFaire": "Yapılacak",
+  "faite": "Yaptım",
+  "faites": "{n} / {m}",
+  "suivante": "Sonraki ders",
+  "etudier": "Bu bölümü âlimlerin açıklamasıyla incele",
+  "perso": "Kendi hatırlatmanız",
+  "persoAide": "Örnek: aileleri aramak, duayı tekrar etmek",
+  "persoTexte": "Hatırlatmanız",
+  "persoJour": "Gün",
+  "persoAjouter": "Bu hatırlatmayı ekle",
+  "persoRetirer": "Kaldır",
+  "jours": [
+   "pazar",
+   "pazartesi",
+   "salı",
+   "çarşamba",
+   "perşembe",
+   "cuma",
+   "cumartesi"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Tek bir fikir",
+    "d": "Bir konu seçmek ve ondan ayrılmamak",
+    "p": [
+     "Herkesin çıkarken aklında ne kalması gerektiğini tek cümleyle yazın.",
+     "Cemaatinizin bu hafta yaşadıklarından yola çıkın.",
+     "On delil yerine iki üç sağlam delil kullanın.",
+     "Bu fikre hizmet etmeyen her şeyi, güzel de olsa çıkarın."
+    ],
+    "s": "Kişinin namazının uzun, hutbesinin kısa olması, anlayışının bir işaretidir. Öyleyse namazı uzatın, hutbeyi kısa tutun. Şüphesiz beyanda bir büyü payı vardır.",
+    "f": "Cümlenizi yazın, sonra birine okuyun. Onu tekrar edebiliyorsa konunuz hazırdır."
+   },
+   "coran": {
+    "t": "Kur'an'dan doğru alıntı yapmak",
+    "d": "Ayet, bağlamı, açıklaması",
+    "p": [
+     "Önceki ve sonraki ayetleri okuyun.",
+     "Ayeti kullanmadan önce en az bir muteber âlimin açıklamasını okuyun.",
+     "Önce ayeti Arapça okuyun, sonra anlamını söyleyin. Meal, Kur'an değildir.",
+     "Ayete, âlimlerin onun hakkında söylediğinden fazlasını söyletmeyin."
+    ],
+    "f": "Hutbenizden bir ayet seçin ve açıklamasını baştan sona okuyun."
+   },
+   "hadith": {
+    "t": "Bir hadisi doğrulamak",
+    "d": "Kitabı, numarası, derecesi",
+    "p": [
+     "Tam metni kitabı ve numarasıyla birlikte arayın.",
+     "Bir hadis âliminin ona verdiği dereceye bakın.",
+     "Kaynağını bulamazsanız o hadisi aktarmayın.",
+     "Mesajla gelen metinlere, çok bilinseler bile temkinli yaklaşın."
+    ],
+    "s": "Kim bilerek benim adıma yalan söylerse cehennemdeki yerine hazırlansın.",
+    "f": "Sık sık aktardığınız bir hadisi alın ve kaynağını “Ara” bölümünde bulun."
+   },
+   "structure": {
+    "t": "İki hutbe, tek yol",
+    "d": "Hutbeyi kurmak ve süreye uymak",
+    "p": [
+     "Hamd ile başlayın, sonra ana fikrinizi söyleyin.",
+     "Peygamber'e ﷺ salavatı, takva tavsiyesini ve Kur'an'dan bir bölümü unutmayın: birkaç mezhep bunları şart koşar.",
+     "Birinci hutbede: delil, sonra ondan öğrendiklerimiz.",
+     "İkinci hutbede: hatırlatma, yapılacak belirli bir iş, sonra dua.",
+     "Süre tutarak yüksek sesle okuyun. Yüksek sesle okumak her zaman daha uzun sürer."
+    ],
+    "s": "Peygamber ﷺ iki hutbe okur, ikisinin arasında otururdu. Kur'an okur ve insanlara öğüt verirdi.",
+    "f": "Hutbenizi Minber modunda okuyun ve gerçek süreyi not edin."
+   },
+   "douceur": {
+    "t": "Herkese hitap etmek",
+    "d": "Gençler, yaşlılar, yeni Müslümanlar, aileler",
+    "p": [
+     "Gündelik kelimeler kullanın ve her Arapça terimi açıklayın.",
+     "Adını anmadan bile olsa bir kişiyi veya aileyi asla hedef almayın.",
+     "Uyardığınız kadar ümit de verin.",
+     "İlk kez gelen kişiyi düşünün."
+    ],
+    "s": "Kolaylaştırın, zorlaştırmayın. Müjdeleyin, nefret ettirmeyin.",
+    "f": "Hutbenizi on beş yaşında bir genci düşünerek yeniden okuyun. Onun anlamayacağı yerleri değiştirin."
+   },
+   "conseil": {
+    "t": "Samimiyetle öğüt vermek",
+    "d": "Hutbeden sonra imamın görevi",
+    "p": [
+     "Namazdan sonra birkaç dakika cemaate vakit ayırın.",
+     "Bilmediğinizde “bilmiyorum” deyin, sonra araştırın.",
+     "Hukuk, sağlık veya şiddet konularında ehil birine yönlendirin.",
+     "Size emanet edilen sözü kendinizde tutun; ancak biri tehlikedeyse durum başkadır."
+    ],
+    "s": "“Din samimiyettir.” “Kime karşı?” dedik. Buyurdu: “Allah'a, Kitabına, Resulüne, Müslümanların yöneticilerine ve bütün Müslümanlara karşı.”",
+    "f": "İnsanları yönlendirebileceğiniz üç kişilik bir liste hazırlayın: bir âlim, bir doktor, bir dernek."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "Dil bilgisi",
+  "grammaireD": "Alıştırmalı on iki kısa ders",
+  "regle": "Kural",
+  "exemples": "Örnekler",
+  "exercice": "Alıştırma",
+  "commencer": "Alıştırmayı yap",
+  "coran": "Kur'an'da",
+  "voir": "{v} ayetini oku",
+  "revoirRegle": "Kuralı yeniden okuyun, sonra tekrar deneyin.",
+  "reussie": "Ders başarıyla tamamlandı",
+  "aRevoir": "Bu ders yarın yeniden gelecek.",
+  "refaire": "Alıştırmayı yeniden yap",
+  "duJour": "Bugün tekrar edilecek bir kural",
+  "note": "Dersler yapay zekâ ile yazıldı, hiçbir insan tarafından gözden geçirilmedi.",
+  "racines": "Kelimelerin kökleri",
+  "racinesD": "Aynı aileden kelimeler",
+  "racinesAide": "Birçok Arapça kelime, çoğunlukla üç harfli bir kökten gelir. İlk harfi seçin.",
+  "famille": "{r} kökünden kelimeler",
+  "voirFamille": "Bütün aileyi gör",
+  "micro": "Sesli çalış",
+  "microAide": "Örneği dinleyin, sesinizi kaydedin, sonra karşılaştırın. Sesiniz bu cihazda kalır ve sayfadan çıktığınızda silinir.",
+  "microAvis": "Karşılaştırmayı siz yaparsınız: uygulama telaffuzunuza not vermez.",
+  "modele": "Örnek",
+  "enregistrer": "Sesimi kaydet",
+  "stop": "Durdur",
+  "maVoix": "Sesim",
+  "comparer": "İkisini karşılaştır",
+  "microRefus": "Tarayıcınızın ayarlarından mikrofona izin verin.",
+  "microAbsent": "Bu cihazda ses kaydı yapılamıyor.",
+  "lecons": {
+   "especes": {
+    "t": "Üç tür kelime",
+    "p": [
+     "Her Arapça kelime ya isim ya fiil ya da harftir (edat).",
+     "İsim; bir kişiyi, bir şeyi veya bir düşünceyi adlandırır. Fiil, zaman içindeki bir işi bildirir. Edat kelimeleri bağlar: içinde, -e doğru, üzerinde."
+    ],
+    "ex": [
+     "bir kitap: isim",
+     "yazdı: fiil",
+     "içinde: edat"
+    ],
+    "q": [
+     "Hangisi fiildir?",
+     "Hangisi edattır?"
+    ],
+    "c": "Ayet bir fiille başlar: “oku”. Sonra bir edat, “ile”, ardından bir isim, “ad” gelir."
+   },
+   "article": {
+    "t": "“Bir kitap” ve “o belli kitap”",
+    "p": [
+     "Kelimenin sonundaki çift işaret (tenvin) çoğunlukla “bir”, yani herhangi biri demektir. Baştaki ال ise bilinen, belli bir şeyi gösterir. Türkçede bunun için ayrı bir kelime yoktur. Bir kelime ikisini birden asla almaz.",
+     "Bazı harflerin önünde ال takısının ل harfi okunmaz: sonraki harf çift okunur."
+    ],
+    "ex": [
+     "bir kitap",
+     "o belli kitap",
+     "güneş: “eş-şems” diye okunur"
+    ],
+    "q": [
+     "Hangisi “o belli ev” demektir?",
+     "Hangi kelimede ل duyulmaz?"
+    ],
+    "c": "Buradaki “kitap” kelimesi ال alır: o belli Kitap."
+   },
+   "genre": {
+    "t": "Eril ve dişil",
+    "p": [
+     "Türkçeden farklı olarak Arapçada her isim ya eril ya dişildir.",
+     "Sondaki ة hemen her zaman dişili gösterir. Bazı kelimeler o olmadan da dişildir: örneğin شَمْس, yani güneş."
+    ],
+    "ex": [
+     "Müslüman bir erkek",
+     "Müslüman bir kadın",
+     "bir şehir"
+    ],
+    "q": [
+     "Hangisi dişildir?",
+     "Hangisi erildir?"
+    ],
+    "c": "Ayet erkekleri ve kadınları yan yana anar: Müslüman erkekler, Müslüman kadınlar."
+   },
+   "phrase": {
+    "t": "Fiilsiz cümle",
+    "p": [
+     "Şimdiki zamanda Arapça “-dir” için bir kelime kullanmaz. Önce özne, sonra onun hakkında söylenen gelir.",
+     "Özne ال alır, devamı almaz. İkisi de alırsa önce bir söz öbeği anlaşılır: “o büyük ev”."
+    ],
+    "ex": [
+     "Ev büyüktür.",
+     "Çocuk küçüktür."
+    ],
+    "q": [
+     "“Ev büyüktür” demek için hangisini seçersiniz?",
+     "“Çocuk küçüktür” demek için hangisini seçersiniz?"
+    ],
+    "c": "“Hamd Allah'a aittir”: fiilsiz bir cümle."
+   },
+   "accord": {
+    "t": "Sıfat isme uyar",
+    "p": [
+     "Arapçada sıfat isimden sonra gelir ve ona uyar: eril veya dişil oluşu, sayısı, ال alıp almaması ve son harekesi aynıdır."
+    ],
+    "ex": [
+     "büyük bir ev",
+     "büyük bir şehir",
+     "o büyük ev"
+    ],
+    "q": [
+     "مَدِينَةٌ ile hangi sıfat kullanılır?",
+     "الْبَيْتُ ile hangi sıfat kullanılır?"
+    ],
+    "c": "“Dosdoğru yol”: Arapçada iki kelime de ال alır."
+   },
+   "pronoms": {
+    "t": "Ben, sen, o… ve benim, senin, onun",
+    "p": [
+     "Özne zamirleri ayrı kelimelerdir.",
+     "“Benim”, “senin”, “onun” demek için Arapça, ismin sonuna küçük bir ek getirir."
+    ],
+    "ex": [
+     "ben",
+     "sen, bir erkeğe",
+     "o, erkek",
+     "o, kadın",
+     "biz",
+     "benim kitabım",
+     "senin kitabın, bir erkeğe",
+     "onun kitabı, erkeğin"
+    ],
+    "q": [
+     "Hangisi “benim kitabım” demektir?",
+     "Hangisi “onun kitabı”, yani erkeğin kitabı demektir?",
+     "Hangisi “biz” demektir?"
+    ],
+    "c": "Burada “sizin dininiz” ve “benim dinim” geçer. “Benim dinim” derken ek yazılmamıştır: ondan geriye yalnızca kesra (esre) kalmıştır."
+   },
+   "annexion": {
+    "t": "Çocuğun kitabı",
+    "p": [
+     "“Çocuğun kitabı” gibi bir tamlama için Arapça iki ismi yan yana koyar.",
+     "İlk isim ال takısını ve sondaki çift işareti almaz. İkincinin sonuna kesra (esre) gelir."
+    ],
+    "ex": [
+     "çocuğun kitabı",
+     "evin kapısı"
+    ],
+    "q": [
+     "Hangisi “evin kapısı” demektir?",
+     "Hangisi “çocuğun kitabı” demektir?"
+    ],
+    "c": "“Hesap gününün sahibi”: art arda gelen üç isim."
+   },
+   "nombre": {
+    "t": "Bir, iki, çok",
+    "p": [
+     "Arapçada iki için ayrı bir biçim vardır: sona ـَانِ eklenir.",
+     "Birden çok erkek için çoğunlukla ـُونَ eklenir. Birçok isim ise bunun yerine kendi içinde değişir: bu çoğullar kelimeyle birlikte öğrenilir."
+    ],
+    "ex": [
+     "bir Müslüman",
+     "iki Müslüman",
+     "Müslümanlar",
+     "kitaplar: كِتَاب kendi içinde değişir"
+    ],
+    "q": [
+     "Hangisi “iki Müslüman” demektir?",
+     "Hangisi “müminler” demektir?"
+    ],
+    "c": "Ayet “müminler”i çoğul ekiyle anar."
+   },
+   "passe": {
+    "t": "Geçmiş zaman fiili",
+    "p": [
+     "Fiilin temel biçimi “o (erkek) yaptı” anlamındadır.",
+     "Fiilin sonu, işi kimin yaptığını bildirir. Zamire gerek yoktur."
+    ],
+    "ex": [
+     "yazdı, erkek",
+     "yazdı, kadın",
+     "yazdın, bir erkeğe",
+     "yazdım",
+     "yazdılar"
+    ],
+    "q": [
+     "Hangisi “yazdım” demektir?",
+     "Hangisi “o kadın yazdı” demektir?",
+     "Hangisi “girdiler” demektir?"
+    ],
+    "c": "Burada geçmiş zamanda bir fiil geçer: “yarattı”."
+   },
+   "present": {
+    "t": "Şimdiki zaman fiili",
+    "p": [
+     "Şimdiki zamanda işi kimin yaptığını fiilin başı bildirir: يَـ o (erkek), تَـ o (kadın) veya sen, أَ ben, نَـ biz.",
+     "Aynı biçim, tekrarlanan veya gelecekte olacak işler için de kullanılır."
+    ],
+    "ex": [
+     "yazıyor, erkek",
+     "yazıyor, kadın",
+     "yazıyorum",
+     "yazıyoruz"
+    ],
+    "q": [
+     "Hangisi “yazıyorum” demektir?",
+     "Hangisi “giriyoruz” demektir?"
+    ],
+    "c": "“Yalnız sana ibadet ederiz”: fiil نَـ ile, yani “biz” ile başlar."
+   },
+   "cas": {
+    "t": "Son hareke",
+    "p": [
+     "İsmin son harekesi, cümledeki görevini bildirir.",
+     "İşi yapan için damme (ötre), işten etkilenen için fetha (üstün), فِي veya إِلَى gibi bir edattan sonra kesra (esre) gelir."
+    ],
+    "ex": [
+     "Çocuk girdi.",
+     "Çocuğu gördüm.",
+     "çocuğa doğru"
+    ],
+    "q": [
+     "فِي edatından sonra hangisi gelir?",
+     "Kimin girdiğini söylemek için دَخَلَ fiilinden sonra hangisi gelir?"
+    ],
+    "c": "بِـ edatından sonra “Rab” kelimesi kesra (esre) alır."
+   },
+   "racines": {
+    "t": "Kökler ve kalıplar",
+    "p": [
+     "Üç harf bir anlam taşır: ك ت ب, yazmak.",
+     "Bu harfler bir kalıba yerleştirilince bir kelime oluşur: işi yapan, yapılan şey, işin yapıldığı yer."
+    ],
+    "ex": [
+     "yazdı",
+     "yazan",
+     "yazılmış olan",
+     "yazı yazılan yer: büro"
+    ],
+    "q": [
+     "Hangisi “yazan” demektir?",
+     "Hangisi ع ل م kökünden, yani ilimden gelir?"
+    ],
+    "c": "“Öğretti” fiili, “âlim” kelimesi gibi ع ل م kökünden gelir."
+   }
+  }
+ }
+}

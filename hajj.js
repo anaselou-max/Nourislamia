@@ -9,8 +9,10 @@ const lier = s => s.replace(/« /g, '«\u00a0').replace(/ (?=[»;:!?ﷺ])/g, '\u
 const borne = (x, a, b) => Math.min(b, Math.max(a, x));
 const icone = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICONES = {
+  cube: icone('<path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/>'),
   fermer: icone('<path d="M6 6l12 12M18 6 6 18"/>'), liste: icone('<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'), lien: icone('<path d="M14 5h5v5M19 5l-9 9M17 14v4a1.500 1.500 0 0 1-1.500 1.500h-9A1.500 1.500 0 0 1 5 18V9a1.500 1.500 0 0 1 1.500-1.500h4"/>'),
-  gauche: icone('<path d="m15 5-7 7 7 7"/>'), droite: icone('<path d="m9 5 7 7-7 7"/>'), non: icone('<path d="M7 7l10 10M17 7 7 17"/>')
+  gauche: icone('<path d="m15 5-7 7 7 7"/>'), droite: icone('<path d="m9 5 7 7-7 7"/>'), non: icone('<path d="M7 7l10 10M17 7 7 17"/>'), oui: icone('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+  voix: icone('<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>')
 };
 // Auteurs des photographies d'origine : la licence demande de les nommer
 const CREDIT = '<p class="cr-credit" dir="ltr" lang="en">Photos : Saudi Press Agency, <bdi>M sh شراونة محمد</bdi>, <bdi>معتز توفيق اغبارية</bdi>, saudipics, Tahir mq, Aiman titi, Ashashyou · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Higgsfield</p>';
@@ -20,13 +22,15 @@ const feuille = n => new Promise((ok, non) => {
   const url = new URL(n, BASE).href; let l = [...document.querySelectorAll('link[rel=stylesheet]')].find(e => e.href === url); if (l?.sheet) return ok();
   if (!l) { l = document.createElement('link'); l.rel = 'stylesheet'; l.href = url; document.head.append(l); } l.addEventListener('load', ok); l.addEventListener('error', () => { l.remove(); non(new Error(n)); });
 });
+// Erreurs fréquentes, avis des écoles et voix : assets/plus/
+const complement = async l => { const c = N.disponible('plus', l), [p, t] = await Promise.all([N.lire(new URL('assets/plus/plan.json', BASE)), N.lire(new URL(N.chemin(`assets/plus/${c}.json`), BASE))]); return { p, t: t.rites, l: c }; };
 const prets = new Map(); let leve = false;
 // Langue des textes du guide : celle de l'app, ou sa première langue de secours tant qu'ils ne sont pas traduits
 const ecrite = langue => N.disponible('rites', langue);
 // Textes, sources, style et premières images. Peut être appelé en avance, dès que le doigt approche du bouton.
 export function preparer(langue = 'fr') {
   langue = ecrite(langue); apercus();
-  if (!prets.has(langue)) prets.set(langue, Promise.all([lire('plan'), lire('sources'), lire(langue), feuille('coran.css'), feuille('hajj.css')]).catch(e => { prets.delete(langue); throw e; }));
+  if (!prets.has(langue)) prets.set(langue, Promise.all([lire('plan'), lire('sources'), lire(langue), complement(langue), feuille('coran.css'), feuille('hajj.css')]).catch(e => { prets.delete(langue); throw e; }));
   return prets.get(langue);
 }
 
@@ -200,12 +204,12 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   const dire = (s, v) => N.dire(langue, s, v), chiffre = n => N.chiffres(langue, n);
   // « Homme : », « Femme : » en tête de phrase : on trouve d'un regard ce qui nous concerne
   let qui = null; const texte = s => lier(esc(s)).replace(qui, '$1<b>$2$3</b>');
-  let plan, src, t, u, maq = null, format = null, observateur = null, vie = null, fini = false;
+  let plan, src, t, u, X, maq = null, format = null, observateur = null, vie = null, fini = false;
   let guide = '', rang = 0, pile = [], haut = false, bas = .5, cache = 0, ouvreur = null;      // pile : ce qui est ouvert dans le panneau, le dernier au-dessus
   const $ = s => R.querySelector(s), pas = () => plan[guide]?.[rang], fiche = (g, i) => t.guides[g].etapes[i];
 
   function fermer() {
-    if (fini) return; fini = true;
+    if (fini) return; fini = true; taire(); H3?.fermer();
     Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); observateur?.disconnect(); vie?.abort();
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); if (teinte) teinte.content = couleur;
     setTimeout(() => { maq?.dispose(); R.remove(); E = null; }, 260);
@@ -223,7 +227,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   async function demarrer() {
     vie?.abort(); vie = new AbortController();
     R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:#536460">${esc(mots.attente)}</p>`; R.classList.add('vu');
-    try { [[plan, src, t]] = await Promise.all([preparer(langue), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
+    try { [[plan, src, t, X]] = await Promise.all([preparer(langue), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
     if (fini) return; u = t.ui; qui = new RegExp(`(^|[.。۔।] ?)(${u.qui.join('|')})(\\s*[:：])`, 'g');
     R.innerHTML = `
       <div class="hj-defile">
@@ -235,14 +239,14 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
         <button class="cr-b hj-liste" data-cr="etapes" aria-expanded="false">${ICONES.liste}<span>${esc(u.liste)}</span></button>
         <p class="cr-ou" aria-live="polite"><strong></strong><span></span></p>
       </header>
-      <div class="hj-seuil"><h2>${esc(u.titre)}</h2><p>${esc(u.sous)}</p>${langue === choisie ? '' : `<p class="hj-secours" lang="${choisie}" dir="${N.rtl(choisie) ? 'rtl' : 'ltr'}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<div class="hj-guides"></div><button class="cr-discret" data-cr="sources">${esc(u.sources)}</button></div>
+      <div class="hj-seuil"><h2>${esc(u.titre)}</h2><p>${esc(u.sous)}</p>${langue === choisie ? '' : `<p class="hj-secours" lang="${choisie}" dir="${N.rtl(choisie) ? 'rtl' : 'ltr'}">${esc(N.dire(choisie, L.pasTraduit, { l: L.langues[choisie], m: L.langues[langue] }))}</p>`}<div class="hj-guides"></div>${porte3d()}<button class="cr-discret" data-cr="sources">${esc(u.sources)}</button></div>
       <section class="cr-panneau" aria-labelledby="hjTitre" inert><div class="cr-ptete"><button class="cr-poignee" data-cr="taille" aria-label="${esc(u.taille)}"></button><button class="cr-b hj-retour" data-cr="reculer" hidden>${ICONES[rtl ? 'droite' : 'gauche']}<span>${esc(u.retour)}</span></button><h2 id="hjTitre" tabindex="-1"></h2><button class="cr-b" data-cr="masquer">${esc(u.masquer)}</button></div><div class="cr-corps"><div class="hj-contenu"></div></div></section>`;
     entrees(); mesurer(); monter(); observateur = new ResizeObserver(ajuster); observateur.observe(R);
     tirer($('.cr-ptete')); $('.hj-defile').addEventListener('scroll', lecture, { passive: true });
     if (!leve && !calme) R.classList.add('aube'); regarder(!leve); leve = true;
     $('.hj-guide').focus({ preventScroll: true }); entree.pret();
     const [g, ...suite] = entree.suite.splice(0).filter(Parcours.a);      // page rechargée : même guide, même étape
-    if (g) {
+    if (g && !g.d.g) Parcours.retirer(g); else if (g) {
       pasGuide = g; g.defaire = seuil; ouvrir(g.d.g); let de = g.d.n;
       for (const p of suite) { if (p.d.e === undefined) { Parcours.retirer(p); break; } const d = de; p.de = d; p.defaire = () => { pasEtapes.pop(); etape(d); }; pasEtapes.push(p); de = p.d.e; }
       if (de !== rang) etape(de);
@@ -332,15 +336,15 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
     guide = g; pasGuide ||= Parcours.ouvrir({ d: { s: 1, g, n: borne(garder[g] | 0, 0, plan[g].length - 1) }, defaire: seuil }); R.classList.remove('aube'); R.classList.add('ouvert'); $('.hj-seuil').inert = true; $('.hj-papier').inert = false; etape(borne(garder[g] | 0, 0, plan[g].length - 1));
   }
   function seuil() {
-    const p = pasGuide; pasGuide = null; pasPanneaux = []; pasEtapes = []; Parcours.retirer(p); guide = ''; panneau([]); R.classList.remove('ouvert', 'lu'); $('.hj-papier').inert = true; $('.hj-seuil').inert = false; $('.hj-defile').scrollTop = 0; entrees(); regarder(); $('.hj-guide').focus({ preventScroll: true });
+    taire(); const p = pasGuide; pasGuide = null; pasPanneaux = []; pasEtapes = []; Parcours.retirer(p); guide = ''; panneau([]); R.classList.remove('ouvert', 'lu'); $('.hj-papier').inert = true; $('.hj-seuil').inert = false; $('.hj-defile').scrollTop = 0; entrees(); regarder(); $('.hj-guide').focus({ preventScroll: true });
   }
   // Le texte et le lieu changent ensemble, dès l'appui
   function etape(n) {
-    rang = n; noter({ [guide]: n });
+    taire(); rang = n; noter({ [guide]: n });
     const x = fiche(guide, n), fin = n === plan[guide].length - 1, fleche = s => ICONES[s ? 'droite' : 'gauche'];
     $('.hj-page').innerHTML = `<div class="hj-fil" aria-hidden="true">${plan[guide].map((_, i) => `<i${i <= n ? ' class="on"' : ''}></i>`).join('')}</div><h2 tabindex="-1">${lier(esc(x.t))}</h2>
       <dl class="hj-ou"><div><dt>${esc(u.ou)}</dt><dd>${texte(x.ou)}</dd></div><div><dt>${esc(u.quand)}</dt><dd>${texte(x.q)}</dd></div></dl>
-      ${pas().compteurs ? '<div class="hj-compte"></div>' : ''}${contenu(guide, n)}${fin ? `<p class="hj-voeu">${lier(esc(t.guides[guide].fin))}</p>` : ''}<p class="cr-credit">${esc(u.echelle)}${N.LANGUES[langue].point || '.'}${arabe ? '' : ' ' + esc(u.traduit)}</p>`;
+      ${lecteurHtml()}${pas().compteurs ? porte3d(pas().compteurs[0] === 'say' ? 'safa' : 'pierre') : ''}${pas().compteurs ? '<div class="hj-compte"></div>' : ''}${contenu(guide, n)}${fin ? `<p class="hj-voeu">${lier(esc(t.guides[guide].fin))}</p>` : ''}<p class="cr-credit">${esc(u.echelle)}${N.LANGUES[langue].point || '.'}${arabe ? '' : ' ' + esc(u.traduit)}</p>`;
     dessinerCompte();
     $('.cr-ou strong').textContent = t.guides[guide].titre; $('.cr-ou span').textContent = dire(u.etape, { n: n + 1, m: plan[guide].length });
     $('.hj-bas [data-cr=precedente]').innerHTML = `${fleche(rtl)}<span>${esc(n ? u.precedente : u.guides)}</span>`; $('.hj-bas [data-cr=suivante]').innerHTML = `<span>${esc(fin ? u.terminer : u.suivante)}</span>${fin ? '' : fleche(!rtl)}`;
@@ -376,7 +380,39 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
       return `<div class="hj-parole"><p class="hj-moment">${texte(moment)}</p>${src.paroles[k].split('\n').map((l, j) => `<p class="hj-ar" lang="ar" dir="rtl">${esc(l)}</p>${son?.[j] ? `<p class="hj-son">${lier(esc(son[j]))}</p>` : ''}${sens ? leSens(sens[j]) : ''}`).join('')}${puces([s])}</div>`;
     }).join(''));
     if (x.n.length) h += section(u.savoir, `<ul class="hj-notes">${x.n.map((s, i) => `<li><p>${texte(s)}</p>${revoir(p.voir_n?.[i])}${Array.isArray(p.n[i]) ? puces(p.n[i]) : `<span class="hj-avis">${esc(u[p.n[i]])}</span>`}</li>`).join('')}</ul>`);
-    return h;
+    return h + fautes(g + '/' + p.id) + ecoles(g + '/' + p.id);
+  }
+
+  // ── Erreurs fréquentes et écoles ── chaque correction porte sa source ; les écoles sont un résumé, présenté comme tel
+  const zoneX = () => `lang="${X.l}" dir="${N.rtl(X.l) ? 'rtl' : 'ltr'}"`;
+  function fautes(k) {
+    const l = X.t.fautes[k]; if (!l) return '';
+    return `<section class="hj-fautes" ${zoneX()}><h3>${esc(X.t.erreurs)}</h3><ul>${l.map(([non, oui], i) => { const s = X.p.erreurs[k][i]; return `<li><p class="non">${ICONES.non}<span><b class="hj-cache">${esc(X.t.faux)}${N.deuxPoints(X.l)}</b>${texte(non)}</span></p><p class="oui">${ICONES.oui}<span><b class="hj-cache">${esc(X.t.juste)}${N.deuxPoints(X.l)}</b>${texte(oui)}</span></p>${Array.isArray(s) ? puces(s) : `<span class="hj-avis">${esc(u[s])}</span>`}</li>`; }).join('')}</ul></section>`;
+  }
+  function ecoles(k) {
+    const l = X.p.ecoles[k]; if (!l) return ''; const c = garder.e ?? -1, noms = [X.t.toutes, ...X.t.noms];
+    return `<section class="hj-ecoles" ${zoneX()} data-ecoles="${k}"><h3>${esc(X.t.ecoles)}</h3><div class="hj-filtre" role="group" aria-label="${esc(X.t.ecoles)}">${noms.map((n, i) => `<button data-cr="ecole" data-e="${i - 1}" aria-pressed="${i - 1 === c}">${esc(n)}</button>`).join('')}</div>${Object.entries(l).map(([p, v]) => `<h4>${lier(esc(X.t.points[p]))}</h4><dl>${v.map((a, i) => (c < 0 || c === i ? `<div>${c < 0 ? `<dt>${esc(X.t.noms[i])}</dt>` : ''}<dd>${lier(esc(X.t.avis[a]))}</dd></div>` : '')).join('')}</dl>`).join('')}<p class="cr-credit">${esc(X.t.ecolesAide)}</p></section>`;
+  }
+  function choisirEcole(b) {                                  // le choix vaut pour toutes les étapes des deux guides
+    noter({ e: +b.dataset.e }); const z = b.closest('.hj-ecoles'), d = document.createElement('div'); d.innerHTML = ecoles(z.dataset.ecoles); z.replaceWith(d.firstChild);
+    const n = R.querySelectorAll(`.hj-ecoles[data-ecoles="${z.dataset.ecoles}"] [data-e="${b.dataset.e}"]`); n[n.length - 1]?.focus({ preventScroll: true }); if (pile.length) placerPanneau();
+  }
+
+  // ── Voix du téléphone ── elle lit l'étape dans la langue du lecteur. Les paroles en arabe ne lui sont jamais données : seul un enregistrement authentique les ferait entendre.
+  const synthese = globalThis.speechSynthesis, voix = () => { const l = (N.LANGUES[langue].loc || langue).toLowerCase(), v = synthese?.getVoices() || [], net = x => x.lang.toLowerCase().replace('_', '-'); return v.find(x => net(x) === l) || v.find(x => net(x).split('-')[0] === l.split('-')[0] && (!l.startsWith('zh') || /tw|hk|hant/.test(net(x)) === /tw|hk|hant/.test(langue.toLowerCase() + l))); };
+  let parle = 0;
+  const lecteurHtml = () => (synthese ? `<div class="hj-lecture"><button class="cr-clair" data-cr="ecouter" aria-pressed="false">${ICONES.voix}<span>${esc(X.t.ecouter)}</span></button><p class="cr-credit" hidden></p></div>` : '');
+  function taire() { parle++; synthese?.cancel(); R.querySelectorAll('.hj-dit').forEach(e => e.classList.remove('hj-dit')); const b = R.querySelector('[data-cr=ecouter]'); if (b) { b.setAttribute('aria-pressed', 'false'); b.lastChild.textContent = X.t.ecouter; } }
+  function ecouter(b) {
+    if (b.getAttribute('aria-pressed') === 'true') return taire(); taire(); const moi = parle, v = voix(), note = b.nextElementSibling; note.hidden = false;
+    if (!v) { note.textContent = dire(X.t.sansVoix, { l: L.langues[langue] }); return; } note.textContent = X.t.voixAide; b.setAttribute('aria-pressed', 'true'); b.lastChild.textContent = X.t.arreter;
+    const P = $('.hj-page'), lignes = [P.querySelector('h2'), ...P.querySelectorAll('.hj-ou dt,.hj-ou dd'), ...P.querySelectorAll('.hj-gestes>li>p')];
+    const suite = i => {
+      R.querySelectorAll('.hj-dit').forEach(e => e.classList.remove('hj-dit')); if (moi !== parle) return; if (i >= lignes.length) return taire();
+      const e = lignes[i], d = new SpeechSynthesisUtterance(e.textContent.replace(/[\u2060\u00a0]/g, x => (x === '\u00a0' ? ' ' : '')).replace(/ﷺ/g, '')); d.voice = v; d.lang = v.lang; d.rate = .95; e.classList.add('hj-dit'); if (e.tagName === 'P') e.scrollIntoView({ block: 'nearest', behavior: calme ? 'auto' : 'smooth' });
+      d.onend = () => suite(i + 1); d.onerror = x => { if (moi === parle && x.error !== 'interrupted' && x.error !== 'canceled') { taire(); note.textContent = dire(X.t.sansVoix, { l: L.langues[langue] }); } }; synthese.speak(d);
+    };
+    suite(0);
   }
 
   // ── Compteurs ── tours, trajets, cailloux : gardés si le téléphone se met en veille
@@ -402,6 +438,41 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   }
   // Le miqat choisi : son chemin vers La Mecque se dessine sur la vue aérienne
   function venir(k) { noter({ m: k }); R.querySelectorAll('.hj-choix button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); maq.venir(k); }
+
+  // ── LA MOSQUÉE SACRÉE EN 3D ── une vue simplifiée où l'on se déplace (scene/haram.js) ; les photographies restent le guide
+  let H3 = null; const porte3d = k => (globalThis.nourLeger ? '' : `<button class="hj-visite" data-cr="visite" data-k="${k || 'kaaba'}" ${zoneX()}>${ICONES.cube}<span><b>${esc(X.t.lieu3d)}</b><small>${esc(X.t.lieu3dAide)}</small></span>${ICONES[rtl ? 'gauche' : 'droite']}</button>`);
+  const LIEUX3D = ['kaaba', 'pierre', 'porte', 'maqamlieu', 'hijr', 'yemenite', 'safa', 'reperes', 'marwa'];
+  async function visiter(depart) {
+    if (H3) return; taire(); const x = X.t, Z = document.createElement('section'), focus = document.activeElement, autres = [...R.children].filter(e => !e.inert); let vue = null, fin = false, tours = 0, encours = false, q = null, libre = 0; const vie3 = new AbortController(), s = { signal: vie3.signal };
+    Object.assign(Z, { className: 'hj-3d', lang: X.l, dir: N.rtl(X.l) ? 'rtl' : 'ltr' }); Z.setAttribute('role', 'dialog'); Z.setAttribute('aria-modal', 'true'); Z.setAttribute('aria-label', x.lieu3dAide);
+    Z.innerHTML = `<canvas tabindex="0" role="img" aria-label="${esc(x.lieu3dAide)}. ${esc(x.marcher)}"></canvas><div class="hj-3noms" aria-hidden="true"></div><div class="hj-3voile vu"><span role="status">${esc(mots.attente)}</span></div>
+      <header>${Parcours.bouton(esc(L.retour), 'data-cr="reculer"')}<button class="hj-3b" data-h="haut" aria-pressed="false">${esc(x.vueHaut)}</button></header>
+      <footer><p class="hj-3dit" role="status">${esc(x.marcher)}</p><nav class="hj-3lieux" aria-label="${esc(x.lieu3d)}">${LIEUX3D.map(k => `<button data-l="${k}">${esc(t.lieux[k][0])}</button>`).join('')}</nav><div class="hj-3actions"><button data-h="avancer">${esc(x.avancer)}</button><button data-h="reculer">${esc(x.reculer)}</button><button class="plein" data-h="tour">${esc(x.faireTour)}</button></div><p class="hj-3avis">${esc(x.avertit)}</p></footer>`;
+    Parcours.ouvrir({ d: { s: 1 }, defaire: () => fermer3() }); const $z = c => Z.querySelector(c), C = $z('canvas'), voile = $z('.hj-3voile'), dit = $z('.hj-3dit'), noms3 = $z('.hj-3noms');
+    autres.forEach(e => { e.inert = true; }); R.append(Z); requestAnimationFrame(() => Z.classList.add('vu')); $z('.nr').focus({ preventScroll: true });
+    function fermer3() { if (fin) return; fin = true; vie3.abort(); H3 = null; autres.forEach(e => { e.inert = false; }); Z.classList.remove('vu'); setTimeout(() => { vue?.dispose(); Z.remove(); }, 240); if (!fini) focus?.focus?.({ preventScroll: true }); }
+    H3 = { fermer: fermer3, touche: () => false };
+    const etiquettes = new Map(LIEUX3D.map(k => { const e = document.createElement('span'); e.textContent = t.lieux[k][0]; e.hidden = true; noms3.append(e); return [k, e]; }));
+    // Les noms qui se gêneraient s'effacent : le premier de la liste garde sa place
+    const nommer3 = () => { if (!vue) return; const pris = [], l = Z.clientWidth, y0 = $z('header').offsetHeight + 6, y1 = $z('footer').offsetTop - 6, g = vue.galerie; for (const k of LIEUX3D) { const e = etiquettes.get(k), dehors = /^(safa|marwa|reperes)$/.test(k), p = dehors === (g && !vue.enHaut) || k === 'kaaba' && !g ? vue.placer(k) : null; e.hidden = !p; if (!p) continue; const w = e.offsetWidth, h = e.offsetHeight, x = borne(p[0] - w / 2, 6, l - w - 6), y = borne(p[1] - h, y0, y1 - h); if (Math.abs(x + w / 2 - p[0]) > w || pris.some(r => x < r[0] + r[2] + 4 && x + w + 4 > r[0] && y < r[1] + r[3] + 4 && y + h + 4 > r[1])) { e.hidden = true; continue; } pris.push([x, y, w, h]); e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } };
+    const bouger = f => { if (calme) return f(); voile.classList.add('vu'); setTimeout(() => { if (!fin) { f(); setTimeout(() => voile.classList.remove('vu'), 90); } }, 230); };
+    const haut3 = v => { vue.vue(v); const b = $z('[data-h=haut]'); b.setAttribute('aria-pressed', v); b.textContent = v ? x.vueSol : x.vueHaut; if (v) { dit.textContent = x.lieu3dAide; Z.querySelectorAll('[data-l]').forEach(l => l.setAttribute('aria-pressed', 'false')); } }, compte3 = () => (tours > 6 ? x.sept : dire(x.toursFaits, { n: chiffre(tours) })), arrete = () => { encours = false; $z('[data-h=tour]').disabled = false; };
+    const arrivee = () => { if (encours) { arrete(); tours++; dit.textContent = compte3(); } };
+    const lieu3 = k => { arrete(); Z.querySelectorAll('[data-l]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.l === k); if (b.dataset.l === k) b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calme ? 'auto' : 'smooth' }); }); dit.textContent = t.lieux[k][1]; const f = () => { haut3(false); vue.aller(k, vue.estLoin(k)); }; vue.enHaut || vue.estLoin(k) ? bouger(f) : f(); };
+    const avancer3 = m => { arrete(); if (vue.enHaut) haut3(false); vue.pas(m); };
+    const tour3 = () => { if (encours) return; if (tours > 6) tours = 0; const f = () => { encours = true; $z('[data-h=tour]').disabled = true; dit.textContent = dire(x.toursFaits, { n: chiffre(tours) }); vue.tour(); }; vue.enHaut || calme ? f() : bouger(f); };
+    try {
+      const m = await import(new URL('assets/haram.js', BASE).href); if (fin) return; await new Promise(ok => requestAnimationFrame(() => setTimeout(ok, 30)));
+      vue = m.creerHaram(C, { calme, surImage: nommer3, surArrivee: arrivee });
+    } catch (e) { if (!fin) { console.warn('[rites] 3D', e); voile.firstChild.textContent = x.sans3d; $z('footer').inert = true; $z('[data-h=haut]').disabled = true; } return; }
+    if (fin) return vue.dispose(); C.addEventListener('webglcontextlost', () => { if (!fin) { voile.firstChild.textContent = x.sans3d; voile.classList.add('vu', 'panne'); $z('footer').inert = true; } }, s);
+    const tailler = () => vue.taille(Z.clientWidth, Z.clientHeight), oeil = new ResizeObserver(tailler); oeil.observe(Z); s.signal.addEventListener('abort', () => oeil.disconnect()); tailler(); vue.aller(depart, true); if (depart !== 'kaaba') Z.querySelector(`[data-l=${depart}]`)?.setAttribute('aria-pressed', 'true'); requestAnimationFrame(() => requestAnimationFrame(() => { voile.classList.remove('vu'); voile.firstChild.textContent = ''; }));
+    C.addEventListener('pointerdown', e => { q = { i: e.pointerId, x: e.clientX, y: e.clientY }; C.setPointerCapture(e.pointerId); }, s);
+    C.addEventListener('pointermove', e => { if (q?.i !== e.pointerId) return; const k = 1.5 / Math.min(Z.clientWidth, 700); vue.tourner((e.clientX - q.x) * k, (e.clientY - q.y) * k); q.x = e.clientX; q.y = e.clientY; }, s); for (const n of ['pointerup', 'pointercancel']) C.addEventListener(n, () => { q = null; }, s);
+    C.addEventListener('wheel', e => { e.preventDefault(); if (performance.now() > libre) { libre = performance.now() + 500; avancer3(e.deltaY < 0 ? 4 : -4); } }, { passive: false, signal: vie3.signal });
+    Z.addEventListener('click', e => { const b = e.target.closest('[data-l],[data-h]'); if (!b || !vue) return; if (b.dataset.l) return lieu3(b.dataset.l); ({ haut: () => haut3(!vue.enHaut), avancer: () => avancer3(5), reculer: () => avancer3(-5), tour: tour3 })[b.dataset.h](); }, s);
+    H3.touche = e => { if (e.altKey || e.ctrlKey || e.metaKey) return false; const f = { ArrowUp: () => avancer3(4), ArrowDown: () => avancer3(-4), ArrowLeft: () => vue.tourner(.16, 0), ArrowRight: () => vue.tourner(-.16, 0) }[e.key]; f?.(); return !!f; };
+  }
 
   // ── Panneau ── étapes, source, lieu, rappel
   function panneau(l) {
@@ -452,7 +523,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   const policeCoran = () => { if ([...document.fonts].some(f => f.family.replace(/"/g, '') === 'Coran')) return; const f = new FontFace('Coran', `url(${new URL('assets/coran/UthmanicHafs-v-3.0.ttf', BASE)})`); document.fonts.add(f); f.load().then(() => { if (!fini && pile.length) placerPanneau(); }, () => document.fonts.delete(f)); };
 
   function touche(e) {
-    if (R.inert) return;
+    if (R.inert) return; if (H3 && H3.touche(e)) { e.preventDefault(); return; }
     if (e.key === 'Escape') { e.stopPropagation(); return reculer(); }
     if (e.key === 'Tab') return cercle(e);
     if (!guide || pile.length || e.altKey || e.ctrlKey || e.metaKey) return; const s = { ArrowRight: rtl ? -1 : 1, ArrowLeft: rtl ? 1 : -1 }[e.key];
@@ -468,7 +539,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
     const montrer = (...v) => { if (!dedans && !pile.length) ouvreur = b; panneau(dedans ? [...pile, v] : [v]); };
     ({ fermer, relancer: demarrer, guide: () => ouvrir(d.g), suivante, precedente, guides: seuil, etape: () => { panneau([]); avancer(+d.n); }, etapes: () => (pile.at(-1)?.[0] === 'etapes' ? panneau([]) : montrer('etapes')),
       source: () => montrer('source', d.k), sources: () => montrer('sources'), lieu: () => { if (pas()?.lieux?.includes(d.k)) venir(d.k); montrer('lieu', d.k); }, voir: () => montrer('voir', d.g, d.n), venir: () => { venir(d.k); remonter(); },
-      compter: () => compter(1), annuler: () => compter(-1), recommencer: () => compter(0), masquer: () => panneau([]), reculer, taille: () => { haut = !haut; placerPanneau(); } })[d.cr]?.();
+      visite: () => visiter(d.k), ecole: () => choisirEcole(b), ecouter: () => ecouter(b), compter: () => compter(1), annuler: () => compter(-1), recommencer: () => compter(0), masquer: () => panneau([]), reculer, taille: () => { haut = !haut; placerPanneau(); } })[d.cr]?.();
   });
 
   await demarrer();

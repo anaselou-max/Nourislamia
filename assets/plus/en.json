@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Common mistakes",
+  "faux": "Mistake",
+  "juste": "What to do",
+  "ecoles": "According to your school",
+  "ecolesAide": "Summary prepared with an AI from the known teaching of the schools, not reviewed by a person. Check with a scholar of your school.",
+  "toutes": "All four",
+  "noms": [
+   "Hanafi",
+   "Maliki",
+   "Shafi'i",
+   "Hanbali"
+  ],
+  "ecouter": "Listen to this step",
+  "arreter": "Stop the voice",
+  "voixAide": "This is your phone's own voice. The Arabic words are there to read on screen: it does not say them.",
+  "sansVoix": "Your phone has no voice in {l}.",
+  "lieu3d": "Move around in 3D",
+  "lieu3dAide": "The Sacred Mosque, simplified view",
+  "avertit": "A simplified view for learning the steps. It replaces neither the visit nor the pilgrimage.",
+  "marcher": "Swipe to look around. Tap a place to go there.",
+  "avancer": "Move forward",
+  "reculer": "Move back",
+  "faireTour": "Do a round",
+  "toursFaits": "{n} of 7",
+  "sept": "Seven rounds: the tawaf is complete.",
+  "vueHaut": "View from above",
+  "vueSol": "Ground view",
+  "sans3d": "This device cannot display 3D.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "Passing the miqat without ihram, thinking: “I'll put it on when I get there.”",
+     "If you are coming for Hajj or Umrah, enter ihram at the miqat, or before flying over it. If you have passed it, go back and ask a scholar."
+    ],
+    [
+     "Thinking that ihram means the two cloths.",
+     "Ihram is the intention to enter the rite. The cloths are what you wear for it."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Thinking that a woman who is menstruating cannot enter ihram.",
+     "She washes and enters ihram like everyone else. The tawaf waits until she is purified, and the sa'y comes after it."
+    ],
+    [
+     "Men: keeping the right shoulder bare from the miqat onwards, even while praying.",
+     "The shoulder is bared only for the tawaf of Umrah or of arrival, according to most scholars. To pray, cover both shoulders."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Men: sleeping with a cap or a blanket over the head.",
+     "The head stays uncovered, even at night. Sheltering from the sun under a parasol or a tent is allowed."
+    ],
+    [
+     "No longer washing, for fear of breaking ihram.",
+     "You may wash, your head too."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Praying two rak'ahs on entering, before the tawaf.",
+     "On arriving, the Prophet ﷺ began with the tawaf."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Pushing others to kiss the Black Stone.",
+     "Gesture to it from afar, saying “Allahu akbar”: the Prophet ﷺ did so."
+    ],
+    [
+     "Cutting through the Hijr, between the low wall and the Kaaba.",
+     "The Hijr is part of the Kaaba. Walk around the outside, otherwise your round is incomplete."
+    ],
+    [
+     "Touching every corner and wall of the Kaaba.",
+     "The Prophet ﷺ touched only the Black Stone and the Yemeni Corner."
+    ],
+    [
+     "Thinking that each round has its own required supplication.",
+     "No supplication is set round by round. Call upon Allah in your own words."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Blocking the crowd to pray right behind the Station.",
+     "Pray further away: Umm Salamah did not pray until she was outside."
+    ],
+    [
+     "Touching or kissing the Station of Ibrahim.",
+     "The verse asks us to pray there. No text asks us to touch it."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Counting there and back as a single crossing.",
+     "Going counts as one, coming back counts as two. You finish at al-Marwah."
+    ],
+    [
+     "Men: running from one end to the other.",
+     "Quicken your pace only between the green markers. Walk the rest of the way."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Cutting only two or three locks.",
+     "The Prophet ﷺ had his right side shaved, then his left: the whole head. The schools differ on the minimum."
+    ],
+    [
+     "Cutting your hair or putting your clothes back on before the sa'y is finished.",
+     "The hair is cut after the seventh crossing. You then leave ihram."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Thinking that Hajj must be performed several times.",
+     "It is due only once in a lifetime, for those who have the means."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Thinking that Hajj is lost if you did not sleep at Mina on the night of the 8th.",
+     "For most scholars, that night is a sunnah. The Hajj remains valid."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Spending the day outside the limits without knowing it.",
+     "Check the signs. Without a moment inside Arafat, there is no Hajj."
+    ],
+    [
+     "Climbing the mount at all costs.",
+     "The whole plain of Arafat is suitable."
+    ],
+    [
+     "Leaving before sunset.",
+     "The Prophet ﷺ stayed until the sun had disappeared."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Picking up pebbles on arrival, before praying.",
+     "Begin with maghrib and isha. There is time for the pebbles."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Throwing in anger, or throwing shoes and large stones.",
+     "This is an act of worship: small pebbles, and “Allahu akbar” with each one."
+    ],
+    [
+     "Throwing all seven pebbles at once.",
+     "Throw them one by one."
+    ],
+    [
+     "Thinking that the pebble must hit the pillar.",
+     "It is enough for it to fall into the basin."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Worrying because you changed the order of the rites of the 10th.",
+     "On that day, the Prophet ﷺ told those who had changed the order that there was no harm in it. Some schools nevertheless require a sacrifice in certain cases."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Going home without having performed this tawaf.",
+     "Without it, Hajj is not complete. According to the scholars, no sacrifice can replace it."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Throwing in the morning, on the 11th, 12th and 13th.",
+     "Wait until the sun has passed its zenith. Abu Hanifa allowed it earlier on the day of departure."
+    ],
+    [
+     "Starting with al-Aqaba.",
+     "The order is: the small pillar, the middle one, then al-Aqaba."
+    ],
+    [
+     "Having someone else throw your pebbles without a real reason.",
+     "That is for the sick, the very elderly or those who truly cannot."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Performing the farewell tawaf, then staying another day.",
+     "Do it just before you set off."
+    ],
+    [
+     "Thinking that visiting Madinah is part of Hajj.",
+     "It is recommended, at any time of the year."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "Umrah, once in a lifetime",
+   "ablutions": "Ablution during the tawaf",
+   "deux": "The two rak'ahs after the tawaf",
+   "say": "The sa'y",
+   "cheveux": "The minimum to cut, for men",
+   "forme": "The preferred form of Hajj",
+   "mahram": "A woman without a mahram, for the obligatory Hajj",
+   "coucher": "Staying at Arafat until sunset",
+   "muzdalifa": "The minimum at Muzdalifah",
+   "saiqiran": "The sa'y of someone performing qiran",
+   "nuits": "Spending the nights at Mina",
+   "adieu": "The farewell tawaf"
+  },
+  "avis": {
+   "sunna": "Sunnah: recommended",
+   "obligatoire": "Obligatory",
+   "reparable": "Obligatory; missing it is made up for, usually with a sacrifice",
+   "condition": "Condition: without it, the tawaf is not valid",
+   "pilier": "Pillar: nothing can replace it",
+   "deuxavis": "Two opinions within the school: obligatory or sunnah",
+   "quart": "A quarter of the head",
+   "tete": "The whole head",
+   "trois": "Three hairs",
+   "qiran": "Qiran",
+   "ifrad": "Ifrad",
+   "tamattu": "Tamattu'",
+   "mahramoui": "A mahram is required",
+   "groupe": "Allowed with a safe group",
+   "nuit": "Pillar: being there for a moment after sunset",
+   "apresaube": "Being there for a moment after dawn",
+   "halte": "Stopping there long enough to set down one's belongings",
+   "apresminuit": "Being there for a moment after the middle of the night",
+   "deuxsai": "Two: one for Umrah, one for Hajj",
+   "unsai": "One is enough",
+   "groupefemmes": "Allowed with a group of trustworthy women"
+  }
+ },
+ "imam": {
+  "qr": "Share by QR code",
+  "qrTitre": "The texts of the sermon",
+  "qrAide": "Display this code at the mosque exit. Worshippers can find the verses and hadiths you quoted, in their own language.",
+  "qrContenu": "The code contains only the title, the date and the references. Your text is not shared.",
+  "qrTelecharger": "Download the image",
+  "qrLien": "Copy the link",
+  "qrCopie": "Link copied.",
+  "qrVide": "This sermon does not quote any verse or hadith yet.",
+  "ficheTitre": "The texts of the sermon",
+  "ficheAide": "Verses and hadiths quoted during this sermon. They come from the app's verified texts.",
+  "ficheAvis": "The title was written by the author of the sermon. The app does not verify who they are.",
+  "ficheFausse": "This link is incomplete or damaged. Scan the code again.",
+  "ficheSens": "The collection gives this hadith in Arabic. Ask your imam for its meaning.",
+  "ouvrirSunnah": "Check on sunnah.com",
+  "importer": "Import a sermon",
+  "importerAide": "Your own, or one your institution allows you to read",
+  "importerIntro": "Paste the text or choose a file. The app organizes it, then you have it checked like the others.",
+  "titre": "Title",
+  "premiere": "First khutbah",
+  "seconde": "Second khutbah",
+  "fichier": "Choose a file (.docx or .txt)",
+  "fichierPanne": "This file could not be read. Paste the text instead.",
+  "fichierLourd": "This file is too large.",
+  "droit": "I have the right to use this text.",
+  "droitManque": "Confirm that you have the right to use this text.",
+  "texteManque": "Add a title and the text of the first khutbah.",
+  "importerSource": "Where does it come from? (optional)",
+  "importerSourceExemple": "Example: ministry, federation, a past sermon of mine",
+  "importerCoran": "Verses typed by hand will be flagged during the check: you will replace them with the verified text.",
+  "importerBouton": "Organize this sermon",
+  "importe": "Sermon imported. Read it through, then have it checked.",
+  "formation": "Training",
+  "formationAide": "Six short lessons on preparing and giving a sermon",
+  "formationNote": "Advice written with an AI, not reviewed by a person. The Arabic text comes from the verified collections.",
+  "aFaire": "To do",
+  "faite": "Done",
+  "faites": "{n} of {m}",
+  "suivante": "Next lesson",
+  "etudier": "Study this passage with the scholars",
+  "perso": "A reminder of your own",
+  "persoAide": "Example: call the families, review the supplication",
+  "persoTexte": "Your reminder",
+  "persoJour": "Day",
+  "persoAjouter": "Add this reminder",
+  "persoRetirer": "Remove",
+  "jours": [
+   "Sunday",
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Thursday",
+   "Friday",
+   "Saturday"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "One single idea",
+    "d": "Choose a topic and stay with it",
+    "p": [
+     "Write in one sentence what everyone should take away with them.",
+     "Start from what your community is living through this week.",
+     "Keep two or three solid proofs rather than ten.",
+     "Remove anything that does not serve the idea, even if it is beautiful."
+    ],
+    "s": "The length of a man's prayer and the brevity of his sermon are a sign of his understanding. So lengthen the prayer and shorten the sermon. And there is magic in some eloquence.",
+    "f": "Write your sentence, then read it to someone. If they can repeat it, your topic is ready."
+   },
+   "coran": {
+    "t": "Quote the Quran accurately",
+    "d": "The verse, its passage, its explanation",
+    "p": [
+     "Read the verses before and after.",
+     "Read the explanation of at least one recognized scholar before quoting.",
+     "Say the verse in Arabic, then its meaning. A translation is not the Quran.",
+     "Do not make the verse say more than the scholars say about it."
+    ],
+    "f": "Choose a verse from your sermon and read its explanation in full."
+   },
+   "hadith": {
+    "t": "Verify a hadith",
+    "d": "The collection, the number, the grade",
+    "p": [
+     "Look for the exact text, with its collection and number.",
+     "Look at the grade given by a hadith scholar.",
+     "If you cannot find the source, do not quote it.",
+     "Be wary of texts received by message, even very well-known ones."
+    ],
+    "s": "Whoever deliberately lies about me, let him take his place in Hellfire.",
+    "f": "Take a hadith you often quote and find its source in “Search”."
+   },
+   "structure": {
+    "t": "Two khutbahs, one path",
+    "d": "Building it and keeping to time",
+    "p": [
+     "Begin with the praise, then announce your idea.",
+     "Do not forget the prayer upon the Prophet ﷺ, the call to taqwa, or a passage from the Quran: several schools require them.",
+     "In the first khutbah: the proof, then what it teaches us.",
+     "In the second: the reminder, one precise thing to do, then the supplication.",
+     "Read aloud with a timer. Reading aloud always takes longer."
+    ],
+    "s": "The Prophet ﷺ used to give two khutbahs and sit between them. He would recite the Quran and remind the people.",
+    "f": "Read your sermon in Minbar mode and note the actual time."
+   },
+   "douceur": {
+    "t": "Speak to everyone",
+    "d": "Young people, elders, converts, families",
+    "p": [
+     "Use everyday words and explain every Arabic term.",
+     "Never target a person or a family, even without naming them.",
+     "Give hope as much as you warn.",
+     "Think of the person who is coming for the first time."
+    ],
+    "s": "Make things easy and do not make them difficult. Give glad tidings and do not drive people away.",
+    "f": "Reread your sermon with a fifteen-year-old in mind. Change whatever they would not understand."
+   },
+   "conseil": {
+    "t": "Advise with sincerity",
+    "d": "The imam's role after the sermon",
+    "p": [
+     "Stay available for a few minutes after the prayer.",
+     "Say “I don't know” when you do not know, then look it up.",
+     "For a question of law, health or violence, refer the person to someone qualified.",
+     "Keep what people confide in you to yourself, unless someone is in danger."
+    ],
+    "s": "“The religion is sincere counsel.” We said: “Towards whom?” He said: “Towards Allah, His Book, His Messenger, the leaders of the Muslims and the Muslims as a whole.”",
+    "f": "Prepare a list of three contacts to refer people to: a scholar, a doctor, a support organization."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "Grammar",
+  "grammaireD": "Twelve short lessons, with exercises",
+  "regle": "The rule",
+  "exemples": "Examples",
+  "exercice": "Exercise",
+  "commencer": "Do the exercise",
+  "coran": "In the Quran",
+  "voir": "Read verse {v}",
+  "revoirRegle": "Read the rule again, then try once more.",
+  "reussie": "Lesson passed",
+  "aRevoir": "This lesson will come back tomorrow.",
+  "refaire": "Do the exercise again",
+  "duJour": "A rule to review today",
+  "note": "Lessons written with an AI, not reviewed by a person.",
+  "racines": "Word roots",
+  "racinesD": "Words of the same family",
+  "racinesAide": "Many Arabic words come from a root, often of three letters. Choose the first letter.",
+  "famille": "Words from the root {r}",
+  "voirFamille": "See the whole family",
+  "micro": "Practice aloud",
+  "microAide": "Listen to the model, record yourself, then compare. Your voice stays on this device and is erased when you leave the page.",
+  "microAvis": "You do the comparing: the app does not grade your pronunciation.",
+  "modele": "The model",
+  "enregistrer": "Record myself",
+  "stop": "Stop",
+  "maVoix": "My voice",
+  "comparer": "Compare the two",
+  "microRefus": "Allow the microphone in your browser settings.",
+  "microAbsent": "Recording is not possible on this device.",
+  "lecons": {
+   "especes": {
+    "t": "Three kinds of words",
+    "p": [
+     "Every Arabic word is a noun, a verb or a particle.",
+     "A noun names a person, a thing or an idea. A verb tells of an action in time. A particle links words together: in, to, on."
+    ],
+    "ex": [
+     "a book: noun",
+     "he wrote: verb",
+     "in: particle"
+    ],
+    "q": [
+     "Which one is a verb?",
+     "Which one is a particle?"
+    ],
+    "c": "The verse begins with a verb, “read”, then a particle, “in”, then a noun, “name”."
+   },
+   "article": {
+    "t": "“A” and “the”",
+    "p": [
+     "The doubled sign at the end of a word often means “a” or “an”. ال at the beginning means “the”. A word never carries both.",
+     "Before certain letters, the ل of ال is not pronounced: the next letter is doubled instead."
+    ],
+    "ex": [
+     "a book",
+     "the book",
+     "the sun: we say “ash-shams”"
+    ],
+    "q": [
+     "Which one means “the house”?",
+     "In which word is the ل not heard?"
+    ],
+    "c": "Here the word “book” carries ال: “the Book”."
+   },
+   "genre": {
+    "t": "Masculine and feminine",
+    "p": [
+     "Every Arabic noun is masculine or feminine.",
+     "The ending ة almost always marks the feminine. A few words are feminine without it, like شَمْس, the sun."
+    ],
+    "ex": [
+     "a Muslim man",
+     "a Muslim woman",
+     "a city"
+    ],
+    "q": [
+     "Which one is feminine?",
+     "Which one is masculine?"
+    ],
+    "c": "The verse names men and women side by side: Muslim men, Muslim women."
+   },
+   "phrase": {
+    "t": "The sentence without a verb",
+    "p": [
+     "In the present, Arabic does not say “is” or “are”. You give the subject, then what you say about it.",
+     "The subject carries ال, and what follows does not. If both carry it, it is first understood as a phrase: “the big house”."
+    ],
+    "ex": [
+     "The house is big.",
+     "The boy is small."
+    ],
+    "q": [
+     "Which one says “The house is big”?",
+     "Which one says “The boy is small”?"
+    ],
+    "c": "“Praise is for Allah”: a sentence without a verb."
+   },
+   "accord": {
+    "t": "The adjective follows the noun",
+    "p": [
+     "The adjective comes after the noun and matches it: masculine or feminine, same number, with or without ال, and the same vowel at the end."
+    ],
+    "ex": [
+     "a big house",
+     "a big city",
+     "the big house"
+    ],
+    "q": [
+     "Which adjective goes with مَدِينَةٌ?",
+     "Which adjective goes with الْبَيْتُ?"
+    ],
+    "c": "“The straight path”: both words carry ال."
+   },
+   "pronoms": {
+    "t": "I, you, he… and my, your, his",
+    "p": [
+     "Subject pronouns are separate words.",
+     "To say “my”, “your”, “his”, Arabic attaches a short ending to the noun."
+    ],
+    "ex": [
+     "I",
+     "you (to a man)",
+     "he",
+     "she",
+     "we",
+     "my book",
+     "your book (to a man)",
+     "his book"
+    ],
+    "q": [
+     "Which one means “my book”?",
+     "Which one means “his book”?",
+     "Which one means “we”?"
+    ],
+    "c": "You hear “your religion” and “my religion”. In “my religion”, the ending is not written: only its kasra remains."
+   },
+   "annexion": {
+    "t": "The boy's book",
+    "p": [
+     "To say “of”, Arabic places two nouns side by side.",
+     "The first loses ال and the doubled final sign. The second takes a kasra at the end."
+    ],
+    "ex": [
+     "the boy's book",
+     "the door of the house"
+    ],
+    "q": [
+     "Which one means “the door of the house”?",
+     "Which one means “the boy's book”?"
+    ],
+    "c": "“Master of the Day of Recompense”: three nouns in a row."
+   },
+   "nombre": {
+    "t": "One, two, many",
+    "p": [
+     "Arabic has a special form for two: you add ـَانِ.",
+     "For several men, you often add ـُونَ. Many nouns change their inner shape instead: these plurals are learned along with the word."
+    ],
+    "ex": [
+     "one Muslim",
+     "two Muslims",
+     "Muslims",
+     "books: كِتَاب changes on the inside"
+    ],
+    "q": [
+     "Which one means “two Muslims”?",
+     "Which one means “believers”?"
+    ],
+    "c": "The verse names “the believers”, with the plural ending."
+   },
+   "passe": {
+    "t": "The verb in the past",
+    "p": [
+     "The basic form of a verb is “he did”.",
+     "The end of the verb tells you who is acting. No pronoun is needed."
+    ],
+    "ex": [
+     "he wrote",
+     "she wrote",
+     "you wrote (said to a man)",
+     "I wrote",
+     "they wrote"
+    ],
+    "q": [
+     "Which one means “I wrote”?",
+     "Which one means “she wrote”?",
+     "Which one means “they entered”?"
+    ],
+    "c": "You read “He created”, a verb in the past."
+   },
+   "present": {
+    "t": "The verb in the present",
+    "p": [
+     "In the present, it is the beginning of the verb that tells you who is acting: يَـ he, تَـ she or you, أَ I, نَـ we.",
+     "The same form is also used for what happens repeatedly or is yet to come."
+    ],
+    "ex": [
+     "he writes",
+     "she writes",
+     "I write",
+     "we write"
+    ],
+    "q": [
+     "Which one means “I write”?",
+     "Which one means “we enter”?"
+    ],
+    "c": "“You alone we worship”: the verb begins with نَـ, “we”."
+   },
+   "cas": {
+    "t": "The last vowel",
+    "p": [
+     "The last vowel of a noun tells you its role in the sentence.",
+     "Damma for the one who acts, fatha for the one who receives the action, kasra after a particle such as فِي or إِلَى."
+    ],
+    "ex": [
+     "The boy entered.",
+     "I saw the boy.",
+     "to the boy"
+    ],
+    "q": [
+     "Which one comes after فِي?",
+     "Which one comes after دَخَلَ, to say who entered?"
+    ],
+    "c": "After the particle بِـ, the word “Lord” takes a kasra."
+   },
+   "racines": {
+    "t": "Roots and patterns",
+    "p": [
+     "Three letters carry an idea: ك ت ب, writing.",
+     "Place them in a pattern and you get a word: the one who does, what is done, the place where it is done."
+    ],
+    "ex": [
+     "he wrote",
+     "one who writes",
+     "what is written",
+     "the place where one writes: an office"
+    ],
+    "q": [
+     "Which one means “one who writes”?",
+     "Which one comes from the root ع ل م, knowledge?"
+    ],
+    "c": "“He taught” comes from the root ع ل م, like the word for “scholar”."
+   }
+  }
+ }
+}

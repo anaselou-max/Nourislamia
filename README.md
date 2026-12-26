@@ -63,12 +63,15 @@ Tests : `node --test`.
 - `assets/rites/sources.json` : hadiths et versets en arabe, écrits par `outils/rites/extraire.py`. Ne rien y modifier à la main. Les versets et leurs traductions viennent de `assets/coran/`.
 - `memoire.js` / `memoire.css` : « Mémoriser » (apprendre des versets, puis les réviser), chargés à l'ouverture. Règles des révisions : `memoire-calcul.js`. Progression, sur l'appareil et, au choix, dans le compte : `memoire-garde.js`, `supabase/008_memoire.sql`. Textes : `assets/memoire/textes/`.
 - `arabe.js` / `arabe.css` : « Apprendre l'arabe » (alphabet, leçons, dictionnaire), chargés à l'ouverture. La progression reste dans le navigateur (`nour_arabe`). Données, sources, licences et voix : `assets/arabe/LISEZMOI.md` ; elles sont écrites par `outils/arabe/`.
+- `assets/plus/` : erreurs fréquentes, avis des quatre écoles, grammaire et formation des imams, dans les 20 langues. `plan.json` : sources, bonnes réponses, avis. Contrôle : `tests/plus.test.mjs`.
+- `scene/haram.js` : la Mosquée sacrée en 3D, simplifiée et sans aucune inscription, compilée dans `assets/haram.js`, chargée seulement si on ouvre la visite. As-Safa et al-Marwa y sont plus proches qu'en vrai.
 - `relief.js` et `assets/rites/relief/` : le relief des photographies des guides (WebGL, sans bibliothèque) et la profondeur de chacune.
 - `assets/rites/photos/` : une photographie par lieu, nette et en aperçu léger. Origine, licences et règles dans `LISEZMOI.md`. Les noms posés dessus et les chemins (tawaf, sa'y, miqats) sont réglés dans `VUES`, en haut de `hajj.js`.
 
 ## Espace Imam
 - `imam.js` / `imam.css` : l'entrée, la préparation du prêche, le contrôle, le mode Minbar, la bibliothèque et les rappels, chargés à l'ouverture. `imam-document.js` : structure, durée, dates et document (écran, impression et PDF).
 - `imam-garde.js` : prêches enregistrés sur l'appareil ; sauvegarde dans le compte seulement si l'imam l'active. `sw.js` : ouverture sans connexion de toute l'app, réseau d'abord ; `manifest.webmanifest` permet de l'installer.
+- `imam-plus.js` : la fiche du prêche lue par QR code (tout est dans le lien, rien n'est envoyé au serveur) et l'import d'un prêche (.docx, .txt, texte collé), lu sur l'appareil. `assets/plus/qrcode.js` : qrcode-generator 2.0.4, licence MIT.
 - `api/imam.js` : écriture, réécriture d'une partie, contrôle par une seconde IA, recherche. `api/_imam.js` : textes exacts et contrôles sans IA. `api/pdf.js` fabrique aussi le PDF du Jumu'a.
 - `assets/imam/` : recueil de hadiths, formules, textes et image d'entrée. Sources, licences et règles dans `LISEZMOI.md`. Le recueil est écrit par `outils/imam/hadiths.py`, jamais à la main.
 - `supabase/006_preches.sql` : la sauvegarde des prêches. À appliquer avant la mise en ligne.
@@ -88,3 +91,6 @@ Tests : `node --test`.
 - `python3 outils/deployer.py production` : publie la branche `main`, après accord.
 - `python3 outils/deployer.py preview <branche>` : version d'essai, avec les langues en attente.
 - `python3 outils/deployer.py verifier <branche>` : contrôle l'accès et les fichiers, sans rien publier.
+
+## Mesurer les réponses de l'IA
+- `outils/qualite/essai.mjs` pose quatorze questions à la vraie IA d'une version d'essai et contrôle par programme : aucun hadith hors du recueil, aucun verset inexistant, aucune référence écrite par l'IA, incertitude dite. Résultats : `docs/qualite/`. Il ne juge pas la justesse religieuse.

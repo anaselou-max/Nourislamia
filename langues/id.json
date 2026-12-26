@@ -305,8 +305,17 @@
   "ville": "Kota yang digunakan: {v}",
   "plat": "Pegang ponsel mendatar, dalam mode potret",
   "calibre": "Kompas kurang akurat: gerakkan ponsel membentuk angka 8",
-  "conseil": "Jauhi magnet dan logam"
- },
+  "conseil": "Jauhi magnet dan logam",
+    "confiance": "Tingkat kepercayaan: {v}",
+    "haute": "tinggi",
+    "moyenne": "sedang",
+    "faible": "rendah",
+    "marge": "Ponsel Anda menyatakan ketelitian {n}°.",
+    "sansPrecision": "Ponsel Anda tidak menyebutkan ketelitiannya. Periksa dengan patokan yang sudah Anda kenal.",
+    "perturbe": "Pengukuran terganggu: jauhi logam, magnet, dan mobil.",
+    "champFaible": "Medan magnet di wilayah ini lemah. Periksa dengan patokan yang sudah Anda kenal.",
+    "mesure": "Memeriksa pengukuran…"
+  },
  "villes": {
   "mecque": "Makkah",
   "medine": "Madinah",

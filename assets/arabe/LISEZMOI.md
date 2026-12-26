@@ -16,6 +16,9 @@ La licence demande de nommer la source et de garder la même licence : **tout le
 - Les mots grossiers et les dialectes sont écartés. Les citations du Coran ne sont pas reprises : la fiche ouvre le verset dans le lecteur.
 - Aucune définition arabe-arabe n'est disponible ; l'app le dit.
 
+### Familles de mots (`dico/racines/`)
+Écrites par `node outils/arabe/racines.mjs` d'après la racine déjà notée dans chaque fiche : 1 773 racines d'au moins deux mots. Aucune racine n'est devinée. À relancer après un changement du dictionnaire.
+
 ## Voix (`voix/`)
 Écrites par `outils/arabe/voix.py`. Voix de synthèse « Yara » (ElevenLabs, par Higgsfield), une seule voix partout. **Aucune personne ne l'a encore validée.**
 

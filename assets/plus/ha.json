@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Kurakurai da ake yawan yi",
+  "faux": "Kuskure",
+  "juste": "Abin da ya kamata",
+  "ecoles": "Bisa ga mazhabarku",
+  "ecolesAide": "Taƙaitaccen bayani da aka shirya da AI bisa sanannun koyarwar mazhabobi, mutum bai duba shi ba. Ku tabbatar a wurin malamin mazhabarku.",
+  "toutes": "Duka huɗun",
+  "noms": [
+   "Hanafi",
+   "Maliki",
+   "Shafi'i",
+   "Hanbali"
+  ],
+  "ecouter": "Saurari wannan mataki",
+  "arreter": "Dakatar da muryar",
+  "voixAide": "Wannan muryar wayarku ce. Kalmomin Larabci ana karanta su a allo: muryar ba ta faɗar su.",
+  "sansVoix": "Wayarku ba ta da muryar {l}.",
+  "lieu3d": "Zagaya cikin 3D",
+  "lieu3dAide": "Masallaci Mai Alfarma, a sauƙaƙe",
+  "avertit": "Hoto ne mai sauƙi don koyon ayyukan. Ba ya maye gurbin ziyara ko aikin Hajji da Umara.",
+  "marcher": "Ku ja yatsa don kallon kewaye. Ku taɓa wuri don zuwa can.",
+  "avancer": "Matsa gaba",
+  "reculer": "Koma baya",
+  "faireTour": "Yi kewaye ɗaya",
+  "toursFaits": "{n} cikin 7",
+  "sept": "Kewaye bakwai: ɗawafi ya cika.",
+  "vueHaut": "Kallo daga sama",
+  "vueSol": "Kallo a tsaye a ƙasa",
+  "sans3d": "Wannan na'ura ba ta iya nuna 3D ba.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "Ƙetare miƙati ba tare da ihrami ba, ana cewa: “Zan shiga ihrami idan na isa.”",
+     "Idan kun zo don Hajji ko Umara, ku shiga ihrami a miƙati, ko kafin jirgi ya wuce ta samansa. Idan kun riga kun ƙetare shi, ku koma can ku tambayi malami."
+    ],
+    [
+     "Zaton cewa ihrami shi ne zannuwan nan biyu.",
+     "Ihrami shi ne niyyar shiga ibadar. Zannuwan tufafinsa ne."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Zaton cewa mace mai haila ba za ta iya shiga ihrami ba.",
+     "Tana yin wanka ta shiga ihrami kamar sauran mutane. Ɗawafi yana jira sai ta yi tsarki, sa'ayi kuma yana zuwa bayansa."
+    ],
+    [
+     "Namiji: barin kafaɗar dama a buɗe tun daga miƙati, har a cikin salla.",
+     "Ana buɗe kafaɗar ne kawai a ɗawafin Umara ko na isowa, a wurin yawancin malamai. Idan za ku yi salla, ku rufe kafaɗunku biyu."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Namiji: yin barci da hula ko bargo a kai.",
+     "Kai yana kasancewa a buɗe, har da dare. An halatta fakewa daga rana a ƙarƙashin laima ko tanti."
+    ],
+    [
+     "Daina wanka don tsoron ɓata ihrami.",
+     "Kuna iya yin wanka, har da wanke kai."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Yin raka'a biyu da shiga, kafin ɗawafi.",
+     "Da Annabi ﷺ ya isa, ya fara ne da ɗawafi."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Tura mutane don sumbatar Baƙin Dutse.",
+     "Ku yi masa ishara daga nesa kuna cewa “Allahu akbar”: Annabi ﷺ ya yi haka."
+    ],
+    [
+     "Bi ta cikin Hijr, tsakanin gajeren bangon da Ka'aba.",
+     "Hijr ɓangare ne na Ka'aba. Ku bi ta wajensa, in ba haka ba kewayenku bai cika ba."
+    ],
+    [
+     "Shafa dukkan kusurwoyi da bangon Ka'aba.",
+     "Annabi ﷺ bai shafa komai ba sai Baƙin Dutse da Kusurwar Yemen."
+    ],
+    [
+     "Zaton cewa akwai wata addu'a da aka wajabta a kowane kewaye.",
+     "Babu wata addu'a da aka ƙayyade wa kowane kewaye. Ku roƙi Allah da kalmominku."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Tare wa mutane hanya don yin salla dab da bayan Maƙamu Ibrahim.",
+     "Ku yi salla daga nesa: Ummu Salama ba ta yi salla ba sai da ta fita."
+    ],
+    [
+     "Shafa ko sumbatar Maƙamu Ibrahim.",
+     "Ayar ta umarta a yi salla a wurin. Babu wani nassi da ya ce a shafa shi."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Ƙirga zuwa da dawowa a matsayin tafiya ɗaya.",
+     "Zuwa tafiya ɗaya ce, dawowa ta biyu ce. Za ku ƙare a Marwa."
+    ],
+    [
+     "Namiji: yin gudu daga farko har ƙarshe.",
+     "Ku yi sauri tsakanin korayen alamomi kawai. A sauran hanyar, ku yi tafiya ta yau da kullum."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Yanke gashi a wuri biyu ko uku kawai.",
+     "Annabi ﷺ ya sa aka aske masa gefen dama, sannan na hagu: dukan kai. Mazhabobi sun yi saɓani kan mafi ƙarancin abin da ya isa."
+    ],
+    [
+     "Yanke gashi ko sake sa tufafi kafin a gama sa'ayi.",
+     "Yanke gashi yana zuwa ne bayan tafiya ta bakwai. A lokacin ne kuke fita daga ihrami."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Zaton cewa dole a yi Hajji sau da yawa.",
+     "Sau ɗaya kawai yake wajaba a rayuwa, ga mai iko."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Zaton cewa Hajji ya ɓaci idan ba a kwana a Mina a daren 8 ba.",
+     "A wurin yawancin malamai, wannan kwana sunna ne. Hajji yana nan daram."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Yini a wajen iyakar Arfa ba tare da an sani ba.",
+     "Ku duba allunan. Idan ba a kasance a cikin Arfa ko na ɗan lokaci ba, babu Hajji."
+    ],
+    [
+     "Hawan tudun ko ta halin ƙaƙa.",
+     "Dukan filin Arfa wurin tsayuwa ne."
+    ],
+    [
+     "Tafiya kafin faɗuwar rana.",
+     "Annabi ﷺ ya tsaya har sai da rana ta ɓace."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Tsintar duwatsu da isowa, kafin salla.",
+     "Ku fara da magariba da isha'i. Akwai isasshen lokaci na tsintar duwatsu."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Yin jifa da fushi, ko jefa takalma da manyan duwatsu.",
+     "Ibada ce: ƙananan duwatsu, da “Allahu akbar” a kowanne."
+    ],
+    [
+     "Jefa duwatsun bakwai a lokaci ɗaya.",
+     "Ku jefa su ɗaya bayan ɗaya."
+    ],
+    [
+     "Zaton cewa dole dutsen ya taɓa ginshiƙin.",
+     "Ya isa ya faɗa cikin kwamin."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Damuwa saboda an sauya jerin ayyukan ranar 10.",
+     "A ranar, Annabi ﷺ ya amsa wa waɗanda suka sauya jerin cewa babu laifi. Amma wasu mazhabobi suna neman a yi yanka a wasu halaye."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Komawa gida ba tare da yin wannan ɗawafi ba.",
+     "Idan babu shi, Hajji bai cika ba. A wurin malamai, babu yankan da zai maye gurbinsa."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Yin jifa da safe, a ranakun 11, 12 da 13.",
+     "Ku jira sai rana ta karkata. Abu Hanifa ya halatta yin sa kafin haka a ranar tafiya."
+    ],
+    [
+     "Farawa da Al-Aƙaba.",
+     "Jerin shi ne: ƙaramar jamra, ta tsakiya, sannan Al-Aƙaba."
+    ],
+    [
+     "Sa wani ya yi muku jifa ba tare da dalili na gaskiya ba.",
+     "Wannan na mara lafiya ne, da tsoho sosai, ko wanda da gaske ba zai iya ba."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Yin ɗawafin bankwana, sannan a sake yin kwana guda.",
+     "Ku yi shi gab da kama hanya."
+    ],
+    [
+     "Zaton cewa ziyarar Madina tana cikin Hajji.",
+     "Mustahabbi ce, a kowane lokaci na shekara."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "Umara, sau ɗaya a rayuwa",
+   "ablutions": "Alwala yayin ɗawafi",
+   "deux": "Raka'a biyu bayan ɗawafi",
+   "say": "Sa'ayi",
+   "cheveux": "Mafi ƙarancin gashin da za a yanke, ga namiji",
+   "forme": "Nau'in Hajji da aka fi so",
+   "mahram": "Mace ba tare da muharrami ba, don Hajjin farilla",
+   "coucher": "Zama a Arfa har zuwa faɗuwar rana",
+   "muzdalifa": "Mafi ƙarancin abin da ake yi a Muzdalifa",
+   "saiqiran": "Sa'ayin mai yin ƙirani",
+   "nuits": "Kwana a Mina",
+   "adieu": "Ɗawafin bankwana"
+  },
+  "avis": {
+   "sunna": "Sunna: mustahabbi",
+   "obligatoire": "Wajibi",
+   "reparable": "Wajibi; idan an bar shi ana gyarawa, galibi da yanka",
+   "condition": "Sharaɗi: idan babu alwala, ɗawafi bai inganta ba",
+   "pilier": "Rukuni: babu abin da yake maye gurbinsa",
+   "deuxavis": "Ra'ayoyi biyu a mazhabar: wajibi ko sunna",
+   "quart": "Kashi ɗaya cikin huɗu na kai",
+   "tete": "Dukan kai",
+   "trois": "Silin gashi uku",
+   "qiran": "Ƙirani",
+   "ifrad": "Ifradi",
+   "tamattu": "Tamattu'i",
+   "mahramoui": "Dole a sami muharrami",
+   "groupe": "An halatta tare da amintacciyar ƙungiya",
+   "nuit": "Rukuni: kasancewa a can na ɗan lokaci bayan faɗuwar rana",
+   "apresaube": "Kasancewa a can na ɗan lokaci bayan ketowar alfijir",
+   "halte": "Yada zango a can, gwargwadon lokacin sauke kaya",
+   "apresminuit": "Kasancewa a can na ɗan lokaci bayan tsakiyar dare",
+   "deuxsai": "Biyu: ɗaya na Umara, ɗaya na Hajji",
+   "unsai": "Ɗaya kawai ya isa",
+   "groupefemmes": "An halatta tare da ƙungiyar amintattun mata"
+  }
+ },
+ "imam": {
+  "qr": "Raba ta lambar QR",
+  "qrTitre": "Nassoshin huɗuba",
+  "qrAide": "Ku nuna wannan lamba a ƙofar fita ta masallaci. Jama'a za su sami ayoyi da hadisan da aka kawo, a harshensu.",
+  "qrContenu": "Lambar tana ɗauke da taken, kwanan wata da madogarai kawai. Ba a raba rubutunku ba.",
+  "qrTelecharger": "Sauke hoton",
+  "qrLien": "Kwafi mahaɗin",
+  "qrCopie": "An kwafi mahaɗin.",
+  "qrVide": "Har yanzu wannan huɗuba ba ta ƙunshi wata aya ko hadisi ba.",
+  "ficheTitre": "Nassoshin huɗuba",
+  "ficheAide": "Ayoyi da hadisan da aka kawo a wannan huɗuba. Sun fito ne daga nassoshin manhajar da aka tantance.",
+  "ficheAvis": "Mai huɗubar ne ya rubuta taken. Manhajar ba ta tantance ko wane ne shi ba.",
+  "ficheFausse": "Wannan mahaɗi bai cika ba ko ya lalace. Ku sake ɗaukar lambar.",
+  "ficheSens": "Tarin yana ba da wannan hadisi da Larabci. Ku tambayi limaminku ma'anarsa.",
+  "ouvrirSunnah": "Tabbatar a sunnah.com",
+  "importer": "Shigo da huɗuba",
+  "importerAide": "Taku, ko wadda cibiyarku ta ba ku izinin karantawa",
+  "importerIntro": "Ku manna rubutun ko ku zaɓi fayil. Manhajar za ta tsara shi, sannan ku sa a tantance shi kamar sauran.",
+  "titre": "Take",
+  "premiere": "Huɗuba ta farko",
+  "seconde": "Huɗuba ta biyu",
+  "fichier": "Zaɓi fayil (.docx ko .txt)",
+  "fichierPanne": "Ba a iya karanta wannan fayil ba. Ku manna rubutun a maimakonsa.",
+  "fichierLourd": "Wannan fayil ya yi girma da yawa.",
+  "droit": "Ina da haƙƙin amfani da wannan rubutu.",
+  "droitManque": "Ku tabbatar cewa kuna da haƙƙin amfani da wannan rubutu.",
+  "texteManque": "Ku ƙara take da rubutun huɗuba ta farko.",
+  "importerSource": "Daga ina ta fito? (na zaɓi)",
+  "importerSourceExemple": "Misali: ma'aikata, ƙungiya, tsohuwar huɗubata",
+  "importerCoran": "Za a nuna ayoyin da aka rubuta da hannu yayin tantancewa: za ku maye gurbinsu da rubutun da aka tabbatar.",
+  "importerBouton": "Tsara wannan huɗuba",
+  "importe": "An shigo da huɗuba. Ku sake karanta ta, sannan ku sa a tantance ta.",
+  "formation": "Koyon huɗuba",
+  "formationAide": "Gajerun darussa shida kan shirya huɗuba da gabatar da ita",
+  "formationNote": "An rubuta shawarwarin da AI, mutum bai duba su ba. Rubutun Larabci ya fito ne daga littattafan da aka tantance.",
+  "aFaire": "Abin yi",
+  "faite": "An yi",
+  "faites": "{n} cikin {m}",
+  "suivante": "Darasi na gaba",
+  "etudier": "Ku yi nazarin wannan wuri da bayanin malamai",
+  "perso": "Tunatarwar kanku",
+  "persoAide": "Misali: kiran iyalai, maimaita addu'a",
+  "persoTexte": "Tunatarwarku",
+  "persoJour": "Rana",
+  "persoAjouter": "Ƙara wannan tunatarwa",
+  "persoRetirer": "Cire",
+  "jours": [
+   "Lahadi",
+   "Litinin",
+   "Talata",
+   "Laraba",
+   "Alhamis",
+   "Juma'a",
+   "Asabar"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Saƙo ɗaya kawai",
+    "d": "Zaɓen jigo da tsayawa a kansa",
+    "p": [
+     "Ku rubuta a jimla ɗaya abin da ya kamata kowa ya riƙe idan ya fita.",
+     "Ku fara daga abin da al'ummarku take ciki a wannan mako.",
+     "Ku riƙe dalilai biyu ko uku masu ƙarfi, maimakon goma.",
+     "Ku cire duk abin da ba ya taimakon saƙon, ko da yana da kyau."
+    ],
+    "s": "Lalle tsawon sallar mutum da gajartar huɗubarsa alama ce ta fahimtarsa. Saboda haka ku tsawaita salla, ku gajarta huɗuba. Kuma lalle a cikin iya magana akwai sihiri.",
+    "f": "Ku rubuta jimlarku, sannan ku karanta wa wani. Idan ya iya maimaita ta, jigonku ya shirya."
+   },
+   "coran": {
+    "t": "Kawo Alƙur'ani yadda ya dace",
+    "d": "Ayar, mahallinta, bayaninta",
+    "p": [
+     "Ku karanta ayoyin da ke gabaninta da na bayanta.",
+     "Ku karanta bayanin aƙalla sanannen malami ɗaya kafin ku kawo ayar.",
+     "Ku faɗi ayar da Larabci, sannan ma'anarta. Fassara ba Alƙur'ani ba ce.",
+     "Kada ku ɗora wa ayar abin da ya wuce abin da malamai suka faɗa a kanta."
+    ],
+    "f": "Ku zaɓi aya ɗaya daga huɗubarku ku karanta bayaninta gaba ɗaya."
+   },
+   "hadith": {
+    "t": "Tabbatar da hadisi",
+    "d": "Littafi, lamba, matsayi",
+    "p": [
+     "Ku nemi ainihin lafazin, tare da littafinsa da lambarsa.",
+     "Ku duba matsayin da wani malamin hadisi ya ba shi.",
+     "Idan ba ku sami madogarar ba, kada ku kawo shi.",
+     "Ku yi hattara da rubutun da ake turowa ta saƙo, ko da ya shahara sosai."
+    ],
+    "s": "Wanda ya yi mini ƙarya da gangan, to ya tanadi mazauninsa a Wuta.",
+    "f": "Ku ɗauki hadisin da kuke yawan kawowa, ku nemo madogararsa a “Nemo nassi”."
+   },
+   "structure": {
+    "t": "Huɗuba biyu, hanya ɗaya",
+    "d": "Tsara huɗuba da kiyaye lokaci",
+    "p": [
+     "Ku fara da yabon Allah, sannan ku bayyana saƙonku.",
+     "Kada ku manta da salati ga Annabi ﷺ, da kira zuwa ga taƙawa, da wani wuri daga Alƙur'ani: mazhabobi da dama sun wajabta su.",
+     "A huɗuba ta farko: dalili, sannan abin da yake koya mana.",
+     "A ta biyu: tunatarwa, wani takamaiman aiki da za a yi, sannan addu'a.",
+     "Ku karanta da murya mai ƙarfi kuna auna lokaci. Karatu da murya mai ƙarfi koyaushe ya fi ɗaukar lokaci."
+    ],
+    "s": "Annabi ﷺ yakan yi huɗuba biyu, yana zama a tsakaninsu. Yakan karanta Alƙur'ani, ya kuma yi wa mutane tunatarwa.",
+    "f": "Ku karanta huɗubarku a yanayin Mimbari ku rubuta ainihin lokacin da ta ɗauka."
+   },
+   "douceur": {
+    "t": "Magana da kowa",
+    "d": "Matasa, dattawa, sababbin Musulmi, iyalai",
+    "p": [
+     "Ku yi amfani da kalmomin yau da kullum, ku bayyana kowace kalmar Larabci.",
+     "Kada ku taɓa yin habaici ga wani mutum ko iyali, ko da ba ku ambaci suna ba.",
+     "Ku ba da fata gwargwadon yadda kuke gargaɗi.",
+     "Ku tuna da wanda ya zo a karon farko."
+    ],
+    "s": "Ku sauƙaƙa, kada ku tsananta. Ku yi albishir, kada ku kori mutane.",
+    "f": "Ku sake karanta huɗubarku kuna tunanin matashi mai shekara goma sha biyar. Ku sauya abin da ba zai fahimta ba."
+   },
+   "conseil": {
+    "t": "Nasiha da gaskiya",
+    "d": "Aikin limami bayan huɗuba",
+    "p": [
+     "Ku ɗan zauna na 'yan mintuna bayan salla don masu buƙatar ku.",
+     "Ku ce “ban sani ba” idan ba ku sani ba, sannan ku bincika.",
+     "Idan batun shari'ar ƙasa ne, ko lafiya, ko cin zarafi, ku tura mutum wurin ƙwararre.",
+     "Ku riƙe sirrin da aka amince muku da shi, sai dai idan wani yana cikin haɗari."
+    ],
+    "s": "“Addini shi ne nasiha ta gaskiya.” Muka ce: “Ga wa?” Ya ce: “Ga Allah, da LittafinSa, da ManzonSa, da shugabannin Musulmi, da dukan Musulmi.”",
+    "f": "Ku shirya jerin mutane uku da za ku iya tura mutane wurinsu: malami, likita, ƙungiya."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "Nahawu",
+  "grammaireD": "Gajerun darussa goma sha biyu, da atisaye",
+  "regle": "Ƙa'ida",
+  "exemples": "Misalai",
+  "exercice": "Atisaye",
+  "commencer": "Yi atisayen",
+  "coran": "A cikin Alƙur'ani",
+  "voir": "Karanta aya {v}",
+  "revoirRegle": "Ku sake karanta ƙa'idar, sannan ku sake gwadawa.",
+  "reussie": "Kun ci darasin",
+  "aRevoir": "Wannan darasi zai dawo gobe.",
+  "refaire": "Sake yin atisayen",
+  "duJour": "Ƙa'ida ɗaya da za a maimaita yau",
+  "note": "An rubuta darussan da AI, mutum bai duba su ba.",
+  "racines": "Tushen kalmomi",
+  "racinesD": "Kalmomin iyali ɗaya",
+  "racinesAide": "Kalmomin Larabci da yawa sun fito daga wani tushe, galibi mai haruffa uku. Ku zaɓi harafin farko.",
+  "famille": "Kalmomin tushen {r}",
+  "voirFamille": "Duba dukan iyalin",
+  "micro": "Yi atisayen furuci",
+  "microAide": "Ku saurari misalin, ku yi rikodin muryarku, sannan ku kwatanta. Muryarku tana zama a wannan na'ura, kuma ana goge ta idan kun bar shafin.",
+  "microAvis": "Ku ne kuke kwatantawa: manhajar ba ta ba da maki ga furucinku.",
+  "modele": "Misalin",
+  "enregistrer": "Yi rikodin muryata",
+  "stop": "Dakatar",
+  "maVoix": "Muryata",
+  "comparer": "Kwatanta su biyun",
+  "microRefus": "Ku ba da izinin makirufo a saitunan burauzarku.",
+  "microAbsent": "Ba a iya yin rikodi a wannan na'ura ba.",
+  "lecons": {
+   "especes": {
+    "t": "Nau'o'in kalma uku",
+    "p": [
+     "Kowace kalmar Larabci ko suna ce, ko fi'ili, ko ɓarɓashi.",
+     "Suna yana nuna mutum, abu ko tunani. Fi'ili yana nuna aiki a wani lokaci. Ɓarɓashi yana haɗa kalmomi: a cikin, zuwa, a kan."
+    ],
+    "ex": [
+     "wani littafi: suna",
+     "ya rubuta: fi'ili",
+     "a cikin: ɓarɓashi"
+    ],
+    "q": [
+     "Wanne ne fi'ili?",
+     "Wanne ne ɓarɓashi?"
+    ],
+    "c": "Ayar ta fara da fi'ili, “ka yi karatu”, sannan ɓarɓashi, “da”, sannan suna, wato kalmar “suna” kanta."
+   },
+   "article": {
+    "t": "“Wani littafi” da “littafin”",
+    "p": [
+     "Alamar da aka ninka a ƙarshen kalma galibi tana nufin “wani” ko “wata”. ال a farkon kalma tana nuna abin da aka sani, kamar -n ko -r a ƙarshen kalmar Hausa: “littafin”, “ƙofar”. Kalma ɗaya ba ta taɓa ɗaukar duka biyun.",
+     "A gaban wasu haruffa, ba a furta ل ta ال: ana ninka harafin da ke biye da ita."
+    ],
+    "ex": [
+     "wani littafi",
+     "littafin",
+     "rana: ana cewa “ash-shams”"
+    ],
+    "q": [
+     "Wanne ne yake nufin “gidan”, wanda aka sani?",
+     "A wace kalma ne ba a jin ل?"
+    ],
+    "c": "Kalmar “littafi” tana ɗauke da ال a nan: “Littafin”."
+   },
+   "genre": {
+    "t": "Namiji da mace",
+    "p": [
+     "Kowane suna a Larabci ko namiji ne ko mace.",
+     "Ƙarshen ة kusan koyaushe yana nuna mace. Akwai 'yan kalmomin da suke mace ba tare da shi ba, kamar شَمْس, rana."
+    ],
+    "ex": [
+     "wani Musulmi",
+     "wata Musulma",
+     "wani birni: mace ce a Larabci"
+    ],
+    "q": [
+     "Wanne ne mace?",
+     "Wanne ne namiji?"
+    ],
+    "c": "Ayar ta ambaci maza da mata tare: Musulmi maza, Musulmi mata."
+   },
+   "phrase": {
+    "t": "Jimla ba tare da fi'ili ba",
+    "p": [
+     "A lokaci na yanzu, Larabci ba ya faɗar “ne” ko “ce”. Ana ambaton abin da ake magana a kansa, sannan a faɗi labarinsa.",
+     "Na farkon yana ɗaukar ال, labarin kuma ba ya ɗauka. Idan duka biyun suka ɗauka, abin da ake fara fahimta shi ne haɗin suna da siffa: “babban gidan”."
+    ],
+    "ex": [
+     "Gidan babba ne.",
+     "Yaron ƙarami ne."
+    ],
+    "q": [
+     "Me za a zaɓa don a ce “Gidan babba ne”?",
+     "Me za a zaɓa don a ce “Yaron ƙarami ne”?"
+    ],
+    "c": "“Yabo na Allah ne”: jimla ce ba tare da fi'ili ba."
+   },
+   "accord": {
+    "t": "Siffa tana bin suna",
+    "p": [
+     "Siffa tana zuwa bayan suna kuma tana kama da shi: namiji ko mace, adadi ɗaya, da ال ko babu ita, da wasalin ƙarshe iri ɗaya."
+    ],
+    "ex": [
+     "wani babban gida",
+     "wani babban birni",
+     "babban gidan"
+    ],
+    "q": [
+     "Wace siffa ce ta dace da مَدِينَةٌ?",
+     "Wace siffa ce ta dace da الْبَيْتُ?"
+    ],
+    "c": "“Hanya madaidaiciya”: kalmomin biyu suna ɗauke da ال."
+   },
+   "pronoms": {
+    "t": "Ni, kai, shi… da nawa, naka, nasa",
+    "p": [
+     "Wakilan suna masu nuna mai yin aiki kalmomi ne masu zaman kansu.",
+     "Don a ce “nawa”, “naka”, “nasa”, Larabci yana manna ɗan ƙaramin ƙari a ƙarshen suna."
+    ],
+    "ex": [
+     "ni",
+     "kai, ga namiji",
+     "shi",
+     "ita",
+     "mu",
+     "littafina",
+     "littafinka, ga namiji",
+     "littafinsa"
+    ],
+    "q": [
+     "Wanne ne yake nufin “littafina”?",
+     "Wanne ne yake nufin “littafinsa”?",
+     "Wanne ne yake nufin “mu”?"
+    ],
+    "c": "Ana jin “addininku” da “addinina” a nan. A “addinina”, ba a rubuta ƙarin ba: kasra ce kawai ta rage."
+   },
+   "annexion": {
+    "t": "Littafin yaron",
+    "p": [
+     "Don nuna mallaka, Larabci yana jera sunaye biyu a gefen juna.",
+     "Na farko yana rasa ال da alamar da aka ninka a ƙarshe. Na biyu yana ɗaukar kasra a ƙarshe."
+    ],
+    "ex": [
+     "littafin yaron",
+     "ƙofar gidan"
+    ],
+    "q": [
+     "Wanne ne yake nufin “ƙofar gidan”?",
+     "Wanne ne yake nufin “littafin yaron”?"
+    ],
+    "c": "“Mamallakin Ranar Sakamako”: sunaye uku ne a jere."
+   },
+   "nombre": {
+    "t": "Ɗaya, biyu, da yawa",
+    "p": [
+     "Larabci yana da siffa ta musamman don biyu: ana ƙara ـَانِ.",
+     "Don maza da yawa, galibi ana ƙara ـُونَ. Sunaye da yawa kuwa suna sauya siffa ne daga ciki: ana koyon irin wannan jam'i tare da kalmar."
+    ],
+    "ex": [
+     "wani Musulmi",
+     "Musulmi biyu",
+     "Musulmai da yawa",
+     "littattafai: كِتَاب tana sauyawa daga ciki"
+    ],
+    "q": [
+     "Wanne ne yake nufin “Musulmi biyu”?",
+     "Wanne ne yake nufin “muminai”?"
+    ],
+    "c": "Ayar ta ambaci “muminai”, da ƙarin jam'i a ƙarshe."
+   },
+   "passe": {
+    "t": "Fi'ili a lokacin da ya wuce",
+    "p": [
+     "Ainihin siffar fi'ili ita ce “ya yi”.",
+     "Ƙarshen fi'ili ne yake nuna wanda ya yi aikin. Ba a buƙatar wakilin suna."
+    ],
+    "ex": [
+     "ya rubuta",
+     "ta rubuta",
+     "ka rubuta, ga namiji",
+     "na rubuta",
+     "sun rubuta"
+    ],
+    "q": [
+     "Wanne ne yake nufin “na rubuta”?",
+     "Wanne ne yake nufin “ta rubuta”?",
+     "Wanne ne yake nufin “sun shiga”?"
+    ],
+    "c": "Ana karanta “Ya halitta” a nan, fi'ili ne a lokacin da ya wuce."
+   },
+   "present": {
+    "t": "Fi'ili a lokaci na yanzu",
+    "p": [
+     "A lokaci na yanzu, farkon fi'ili ne yake nuna mai yin aikin: يَـ shi, تَـ ita ko kai, أَ ni, نَـ mu.",
+     "Ana amfani da wannan siffa kuma ga abin da yake maimaituwa ko abin da zai zo."
+    ],
+    "ex": [
+     "yana rubutawa",
+     "tana rubutawa",
+     "ina rubutawa",
+     "muna rubutawa"
+    ],
+    "q": [
+     "Wanne ne yake nufin “ina rubutawa”?",
+     "Wanne ne yake nufin “muna shiga”?"
+    ],
+    "c": "“Kai kaɗai muke bauta wa”: fi'ilin ya fara da نَـ, “mu”."
+   },
+   "cas": {
+    "t": "Wasalin ƙarshe",
+    "p": [
+     "Wasalin ƙarshe na suna yana nuna aikinsa a cikin jimla.",
+     "Damma ga mai yin aiki, fataha ga wanda aikin ya faɗa a kansa, kasra bayan ɓarɓashi kamar فِي ko إِلَى."
+    ],
+    "ex": [
+     "Yaron ya shiga.",
+     "Na ga yaron.",
+     "zuwa ga yaron"
+    ],
+    "q": [
+     "Wanne ne yake zuwa bayan فِي?",
+     "Wanne ne yake zuwa bayan دَخَلَ, don a faɗi wanda ya shiga?"
+    ],
+    "c": "Bayan ɓarɓashi بِـ, kalmar “Ubangiji” tana ɗaukar kasra."
+   },
+   "racines": {
+    "t": "Tushe da ma'auni",
+    "p": [
+     "Haruffa uku suna ɗauke da ma'ana ɗaya: ك ت ب, rubutu.",
+     "Idan aka sa su a cikin wani ma'auni, sai a sami kalma: mai yin aikin, abin da aka yi, wurin da ake yi."
+    ],
+    "ex": [
+     "ya rubuta",
+     "mai rubutu",
+     "abin da aka rubuta",
+     "wurin rubutu: ofis"
+    ],
+    "q": [
+     "Wanne ne yake nufin “mai rubutu”?",
+     "Wanne ne ya fito daga tushen ع ل م, ilimi?"
+    ],
+    "c": "“Ya koyar” ta fito daga tushen ع ل م, kamar kalmar “malami”."
+   }
+  }
+ }
+}

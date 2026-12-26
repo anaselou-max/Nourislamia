@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Kesalahan yang sering terjadi",
+  "faux": "Keliru",
+  "juste": "Yang benar",
+  "ecoles": "Menurut mazhab Anda",
+  "ecolesAide": "Ringkasan yang disiapkan dengan AI berdasarkan ajaran mazhab yang dikenal, belum ditinjau oleh manusia. Periksalah kepada ulama mazhab Anda.",
+  "toutes": "Keempat mazhab",
+  "noms": [
+   "Hanafi",
+   "Maliki",
+   "Syafi'i",
+   "Hanbali"
+  ],
+  "ecouter": "Dengarkan langkah ini",
+  "arreter": "Hentikan suara",
+  "voixAide": "Ini suara bawaan ponsel Anda. Bacaan Arab dibaca di layar: suara ini tidak mengucapkannya.",
+  "sansVoix": "Ponsel Anda tidak memiliki suara dalam bahasa {l}.",
+  "lieu3d": "Jelajahi dalam 3D",
+  "lieu3dAide": "Masjidilharam, tampilan sederhana",
+  "avertit": "Tampilan sederhana untuk mempelajari tata caranya. Ini tidak menggantikan kunjungan maupun ibadah haji dan umrah.",
+  "marcher": "Geser untuk melihat sekeliling. Sentuh sebuah tempat untuk menuju ke sana.",
+  "avancer": "Maju",
+  "reculer": "Mundur",
+  "faireTour": "Lakukan satu putaran",
+  "toursFaits": "{n} dari 7",
+  "sept": "Tujuh putaran: tawaf sudah sempurna.",
+  "vueHaut": "Lihat dari atas",
+  "vueSol": "Lihat setinggi mata",
+  "sans3d": "Perangkat ini tidak dapat menampilkan 3D.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "Melewati miqat tanpa ihram sambil berpikir: “Nanti saja kalau sudah sampai.”",
+     "Jika Anda datang untuk haji atau umrah, berihramlah di miqat, atau sebelum pesawat melintasinya. Jika sudah terlewat, kembalilah ke miqat dan bertanyalah kepada ulama."
+    ],
+    [
+     "Mengira ihram adalah dua lembar kain.",
+     "Ihram adalah niat memasuki ibadah. Kain itu hanyalah pakaiannya."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Mengira perempuan yang haid tidak boleh berihram.",
+     "Ia mandi lalu berihram seperti yang lain. Tawaf ditunda sampai ia suci, dan sa'i dilakukan setelah tawaf."
+    ],
+    [
+     "Laki-laki: membiarkan bahu kanan terbuka sejak dari miqat, bahkan saat salat.",
+     "Bahu hanya dibuka untuk tawaf umrah atau tawaf kedatangan, menurut kebanyakan ulama. Saat salat, tutuplah kedua bahu Anda."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Laki-laki: tidur memakai kupluk atau dengan selimut menutupi kepala.",
+     "Kepala tetap terbuka, juga pada malam hari. Berteduh dari matahari di bawah payung atau tenda dibolehkan."
+    ],
+    [
+     "Tidak mandi lagi karena takut membatalkan ihram.",
+     "Anda boleh mandi, termasuk membasuh kepala."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Salat dua rakaat saat masuk, sebelum tawaf.",
+     "Ketika tiba, Nabi ﷺ memulai dengan tawaf."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Mendorong orang lain demi mencium Hajar Aswad.",
+     "Berilah isyarat dari jauh sambil mengucapkan “Allahu akbar”: Nabi ﷺ pernah melakukannya."
+    ],
+    [
+     "Memotong jalan lewat dalam Hijr, di antara tembok rendah dan Ka'bah.",
+     "Hijr adalah bagian dari Ka'bah. Lewatlah di luarnya; jika tidak, putaran Anda tidak lengkap."
+    ],
+    [
+     "Menyentuh semua sudut dan dinding Ka'bah.",
+     "Nabi ﷺ hanya menyentuh Hajar Aswad dan Rukun Yamani."
+    ],
+    [
+     "Mengira ada doa yang wajib untuk setiap putaran.",
+     "Tidak ada doa yang ditetapkan per putaran. Berdoalah kepada Allah dengan kata-kata Anda."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Menghalangi arus jemaah demi salat tepat di belakang Maqam Ibrahim.",
+     "Salatlah lebih jauh: Ummu Salamah baru salat setelah keluar."
+    ],
+    [
+     "Menyentuh atau mencium Maqam Ibrahim.",
+     "Ayatnya memerintahkan salat di sana. Tidak ada dalil yang memerintahkan untuk menyentuhnya."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Menghitung pergi dan pulang sebagai satu lintasan.",
+     "Pergi dihitung satu, kembali dihitung dua. Anda selesai di Marwah."
+    ],
+    [
+     "Laki-laki: berlari dari ujung ke ujung.",
+     "Percepat langkah hanya di antara dua tanda hijau. Selebihnya, berjalanlah biasa."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Hanya memotong dua atau tiga jumput rambut.",
+     "Nabi ﷺ meminta sisi kanan kepalanya dicukur, lalu sisi kirinya: seluruh kepala. Mazhab-mazhab berbeda pendapat tentang batas minimalnya."
+    ],
+    [
+     "Memotong rambut atau kembali berpakaian biasa sebelum sa'i selesai.",
+     "Rambut dipotong setelah lintasan ketujuh. Saat itulah Anda keluar dari ihram."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Mengira haji harus dikerjakan berkali-kali.",
+     "Haji hanya wajib sekali seumur hidup, bagi yang mampu."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Mengira haji batal jika tidak bermalam di Mina pada malam tanggal 8.",
+     "Menurut kebanyakan ulama, bermalam pada malam itu adalah sunah. Hajinya tetap sah."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Berada di luar batas Arafah seharian tanpa menyadarinya.",
+     "Perhatikan papan batasnya. Tanpa berada sejenak di dalam Arafah, tidak ada haji."
+    ],
+    [
+     "Memaksakan diri menaiki bukit.",
+     "Seluruh padang Arafah adalah tempat wukuf."
+    ],
+    [
+     "Pergi sebelum matahari terbenam.",
+     "Nabi ﷺ tetap tinggal sampai matahari benar-benar hilang."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Mengumpulkan batu begitu tiba, sebelum salat.",
+     "Dahulukan salat magrib dan isya. Masih banyak waktu untuk mencari batu."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Melempar dengan marah, atau melempar sandal dan batu besar.",
+     "Ini ibadah: cukup batu-batu kecil, dengan “Allahu akbar” pada setiap lemparan."
+    ],
+    [
+     "Melempar ketujuh batu sekaligus.",
+     "Lemparkan satu per satu."
+    ],
+    [
+     "Mengira batu harus mengenai tiang.",
+     "Cukup jika batu jatuh ke dalam kolam jumrah."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Cemas karena urutan amalan tanggal 10 tertukar.",
+     "Pada hari itu, kepada orang-orang yang urutannya tertukar, Nabi ﷺ menjawab bahwa itu tidak mengapa. Namun, beberapa mazhab menuntut penyembelihan hewan dalam keadaan tertentu."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Pulang ke rumah tanpa melakukan tawaf ini.",
+     "Tanpa tawaf ini, haji belum sempurna. Menurut para ulama, tidak ada sembelihan yang dapat menggantikannya."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Melempar pada pagi hari, tanggal 11, 12, dan 13.",
+     "Tunggu sampai matahari tergelincir. Abu Hanifah membolehkannya lebih awal pada hari kepulangan."
+    ],
+    [
+     "Memulai dari Aqabah.",
+     "Urutannya: jumrah kecil, jumrah tengah, lalu Aqabah."
+    ],
+    [
+     "Mewakilkan lemparan kepada orang lain tanpa alasan yang benar.",
+     "Itu bagi orang sakit, orang yang sudah sangat tua, atau yang sungguh-sungguh tidak mampu."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Melakukan tawaf wada, lalu masih tinggal sehari lagi.",
+     "Lakukan tepat sebelum Anda berangkat pulang."
+    ],
+    [
+     "Mengira ziarah ke Madinah adalah bagian dari haji.",
+     "Ziarah itu dianjurkan, kapan saja sepanjang tahun."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "Umrah, sekali seumur hidup",
+   "ablutions": "Keadaan berwudu saat tawaf",
+   "deux": "Dua rakaat setelah tawaf",
+   "say": "Sa'i",
+   "cheveux": "Batas minimal potongan rambut, bagi laki-laki",
+   "forme": "Jenis haji yang diutamakan",
+   "mahram": "Perempuan tanpa mahram, untuk haji wajib",
+   "coucher": "Tinggal di Arafah sampai matahari terbenam",
+   "muzdalifa": "Batas minimal di Muzdalifah",
+   "saiqiran": "Sa'i bagi yang berhaji qiran",
+   "nuits": "Bermalam di Mina",
+   "adieu": "Tawaf wada"
+  },
+  "avis": {
+   "sunna": "Sunah: dianjurkan",
+   "obligatoire": "Wajib",
+   "reparable": "Wajib; jika ditinggalkan harus ditebus, umumnya dengan menyembelih hewan",
+   "condition": "Syarat: tanpa wudu, tawaf tidak sah",
+   "pilier": "Rukun: tidak dapat digantikan oleh apa pun",
+   "deuxavis": "Dua pendapat dalam mazhab: wajib atau sunah",
+   "quart": "Seperempat kepala",
+   "tete": "Seluruh kepala",
+   "trois": "Tiga helai rambut",
+   "qiran": "Qiran",
+   "ifrad": "Ifrad",
+   "tamattu": "Tamattu'",
+   "mahramoui": "Mahram disyaratkan",
+   "groupe": "Boleh bersama rombongan yang aman",
+   "nuit": "Rukun: berada di sana sejenak setelah matahari terbenam",
+   "apresaube": "Berada di sana sejenak setelah fajar",
+   "halte": "Singgah di sana, sekadar cukup untuk menurunkan barang bawaan",
+   "apresminuit": "Berada di sana sejenak setelah tengah malam",
+   "deuxsai": "Dua: satu untuk umrah, satu untuk haji",
+   "unsai": "Satu sudah cukup",
+   "groupefemmes": "Boleh bersama rombongan perempuan yang tepercaya"
+  }
+ },
+ "imam": {
+  "qr": "Bagikan lewat kode QR",
+  "qrTitre": "Teks-teks dalam khotbah",
+  "qrAide": "Pasang kode ini di pintu keluar masjid. Jamaah dapat membuka kembali ayat dan hadis yang dikutip, dalam bahasa mereka.",
+  "qrContenu": "Kode ini hanya berisi judul, tanggal, dan rujukan. Naskah Anda tidak dibagikan.",
+  "qrTelecharger": "Unduh gambar",
+  "qrLien": "Salin tautan",
+  "qrCopie": "Tautan disalin.",
+  "qrVide": "Khotbah ini belum mengutip ayat atau hadis apa pun.",
+  "ficheTitre": "Teks-teks dalam khotbah",
+  "ficheAide": "Ayat dan hadis yang dikutip dalam khotbah ini. Semuanya berasal dari teks aplikasi yang sudah diperiksa.",
+  "ficheAvis": "Judulnya ditulis oleh penyusun khotbah. Aplikasi tidak memeriksa siapa dia.",
+  "ficheFausse": "Tautan ini tidak lengkap atau rusak. Pindai lagi kodenya.",
+  "ficheSens": "Kumpulan ini memuat hadis tersebut dalam bahasa Arab. Tanyakan artinya kepada imam Anda.",
+  "ouvrirSunnah": "Periksa di sunnah.com",
+  "importer": "Impor khotbah",
+  "importerAide": "Khotbah Anda sendiri, atau khotbah yang boleh Anda bacakan dengan izin lembaga Anda",
+  "importerIntro": "Tempelkan teks atau pilih berkas. Aplikasi menatanya, lalu Anda meminta pemeriksaan seperti khotbah lainnya.",
+  "titre": "Judul",
+  "premiere": "Khotbah pertama",
+  "seconde": "Khotbah kedua",
+  "fichier": "Pilih berkas (.docx atau .txt)",
+  "fichierPanne": "Berkas ini tidak dapat dibaca. Tempelkan saja teksnya.",
+  "fichierLourd": "Berkas ini terlalu besar.",
+  "droit": "Saya berhak menggunakan teks ini.",
+  "droitManque": "Konfirmasikan bahwa Anda berhak menggunakan teks ini.",
+  "texteManque": "Tambahkan judul dan teks khotbah pertama.",
+  "importerSource": "Dari mana asalnya? (opsional)",
+  "importerSourceExemple": "Contoh: kementerian, organisasi, khotbah lama saya",
+  "importerCoran": "Ayat yang ditulis manual akan ditandai saat pemeriksaan: Anda tinggal menggantinya dengan teks yang terverifikasi.",
+  "importerBouton": "Tata khotbah ini",
+  "importe": "Khotbah sudah diimpor. Baca ulang, lalu minta diperiksa.",
+  "formation": "Belajar berkhotbah",
+  "formationAide": "Enam pelajaran singkat untuk menyiapkan dan menyampaikan khotbah",
+  "formationNote": "Saran ini ditulis dengan AI, belum ditinjau oleh manusia. Teks Arabnya berasal dari kumpulan yang sudah diperiksa.",
+  "aFaire": "Latihan",
+  "faite": "Sudah selesai",
+  "faites": "{n} dari {m}",
+  "suivante": "Pelajaran berikutnya",
+  "etudier": "Pelajari bagian ini lewat tafsir para ulama",
+  "perso": "Pengingat Anda sendiri",
+  "persoAide": "Contoh: menghubungi keluarga jamaah, mengulang doa",
+  "persoTexte": "Pengingat Anda",
+  "persoJour": "Hari",
+  "persoAjouter": "Tambahkan pengingat ini",
+  "persoRetirer": "Hapus",
+  "jours": [
+   "Minggu",
+   "Senin",
+   "Selasa",
+   "Rabu",
+   "Kamis",
+   "Jumat",
+   "Sabtu"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Satu gagasan saja",
+    "d": "Memilih satu tema dan setia padanya",
+    "p": [
+     "Tulis dalam satu kalimat apa yang harus diingat setiap orang saat pulang.",
+     "Berangkatlah dari apa yang dialami jamaah Anda pekan ini.",
+     "Pilih dua atau tiga dalil yang kuat, jangan sepuluh.",
+     "Buang semua yang tidak mendukung gagasan itu, meskipun indah."
+    ],
+    "s": "Sesungguhnya panjangnya salat seseorang dan pendeknya khotbahnya adalah tanda kepahamannya. Maka panjangkanlah salat dan pendekkanlah khotbah. Dan sesungguhnya di antara kefasihan itu ada sihir.",
+    "f": "Tulis kalimat Anda, lalu bacakan kepada seseorang. Jika ia dapat mengulanginya, tema Anda sudah siap."
+   },
+   "coran": {
+    "t": "Mengutip Al-Qur'an dengan tepat",
+    "d": "Ayatnya, konteksnya, tafsirnya",
+    "p": [
+     "Baca ayat-ayat sebelum dan sesudahnya.",
+     "Baca tafsir dari setidaknya satu ulama yang diakui sebelum mengutip.",
+     "Bacakan ayat dalam bahasa Arab, lalu artinya. Terjemahan bukanlah Al-Qur'an.",
+     "Jangan menarik dari sebuah ayat lebih dari yang dikatakan para ulama tentangnya."
+    ],
+    "f": "Pilih satu ayat dari khotbah Anda dan baca tafsirnya sampai selesai."
+   },
+   "hadith": {
+    "t": "Memeriksa hadis",
+    "d": "Kitabnya, nomornya, derajatnya",
+    "p": [
+     "Cari teks yang persis, beserta kitab dan nomornya.",
+     "Lihat derajat yang diberikan oleh seorang ulama hadis.",
+     "Jika sumbernya tidak Anda temukan, jangan mengutipnya.",
+     "Waspadai teks yang diterima lewat pesan, meskipun sangat terkenal."
+    ],
+    "s": "Siapa yang sengaja berdusta atas namaku, hendaklah ia menempati tempatnya di neraka.",
+    "f": "Ambil satu hadis yang sering Anda kutip dan temukan sumbernya di “Cari”."
+   },
+   "structure": {
+    "t": "Dua khotbah, satu alur",
+    "d": "Menyusun khotbah dan menjaga durasinya",
+    "p": [
+     "Mulailah dengan pujian kepada Allah, lalu sampaikan gagasan Anda.",
+     "Jangan lupakan selawat kepada Nabi ﷺ, seruan bertakwa, dan bacaan dari Al-Qur'an: beberapa mazhab mewajibkannya.",
+     "Dalam khotbah pertama: dalilnya, lalu pelajaran yang kita petik darinya.",
+     "Dalam khotbah kedua: peringatan, satu amalan yang jelas untuk dikerjakan, lalu doa.",
+     "Bacalah dengan suara keras sambil mengukur waktu. Membaca dengan suara keras selalu lebih lambat."
+    ],
+    "s": "Nabi ﷺ berkhotbah dua kali dan duduk di antara keduanya. Beliau membaca Al-Qur'an dan memberi peringatan kepada orang-orang.",
+    "f": "Baca khotbah Anda dalam mode Mimbar dan catat waktu sebenarnya."
+   },
+   "douceur": {
+    "t": "Berbicara kepada semua",
+    "d": "Anak muda, lansia, mualaf, keluarga",
+    "p": [
+     "Gunakan kata sehari-hari dan jelaskan setiap istilah Arab.",
+     "Jangan pernah menyindir seseorang atau sebuah keluarga, meskipun tanpa menyebut nama.",
+     "Berilah harapan sebanyak Anda memberi peringatan.",
+     "Ingatlah orang yang baru pertama kali datang."
+    ],
+    "s": "Mudahkanlah dan jangan mempersulit. Sampaikanlah kabar gembira dan jangan membuat orang lari.",
+    "f": "Baca ulang khotbah Anda sambil membayangkan remaja lima belas tahun. Ubah yang tidak akan ia pahami."
+   },
+   "conseil": {
+    "t": "Menasihati dengan tulus",
+    "d": "Peran imam setelah khotbah",
+    "p": [
+     "Luangkan beberapa menit setelah salat bagi yang ingin berbicara.",
+     "Katakan “saya tidak tahu” jika memang tidak tahu, lalu carilah jawabannya.",
+     "Untuk masalah hukum, kesehatan, atau kekerasan, arahkan kepada orang yang berkompeten.",
+     "Jaga rahasia yang dipercayakan kepada Anda, kecuali jika ada yang terancam bahaya."
+    ],
+    "s": "“Agama adalah nasihat yang tulus.” Kami bertanya: “Bagi siapa?” Beliau bersabda: “Bagi Allah, Kitab-Nya, Rasul-Nya, para pemimpin kaum muslimin, dan kaum muslimin seluruhnya.”",
+    "f": "Siapkan daftar tiga pihak sebagai tempat rujukan: seorang ulama, seorang dokter, sebuah lembaga."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "Tata bahasa",
+  "grammaireD": "Dua belas pelajaran singkat, dengan latihan",
+  "regle": "Kaidah",
+  "exemples": "Contoh",
+  "exercice": "Latihan",
+  "commencer": "Kerjakan latihan",
+  "coran": "Dalam Al-Qur'an",
+  "voir": "Baca ayat {v}",
+  "revoirRegle": "Baca lagi kaidahnya, lalu coba lagi.",
+  "reussie": "Pelajaran berhasil",
+  "aRevoir": "Pelajaran ini akan muncul lagi besok.",
+  "refaire": "Ulangi latihan",
+  "duJour": "Satu kaidah untuk diulang hari ini",
+  "note": "Pelajaran ini ditulis dengan AI, belum ditinjau oleh manusia.",
+  "racines": "Akar kata",
+  "racinesD": "Kata-kata dari satu keluarga",
+  "racinesAide": "Banyak kata Arab berasal dari satu akar, sering kali terdiri atas tiga huruf. Pilih huruf pertamanya.",
+  "famille": "Kata dari akar {r}",
+  "voirFamille": "Lihat seluruh keluarga kata",
+  "micro": "Berlatih mengucapkan",
+  "microAide": "Dengarkan contohnya, rekam suara Anda, lalu bandingkan. Suara Anda tetap di perangkat ini dan terhapus saat Anda meninggalkan halaman.",
+  "microAvis": "Anda sendiri yang membandingkan: aplikasi tidak menilai pengucapan Anda.",
+  "modele": "Contoh",
+  "enregistrer": "Rekam suara saya",
+  "stop": "Hentikan",
+  "maVoix": "Suara saya",
+  "comparer": "Bandingkan keduanya",
+  "microRefus": "Izinkan mikrofon di pengaturan peramban Anda.",
+  "microAbsent": "Perekaman tidak dapat dilakukan di perangkat ini.",
+  "lecons": {
+   "especes": {
+    "t": "Tiga jenis kata",
+    "p": [
+     "Setiap kata Arab adalah kata benda, kata kerja, atau partikel.",
+     "Kata benda menyebut orang, benda, atau gagasan. Kata kerja menyatakan perbuatan dalam waktu tertentu. Partikel menghubungkan kata: di dalam, ke, di atas."
+    ],
+    "ex": [
+     "sebuah buku: kata benda",
+     "dia telah menulis: kata kerja",
+     "di dalam: partikel"
+    ],
+    "q": [
+     "Mana yang kata kerja?",
+     "Mana yang partikel?"
+    ],
+    "c": "Ayat ini diawali kata kerja, “bacalah”, lalu partikel, “dengan”, lalu kata benda, “nama”."
+   },
+   "article": {
+    "t": "“Sebuah buku” dan “buku itu”",
+    "p": [
+     "Tanda ganda (tanwin) di akhir kata sering berarti “sebuah” atau “seorang”: belum tertentu yang mana. ال di awal menandai sesuatu yang sudah tertentu, seperti “itu”. Satu kata tidak pernah memakai keduanya sekaligus.",
+     "Di depan huruf-huruf tertentu, ل pada ال tidak diucapkan: huruf sesudahnya dibaca ganda."
+    ],
+    "ex": [
+     "sebuah buku",
+     "buku itu",
+     "matahari: dibaca “asy-syams”"
+    ],
+    "q": [
+     "Mana yang berarti “rumah itu”?",
+     "Pada kata mana ل tidak terdengar?"
+    ],
+    "c": "Kata “kitab” di sini memakai ال: “Kitab itu”."
+   },
+   "genre": {
+    "t": "Maskulin dan feminin",
+    "p": [
+     "Kata benda Arab selalu maskulin atau feminin.",
+     "Akhiran ة hampir selalu menandai feminin. Beberapa kata feminin tanpa akhiran itu, seperti شَمْس, matahari."
+    ],
+    "ex": [
+     "seorang muslim",
+     "seorang muslimah",
+     "sebuah kota"
+    ],
+    "q": [
+     "Mana yang feminin?",
+     "Mana yang maskulin?"
+    ],
+    "c": "Ayat ini menyebut laki-laki dan perempuan berdampingan: muslimin, muslimat."
+   },
+   "phrase": {
+    "t": "Kalimat tanpa kata kerja",
+    "p": [
+     "Untuk masa kini, bahasa Arab tidak memakai kata “adalah”. Sebutkan pokok kalimatnya, lalu keterangan tentangnya.",
+     "Pokok kalimat memakai ال, sedangkan keterangannya tidak. Jika keduanya memakainya, yang pertama terpahami adalah gabungan kata: “rumah besar itu”."
+    ],
+    "ex": [
+     "Rumah itu besar.",
+     "Anak laki-laki itu kecil."
+    ],
+    "q": [
+     "Mana yang dipilih untuk mengatakan “Rumah itu besar”?",
+     "Mana yang dipilih untuk mengatakan “Anak laki-laki itu kecil”?"
+    ],
+    "c": "“Segala puji bagi Allah”: kalimat tanpa kata kerja."
+   },
+   "accord": {
+    "t": "Kata sifat mengikuti kata benda",
+    "p": [
+     "Kata sifat terletak setelah kata benda dan menyesuaikan diri dengannya: maskulin atau feminin, jumlah yang sama, dengan atau tanpa ال, dan vokal akhir yang sama."
+    ],
+    "ex": [
+     "sebuah rumah besar",
+     "sebuah kota besar",
+     "rumah besar itu"
+    ],
+    "q": [
+     "Kata sifat mana yang cocok dengan مَدِينَةٌ?",
+     "Kata sifat mana yang cocok dengan الْبَيْتُ?"
+    ],
+    "c": "“Jalan yang lurus”: kedua kata memakai ال."
+   },
+   "pronoms": {
+    "t": "Aku, kamu, dia… dan -ku, -mu, -nya",
+    "p": [
+     "Kata ganti untuk pokok kalimat adalah kata yang berdiri sendiri.",
+     "Untuk mengatakan “-ku”, “-mu”, “-nya”, bahasa Arab juga menempelkan akhiran kecil pada kata benda."
+    ],
+    "ex": [
+     "aku",
+     "kamu, kepada laki-laki",
+     "dia (laki-laki)",
+     "dia (perempuan)",
+     "kami, kita",
+     "bukuku",
+     "bukumu, kepada laki-laki",
+     "bukunya, milik laki-laki"
+    ],
+    "q": [
+     "Mana yang berarti “bukuku”?",
+     "Mana yang berarti “bukunya”, milik laki-laki?",
+     "Mana yang berarti “kami” atau “kita”?"
+    ],
+    "c": "Di sini terdengar “agama kalian” dan “agamaku”. Pada “agamaku”, akhirannya tidak ditulis: yang tersisa hanya kasrah."
+   },
+   "annexion": {
+    "t": "Buku anak itu",
+    "p": [
+     "Untuk menyatakan milik, bahasa Arab meletakkan dua kata benda berdampingan.",
+     "Yang pertama kehilangan ال dan tanda ganda di akhirnya. Yang kedua berakhir dengan kasrah."
+    ],
+    "ex": [
+     "buku anak laki-laki itu",
+     "pintu rumah itu"
+    ],
+    "q": [
+     "Mana yang berarti “pintu rumah itu”?",
+     "Mana yang berarti “buku anak laki-laki itu”?"
+    ],
+    "c": "“Pemilik hari Pembalasan”: tiga kata benda yang berurutan."
+   },
+   "nombre": {
+    "t": "Satu, dua, banyak",
+    "p": [
+     "Bahasa Arab punya bentuk khusus untuk dua: tambahkan ـَانِ.",
+     "Untuk beberapa laki-laki, sering ditambahkan ـُونَ. Banyak kata benda justru berubah bentuk di bagian dalamnya: bentuk jamak seperti ini dihafal bersama katanya."
+    ],
+    "ex": [
+     "seorang muslim",
+     "dua orang muslim",
+     "kaum muslim",
+     "buku-buku: كِتَاب berubah di bagian dalamnya"
+    ],
+    "q": [
+     "Mana yang berarti “dua orang muslim”?",
+     "Mana yang berarti “orang-orang beriman”?"
+    ],
+    "c": "Ayat ini menyebut “orang-orang beriman”, dengan akhiran jamak."
+   },
+   "passe": {
+    "t": "Kata kerja lampau",
+    "p": [
+     "Bentuk dasar kata kerja adalah “dia (laki-laki) telah melakukan”.",
+     "Akhir kata kerja menunjukkan siapa pelakunya. Kata ganti tidak diperlukan."
+    ],
+    "ex": [
+     "dia (laki-laki) telah menulis",
+     "dia (perempuan) telah menulis",
+     "kamu telah menulis, kepada laki-laki",
+     "aku telah menulis",
+     "mereka telah menulis"
+    ],
+    "q": [
+     "Mana yang berarti “aku telah menulis”?",
+     "Mana yang berarti “dia (perempuan) telah menulis”?",
+     "Mana yang berarti “mereka telah masuk”?"
+    ],
+    "c": "Di sini terbaca “Dia telah menciptakan”, sebuah kata kerja lampau."
+   },
+   "present": {
+    "t": "Kata kerja masa kini",
+    "p": [
+     "Pada masa kini, awal kata kerjalah yang menunjukkan pelakunya: يَـ dia (laki-laki), تَـ dia (perempuan) atau kamu, أَ aku, نَـ kami atau kita.",
+     "Bentuk yang sama juga dipakai untuk hal yang berulang atau yang akan datang."
+    ],
+    "ex": [
+     "dia (laki-laki) menulis",
+     "dia (perempuan) menulis",
+     "aku menulis",
+     "kami menulis"
+    ],
+    "q": [
+     "Mana yang berarti “aku menulis”?",
+     "Mana yang berarti “kami masuk”?"
+    ],
+    "c": "“Hanya kepada Engkaulah kami menyembah”: kata kerjanya diawali نَـ, “kami”."
+   },
+   "cas": {
+    "t": "Vokal terakhir",
+    "p": [
+     "Vokal terakhir sebuah kata benda menunjukkan perannya dalam kalimat.",
+     "Dammah untuk pelaku, fathah untuk yang dikenai perbuatan, kasrah setelah partikel seperti فِي atau إِلَى."
+    ],
+    "ex": [
+     "Anak laki-laki itu telah masuk.",
+     "Aku melihat anak laki-laki itu.",
+     "ke arah anak laki-laki itu"
+    ],
+    "q": [
+     "Mana yang tepat setelah فِي?",
+     "Mana yang tepat setelah دَخَلَ, untuk menyebut siapa yang masuk?"
+    ],
+    "c": "Setelah partikel بِـ, kata “Tuhan” berakhir dengan kasrah."
+   },
+   "racines": {
+    "t": "Akar dan pola",
+    "p": [
+     "Tiga huruf membawa satu gagasan: ك ت ب, tulis-menulis.",
+     "Jika ketiganya dimasukkan ke dalam sebuah pola, terbentuklah kata: yang melakukan, yang dikenai perbuatan, tempat melakukannya."
+    ],
+    "ex": [
+     "dia telah menulis",
+     "yang menulis",
+     "yang ditulis",
+     "tempat menulis: kantor atau meja tulis"
+    ],
+    "q": [
+     "Mana yang berarti “yang menulis”?",
+     "Mana yang berasal dari akar ع ل م, ilmu?"
+    ],
+    "c": "“Dia telah mengajarkan” berasal dari akar ع ل م, sama seperti kata “orang berilmu”."
+   }
+  }
+ }
+}

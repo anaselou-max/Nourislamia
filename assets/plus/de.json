@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Häufige Fehler",
+  "faux": "Fehler",
+  "juste": "So ist es richtig",
+  "ecoles": "Nach deiner Rechtsschule",
+  "ecolesAide": "Zusammenfassung, mit einer KI nach der bekannten Lehre der Rechtsschulen erstellt und noch von keinem Menschen geprüft. Frage bei einem Gelehrten deiner Rechtsschule nach.",
+  "toutes": "Alle vier",
+  "noms": [
+   "Hanafitisch",
+   "Malikitisch",
+   "Schafiitisch",
+   "Hanbalitisch"
+  ],
+  "ecouter": "Diesen Schritt anhören",
+  "arreter": "Stimme anhalten",
+  "voixAide": "Das ist die Stimme deines Handys. Die arabischen Worte stehen auf dem Bildschirm: Sie spricht sie nicht aus.",
+  "sansVoix": "Dein Handy hat keine Stimme für diese Sprache: {l}.",
+  "lieu3d": "Rundgang in 3D",
+  "lieu3dAide": "Die Heilige Moschee, vereinfacht dargestellt",
+  "avertit": "Vereinfachte Ansicht, um den Ablauf zu lernen. Sie ersetzt weder den Besuch noch die Pilgerfahrt.",
+  "marcher": "Wische, um dich umzusehen. Tippe auf einen Ort, um hinzugehen.",
+  "avancer": "Vorwärts",
+  "reculer": "Rückwärts",
+  "faireTour": "Eine Runde gehen",
+  "toursFaits": "{n} von 7",
+  "sept": "Sieben Runden: Der Tawaf ist vollständig.",
+  "vueHaut": "Ansicht von oben",
+  "vueSol": "Ansicht vom Boden",
+  "sans3d": "Dieses Gerät kann kein 3D anzeigen.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "Das Miqat ohne Ihram überschreiten und sich sagen: „Das hole ich nach, wenn ich angekommen bin.“",
+     "Kommst du für den Haddsch oder die Umra, tritt am Miqat in den Ihram ein oder bevor du es überfliegst. Hast du es schon hinter dir, kehre dorthin zurück und frage einen Gelehrten."
+    ],
+    [
+     "Glauben, der Ihram seien die beiden Tücher.",
+     "Der Ihram ist die Absicht, in den Ritus einzutreten. Die Tücher sind die Kleidung dafür."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Glauben, eine Frau mit Menstruation könne nicht in den Ihram eintreten.",
+     "Sie wäscht sich und tritt wie alle anderen in den Ihram ein. Der Tawaf wartet, bis sie rein ist, und der Sa'i folgt danach."
+    ],
+    [
+     "Mann: die rechte Schulter schon ab dem Miqat unbedeckt lassen, sogar beim Gebet.",
+     "Nach den meisten Gelehrten wird die Schulter nur beim Tawaf der Umra oder beim Ankunfts-Tawaf entblößt. Bedecke zum Gebet beide Schultern."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Mann: mit einer Mütze oder einer Decke über dem Kopf schlafen.",
+     "Der Kopf bleibt unbedeckt, auch nachts. Dich unter einem Schirm oder einem Zelt vor der Sonne zu schützen ist erlaubt."
+    ],
+    [
+     "Sich nicht mehr waschen, aus Angst, den Ihram zu brechen.",
+     "Du darfst dich waschen, auch den Kopf."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Beim Betreten vor dem Tawaf zwei Rak'a beten.",
+     "Bei seiner Ankunft begann der Prophet ﷺ mit dem Tawaf."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Andere wegdrängen, um den Schwarzen Stein zu küssen.",
+     "Zeige aus der Ferne auf ihn und sage „Allahu akbar“: So hat es der Prophet ﷺ getan."
+    ],
+    [
+     "Den Weg durch den Hidschr abkürzen, zwischen der niedrigen Mauer und der Kaaba.",
+     "Der Hidschr gehört zur Kaaba. Geh außen herum, sonst ist deine Runde unvollständig."
+    ],
+    [
+     "Alle Ecken und Wände der Kaaba berühren.",
+     "Der Prophet ﷺ berührte nur den Schwarzen Stein und die jemenitische Ecke."
+    ],
+    [
+     "Glauben, für jede Runde sei ein bestimmtes Bittgebet vorgeschrieben.",
+     "Für die einzelnen Runden ist kein Bittgebet festgelegt. Bitte Allah mit deinen eigenen Worten."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Die Menge aufhalten, um direkt hinter dem Maqam zu beten.",
+     "Bete weiter entfernt: Umm Salama betete erst, nachdem sie hinausgegangen war."
+    ],
+    [
+     "Den Maqam Ibrahim berühren oder küssen.",
+     "Der Vers fordert dazu auf, dort zu beten. Kein Text fordert dazu auf, ihn zu berühren."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Hin- und Rückweg zusammen als einen Weg zählen.",
+     "Der Hinweg zählt eins, der Rückweg zwei. Du endest auf al-Marwa."
+    ],
+    [
+     "Mann: die ganze Strecke rennen.",
+     "Beschleunige den Schritt nur zwischen den grünen Zeichen. Den Rest des Weges gehst du normal."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Nur zwei oder drei Strähnen abschneiden.",
+     "Der Prophet ﷺ ließ sich die rechte Seite rasieren, dann die linke: den ganzen Kopf. Über das Mindestmaß sind die Rechtsschulen verschiedener Ansicht."
+    ],
+    [
+     "Die Haare schneiden oder sich umziehen, bevor der Sa'i beendet ist.",
+     "Das Kürzen kommt nach dem siebten Weg. Erst dann endet dein Ihram."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Glauben, man müsse den Haddsch mehrmals vollziehen.",
+     "Er ist nur einmal im Leben Pflicht, für den, der dazu in der Lage ist."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Glauben, der Haddsch sei verloren, wenn man die Nacht nach dem 8. nicht in Mina geschlafen hat.",
+     "Für die meisten Gelehrten ist diese Nacht Sunna. Der Haddsch bleibt gültig."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Den Tag außerhalb der Grenzen verbringen, ohne es zu wissen.",
+     "Achte auf die Schilder. Ohne eine Zeit innerhalb von Arafat gibt es keinen Haddsch."
+    ],
+    [
+     "Um jeden Preis den Hügel besteigen.",
+     "Die ganze Ebene von Arafat ist geeignet."
+    ],
+    [
+     "Vor Sonnenuntergang aufbrechen.",
+     "Der Prophet ﷺ blieb, bis die Sonne verschwunden war."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Gleich nach der Ankunft Kieselsteine sammeln, noch vor dem Gebet.",
+     "Beginne mit Maghrib und 'Ischa. Für die Kieselsteine ist noch Zeit."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Im Zorn werfen oder Schuhe und große Steine schleudern.",
+     "Es ist ein Gottesdienst: kleine Kieselsteine und bei jedem „Allahu akbar“."
+    ],
+    [
+     "Alle sieben Kieselsteine auf einmal werfen.",
+     "Wirf sie einen nach dem anderen."
+    ],
+    [
+     "Glauben, der Kieselstein müsse den Pfeiler treffen.",
+     "Es genügt, dass er in das Becken fällt."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Sich Sorgen machen, weil man die Reihenfolge der Handlungen am 10. geändert hat.",
+     "An diesem Tag antwortete der Prophet ﷺ denen, die die Reihenfolge geändert hatten, das sei kein Problem. Einige Rechtsschulen verlangen dennoch in bestimmten Fällen ein Opfer."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Nach Hause reisen, ohne diesen Tawaf vollzogen zu haben.",
+     "Ohne ihn ist der Haddsch nicht vollständig. Nach den Gelehrten ersetzt ihn kein Opfer."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Am 11., 12. und 13. schon am Morgen werfen.",
+     "Warte, bis die Sonne den Zenit überschritten hat. Abu Hanifa hat es am Tag der Abreise früher erlaubt."
+    ],
+    [
+     "Mit al-Aqaba beginnen.",
+     "Die Reihenfolge ist: die kleine Dschamra, die mittlere, dann al-Aqaba."
+    ],
+    [
+     "Seine Kieselsteine ohne echten Grund von einem anderen werfen lassen.",
+     "Das ist für Kranke, für sehr alte Menschen oder für den, der wirklich nicht kann."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Den Abschieds-Tawaf vollziehen und dann noch einen Tag bleiben.",
+     "Vollziehe ihn unmittelbar vor der Abreise."
+    ],
+    [
+     "Glauben, der Besuch in Medina gehöre zum Haddsch.",
+     "Er ist empfohlen, zu jeder Zeit des Jahres."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "Die Umra, einmal im Leben",
+   "ablutions": "Der Wudu während des Tawaf",
+   "deux": "Die zwei Rak'a nach dem Tawaf",
+   "say": "Der Sa'i",
+   "cheveux": "Wie viel Haar der Mann mindestens kürzt",
+   "forme": "Die bevorzugte Form des Haddsch",
+   "mahram": "Die Frau ohne Mahram beim Pflicht-Haddsch",
+   "coucher": "Bis Sonnenuntergang in Arafat bleiben",
+   "muzdalifa": "Das Mindestmaß in Muzdalifa",
+   "saiqiran": "Der Sa'i beim Qiran",
+   "nuits": "Die Nächte in Mina verbringen",
+   "adieu": "Der Abschieds-Tawaf"
+  },
+  "avis": {
+   "sunna": "Sunna: empfohlen",
+   "obligatoire": "Verpflichtend",
+   "reparable": "Verpflichtend; ein Versäumnis wird ausgeglichen, in der Regel durch ein Opfer",
+   "condition": "Bedingung: Ohne ihn ist der Tawaf nicht gültig",
+   "pilier": "Säule: Nichts kann sie ersetzen",
+   "deuxavis": "Zwei Ansichten in der Rechtsschule: verpflichtend oder Sunna",
+   "quart": "Ein Viertel des Kopfes",
+   "tete": "Der ganze Kopf",
+   "trois": "Drei Haare",
+   "qiran": "Qiran",
+   "ifrad": "Ifrad",
+   "tamattu": "Tamattu'",
+   "mahramoui": "Ein Mahram ist erforderlich",
+   "groupe": "Mit einer sicheren Gruppe erlaubt",
+   "nuit": "Säule: nach Sonnenuntergang eine Zeit lang dort sein",
+   "apresaube": "Nach Anbruch der Morgendämmerung eine Zeit lang dort sein",
+   "halte": "Dort haltmachen, so lange, wie es braucht, das Gepäck abzulegen",
+   "apresminuit": "Nach der Mitte der Nacht eine Zeit lang dort sein",
+   "deuxsai": "Zwei: einer für die Umra, einer für den Haddsch",
+   "unsai": "Ein einziger genügt",
+   "groupefemmes": "Mit einer Gruppe vertrauenswürdiger Frauen erlaubt"
+  }
+ },
+ "imam": {
+  "qr": "Per QR-Code teilen",
+  "qrTitre": "Die Texte der Predigt",
+  "qrAide": "Zeige diesen Code am Ausgang der Moschee. Die Gläubigen finden darin die zitierten Verse und Hadithe in ihrer Sprache wieder.",
+  "qrContenu": "Der Code enthält nur den Titel, das Datum und die Quellenangaben. Dein Text wird nicht geteilt.",
+  "qrTelecharger": "Bild herunterladen",
+  "qrLien": "Link kopieren",
+  "qrCopie": "Link kopiert.",
+  "qrVide": "In dieser Predigt wird noch kein Vers und kein Hadith zitiert.",
+  "ficheTitre": "Die Texte der Predigt",
+  "ficheAide": "Verse und Hadithe, die in dieser Predigt zitiert wurden. Sie stammen aus den geprüften Texten der App.",
+  "ficheAvis": "Den Titel hat der Verfasser der Predigt geschrieben. Die App prüft nicht, wer er ist.",
+  "ficheFausse": "Dieser Link ist unvollständig oder beschädigt. Scanne den Code noch einmal.",
+  "ficheSens": "Die Sammlung enthält diesen Hadith auf Arabisch. Frage deinen Imam nach der Bedeutung.",
+  "ouvrirSunnah": "Auf sunnah.com prüfen",
+  "importer": "Predigt importieren",
+  "importerAide": "Deine eigene oder eine, die du mit Erlaubnis deiner Einrichtung vorträgst",
+  "importerIntro": "Füge den Text ein oder wähle eine Datei. Die App ordnet ihn, danach lässt du ihn wie jede andere Predigt prüfen.",
+  "titre": "Titel",
+  "premiere": "Erste Khutba",
+  "seconde": "Zweite Khutba",
+  "fichier": "Datei wählen (.docx oder .txt)",
+  "fichierPanne": "Diese Datei konnte nicht gelesen werden. Füge stattdessen den Text ein.",
+  "fichierLourd": "Diese Datei ist zu groß.",
+  "droit": "Ich darf diesen Text verwenden.",
+  "droitManque": "Bestätige, dass du diesen Text verwenden darfst.",
+  "texteManque": "Ergänze einen Titel und den Text der ersten Khutba.",
+  "importerSource": "Woher stammt er? (freiwillig)",
+  "importerSourceExemple": "Beispiel: Ministerium, Verband, meine frühere Predigt",
+  "importerCoran": "Von Hand geschriebene Verse werden bei der Prüfung markiert: Du ersetzt sie dann durch den geprüften Text.",
+  "importerBouton": "Predigt übernehmen",
+  "importe": "Predigt importiert. Lies sie noch einmal und lass sie dann prüfen.",
+  "formation": "Weiterbildung",
+  "formationAide": "Sechs kurze Lektionen, um eine Predigt vorzubereiten und zu halten",
+  "formationNote": "Ratschläge, mit einer KI geschrieben und noch von keinem Menschen geprüft. Der arabische Text stammt aus den geprüften Sammlungen.",
+  "aFaire": "Zu tun",
+  "faite": "Erledigt",
+  "faites": "{n} von {m}",
+  "suivante": "Nächste Lektion",
+  "etudier": "Diese Stelle mit den Gelehrten studieren",
+  "perso": "Eigene Erinnerung",
+  "persoAide": "Beispiel: Familien anrufen, das Bittgebet noch einmal durchgehen",
+  "persoTexte": "Deine Erinnerung",
+  "persoJour": "Tag",
+  "persoAjouter": "Erinnerung hinzufügen",
+  "persoRetirer": "Entfernen",
+  "jours": [
+   "Sonntag",
+   "Montag",
+   "Dienstag",
+   "Mittwoch",
+   "Donnerstag",
+   "Freitag",
+   "Samstag"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Ein einziger Gedanke",
+    "d": "Ein Thema wählen und dabei bleiben",
+    "p": [
+     "Schreibe in einem Satz auf, was jeder beim Hinausgehen mitnehmen soll.",
+     "Geh von dem aus, was deine Gemeinde in dieser Woche bewegt.",
+     "Behalte lieber zwei oder drei sichere Belege als zehn.",
+     "Streiche alles, was dem Gedanken nicht dient, auch wenn es schön ist."
+    ],
+    "s": "Die Länge des Gebets eines Mannes und die Kürze seiner Predigt sind ein Zeichen seines Verständnisses. So verlängert das Gebet und kürzt die Predigt. Und in der Redekunst liegt etwas von Zauber.",
+    "f": "Schreibe deinen Satz auf und lies ihn jemandem vor. Kann er ihn wiedergeben, steht dein Thema."
+   },
+   "coran": {
+    "t": "Den Koran richtig zitieren",
+    "d": "Der Vers, sein Zusammenhang, seine Erklärung",
+    "p": [
+     "Lies die Verse davor und danach.",
+     "Lies vor dem Zitieren die Erklärung mindestens eines anerkannten Gelehrten.",
+     "Sprich den Vers auf Arabisch, dann seine Bedeutung. Eine Übersetzung ist nicht der Koran.",
+     "Lies in den Vers nicht mehr hinein, als die Gelehrten darüber sagen."
+    ],
+    "f": "Wähle einen Vers aus deiner Predigt und lies seine Erklärung vollständig."
+   },
+   "hadith": {
+    "t": "Einen Hadith überprüfen",
+    "d": "Das Buch, die Nummer, der Grad",
+    "p": [
+     "Suche den genauen Wortlaut mit Buch und Nummer.",
+     "Sieh nach, welchen Grad ihm ein Hadithgelehrter gegeben hat.",
+     "Findest du die Quelle nicht, zitiere ihn nicht.",
+     "Sei vorsichtig mit Texten, die du als Nachricht bekommst, auch wenn sie sehr bekannt sind."
+    ],
+    "s": "Wer absichtlich eine Lüge über mich verbreitet, der soll seinen Platz im Feuer einnehmen.",
+    "f": "Nimm einen Hadith, den du oft zitierst, und finde seine Quelle unter „Suchen“."
+   },
+   "structure": {
+    "t": "Zwei Khutbas, ein Weg",
+    "d": "Aufbauen und die Zeit einhalten",
+    "p": [
+     "Beginne mit dem Lob Allahs, dann nenne deinen Gedanken.",
+     "Vergiss weder den Segenswunsch für den Propheten ﷺ noch den Aufruf zur Taqwa noch eine Stelle aus dem Koran: Mehrere Rechtsschulen verlangen sie.",
+     "In der ersten Khutba: der Beleg, dann das, was wir daraus lernen.",
+     "In der zweiten: die Ermahnung, eine konkrete Handlung, dann das Bittgebet.",
+     "Lies laut und stoppe die Zeit. Laut gelesen dauert es immer länger."
+    ],
+    "s": "Der Prophet ﷺ hielt zwei Khutbas und setzte sich zwischen ihnen. Er rezitierte den Koran und ermahnte die Menschen.",
+    "f": "Lies deine Predigt im Minbar-Modus und notiere die tatsächliche Dauer."
+   },
+   "douceur": {
+    "t": "Zu allen sprechen",
+    "d": "Junge, Ältere, Konvertiten, Familien",
+    "p": [
+     "Verwende alltägliche Wörter und erkläre jeden arabischen Begriff.",
+     "Ziele nie auf eine Person oder eine Familie, auch nicht ohne Namen.",
+     "Gib ebenso viel Hoffnung, wie du warnst.",
+     "Denke an den, der zum ersten Mal kommt."
+    ],
+    "s": "Macht es leicht und macht es nicht schwer. Verkündet frohe Botschaft und schreckt nicht ab.",
+    "f": "Lies deine Predigt noch einmal und denke dabei an einen Fünfzehnjährigen. Ändere, was er nicht verstehen würde."
+   },
+   "conseil": {
+    "t": "Aufrichtig beraten",
+    "d": "Die Rolle des Imams nach der Predigt",
+    "p": [
+     "Bleib nach dem Gebet noch einige Minuten ansprechbar.",
+     "Sage „Ich weiß es nicht“, wenn du es nicht weißt, und schlage dann nach.",
+     "Bei Fragen zu Recht, Gesundheit oder Gewalt verweise an eine Fachperson.",
+     "Behalte für dich, was man dir anvertraut, außer wenn jemand in Gefahr ist."
+    ],
+    "s": "„Die Religion ist der aufrichtige Rat.“ Wir sagten: „Gegenüber wem?“ Er sagte: „Gegenüber Allah, Seinem Buch, Seinem Gesandten, den Führern der Muslime und der Gesamtheit der Muslime.“",
+    "f": "Stelle eine Liste mit drei Anlaufstellen zusammen: ein Gelehrter, ein Arzt, ein Verein."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "Die Grammatik",
+  "grammaireD": "Zwölf kurze Lektionen mit Übungen",
+  "regle": "Die Regel",
+  "exemples": "Beispiele",
+  "exercice": "Übung",
+  "commencer": "Übung beginnen",
+  "coran": "Im Koran",
+  "voir": "Vers {v} lesen",
+  "revoirRegle": "Lies die Regel noch einmal und versuche es erneut.",
+  "reussie": "Lektion geschafft",
+  "aRevoir": "Diese Lektion kommt morgen wieder.",
+  "refaire": "Übung wiederholen",
+  "duJour": "Heute eine Regel zu wiederholen",
+  "note": "Lektionen mit einer KI geschrieben und noch von keinem Menschen geprüft.",
+  "racines": "Die Wurzeln der Wörter",
+  "racinesD": "Wörter aus derselben Familie",
+  "racinesAide": "Viele arabische Wörter gehen auf eine Wurzel zurück, meist aus drei Buchstaben. Wähle den ersten Buchstaben.",
+  "famille": "Wörter der Wurzel {r}",
+  "voirFamille": "Ganze Wortfamilie ansehen",
+  "micro": "Laut üben",
+  "microAide": "Höre das Vorbild, nimm dich auf und vergleiche. Deine Stimme bleibt auf diesem Gerät und wird gelöscht, wenn du die Seite verlässt.",
+  "microAvis": "Du selbst vergleichst: Die App bewertet deine Aussprache nicht.",
+  "modele": "Das Vorbild",
+  "enregistrer": "Mich aufnehmen",
+  "stop": "Stoppen",
+  "maVoix": "Meine Stimme",
+  "comparer": "Beide vergleichen",
+  "microRefus": "Erlaube das Mikrofon in den Einstellungen deines Browsers.",
+  "microAbsent": "Auf diesem Gerät ist keine Aufnahme möglich.",
+  "lecons": {
+   "especes": {
+    "t": "Drei Wortarten",
+    "p": [
+     "Jedes arabische Wort ist ein Nomen, ein Verb oder eine Partikel.",
+     "Das Nomen bezeichnet eine Person, eine Sache oder eine Idee. Das Verb drückt eine Handlung in der Zeit aus. Die Partikel verbindet die Wörter: in, zu, auf."
+    ],
+    "ex": [
+     "ein Buch: Nomen",
+     "er schrieb: Verb",
+     "in: Partikel"
+    ],
+    "q": [
+     "Welches Wort ist ein Verb?",
+     "Welches Wort ist eine Partikel?"
+    ],
+    "c": "Der Vers beginnt mit einem Verb, „lies“, dann folgt eine Partikel, „im“, dann ein Nomen, „Namen“."
+   },
+   "article": {
+    "t": "„Ein“ und „der, die, das“",
+    "p": [
+     "Das doppelte Zeichen am Ende eines Wortes bedeutet oft „ein“ oder „eine“. ال am Anfang bedeutet „der“, „die“ oder „das“. Ein Wort trägt nie beides.",
+     "Vor bestimmten Buchstaben wird das ل von ال nicht gesprochen: Der folgende Buchstabe wird verdoppelt."
+    ],
+    "ex": [
+     "ein Buch",
+     "das Buch",
+     "die Sonne: Man sagt „asch-schams“"
+    ],
+    "q": [
+     "Welches Wort bedeutet „das Haus“?",
+     "In welchem Wort hört man das ل nicht?"
+    ],
+    "c": "Das Wort „Buch“ trägt dort ال: „das Buch“."
+   },
+   "genre": {
+    "t": "Männlich und weiblich",
+    "p": [
+     "Ein arabisches Nomen ist männlich oder weiblich.",
+     "Die Endung ة zeigt fast immer das Weibliche an. Einige Wörter sind auch ohne sie weiblich, zum Beispiel شَمْس, die Sonne."
+    ],
+    "ex": [
+     "ein Muslim",
+     "eine Muslimin",
+     "eine Stadt"
+    ],
+    "q": [
+     "Welches Wort ist weiblich?",
+     "Welches Wort ist männlich?"
+    ],
+    "c": "Der Vers nennt Männer und Frauen nebeneinander: die muslimischen Männer, die muslimischen Frauen."
+   },
+   "phrase": {
+    "t": "Der Satz ohne Verb",
+    "p": [
+     "In der Gegenwart lässt das Arabische das Verb „sein“ weg. Man nennt das Subjekt und dann, was man darüber sagt.",
+     "Das Subjekt trägt ال, der Rest trägt es nicht. Tragen es beide, versteht man zunächst eine Wortgruppe: „das große Haus“."
+    ],
+    "ex": [
+     "Das Haus ist groß.",
+     "Der Junge ist klein."
+    ],
+    "q": [
+     "Was passt für „Das Haus ist groß“?",
+     "Was passt für „Der Junge ist klein“?"
+    ],
+    "c": "„Alles Lob gehört Allah“: im Arabischen ein Satz ohne Verb."
+   },
+   "accord": {
+    "t": "Das Adjektiv folgt dem Nomen",
+    "p": [
+     "Das Adjektiv steht nach dem Nomen und gleicht sich ihm an: männlich oder weiblich, gleiche Zahl, mit oder ohne ال, und gleicher Vokal am Ende."
+    ],
+    "ex": [
+     "ein großes Haus",
+     "eine große Stadt",
+     "das große Haus"
+    ],
+    "q": [
+     "Welches Adjektiv passt zu مَدِينَةٌ?",
+     "Welches Adjektiv passt zu الْبَيْتُ?"
+    ],
+    "c": "„Der gerade Weg“: Beide Wörter tragen ال."
+   },
+   "pronoms": {
+    "t": "Ich, du, er … und mein, dein, sein",
+    "p": [
+     "Die Personalpronomen sind eigene Wörter.",
+     "Für „mein“, „dein“, „sein“ hängt das Arabische eine kleine Endung an das Nomen."
+    ],
+    "ex": [
+     "ich",
+     "du, zu einem Mann",
+     "er",
+     "sie",
+     "wir",
+     "mein Buch",
+     "dein Buch, zu einem Mann",
+     "sein Buch"
+    ],
+    "q": [
+     "Was bedeutet „mein Buch“?",
+     "Was bedeutet „sein Buch“?",
+     "Welches Wort bedeutet „wir“?"
+    ],
+    "c": "Man hört dort „eure Religion“ und „meine Religion“. Bei „meine Religion“ ist die Endung nicht geschrieben: Von ihr bleibt nur die Kasra."
+   },
+   "annexion": {
+    "t": "Das Buch des Jungen",
+    "p": [
+     "Um zu sagen, wem oder wozu etwas gehört, stellt das Arabische zwei Nomen nebeneinander.",
+     "Das erste verliert ال und das doppelte Zeichen am Ende. Das zweite bekommt am Ende eine Kasra."
+    ],
+    "ex": [
+     "das Buch des Jungen",
+     "die Tür des Hauses"
+    ],
+    "q": [
+     "Was bedeutet „die Tür des Hauses“?",
+     "Was bedeutet „das Buch des Jungen“?"
+    ],
+    "c": "„Der Herrscher am Tag des Gerichts“: im Arabischen drei Nomen hintereinander."
+   },
+   "nombre": {
+    "t": "Eins, zwei, mehrere",
+    "p": [
+     "Das Arabische hat eine eigene Form für zwei: Man fügt ـَانِ an.",
+     "Für mehrere Männer fügt man oft ـُونَ an. Viele Nomen ändern stattdessen ihre Form im Inneren: Diese Plurale lernt man mit dem Wort."
+    ],
+    "ex": [
+     "ein Muslim",
+     "zwei Muslime",
+     "Muslime",
+     "Bücher: كِتَاب ändert sich im Inneren"
+    ],
+    "q": [
+     "Welches Wort bedeutet „zwei Muslime“?",
+     "Welches Wort bedeutet „Gläubige“, mehr als zwei?"
+    ],
+    "c": "Der Vers nennt „die Gläubigen“, mit der Endung des Plurals."
+   },
+   "passe": {
+    "t": "Das Verb in der Vergangenheit",
+    "p": [
+     "Die Grundform eines Verbs ist „er hat getan“.",
+     "Das Ende des Verbs sagt, wer handelt. Ein Pronomen ist nicht nötig."
+    ],
+    "ex": [
+     "er schrieb",
+     "sie schrieb",
+     "du schriebst, zu einem Mann",
+     "ich schrieb",
+     "sie schrieben, mehrere"
+    ],
+    "q": [
+     "Welches Wort bedeutet „ich schrieb“?",
+     "Welches Wort bedeutet „sie schrieb“, eine Frau?",
+     "Welches Wort bedeutet „sie traten ein“?"
+    ],
+    "c": "Man liest dort „Er erschuf“, ein Verb in der Vergangenheit."
+   },
+   "present": {
+    "t": "Das Verb in der Gegenwart",
+    "p": [
+     "In der Gegenwart sagt der Anfang des Verbs, wer handelt: يَـ er, تَـ sie (eine Frau) oder du, أَ ich, نَـ wir.",
+     "Dieselbe Form steht auch für das, was sich wiederholt oder noch kommt."
+    ],
+    "ex": [
+     "er schreibt",
+     "sie schreibt",
+     "ich schreibe",
+     "wir schreiben"
+    ],
+    "q": [
+     "Welches Wort bedeutet „ich schreibe“?",
+     "Welches Wort bedeutet „wir treten ein“?"
+    ],
+    "c": "„Dir allein dienen wir“: Das Verb beginnt mit نَـ, „wir“."
+   },
+   "cas": {
+    "t": "Der letzte Vokal",
+    "p": [
+     "Der letzte Vokal eines Nomens zeigt seine Rolle im Satz.",
+     "Damma für den, der handelt, Fatha für den, auf den sich die Handlung richtet, Kasra nach einer Partikel wie فِي oder إِلَى."
+    ],
+    "ex": [
+     "Der Junge trat ein.",
+     "Ich sah den Jungen.",
+     "zum Jungen"
+    ],
+    "q": [
+     "Welches Wort steht nach فِي?",
+     "Welches Wort steht nach دَخَلَ, um zu sagen, wer eintrat?"
+    ],
+    "c": "Nach der Partikel بِـ bekommt das Wort „Herr“ eine Kasra."
+   },
+   "racines": {
+    "t": "Wurzeln und Muster",
+    "p": [
+     "Drei Buchstaben tragen eine Idee: ك ت ب, das Schreiben.",
+     "Setzt man sie in ein Muster, entsteht ein Wort: der, der etwas tut, das, was getan wird, der Ort, an dem man es tut."
+    ],
+    "ex": [
+     "er schrieb",
+     "der, der schreibt",
+     "das, was geschrieben ist",
+     "der Ort, an dem man schreibt: ein Büro"
+    ],
+    "q": [
+     "Welches Wort bedeutet „der, der schreibt“?",
+     "Welches Wort kommt von der Wurzel ع ل م, das Wissen?"
+    ],
+    "c": "„Er lehrte“ kommt von der Wurzel ع ل م, wie das Wort „Gelehrter“."
+   }
+  }
+ }
+}

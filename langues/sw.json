@@ -305,8 +305,17 @@
   "ville": "Jiji linalotumika: {v}",
   "plat": "Shika simu ikiwa bapa, skrini ikiwa wima",
   "calibre": "Dira si sahihi: sogeza simu kwa umbo la 8",
-  "conseil": "Kaa mbali na sumaku na chuma"
- },
+  "conseil": "Kaa mbali na sumaku na chuma",
+    "confiance": "Kiwango cha uhakika: {v}",
+    "haute": "cha juu",
+    "moyenne": "cha wastani",
+    "faible": "cha chini",
+    "marge": "Simu yako inaonyesha usahihi wa {n}°.",
+    "sansPrecision": "Simu yako haionyeshi usahihi wake. Hakiki kwa alama unayoijua.",
+    "perturbe": "Kipimo kimevurugwa: kaa mbali na chuma, sumaku na magari.",
+    "champFaible": "Uga wa sumaku ni dhaifu katika eneo hili. Hakiki kwa alama unayoijua.",
+    "mesure": "Kipimo kinahakikiwa…"
+  },
  "villes": {
   "mecque": "Makka",
   "medine": "Madina",

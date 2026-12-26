@@ -306,8 +306,17 @@
   "ville": "Gebruikte stad: {v}",
   "plat": "Houd je telefoon plat, in staande weergave",
   "calibre": "Kompas onnauwkeurig: beweeg je telefoon in de vorm van een 8",
-  "conseil": "Blijf uit de buurt van magneten en metaal"
- },
+  "conseil": "Blijf uit de buurt van magneten en metaal",
+    "confiance": "Betrouwbaarheid: {v}",
+    "haute": "hoog",
+    "moyenne": "gemiddeld",
+    "faible": "laag",
+    "marge": "Je telefoon meldt een nauwkeurigheid van {n}°.",
+    "sansPrecision": "Je telefoon meldt zijn nauwkeurigheid niet. Controleer de richting met een bekend oriëntatiepunt.",
+    "perturbe": "Meting verstoord: blijf uit de buurt van metaal, magneten en auto's.",
+    "champFaible": "Het magnetisch veld is zwak in dit gebied. Controleer de richting met een bekend oriëntatiepunt.",
+    "mesure": "De meting wordt gecontroleerd…"
+  },
  "villes": {
   "mecque": "Mekka",
   "medine": "Medina",

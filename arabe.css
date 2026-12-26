@@ -184,3 +184,26 @@
 @media(forced-colors:active){.ap .ap-teint{background:none!important;-webkit-text-fill-color:currentColor}}
 .ap .ap-haut h1.ar{font-family:var(--naskh);font-size:1.5rem;line-height:1.6}
 .ap-res strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+
+/* ── Grammaire, racines, micro ── */
+.ap-regle{margin-top:10px;font-size:1.0625rem;line-height:1.65}
+.ap-regle b{font-weight:500}
+.ap-ex2{list-style:none;margin-top:8px}
+.ap-ex2 li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 18px;padding:10px 0;border-top:1px solid var(--line)}
+.ap-ex2 li:first-child{border-top:0}
+.ap-ex2 li>.ar{order:2;font-size:1.75rem;line-height:1.7}
+.ap-ex2 span{flex:1 1 9rem;font-size:1rem;line-height:1.5}
+.ap-gram{text-align:start}
+.ap-mots button .ar{font-size:1.75rem;line-height:1.6}
+.ap-grille.petite .ap-case{min-height:56px}
+.ap-familles{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ap-familles .ap-clair{width:auto;min-width:88px;margin:0;padding:4px 14px}
+.ap-familles .ar{font-size:1.375rem}
+.ap-mrang{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.ap-mrang[hidden]{display:none}
+.ap-mrang>*{flex:1 1 9.5rem;width:auto;margin:0}
+.ap-micro .va{background:var(--error);animation:ap-pouls 1.4s ease-in-out infinite}
+@keyframes ap-pouls{50%{opacity:.78}}
+@media(prefers-reduced-motion:reduce){.ap-micro .va{animation:none}}
+.ap-lecons.gram strong{white-space:normal;overflow-wrap:anywhere}
+.ap .ap-lecons.gram .ap-ill{min-width:56px;min-height:56px;font-size:1.25rem}

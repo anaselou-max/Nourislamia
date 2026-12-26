@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Makosa yanayotokea mara nyingi",
+  "faux": "Kosa",
+  "juste": "Linalofaa kufanywa",
+  "ecoles": "Kulingana na madhehebu yako",
+  "ecolesAide": "Muhtasari ulioandaliwa kwa AI kulingana na mafundisho yanayojulikana ya madhehebu, haujakaguliwa na mtu. Hakikisha kwa mwanachuoni wa madhehebu yako.",
+  "toutes": "Yote manne",
+  "noms": [
+   "Hanafi",
+   "Maliki",
+   "Shafi'i",
+   "Hanbali"
+  ],
+  "ecouter": "Sikiliza hatua hii",
+  "arreter": "Simamisha sauti",
+  "voixAide": "Hii ni sauti ya simu yako. Maneno ya Kiarabu yanasomwa kwenye skrini: sauti hii haiyatamki.",
+  "sansVoix": "Simu yako haina sauti ya {l}.",
+  "lieu3d": "Tembea katika 3D",
+  "lieu3dAide": "Msikiti Mtakatifu, mwonekano uliorahisishwa",
+  "avertit": "Mwonekano uliorahisishwa wa kujifunza matendo. Hauchukui nafasi ya ziara wala ya ibada ya Hija na Umra.",
+  "marcher": "Telezesha kidole ili kutazama. Gusa mahali ili uende hapo.",
+  "avancer": "Songa mbele",
+  "reculer": "Rudi nyuma",
+  "faireTour": "Fanya mzunguko mmoja",
+  "toursFaits": "{n} kati ya 7",
+  "sept": "Mizunguko saba: tawafu imekamilika.",
+  "vueHaut": "Tazama kutoka juu",
+  "vueSol": "Tazama ukiwa ardhini",
+  "sans3d": "Kifaa hiki hakiwezi kuonyesha 3D.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "Kuvuka miqati bila ihram, ukijiambia: “Nitaingia katika ihram nikifika.”",
+     "Ukija kwa ajili ya Hija au Umra, ingia katika ihram kwenye miqati, au kabla ndege haijapita juu yake. Ikiwa umeshaivuka, rudi hapo na umuulize mwanachuoni."
+    ],
+    [
+     "Kudhani kwamba ihram ni zile shuka mbili.",
+     "Ihram ni nia ya kuingia katika ibada. Shuka ni vazi lake."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Kudhani kwamba mwanamke mwenye hedhi hawezi kuingia katika ihram.",
+     "Huoga na kuingia katika ihram kama wengine. Tawafu husubiri hadi atoharike, na sai hufanywa baada yake."
+    ],
+    [
+     "Mwanamume: kuacha bega la kulia wazi tangu kwenye miqati, hata wakati wa kuswali.",
+     "Bega huachwa wazi tu kwa tawafu ya Umra au ya kuwasili, kwa wanachuoni wengi. Unaposwali, funika mabega yako yote mawili."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Mwanamume: kulala na kofia au blanketi kichwani.",
+     "Kichwa hubaki wazi, hata usiku. Kujikinga na jua chini ya mwavuli au hema kunaruhusiwa."
+    ],
+    [
+     "Kuacha kuoga kwa kuogopa kubatilisha ihram.",
+     "Unaweza kuoga, na kuosha kichwa pia."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Kuswali rakaa mbili unapoingia, kabla ya tawafu.",
+     "Alipofika, Mtume ﷺ alianza na tawafu."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Kuwasukuma wengine ili kubusu Jiwe Jeusi.",
+     "Liashirie kwa mbali ukisema “Allahu akbar”: Mtume ﷺ alifanya hivyo."
+    ],
+    [
+     "Kukatiza ndani ya Hijr, kati ya ukuta mfupi na Kaaba.",
+     "Hijr ni sehemu ya Kaaba. Pita nje yake, la sivyo mzunguko wako haujakamilika."
+    ],
+    [
+     "Kugusa kona zote na kuta za Kaaba.",
+     "Mtume ﷺ aligusa Jiwe Jeusi na Kona ya Yemeni tu."
+    ],
+    [
+     "Kudhani kwamba kuna dua iliyolazimishwa kwa kila mzunguko.",
+     "Hakuna dua iliyowekwa kwa kila mzunguko. Mwombe Allah kwa maneno yako."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Kuzuia watu ili kuswali karibu kabisa nyuma ya Maqamu Ibrahim.",
+     "Swali mbali zaidi: Umm Salama hakuswali hadi alipotoka."
+    ],
+    [
+     "Kugusa au kubusu Maqamu Ibrahim.",
+     "Aya inaamuru kuswali hapo. Hakuna matini yanayoamuru kuyagusa."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Kuhesabu kwenda na kurudi kama safari moja.",
+     "Kwenda huhesabiwa moja, kurudi huhesabiwa mbili. Unamalizia Marwa."
+    ],
+    [
+     "Mwanamume: kukimbia kutoka mwanzo hadi mwisho.",
+     "Harakisha hatua kati ya alama za kijani tu. Tembea kawaida sehemu iliyobaki."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Kukata vishungi viwili au vitatu tu vya nywele.",
+     "Mtume ﷺ alinyolewa upande wake wa kulia, kisha wa kushoto: kichwa chote. Madhehebu yametofautiana kuhusu kiwango cha chini."
+    ],
+    [
+     "Kukata nywele au kuvaa tena nguo zako kabla ya kumaliza sai.",
+     "Kukata nywele huja baada ya safari ya saba. Hapo ndipo unapotoka katika ihram."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Kudhani kwamba ni lazima kuhiji mara nyingi.",
+     "Hija ni wajibu mara moja tu maishani, kwa mwenye uwezo."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Kudhani kwamba Hija imeharibika ikiwa hukulala Mina usiku wa tarehe 8.",
+     "Kwa wanachuoni wengi, kulala huko usiku huo ni sunna. Hija inabaki kuwa sahihi."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Kukaa siku nzima nje ya mpaka bila kujua.",
+     "Angalia mabango. Bila kuwepo ndani ya Arafa angalau kwa muda, hakuna Hija."
+    ],
+    [
+     "Kupanda kilima kwa vyovyote vile.",
+     "Uwanda wote wa Arafa unafaa."
+    ],
+    [
+     "Kuondoka kabla jua halijazama.",
+     "Mtume ﷺ alibaki hadi jua lilipotoweka."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Kuokota vijiwe mara tu unapofika, kabla ya kuswali.",
+     "Anza na magharibi na isha. Una muda wa kutosha wa kuokota vijiwe."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Kurusha kwa hasira, au kurusha viatu na mawe makubwa.",
+     "Hii ni ibada: vijiwe vidogo, na “Allahu akbar” kwa kila kimoja."
+    ],
+    [
+     "Kurusha vijiwe vyote saba kwa mkupuo mmoja.",
+     "Virushe kimoja kimoja."
+    ],
+    [
+     "Kudhani kwamba ni lazima kijiwe kiguse nguzo.",
+     "Inatosha kianguke ndani ya hodhi."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Kuwa na wasiwasi kwa sababu umebadilisha mpangilio wa matendo ya tarehe 10.",
+     "Siku hiyo, Mtume ﷺ aliwajibu waliobadilisha mpangilio kwamba hakuna ubaya. Hata hivyo, baadhi ya madhehebu yanataka kuchinja katika hali fulani."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Kurudi nyumbani bila kufanya tawafu hii.",
+     "Bila tawafu hii, Hija haijakamilika. Kwa wanachuoni, hakuna kuchinja kunakochukua nafasi yake."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Kurusha asubuhi, tarehe 11, 12 na 13.",
+     "Subiri jua lipinduke. Abu Hanifa aliruhusu kurusha mapema zaidi siku ya kuondoka."
+    ],
+    [
+     "Kuanza na Al-Aqaba.",
+     "Mpangilio ni huu: jamarati ndogo, ya kati, kisha Al-Aqaba."
+    ],
+    [
+     "Kumfanya mtu mwingine akurushie vijiwe bila sababu ya kweli.",
+     "Hiyo ni kwa mgonjwa, mzee sana, au asiyeweza kabisa."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Kufanya tawafu ya kuaga, kisha kubaki siku nyingine nzima.",
+     "Ifanye muda mfupi tu kabla ya kuanza safari."
+    ],
+    [
+     "Kudhani kwamba ziara ya Madina ni sehemu ya Hija.",
+     "Ziara hiyo inapendekezwa, wakati wowote wa mwaka."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "Umra, mara moja maishani",
+   "ablutions": "Udhu wakati wa tawafu",
+   "deux": "Rakaa mbili baada ya tawafu",
+   "say": "Sai",
+   "cheveux": "Kiwango cha chini cha nywele za kukata, kwa mwanamume",
+   "forme": "Aina ya Hija inayopendelewa",
+   "mahram": "Mwanamke asiye na maharimu, kwa Hija ya faradhi",
+   "coucher": "Kubaki Arafa hadi jua lizame",
+   "muzdalifa": "Kiwango cha chini Muzdalifa",
+   "saiqiran": "Sai ya anayefanya qiran",
+   "nuits": "Kulala Mina",
+   "adieu": "Tawafu ya kuaga"
+  },
+  "avis": {
+   "sunna": "Sunna: inapendekezwa",
+   "obligatoire": "Wajibu",
+   "reparable": "Wajibu; ukiachwa hufidiwa, kwa kawaida kwa kuchinja",
+   "condition": "Sharti: bila udhu, tawafu si sahihi",
+   "pilier": "Nguzo: hakuna kinachochukua nafasi yake",
+   "deuxavis": "Rai mbili ndani ya madhehebu: wajibu au sunna",
+   "quart": "Robo ya kichwa",
+   "tete": "Kichwa chote",
+   "trois": "Nywele tatu",
+   "qiran": "Qiran",
+   "ifrad": "Ifrad",
+   "tamattu": "Tamattu",
+   "mahramoui": "Maharimu ni sharti",
+   "groupe": "Inaruhusiwa pamoja na kundi salama",
+   "nuit": "Nguzo: kuwepo hapo kwa muda baada ya jua kuzama",
+   "apresaube": "Kuwepo hapo kwa muda baada ya alfajiri",
+   "halte": "Kutua hapo kwa muda wa kutosha kushusha mizigo",
+   "apresminuit": "Kuwepo hapo kwa muda baada ya nusu ya usiku",
+   "deuxsai": "Mbili: moja ya Umra, moja ya Hija",
+   "unsai": "Moja tu inatosha",
+   "groupefemmes": "Inaruhusiwa pamoja na kundi la wanawake waaminifu"
+  }
+ },
+ "imam": {
+  "qr": "Shiriki kwa msimbo wa QR",
+  "qrTitre": "Matini ya hotuba",
+  "qrAide": "Onyesha msimbo huu kwenye mlango wa kutokea msikitini. Waumini watapata aya na hadithi zilizonukuliwa, kwa lugha yao.",
+  "qrContenu": "Msimbo una kichwa, tarehe na rejea tu. Maandishi yako hayashirikiwi.",
+  "qrTelecharger": "Pakua picha",
+  "qrLien": "Nakili kiungo",
+  "qrCopie": "Kiungo kimenakiliwa.",
+  "qrVide": "Hotuba hii bado haijanukuu aya wala hadithi yoyote.",
+  "ficheTitre": "Matini ya hotuba",
+  "ficheAide": "Aya na hadithi zilizonukuliwa katika hotuba hii. Zinatoka katika matini yaliyokaguliwa ya programu.",
+  "ficheAvis": "Kichwa kimeandikwa na mwandishi wa hotuba. Programu haihakiki yeye ni nani.",
+  "ficheFausse": "Kiungo hiki hakijakamilika au kimeharibika. Changanua msimbo tena.",
+  "ficheSens": "Mkusanyiko unatoa hadithi hii kwa Kiarabu. Muulize imamu wako maana yake.",
+  "ouvrirSunnah": "Hakiki kwenye sunnah.com",
+  "importer": "Ingiza hotuba",
+  "importerAide": "Yako mwenyewe, au ile ambayo taasisi yako inakuruhusu kuisoma",
+  "importerIntro": "Bandika maandishi au chagua faili. Programu itayapanga, kisha utaifanya ikaguliwe kama hotuba nyingine.",
+  "titre": "Kichwa",
+  "premiere": "Khutba ya kwanza",
+  "seconde": "Khutba ya pili",
+  "fichier": "Chagua faili (.docx au .txt)",
+  "fichierPanne": "Faili hii haikuweza kusomwa. Bandika maandishi badala yake.",
+  "fichierLourd": "Faili hii ni kubwa mno.",
+  "droit": "Nina haki ya kutumia maandishi haya.",
+  "droitManque": "Thibitisha kwamba una haki ya kutumia maandishi haya.",
+  "texteManque": "Ongeza kichwa na maandishi ya khutba ya kwanza.",
+  "importerSource": "Imetoka wapi? (si lazima)",
+  "importerSourceExemple": "Mfano: wizara, shirikisho, hotuba yangu ya zamani",
+  "importerCoran": "Aya zilizoandikwa kwa mkono zitaonyeshwa wakati wa ukaguzi: utaweka badala yake matini yaliyothibitishwa.",
+  "importerBouton": "Panga hotuba hii",
+  "importe": "Hotuba imeingizwa. Isome tena, kisha uifanye ikaguliwe.",
+  "formation": "Jifunze kuhutubu",
+  "formationAide": "Masomo sita mafupi ya kuandaa na kutoa hotuba",
+  "formationNote": "Ushauri ulioandikwa kwa AI, haujakaguliwa na mtu. Matini ya Kiarabu yanatoka katika vitabu vilivyokaguliwa.",
+  "aFaire": "La kufanya",
+  "faite": "Limekamilika",
+  "faites": "{n} kati ya {m}",
+  "suivante": "Somo linalofuata",
+  "etudier": "Soma sehemu hii kwa maelezo ya wanachuoni",
+  "perso": "Kikumbusho chako mwenyewe",
+  "persoAide": "Mfano: kuzipigia simu familia, kurudia dua",
+  "persoTexte": "Kikumbusho chako",
+  "persoJour": "Siku",
+  "persoAjouter": "Ongeza kikumbusho hiki",
+  "persoRetirer": "Ondoa",
+  "jours": [
+   "Jumapili",
+   "Jumatatu",
+   "Jumanne",
+   "Jumatano",
+   "Alhamisi",
+   "Ijumaa",
+   "Jumamosi"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Wazo moja tu",
+    "d": "Kuchagua mada na kushikamana nayo",
+    "p": [
+     "Andika kwa sentensi moja kile ambacho kila mtu anapaswa kukumbuka anapotoka.",
+     "Anzia kwenye yale ambayo jamii yako inapitia wiki hii.",
+     "Baki na dalili mbili au tatu zenye nguvu badala ya kumi.",
+     "Ondoa kila kisichosaidia wazo hilo, hata kama ni kizuri."
+    ],
+    "s": "Hakika urefu wa swala ya mtu na ufupi wa khutba yake ni alama ya ufahamu wake. Basi refusheni swala na fupisheni khutba. Na hakika katika ufasaha kuna uchawi.",
+    "f": "Andika sentensi yako, kisha msomee mtu. Akiweza kuirudia, mada yako iko tayari."
+   },
+   "coran": {
+    "t": "Kunukuu Qur'ani kwa usahihi",
+    "d": "Aya, muktadha wake, maelezo yake",
+    "p": [
+     "Soma aya zilizotangulia na zinazofuata.",
+     "Kabla ya kunukuu, soma maelezo ya angalau mwanachuoni mmoja anayetambulika.",
+     "Isome aya kwa Kiarabu, kisha utaje maana yake. Tafsiri si Qur'ani.",
+     "Usiifanye aya iseme zaidi ya yale ambayo wanachuoni wanasema kuihusu."
+    ],
+    "f": "Chagua aya moja ya hotuba yako na usome maelezo yake yote."
+   },
+   "hadith": {
+    "t": "Kuhakiki hadithi",
+    "d": "Kitabu, nambari, daraja",
+    "p": [
+     "Tafuta matini kamili, pamoja na kitabu chake na nambari yake.",
+     "Angalia daraja iliyotolewa na mwanachuoni wa hadithi.",
+     "Usipopata chanzo chake, usiinukuu.",
+     "Jihadhari na maandishi yanayopokewa kwa ujumbe, hata yakiwa maarufu sana."
+    ],
+    "s": "Anayenizulia uongo kwa makusudi, basi na ajiandalie makazi yake Motoni.",
+    "f": "Chukua hadithi unayoinukuu mara kwa mara na utafute chanzo chake katika “Tafuta”."
+   },
+   "structure": {
+    "t": "Khutba mbili, njia moja",
+    "d": "Kuijenga hotuba na kuulinda muda",
+    "p": [
+     "Anza kwa kumhimidi Allah, kisha utangaze wazo lako.",
+     "Usisahau kumswalia Mtume ﷺ, wito wa uchamungu, wala sehemu ya Qur'ani: madhehebu kadhaa yanayataka hayo.",
+     "Katika khutba ya kwanza: dalili, kisha tunachojifunza kutoka kwake.",
+     "Katika ya pili: ukumbusho, tendo moja mahususi la kufanya, kisha dua.",
+     "Soma kwa sauti huku ukipima muda. Kusoma kwa sauti daima huchukua muda mrefu zaidi."
+    ],
+    "s": "Mtume ﷺ alikuwa akitoa khutba mbili na akiketi kati yake. Alikuwa akisoma Qur'ani na kuwakumbusha watu.",
+    "f": "Soma hotuba yako katika hali ya Mimbari na uandike muda halisi."
+   },
+   "douceur": {
+    "t": "Kuzungumza na wote",
+    "d": "Vijana, wazee, waliosilimu, familia",
+    "p": [
+     "Tumia maneno ya kila siku na ueleze kila istilahi ya Kiarabu.",
+     "Usimlenge kamwe mtu au familia fulani, hata bila kutaja jina.",
+     "Toa matumaini kwa kiasi kilekile unachoonya.",
+     "Mfikirie anayekuja kwa mara ya kwanza."
+    ],
+    "s": "Rahisisheni wala msifanye mambo kuwa magumu. Toeni bishara njema wala msiwakimbize watu.",
+    "f": "Soma tena hotuba yako ukimfikiria kijana wa miaka kumi na mitano. Badilisha ambayo hangeyaelewa."
+   },
+   "conseil": {
+    "t": "Kunasihi kwa ikhlasi",
+    "d": "Jukumu la imamu baada ya hotuba",
+    "p": [
+     "Tenga dakika chache baada ya swala kwa wanaokuhitaji.",
+     "Sema “sijui” wakati hujui, kisha utafute jibu.",
+     "Kwa suala la kisheria, la afya au la ukatili, mwelekeze mtu kwa mtaalamu.",
+     "Tunza siri unazoaminiwa, isipokuwa mtu akiwa hatarini."
+    ],
+    "s": "“Dini ni nasaha ya kweli.” Tukasema: “Kwa nani?” Akasema: “Kwa Allah, Kitabu Chake, Mtume Wake, viongozi wa Waislamu na Waislamu wote.”",
+    "f": "Andaa orodha ya watatu unaoweza kuwaelekeza watu kwao: mwanachuoni, daktari, shirika."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "Sarufi",
+  "grammaireD": "Masomo kumi na mawili mafupi, pamoja na mazoezi",
+  "regle": "Kanuni",
+  "exemples": "Mifano",
+  "exercice": "Zoezi",
+  "commencer": "Fanya zoezi",
+  "coran": "Katika Qur'ani",
+  "voir": "Soma aya {v}",
+  "revoirRegle": "Soma tena kanuni, kisha ujaribu tena.",
+  "reussie": "Umefaulu somo hili",
+  "aRevoir": "Somo hili litarudi kesho.",
+  "refaire": "Rudia zoezi",
+  "duJour": "Kanuni moja ya kurudia leo",
+  "note": "Masomo yameandikwa kwa AI, hayajakaguliwa na mtu.",
+  "racines": "Mizizi ya maneno",
+  "racinesD": "Maneno ya familia moja",
+  "racinesAide": "Maneno mengi ya Kiarabu yanatokana na mzizi, mara nyingi wa herufi tatu. Chagua herufi ya kwanza.",
+  "famille": "Maneno ya mzizi {r}",
+  "voirFamille": "Tazama familia yote",
+  "micro": "Fanya mazoezi ya kutamka",
+  "microAide": "Sikiliza mfano, jirekodi, kisha ulinganishe. Sauti yako inabaki kwenye kifaa hiki na hufutwa unapoondoka kwenye ukurasa.",
+  "microAvis": "Wewe ndiye unayelinganisha: programu haikupi alama za matamshi.",
+  "modele": "Mfano",
+  "enregistrer": "Rekodi sauti yangu",
+  "stop": "Simamisha",
+  "maVoix": "Sauti yangu",
+  "comparer": "Linganisha zote mbili",
+  "microRefus": "Ruhusu maikrofoni katika mipangilio ya kivinjari chako.",
+  "microAbsent": "Haiwezekani kurekodi kwenye kifaa hiki.",
+  "lecons": {
+   "especes": {
+    "t": "Aina tatu za maneno",
+    "p": [
+     "Kila neno la Kiarabu ni nomino, kitenzi au chembe.",
+     "Nomino hutaja mtu, kitu au wazo. Kitenzi hueleza tendo katika wakati fulani. Chembe huunganisha maneno: ndani ya, kwenda, juu ya."
+    ],
+    "ex": [
+     "kitabu: nomino",
+     "aliandika: kitenzi",
+     "ndani ya: chembe"
+    ],
+    "q": [
+     "Lipi ni kitenzi?",
+     "Lipi ni chembe?"
+    ],
+    "c": "Aya inaanza na kitenzi, “soma”, kisha chembe, “kwa”, kisha nomino, “jina”."
+   },
+   "article": {
+    "t": "“Kitabu fulani” na “kile kitabu”",
+    "p": [
+     "Alama iliyorudiwa mwishoni mwa neno mara nyingi huonyesha kitu kisichobainishwa: “kitabu fulani”. ال mwanzoni huonyesha kitu kinachojulikana: “kile kitabu”. Neno moja halibebi vyote viwili kamwe.",
+     "Mbele ya herufi fulani, ل ya ال haitamkwi: herufi inayofuata hurudufiwa."
+    ],
+    "ex": [
+     "kitabu fulani",
+     "kile kitabu",
+     "jua: hutamkwa “ash-shams”"
+    ],
+    "q": [
+     "Lipi lina maana ya “ile nyumba”?",
+     "Ni katika neno lipi ل haisikiki?"
+    ],
+    "c": "Neno “kitabu” lina ال hapa: “Kitabu” kinachojulikana."
+   },
+   "genre": {
+    "t": "Neno la kiume na la kike",
+    "p": [
+     "Kila nomino ya Kiarabu ni ya kiume au ya kike.",
+     "Kiishio ة karibu kila mara huonyesha neno la kike. Maneno machache ni ya kike bila kiishio hicho, kama شَمْس, jua."
+    ],
+    "ex": [
+     "Mwislamu mwanamume",
+     "Mwislamu mwanamke",
+     "mji: neno la kike kwa Kiarabu"
+    ],
+    "q": [
+     "Lipi ni la kike?",
+     "Lipi ni la kiume?"
+    ],
+    "c": "Aya inawataja wanaume na wanawake pamoja: Waislamu wanaume, Waislamu wanawake."
+   },
+   "phrase": {
+    "t": "Sentensi bila kitenzi",
+    "p": [
+     "Katika wakati uliopo, Kiarabu hakisemi “ni”. Hutajwa kiima, kisha maelezo yake.",
+     "Kiima hubeba ال, na maelezo yake hayaibebi. Yakiibeba yote mawili, kinachoeleweka kwanza ni kirai: “ile nyumba kubwa”."
+    ],
+    "ex": [
+     "Nyumba ni kubwa.",
+     "Mvulana ni mdogo."
+    ],
+    "q": [
+     "Uchague lipi kusema “Nyumba ni kubwa”?",
+     "Uchague lipi kusema “Mvulana ni mdogo”?"
+    ],
+    "c": "“Sifa njema ni za Allah”: kwa Kiarabu ni sentensi bila kitenzi."
+   },
+   "accord": {
+    "t": "Kivumishi hufuata nomino",
+    "p": [
+     "Kivumishi huja baada ya nomino na kufanana nayo: ya kiume au ya kike, idadi ileile, pamoja na ال au bila hiyo, na irabu ileile mwishoni."
+    ],
+    "ex": [
+     "nyumba kubwa fulani",
+     "mji mkubwa fulani",
+     "ile nyumba kubwa"
+    ],
+    "q": [
+     "Kivumishi kipi kinaendana na مَدِينَةٌ?",
+     "Kivumishi kipi kinaendana na الْبَيْتُ?"
+    ],
+    "c": "“Njia iliyonyooka”: maneno yote mawili yana ال."
+   },
+   "pronoms": {
+    "t": "Mimi, wewe, yeye… na -angu, -ako, -ake",
+    "p": [
+     "Viwakilishi vya mtendaji ni maneno yanayojitegemea.",
+     "Kusema “-angu”, “-ako”, “-ake”, Kiarabu huambatanisha kiishio kidogo kwenye nomino."
+    ],
+    "ex": [
+     "mimi",
+     "wewe, kwa mwanamume",
+     "yeye (mwanamume)",
+     "yeye (mwanamke)",
+     "sisi",
+     "kitabu changu",
+     "kitabu chako, kwa mwanamume",
+     "kitabu chake, cha mwanamume"
+    ],
+    "q": [
+     "Lipi lina maana ya “kitabu changu”?",
+     "Lipi lina maana ya “kitabu chake”, cha mwanamume?",
+     "Lipi lina maana ya “sisi”?"
+    ],
+    "c": "Hapa husikika “dini yenu” na “dini yangu”. Katika “dini yangu”, kiishio hakijaandikwa: imebaki kasra yake tu."
+   },
+   "annexion": {
+    "t": "Kitabu cha mvulana",
+    "p": [
+     "Kusema “cha”, “ya” au “wa”, Kiarabu huweka nomino mbili kando kando.",
+     "Ya kwanza hupoteza ال na alama iliyorudiwa mwishoni. Ya pili huchukua kasra mwishoni."
+    ],
+    "ex": [
+     "kitabu cha mvulana",
+     "mlango wa nyumba"
+    ],
+    "q": [
+     "Lipi lina maana ya “mlango wa nyumba”?",
+     "Lipi lina maana ya “kitabu cha mvulana”?"
+    ],
+    "c": "“Mwenye Kumiliki Siku ya Malipo”: kwa Kiarabu ni nomino tatu zinazofuatana."
+   },
+   "nombre": {
+    "t": "Mmoja, wawili, wengi",
+    "p": [
+     "Kiarabu kina umbo la pekee kwa viwili: huongezwa ـَانِ.",
+     "Kwa wanaume wengi, mara nyingi huongezwa ـُونَ. Nomino nyingi hubadilika umbo ndani yake badala ya hivyo: wingi wa namna hii hujifunzwa pamoja na neno."
+    ],
+    "ex": [
+     "Mwislamu mmoja",
+     "Waislamu wawili",
+     "Waislamu wengi",
+     "vitabu: كِتَاب hubadilika ndani yake"
+    ],
+    "q": [
+     "Lipi lina maana ya “Waislamu wawili”?",
+     "Lipi lina maana ya “waumini”?"
+    ],
+    "c": "Aya inawataja “waumini”, kwa kiishio cha wingi."
+   },
+   "passe": {
+    "t": "Kitenzi cha wakati uliopita",
+    "p": [
+     "Umbo la msingi la kitenzi ni “alifanya”, kwa mwanamume.",
+     "Mwisho wa kitenzi huonyesha nani ametenda. Hakuna haja ya kiwakilishi."
+    ],
+    "ex": [
+     "aliandika (mwanamume)",
+     "aliandika (mwanamke)",
+     "uliandika, kwa mwanamume",
+     "niliandika",
+     "waliandika"
+    ],
+    "q": [
+     "Lipi lina maana ya “niliandika”?",
+     "Lipi lina maana ya “aliandika”, kwa mwanamke?",
+     "Lipi lina maana ya “waliingia”?"
+    ],
+    "c": "Hapa tunasoma “Ameumba”, kitenzi cha wakati uliopita."
+   },
+   "present": {
+    "t": "Kitenzi cha wakati uliopo",
+    "p": [
+     "Katika wakati uliopo, mwanzo wa kitenzi ndio huonyesha nani anatenda: يَـ yeye (mwanamume), تَـ yeye (mwanamke) au wewe, أَ mimi, نَـ sisi.",
+     "Umbo hilohilo hutumika pia kwa jambo linalojirudia au litakalokuja."
+    ],
+    "ex": [
+     "anaandika (mwanamume)",
+     "anaandika (mwanamke)",
+     "ninaandika",
+     "tunaandika"
+    ],
+    "q": [
+     "Lipi lina maana ya “ninaandika”?",
+     "Lipi lina maana ya “tunaingia”?"
+    ],
+    "c": "“Wewe tu tunakuabudu”: kitenzi kinaanza na نَـ, “sisi”."
+   },
+   "cas": {
+    "t": "Irabu ya mwisho",
+    "p": [
+     "Irabu ya mwisho ya nomino huonyesha kazi yake katika sentensi.",
+     "Dhamma kwa anayetenda, fatha kwa anayetendewa, kasra baada ya chembe kama فِي au إِلَى."
+    ],
+    "ex": [
+     "Mvulana aliingia.",
+     "Nilimwona mvulana.",
+     "kuelekea kwa mvulana"
+    ],
+    "q": [
+     "Lipi huja baada ya فِي?",
+     "Lipi huja baada ya دَخَلَ, kusema nani aliingia?"
+    ],
+    "c": "Baada ya chembe بِـ, neno “Mola” huchukua kasra."
+   },
+   "racines": {
+    "t": "Mizizi na violezo",
+    "p": [
+     "Herufi tatu hubeba wazo moja: ك ت ب, uandishi.",
+     "Zikiwekwa katika kiolezo, hupatikana neno: anayetenda, kinachotendwa, mahali pa kutendea."
+    ],
+    "ex": [
+     "aliandika",
+     "anayeandika",
+     "kilichoandikwa",
+     "mahali pa kuandikia: ofisi"
+    ],
+    "q": [
+     "Lipi lina maana ya “anayeandika”?",
+     "Lipi linatokana na mzizi ع ل م, elimu?"
+    ],
+    "c": "“Amefundisha” linatokana na mzizi ع ل م, kama neno “mwanachuoni”."
+   }
+  }
+ }
+}

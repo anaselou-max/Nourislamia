@@ -587,6 +587,13 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .qibla-ecart{min-height:1.6em;font-size:1rem;line-height:1.6;color:var(--ink-2);font-variant-numeric:tabular-nums;text-wrap:balance}
 /* Avant l'activation, le bouton suit le cadran : il se voit sans défiler */
 .qibla-block .qibla-scene{order:-2;margin-bottom:0}
+.qibla-confiance{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 9px;margin:8px auto 0;max-width:34rem;font-size:.9375rem;line-height:1.5;color:var(--ink-2)}
+.qibla-confiance[hidden]{display:none}
+.qibla-confiance b{font-weight:600;color:var(--ink)}
+.qibla-confiance span{flex-basis:100%;text-wrap:balance}
+.qibla-confiance i{width:22px;height:14px;background:repeating-linear-gradient(90deg,currentColor 0 5px,transparent 5px 8.5px);clip-path:polygon(0 60%,24% 60%,24% 100%,38% 100%,38% 30%,62% 30%,62% 100%,76% 100%,76% 0,100% 0,100% 100%,0 100%);color:var(--accent)}
+.qibla-confiance[data-n=moyenne] i{clip-path:polygon(0 60%,24% 60%,24% 100%,38% 100%,38% 30%,62% 30%,62% 100%,0 100%);color:#8A6722}
+.qibla-confiance[data-n=faible] i{clip-path:polygon(0 60%,24% 60%,24% 100%,0 100%);color:var(--error)}
 .qibla-block .qibla-live{margin-top:12px}
 .qibla-block .qibla-activate-btn{order:-1;margin:14px 0 16px}
 .qibla-block .qibla-activate-btn.discret{order:1;margin:14px 0 0}      /* pendant le guidage, la consigne passe avant le bouton d'arrêt */

@@ -135,6 +135,31 @@
 .hj-voeu{margin-top:40px;padding-top:30px;font:500 1.5rem/1.4 var(--kufi);text-align:center;color:var(--accent-d);background:var(--or-fil) center top/72px 3px no-repeat;text-wrap:balance}
 .hj-page .cr-credit{margin:34px 0 0}
 
+/* ── Voix, erreurs fréquentes, écoles ── */
+.hj-lecture{margin:16px 0 0}
+.hj-lecture .cr-clair{min-height:48px;padding:6px 18px;font-size:.9375rem}
+.hj-lecture .cr-clair svg{width:22px;height:22px;color:var(--accent)}
+.hj-page .hj-lecture .cr-credit{margin:8px 0 0}
+.hj-dit{border-radius:6px;background:var(--lueur);box-shadow:0 0 0 5px var(--lueur)}
+.hj-cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hj-fautes ul{list-style:none;display:grid;gap:12px}
+.hj-fautes li{padding:15px 16px 13px;border-radius:16px;background:var(--ivoire)}
+.hj-fautes p{position:relative;display:flex;gap:10px;font-size:1rem;line-height:1.55}
+.hj-fautes p+p{margin-top:9px}
+.hj-fautes svg{flex:none;width:21px;height:21px;margin-top:.12em}
+.hj-fautes .non{color:#7A3B2E}
+.hj-fautes .oui{color:var(--ink)}
+.hj-fautes .oui svg{color:var(--accent)}
+.hj-filtre{display:flex;flex-wrap:wrap;gap:8px}
+.hj-filtre button{min-height:44px;padding:0 15px;border:1px solid var(--line-2);border-radius:99px;background:var(--papier);font-size:.9375rem;color:var(--ink)}
+.hj-filtre [aria-pressed=true]{border-color:var(--accent-d);background:var(--accent-d);color:#fff}
+.hj-ecoles h4{margin:20px 0 6px;font-size:1.0625rem;font-weight:500;line-height:1.45}
+.hj-ecoles dl div{display:grid;grid-template-columns:minmax(6.2rem,.42fr) 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:1rem;line-height:1.5}
+.hj-ecoles dl div:first-child{border-top:0}
+.hj-ecoles dl div>dd:only-child{grid-column:1/-1}
+.hj-ecoles dt{color:var(--dore-texte)}
+.hj-page .hj-ecoles .cr-credit{margin:14px 0 0}
+
 /* ── Compteur ── */
 .hj-compte{display:grid;gap:16px;margin-top:20px;padding:16px 18px 18px;border-radius:18px;background:var(--ivoire)}
 .hj-serie p:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:1rem}
@@ -252,3 +277,36 @@
   .hj.large .cr-panneau{inset-block-start:8px;max-height:calc(100% - 16px)}
   .hj.large .hj-seuil{padding-top:48px;padding-bottom:8px}.hj.large .hj-seuil h2{font-size:30px}.hj.large .hj-seuil p{margin:2px 0 12px;font-size:14.5px}.hj.large .hj-seuil .hj-guide{min-height:66px;padding-block:8px}
 }
+
+/* ── La Mosquée sacrée en 3D ── */
+.hj-visite{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin:12px 0;padding:10px 14px;border:1px solid var(--line-2);border-radius:var(--r2);background:var(--surface);text-align:start;color:var(--ink)}
+.hj-visite>span{flex:1;min-width:0;display:grid;gap:2px}
+.hj-visite b{font-size:1rem;font-weight:550;line-height:1.35}
+.hj-visite small{font-size:.9rem;line-height:1.4;color:var(--ink-2)}
+.hj-visite svg{width:24px;height:24px;flex:none;color:var(--accent)}
+.hj-visite>svg:last-child{width:18px;height:18px}
+.hj-3d{position:absolute;inset:0;z-index:40;overflow:hidden;background:#E8D9C3;color:var(--ink);opacity:0;transition:opacity .22s}
+.hj-3d.vu{opacity:1}
+.hj-3d canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.hj-3d canvas:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
+.hj-3voile{position:absolute;inset:0;display:grid;place-content:center;padding:32px;text-align:center;background:#E8D9C3;font-size:1.05rem;opacity:0;pointer-events:none;transition:opacity .22s}
+.hj-3voile.vu{opacity:1}
+.hj-3d header{position:absolute;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 8px) 10px 8px;pointer-events:none}
+.hj-3d header>*{pointer-events:auto}
+.hj-3noms{position:absolute;inset:0;pointer-events:none}
+.hj-3noms span{position:absolute;inset-block-start:0;left:0;max-width:60vw;padding:4px 10px;border-radius:9px;background:rgba(255,254,250,.93);font-size:.88rem;font-weight:500;line-height:1.4;box-shadow:0 1px 5px rgba(60,44,20,.28)}
+.hj-3noms span[hidden]{display:none}
+.hj-3d .nr{background:#FFFEFA;border-radius:var(--r);color:var(--ink)}.hj-3d .nr::before,.hj-3d .nr::after{opacity:0}
+.hj-3d footer{position:absolute;inset:auto 0 0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr);max-width:640px;margin:0 auto;padding:12px 12px calc(env(safe-area-inset-bottom,0px) + 10px);border-radius:18px 18px 0 0;background:rgba(255,254,250,.995)}
+.hj-3dit{min-height:2.8em;font-size:.98rem;line-height:1.4;color:var(--noir)}
+.hj-3avis{font-size:.8125rem;line-height:1.4;color:var(--ink-2)}
+.hj-3lieux{display:flex;gap:8px;margin:0 -12px;padding:2px 12px;overflow-x:auto;scrollbar-width:none}
+.hj-3lieux::-webkit-scrollbar{display:none}
+.hj-3d :is(.hj-3lieux,.hj-3actions) button,.hj-3b{flex:none;min-height:46px;padding:8px 14px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surface);font-size:.95rem;line-height:1.3;color:var(--ink)}
+.hj-3d .hj-3lieux [aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
+.hj-3actions{display:flex;flex-wrap:wrap;gap:8px}
+.hj-3d .hj-3actions button{flex:1 1 auto}
+.hj-3d .hj-3actions .plein{flex:2 1 9rem;border-color:var(--accent);background:var(--accent);color:var(--on-accent);font-weight:500}
+.hj-3d .plein:disabled{opacity:.55}
+@media(max-height:560px){.hj-3d footer{gap:6px;padding-top:8px;max-width:min(640px,62vw);margin-inline-end:0}.hj-3avis{display:none}.hj-3dit{min-height:0}}
+@media(prefers-reduced-motion:reduce){.hj-3d,.hj-3voile{transition:none}}

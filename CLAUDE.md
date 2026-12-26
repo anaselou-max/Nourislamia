@@ -72,6 +72,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Exigence essentielle : seul l'arabe a une voix. Jamais la voix du téléphone. Une prise non confirmée n'est pas publiée, la fiche le dit.
 - Les voix sont synthétiques et contrôlées par programme seulement, huit sons et quatre noms de lettres restant douteux (`LISEZMOI.md`) : une écoute par une personne compétente reste à faire. La demande préférait des enregistrements humains ; aucun ensemble complet, homogène et libre n'a été trouvé.
 - Une fiche affiche la traduction dans la langue choisie, retenue ; si elle manque, l'app le dit et propose les langues disponibles. Pas de définition arabe-arabe.
+- Grammaire (12 règles, exercices, révision espacée), familles de mots et micro (26/12/2026) : l'enregistrement reste sur l'appareil, se compare au modèle à l'oreille, n'est ni noté ni envoyé. Ne pas annoncer de « correction de la prononciation ».
 - « Réviser mes lettres » (26/12/2026) : chaque lettre apprise revient à 1, 3, 7, 14, 30 puis 60 jours, avec les règles de « Mémoriser ». Sur l'appareil seulement.
 
 ## Qibla et horaires
@@ -83,6 +84,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Les capteurs donnent le nord magnétique : toujours ajouter la déclinaison. Un angle sans nord connu est refusé (« Orientation manuelle »). Aligné à 2°, perdu à 5°. Demande du 25/12/2026 : à chaque fois qu'on tombe exactement sur la Qibla, vibration franche (deux coups, « parfaite ») et seul le petit point sous l'anneau s'allume en vert, jamais toute la boussole (essayé, refusé). L'iPhone ne laisse pas un site vibrer : le point et le message suffisent.
 - Hors guidage, le doigt fait tourner l'objet de quelques degrés et la vue revient ; pendant le guidage, elle est fixe. La direction ne dépend jamais du doigt ni d'une animation.
 - Dans ce bloc, le français dit « vous », texte demandé mot pour mot. Le reste de l'app dit « tu ».
+- Niveau de confiance (26/12/2026) : bon, moyen ou faible, d'après la précision annoncée par le téléphone et la stabilité ; dit quoi faire pour l'améliorer.
 - Nos essais portent sur des capteurs simulés seulement : aucun essai sur un vrai iPhone ou un vrai Android n'a été rapporté.
 
 ## Hajj et Omra
@@ -93,6 +95,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Le bon lieu apparaît en même temps que le titre, dans les deux sens. Pas de voyage de caméra. Vue aérienne seulement pour les miqats et le départ du Hajj.
 - Effets demandés le 24/12/2026, « plus prononcés, comme la première version », en vert et non en jaune : le tawaf est une spirale de sept tours, « comme la coquille de l'escargot », du plus large au plus près, un tour par appui ; le sa'y, sept trajets côte à côte ; aux stèles, le caillou part, frappe et retombe. À l'arrivée, la lumière montre une fois tout le chemin.
 - Relief demandé le 24/12/2026, « rendu premium 3D immersif, très élégant » : `relief.js` donne à chaque photo sa profondeur. Le regard avance à l'arrivée, suit le doigt, et l'inclinaison sur Android ; tracés, cailloux et noms bougent avec le lieu. La photo n'est jamais redessinée. Animations réduites ou appareil trop ancien : photo fixe. Une photo refaite demande sa carte : `python3 outils/rites/relief.py <modele.onnx> <vue>`.
+- Ajouts du 26/12/2026 : « Erreurs fréquentes », avis des quatre écoles, lecture à voix haute de l'explication (voix du téléphone, jamais pour l'arabe), et la visite en 3D de la Mosquée sacrée (`scene/haram.js`), séparée des photos, sans inscription et absente si « Affichage léger » est choisi.
 - Sous chaque étape : « Images d'illustration, sans échelle », dans toutes les langues.
 - Jamais de calligraphie inventée : les inscriptions de la Kaaba viennent de vraies photos (CC BY-SA 4.0, auteurs nommés dans « D'où viennent ces textes ? »). Une image refaite doit repasser par cette étape.
 - At-Tan'im (point vert sur la carte) n'est pas l'un des cinq miqats : c'est là que sort du territoire sacré qui est déjà à La Mecque. Une lectrice le cherchait en vain sur la carte ; demande du 25/12/2026 : que le lecteur sache ce que chaque chose veut dire et où elle se trouve. Chaque miqat donne donc son nom actuel ou sa direction, sans distance, car les sources divergent. Textes écrits par IA dans les 20 langues, sans relecture humaine.
@@ -104,6 +107,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Règle absolue : l'IA n'écrit jamais un verset ni un hadith, elle pose un repère et l'app met le texte contrôlé. Un repère inconnu est retiré ; un passage du Coran tapé à la main empêche de valider. L'imam relit et valide ; toute modification annule sa validation.
 - Recueil : `outils/imam/hadiths.py`, jamais à la main. Au moindre doute, le hadith est écarté. Sources et numéros écartés : `assets/imam/LISEZMOI.md`.
 - Règles des quatre écoles et textes des 20 langues : écrits par IA, sans relecture humaine, et l'app le dit. L'app ne vérifie pas que la personne est imam.
+- Ajouts du 26/12/2026 : fiche du prêche par QR code (références seulement, rien au serveur), import d'un prêche, formation courte, rappels personnels. Notifications envoyées par le site : non faites, elles demandent une table, des clés et son accord.
 - Rappels : un fichier pour l'agenda du téléphone, pas de notifications envoyées. Limite choisie : 12 prêches par mois et par compte.
 - Chaque prêche garde le compte qui l'a écrit : après une déconnexion, il reste sur l'appareil, invisible pour un autre compte. Quitter la page n'arrête pas l'écriture : le prêche est enregistré et annoncé.
 - Essai de la vraie IA le 26/12/2026 (français, arabe, anglais) : écriture en 25 à 35 secondes, contrôle, validation, PDF et minbar vérifiés. Aucun imam n'a encore relu.

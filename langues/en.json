@@ -306,8 +306,17 @@
   "ville": "City used: {v}",
   "plat": "Hold your phone flat, in portrait mode",
   "calibre": "Compass not accurate: move your phone in a figure 8",
-  "conseil": "Keep away from magnets and metal"
- },
+  "conseil": "Keep away from magnets and metal",
+    "confiance": "Confidence: {v}",
+    "haute": "high",
+    "moyenne": "medium",
+    "faible": "low",
+    "marge": "Your phone reports an accuracy of {n}°.",
+    "sansPrecision": "Your phone does not report its accuracy. Check against a known landmark.",
+    "perturbe": "Reading disturbed: move away from metal, magnets and cars.",
+    "champFaible": "The magnetic field is weak in this region. Check against a known landmark.",
+    "mesure": "Checking the reading…"
+  },
  "villes": {
   "mecque": "Mecca",
   "medine": "Medina",

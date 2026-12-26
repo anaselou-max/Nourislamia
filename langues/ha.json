@@ -305,8 +305,17 @@
   "ville": "Garin da ake amfani da shi: {v}",
   "plat": "Ku riƙe wayar a kwance, allon a tsaye",
   "calibre": "Kamfas ba daidai ba ne: ku motsa wayar kamar siffar 8",
-  "conseil": "Ku nisanci maganaɗisu da ƙarfe"
- },
+  "conseil": "Ku nisanci maganaɗisu da ƙarfe",
+    "confiance": "Matakin tabbaci: {v}",
+    "haute": "babba",
+    "moyenne": "matsakaici",
+    "faible": "ƙarami",
+    "marge": "Wayarku ta nuna daidaito na {n}°.",
+    "sansPrecision": "Wayarku ba ta bayyana daidaitonta ba. Ku tabbatar da wata alama da kuka sani.",
+    "perturbe": "Wani abu yana dagula awon: ku nisanci ƙarfe, maganaɗisu da motoci.",
+    "champFaible": "Ƙarfin maganaɗisu ba shi da yawa a wannan yanki. Ku tabbatar da wata alama da kuka sani.",
+    "mesure": "Ana tabbatar da awon…"
+  },
  "villes": {
   "mecque": "Makka",
   "medine": "Madina",

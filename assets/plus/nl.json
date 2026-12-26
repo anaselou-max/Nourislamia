@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Veelgemaakte fouten",
+  "faux": "Fout",
+  "juste": "Zo hoort het",
+  "ecoles": "Volgens jouw rechtsschool",
+  "ecolesAide": "Samenvatting, gemaakt met een AI op basis van de bekende leer van de rechtsscholen en nog door niemand nagelezen. Vraag het na bij een geleerde van jouw rechtsschool.",
+  "toutes": "Alle vier",
+  "noms": [
+   "Hanafitisch",
+   "Malikitisch",
+   "Sjafiitisch",
+   "Hanbalitisch"
+  ],
+  "ecouter": "Deze stap beluisteren",
+  "arreter": "Stem stoppen",
+  "voixAide": "Dit is de stem van je telefoon. De Arabische woorden lees je op het scherm: de stem spreekt ze niet uit.",
+  "sansVoix": "Je telefoon heeft geen stem in het {l}.",
+  "lieu3d": "Rondlopen in 3D",
+  "lieu3dAide": "De Heilige Moskee, vereenvoudigd weergegeven",
+  "avertit": "Vereenvoudigde weergave om de handelingen te leren. Ze vervangt noch het bezoek, noch de bedevaart.",
+  "marcher": "Veeg om rond te kijken. Tik op een plaats om erheen te gaan.",
+  "avancer": "Vooruit",
+  "reculer": "Achteruit",
+  "faireTour": "Een ronde lopen",
+  "toursFaits": "{n} van 7",
+  "sept": "Zeven ronden: de tawaf is compleet.",
+  "vueHaut": "Van bovenaf",
+  "vueSol": "Vanaf de grond",
+  "sans3d": "Dit toestel kan geen 3D weergeven.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "De miqat zonder ihram voorbijgaan en denken: ‘Dat doe ik wel als ik er ben.’",
+     "Kom je voor de hadj of de oemra, ga dan in ihram bij de miqat, of voordat je erover vliegt. Ben je hem al voorbij, keer er dan naar terug en vraag het aan een geleerde."
+    ],
+    [
+     "Denken dat de ihram de twee doeken is.",
+     "De ihram is de intentie om de ritus te beginnen. De doeken zijn de kleding die erbij hoort."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Denken dat een vrouw die ongesteld is niet in ihram kan gaan.",
+     "Zij wast zich en gaat in ihram zoals ieder ander. De tawaf wacht tot zij rein is, en de sa'i volgt daarna."
+    ],
+    [
+     "Man: de rechterschouder al vanaf de miqat ontbloot houden, zelfs tijdens het gebed.",
+     "Volgens de meeste geleerden ontbloot je de schouder alleen voor de tawaf van de oemra of de aankomsttawaf. Bedek beide schouders om te bidden."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Man: slapen met een muts of een deken over je hoofd.",
+     "Het hoofd blijft onbedekt, ook 's nachts. Onder een parasol of een tent schuilen voor de zon is toegestaan."
+    ],
+    [
+     "Je niet meer wassen uit angst de ihram te verbreken.",
+     "Je mag je wassen, ook je hoofd."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Bij het binnenkomen twee rak'a bidden, vóór de tawaf.",
+     "Bij zijn aankomst begon de Profeet ﷺ met de tawaf."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Anderen wegduwen om de Zwarte Steen te kussen.",
+     "Wijs er van een afstand naar en zeg ‘Allahoe akbar’: de Profeet ﷺ heeft dat gedaan."
+    ],
+    [
+     "Een stuk afsnijden door de Hidjr, tussen het muurtje en de Kaaba.",
+     "De Hidjr hoort bij de Kaaba. Loop er buitenom, anders is je ronde niet volledig."
+    ],
+    [
+     "Alle hoeken en muren van de Kaaba aanraken.",
+     "De Profeet ﷺ raakte alleen de Zwarte Steen en de Jemenitische hoek aan."
+    ],
+    [
+     "Denken dat er voor elke ronde een smeekbede is voorgeschreven.",
+     "Er is geen smeekbede per ronde vastgelegd. Roep Allah aan met je eigen woorden."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "De menigte ophouden om vlak achter de maqam te bidden.",
+     "Bid verder weg: Oemm Salama bad pas toen zij naar buiten was gegaan."
+    ],
+    [
+     "De maqam Ibrahim aanraken of kussen.",
+     "Het vers vraagt om er te bidden. Geen enkele tekst vraagt om hem aan te raken."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Heen en terug samen als één tocht tellen.",
+     "De heenweg telt voor één, de terugweg voor twee. Je eindigt op al-Marwa."
+    ],
+    [
+     "Man: de hele afstand rennen.",
+     "Versnel je pas alleen tussen de groene tekens. Loop de rest van de tocht gewoon."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Maar twee of drie lokken afknippen.",
+     "De Profeet ﷺ liet zijn rechterkant scheren en daarna de linkerkant: het hele hoofd. De rechtsscholen verschillen van mening over het minimum."
+    ],
+    [
+     "Je haar knippen of je gewone kleding aantrekken vóór het einde van de sa'i.",
+     "Het knippen komt na de zevende tocht. Dan pas verlaat je de ihram."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Denken dat je de hadj meerdere keren moet verrichten.",
+     "Hij is maar één keer in het leven verplicht, voor wie ertoe in staat is."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Denken dat de hadj verloren is als je de nacht van de 8e op de 9e niet in Mina hebt geslapen.",
+     "Voor de meeste geleerden is die nacht soenna. De hadj blijft geldig."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "De dag buiten de grenzen doorbrengen zonder het te weten.",
+     "Let op de borden. Zonder een moment binnen Arafat is er geen hadj."
+    ],
+    [
+     "Koste wat het kost de heuvel beklimmen.",
+     "De hele vlakte van Arafat is goed."
+    ],
+    [
+     "Vóór zonsondergang vertrekken.",
+     "De Profeet ﷺ bleef tot de zon was verdwenen."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Meteen na aankomst steentjes rapen, nog vóór het gebed.",
+     "Begin met maghrib en 'isha. Voor de steentjes heb je nog tijd."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Woedend werpen, of schoenen en grote stenen gooien.",
+     "Het is een aanbidding: kleine steentjes, en ‘Allahoe akbar’ bij elk ervan."
+    ],
+    [
+     "De zeven steentjes in één keer werpen.",
+     "Werp ze één voor één."
+    ],
+    [
+     "Denken dat het steentje de zuil moet raken.",
+     "Het is genoeg dat het in het bekken valt."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Je zorgen maken omdat je de volgorde van de handelingen op de 10e hebt veranderd.",
+     "Op die dag antwoordde de Profeet ﷺ aan degenen die de volgorde hadden veranderd dat het geen probleem was. Sommige rechtsscholen vragen in bepaalde gevallen toch een offer."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Naar huis gaan zonder deze tawaf te hebben verricht.",
+     "Zonder deze tawaf is de hadj niet compleet. Volgens de geleerden kan geen enkel offer hem vervangen."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Op de 11e, 12e en 13e al in de ochtend werpen.",
+     "Wacht tot de zon het zenit voorbij is. Aboe Hanifa stond het op de dag van vertrek eerder toe."
+    ],
+    [
+     "Met al-Aqaba beginnen.",
+     "De volgorde is: de kleine djamra, de middelste, dan al-Aqaba."
+    ],
+    [
+     "Je steentjes door iemand anders laten werpen zonder echte reden.",
+     "Dat is voor wie ziek is, voor wie heel oud is of voor wie het echt niet kan."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "De afscheidstawaf verrichten en dan nog een dag blijven.",
+     "Verricht hem vlak voordat je op weg gaat."
+    ],
+    [
+     "Denken dat het bezoek aan Medina bij de hadj hoort.",
+     "Het is aanbevolen, op elk moment van het jaar."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "De oemra, één keer in het leven",
+   "ablutions": "De woedoe tijdens de tawaf",
+   "deux": "De twee rak'a na de tawaf",
+   "say": "De sa'i",
+   "cheveux": "Hoeveel haar een man minstens knipt",
+   "forme": "De vorm van hadj die de voorkeur heeft",
+   "mahram": "De vrouw zonder mahram, voor de verplichte hadj",
+   "coucher": "In Arafat blijven tot zonsondergang",
+   "muzdalifa": "Het minimum in Moezdalifa",
+   "saiqiran": "De sa'i van wie de qiran verricht",
+   "nuits": "De nachten in Mina doorbrengen",
+   "adieu": "De afscheidstawaf"
+  },
+  "avis": {
+   "sunna": "Soenna: aanbevolen",
+   "obligatoire": "Verplicht",
+   "reparable": "Verplicht; een verzuim wordt hersteld, meestal met een offer",
+   "condition": "Voorwaarde: zonder woedoe is de tawaf niet geldig",
+   "pilier": "Zuil: niets kan die vervangen",
+   "deuxavis": "Twee meningen binnen de rechtsschool: verplicht of soenna",
+   "quart": "Een kwart van het hoofd",
+   "tete": "Het hele hoofd",
+   "trois": "Drie haren",
+   "qiran": "Qiran",
+   "ifrad": "Ifrad",
+   "tamattu": "Tamattoe'",
+   "mahramoui": "Een mahram is vereist",
+   "groupe": "Toegestaan met een veilige groep",
+   "nuit": "Zuil: er een moment zijn na zonsondergang",
+   "apresaube": "Er een moment zijn na het aanbreken van de dageraad",
+   "halte": "Er halt houden, zolang als nodig is om je bagage neer te zetten",
+   "apresminuit": "Er een moment zijn na het midden van de nacht",
+   "deuxsai": "Twee: één voor de oemra, één voor de hadj",
+   "unsai": "Eén is genoeg",
+   "groupefemmes": "Toegestaan met een groep betrouwbare vrouwen"
+  }
+ },
+ "imam": {
+  "qr": "Delen met een QR-code",
+  "qrTitre": "De teksten van de preek",
+  "qrAide": "Toon deze code bij de uitgang van de moskee. De gelovigen vinden er de aangehaalde verzen en hadiths in hun eigen taal.",
+  "qrContenu": "De code bevat alleen de titel, de datum en de bronverwijzingen. Je tekst wordt niet gedeeld.",
+  "qrTelecharger": "Afbeelding downloaden",
+  "qrLien": "Link kopiëren",
+  "qrCopie": "Link gekopieerd.",
+  "qrVide": "In deze preek wordt nog geen vers of hadith aangehaald.",
+  "ficheTitre": "De teksten van de preek",
+  "ficheAide": "Verzen en hadiths die in deze preek zijn aangehaald. Ze komen uit de gecontroleerde teksten van de app.",
+  "ficheAvis": "De titel is geschreven door de auteur van de preek. De app gaat niet na wie dat is.",
+  "ficheFausse": "Deze link is onvolledig of beschadigd. Scan de code opnieuw.",
+  "ficheSens": "De verzameling geeft deze hadith in het Arabisch. Vraag je imam naar de betekenis.",
+  "ouvrirSunnah": "Controleren op sunnah.com",
+  "importer": "Een preek importeren",
+  "importerAide": "Je eigen preek, of een die je van je instelling mag voorlezen",
+  "importerIntro": "Plak de tekst of kies een bestand. De app ordent hem, daarna laat je hem controleren zoals de andere preken.",
+  "titre": "Titel",
+  "premiere": "Eerste khoetba",
+  "seconde": "Tweede khoetba",
+  "fichier": "Een bestand kiezen (.docx of .txt)",
+  "fichierPanne": "Dit bestand kon niet worden gelezen. Plak in plaats daarvan de tekst.",
+  "fichierLourd": "Dit bestand is te groot.",
+  "droit": "Ik mag deze tekst gebruiken.",
+  "droitManque": "Bevestig dat je deze tekst mag gebruiken.",
+  "texteManque": "Voeg een titel en de tekst van de eerste khoetba toe.",
+  "importerSource": "Waar komt hij vandaan? (niet verplicht)",
+  "importerSourceExemple": "Voorbeeld: ministerie, federatie, een eerdere preek van mij",
+  "importerCoran": "Verzen die met de hand zijn geschreven, worden bij de controle gemeld: je vervangt ze dan door de gecontroleerde tekst.",
+  "importerBouton": "Deze preek toevoegen",
+  "importe": "Preek geïmporteerd. Lees hem na en laat hem dan controleren.",
+  "formation": "Jezelf bekwamen",
+  "formationAide": "Zes korte lessen om een preek voor te bereiden en uit te spreken",
+  "formationNote": "Adviezen geschreven met een AI, nog door niemand nagelezen. De Arabische tekst komt uit de gecontroleerde verzamelingen.",
+  "aFaire": "Te doen",
+  "faite": "Gedaan",
+  "faites": "{n} van {m}",
+  "suivante": "Volgende les",
+  "etudier": "Deze passage bestuderen met de geleerden",
+  "perso": "Een eigen herinnering",
+  "persoAide": "Voorbeeld: de families bellen, de smeekbede doornemen",
+  "persoTexte": "Je herinnering",
+  "persoJour": "Dag",
+  "persoAjouter": "Deze herinnering toevoegen",
+  "persoRetirer": "Verwijderen",
+  "jours": [
+   "zondag",
+   "maandag",
+   "dinsdag",
+   "woensdag",
+   "donderdag",
+   "vrijdag",
+   "zaterdag"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Eén enkel idee",
+    "d": "Een onderwerp kiezen en je eraan houden",
+    "p": [
+     "Schrijf in één zin op wat iedereen bij het weggaan moet onthouden.",
+     "Ga uit van wat er deze week in je gemeenschap leeft.",
+     "Houd liever twee of drie sterke bewijzen over dan tien.",
+     "Schrap alles wat het idee niet dient, ook als het mooi is."
+    ],
+    "s": "De lengte van iemands gebed en de kortheid van zijn preek zijn een teken van zijn begrip. Maak het gebed dus lang en de preek kort. En in welsprekendheid schuilt iets van betovering.",
+    "f": "Schrijf je zin op en lees hem aan iemand voor. Kan die hem navertellen, dan is je onderwerp klaar."
+   },
+   "coran": {
+    "t": "De Koran juist aanhalen",
+    "d": "Het vers, de passage, de uitleg",
+    "p": [
+     "Lees de verzen ervoor en erna.",
+     "Lees de uitleg van minstens één erkende geleerde voordat je citeert.",
+     "Zeg het vers in het Arabisch en daarna de betekenis. Een vertaling is niet de Koran.",
+     "Laat het vers niet méér zeggen dan wat de geleerden erover zeggen."
+    ],
+    "f": "Kies een vers uit je preek en lees de uitleg ervan helemaal."
+   },
+   "hadith": {
+    "t": "Een hadith controleren",
+    "d": "Het boek, het nummer, de graad",
+    "p": [
+     "Zoek de exacte tekst, met het boek en het nummer.",
+     "Kijk welke graad een hadithgeleerde eraan heeft gegeven.",
+     "Vind je de bron niet, haal hem dan niet aan.",
+     "Wees voorzichtig met teksten die je als bericht krijgt, ook als ze heel bekend zijn."
+    ],
+    "s": "Wie opzettelijk over mij liegt, laat hem zijn plaats in het Vuur innemen.",
+    "f": "Neem een hadith die je vaak aanhaalt en zoek de bron op via ‘Zoeken’."
+   },
+   "structure": {
+    "t": "Twee khoetba's, één weg",
+    "d": "Opbouwen en de tijd bewaken",
+    "p": [
+     "Begin met de lofprijzing en noem dan je idee.",
+     "Vergeet niet de zegenbede voor de Profeet ﷺ, de oproep tot taqwa en een passage uit de Koran: meerdere rechtsscholen verlangen ze.",
+     "In de eerste khoetba: het bewijs, en dan wat het ons leert.",
+     "In de tweede: de vermaning, één concrete daad, en dan de smeekbede.",
+     "Lees hardop met een stopwatch erbij. Hardop gaat het altijd langzamer."
+    ],
+    "s": "De Profeet ﷺ hield twee khoetba's en ging ertussen zitten. Hij reciteerde de Koran en vermaande de mensen.",
+    "f": "Lees je preek in de minbarmodus en noteer de werkelijke tijd."
+   },
+   "douceur": {
+    "t": "Iedereen aanspreken",
+    "d": "Jongeren, ouderen, bekeerlingen, gezinnen",
+    "p": [
+     "Gebruik alledaagse woorden en leg elke Arabische term uit.",
+     "Richt je nooit tegen een persoon of een familie, ook niet zonder een naam te noemen.",
+     "Geef evenveel hoop als je waarschuwt.",
+     "Denk aan wie voor het eerst komt."
+    ],
+    "s": "Maak het gemakkelijk en maak het niet moeilijk. Breng goed nieuws en jaag de mensen niet weg.",
+    "f": "Lees je preek na met een jongere van vijftien in gedachten. Verander wat die niet zou begrijpen."
+   },
+   "conseil": {
+    "t": "Oprecht raad geven",
+    "d": "De rol van de imam na de preek",
+    "p": [
+     "Blijf na het gebed nog enkele minuten beschikbaar.",
+     "Zeg ‘ik weet het niet’ als je het niet weet, en zoek het dan op.",
+     "Verwijs bij een vraag over recht, gezondheid of geweld door naar een deskundige.",
+     "Houd voor je wat men je toevertrouwt, behalve als iemand in gevaar is."
+    ],
+    "s": "‘De godsdienst is oprechte raad.’ Wij zeiden: ‘Jegens wie?’ Hij zei: ‘Jegens Allah, Zijn Boek, Zijn Boodschapper, de leiders van de moslims en alle moslims samen.’",
+    "f": "Maak een lijst van drie contacten naar wie je kunt doorverwijzen: een geleerde, een arts, een vereniging."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "De grammatica",
+  "grammaireD": "Twaalf korte lessen, met oefeningen",
+  "regle": "De regel",
+  "exemples": "Voorbeelden",
+  "exercice": "Oefening",
+  "commencer": "De oefening maken",
+  "coran": "In de Koran",
+  "voir": "Vers {v} lezen",
+  "revoirRegle": "Lees de regel nog eens en probeer het opnieuw.",
+  "reussie": "Les geslaagd",
+  "aRevoir": "Deze les komt morgen terug.",
+  "refaire": "De oefening opnieuw doen",
+  "duJour": "Vandaag een regel te herhalen",
+  "note": "Lessen geschreven met een AI, nog door niemand nagelezen.",
+  "racines": "De wortels van de woorden",
+  "racinesD": "Woorden uit dezelfde familie",
+  "racinesAide": "Veel Arabische woorden komen van een wortel, vaak van drie letters. Kies de eerste letter.",
+  "famille": "Woorden van de wortel {r}",
+  "voirFamille": "De hele familie bekijken",
+  "micro": "Hardop oefenen",
+  "microAide": "Luister naar het voorbeeld, neem jezelf op en vergelijk. Je stem blijft op dit toestel en wordt gewist zodra je de pagina verlaat.",
+  "microAvis": "Jij vergelijkt zelf: de app beoordeelt je uitspraak niet.",
+  "modele": "Het voorbeeld",
+  "enregistrer": "Mezelf opnemen",
+  "stop": "Stoppen",
+  "maVoix": "Mijn stem",
+  "comparer": "Beide vergelijken",
+  "microRefus": "Geef toegang tot de microfoon in de instellingen van je browser.",
+  "microAbsent": "Opnemen is op dit toestel niet mogelijk.",
+  "lecons": {
+   "especes": {
+    "t": "Drie soorten woorden",
+    "p": [
+     "Elk Arabisch woord is een naamwoord, een werkwoord of een partikel.",
+     "Het naamwoord duidt een persoon, een ding of een idee aan. Het werkwoord geeft een handeling in de tijd weer. Het partikel verbindt de woorden: in, naar, op."
+    ],
+    "ex": [
+     "een boek: naamwoord",
+     "hij schreef: werkwoord",
+     "in: partikel"
+    ],
+    "q": [
+     "Welk woord is een werkwoord?",
+     "Welk woord is een partikel?"
+    ],
+    "c": "Het vers begint met een werkwoord, ‘lees’, dan een partikel, ‘in’, en dan een naamwoord, ‘naam’."
+   },
+   "article": {
+    "t": "‘Een’ en ‘de, het’",
+    "p": [
+     "Het dubbele teken aan het eind van een woord betekent vaak ‘een’. ال aan het begin betekent ‘de’ of ‘het’. Een woord draagt ze nooit allebei.",
+     "Voor bepaalde letters wordt de ل van ال niet uitgesproken: de volgende letter wordt verdubbeld."
+    ],
+    "ex": [
+     "een boek",
+     "het boek",
+     "de zon: je zegt ‘ash-shams’"
+    ],
+    "q": [
+     "Welk woord betekent ‘het huis’?",
+     "In welk woord hoor je de ل niet?"
+    ],
+    "c": "Het woord ‘boek’ draagt daar ال: ‘het Boek’."
+   },
+   "genre": {
+    "t": "Mannelijk en vrouwelijk",
+    "p": [
+     "Een Arabisch naamwoord is mannelijk of vrouwelijk.",
+     "De uitgang ة geeft bijna altijd het vrouwelijk aan. Enkele woorden zijn ook zonder die uitgang vrouwelijk, zoals شَمْس, de zon."
+    ],
+    "ex": [
+     "een moslim",
+     "een moslima",
+     "een stad"
+    ],
+    "q": [
+     "Welk woord is vrouwelijk?",
+     "Welk woord is mannelijk?"
+    ],
+    "c": "Het vers noemt mannen en vrouwen naast elkaar: de moslims, de moslima's."
+   },
+   "phrase": {
+    "t": "De zin zonder werkwoord",
+    "p": [
+     "In de tegenwoordige tijd laat het Arabisch het werkwoord ‘zijn’ weg. Je noemt het onderwerp en dan wat je erover zegt.",
+     "Het onderwerp draagt ال en het vervolg niet. Dragen ze het allebei, dan begrijp je eerst een woordgroep: ‘het grote huis’."
+    ],
+    "ex": [
+     "Het huis is groot.",
+     "De jongen is klein."
+    ],
+    "q": [
+     "Wat kies je voor ‘Het huis is groot’?",
+     "Wat kies je voor ‘De jongen is klein’?"
+    ],
+    "c": "‘Alle lof is voor Allah’: in het Arabisch een zin zonder werkwoord."
+   },
+   "accord": {
+    "t": "Het bijvoeglijk naamwoord volgt het naamwoord",
+    "p": [
+     "Het bijvoeglijk naamwoord komt na het naamwoord en past zich eraan aan: mannelijk of vrouwelijk, hetzelfde getal, met of zonder ال, en dezelfde klinker aan het eind."
+    ],
+    "ex": [
+     "een groot huis",
+     "een grote stad",
+     "het grote huis"
+    ],
+    "q": [
+     "Welk bijvoeglijk naamwoord past bij مَدِينَةٌ?",
+     "Welk bijvoeglijk naamwoord past bij الْبَيْتُ?"
+    ],
+    "c": "‘Het rechte pad’: beide woorden dragen ال."
+   },
+   "pronoms": {
+    "t": "Ik, jij, hij… en mijn, jouw, zijn",
+    "p": [
+     "De persoonlijke voornaamwoorden zijn losse woorden.",
+     "Voor ‘mijn’, ‘jouw’ en ‘zijn’ zet het Arabisch een kleine uitgang aan het naamwoord vast."
+    ],
+    "ex": [
+     "ik",
+     "jij, tegen een man",
+     "hij",
+     "zij, één vrouw",
+     "wij",
+     "mijn boek",
+     "jouw boek, tegen een man",
+     "zijn boek"
+    ],
+    "q": [
+     "Welk woord betekent ‘mijn boek’?",
+     "Welk woord betekent ‘zijn boek’?",
+     "Welk woord betekent ‘wij’?"
+    ],
+    "c": "Je hoort er ‘jullie godsdienst’ en ‘mijn godsdienst’. Bij ‘mijn godsdienst’ is de uitgang niet geschreven: alleen de kasra blijft ervan over."
+   },
+   "annexion": {
+    "t": "Het boek van de jongen",
+    "p": [
+     "Om ‘van’ te zeggen zet het Arabisch twee naamwoorden naast elkaar.",
+     "Het eerste verliest ال en het dubbele teken aan het eind. Het tweede krijgt een kasra aan het eind."
+    ],
+    "ex": [
+     "het boek van de jongen",
+     "de deur van het huis"
+    ],
+    "q": [
+     "Wat betekent ‘de deur van het huis’?",
+     "Wat betekent ‘het boek van de jongen’?"
+    ],
+    "c": "‘Meester van de Dag van de vergelding’: drie naamwoorden na elkaar."
+   },
+   "nombre": {
+    "t": "Eén, twee, meer",
+    "p": [
+     "Het Arabisch heeft een aparte vorm voor twee: je voegt ـَانِ toe.",
+     "Voor meer mannen voeg je vaak ـُونَ toe. Veel naamwoorden veranderen in plaats daarvan vanbinnen van vorm: die meervouden leer je samen met het woord."
+    ],
+    "ex": [
+     "een moslim",
+     "twee moslims",
+     "moslims",
+     "boeken: كِتَاب verandert vanbinnen"
+    ],
+    "q": [
+     "Welk woord betekent ‘twee moslims’?",
+     "Welk woord betekent ‘gelovigen’, meer dan twee?"
+    ],
+    "c": "Het vers noemt ‘de gelovigen’, met de uitgang van het meervoud."
+   },
+   "passe": {
+    "t": "Het werkwoord in de verleden tijd",
+    "p": [
+     "De basisvorm van een werkwoord is ‘hij heeft gedaan’.",
+     "Het eind van het werkwoord zegt wie handelt. Een voornaamwoord is niet nodig."
+    ],
+    "ex": [
+     "hij schreef",
+     "zij schreef",
+     "jij schreef, tegen een man",
+     "ik schreef",
+     "zij schreven"
+    ],
+    "q": [
+     "Welk woord betekent ‘ik schreef’?",
+     "Welk woord betekent ‘zij schreef’?",
+     "Welk woord betekent ‘zij gingen naar binnen’?"
+    ],
+    "c": "Je leest er ‘Hij schiep’, een werkwoord in de verleden tijd."
+   },
+   "present": {
+    "t": "Het werkwoord in de tegenwoordige tijd",
+    "p": [
+     "In de tegenwoordige tijd zegt het begin van het werkwoord wie handelt: يَـ hij, تَـ zij (één vrouw) of jij, أَ ik, نَـ wij.",
+     "Dezelfde vorm dient ook voor wat zich herhaalt of nog komt."
+    ],
+    "ex": [
+     "hij schrijft",
+     "zij schrijft",
+     "ik schrijf",
+     "wij schrijven"
+    ],
+    "q": [
+     "Welk woord betekent ‘ik schrijf’?",
+     "Welk woord betekent ‘wij gaan naar binnen’?"
+    ],
+    "c": "‘U alleen aanbidden wij’: het werkwoord begint met نَـ, ‘wij’."
+   },
+   "cas": {
+    "t": "De laatste klinker",
+    "p": [
+     "De laatste klinker van een naamwoord toont zijn rol in de zin.",
+     "Damma voor wie handelt, fatha voor wie de handeling ondergaat, kasra na een partikel zoals فِي of إِلَى."
+    ],
+    "ex": [
+     "De jongen ging naar binnen.",
+     "Ik zag de jongen.",
+     "naar de jongen"
+    ],
+    "q": [
+     "Welk woord komt na فِي?",
+     "Welk woord komt na دَخَلَ, om te zeggen wie naar binnen ging?"
+    ],
+    "c": "Na het partikel بِـ krijgt het woord ‘Heer’ een kasra."
+   },
+   "racines": {
+    "t": "Wortels en patronen",
+    "p": [
+     "Drie letters dragen een idee: ك ت ب, het schrijven.",
+     "Zet je ze in een patroon, dan krijg je een woord: wie iets doet, wat gedaan is, de plaats waar men het doet."
+    ],
+    "ex": [
+     "hij schreef",
+     "wie schrijft",
+     "wat geschreven is",
+     "de plaats waar men schrijft: een kantoor"
+    ],
+    "q": [
+     "Welk woord betekent ‘wie schrijft’?",
+     "Welk woord komt van de wortel ع ل م, de kennis?"
+    ],
+    "c": "‘Hij onderwees’ komt van de wortel ع ل م, net als het woord ‘geleerde’."
+   }
+  }
+ }
+}

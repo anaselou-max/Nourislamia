@@ -306,8 +306,17 @@
   "ville": "Ville utilisée : {v}",
   "plat": "Tenez votre téléphone à plat, en mode portrait",
   "calibre": "Boussole imprécise : dessinez un 8 avec votre téléphone",
-  "conseil": "Restez loin des aimants et du métal"
- },
+  "conseil": "Restez loin des aimants et du métal",
+    "confiance": "Confiance : {v}",
+    "haute": "élevée",
+    "moyenne": "moyenne",
+    "faible": "faible",
+    "marge": "Votre téléphone annonce une précision de {n}°.",
+    "sansPrecision": "Votre téléphone n'annonce pas sa précision. Vérifiez avec un repère connu.",
+    "perturbe": "Mesure perturbée : éloignez-vous du métal, des aimants et des voitures.",
+    "champFaible": "Le champ magnétique est faible dans cette région. Vérifiez avec un repère connu.",
+    "mesure": "Vérification de la mesure…"
+  },
  "villes": {
   "mecque": "La Mecque",
   "medine": "Médine",

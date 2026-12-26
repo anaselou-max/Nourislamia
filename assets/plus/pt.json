@@ -1,0 +1,613 @@
+{
+ "rites": {
+  "erreurs": "Erros frequentes",
+  "faux": "Erro",
+  "juste": "O que fazer",
+  "ecoles": "Segundo a sua escola",
+  "ecolesAide": "Resumo preparado com uma IA segundo o ensinamento conhecido das escolas, sem revisão humana. Verifique com um sábio da sua escola.",
+  "toutes": "As quatro",
+  "noms": [
+   "Hanafi",
+   "Maliki",
+   "Shafi'i",
+   "Hanbali"
+  ],
+  "ecouter": "Ouvir esta etapa",
+  "arreter": "Parar a voz",
+  "voixAide": "É a voz do seu celular. As palavras em árabe devem ser lidas na tela: a voz não as diz.",
+  "sansVoix": "Seu celular não tem voz em {l}.",
+  "lieu3d": "Andar em 3D",
+  "lieu3dAide": "A Mesquita Sagrada, vista simplificada",
+  "avertit": "Vista simplificada para aprender os gestos. Não substitui nem a visita nem a peregrinação.",
+  "marcher": "Deslize para olhar. Toque em um lugar para ir até lá.",
+  "avancer": "Avançar",
+  "reculer": "Recuar",
+  "faireTour": "Dar uma volta",
+  "toursFaits": "{n} de 7",
+  "sept": "Sete voltas: o tawaf está completo.",
+  "vueHaut": "Vista do alto",
+  "vueSol": "Vista do chão",
+  "sans3d": "Este aparelho não consegue exibir 3D.",
+  "fautes": {
+   "omra/miqat": [
+    [
+     "Passar pelo miqat sem ihram, pensando: “Eu visto quando chegar.”",
+     "Se você vem para o Hajj ou a Umrah, entre em ihram no miqat, ou antes de sobrevoá-lo. Se já passou, volte até ele e pergunte a um sábio."
+    ],
+    [
+     "Achar que o ihram são os dois panos.",
+     "O ihram é a intenção de entrar no rito. Os panos são o seu traje."
+    ]
+   ],
+   "omra/ihram": [
+    [
+     "Achar que uma mulher menstruada não pode entrar em ihram.",
+     "Ela se lava e entra em ihram como os outros. O tawaf espera até que ela se purifique, e o sa'y é feito depois dele."
+    ],
+    [
+     "Homem: deixar o ombro direito descoberto desde o miqat, até ao rezar.",
+     "O ombro só fica descoberto no tawaf da Umrah ou de chegada, segundo a maioria dos sábios. Para rezar, cubra os dois ombros."
+    ]
+   ],
+   "omra/interdits": [
+    [
+     "Homem: dormir com um gorro ou um cobertor sobre a cabeça.",
+     "A cabeça fica descoberta, mesmo à noite. Abrigar-se do sol sob uma sombrinha ou uma tenda é permitido."
+    ],
+    [
+     "Deixar de se lavar por medo de romper o ihram.",
+     "Você pode se lavar, inclusive a cabeça."
+    ]
+   ],
+   "omra/mosquee": [
+    [
+     "Rezar duas rak'as ao entrar, antes do tawaf.",
+     "Ao chegar, o Profeta ﷺ começou pelo tawaf."
+    ]
+   ],
+   "omra/tawaf": [
+    [
+     "Empurrar os outros para beijar a Pedra Negra.",
+     "Faça um sinal de longe dizendo “Allahu akbar”: o Profeta ﷺ fez assim."
+    ],
+    [
+     "Cortar caminho por dentro do Hijr, entre a mureta e a Kaaba.",
+     "O Hijr faz parte da Kaaba. Passe por fora; senão, a sua volta fica incompleta."
+    ],
+    [
+     "Tocar todos os cantos e as paredes da Kaaba.",
+     "O Profeta ﷺ só tocou a Pedra Negra e o canto iemenita."
+    ],
+    [
+     "Achar que há uma invocação obrigatória para cada volta.",
+     "Nenhuma invocação é fixada volta por volta. Invoque Allah com as suas palavras."
+    ]
+   ],
+   "omra/maqam": [
+    [
+     "Bloquear a multidão para rezar logo atrás da Estação.",
+     "Reze mais longe: Umm Salama só rezou depois de sair."
+    ],
+    [
+     "Tocar ou beijar a Estação de Ibrahim.",
+     "O versículo pede que se reze ali. Nenhum texto pede que se toque nela."
+    ]
+   ],
+   "omra/say": [
+    [
+     "Contar a ida e a volta como um só percurso.",
+     "A ida conta um, a volta conta dois. Você termina em al-Marwa."
+    ],
+    [
+     "Homem: correr de uma ponta à outra.",
+     "Acelere o passo só entre as marcas verdes. Ande no resto do percurso."
+    ]
+   ],
+   "omra/cheveux": [
+    [
+     "Cortar só duas ou três mechas.",
+     "O Profeta ﷺ mandou raspar o lado direito, depois o esquerdo: toda a cabeça. As escolas divergem sobre o mínimo."
+    ],
+    [
+     "Cortar o cabelo ou vestir de novo as suas roupas antes do fim do sa'y.",
+     "O corte vem depois do sétimo percurso. Só então você sai do ihram."
+    ]
+   ],
+   "hajj/avant": [
+    [
+     "Achar que é preciso fazer o Hajj várias vezes.",
+     "Ele é devido uma só vez na vida, para quem tem os meios."
+    ]
+   ],
+   "hajj/mina": [
+    [
+     "Achar que o Hajj está perdido se não se dormiu em Mina na noite do dia 8.",
+     "Para a maioria dos sábios, essa noite é uma sunnah. O Hajj continua válido."
+    ]
+   ],
+   "hajj/arafat": [
+    [
+     "Passar o dia fora dos limites sem saber.",
+     "Confira as placas. Sem um momento dentro de Arafat, não há Hajj."
+    ],
+    [
+     "Subir no monte a todo custo.",
+     "Toda a planície de Arafat serve."
+    ],
+    [
+     "Partir antes do pôr do sol.",
+     "O Profeta ﷺ ficou até o sol desaparecer."
+    ]
+   ],
+   "hajj/muzdalifa": [
+    [
+     "Juntar pedrinhas logo ao chegar, antes de rezar.",
+     "Comece pelo maghrib e pelo isha. Há tempo para as pedrinhas."
+    ]
+   ],
+   "hajj/aqaba": [
+    [
+     "Lançar com raiva, ou jogar sapatos e pedras grandes.",
+     "É um ato de adoração: pedrinhas pequenas, e “Allahu akbar” a cada uma."
+    ],
+    [
+     "Lançar as sete pedrinhas de uma só vez.",
+     "Lance uma por uma."
+    ],
+    [
+     "Achar que a pedrinha precisa tocar o pilar.",
+     "Basta que ela caia na bacia."
+    ]
+   ],
+   "hajj/offrande": [
+    [
+     "Preocupar-se por ter mudado a ordem dos ritos do dia 10.",
+     "Nesse dia, a quem tinha mudado a ordem, o Profeta ﷺ respondeu que não havia mal. Mesmo assim, algumas escolas pedem um sacrifício em certos casos."
+    ]
+   ],
+   "hajj/ifada": [
+    [
+     "Voltar para casa sem ter feito este tawaf.",
+     "Sem ele, o Hajj não está completo. Para os sábios, nenhum sacrifício o substitui."
+    ]
+   ],
+   "hajj/jamarat": [
+    [
+     "Lançar de manhã, nos dias 11, 12 e 13.",
+     "Espere o sol passar do zênite. Abu Hanifa permitiu mais cedo no dia da partida."
+    ],
+    [
+     "Começar por al-Aqaba.",
+     "A ordem é: o pilar pequeno, o do meio, depois al-Aqaba."
+    ],
+    [
+     "Pedir que outra pessoa lance as suas pedrinhas sem um motivo verdadeiro.",
+     "Isso é para o doente, a pessoa muito idosa ou quem realmente não consegue."
+    ]
+   ],
+   "hajj/adieu": [
+    [
+     "Fazer o tawaf de despedida e ficar mais um dia.",
+     "Faça-o logo antes de pegar a estrada."
+    ],
+    [
+     "Achar que a visita a Medina faz parte do Hajj.",
+     "Ela é recomendada, em qualquer época do ano."
+    ]
+   ]
+  },
+  "points": {
+   "omra": "A Umrah, uma vez na vida",
+   "ablutions": "A ablução durante o tawaf",
+   "deux": "As duas rak'as depois do tawaf",
+   "say": "O sa'y",
+   "cheveux": "O mínimo a cortar, para o homem",
+   "forme": "A forma de Hajj preferida",
+   "mahram": "A mulher sem mahram, para o Hajj obrigatório",
+   "coucher": "Ficar em Arafat até o pôr do sol",
+   "muzdalifa": "O mínimo em Muzdalifa",
+   "saiqiran": "O sa'y de quem faz o qiran",
+   "nuits": "Passar as noites em Mina",
+   "adieu": "O tawaf de despedida"
+  },
+  "avis": {
+   "sunna": "Sunnah: recomendado",
+   "obligatoire": "Obrigatório",
+   "reparable": "Obrigatório; a falta se repara, em geral com um sacrifício",
+   "condition": "Condição: sem ela, o tawaf não é válido",
+   "pilier": "Pilar: nada o substitui",
+   "deuxavis": "Duas opiniões na escola: obrigatórias ou sunnah",
+   "quart": "Um quarto da cabeça",
+   "tete": "Toda a cabeça",
+   "trois": "Três fios de cabelo",
+   "qiran": "O qiran",
+   "ifrad": "O ifrad",
+   "tamattu": "O tamattu'",
+   "mahramoui": "O mahram é exigido",
+   "groupe": "Permitido com um grupo seguro",
+   "nuit": "Pilar: estar ali em algum momento depois do pôr do sol",
+   "apresaube": "Estar ali em algum momento depois do amanhecer",
+   "halte": "Fazer uma parada ali, o tempo de pôr as coisas no chão",
+   "apresminuit": "Estar ali em algum momento depois da metade da noite",
+   "deuxsai": "Dois: um para a Umrah, um para o Hajj",
+   "unsai": "Basta um só",
+   "groupefemmes": "Permitido com um grupo de mulheres de confiança"
+  }
+ },
+ "imam": {
+  "qr": "Compartilhar por QR code",
+  "qrTitre": "Os textos do sermão",
+  "qrAide": "Mostre este código na saída da mesquita. Os fiéis encontram os versículos e os hadiths citados, no idioma deles.",
+  "qrContenu": "O código contém apenas o título, a data e as referências. Seu texto não é compartilhado.",
+  "qrTelecharger": "Baixar a imagem",
+  "qrLien": "Copiar o link",
+  "qrCopie": "Link copiado.",
+  "qrVide": "Este sermão ainda não cita nenhum versículo ou hadith.",
+  "ficheTitre": "Os textos do sermão",
+  "ficheAide": "Versículos e hadiths citados durante este sermão. Eles vêm dos textos verificados do app.",
+  "ficheAvis": "O título foi escrito pelo autor do sermão. O app não verifica quem ele é.",
+  "ficheFausse": "Este link está incompleto ou danificado. Escaneie o código de novo.",
+  "ficheSens": "A coletânea traz este hadith em árabe. Pergunte o sentido ao seu imã.",
+  "ouvrirSunnah": "Conferir em sunnah.com",
+  "importer": "Importar um sermão",
+  "importerAide": "O seu, ou um que a sua instituição autoriza você a ler",
+  "importerIntro": "Cole o texto ou escolha um arquivo. O app o organiza, e depois você pede a verificação, como nos outros.",
+  "titre": "Título",
+  "premiere": "Primeira khutba",
+  "seconde": "Segunda khutba",
+  "fichier": "Escolher um arquivo (.docx ou .txt)",
+  "fichierPanne": "Não foi possível ler este arquivo. Cole o texto no lugar.",
+  "fichierLourd": "Este arquivo é grande demais.",
+  "droit": "Tenho o direito de usar este texto.",
+  "droitManque": "Confirme que você tem o direito de usar este texto.",
+  "texteManque": "Adicione um título e o texto da primeira khutba.",
+  "importerSource": "De onde ele vem? (opcional)",
+  "importerSourceExemple": "Exemplo: ministério, federação, um sermão meu antigo",
+  "importerCoran": "Os versículos escritos à mão serão apontados na verificação: você os substituirá pelo texto verificado.",
+  "importerBouton": "Organizar este sermão",
+  "importe": "Sermão importado. Releia-o e depois peça a verificação.",
+  "formation": "Formação",
+  "formationAide": "Seis lições curtas para preparar e fazer um sermão",
+  "formationNote": "Conselhos escritos com uma IA, sem revisão humana. O texto árabe vem das coletâneas verificadas.",
+  "aFaire": "A fazer",
+  "faite": "Feito",
+  "faites": "{n} de {m}",
+  "suivante": "Próxima lição",
+  "etudier": "Estudar esta passagem com os sábios",
+  "perso": "Um lembrete seu",
+  "persoAide": "Exemplo: ligar para as famílias, rever a súplica",
+  "persoTexte": "Seu lembrete",
+  "persoJour": "Dia",
+  "persoAjouter": "Adicionar este lembrete",
+  "persoRetirer": "Remover",
+  "jours": [
+   "domingo",
+   "segunda-feira",
+   "terça-feira",
+   "quarta-feira",
+   "quinta-feira",
+   "sexta-feira",
+   "sábado"
+  ],
+  "lecons": {
+   "sujet": {
+    "t": "Uma só ideia",
+    "d": "Escolher um tema e manter-se nele",
+    "p": [
+     "Escreva em uma frase o que cada um deve guardar ao sair.",
+     "Parta do que a sua comunidade está vivendo nesta semana.",
+     "Fique com duas ou três provas sólidas em vez de dez.",
+     "Retire tudo o que não serve à ideia, mesmo que seja bonito."
+    ],
+    "s": "A duração da oração de um homem e a brevidade do seu sermão são um sinal da sua compreensão. Alonguem, pois, a oração e abreviem o sermão. E há na eloquência algo de magia.",
+    "f": "Escreva a sua frase e leia-a para alguém. Se a pessoa conseguir repeti-la, seu tema está pronto."
+   },
+   "coran": {
+    "t": "Citar o Alcorão com exatidão",
+    "d": "O versículo, sua passagem, sua explicação",
+    "p": [
+     "Leia os versículos de antes e de depois.",
+     "Leia a explicação de pelo menos um sábio reconhecido antes de citar.",
+     "Diga o versículo em árabe, depois o seu sentido. Uma tradução não é o Alcorão.",
+     "Não faça o versículo dizer mais do que os sábios dizem dele."
+    ],
+    "f": "Escolha um versículo do seu sermão e leia a explicação inteira."
+   },
+   "hadith": {
+    "t": "Verificar um hadith",
+    "d": "A coletânea, o número, o grau",
+    "p": [
+     "Procure o texto exato, com a coletânea e o número.",
+     "Veja o grau dado por um sábio do hadith.",
+     "Se não encontrar a fonte, não o cite.",
+     "Desconfie dos textos recebidos por mensagem, mesmo os muito conhecidos."
+    ],
+    "s": "Quem mentir deliberadamente sobre mim, que tome o seu lugar no Inferno.",
+    "f": "Pegue um hadith que você cita com frequência e encontre a fonte em “Buscar”."
+   },
+   "structure": {
+    "t": "Duas khutbas, um caminho",
+    "d": "Construir e respeitar a duração",
+    "p": [
+     "Comece pelo louvor, depois anuncie a sua ideia.",
+     "Não se esqueça das bênçãos para o Profeta ﷺ, da recomendação da taqwa nem de uma passagem do Alcorão: várias escolas os exigem.",
+     "Na primeira khutba: a prova, depois o que ela nos ensina.",
+     "Na segunda: o lembrete, um gesto preciso a fazer, depois a súplica.",
+     "Leia em voz alta com um cronômetro. Em voz alta, sempre se vai mais devagar."
+    ],
+    "s": "O Profeta ﷺ fazia duas khutbas e sentava-se entre as duas. Ele recitava o Alcorão e exortava as pessoas.",
+    "f": "Leia o seu sermão no modo Mimbar e anote o tempo real."
+   },
+   "douceur": {
+    "t": "Falar a todos",
+    "d": "Jovens, idosos, convertidos, famílias",
+    "p": [
+     "Use palavras do dia a dia e explique cada termo árabe.",
+     "Nunca faça de uma pessoa ou de uma família um alvo, mesmo sem citar o nome.",
+     "Dê esperança tanto quanto você adverte.",
+     "Pense em quem vem pela primeira vez."
+    ],
+    "s": "Facilitem e não dificultem. Deem boas-novas e não afugentem.",
+    "f": "Releia o seu sermão pensando em um jovem de quinze anos. Mude o que ele não entenderia."
+   },
+   "conseil": {
+    "t": "Aconselhar com sinceridade",
+    "d": "O papel do imã depois do sermão",
+    "p": [
+     "Fique disponível alguns minutos depois da oração.",
+     "Diga “não sei” quando não souber, depois procure.",
+     "Em uma questão jurídica, de saúde ou de violência, encaminhe para uma pessoa competente.",
+     "Guarde para si o que lhe confiam, exceto se alguém estiver em perigo."
+    ],
+    "s": "“A religião é o conselho sincero.” Dissemos: “Para com quem?” Ele disse: “Para com Allah, Seu Livro, Seu Mensageiro, os dirigentes dos muçulmanos e o conjunto dos muçulmanos.”",
+    "f": "Prepare uma lista de três contatos para encaminhar as pessoas: um sábio, um médico, uma associação."
+   }
+  }
+ },
+ "arabe": {
+  "grammaire": "A gramática",
+  "grammaireD": "Doze lições curtas, com exercícios",
+  "regle": "A regra",
+  "exemples": "Exemplos",
+  "exercice": "Exercício",
+  "commencer": "Fazer o exercício",
+  "coran": "No Alcorão",
+  "voir": "Ler o versículo {v}",
+  "revoirRegle": "Releia a regra e tente outra vez.",
+  "reussie": "Lição aprendida",
+  "aRevoir": "Esta lição voltará amanhã.",
+  "refaire": "Refazer o exercício",
+  "duJour": "Uma regra para revisar hoje",
+  "note": "Lições escritas com uma IA, sem revisão humana.",
+  "racines": "As raízes das palavras",
+  "racinesD": "As palavras de uma mesma família",
+  "racinesAide": "Muitas palavras árabes vêm de uma raiz, em geral de três letras. Escolha a primeira letra.",
+  "famille": "Palavras da raiz {r}",
+  "voirFamille": "Ver toda a família",
+  "micro": "Praticar em voz alta",
+  "microAide": "Ouça o modelo, grave a sua voz e compare. Ela fica neste aparelho e é apagada quando você sai da página.",
+  "microAvis": "É você quem compara: o app não avalia a sua pronúncia.",
+  "modele": "O modelo",
+  "enregistrer": "Gravar minha voz",
+  "stop": "Parar",
+  "maVoix": "Minha voz",
+  "comparer": "Comparar as duas",
+  "microRefus": "Autorize o microfone nas configurações do seu navegador.",
+  "microAbsent": "Não é possível gravar neste aparelho.",
+  "lecons": {
+   "especes": {
+    "t": "Três tipos de palavras",
+    "p": [
+     "Toda palavra árabe é um nome, um verbo ou uma partícula.",
+     "O nome designa uma pessoa, uma coisa ou uma ideia. O verbo exprime uma ação no tempo. A partícula liga as palavras: em, para, sobre."
+    ],
+    "ex": [
+     "um livro: nome",
+     "ele escreveu: verbo",
+     "em: partícula"
+    ],
+    "q": [
+     "Qual é um verbo?",
+     "Qual é uma partícula?"
+    ],
+    "c": "O versículo começa com um verbo, “lê”, depois uma partícula, “em”, depois um nome, “nome”."
+   },
+   "article": {
+    "t": "“Um” e “o”",
+    "p": [
+     "O sinal duplo no fim de uma palavra costuma significar “um” ou “uma”. ال no início significa “o” ou “a”. Uma palavra nunca leva os dois.",
+     "Antes de certas letras, o ل de ال não é pronunciado: a letra seguinte é dobrada."
+    ],
+    "ex": [
+     "um livro",
+     "o livro",
+     "o sol: diz-se “ash-shams”"
+    ],
+    "q": [
+     "Qual significa “a casa”?",
+     "Em qual palavra não se ouve o ل?"
+    ],
+    "c": "Aqui a palavra “livro” leva ال: “o Livro”."
+   },
+   "genre": {
+    "t": "Masculino e feminino",
+    "p": [
+     "Um nome árabe é masculino ou feminino.",
+     "A terminação ة marca quase sempre o feminino. Algumas palavras são femininas sem ela, como شَمْس, o sol."
+    ],
+    "ex": [
+     "um muçulmano",
+     "uma muçulmana",
+     "uma cidade"
+    ],
+    "q": [
+     "Qual é feminina?",
+     "Qual é masculina?"
+    ],
+    "c": "O versículo cita homens e mulheres lado a lado: os muçulmanos, as muçulmanas."
+   },
+   "phrase": {
+    "t": "A frase sem verbo",
+    "p": [
+     "No presente, o árabe não diz os verbos “ser” ou “estar”. Põe-se o sujeito, depois o que se diz dele.",
+     "O sujeito leva ال, e o que vem depois não leva. Se os dois levam, entende-se primeiro um grupo: “a casa grande”."
+    ],
+    "ex": [
+     "A casa é grande.",
+     "O menino é pequeno."
+    ],
+    "q": [
+     "Qual escolher para dizer “A casa é grande”?",
+     "Qual escolher para dizer “O menino é pequeno”?"
+    ],
+    "c": "“O louvor é para Allah”: uma frase sem verbo."
+   },
+   "accord": {
+    "t": "O adjetivo segue o nome",
+    "p": [
+     "O adjetivo vem depois do nome e se parece com ele: masculino ou feminino, mesmo número, com ou sem ال, e a mesma vogal no fim."
+    ],
+    "ex": [
+     "uma casa grande",
+     "uma cidade grande",
+     "a casa grande"
+    ],
+    "q": [
+     "Qual adjetivo combina com مَدِينَةٌ?",
+     "Qual adjetivo combina com الْبَيْتُ?"
+    ],
+    "c": "“O caminho reto”: as duas palavras levam ال."
+   },
+   "pronoms": {
+    "t": "Eu, você, ele… e meu, seu, dele",
+    "p": [
+     "Os pronomes sujeitos são palavras separadas.",
+     "Para dizer “meu”, “seu”, “dele”, o árabe junta uma pequena terminação ao nome."
+    ],
+    "ex": [
+     "eu",
+     "você (a um homem)",
+     "ele",
+     "ela",
+     "nós",
+     "meu livro",
+     "seu livro (a um homem)",
+     "o livro dele"
+    ],
+    "q": [
+     "Qual significa “meu livro”?",
+     "Qual significa “o livro dele”?",
+     "Qual significa “nós”?"
+    ],
+    "c": "Ouve-se “a religião de vocês” e “minha religião”. Em “minha religião”, a terminação não é escrita: só resta a sua kasra."
+   },
+   "annexion": {
+    "t": "O livro do menino",
+    "p": [
+     "Para dizer “de”, o árabe põe dois nomes lado a lado.",
+     "O primeiro perde ال e o sinal duplo final. O segundo recebe uma kasra no fim."
+    ],
+    "ex": [
+     "o livro do menino",
+     "a porta da casa"
+    ],
+    "q": [
+     "Qual significa “a porta da casa”?",
+     "Qual significa “o livro do menino”?"
+    ],
+    "c": "“Soberano do Dia da Retribuição”: três nomes seguidos."
+   },
+   "nombre": {
+    "t": "Um, dois, vários",
+    "p": [
+     "O árabe tem uma forma para dois: acrescenta-se ـَانِ.",
+     "Para vários homens, acrescenta-se com frequência ـُونَ. Muitos nomes, em vez disso, mudam de forma por dentro: esses plurais se aprendem junto com a palavra."
+    ],
+    "ex": [
+     "um muçulmano",
+     "dois muçulmanos",
+     "muçulmanos",
+     "livros: كِتَاب muda por dentro"
+    ],
+    "q": [
+     "Qual significa “dois muçulmanos”?",
+     "Qual significa “crentes”, no plural?"
+    ],
+    "c": "O versículo cita “os crentes”, com a terminação do plural."
+   },
+   "passe": {
+    "t": "O verbo no passado",
+    "p": [
+     "A forma básica de um verbo é “ele fez”.",
+     "O fim do verbo diz quem age. Não é preciso pronome."
+    ],
+    "ex": [
+     "ele escreveu",
+     "ela escreveu",
+     "você escreveu (dito a um homem)",
+     "eu escrevi",
+     "eles escreveram"
+    ],
+    "q": [
+     "Qual significa “eu escrevi”?",
+     "Qual significa “ela escreveu”?",
+     "Qual significa “eles entraram”?"
+    ],
+    "c": "Lê-se “Ele criou”, um verbo no passado."
+   },
+   "present": {
+    "t": "O verbo no presente",
+    "p": [
+     "No presente, é o início do verbo que diz quem age: يَـ ele, تَـ ela ou você, أَ eu, نَـ nós.",
+     "A mesma forma serve também para o que se repete ou ainda virá."
+    ],
+    "ex": [
+     "ele escreve",
+     "ela escreve",
+     "eu escrevo",
+     "nós escrevemos"
+    ],
+    "q": [
+     "Qual significa “eu escrevo”?",
+     "Qual significa “nós entramos”?"
+    ],
+    "c": "“Só a Ti adoramos”: o verbo começa com نَـ, “nós”."
+   },
+   "cas": {
+    "t": "A última vogal",
+    "p": [
+     "A última vogal de um nome diz o seu papel na frase.",
+     "Damma para quem age, fatha para quem recebe a ação, kasra depois de uma partícula como فِي ou إِلَى."
+    ],
+    "ex": [
+     "O menino entrou.",
+     "Eu vi o menino.",
+     "para o menino"
+    ],
+    "q": [
+     "Qual vem depois de فِي?",
+     "Qual vem depois de دَخَلَ, para dizer quem entrou?"
+    ],
+    "c": "Depois da partícula بِـ, a palavra “Senhor” recebe uma kasra."
+   },
+   "racines": {
+    "t": "Raízes e moldes",
+    "p": [
+     "Três letras carregam uma ideia: ك ت ب, a escrita.",
+     "Colocando-as em um molde, obtém-se uma palavra: quem faz, o que é feito, o lugar onde se faz."
+    ],
+    "ex": [
+     "ele escreveu",
+     "aquele que escreve",
+     "o que está escrito",
+     "o lugar onde se escreve: um escritório"
+    ],
+    "q": [
+     "Qual significa “aquele que escreve”?",
+     "Qual vem da raiz ع ل م, o saber?"
+    ],
+    "c": "“Ele ensinou” vem da raiz ع ل م, como a palavra “sábio”."
+   }
+  }
+ }
+}

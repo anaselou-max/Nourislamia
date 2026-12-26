@@ -1,6 +1,6 @@
 // La Qibla : relèvement, nord vrai, lecture des capteurs, guidage
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { champ } from '../magnetisme.js'; import { lireCap, consigne, court, tour, VUE, GOUTTE } from '../boussole.js'; import { qibla } from '../priere.js';
+import { champ } from '../magnetisme.js'; import { lireCap, creerConfiance, consigne, court, tour, VUE, GOUTTE } from '../boussole.js'; import { qibla } from '../priere.js';
 const proche = (a, b, e, m) => assert.ok(Math.abs(court(a - b)) <= e, `${m ?? ''} ${a} au lieu de ${b}`);
 
 test('déclinaison magnétique : valeurs de contrôle officielles du WMM2025', () => {
@@ -38,4 +38,18 @@ test('les mots arabes du cadran et de la couronne sont exacts', async () => {
 test('le repère de la Qibla est symétrique : sa pointe donne l’angle, sans décalage', () => {
   for (const c of GOUTTE) { const haut = c.reduce((m, p) => p[1] > m[1] ? p : m); assert.ok(Math.abs(haut[0]) < 1e-9); assert.ok(Math.abs(Math.min(...c.map(p => p[0])) + Math.max(...c.map(p => p[0]))) < 1e-3); }
   assert.ok(Math.max(...GOUTTE[0].map(p => p[1])) < .78, 'la pointe reste sur le cadran');
+});
+// ── Confiance ──
+const suite = (c, n, f, t0 = 0) => { let r; for (let i = 0; i < n; i++) r = c.mesurer({ t: t0 + i * 50, ...f(i) }); return r; };
+test('confiance : « élevée » seulement si le téléphone annonce une bonne précision et que rien ne la contredit', () => {
+  assert.equal(suite(creerConfiance(), 80, () => ({ cap: 90, relatif: 10, precision: 5 })).niveau, 'haute'); assert.equal(suite(creerConfiance(), 80, () => ({ cap: 90, relatif: 10, precision: 15 })).niveau, 'moyenne'); assert.equal(suite(creerConfiance(), 80, () => ({ cap: 90, relatif: 10, precision: 22 })).niveau, 'faible');
+  assert.deepEqual(suite(creerConfiance(), 80, () => ({ cap: 90, relatif: 10 })), { niveau: 'moyenne', raison: 'sansPrecision' }, 'Android n’annonce rien : jamais « élevée »');
+  assert.deepEqual(suite(creerConfiance(), 80, () => ({ cap: 90, relatif: 10, precision: 5, horizontale: 9000 })), { niveau: 'moyenne', raison: 'champFaible', n: 5 });
+});
+test('confiance : le cap qui bouge sans que le téléphone tourne trahit un aimant ; tourner le téléphone ne trahit rien', () => {
+  const c = creerConfiance(); suite(c, 40, () => ({ cap: 90, relatif: 10, precision: 5 })); assert.equal(suite(c, 20, i => ({ cap: 90 + i * 2, relatif: 10, precision: 5 }), 2000).raison, 'perturbe');
+  assert.equal(suite(c, 100, () => ({ cap: 128, relatif: 10, precision: 5 }), 3000).niveau, 'haute', 'le champ redevient stable : la mesure aussi');
+  assert.equal(suite(creerConfiance(), 200, i => ({ cap: tour(350 + i * .8), relatif: tour(200 + i * .8), precision: 5 })).niveau, 'haute', 'rotation lente, en passant par le nord');
+  // Tour rapide : un cap filtré arrive en retard de 300 ms, sans que rien ne soit troublé
+  const angle = i => Math.min(180, Math.max(0, i - 20) * 8), d = creerConfiance(); for (let i = 0; i < 120; i++) assert.notEqual(d.mesurer({ t: i * 50, cap: angle(i - 6), relatif: angle(i), precision: 5 }).raison, 'perturbe', String(i));
 });

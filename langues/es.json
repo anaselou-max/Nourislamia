@@ -306,8 +306,17 @@
   "ville": "Ciudad utilizada: {v}",
   "plat": "Mantén el teléfono plano, en posición vertical de pantalla",
   "calibre": "Brújula imprecisa: mueve el teléfono dibujando un 8",
-  "conseil": "Aléjate de imanes y metales"
- },
+  "conseil": "Aléjate de imanes y metales",
+    "confiance": "Confianza: {v}",
+    "haute": "alta",
+    "moyenne": "media",
+    "faible": "baja",
+    "marge": "Tu teléfono indica una precisión de {n}°.",
+    "sansPrecision": "Tu teléfono no indica su precisión. Comprueba con un punto de referencia conocido.",
+    "perturbe": "Medición alterada: aléjate de metales, imanes y autos.",
+    "champFaible": "El campo magnético es débil en esta región. Comprueba con un punto de referencia conocido.",
+    "mesure": "Verificando la medición…"
+  },
  "villes": {
   "mecque": "La Meca",
   "medine": "Medina",

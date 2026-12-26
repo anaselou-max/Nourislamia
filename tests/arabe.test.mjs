@@ -48,5 +48,6 @@ test('chaque lettre a son nom et ses sons, ou l\'app dit qu\'ils manquent', () =
   for (const x of lettres) { assert.ok(existsSync(new URL(`voix/lettres/${x.n}.mp3`, R)), x.nom); for (const v of 'aiu') assert.equal(existsSync(new URL(`voix/lettres/${x.n}${v}.mp3`, R)), !sans.includes(x.n + v), x.l + v); }
 });
 test('aucune voix de téléphone : seuls des fichiers arabes enregistrés sont lus', () => {
-  const s = readFileSync(new URL('../arabe.js', import.meta.url), 'utf8'); assert.ok(!/speechSynthesis|SpeechSynthesisUtterance/.test(s)); assert.equal((s.match(/new Audio/g) || []).length, 1); assert.equal((s.match(/lecteur\.src = /g) || []).length, 1); assert.ok(/lecteur\.src = new URL\(`assets\/arabe\/voix\//.test(s));
+  const s = readFileSync(new URL('../arabe.js', import.meta.url), 'utf8'); assert.ok(!/speechSynthesis|SpeechSynthesisUtterance/.test(s)); assert.equal((s.match(/new Audio/g) || []).length, 2); assert.equal((s.match(/micro\.son\.src = /g) || []).length, 1); assert.ok(/micro\.son\.src = micro\.url/.test(s) && !/fetch\(|sendBeacon|localStorage/.test(s.slice(s.indexOf('const micro = {'), s.indexOf('const fin = v'))));      // le second lit seulement la voix de la personne, jamais envoyée
+  assert.equal((s.match(/lecteur\.src = /g) || []).length, 1); assert.ok(/lecteur\.src = new URL\(`assets\/arabe\/voix\//.test(s));
 });

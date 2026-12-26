@@ -305,8 +305,17 @@
   "ville": "Città usata: {v}",
   "plat": "Tieni il telefono in piano, in modalità verticale",
   "calibre": "Bussola imprecisa: muovi il telefono disegnando un 8",
-  "conseil": "Stai lontano da magneti e metalli"
- },
+  "conseil": "Stai lontano da magneti e metalli",
+    "confiance": "Affidabilità: {v}",
+    "haute": "alta",
+    "moyenne": "media",
+    "faible": "bassa",
+    "marge": "Il tuo telefono indica una precisione di {n}°.",
+    "sansPrecision": "Il tuo telefono non indica la sua precisione. Verifica con un punto di riferimento noto.",
+    "perturbe": "Misura disturbata: allontanati da metalli, magneti e automobili.",
+    "champFaible": "Il campo magnetico è debole in questa regione. Verifica con un punto di riferimento noto.",
+    "mesure": "Verifica della misura…"
+  },
  "villes": {
   "mecque": "La Mecca",
   "medine": "Medina",

@@ -305,8 +305,17 @@
   "ville": "Verwendete Stadt: {v}",
   "plat": "Halte dein Handy flach und im Hochformat",
   "calibre": "Kompass ungenau: Bewege dein Handy in Form einer 8",
-  "conseil": "Halte Abstand zu Magneten und Metall"
- },
+  "conseil": "Halte Abstand zu Magneten und Metall",
+    "confiance": "Zuverlässigkeit: {v}",
+    "haute": "hoch",
+    "moyenne": "mittel",
+    "faible": "gering",
+    "marge": "Dein Handy meldet eine Genauigkeit von {n}°.",
+    "sansPrecision": "Dein Handy meldet seine Genauigkeit nicht. Prüfe die Richtung an einem bekannten Orientierungspunkt.",
+    "perturbe": "Messung gestört: Halte Abstand zu Metall, Magneten und Autos.",
+    "champFaible": "Das Magnetfeld ist in dieser Region schwach. Prüfe die Richtung an einem bekannten Orientierungspunkt.",
+    "mesure": "Messung wird geprüft…"
+  },
  "villes": {
   "mecque": "Mekka",
   "medine": "Medina",

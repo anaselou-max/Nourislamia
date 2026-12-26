@@ -305,8 +305,17 @@
   "ville": "Kullanılan şehir: {v}",
   "plat": "Telefonunuzu düz ve dikey ekranda tutun",
   "calibre": "Pusula hassas değil: telefonunuzla 8 çizin",
-  "conseil": "Mıknatıs ve metalden uzak durun"
- },
+  "conseil": "Mıknatıs ve metalden uzak durun",
+    "confiance": "Güven: {v}",
+    "haute": "yüksek",
+    "moyenne": "orta",
+    "faible": "düşük",
+    "marge": "Telefonunuz {n}° hassasiyet bildiriyor.",
+    "sansPrecision": "Telefonunuz hassasiyetini bildirmiyor. Bilinen bir noktayla kontrol edin.",
+    "perturbe": "Ölçüm bozuluyor: metalden, mıknatıslardan ve araçlardan uzaklaşın.",
+    "champFaible": "Bu bölgede manyetik alan zayıf. Bilinen bir noktayla kontrol edin.",
+    "mesure": "Ölçüm kontrol ediliyor…"
+  },
  "villes": {
   "mecque": "Mekke",
   "medine": "Medine",

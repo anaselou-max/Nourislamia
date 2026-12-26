@@ -306,8 +306,17 @@
   "ville": "Cidade usada: {v}",
   "plat": "Segure o celular na horizontal, com a tela em modo retrato",
   "calibre": "Bússola imprecisa: mova o celular desenhando um 8",
-  "conseil": "Fique longe de ímãs e metais"
- },
+  "conseil": "Fique longe de ímãs e metais",
+    "confiance": "Confiança: {v}",
+    "haute": "alta",
+    "moyenne": "média",
+    "faible": "baixa",
+    "marge": "Seu celular indica uma precisão de {n}°.",
+    "sansPrecision": "Seu celular não indica a precisão. Confira com um ponto de referência conhecido.",
+    "perturbe": "Medição alterada: afaste-se de metais, ímãs e carros.",
+    "champFaible": "O campo magnético é fraco nesta região. Confira com um ponto de referência conhecido.",
+    "mesure": "Verificando a medição…"
+  },
  "villes": {
   "mecque": "Meca",
   "medine": "Medina",

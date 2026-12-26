@@ -12,7 +12,7 @@ export const tour = a => ((a % 360) + 360) % 360, court = a => tour(a + 180) - 1
 // Un angle « relatif » part d'une origine inconnue : il ne dit pas où est le nord, il est refusé (null).
 const INCLINE = .5, IMPRECIS = 25;                         // téléphone penché de plus de 60°, boussole à plus de 25° près
 export function lireCap(e, ecran = 0, avant = '') {
-  const a = (e.alpha ?? 0) * RAD, b = (e.beta ?? 0) * RAD, g = (e.gamma ?? 0) * RAD, plat = Math.cos(b) * Math.cos(g) > (avant === 'plat' ? INCLINE + .1 : INCLINE);
+  const b = (e.beta ?? 0) * RAD, g = (e.gamma ?? 0) * RAD, plat = Math.cos(b) * Math.cos(g) > (avant === 'plat' ? INCLINE + .1 : INCLINE);
   if (typeof e.webkitCompassHeading === 'number') {
     const p = e.webkitCompassAccuracy; if (!plat || ecran % 360) return { etat: 'plat' };
     if (Number.isNaN(e.webkitCompassHeading) || e.webkitCompassHeading < 0 || p < 0 || p > (avant === 'calibre' ? IMPRECIS - 5 : IMPRECIS)) return { etat: 'calibre' };
@@ -20,10 +20,39 @@ export function lireCap(e, ecran = 0, avant = '') {
   }
   if (e.absolute !== true || e.alpha == null) return null;
   if (!plat) return { etat: 'plat' };
-  const s = Math.sin(ecran * RAD), c = Math.cos(ecran * RAD);                               // haut de l'écran, dans le repère du téléphone
+  return { etat: 'sur', cap: capRepere(e, ecran) };
+}
+// Cap du haut de l'écran dans le repère du capteur : vers le nord magnétique s'il est absolu, vers une origine inconnue sinon
+function capRepere(e, ecran) {
+  const a = (e.alpha ?? 0) * RAD, b = (e.beta ?? 0) * RAD, g = (e.gamma ?? 0) * RAD, s = Math.sin(ecran * RAD), c = Math.cos(ecran * RAD);                               // haut de l'écran, dans le repère du téléphone
   const est = s * (Math.cos(a) * Math.cos(g) - Math.sin(a) * Math.sin(b) * Math.sin(g)) - c * Math.cos(b) * Math.sin(a);
   const nord = s * (Math.sin(a) * Math.cos(g) + Math.cos(a) * Math.sin(b) * Math.sin(g)) + c * Math.cos(b) * Math.cos(a);
-  return { etat: 'sur', cap: tour(Math.atan2(est, nord) / RAD) };
+  return tour(Math.atan2(est, nord) / RAD);
+}
+
+// ── CONFIANCE ─────────────────────────────────────
+// Deux preuves, jamais une impression : la précision qu'annonce le téléphone (iPhone seulement), et l'accord entre la boussole et le gyroscope.
+// Tous deux tournent du même angle quand on tourne ; si seul le cap magnétique bouge, c'est le champ qui est troublé (métal, aimant, voiture).
+// Sans précision annoncée, la confiance n'est jamais dite « élevée ».
+// Un cap filtré suit le geste avec un peu de retard : on ne compare que téléphone presque immobile.
+const FENETRE = 4000, TROUBLE = 14, CALME = 8, LENT = 25, POSE = 500;
+export function creerConfiance() {
+  let l = [], trouble = false, dernier = null, vif = -1e9;
+  return {
+    vider() { l = []; trouble = false; dernier = null; vif = -1e9; },
+    mesurer({ cap, relatif = null, precision = null, horizontale = 3e4, t }) {
+      if (relatif !== null) {
+        if (dernier && t > dernier.t && Math.abs(court(relatif - dernier.r)) / (t - dernier.t) * 1000 > LENT) vif = t;
+        if (!dernier || t > dernier.t) dernier = { t, r: relatif }; if (t - vif > POSE) l.push({ t, d: tour(cap - relatif) });
+      }
+      l = l.filter(x => t - x.t <= FENETRE);
+      const ecart = l.length > 1 ? Math.max(...l.map(x => court(x.d - l[0].d))) - Math.min(...l.map(x => court(x.d - l[0].d))) : 0;
+      trouble = ecart > (trouble ? CALME : TROUBLE); if (trouble) return { niveau: 'faible', raison: 'perturbe' };
+      const bas = horizontale < 12000 ? 'champFaible' : '';
+      if (precision === null) return { niveau: 'moyenne', raison: bas || 'sansPrecision' };
+      return { niveau: precision > 18 ? 'faible' : precision > 10 || bas ? 'moyenne' : 'haute', raison: bas || 'marge', n: Math.max(1, Math.round(precision)) };
+    }
+  };
 }
 
 // ── GUIDAGE ───────────────────────────────────────
@@ -99,11 +128,11 @@ const enPhoto = () => `<canvas class="qb-cadran" width="1200" height="1200"></ca
 export function creerBoussole(hote, { langue, L }) {
   const b = L.boussole, p = L.priere, ch = s => N.chiffres(langue, s), isoler = t => t.replace(/\p{Nd}+°/u, '\u2066$&\u2069'), dire = (t, v) => N.dire(langue, t, v), calme = matchMedia('(prefers-reduced-motion: reduce)');
   hote.innerHTML = `<div class="qibla-scene" role="img"><div class="qb-plat" dir="ltr">${enPhoto()}</div><canvas class="qb-volume" aria-hidden="true"></canvas><div class="qb-lueur" aria-hidden="true"><i style="transform:${PLANS.point} translateY(-447px)"></i></div></div>
-    <div class="qibla-live" id="qiblaLive" role="status" aria-live="polite"></div><div class="qibla-ecart"></div>
+    <div class="qibla-live" id="qiblaLive" role="status" aria-live="polite"></div><div class="qibla-ecart"></div><p class="qibla-confiance" hidden></p>
     <button class="qibla-activate-btn" type="button" id="qiblaActBtn">🧭 ${esc(b.activate)}</button>
     <div class="qibla-info"></div>`;
   const $ = s => hote.querySelector(s), scene = $('.qibla-scene'), live = $('.qibla-live'), reste = $('.qibla-ecart'), bouton = $('.qibla-activate-btn'), cadran = $('.qb-cadran'), aiguille = $('.qb-aiguille'), ombre = $('.qb-ombre'), goutte = $('.qb-goutte'), photo = $('.qb-plat'), lueur = $('.qb-lueur');
-  let graver = null, lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', vibre = -1e9, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false;
+  let graver = null, lieu = null, volume = null, mort = false, actif = false, affiche = 0, voulu = null, etat = '', guide = '', vibre = -1e9, image = 0, avant = 0, attente = 0, declinaison = 0, faible = false, recu = false, horizontale = 3e4, relatif = null, sure = null, dite = 0; const confiance = creerConfiance(), jauge = $('.qibla-confiance');
 
   const ecrire = (texte, genre = '', raison = '') => { live.innerHTML = esc(texte) + (raison ? `<span class="qibla-raison">${esc(raison)}</span>` : ''); live.className = 'qibla-live' + (genre ? ' ' + genre : ''); };
   function montrer() {                                     // le cadran tourne à l'inverse du téléphone ; le boîtier et son repère ne bougent jamais
@@ -114,8 +143,16 @@ export function creerBoussole(hote, { langue, L }) {
     cancelAnimationFrame(image); image = 0; voulu = null; affiche = 0; etat = 'manuel'; guide = ''; aligner(false); montrer();
     ecrire(b.manuel, '', raison); reste.textContent = b.nordHaut;
   }
+  // Trois traits et une phrase : ce que vaut la mesure, et pourquoi. Redite au plus une fois par seconde, sauf si le champ se trouble
+  function evaluer(e, l) {
+    const p = e.webkitCompassAccuracy, r = typeof e.webkitCompassHeading === 'number' ? (e.alpha == null ? null : tour(-e.alpha)) : relatif, c = confiance.mesurer({ cap: l.cap, relatif: r, precision: typeof p === 'number' && p >= 0 ? p : null, horizontale, t: performance.now() });
+    const k = c.niveau + c.raison + (c.n ?? ''); if (k === sure?.k || c.raison !== 'perturbe' && sure?.raison !== 'perturbe' && performance.now() - dite < 1000) return; sure = { ...c, k }; dite = performance.now();
+    jauge.hidden = false; jauge.dataset.n = c.niveau; jauge.innerHTML = `<i aria-hidden="true"></i><b>${esc(dire(b.confiance, { v: b[c.niveau] }))}</b>${c.raison === 'perturbe' ? '' : `<span>${isoler(esc(dire(b[c.raison], { n: ch(c.n ?? 0) })))}</span>`}`;
+    if (c.raison === 'perturbe') { guide = ''; aligner(false); }
+  }
+  const oublier = () => { confiance.vider(); sure = null; dite = 0; relatif = null; jauge.hidden = true; };
   function placer(l) {
-    lieu = l; const c = champ(l.lat, l.lng); declinaison = c.declinaison; faible = c.horizontale < 6000;                       // près des pôles magnétiques, aucune boussole n'est sûre
+    lieu = l; const c = champ(l.lat, l.lng); declinaison = c.declinaison; horizontale = c.horizontale; faible = c.horizontale < 6000;                       // près des pôles magnétiques, aucune boussole n'est sûre
     const deg = ch(Math.round(l.cap) % 360); scene.setAttribute('aria-label', `${p.qibla} ${deg}°`); volume?.viser(l.cap); graver?.();
     $('.qibla-info').innerHTML = `<div class="qibla-bearing">${isoler(deg + '°')} ${esc(p.points[Math.round(l.cap / 45) % 8])}</div><div class="qibla-nord">${esc(b.nordVrai)}</div><div class="qibla-ville">${esc(dire(b.ville, { v: l.ville }))}</div><div class="qibla-dist">${esc(p.dist)}${N.deuxPoints(langue)}${esc(N.nombre(langue, l.km, { style: 'unit', unit: 'kilometer' }))}</div>`;
     if (actif && !faible) montrer(); else if (actif) { arreter(); manuel(b.unavail); } else manuel();
@@ -126,17 +163,18 @@ export function creerBoussole(hote, { langue, L }) {
     image = 0; if (mort || !actif || voulu === null) return;
     const dt = Math.min(100, t - (avant || t - 16)); avant = t; const d = court(voulu - affiche);
     affiche = tour(affiche + d * (1 - Math.exp(-dt / 110))); montrer();
-    const ecart = court(lieu.cap - affiche), g = consigne(ecart, guide), n = isoler(dire(b.turn, { n: ch(Math.round(Math.abs(ecart))) }));
-    if (g !== guide || etat !== 'sur') { guide = g; etat = 'sur'; aligner(g === 'aligned'); ecrire(b[g], g === 'aligned' ? 'ok' : ''); if (g === 'aligned' && performance.now() - vibre > 1500) { vibre = performance.now(); navigator.vibrate?.(VIBRATION); } }      // à chaque fois qu'on tombe sur la Qibla
+    const ecart = court(lieu.cap - affiche), g = sure?.raison === 'perturbe' ? 'perturbe' : consigne(ecart, guide), n = isoler(dire(b.turn, { n: ch(Math.round(Math.abs(ecart))) }));
+    if (g !== guide || etat !== 'sur') { guide = g; etat = 'sur'; aligner(g === 'aligned'); ecrire(b[g], g === 'aligned' ? 'ok' : g === 'perturbe' ? 'err' : ''); if (g === 'aligned' && performance.now() - vibre > 1500) { vibre = performance.now(); navigator.vibrate?.(VIBRATION); } }      // à chaque fois qu'on tombe sur la Qibla
     if (reste.textContent !== n) reste.textContent = n;
     if (Math.abs(court(voulu - affiche)) > .03) image = requestAnimationFrame(suivre); else avant = 0;
   }
   function capteur(e) {
-    if (!actif) return; const l = lireCap(e, screen.orientation?.angle ?? window.orientation ?? 0, etat); if (!l) return;
+    if (!actif) return; if (e.absolute !== true && e.alpha != null && typeof e.webkitCompassHeading !== 'number') relatif = capRepere(e, screen.orientation?.angle ?? window.orientation ?? 0);
+    const l = lireCap(e, screen.orientation?.angle ?? window.orientation ?? 0, etat); if (!l) return;
     if (!recu) { recu = true; clearTimeout(attente); }
     if (!calme.matches) volume?.incliner((e.gamma ?? 0) / 45, (e.beta ?? 0) / 45);
     if (l.etat !== 'sur') { if (etat !== l.etat) { etat = l.etat; guide = ''; voulu = null; aligner(false); ecrire(b[l.etat], 'err'); reste.textContent = ''; } return; }
-    const vrai = tour(l.cap + declinaison); if (voulu === null) { avant = 0; affiche = vrai; montrer(); }                     // première mesure : le cadran se place d'un coup, sans tour inutile
+    evaluer(e, l); const vrai = tour(l.cap + declinaison); if (voulu === null) { avant = 0; affiche = vrai; montrer(); }                     // première mesure : le cadran se place d'un coup, sans tour inutile
     voulu = vrai;
     if (!image) image = requestAnimationFrame(suivre);
   }
@@ -147,12 +185,12 @@ export function creerBoussole(hote, { langue, L }) {
       try { if (await DeviceOrientationEvent.requestPermission() !== 'granted') return manuel(b.denied); } catch (e) { return manuel(isSecureContext ? b.denied : b.https); }
       if (mort) return;
     } else if (!isSecureContext) return manuel(b.https);
-    actif = true; recu = false; etat = 'attente'; guide = ''; vibre = -1e9; ecrire(b.active); reste.textContent = b.conseil; bouton.textContent = b.stop; bouton.classList.add('discret'); scene.classList.add('guide'); lacher(); volume?.reposer(true);
+    oublier(); actif = true; recu = false; etat = 'attente'; guide = ''; vibre = -1e9; ecrire(b.active); reste.textContent = b.conseil; bouton.textContent = b.stop; bouton.classList.add('discret'); scene.classList.add('guide'); lacher(); volume?.reposer(true);
     addEventListener('deviceorientationabsolute', capteur, true); addEventListener('deviceorientation', capteur, true);
     attente = setTimeout(() => { if (!recu && actif) { arreter(); manuel(b.unavail); } }, 3000);
   }
   function arreter() {
-    actif = false; clearTimeout(attente); cancelAnimationFrame(image); image = 0;
+    actif = false; oublier(); clearTimeout(attente); cancelAnimationFrame(image); image = 0;
     removeEventListener('deviceorientationabsolute', capteur, true); removeEventListener('deviceorientation', capteur, true);
     bouton.textContent = '🧭 ' + b.activate; bouton.classList.remove('discret'); scene.classList.remove('guide');
   }
