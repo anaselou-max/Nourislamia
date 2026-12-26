@@ -14,7 +14,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 007 appliquées (006, prêches, et 007, limites, le 26/12/2026).
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 008 appliquées (006, prêches, 007, limites, et 008, mémorisation, le 26/12/2026).
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
@@ -59,9 +59,9 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Écoute (demande du 25/12/2026, en ligne depuis le 26/12/2026) : « Écouter ce verset », mini-lecteur, trois lectures (arabe, traduction, arabe puis traduction), « Pause après chaque verset ». L'arabe est toujours Al-Husary, enregistrement authentique : aucune synthèse ni imitation. La traduction entendue est celle affichée, même édition et même version, sinon le lecteur le dit. L'ourdou a deux choix : Junagarhi, sans voix, et Jalandhari avec voix, ajouté et gardé à sa demande ; son texte est lu en direct, jamais copié dans ce dépôt. La traduction suit toujours la langue de l'app ; un autre choix ne vaut que tant que cette langue ne change pas (demande du 26/12/2026). Sources, manques et contrôles : partie « Écoute » de `assets/coran/LISEZMOI.md`. Aucun essai sur un vrai téléphone n'a été rapporté.
 
 ## Mémoriser
-- Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. En attente de son accord : pas encore en ligne.
+- Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.
 - Écouter Al-Husary, réciter avec des mots cachés, réciter de mémoire, enchaîner avec le verset d'avant, se juger. Révisions à 1, 3, 7, 14, 30 puis 60 jours. Ni IA, ni chronomètre, ni points, ni série. L'app n'écoute pas la récitation, et le dit.
-- La progression reste sur l'appareil ; elle ne va dans le compte que si la personne l'active, car l'accord du compte ne parle que des recherches, dossiers et réglages. `supabase/008_memoire.sql` est à appliquer avant la mise en ligne, avec son accord.
+- La progression reste sur l'appareil ; elle ne va dans le compte que si la personne l'active, car l'accord du compte ne parle que des recherches, dossiers et réglages. La migration `008_memoire.sql` est appliquée. La sauvegarde n'a été essayée qu'en simulation, et le son jamais sur un vrai téléphone.
 - Textes des 20 langues écrits par IA, sans relecture humaine.
 
 ## Apprendre l'arabe
