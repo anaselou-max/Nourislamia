@@ -279,7 +279,7 @@ const Parcours = window.Parcours = (() => {
     // Les pas d'avant le rechargement, s'ils correspondent encore à l'historique
     gardes(){ try{ const l = JSON.parse(sessionStorage.getItem(CLE)) || []; return l.length===reel() ? l : []; }catch(e){ return []; } },
     bouton: (texte,attributs) => `<button type="button" class="nr" ${attributs}>${Parcours.dedans(texte)}</button>`,
-    dedans: texte => `<i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></i><span>${texte}</span>`
+    dedans: texte => `<i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 12H4M9.6 6.4C8.3 9 6.4 11 4 12c2.4 1 4.3 3 5.6 5.6"/></svg></i><span>${texte}</span>`
   };
 })();
 /*</parcours>*/
