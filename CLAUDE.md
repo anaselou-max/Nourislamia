@@ -29,6 +29,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Règles de sécurité du navigateur dans `vercel.json` ; leurs empreintes sont calculées par `construire.mjs`, à relancer après tout changement d'un script de `index.html`.
 - `sw.js` : réseau d'abord, copie sinon. L'app s'installe ; le Coran (avec la traduction choisie) et les guides s'ouvrent sans connexion après une première ouverture. Jamais les réponses, le compte ni les voix.
 - « Taille du texte » dans la colonne : trois tailles, gardées sur l'appareil. Une nouvelle taille de texte à lire s'écrit en `rem`, jamais en `px`.
+- Clavier et lecteur d'écran : `fond()` (`index.html`) rend inactif ce qui est derrière une fiche ou la colonne, Échap recule d'un pas, l'arrivée d'une réponse est annoncée (`#annonce`). Aucun essai avec un vrai lecteur d'écran.
 - `supabase/007_limites.sql` (place maximale par compte) : écrite et essayée, **pas encore appliquée**.
 
 ## Les langues

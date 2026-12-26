@@ -74,9 +74,9 @@
   </div>
 </aside>
 
-<div class="main">
+<main class="main">
   <div class="topbar">
-    <button class="menu-btn" id="menuBtn" data-action="openSidebar" aria-label="Ouvrir le menu">
+    <button class="menu-btn" id="menuBtn" data-action="openSidebar" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
     </button>
     <button type="button" class="nr" id="retourBtn" data-action="retour" aria-label="Retour" hidden></button>
@@ -102,7 +102,7 @@
           <img src="assets/moucharabieh.webp" alt="" fetchpriority="high" decoding="async">
         </picture>
         <div class="stage-text">
-          <div class="w-brand">Nour <span class="hl">Islamia</span></div>
+          <h1 class="w-brand">Nour <span class="hl">Islamia</span></h1>
           <div class="w-ar" id="tWAr">عِلْم — le savoir authentique</div>
         </div>
       </div>
@@ -140,13 +140,13 @@
       </div>
     </div>
   </div>
-</div>
+</main>
 
 <div class="overlay" id="overlay" data-action="closeModalOut">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-hdr">
       <button type="button" class="nr" id="mRetour" data-action="retour" aria-label="Retour"></button>
-      <span class="modal-title" id="modalTitle"></span>
+      <h2 class="modal-title" id="modalTitle" tabindex="-1"></h2>
       <button class="modal-close" data-action="closeModal" id="tMClose">✕ Fermer</button>
     </div>
     <p class="modal-desc" id="modalDesc"></p>
@@ -155,6 +155,7 @@
 </div>
 
 <div class="toast" id="toast" role="status"></div>
+<div class="annonce" id="annonce" role="status"></div>
 
 <!-- Registre des langues : copie de langues.js, écrite par outils/langues/construire.mjs -->
 <script>
@@ -372,7 +373,7 @@ function renderLangue(){
   $('lgLong').textContent = R[ici].nom;
   $('lgCourt').textContent = N.court(ici);
   $('lgLong').lang = $('lgCourt').lang = ici;
-  $('lgBtn').setAttribute('aria-label', L.langL+N.deuxPoints(ici)+R[ici].nom);
+  $('lgBtn').setAttribute('aria-label', L.langL+N.deuxPoints(ici)+R[ici].nom+" ("+$("lgCourt").textContent+")");
   $('lgMenu').setAttribute('aria-label', L.langL);
   $('lgMenu').classList.toggle('longue',longue);
   // Liste longue : la langue en cours d'abord, puis l'ordre alphabétique des noms
@@ -423,7 +424,7 @@ function render(){
   for(const id of ['retourBtn','mRetour']) { $(id).innerHTML = Parcours.dedans(esc(L.retour)); $(id).setAttribute('aria-label',L.retour); }
   $('tDesc').innerHTML = L.desc;
   $('menuBtn').setAttribute('aria-label',L.ouvrirMenu); $('clrBtn').setAttribute('aria-label',L.effacer); $('sendBtn').setAttribute('aria-label',L.envoyer);
-  qi.placeholder = L.ph; sensSaisie();
+  qi.placeholder = L.ph; qi.setAttribute('aria-label',L.ph); sensSaisie();
   renderCats(); renderMini(); renderCaps(); renderSugs(); compteur();
   msgs.querySelectorAll('.m-ai').forEach(habillerBulle);
   if(window.renderFolders){renderFolders();renderRecents()} // bibliotheque.js
@@ -476,6 +477,8 @@ function menuCoran(ou){ entrer('coran',{ou}); }
 function menuRites(){ entrer('rites'); }
 function menuArabe(){ entrer('arabe'); }
 function menuImam(){ entrer('imam'); }      // préparer et lire le prêche du vendredi
+// Le cuir du livre, la photographie la plus lourde, part dès l'ouverture de la colonne : le Coran s'ouvre plus vite
+let cuir; const preparerLivre = () => { if(cuir||navigator.connection?.saveData) return; cuir = new Image(); cuir.fetchPriority = 'low'; cuir.src = 'assets/livre/plat.webp'; };
 const preparerImam = () => moduleImam().then(m=>m.preparer(APP.lang)).catch(()=>{});
 for(const zone of [$('catWrap'),$('modalBody')]) zone.addEventListener('pointerover', e => {
   if(e.target.closest('[data-action=menuCoran]')) moduleCoran().then(m => m.preparer(APP.lang)).catch(() => {});
@@ -508,14 +511,30 @@ function fiche(dessine, d, {cle,remplace}={}){
   f.pas = Parcours.ouvrir({d,defaire(){ fiches.pop(); if(fiches.length) montrerFiche(fiches.at(-1),true); else cacherFiches(); }});
   fiches.push(f); return montrerFiche(f);
 }
+// Un écran posé devant : ce qui est derrière ne répond plus, ni au clavier ni au lecteur d'écran. Refermé, le clavier retrouve sa place
+const TELEPHONE = matchMedia('(max-width:768px)');
+let tenus = [], avant = null;
+function fond(){
+  const fiche = $('overlay').classList.contains('open'), menu = !fiche && TELEPHONE.matches && $('sidebar').classList.contains('open');
+  const veut = [...(fiche||menu?[document.querySelector('main')]:[]), ...(fiche?[$('sidebar')]:[])], libre = !tenus.length;
+  if(libre && veut.length) avant = document.activeElement;
+  tenus.filter(e=>!veut.includes(e)).forEach(e=>{ e.inert = false; }); veut.filter(e=>!tenus.includes(e)&&!e.inert).forEach(e=>{ e.inert = true; });
+  tenus = veut; $('menuBtn').setAttribute('aria-expanded',menu);
+  if(fiche||menu){ const z = $(fiche?'overlay':'sidebar'); if(!z.contains(document.activeElement)) (fiche?$('modalTitle'):z.querySelector('button')).focus({preventScroll:true}); }
+  else if(!libre && avant){ const a = avant; avant = null; const ici = document.activeElement; if((ici===document.body||ici.closest('#sidebar,#overlay')) && a.isConnected && a!==qi && !a.closest('[inert]') && a.getClientRects().length) a.focus({preventScroll:true}); }
+}
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape'||e.defaultPrevented||!tenus.length||$(tenus.length>1?'overlay':'sidebar').inert||document.querySelector('#accOverlay.open')) return;
+  e.preventDefault(); Parcours.reculer();
+});
 async function montrerFiche(f, retour){
-  cacherFiches(); $('overlay').classList.add('open');
+  cacherFiches(true); $('overlay').classList.add('open'); fond();
   await f.dessine(); if(fiches.at(-1)===f) zoneFiche.scrollTop = retour ? f.y : 0;
 }
-function cacherFiches(){
+function cacherFiches(suite){
   tourEcran++;
   if(fermerEcran){fermerEcran();fermerEcran=null;}         // arrête la boussole
-  $('overlay').classList.remove('open');
+  $('overlay').classList.remove('open'); if(!suite) fond();
 }
 async function ecran(titre, desc, faire){
   const moi = ++tourEcran, corps = $('modalBody'), langue = APP.lang;
@@ -591,7 +610,7 @@ function renderCaps(){
     </button>`).join('');
 }
 function renderSugs(){
-  const grille = n=>`<div class="sug-sec" role="heading" aria-level="3">${esc(L['sec'+n])}</div><div class="sugs">${L.sugs.filter(s=>s.s===n).map(s=>`<button class="sug" data-action="showTopic" data-arg="${s.k}" data-q="${encodeURIComponent(s.t)}"><span class="sug-e">${s.e}</span><span class="sug-t">${esc(s.t)}</span></button>`).join('')}</div>`;
+  const grille = n=>`<div class="sug-sec" role="heading" aria-level="2">${esc(L['sec'+n])}</div><div class="sugs">${L.sugs.filter(s=>s.s===n).map(s=>`<button class="sug" data-action="showTopic" data-arg="${s.k}" data-q="${encodeURIComponent(s.t)}"><span class="sug-e">${s.e}</span><span class="sug-t">${esc(s.t)}</span></button>`).join('')}</div>`;
   $('sugContent').innerHTML = grille(1)+grille(2)+grille(3);
 }
 
@@ -787,7 +806,7 @@ async function send(){
   addRecent(q);
   APP.hist.push({role:'user',content:rubrique?`[${L.cats[rubrique]}]\n\n${q}`:q});
   if(APP.hist.length>12)APP.hist=APP.hist.slice(-12);
-  clearQ();addLoader();
+  clearQ();addLoader();$('annonce').textContent=L.attente;
   let d=null;
   try{
     const b={q,r:'',l:lang,t:Date.now(),tr:{},encours:true};
@@ -797,13 +816,13 @@ async function send(){
     });
     b.encours=false;b.usage=usage;
     ecrireBulle(d);habillerBulle(d);scrollBot();
-    notifyDone(texte);
+    notifyDone(texte);$('annonce').textContent=L.prete;
     APP.hist.push({role:'assistant',content:texte});
     garderReponse(b);
     APP.tokens+=(usage.input_tokens||0)+(usage.output_tokens||0);
     APP.exch++;
     compteur();
-  }catch(e){rmLoader();addErr(e.dire||L.compte.eNet);}
+  }catch(e){rmLoader();addErr(e.dire||L.compte.eNet);$('annonce').textContent=e.dire||L.compte.eNet;}
   APP.busy=false;sendBtn.disabled=false;qi.focus();
 }
 
@@ -893,10 +912,10 @@ function newChat(){
   qi.focus();
 }
 let pasMenu = null;
-function openSidebar(){$('sidebar').classList.add('open');$('sOverlay').classList.add('open');if(!Parcours.a(pasMenu))pasMenu=Parcours.ouvrir({d:{k:'menu'},defaire:closeSidebar,retour:revoirMenu});preparerImam()}
+function openSidebar(){$('sidebar').classList.add('open');$('sOverlay').classList.add('open');if(!Parcours.a(pasMenu))pasMenu=Parcours.ouvrir({d:{k:'menu'},defaire:closeSidebar,retour:revoirMenu});fond();preparerImam();preparerLivre()}
 // En sortant de ce qu'on a ouvert depuis la colonne, on la retrouve, déjà en place et au même endroit
 function revoirMenu(){ const s=$('sidebar'); if(s.classList.contains('open')) return; s.style.transition='none'; openSidebar(); requestAnimationFrame(()=>requestAnimationFrame(()=>{ s.style.transition=''; })); }
-function closeSidebar(){$('sidebar').classList.remove('open');$('sOverlay').classList.remove('open');
+function closeSidebar(){$('sidebar').classList.remove('open');$('sOverlay').classList.remove('open');fond();
   // Son pas reste dessous si un écran s'ouvre dans la foulée ; sinon elle est vraiment fermée
   queueMicrotask(()=>{ if(Parcours.dernier(pasMenu)&&!$('sidebar').classList.contains('open')) Parcours.retirer(pasMenu); });
 }
@@ -1012,7 +1031,7 @@ globalThis.nourHorsLigne = async (chemins=[]) => {
   if(!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol)||navigator.connection?.saveData) return;
   const ici = new URL('./',location.href).href, lus = performance.getEntriesByType('resource').map(r=>r.name).filter(u=>u.startsWith(ici)&&!/\/(api|assets\/arabe\/voix)\//.test(u));
   try{ await navigator.serviceWorker.register('sw.js'); const sw=(await navigator.serviceWorker.ready).active;
-    const deja=!!navigator.serviceWorker.controller; sw.postMessage({ garder:[...new Set([...(deja?[]:[ici,...lus]),...chemins.map(c=>new URL(c,ici).href)])] });
+    const deja=nourHorsLigne.fait; nourHorsLigne.fait=true; sw.postMessage({ garder:[...new Set([...(deja?[]:[ici,...lus]),...chemins.map(c=>new URL(c,ici).href)])] });
   }catch(e){}
 };
 addEventListener('load',()=>setTimeout(()=>nourHorsLigne(),4000));

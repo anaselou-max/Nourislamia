@@ -43,7 +43,7 @@
 .hj:not(.ouvert) .cr-haut{background:linear-gradient(rgba(239,233,220,.5),transparent)}
 .hj .cr-haut,.hj .cr-haut svg,.hj .cr-ou span{transition:color .4s}
 .hj.nuit:not(.lu) .cr-haut{color:#F6F1E3}
-.hj.nuit:not(.lu) .cr-haut svg,.hj.nuit:not(.lu) .cr-ou span{color:#E6D09A}
+.hj.nuit:not(.lu) .cr-haut svg,.hj.nuit:not(.lu) .cr-ou span{color:#E6D09A}.hj.nuit:not(.lu) .cr-ou span{text-shadow:0 0 4px rgba(0,0,0,.7)}
 .hj.lu .cr-haut{background:var(--lisse);box-shadow:0 1px var(--line)}
 .hj:not(.ouvert) .hj-liste{visibility:hidden}
 
@@ -228,7 +228,7 @@
 /* ── Écran large : la feuille occupe un côté sur toute la hauteur ── */
 .hj.large .cr-haut{inset-inline-end:auto;width:var(--col);min-height:64px;padding:10px 14px;justify-content:space-between;background:none}
 .hj.large.ouvert .cr-haut{background:var(--papier);box-shadow:none;color:var(--ink)}
-.hj.large.nuit.ouvert .cr-haut svg{color:var(--accent)}.hj.large.nuit.ouvert .cr-ou span{color:#465653}
+.hj.large.nuit.ouvert .cr-haut svg{color:var(--accent)}.hj.large.nuit.ouvert .cr-ou span{color:#2C3835;text-shadow:none}
 .hj.large .cr-liste{margin:0}
 .hj.large .cr-ou{position:absolute;left:50%;bottom:10px;flex:none;justify-items:center;max-width:calc(100% - 240px);margin:0;transform:translateX(-50%)}
 .cr.hj.large.panneau[dir] .cr-ou{left:50%}
