@@ -157,7 +157,7 @@ const enTexte = p => TOUTES.map(s => `@${s}\n${p.corps[s].map(b => (b.k === 'tex
 
 // ── CONTRÔLE INDÉPENDANT ── une autre lecture, qui ne sait pas qui a écrit et n'a qu'un but : trouver l'erreur
 export async function relire(p, refs, signal) {
-  const { nom } = await langueDe(p.lang), preuves = citations(p).filter(b => refs[cle(b)]).map(b => (b.k === 'v' ? fiche(refs[cle(b)], p.lang) : ficheH(refs[cle(b)]) + (b.sens ? `\n   Traduction écrite dans le prêche : ${b.sens}` : ''))).join('\n');
+  const { nom } = await langueDe(p.lang), F = await formules(), preuves = citations(p).filter(b => refs[cle(b)] || b.k === 'd' && F.formules[b.ref]).map(b => (b.k === 'd' ? `[[d:${b.ref}]] (invocation du Prophète ﷺ, texte et source contrôlés) ${F.formules[b.ref].t}` : b.k === 'v' ? fiche(refs[cle(b)], p.lang) : ficheH(refs[cle(b)]) + (b.sens ? `\n   Traduction écrite dans le prêche : ${b.sens}` : ''))).join('\n');
   const r = await structure({
     output_config: { effort: 'high' }, system: `Tu contrôles un prêche du vendredi avant qu'un imam ne le relise. Tu ne l'as pas écrit et tu ne cherches pas à l'approuver : tu cherches ce qui est faux, douteux ou mal attribué. Les textes des versets et des hadiths sont exacts, ils viennent de fichiers contrôlés ; ce que tu juges, c'est tout ce qui est écrit autour.
 
