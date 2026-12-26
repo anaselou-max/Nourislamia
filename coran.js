@@ -58,7 +58,7 @@ const unefois = (cle, faire) => (prets[cle] ||= faire().catch(e => { delete pret
 const donnees = () => unefois('index', async () => { index = await lire('index.json'); let n = 0; debuts = index.sourates.map(s => (n += s.v) - s.v); });
 // Les enregistrements contrôlés. Sans ce fichier, le livre se lit comme avant, sans bouton d'écoute.
 let voix = null;
-const sons = () => unefois('sons', async () => { voix = await lire('voix.json'); ajouterDirectes(); });
+const sons = () => unefois('sons', async () => { const [v] = await Promise.all([lire('voix.json'), donnees()]); voix = v; ajouterDirectes(); });   // le sommaire d'abord : ses éditions reçoivent celles des voix
 const ajouterDirectes = () => { for (const [l, e] of Object.entries(voix?.directes || {})) index.traductions[l] = e; };
 // Une édition « directe » (voix.json) n'est pas rangée ici : son texte est demandé à son éditeur, page par page, et gardé le temps de la lecture seulement
 const langueEd = l => index.traductions[l]?.langue || l, directes = new Map();

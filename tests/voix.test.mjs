@@ -48,3 +48,7 @@ test('le registre : l\'édition exacte affichée, sa version, une source, et rie
 test('une édition lue en direct n\'est jamais rangée dans le dépôt, et ne remplace pas l\'édition de la langue', () => {
   const d = voix.directes['ur-jalandhari']; assert.equal(d.ressource, 234); assert.equal(d.langue, 'ur'); assert.ok(d.nom && d.source && d.lien.includes('{s}')); assert.ok(!index.traductions['ur-jalandhari'] && !index.empreintes['ur-jalandhari']); assert.equal(index.traductions.ur.cle, 'urdu_junagarhi');
 });
+test('les éditions lues en direct attendent le sommaire : le registre des voix peut arriver le premier', async () => {
+  const { readFile } = await import('node:fs/promises'), code = await readFile(new URL('../coran.js', import.meta.url), 'utf8');
+  assert.match(code, /const sons = .*Promise\.all\(\[lire\('voix\.json'\), donnees\(\)\]\).*ajouterDirectes\(\)/);
+});
