@@ -51,14 +51,20 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
 
   // ── PARCOURS ── chaque vue, chaque panneau est un pas du parcours commun (index.html)
   function fermer() {
-    if (fini) return; fini = true; ouvert = null; quitterVue(); scene?.dispose(true); scene = null; volumes?.dispose(); volumes = null; atelier?.then(m => setTimeout(() => { if (!ouvert) m.fermerAtelier(); }, 260)).catch(() => {}); Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); removeEventListener('resize', tailler);
+    if (fini) return; fini = true; ouvert = null; quitterVue(); finirEntree(); scene?.dispose(true); scene = null; volumes?.dispose(); volumes = null; atelier?.then(m => setTimeout(() => { if (!ouvert) m.fermerAtelier(); }, 260)).catch(() => {}); Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); removeEventListener('resize', tailler);
     R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); setTimeout(() => R.remove(), 220);
     (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
   }
   const defaire = () => { if (panneau) return fermerPanneau(true); pile.pop(); montrer(true); };
-  const aller = v => { pile.at(-1).y = $('.ap-page')?.scrollTop || 0; pile.push(v); v.pas = Parcours.ouvrir({ d: { s: 1, x: dit(v) }, defaire }); montrer(); };
+  const aller = v => { pile.at(-1).y = $('.ap-page')?.scrollTop || 0; pile.push(v); v.pas = Parcours.ouvrir({ d: { s: 1, x: dit(v) }, defaire }); return montrer(); };
   const dit = v => ({ v: v.v, id: v.id, p: v.p, q: v.q, f: v.f });
-  function quitterVue() { arret?.abort(); arret = null; scene?.reposer(); lecteur?.finir(); lecteur = null; if (panneau) { Parcours.retirer(panneau.pas); fermerPanneau(true); } }
+  // On entre dans le livre : la page de lecture se prépare sous la scène, portée par le papier, puis reste seule. Un appui presse le mouvement.
+  let entre = null; const finirEntree = () => { if (entre?.fermer) { const e = entre; entre = null; e.fermer(); } R.classList.remove('lv-entre'); R.style.removeProperty('--entre'); };
+  async function entrerDans(id) {
+    const s = scene, e = s?.entrer(id); if (!e) return aller({ v: 'lire', id }); R.classList.add('lv-entre'); entre = 'part'; const pas = aller({ v: 'lire', id }), moi = dessin; entre = e;
+    await pas; if (entre !== e || moi !== dessin) return; e.poser($('.ap-page')); await e.fini; if (entre !== e) return; finirEntree(); s.reposer();
+  }
+  function quitterVue() { arret?.abort(); arret = null; if (entre === 'part') entre = null; else { finirEntree(); scene?.reposer(); } lecteur?.finir(); lecteur = null; if (panneau) { Parcours.retirer(panneau.pas); fermerPanneau(true); } }
   entree.fermer = fermer; ouvert = x => { if (x) { const [, id, p] = REF_LIVRE.exec(x) || []; if (id) aller({ v: 'lire', id, p }); } };
   addEventListener('keydown', touche, true); addEventListener('resize', tailler);
 
@@ -154,7 +160,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
   async function monter3D(p) {
     const z = tenue.z; if (!relief() || monte === z) return; monte = z;
     try { const [m] = await Promise.all([moteur(), naskh()]); if (fini || tenue?.z !== z || scene) return;
-      scene = m.creerRayons({ zone: z, defile: p, pixels: Math.min(devicePixelRatio || 1, 2), libre: () => { const f = panneau?.nom === 'choisi' && $('.lv-feuille'); return f ? f.offsetTop + $('.lv-panneau').getBoundingClientRect().top - p.getBoundingClientRect().top : 0; }, echec() { scene?.dispose(); scene = null; } }); } catch (e) { console.warn('[bibliothèque] sans relief', e.message); } finally { if (monte === z) monte = null; }
+      scene = m.creerRayons({ zone: z, defile: p, pixels: Math.min(devicePixelRatio || 1, 2), libre: () => { const f = panneau?.nom === 'choisi' && $('.lv-feuille'); return f ? f.offsetTop + $('.lv-panneau').getBoundingClientRect().top - p.getBoundingClientRect().top : 0; }, echec() { finirEntree(); scene?.dispose(); scene = null; } }); } catch (e) { console.warn('[bibliothèque] sans relief', e.message); } finally { if (monte === z) monte = null; }
   }
   // Les livres de la liste, de la fiche et de « Reprendre » pivotent doucement ; sinon leur image reste
   async function animer(z) {
@@ -164,7 +170,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
   function toucherLivre(id, bouton) {
     if (id === 'coran') return lireVerset('');
     if (!scene || !E(id) || !bouton.closest('.lv-rayons')) return aller({ v: 'fiche', id });
-    const o = E(id); scene.sortir(id); panneau_(`<div class="lv-choisi"><h2>${esc(titre(o))}</h2><p class="ap-aide">${esc(auteur(o))}</p>${pastille(o)}<button class="ap-plein" data-lv="ouvrirLivre" data-id="${id}">${esc(o.e === 'complet' ? u.lireEntier : u.lire)}</button><button class="ap-clair" data-lv="edition" data-id="${id}">${esc(u.voirEdition)}</button></div>`, 'choisi', () => scene?.ranger());
+    const o = E(id); scene.sortir(id); F.sommaire(id).then(() => F.tranche(id, 'ar', 0, PAS)).catch(() => {}); panneau_(`<div class="lv-choisi"><h2>${esc(titre(o))}</h2><p class="ap-aide">${esc(auteur(o))}</p>${pastille(o)}<button class="ap-plein" data-lv="ouvrirLivre" data-id="${id}">${esc(o.e === 'complet' ? u.lireEntier : u.lire)}</button><button class="ap-clair" data-lv="edition" data-id="${id}">${esc(u.voirEdition)}</button></div>`, 'choisi', () => scene?.ranger());
   }
 
   // ── LECTEUR ──
@@ -208,7 +214,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
     const renvoi = s => (s[2]?.v ? `<p class="ap-aide"><button class="ap-lien" data-lv="saut" data-p="${esc(s[2].v)}">${dire(u.avec, { n: `\u2066${ch(s[2].v)}\u2069` })}</button></p>` : '');
     const divergent = l => new Set(l.map(([, j]) => (/da.?if|weak|munkar|mawdu|maudu|shadh/i.test(j) ? 'f' : 'b'))).size > 1;
     const ici = () => { const h = p.getBoundingClientRect(), l = [...T.children]; return (r().mode === 'pages' ? l.find(e => { const q = e.getClientRects(); return [...q].some(c => c.right > h.left + 8 && c.left < h.right - 8); }) : l.find(e => e.getBoundingClientRect().bottom > h.top + 60)) || l[0]; };
-    function retenir() { const e = ici(); if (!e || !lecteur) return; let q = e; while (q && /^[cl]/.test(q.dataset.id)) q = q.nextElementSibling; const ref = (q || e).dataset.id; if (v.p !== ref) { v.p = ref; if (v.pas) { v.pas.d.x = dit(v); Parcours.noter(); } else if (entree.pas.d) { entree.pas.d.ou = `${v.id}/${ref}`; Parcours.noter(); } } colle = +(q || e).dataset.i; G.lu(v.id, ref, (colle + 1) / x.n); chapitre(colle); }
+    function retenir() { if (R.classList.contains('lv-entre')) { minuterie = setTimeout(retenir, 400); return; } const e = ici(); if (!e || !lecteur) return; let q = e; while (q && /^[cl]/.test(q.dataset.id)) q = q.nextElementSibling; const ref = (q || e).dataset.id; if (v.p !== ref) { v.p = ref; if (v.pas) { v.pas.d.x = dit(v); Parcours.noter(); } else if (entree.pas.d) { entree.pas.d.ou = `${v.id}/${ref}`; Parcours.noter(); } } colle = +(q || e).dataset.i; G.lu(v.id, ref, (colle + 1) / x.n); chapitre(colle); }
     function chapitre(i) { const t = x.toc.findLast(y => y[1] <= i); const z = $('.lv-chap'); if (z && t) z.innerHTML = `${ecritureArabe}${esc(t[0])}</span> · ${ch(Math.max(1, Math.round((i + 1) / x.n * 100)))} %`; }
     async function etendre(vers) {
       if (plein) return; plein = true;
@@ -281,7 +287,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
     fermer, reculer: () => Parcours.reculer(), encore: () => R.encore?.(), fermerPanneau: () => fermerPanneau(), nour: () => aller({ v: 'nour' }), livre: b => toucherLivre(b.dataset.id, b), edition: b => { const id = b.dataset.id || lecteur?.v.id; fermerPanneau(); aller({ v: 'fiche', id }); },
     reprendre: () => { const x = G.lire().lus.find(x => E(x.id)); aller({ v: 'lire', id: x.id, p: x.p, vise: '' }); }, vue: b => { G.regler({ vue: b.dataset.k }); R.querySelectorAll('[data-lv=vue]').forEach(x => x.setAttribute('aria-pressed', x === b)); corps(pile.at(-1)); }, filtre: b => { const v = pile.at(-1); v.f = b.dataset.k; if (v.pas) { v.pas.d.x = dit(v); } corps(v); $(`[data-lv=filtre][data-k=${v.f}]`)?.focus({ preventScroll: true }); },
     textes: () => { const v = pile.at(-1); dansLesTextes(v.q.trim(), PETITS.filter(E).map(id => [id, !/[\u0600-\u06ff]/.test(v.q) && E(id).l[langue] ? langue : 'ar']), $('.lv-trouve'), 'ouvrir'); }, stop: () => arret?.abort(),
-    ouvrir: b => { if (panneau) fermerPanneau(); aller({ v: 'lire', id: b.dataset.id, p: b.dataset.p, q: b.dataset.q }); }, async ouvrirLivre(b) { const id = b.dataset.id, s = scene; if (panneau) panneau.apres = null; fermerPanneau(); if (s) await s.ouvrir(id, G.lire().lus.find(x => x.id === id)?.part || 0).catch(() => {}); if (!fini) aller({ v: 'lire', id }); },
+    ouvrir: b => { if (panneau) fermerPanneau(); aller({ v: 'lire', id: b.dataset.id, p: b.dataset.p, q: b.dataset.q }); }, ouvrirLivre(b) { if (panneau) panneau.apres = null; fermerPanneau(); return entrerDans(b.dataset.id); },
     avant: () => lecteur.tourner(-1), apres: () => lecteur.tourner(1), sommaire: () => panneaux.sommaire(), chercher: () => panneaux.chercher(lecteur.v.q), signets: () => panneaux.signets(), langues: () => panneaux.langues(), affichage: () => panneaux.affichage(), actions: b => panneaux.actions(b.dataset.p),
     traduire: b => lecteur.traduire(+b.dataset.i), verset: b => lireVerset(b.dataset.p), place: b => { const i = +b.dataset.i; fermerPanneau(); lecteur.refaire(i); }, saut: b => { const l = lecteur, p = b.dataset.p; if (b.dataset.q) l.v.q = b.dataset.q; fermerPanneau(); l.aller(p); },
     sous: b => { const { x } = lecteur, n = +b.dataset.n, i = x.toc[n][1], f = x.toc[n + 1]?.[1] ?? x.n, deja = b.nextElementSibling; b.setAttribute('aria-expanded', !deja); if (deja) return deja.remove(); b.insertAdjacentHTML('afterend', `<ol>${x.sous.filter(y => y[1] >= i && y[1] < f && y[0].length > 5).map(([t, j]) => `<li><button data-lv="place" data-i="${j}">${ecritureArabe}${esc(t)}</span></button></li>`).join('')}</ol>`); },
@@ -292,7 +298,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
   // Le livre sorti du rayon s'ouvre d'un second appui, même derrière la feuille
   // Le livre sorti se touche pour l'ouvrir, et se tourne un peu du bout du doigt ; il ne passe jamais par ces gestes seuls, « Lire » reste écrit
   let tourne = null; function surLeLivre(b, q) { const o = panneau?.nom === 'choisi' && b.matches('.lv-fond') && $('.lv-panneau [data-lv=ouvrirLivre]'); if (o && tourne?.vrai) return tourne = null, true; return o && scene?.touche(q.clientX, q.clientY) ? actions.ouvrirLivre(o) || true : null; }
-  R.addEventListener('pointerdown', q => { tourne = panneau?.nom === 'choisi' && q.target.matches('.lv-fond') && scene?.touche(q.clientX, q.clientY) ? { x: q.clientX } : null; if (tourne) R.setPointerCapture?.(q.pointerId); }); R.addEventListener('pointermove', q => { if (!tourne || !q.buttons) return; const d = q.clientX - tourne.x; if (Math.abs(d) > 8) tourne.vrai = true; if (tourne.vrai) scene?.tourner(d / 260); });
+  R.addEventListener('pointerdown', q => { if (entre?.hater && q.target.closest('.lv-sortie')) entre.hater(); tourne = panneau?.nom === 'choisi' && q.target.matches('.lv-fond') && scene?.touche(q.clientX, q.clientY) ? { x: q.clientX } : null; if (tourne) R.setPointerCapture?.(q.pointerId); }); R.addEventListener('pointermove', q => { if (!tourne || !q.buttons) return; const d = q.clientX - tourne.x; if (Math.abs(d) > 8) tourne.vrai = true; if (tourne.vrai) scene?.tourner(d / 260); });
   R.addEventListener('click', q => { const b = q.target.closest('[data-lv]'); if (b && R.contains(b) && !b.disabled) { q.preventDefault(); Promise.resolve(surLeLivre(b, q) || actions[b.dataset.lv]?.(b, q)).catch(e => { console.error('[bibliothèque]', e); toast(e.code === 'retire' ? u.retire : L.panne); }); } });
   R.addEventListener('input', q => { if (q.target.id !== 'lv-q') return; const v = pile.at(-1); v.q = q.target.value; arret?.abort(); corps(v); });
   R.addEventListener('submit', q => {
