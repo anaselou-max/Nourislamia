@@ -33,7 +33,7 @@ Tests : `node --test`.
 - `assets/supabase-*.js` : la bibliothèque des comptes, copiée du paquet npm officiel, pour ne dépendre d'aucun autre site.
 - `supabase/005_langues.sql` : les langues acceptées par la base. À appliquer avant de publier une langue de plus.
 - `priere.js` : ville, horaires de prière et relèvement de la Qibla.
-- `boussole.js` : lecture des capteurs, guidage, dessin du cadran et version photographique (affichée d'abord, et seule sans 3D). `scene/boussole.js` : la boussole en 3D, compilée dans `assets/boussole.js`. `assets/boussole/travertin-creme.webp` : la pierre, image Higgsfield ; `photo`, `kaaba` et `verre.webp` sont tirées de la scène 3D par `outils/boussole/photo.mjs`, à relancer après chaque changement de la scène.
+- `boussole.js` : lecture des capteurs, guidage, dessin du cadran et version photographique (affichée d'abord, et seule sans 3D). `scene/boussole.js` : la boussole en 3D, compilée dans `assets/boussole.js`. Elle est posée à même le tadelakt de la page (l'ancienne pierre, `travertin-creme.webp`, ne sert plus). `photo`, `kaaba` et `verre.webp` sont tirées de la scène 3D par `outils/boussole/photo.mjs`, à relancer après chaque changement de la scène.
 - `magnetisme.js` : écart entre nord magnétique et nord vrai (WMM2025). **À remplacer fin 2029.**
 - `supabase/001_comptes.sql` : tables `nour_sync_*`, accès limité au propriétaire, suppression de compte.
 

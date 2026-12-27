@@ -595,8 +595,8 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .ptime-row.active .ptime-name::before{content:'';display:inline-block;width:9px;height:9px;margin-inline-end:12px;background:var(--accent);transform:rotate(45deg)}
 .ptime-val{font-variant-numeric:tabular-nums}
 .qibla-block{display:flex;flex-direction:column;padding:0 0 8px;text-align:center;font-family:var(--ui)}
-/* La dalle de travertin remplit toute la scène, d'un bord à l'autre ; l'anneau et l'ombre y tiennent toujours en entier */
-.qibla-scene{position:relative;height:clamp(300px,calc(100svh - 278px),min(500px,124vw));margin:4px -28px 0;overflow:clip;isolation:isolate;background:#D9D0BE;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+/* La boussole est posée à même le tadelakt de l'écran : la scène n'a ni fond ni bord, l'ombre s'y éteint */
+.qibla-scene{position:relative;height:clamp(300px,calc(100svh - 212px),min(540px,132vw));margin:0 -28px;overflow:clip;isolation:isolate;-webkit-mask:linear-gradient(#000 calc(100% - 30px),transparent),linear-gradient(90deg,transparent,#000 14px calc(100% - 14px),transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 calc(100% - 30px),transparent),linear-gradient(90deg,transparent,#000 14px calc(100% - 14px),transparent);mask-composite:intersect;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
 .qibla-scene.tenu{cursor:grabbing}
 .qibla-scene.guide{cursor:auto}
 .qb-plat{position:absolute;left:50%;top:50%;width:1300px;height:1144px;margin:-572px 0 0 -650px;background:url(assets/boussole/photo.webp) center/100% 100%;transform:scale(var(--e,.45));pointer-events:none}
@@ -610,6 +610,7 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .ok .qb-lueur{opacity:1}
 .qb-volume{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;transition:opacity .3s}
 .qibla-scene.volume .qb-volume{opacity:1}
+.qibla-scene.volume .qb-plat{opacity:0;transition:opacity .2s .12s}      /* sans fond opaque, la photographie et son ombre se verraient derrière la 3D */
 .qibla-live{min-height:1.35em;font:600 1.4rem/1.35 var(--kufi);word-spacing:var(--gap);text-wrap:balance}
 .qibla-live.ok{color:var(--accent)}
 .qibla-live.err{font:500 1.05rem/1.5 var(--ui);color:var(--error)}

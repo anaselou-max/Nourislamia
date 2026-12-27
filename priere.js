@@ -160,7 +160,7 @@ export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
   }
   // La boussole vient en premier et reste en place : ni un changement de réglage ni l'arrivée des horaires ne l'interrompent
   function orienter() {
-    if (!vue.querySelector('.qibla-block')) { fond.innerHTML = '<div class="qibla-block"></div><div class="prayer-day"></div>'; ouverte = creerBoussole(fond.firstElementChild, { langue, L }); }
+    if (!vue.querySelector('.qibla-block')) { fond.innerHTML = '<div class="qibla-block"></div><div class="prayer-day"></div>'; fond.firstElementChild.after(vue.querySelector('.loc-search'), liste); ouverte = creerBoussole(fond.firstElementChild, { langue, L }); }      // ville connue : l'écran s'ouvre sur la boussole, la recherche passe dessous
     const { lat, lng, name } = reglages.loc, q = qibla(lat, lng); ouverte.placer({ lat, lng, cap: q.cap, km: q.km, ville: String(name).startsWith('📍') ? `${p.useGeo} (${name.slice(2).trim()})` : nomDe(reglages.loc, L) });
   }
   function peindre(t, enLigne) {
