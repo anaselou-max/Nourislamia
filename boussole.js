@@ -210,10 +210,23 @@ export function creerBoussole(hote, { langue, L }) {
     if (globalThis.nourLeger || navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
     try {
       const m = await import('./assets/boussole.js'); if (mort) return;
-      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); volume?.dispose(); volume = null; } });
+      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); $('.qb-volume').style.display = 'none'; volume?.dispose(); volume = null; } });      // la toile éteinte ne doit pas montrer l'icône d'erreur du navigateur
       volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned'); await v.pret; if (volume !== v) return;
       requestAnimationFrame(() => requestAnimationFrame(() => { if (volume !== v) return; scene.classList.add('volume'); if (!actif) v.entrer(); }));
     } catch (e) { volume?.dispose(); volume = null; }      // pas de 3D : la photographie est déjà là
   })();
   return { placer, arreter() { mort = true; arreter(); veille.disconnect(); volume?.dispose(); volume = null; } };
+}
+
+// ── SUR L'ACCUEIL ── la même boussole en petit, sans la pierre. L'aiguille montre l'angle de la Qibla pour la ville choisie, nord en haut ; elle ne se guide pas ici.
+export const VUE_MINI = { ...VUE, hauteur: 4, largeur: 3.72, centre: .36 };
+export async function vitrine(hote, { cap = 0, langue, L, vu, conserver = false }) {
+  if (!conserver && (globalThis.nourLeger || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.deviceMemory <= 2 || navigator.connection?.saveData)) return null;
+  const ch = s => N.chiffres(langue, s), points = L.priere.points, [m, police] = await Promise.all([import('./assets/boussole.js'), polices(hote, points.join('') + ch('0123456789'))]); if (!hote.isConnected) return null;
+  const toile = document.createElement('canvas'); toile.setAttribute('aria-hidden', 'true'); hote.append(toile); let v = null;
+  const finir = () => { hote.classList.remove('vif'); v?.dispose(); v = null; toile.remove(); };
+  try {
+    v = m.creer(toile, { cadran: dessinerCadran(768, { points, chiffres: ch, police, langue }), goutte: GOUTTE, vue: VUE_MINI, bercer: vu, echec: finir }); v.viser(cap);
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (v) hote.classList.add('vif'); })); return { viser: c => v?.viser(c), reveiller: () => v?.reveiller(), fermer: finir };
+  } catch (e) { finir(); return null; }
 }

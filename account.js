@@ -34,7 +34,7 @@
     STORE.recents = []; STORE.folders = [];
     if (window.oublierAnnulation) oublierAnnulation();
     APP_PRAYER.method = 'MWL'; APP_PRAYER.asr = 'standard'; APP_PRAYER.loc = null;
-    renderRecents(); renderFolders();
+    renderRecents(); renderFolders(); renderPriere();
   }
 
   // La position n'est envoyée qu'arrondie (environ 1 km)
@@ -153,7 +153,7 @@
     if (suivre) localStorage.setItem(K.lang, s.lang);
     setShadow(c);
     STORE.recents = recents; STORE.folders = folders;
-    renderRecents(); renderFolders();
+    renderRecents(); renderFolders(); renderPriere();
     if (suivre && s.lang !== langBefore) setLang(s.lang);
   }
 
