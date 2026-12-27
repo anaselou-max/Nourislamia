@@ -2,6 +2,7 @@
 // Tout se calcule dans le fuseau de la ville choisie, jamais dans celui du téléphone.
 import './langues.js';
 import { creerBoussole } from './boussole.js';
+export { vitrine } from './boussole.js';
 const N = globalThis.NOUR_LANGUES, KAABA = { lat: 21.4225, lng: 39.8262 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -105,7 +106,7 @@ export async function actualiser({ loc, method, asr }) {
 }
 export function prochaine({ loc, method, asr }, langue, L) {
   if (!loc) return null; const jour = horloge(zoneDe(loc)), t = gardes(loc.lat, loc.lng, zoneDe(loc), jour, { method, asr }) || calculer(loc.lat, loc.lng, jour, method, asr), cle = suivanteDe(t, jour.h);
-  return { cle, heure: N.chiffres(langue, afficher(t[cle])), dans: t[cle] === null ? '' : N.dire(langue, L.priere.in, { t: N.duree(langue, Math.round(heure(t[cle] - jour.h) * 60)) }), ville: String(loc.name).startsWith('📍') ? L.priere.useGeo : nomDe(loc, L) };
+  return { cle, heure: N.chiffres(langue, afficher(t[cle])), dans: t[cle] === null ? '' : N.dire(langue, L.priere.in, { t: N.duree(langue, Math.round(heure(t[cle] - jour.h) * 60)) }), cap: qibla(loc.lat, loc.lng).cap, ville: String(loc.name).startsWith('📍') ? L.priere.useGeo : nomDe(loc, L) };
 }
 
 // La recherche d'une ville : la même sur l'écran des horaires et depuis l'accueil

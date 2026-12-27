@@ -112,7 +112,7 @@ function facade(A, B, C, D) {                                           // un pa
 }
 
 // vue : la prise de vue, définie dans boussole.js pour que la version photographique tombe exactement au même endroit
-export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE }, calme = false, conserver = false, echec }) {
+export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE }, calme = false, conserver = false, bercer = null, echec }) {
   const rendu = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance', failIfMajorPerformanceCaveat: !conserver, preserveDrawingBuffer: conserver });
   rendu.setClearColor(0, 0); rendu.toneMapping = NeutralToneMapping; rendu.toneMappingExposure = .86; rendu.shadowMap.enabled = true; rendu.shadowMap.type = PCFShadowMap;
   const fin = Math.min(8, rendu.capabilities.getMaxAnisotropy()), scene = new Scene(), cam = new PerspectiveCamera(FOV, 1, 1, 30), jetables = [], poses = [];
@@ -220,6 +220,8 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
   const soleil = new DirectionalLight(0xFFFCF6, 3.3); soleil.position.copy(JOUR).multiplyScalar(5); soleil.castShadow = true;
   Object.assign(soleil.shadow.camera, { left: -1.25, right: 1.25, top: 1.25, bottom: -1.25, near: 3, far: 7 }); soleil.shadow.mapSize.set(1024, 1024); soleil.shadow.radius = 3; soleil.shadow.normalBias = .01; soleil.shadow.bias = -.0006; scene.add(soleil);
 
+  if (bercer) { roche.visible = false; rendu.shadowMap.autoUpdate = false; rendu.shadowMap.needsUpdate = true; }      // sur l'accueil : l'objet seul, posé sur la page avec son ombre
+
   // ── Vue ──
   let mort = false, raf = 0, entree = null, lx = 0, ly = 0, bx = 0, by = 0, ok = 0, okVoulu = 0, lentes = 0, dernier = 0, az = 0, el = 0, vaz = 0, vel = 0, azVoulu = 0, elVoulu = 0, tenu = false;
   const viseur = new Vector3(0, CENTRE, 0), recul = hauteur / 2 / Math.tan(FOV / 2 * RAD), placer = (a, b) => { const d = recul, u = (VUE + b) * RAD, w = a * RAD; cam.position.set(Math.sin(w) * Math.cos(u) * d, CENTRE - Math.sin(u) * d, Math.cos(w) * Math.cos(u) * d); cam.up.set(0, 1, 0); cam.lookAt(viseur); cam.updateMatrixWorld(); };
@@ -227,7 +229,7 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
     placer(0, 0); const p = new Vector3(-.56, .60, 0); p.z = .148 + bombe * (1 - p.lengthSq()); const n = new Vector3(p.x, p.y, 0).multiplyScalar(2 * bombe / 1.024).setZ(1).normalize(), v = p.clone().sub(cam.position).normalize(); uVerre.fen.value.copy(v.reflect(n)).normalize(); }
   const demander = () => { if (!raf && !mort) raf = requestAnimationFrame(peindre); };
   function peindre(t) {
-    raf = 0; if (mort) return; let encore = false; const dt = borne((t - (dernier || t - 16)) / 1000, .001, .05); let a = 0, b = 0;
+    raf = 0; if (mort) return; if (bercer) return balancer(t); let encore = false; const dt = borne((t - (dernier || t - 16)) / 1000, .001, .05); let a = 0, b = 0;
     if (entree !== null) {                                              // à l'ouverture, un léger balancement montre le volume, puis la vue se pose
       if (entree === 0) entree = t; const k = Math.min(1, (t - entree) / 2100), s = Math.sin(k * Math.PI) ** 2; a = -9 * s; b = 5 * s; if (k < 1) encore = true; else entree = null;
       if (dernier && t - dernier > 90) lentes++; if (lentes > 7) { echec?.(); return; }                                                                  // l'appareil peine : la photographie prend le relais
@@ -237,20 +239,28 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
     dernier = t; bx += (lx - bx) * .12; by += (ly - by) * .12; ok += (okVoulu - ok) * .14; if (Math.abs(lx - bx) + Math.abs(ly - by) > .004 || Math.abs(okVoulu - ok) > .01) encore = true;
     placer(az + a, el + b); scene.environmentRotation.set(by * .14, bx * .14, 0); temoin.emissiveIntensity = ok * 1.1; rendu.render(scene, cam); if (encore) demander(); else dernier = 0;
   }
-  function mesurer() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; rendu.setPixelRatio(conserver ? devicePixelRatio : Math.min(devicePixelRatio || 1, 2.5)); rendu.setSize(w, h, false); cam.aspect = w / h; cam.fov = 2 * Math.atan(Math.max(hauteur, largeur / cam.aspect) / 2 / recul) / RAD; cam.updateProjectionMatrix(); demander(); }
+  // Sur l'accueil, un balancement lent de gauche à droite, tant que l'objet est regardé ; l'appareil qui peine garde l'image
+  let temps = 0, precedent = 0, lents = 0, vu = false;
+  function balancer(t) {
+    if (!canvas.isConnected) return; if (!vu || !bercer()) { precedent = 0; return; }
+    const dt = precedent ? (t - precedent) / 1000 : 0; precedent = t; temps += Math.min(.05, dt); if (dt > .07 && dt < .5) { if (++lents > 40) return echec?.(); } else if (lents) lents--;
+    const a = Math.sin(temps / 8 * 2 * Math.PI); placer(21 * a, 0); scene.environmentRotation.set(0, .12 * a, 0); rendu.render(scene, cam); demander();
+  }
+  const guet = bercer && new IntersectionObserver(l => { vu = l.at(-1).isIntersecting; if (vu) demander(); }); guet?.observe(canvas);
+  function mesurer() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; rendu.setPixelRatio(conserver ? devicePixelRatio : Math.min(devicePixelRatio || 1, bercer ? 3 : 2.5)); rendu.setSize(w, h, false); cam.aspect = w / h; cam.fov = 2 * Math.atan(Math.max(hauteur, largeur / cam.aspect) / 2 / recul) / RAD; cam.updateProjectionMatrix(); demander(); }
   const veille = new ResizeObserver(mesurer); veille.observe(canvas); const perdu = ev => { ev.preventDefault(); echec?.(); }; canvas.addEventListener('webglcontextlost', perdu); mesurer();
   return {
-    pret: charger(pierre),
+    pret: pierre ? charger(pierre) : Promise.resolve(), reveiller: demander,
     tourner(cap) { mobile.rotation.z = cap * RAD; demander(); },
-    viser(qibla) { aiguille.rotation.z = repere.rotation.z = -qibla * RAD; demander(); },
+    viser(qibla) { aiguille.rotation.z = repere.rotation.z = -qibla * RAD; if (bercer) rendu.shadowMap.needsUpdate = true; demander(); },
     graver(c) { email.map.image = c.image; email.bumpMap.image = c.relief; email.map.needsUpdate = email.bumpMap.needsUpdate = true; demander(); },
     aligner(oui) { okVoulu = oui ? 1 : 0; demander(); },
     incliner(x, y) { lx = borne(x, -1, 1); ly = borne(y, -1, 1); if (Math.abs(lx - bx) + Math.abs(ly - by) > .02) demander(); },
     explorer(dx, dy) { if (entree !== null) entree = null; tenu = true; azVoulu = borne(-dx * 26, -24, 24); elVoulu = borne(-dy * 18, -13, 16); demander(); },
     reposer(net = false) { tenu = false; azVoulu = elVoulu = 0; if (net) entree = null; demander(); },
     entrer() { if (calme) return; const o = new IntersectionObserver(l => { if (l.some(k => k.isIntersecting)) { o.disconnect(); if (!mort && !tenu) { entree = 0; demander(); } } }, { threshold: .5 }); o.observe(canvas); },
-    dispose() { if (mort) return; mort = true; cancelAnimationFrame(raf); veille.disconnect(); canvas.removeEventListener('webglcontextlost', perdu); for (const k of jetables) k.dispose(); soleil.shadow.dispose(); rendu.dispose(); rendu.forceContextLoss(); },
+    dispose() { if (mort) return; mort = true; cancelAnimationFrame(raf); veille.disconnect(); guet?.disconnect(); canvas.removeEventListener('webglcontextlost', perdu); for (const k of jetables) k.dispose(); soleil.shadow.dispose(); rendu.dispose(); rendu.forceContextLoss(); },
     // Pour outils/boussole/photo.mjs, qui tire la version photographique depuis cette même scène
-    ...(conserver && { pieces: { mobile, kaaba, pivot, verre, goutte }, scene, dessiner() { placer(0, 0); rendu.render(scene, cam); }, vue(a, b) { azVoulu = az = a; elVoulu = el = b; vaz = vel = 0; tenu = true; entree = null; demander(); } })
+    ...(conserver && { camera: cam, reombrer() { rendu.shadowMap.needsUpdate = true; }, pieces: { mobile, kaaba, pivot, verre, goutte }, scene, dessiner() { placer(0, 0); rendu.render(scene, cam); }, vue(a, b) { azVoulu = az = a; elVoulu = el = b; vaz = vel = 0; tenu = true; entree = null; demander(); } })
   };
 }

@@ -121,7 +121,7 @@
       if (!hit.length) break;
       push = Math.ceil(Math.max(...hit)) + 1;
     }
-    if (push > 90) push = 0;
+    if (push > 24) push = 0;                      // le haut de la page reste en haut
     if (push !== snapped) { snapped = push; stage.style.setProperty('--snap', push + 'px'); }
   }
   snap();
@@ -157,7 +157,7 @@
   }
 
   async function start() {
-    if (view || modest()) return;
+    if (view || modest()) return; window.boussoleAccueil?.()?.catch(() => {});
     try {
       const { createScene } = await import(new URL('assets/moucharabieh.js', document.baseURI).href);
       canvas = document.createElement('canvas');
@@ -172,8 +172,8 @@
       ro = new ResizeObserver(fit); ro.observe(still);
     } catch (e) { stop(); }
   }
-  calm.addEventListener('change', () => (calm.matches ? stop() : start()));
-  addEventListener('nour-leger', () => (modest() ? stop() : start()));
+  calm.addEventListener('change', () => (calm.matches ? (stop(), window.boussoleFixe?.()) : start()));
+  addEventListener('nour-leger', () => (modest() ? (stop(), window.boussoleFixe?.()) : start()));
   const later = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 600));
   if (document.readyState === 'complete') later(); else addEventListener('load', later);
 })();

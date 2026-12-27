@@ -217,3 +217,16 @@ export function creerBoussole(hote, { langue, L }) {
   })();
   return { placer, arreter() { mort = true; arreter(); veille.disconnect(); volume?.dispose(); volume = null; } };
 }
+
+// ── SUR L'ACCUEIL ── la même boussole en petit, sans la pierre. L'aiguille montre l'angle de la Qibla pour la ville choisie, nord en haut ; elle ne se guide pas ici.
+export const VUE_MINI = { ...VUE, hauteur: 4, largeur: 3.72, centre: .36 };
+export async function vitrine(hote, { cap = 0, langue, L, vu, conserver = false }) {
+  if (!conserver && (globalThis.nourLeger || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.deviceMemory <= 2 || navigator.connection?.saveData)) return null;
+  const ch = s => N.chiffres(langue, s), points = L.priere.points, [m, police] = await Promise.all([import('./assets/boussole.js'), polices(hote, points.join('') + ch('0123456789'))]); if (!hote.isConnected) return null;
+  const toile = document.createElement('canvas'); toile.setAttribute('aria-hidden', 'true'); hote.append(toile); let v = null;
+  const finir = () => { hote.classList.remove('vif'); v?.dispose(); v = null; toile.remove(); };
+  try {
+    v = m.creer(toile, { cadran: dessinerCadran(768, { points, chiffres: ch, police, langue }), goutte: GOUTTE, vue: VUE_MINI, bercer: vu, echec: finir }); v.viser(cap);
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (v) hote.classList.add('vif'); })); return { viser: c => v?.viser(c), reveiller: () => v?.reveiller(), fermer: finir };
+  } catch (e) { finir(); return null; }
+}
