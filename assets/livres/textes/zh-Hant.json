@@ -47,6 +47,7 @@
   "verif": "核查中"
  },
  "manque": {
+  "preface": "缺少作者序言。",
   "numeros": {
    "other": "來源中缺少 {n} 個編號。"
   },
@@ -126,6 +127,7 @@
  "avisDifferents": "意見不一",
  "sansDegre": "此版本未註明等級。",
  "retire": "此內容已從圖書館撤下。",
+ "finCoupee": "段落不完整：我們的來源到此中斷，結尾部分暫缺。",
  "retourQuestion": "返回我的問題",
  "ecoles": {
   "hanafi": "哈乃斐派",

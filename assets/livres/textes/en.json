@@ -49,6 +49,7 @@
   "verif": "Under review"
  },
  "manque": {
+  "preface": "The author’s preface is missing.",
   "numeros": {
    "one": "{n} number is missing in the source.",
    "other": "{n} numbers are missing in the source."
@@ -131,6 +132,7 @@
  "avisDifferents": "Opinions differ",
  "sansDegre": "Grading not given in this edition.",
  "retire": "This content has been withdrawn from the library.",
+ "finCoupee": "Incomplete passage: our source stops here. The end is not available yet.",
  "retourQuestion": "Back to my question",
  "ecoles": {
   "hanafi": "Hanafi",

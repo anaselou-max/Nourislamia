@@ -124,7 +124,7 @@ test('une œuvre n\'a qu\'une fiche, et chaque école a au moins un livre lisibl
   const X = R.externes.map(x => x.id); assert.deepEqual(X.filter(i => R.editions[i]), []); assert.equal(new Set([...IDS, ...X]).size, IDS.length + X.length);
   for (const ec of ['hanafi', 'maliki', 'shafii', 'hanbali']) assert.ok(IDS.some(i => R.editions[i].ec === ec && R.editions[i].e === 'complet'), ec); assert.equal(R.editions.malik.ec, 'maliki'); assert.equal(R.editions.malik.r, 'hadith');
   for (const x of R.externes) assert.equal(x.u, undefined, x.id);      // « u » est l'épaisseur du livre en relief : jamais un lien
-  for (const x of R.externes) if (x.voir) { assert.ok(x.voir[0], x.id); assert.match(x.voir[1], /^https:\/\/hdith\.com\/encyclopedia\/book\/b-\d+$/, x.id); }
+  for (const x of [...R.externes, ...Object.values(R.editions)]) if (x.voir) { assert.ok(x.voir[0], x.id ?? x.t); assert.match(x.voir[1], /^https:\/\/(?:hdith\.com\/encyclopedia\/book\/b-\d+|quran\.com\/6\/1\/tafsirs\/ar-tafseer-al-qurtubi)$/, x.id); }
 });
 test('un import refait donne exactement les mêmes livres : aucun résultat ne dépend du hasard', async t => {
   const { execFileSync } = await import('node:child_process'), { fileURLToPath } = await import('node:url'), py = `
@@ -132,4 +132,13 @@ import sys, json; sys.dont_write_bytecode = True; sys.path.insert(0, sys.argv[1]
 d = {'L': {'texte': '* [[L/أ/باب البيع]]\\n* [[L/أ/ باب البيع]]\\n* [[L/ب/باب الصرف]]'}, 'L/أ/باب البيع': {'texte': 'نص'}, 'L/أ/ باب البيع': {'texte': 'نص آخر'}, 'L/ب/باب الصرف': {'texte': 'نص ثالث'}}
 print(json.dumps(grands.ordonner(d, 'L')))`, lire = h => execFileSync('python3', ['-c', py, fileURLToPath(chemin('outils/bibliotheque'))], { env: { ...process.env, PYTHONHASHSEED: h } }).toString();
   const a = lire('1'); for (const h of ['2', '3', '4', '5']) assert.equal(lire(h), a); assert.equal(JSON.parse(a)[0].length, 4);
+});
+
+test('un passage coupé par sa source le dit, et aucune fin ne vient d\'une autre copie', async () => {
+  const e = R.editions.baghawi, faits = json('assets/livres/imports.json');
+  assert.deepEqual(e.cp, ['4:43', '17:4', '18:10', '33:9']); assert.equal(e.q.coupes, e.cp.length);
+  for (const [id, i] of Object.entries(faits)) assert.equal(i.controle.completes?.length || 0, 0, id);
+  const x = JSON.parse(gunzipSync(readFileSync(chemin('assets/livres/baghawi/index.json.gz')))), marques = [];
+  x.blocs.ar.forEach((h, k) => { for (const s of JSON.parse(gunzipSync(readFileSync(chemin(`assets/livres/baghawi/ar/${String(k).padStart(3, '0')}.json.gz`))))) if (s.at(-1)?.c) marques.push(s[0]); });
+  assert.deepEqual(marques, e.cp);
 });

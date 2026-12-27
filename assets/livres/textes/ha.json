@@ -49,6 +49,7 @@
   "verif": "Ana dubawa"
  },
  "manque": {
+  "preface": "Babu gabatarwar marubucin.",
   "numeros": {
    "one": "Lamba {n} ba ta cikin tushen.",
    "other": "Lambobi {n} ba sa cikin tushen."
@@ -131,6 +132,7 @@
  "avisDifferents": "Ra’ayoyi sun bambanta",
  "sansDegre": "Ba a faɗi daraja a wannan bugu ba.",
  "retire": "An cire wannan abu daga ɗakin karatu.",
+ "finCoupee": "Sashe bai cika ba: tushenmu ya tsaya a nan. Ƙarshensa bai samu ba tukuna.",
  "retourQuestion": "Koma ga tambayata",
  "ecoles": {
   "hanafi": "Hanafiyya",

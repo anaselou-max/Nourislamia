@@ -49,6 +49,7 @@
   "verif": "Wordt gecontroleerd"
  },
  "manque": {
+  "preface": "Het voorwoord van de auteur ontbreekt.",
   "numeros": {
    "one": "{n} nummer ontbreekt in de bron.",
    "other": "{n} nummers ontbreken in de bron."
@@ -131,6 +132,7 @@
  "avisDifferents": "De meningen verschillen",
  "sansDegre": "Graad niet vermeld in deze uitgave.",
  "retire": "Deze inhoud is uit de bibliotheek gehaald.",
+ "finCoupee": "Onvolledige passage: onze bron stopt hier. Het einde is nog niet beschikbaar.",
  "retourQuestion": "Terug naar mijn vraag",
  "ecoles": {
   "hanafi": "Hanafitisch",

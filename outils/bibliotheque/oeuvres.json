@@ -161,7 +161,7 @@
     "editeur": "دار إحياء التراث العربي - بيروت"
    }
   },
-  "ibnhicham": { "verification": "38 pages du premier tome seulement",
+  "ibnhicham": { "source": ["hdith.com", "https://hdith.com/encyclopedia/book/b-81"], "verification": "602 pages sur 1388, dont 583 lues par une machine et jamais relues (qualité 25 %)",
    "nom": "Sira Ibn Hicham",
    "ar": "السيرة النبوية",
    "auteur": "Ibn Hicham",
