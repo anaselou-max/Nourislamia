@@ -36,7 +36,7 @@
  },
  "aucunPassage": "Hakuna kifungu kilichopatikana.",
  "limite": "Utafutaji husimama kwenye vifungu {n} vya kwanza.",
- "sansGrands": "Tafsiri kubwa hutafutwa ukiwa umefungua kitabu.",
+ "sansGrands": "Vitabu vikubwa hutafutwa ukiwa umekifungua kitabu.",
  "lireEntier": "Soma chote",
  "lire": "Soma",
  "sommaire": "Yaliyomo",
@@ -45,7 +45,8 @@
   "complet": "Maandishi kamili",
   "sans_preface": "Maandishi kamili, bila dibaji ya mwandishi",
   "partiel": "Maandishi hayajakamilika",
-  "externe": "Maandishi bado hayapatikani hapa"
+  "externe": "Maandishi bado hayapatikani hapa",
+  "verif": "Inakaguliwa"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "Kifungu {n} kimekatwa kwenye chanzo.",
    "other": "Vifungu {n} vimekatwa kwenye chanzo."
-  }
+  },
+  "fin": "Chanzo kinaishia kabla ya mwisho wa kitabu."
  },
  "edition": "Toleo",
  "voirEdition": "Tazama toleo",
@@ -129,5 +131,25 @@
  "avisDifferents": "Maoni yanatofautiana",
  "sansDegre": "Daraja halikutajwa katika toleo hili.",
  "retire": "Maudhui haya yameondolewa kwenye maktaba.",
- "retourQuestion": "Rudi kwenye swali langu"
+ "retourQuestion": "Rudi kwenye swali langu",
+ "ecoles": {
+  "hanafi": "Hanafi",
+  "maliki": "Maliki",
+  "shafii": "Shafii",
+  "hanbali": "Hanbali"
+ },
+ "verifAide": "Kuna maandishi, lakini bado hayaaminiki vya kutosha kusomwa hapa. Yatatolewa baada ya kukaguliwa.",
+ "lireTomes": "Soma majuzuu yaliyopo",
+ "tomesSur": "Sehemu {n} kati ya {t} ziko hapa.",
+ "tomesIci": "Zilizopo hapa",
+ "tomesAbsents": "Hazipo kwenye chanzo",
+ "partie": "Sehemu {t}, kifungu {n}",
+ "tomePage": "Juzuu {t}, ukurasa {n}",
+ "comparerCoran": "Nukuu ya kulinganisha na Qurani:",
+ "ecole": "Madhehebu",
+ "lireArabe": "Soma kwa Kiarabu",
+ "extraitDe": "Imetolewa katika",
+ "transcriptionPages": "Imekaguliwa na programu, bado haijapitiwa na mtu. Kurasa ni za toleo lililochapishwa, kama chanzo kilivyoonyesha.",
+ "sommaireAide": "Ukamilifu umepimwa kwa yaliyomo ya chanzo. Bado inabidi kulinganishwa na toleo lililochapishwa.",
+ "lireSource": "Soma kwenye chanzo: {s}"
 }

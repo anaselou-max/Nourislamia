@@ -2,6 +2,8 @@
 
 Tous ont été faits par programme, ici, avant toute mise en ligne. Refaire les tests : `node --test tests/livres.test.mjs tests/chat.test.mjs`.
 
+Grands livres et quatre écoles : voir `bilan-2026-12-27.md`. Le tableau ci-dessous date d'avant leur ajout.
+
 | Contrôle | Résultat observé |
 |---|---|
 | Import refait deux fois | Mêmes empreintes pour les 18 premières éditions |

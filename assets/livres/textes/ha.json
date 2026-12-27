@@ -36,7 +36,7 @@
  },
  "aucunPassage": "Ba a sami wani sashe ba.",
  "limite": "Binciken yana tsayawa a sassa {n} na farko.",
- "sansGrands": "Ana bincika manyan tafsirai daga cikin littafin da aka buɗe.",
+ "sansGrands": "Ana bincike a manyan littattafai daga cikin littafin da aka buɗe.",
  "lireEntier": "Karanta duka",
  "lire": "Karanta",
  "sommaire": "Abubuwan ciki",
@@ -45,7 +45,8 @@
   "complet": "Cikakken rubutu",
   "sans_preface": "Rubutu cikakke, ba tare da gabatarwar marubucin ba",
   "partiel": "Rubutun bai cika ba",
-  "externe": "Rubutun bai samu a nan ba tukuna"
+  "externe": "Rubutun bai samu a nan ba tukuna",
+  "verif": "Ana dubawa"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "An yanke sashe {n} a tushen.",
    "other": "An yanke sassa {n} a tushen."
-  }
+  },
+  "fin": "Tushen ya tsaya kafin ƙarshen littafin."
  },
  "edition": "Bugun littafin",
  "voirEdition": "Duba bugun littafin",
@@ -129,5 +131,25 @@
  "avisDifferents": "Ra’ayoyi sun bambanta",
  "sansDegre": "Ba a faɗi daraja a wannan bugu ba.",
  "retire": "An cire wannan abu daga ɗakin karatu.",
- "retourQuestion": "Koma ga tambayata"
+ "retourQuestion": "Koma ga tambayata",
+ "ecoles": {
+  "hanafi": "Hanafiyya",
+  "maliki": "Malikiyya",
+  "shafii": "Shafi'iyya",
+  "hanbali": "Hanbaliyya"
+ },
+ "verifAide": "Akwai rubutun, amma bai isa a amince da shi a karanta a nan ba tukuna. Za a ba da shi bayan an duba.",
+ "lireTomes": "Karanta juzu'o'in da ke akwai",
+ "tomesSur": "Sassa {n} cikin {t} suna nan.",
+ "tomesIci": "Akwai a nan",
+ "tomesAbsents": "Babu a tushen",
+ "partie": "Sashe {t}, nassi {n}",
+ "tomePage": "Juzu'i {t}, shafi {n}",
+ "comparerCoran": "Nassin da za a kwatanta da Alƙur'ani:",
+ "ecole": "Mazhaba",
+ "lireArabe": "Karanta da Larabci",
+ "extraitDe": "An ciro daga",
+ "transcriptionPages": "Shiri ne ya duba, mutum bai sake dubawa ba tukuna. Shafukan na wani bugu ne, kamar yadda tushen ya rubuta.",
+ "sommaireAide": "An auna cikar littafin bisa jerin abubuwan da ke cikin tushen. Ya rage a kwatanta shi da wani bugu.",
+ "lireSource": "Karanta a tushen: {s}"
 }

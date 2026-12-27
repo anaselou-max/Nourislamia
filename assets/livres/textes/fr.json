@@ -36,7 +36,7 @@
  },
  "aucunPassage": "Aucun passage trouvé.",
  "limite": "La recherche s'arrête aux {n} premiers passages.",
- "sansGrands": "Les grands tafsirs se cherchent depuis le livre ouvert.",
+ "sansGrands": "Les grands livres se cherchent depuis le livre ouvert.",
  "lireEntier": "Lire en entier",
  "lire": "Lire",
  "sommaire": "Sommaire",
@@ -45,7 +45,8 @@
   "complet": "Texte intégral",
   "sans_preface": "Texte complet, sans la préface de l'auteur",
   "partiel": "Texte incomplet",
-  "externe": "Texte pas encore disponible ici"
+  "externe": "Texte pas encore disponible ici",
+  "verif": "En vérification"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "{n} passage est coupé dans la source.",
    "other": "{n} passages sont coupés dans la source."
-  }
+  },
+  "fin": "La source s'arrête avant la fin du livre."
  },
  "edition": "L'édition",
  "voirEdition": "Voir l'édition",
@@ -129,5 +131,25 @@
  "avisDifferents": "Les avis diffèrent",
  "sansDegre": "Degré non indiqué dans cette édition.",
  "retire": "Ce contenu a été retiré de la bibliothèque.",
- "retourQuestion": "Retour à ma question"
+ "retourQuestion": "Retour à ma question",
+ "ecoles": {
+  "hanafi": "Hanafite",
+  "maliki": "Malikite",
+  "shafii": "Chaféite",
+  "hanbali": "Hanbalite"
+ },
+ "verifAide": "Un texte existe, mais il n'est pas encore assez sûr pour être lu ici. Il sera proposé après contrôle.",
+ "lireTomes": "Lire les tomes disponibles",
+ "tomesSur": "{n} parties sur {t} sont ici.",
+ "tomesIci": "Disponibles ici",
+ "tomesAbsents": "Absentes de la source",
+ "partie": "Partie {t}, passage {n}",
+ "tomePage": "Tome {t}, page {n}",
+ "comparerCoran": "Citation à comparer avec le Coran :",
+ "ecole": "École",
+ "lireArabe": "Lire en arabe",
+ "extraitDe": "Extrait de",
+ "transcriptionPages": "Contrôlée par programme, pas encore relue par une personne. Les pages sont celles d'une édition imprimée, notées par la source.",
+ "sommaireAide": "L'intégralité est jugée d'après le sommaire de la source. Elle reste à comparer à une édition imprimée.",
+ "lireSource": "Lire à la source : {s}"
 }

@@ -18,15 +18,26 @@ NOUR = ['mukhtasar', 'sadi', 'ibnkathir']
 def etat(e, c):
     """L'état ne vient jamais d'une déclaration favorable : un manque constaté par l'import l'emporte."""
     d = c['controle']
+    if 'grand' in e:                                        # les grands livres : tomes absents, numéros sautés, fin annoncée absente
+        q = {**({'tomes': len(d['tomes_absents'])} if d['tomes_absents'] else {}), **({'numeros': sum(b - a + 1 for a, b in d['sauts'])} if e.get('genre') == 'n' and d['sauts'] else {}), **({'fin': 1} if e.get('fin_absente') else {})}
+        return ('partiel', q) if q else ('complet', {})
     if d['trous'] and not e.get('etat') == 'sans_preface': return 'partiel', {'numeros': len(d['trous'])}
     if d.get('coupes'): return 'partiel', {'coupes': len(d['coupes']), 'preface': 1}
     if d.get('vides', {}).get('ar'): return 'partiel', {'vides': len(d['vides']['ar']), 'preface': 1}
     return ('sans_preface', {'preface': 1}) if e.get('etat') == 'sans_preface' else (e.get('etat') or 'complet', {})
 
 
+def grand(e, c):
+    """k : repères par tome ; tm : tomes présents et absents, nommés comme dans la source"""
+    if 'grand' not in e: return {}
+    d = c['controle']; absents = {r for r, _ in d['tomes_absents']}
+    return {'k': 1, **({'tm': {'p': [n for r, n in d['noms'] if r not in absents], 'a': [n for _, n in d['tomes_absents']]}} if d['tomes'] > 1 and absents else {})}
+
+
 def main():
     E, I, O, C = lire('outils/bibliotheque/editions.json'), lire('assets/livres/imports.json'), lire('outils/bibliotheque/oeuvres.json'), lire('contenus/commun.json')
     X, K = lire('outils/bibliotheque/recoupement.json'), lire('assets/coran/index.json')
+    E['editions'] = {i: e for i, e in E['editions'].items() if i in I}      # décrite mais pas encore importée : elle reste « pas encore ici »
     noms = {}
     for n, i in O['lignes'].items(): noms.setdefault(i, n)
     lignes_ui = [s[0] for l in C['sources'].values() for s in l]
@@ -40,8 +51,8 @@ def main():
         langues = {l: {'e': 'partiel' if V.get(l) and l != 'ar' else st, **({'v': ver[l]} if l in ver else {}), **({'s': 'quranenc'} if l in e.get('traductions', {}) else {}), **({'n': len(V[l])} if V.get(l) else {})} for l in c['caracteres']}
         nour = 'transmis' if i in SIX + NOUR else 'indexe'
         juges = 'recueil' in e and any(len(s) > 5 and s[5] for f in glob.glob(os.path.join(RACINE, 'assets/livres', i, 'ar', '*.gz')) for s in json.load(gzip.open(f)))      # l'édition rapporte-t-elle des degrés ?
-        editions[i] = {'nom': noms.get(i, e['oeuvre']), 't': e['oeuvre'], 'ar': e['ar'], 'a': e['auteur'], 'aar': e['auteur_ar'], 'm': e['mort'], 'r': e['rayon'], 'g': 'h' if 'recueil' in e else 'x' if e['source'] == 'wikisource' else 't', 's': e['source'], 'e': st, 'q': manque,
-                       'num': '' if re.match('celle|passages', e.get('numerotation', '')) else e.get('numerotation', ''), 'u': c['unites'], 'l': langues, 'p': nour, 'h': c['empreinte'][:12], **({'j': 1} if juges else {}), **({'w': e.get('page') or e.get('pages') or e['introduction']} if s['nom'].startswith('Wikisource') or 'introduction' in e else {})}
+        editions[i] = {'nom': noms.get(i, e['oeuvre']), 't': e['oeuvre'], 'ar': e['ar'], 'a': e['auteur'], 'aar': e['auteur_ar'], 'm': e['mort'], 'r': e['rayon'], 'g': 'h' if 'recueil' in e else 'n' if e.get('genre') == 'n' else 'x' if e['source'] == 'wikisource' else 't', 's': e['source'], 'e': st, 'q': manque,
+                       'num': '' if re.match('celle|passages|pages', e.get('numerotation', '')) else e.get('numerotation', ''), 'u': c['unites'], 'l': langues, 'p': nour, 'h': c['empreinte'][:12], **({'j': 1} if juges or e.get('genre') == 'n' else {}), **({'ec': e['ecole']} if 'ecole' in e else {}), **({'pg': 1} if e.get('grand', {}).get('page') else {}), **({'ed': e['imprime']} if 'imprime' in e else {}), **({'de': e['extrait_de']} if 'extrait_de' in e else {}), **grand(e, c), **({'w': e.get('grand', {}).get('racine') or e.get('page') or e.get('pages') or e['introduction']} if s['nom'].startswith('Wikisource') or 'introduction' in e else {})}
         rec = X.get(i) or c['controle'].get('recoupe')
         anomalies = [e.get('manque', '')]
         d = c['controle']
@@ -50,8 +61,12 @@ def main():
         for l, v in V.items(): anomalies.append(f'vides ({l}) : ' + ' '.join(v))
         if d.get('completes'): anomalies.append('fin reprise de Quran.com, raccord vérifié mot pour mot : ' + ' '.join(d['completes']))
         if d.get('numeros'): anomalies.append('numéros remis en ordre : ' + ', '.join(f'{v} {k}' for k, v in d['numeros'].items()))
-        if d.get('revisions'): anomalies.append(('introduction reprise de Wikisource, ' if 'introduction' in e else '') + 'révisions ' + ' '.join(map(str, d['revisions'].values())) + ' ; versets cités comparés au mushaf')
+        if d.get('revisions'): anomalies.append(('introduction reprise de Wikisource, ' if 'introduction' in e else '') + 'révisions ' + (' '.join(map(str, d['revisions'].values())) if len(d['revisions']) < 40 else f"de {len(d['revisions'])} pages (imports.json)") + ' ; versets cités comparés au mushaf')
         if e.get('versets_corriges'): anomalies.append('faute de saisie dans un verset, corrigée d’après le mushaf : ' + ' '.join(f'{r} ({f})' for f, _, r in e['versets_corriges']))
+        if d.get('doubles'): anomalies.append(f"{len(d['doubles'])} pages données deux fois par le site, gardées une fois")
+        if d.get('sauts'): anomalies.append('repères sautés dans la transcription : ' + ' '.join(str(x[0]) + (f'-{x[1]}' if len(x) > 1 and x[1] != x[0] else '') for x in d['sauts'][:40]))
+        if d.get('versets_ecarts'): anomalies.append(f"{len(d['versets_ecarts'])} passages citent un verset avec un écart de copie, signalé au lecteur : " + ' '.join(d['versets_ecarts']))
+        if 'grand' in e: anomalies.append('intégralité jugée d’après le sommaire de la source, à confirmer sur une édition imprimée')
         if e.get('avec'): anomalies.append('expliqués avec le verset suivant : ' + ' '.join(e['avec']))
         if d.get('notes_retirees'): anomalies.append(f"{d['notes_retirees']} notes d'éditeurs modernes mises de côté (droits non établis)")
         if rec and 'compares' in rec: anomalies.append(f"recoupement avec {rec['base']} : {rec['concordants']} passages concordants sur {rec['compares']}")
@@ -74,7 +89,7 @@ def main():
     for i, o in O['oeuvres'].items():
         r = o.get('repere', {}); livre = o['livre']
         if i in E['editions']: continue                     # devenue lisible ici : déjà comptée plus haut
-        if livre: externes.append({'id': i, 'nom': o['nom'], 't': re.sub(r"^Le Nectar Cacheté \((.+)\)$", r'\1', o['nom']), 'ar': o['ar'], 'a': o['auteur'], 'm': o['mort'], 'r': o['rayon'], 'd': 'protege' if o['protege'] else 'libre', **({'ed': {k: r[k] for k in ('responsable', 'editeur', 'tirage', 'volumes', 'pages') if k in r}} if r else {})})
+        if livre: externes.append({'id': i, 'nom': o['nom'], 't': re.sub(r"^Le Nectar Cacheté \((.+)\)$", r'\1', o['nom']), 'ar': o['ar'], 'a': o['auteur'], 'm': o['mort'], 'r': o['rayon'], 'd': 'protege' if o['protege'] else 'libre', **({'ec': o['ecole']} if 'ecole' in o else {}), **({'x': o['verification']} if 'verification' in o else {}), **({'voir': o['source']} if 'source' in o else {}), **({'ed': {k: r[k] for k in ('responsable', 'editeur', 'tirage', 'volumes', 'pages') if k in r}} if r else {})})
         ajouter(id=i, type='œuvre' if livre else 'transmission du Coran' if o['rayon'] == 'coran' else "travail d'édition", titre=o['nom'], titre_original=o['ar'], auteur=o['auteur'], mort_hegire=o['mort'] or '', domaine=o['rayon'], edition='édition imprimée repérée, non reçue' if r else 'inconnue', responsable=r.get('responsable', ''), editeur=r.get('editeur', ''), tirage=r.get('tirage', ''),
                 volumes=r.get('volumes', ''), langue='ar', origine='contenus/commun.json, api/_consignes.js', lien=f"https://shamela.ws/book/{r['fiche']}" if r else '', lien_verifie='non : site inaccessible depuis l’atelier' if r else '', consulte_le=JOUR if r else '', preuve='declare', preuve_detail=PREUVES['declare'], module='catalogue', role='nommé, jamais transmis',
                 attendu='inconnu', recu=0, etat='absent' if livre else 'sans objet', reserve='Auteur ou éditeur encore protégé' if o['protege'] else "Texte de l'auteur ancien ; l'édition moderne, ses notes et sa saisie peuvent être protégées", anomalie='aucun texte dans la bibliothèque' if livre else '',
@@ -87,7 +102,7 @@ def main():
          ('sunnah', 'sunnah.com', 'https://sunnah.com', 'liens des hadiths', 'fournisseur', 'lien de consultation ; aucun texte repris directement'),
          ('tafsir-center', E['sources']['tafsir-center']['nom'], E['sources']['tafsir-center']['url'], 'bibliothèque, Nour', 'transmis', 'cinq tafsirs'),
          ('ia', "Modèle d'IA (Anthropic)", '', 'Nour, Espace Imam', 'fournisseur', "rédige les explications ; ses textes d'entraînement ne sont pas inspectables et ne comptent pas comme preuve"),
-         ('wikisource', E['sources']['wikisource']['nom'], E['sources']['wikisource']['url'], 'bibliothèque', 'indexe', "cinq livres et l'introduction de Muslim ; saisie de contributeurs, sans relecture"),
+         ('wikisource', E['sources']['wikisource']['nom'], E['sources']['wikisource']['url'], 'bibliothèque', 'indexe', f"{sum(e['source'] == 'wikisource' for e in E['editions'].values())} livres et l'introduction de Muslim ; saisie de contributeurs, sans relecture"),
          ('hadeethenc', 'HadeethEnc.com', 'https://hadeethenc.com', 'aucun', 'propose', 'traductions de hadiths relues, dont le français et l’ourdou ; conditions à vérifier')]
     for i, n, u, m, p, r in F: ajouter(id='service-' + i, type='service ou base', titre=n, lien=u, origine=n, preuve=p, preuve_detail=PREUVES[p], module=m, role=r, etat='sans objet')
     vus = {x['id']: 0 for x in inv}

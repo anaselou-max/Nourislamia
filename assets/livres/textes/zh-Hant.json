@@ -34,7 +34,7 @@
  },
  "aucunPassage": "沒有找到段落。",
  "limite": "查找到前 {n} 個段落為止。",
- "sansGrands": "大部頭經注請打開書後在書內查找。",
+ "sansGrands": "大部頭書籍請在打開的書中搜尋。",
  "lireEntier": "閱讀全文",
  "lire": "閱讀",
  "sommaire": "目錄",
@@ -43,7 +43,8 @@
   "complet": "全文",
   "sans_preface": "正文完整，缺作者序言",
   "partiel": "正文不完整",
-  "externe": "正文尚未收錄"
+  "externe": "正文尚未收錄",
+  "verif": "核查中"
  },
  "manque": {
   "numeros": {
@@ -54,7 +55,8 @@
   },
   "coupes": {
    "other": "來源中有 {n} 個段落被截斷。"
-  }
+  },
+  "fin": "來源在全書結束之前就中斷了。"
  },
  "edition": "版本",
  "voirEdition": "查看版本",
@@ -124,5 +126,25 @@
  "avisDifferents": "意見不一",
  "sansDegre": "此版本未註明等級。",
  "retire": "此內容已從圖書館撤下。",
- "retourQuestion": "返回我的問題"
+ "retourQuestion": "返回我的問題",
+ "ecoles": {
+  "hanafi": "哈乃斐派",
+  "maliki": "馬立克派",
+  "shafii": "沙斐儀派",
+  "hanbali": "罕百里派"
+ },
+ "verifAide": "已有文本，但目前還不夠可靠，不能在此閱讀。核查後會提供。",
+ "lireTomes": "閱讀現有卷冊",
+ "tomesSur": "共 {t} 部分，此處有 {n} 部分。",
+ "tomesIci": "此處可讀",
+ "tomesAbsents": "來源中缺少",
+ "partie": "第 {t} 部分，第 {n} 段",
+ "tomePage": "第 {t} 卷，第 {n} 頁",
+ "comparerCoran": "請與《古蘭經》對照的引文：",
+ "ecole": "學派",
+ "lireArabe": "閱讀阿拉伯文",
+ "extraitDe": "摘自",
+ "transcriptionPages": "已由程式檢查，尚未經人工審閱。頁碼為來源所標註的印刷版頁碼。",
+ "sommaireAide": "完整性依據來源的目錄判斷，仍需與印刷版對照。",
+ "lireSource": "在來源處閱讀：{s}"
 }

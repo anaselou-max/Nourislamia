@@ -36,7 +36,7 @@
  },
  "aucunPassage": "Keine Textstelle gefunden.",
  "limite": "Die Suche endet nach den ersten {n} Textstellen.",
- "sansGrands": "Die großen Tafsire durchsuchst du im geöffneten Buch.",
+ "sansGrands": "Große Bücher durchsuchst du im geöffneten Buch.",
  "lireEntier": "Vollständig lesen",
  "lire": "Lesen",
  "sommaire": "Inhalt",
@@ -45,7 +45,8 @@
   "complet": "Vollständiger Text",
   "sans_preface": "Vollständiger Text, ohne Vorwort des Autors",
   "partiel": "Unvollständiger Text",
-  "externe": "Text hier noch nicht verfügbar"
+  "externe": "Text hier noch nicht verfügbar",
+  "verif": "In Prüfung"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "{n} Textstelle ist in der Quelle abgeschnitten.",
    "other": "{n} Textstellen sind in der Quelle abgeschnitten."
-  }
+  },
+  "fin": "Die Quelle bricht vor dem Ende des Buches ab."
  },
  "edition": "Die Ausgabe",
  "voirEdition": "Ausgabe ansehen",
@@ -129,5 +131,25 @@
  "avisDifferents": "Die Meinungen gehen auseinander",
  "sansDegre": "Grad in dieser Ausgabe nicht angegeben.",
  "retire": "Dieser Inhalt wurde aus der Bibliothek entfernt.",
- "retourQuestion": "Zurück zu meiner Frage"
+ "retourQuestion": "Zurück zu meiner Frage",
+ "ecoles": {
+  "hanafi": "Hanafitisch",
+  "maliki": "Malikitisch",
+  "shafii": "Schafiitisch",
+  "hanbali": "Hanbalitisch"
+ },
+ "verifAide": "Es gibt einen Text, aber er ist noch nicht zuverlässig genug, um ihn hier zu lesen. Er wird nach der Prüfung angeboten.",
+ "lireTomes": "Verfügbare Bände lesen",
+ "tomesSur": "{n} von {t} Teilen sind hier.",
+ "tomesIci": "Hier verfügbar",
+ "tomesAbsents": "Fehlen in der Quelle",
+ "partie": "Teil {t}, Abschnitt {n}",
+ "tomePage": "Band {t}, Seite {n}",
+ "comparerCoran": "Zitat zum Vergleich mit dem Koran:",
+ "ecole": "Rechtsschule",
+ "lireArabe": "Auf Arabisch lesen",
+ "extraitDe": "Auszug aus",
+ "transcriptionPages": "Per Programm geprüft, noch nicht von einer Person durchgesehen. Die Seiten sind die einer gedruckten Ausgabe, wie in der Quelle vermerkt.",
+ "sommaireAide": "Die Vollständigkeit wird nach dem Inhaltsverzeichnis der Quelle beurteilt. Der Vergleich mit einer gedruckten Ausgabe steht noch aus.",
+ "lireSource": "An der Quelle lesen: {s}"
 }

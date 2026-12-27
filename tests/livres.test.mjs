@@ -105,3 +105,31 @@ test('traduction à la demande : passage contrôlé, droits respectés, une seul
 test('chaque livre du catalogue a son image tirée du relief', () => {
   const V = new Set(readdirSync(chemin('assets/livres/vues'))); for (const id of [...IDS, ...R.externes.map(x => x.id)]) assert.ok(V.has(id + '.webp'), id); for (const id of ['coran', ...IDS]) assert.ok(V.has(`dos-${id}.webp`), id); for (const n of ['niche', 'niche-seule']) assert.ok(V.has(n + '.webp'));
 });
+
+// ---- Grands livres (27/12/2026)
+const GRANDS = IDS.filter(i => R.editions[i].k), GRAND = json('outils/bibliotheque/editions.json').editions;
+test('un livre lu par tomes : tome et page dans l\'ordre, et ce qui manque est nommé', async () => {
+  assert.ok(GRANDS.length > 20);
+  for (const id of GRANDS) {
+    const e = R.editions[id], x = await F.sommaire(id); if (e.g === 'n') continue; let av = [0, 0];
+    for (const r of x.ids) { const m = /^(\d+):(n?)(\d+)(?:~\d+)?$/.exec(r); if (!m) { assert.match(r, /^c\d+(-\d+)?$/, id); continue; } assert.ok(+m[1] >= av[0], `${id} ${r}`); if (!m[2]) { if (+m[1] === av[0]) assert.ok(+m[3] >= av[1], `${id} ${r}`); av = [+m[1], +m[3]]; } }
+    if (e.tm) { assert.equal(e.q.tomes, e.tm.a.length, id); assert.ok(e.tm.p.length && !e.tm.p.some(t => e.tm.a.includes(t)), id); }
+  }
+});
+test('al-Mabsut : les trente tomes, chacun depuis sa page 1 et sans page sautée jusqu\'au tome 29', async () => {
+  const P = new Map(); for (const r of (await F.sommaire('mabsut')).ids) { const m = /^(\d+):(\d+)/.exec(r); if (m) { if (!P.has(+m[1])) P.set(+m[1], new Set()); P.get(+m[1]).add(+m[2]); } }
+  assert.equal(P.size, 30); for (let t = 1; t < 30; t++) { const s = P.get(t), max = Math.max(...s); assert.ok(max > 180, t); assert.equal(s.size, max, `tome ${t}`); }
+});
+test('une œuvre n\'a qu\'une fiche, et chaque école a au moins un livre lisible', () => {
+  const X = R.externes.map(x => x.id); assert.deepEqual(X.filter(i => R.editions[i]), []); assert.equal(new Set([...IDS, ...X]).size, IDS.length + X.length);
+  for (const ec of ['hanafi', 'maliki', 'shafii', 'hanbali']) assert.ok(IDS.some(i => R.editions[i].ec === ec && R.editions[i].e === 'complet'), ec); assert.equal(R.editions.malik.ec, 'maliki'); assert.equal(R.editions.malik.r, 'hadith');
+  for (const x of R.externes) assert.equal(x.u, undefined, x.id);      // « u » est l'épaisseur du livre en relief : jamais un lien
+  for (const x of R.externes) if (x.voir) { assert.ok(x.voir[0], x.id); assert.match(x.voir[1], /^https:\/\/hdith\.com\/encyclopedia\/book\/b-\d+$/, x.id); }
+});
+test('un import refait donne exactement les mêmes livres : aucun résultat ne dépend du hasard', async t => {
+  const { execFileSync } = await import('node:child_process'), { fileURLToPath } = await import('node:url'), py = `
+import sys, json; sys.dont_write_bytecode = True; sys.path.insert(0, sys.argv[1]); import grands
+d = {'L': {'texte': '* [[L/أ/باب البيع]]\\n* [[L/أ/ باب البيع]]\\n* [[L/ب/باب الصرف]]'}, 'L/أ/باب البيع': {'texte': 'نص'}, 'L/أ/ باب البيع': {'texte': 'نص آخر'}, 'L/ب/باب الصرف': {'texte': 'نص ثالث'}}
+print(json.dumps(grands.ordonner(d, 'L')))`, lire = h => execFileSync('python3', ['-c', py, fileURLToPath(chemin('outils/bibliotheque'))], { env: { ...process.env, PYTHONHASHSEED: h } }).toString();
+  const a = lire('1'); for (const h of ['2', '3', '4', '5']) assert.equal(lire(h), a); assert.equal(JSON.parse(a)[0].length, 4);
+});

@@ -36,7 +36,7 @@
  },
  "aucunPassage": "No passage found.",
  "limite": "The search stops at the first {n} passages.",
- "sansGrands": "The large tafsirs are searched from inside the open book.",
+ "sansGrands": "Large books are searched from the open book.",
  "lireEntier": "Read in full",
  "lire": "Read",
  "sommaire": "Contents",
@@ -45,7 +45,8 @@
   "complet": "Full text",
   "sans_preface": "Complete text, without the author’s preface",
   "partiel": "Incomplete text",
-  "externe": "Text not available here yet"
+  "externe": "Text not available here yet",
+  "verif": "Under review"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "{n} passage is cut short in the source.",
    "other": "{n} passages are cut short in the source."
-  }
+  },
+  "fin": "The source stops before the end of the book."
  },
  "edition": "The edition",
  "voirEdition": "View the edition",
@@ -129,5 +131,25 @@
  "avisDifferents": "Opinions differ",
  "sansDegre": "Grading not given in this edition.",
  "retire": "This content has been withdrawn from the library.",
- "retourQuestion": "Back to my question"
+ "retourQuestion": "Back to my question",
+ "ecoles": {
+  "hanafi": "Hanafi",
+  "maliki": "Maliki",
+  "shafii": "Shafi'i",
+  "hanbali": "Hanbali"
+ },
+ "verifAide": "A text exists, but it is not yet reliable enough to be read here. It will be offered once checked.",
+ "lireTomes": "Read the available volumes",
+ "tomesSur": "{n} of {t} parts are here.",
+ "tomesIci": "Available here",
+ "tomesAbsents": "Missing from the source",
+ "partie": "Part {t}, passage {n}",
+ "tomePage": "Volume {t}, page {n}",
+ "comparerCoran": "Quotation to compare with the Quran:",
+ "ecole": "School",
+ "lireArabe": "Read in Arabic",
+ "extraitDe": "Excerpt from",
+ "transcriptionPages": "Checked by software, not yet reviewed by a person. The pages are those of a printed edition, as marked by the source.",
+ "sommaireAide": "Completeness is judged from the source's table of contents. It still has to be compared with a printed edition.",
+ "lireSource": "Read at the source: {s}"
 }

@@ -36,7 +36,7 @@
  },
  "aucunPassage": "Geen passage gevonden.",
  "limite": "Het zoeken stopt na de eerste {n} passages.",
- "sansGrands": "In de grote tafsirs zoek je vanuit het geopende boek.",
+ "sansGrands": "Grote boeken doorzoek je vanuit het geopende boek.",
  "lireEntier": "Volledig lezen",
  "lire": "Lezen",
  "sommaire": "Inhoud",
@@ -45,7 +45,8 @@
   "complet": "Volledige tekst",
   "sans_preface": "Volledige tekst, zonder het voorwoord van de auteur",
   "partiel": "Onvolledige tekst",
-  "externe": "Tekst hier nog niet beschikbaar"
+  "externe": "Tekst hier nog niet beschikbaar",
+  "verif": "Wordt gecontroleerd"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "{n} passage is afgebroken in de bron.",
    "other": "{n} passages zijn afgebroken in de bron."
-  }
+  },
+  "fin": "De bron stopt vóór het einde van het boek."
  },
  "edition": "De uitgave",
  "voirEdition": "Uitgave bekijken",
@@ -129,5 +131,25 @@
  "avisDifferents": "De meningen verschillen",
  "sansDegre": "Graad niet vermeld in deze uitgave.",
  "retire": "Deze inhoud is uit de bibliotheek gehaald.",
- "retourQuestion": "Terug naar mijn vraag"
+ "retourQuestion": "Terug naar mijn vraag",
+ "ecoles": {
+  "hanafi": "Hanafitisch",
+  "maliki": "Malikitisch",
+  "shafii": "Shafi'itisch",
+  "hanbali": "Hanbalitisch"
+ },
+ "verifAide": "Er is een tekst, maar die is nog niet betrouwbaar genoeg om hier te lezen. Na controle wordt hij aangeboden.",
+ "lireTomes": "Beschikbare delen lezen",
+ "tomesSur": "{n} van de {t} delen staan hier.",
+ "tomesIci": "Hier beschikbaar",
+ "tomesAbsents": "Ontbreken in de bron",
+ "partie": "Deel {t}, passage {n}",
+ "tomePage": "Boekdeel {t}, pagina {n}",
+ "comparerCoran": "Citaat om met de Koran te vergelijken:",
+ "ecole": "Rechtsschool",
+ "lireArabe": "In het Arabisch lezen",
+ "extraitDe": "Fragment uit",
+ "transcriptionPages": "Gecontroleerd door een programma, nog niet nagelezen door een persoon. De pagina's zijn die van een gedrukte uitgave, zoals de bron ze vermeldt.",
+ "sommaireAide": "De volledigheid is beoordeeld aan de hand van de inhoudsopgave van de bron. Vergelijking met een gedrukte uitgave moet nog gebeuren.",
+ "lireSource": "Lezen bij de bron: {s}"
 }

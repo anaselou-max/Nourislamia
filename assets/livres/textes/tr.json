@@ -36,7 +36,7 @@
  },
  "aucunPassage": "Metin bulunamadı.",
  "limite": "Arama ilk {n} metinde durur.",
- "sansGrands": "Büyük tefsirlerde arama, kitap açıkken yapılır.",
+ "sansGrands": "Büyük kitaplarda arama, açık kitabın içinden yapılır.",
  "lireEntier": "Tamamını oku",
  "lire": "Oku",
  "sommaire": "İçindekiler",
@@ -45,7 +45,8 @@
   "complet": "Tam metin",
   "sans_preface": "Metin tam, yazarın önsözü yok",
   "partiel": "Metin eksik",
-  "externe": "Metin henüz burada yok"
+  "externe": "Metin henüz burada yok",
+  "verif": "İnceleniyor"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "Kaynakta {n} metin yarım kalmış.",
    "other": "Kaynakta {n} metin yarım kalmış."
-  }
+  },
+  "fin": "Kaynak, kitabın sonundan önce bitiyor."
  },
  "edition": "Baskı",
  "voirEdition": "Baskı bilgilerini gör",
@@ -129,5 +131,25 @@
  "avisDifferents": "Görüşler farklı",
  "sansDegre": "Bu baskıda derece belirtilmemiş.",
  "retire": "Bu içerik kütüphaneden kaldırıldı.",
- "retourQuestion": "Soruma dön"
+ "retourQuestion": "Soruma dön",
+ "ecoles": {
+  "hanafi": "Hanefi",
+  "maliki": "Maliki",
+  "shafii": "Şafii",
+  "hanbali": "Hanbeli"
+ },
+ "verifAide": "Metin var, ancak burada okunacak kadar güvenilir değil. Kontrol edildikten sonra sunulacak.",
+ "lireTomes": "Mevcut ciltleri oku",
+ "tomesSur": "{t} bölümden {n} tanesi burada.",
+ "tomesIci": "Burada mevcut",
+ "tomesAbsents": "Kaynakta yok",
+ "partie": "Bölüm {t}, parça {n}",
+ "tomePage": "Cilt {t}, sayfa {n}",
+ "comparerCoran": "Kur'an ile karşılaştırılacak alıntı:",
+ "ecole": "Mezhep",
+ "lireArabe": "Arapça oku",
+ "extraitDe": "Alındığı eser",
+ "transcriptionPages": "Programla kontrol edildi, henüz bir kişi tarafından incelenmedi. Sayfalar, kaynağın belirttiği basılı baskıya aittir.",
+ "sommaireAide": "Eksiksizlik, kaynağın içindekiler listesine göre değerlendirildi. Basılı bir baskıyla karşılaştırılması gerekiyor.",
+ "lireSource": "Kaynağında oku: {s}"
 }
