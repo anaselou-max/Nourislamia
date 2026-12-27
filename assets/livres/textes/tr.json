@@ -49,6 +49,7 @@
   "verif": "İnceleniyor"
  },
  "manque": {
+  "preface": "Yazarın önsözü eksik.",
   "numeros": {
    "one": "Kaynakta {n} numara eksik.",
    "other": "Kaynakta {n} numara eksik."
@@ -131,6 +132,7 @@
  "avisDifferents": "Görüşler farklı",
  "sansDegre": "Bu baskıda derece belirtilmemiş.",
  "retire": "Bu içerik kütüphaneden kaldırıldı.",
+ "finCoupee": "Eksik metin: Kaynağımız burada kesiliyor. Sonu henüz mevcut değil.",
  "retourQuestion": "Soruma dön",
  "ecoles": {
   "hanafi": "Hanefi",

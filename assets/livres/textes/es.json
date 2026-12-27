@@ -49,6 +49,7 @@
   "verif": "En revisión"
  },
  "manque": {
+  "preface": "Falta el prólogo del autor.",
   "numeros": {
    "one": "Falta {n} número en la fuente.",
    "other": "Faltan {n} números en la fuente."
@@ -131,6 +132,7 @@
  "avisDifferents": "Las opiniones difieren",
  "sansDegre": "Grado no indicado en esta edición.",
  "retire": "Este contenido fue retirado de la biblioteca.",
+ "finCoupee": "Pasaje incompleto: nuestra fuente se detiene aquí. El final aún no está disponible.",
  "retourQuestion": "Volver a mi pregunta",
  "ecoles": {
   "hanafi": "Hanafí",

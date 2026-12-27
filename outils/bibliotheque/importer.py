@@ -309,42 +309,6 @@ def pages_sadi(src, langue):
     return {**r, **{k: {'v': v} for k, v in avec.items() if k not in r}}, version
 
 
-def suite(cle, v, court, src):
-    """Un passage que le Centre Tafsir livre coupé (32 767 caractères) : la fin vient de Quran.com, si les deux textes se rejoignent mot pour mot."""
-    long = json.loads((src / 'quran-com' / f'{cle}-{v.replace(":", "-")}.json').read_text())['tafsir']['text']
-    long = [p for p in (propre(l) for l in re.sub(r'<[^>]+>', '', re.sub(r'</?(?:p|br|div)[^>]*>', '\n', html.unescape(long))).split('\n')) if p]
-    mots = [(m, i) for i, p in enumerate(long) for m in nu(p).split()]
-    tout = ' '.join(m for m, _ in mots)
-    fin = nu(' '.join(court)).split()
-    for recul in range(0, 60):                 # les derniers mots avant la coupure, au besoin un peu plus haut
-        k = ' '.join(fin[len(fin) - recul - 12:len(fin) - recul])
-        if tout.count(k) == 1:
-            break
-    else:
-        raise AssertionError(f'{cle} {v} : suite introuvable')
-    n = tout[:tout.index(k)].count(' ') + 12       # nombre de mots de la version longue déjà lus
-    # On reprend au paragraphe où la coupure tombe : il est redonné en entier, le nôtre s'arrête au précédent
-    p = mots[n - 1][1]
-    debut = nu(long[p]).split()[:8]
-    for q in range(len(court) - 1, -1, -1):
-        if ' '.join(debut) in nu(court[q]):
-            d = nu(court[q]); i = d.index(' '.join(debut))
-            return court[:q] + ([long[p]] if i < 3 else [couper(court[q], d[:i].count(' '))] + [long[p]]) + long[p + 1:]
-    raise AssertionError(f'{cle} {v} : raccord introuvable')
-
-
-def couper(texte, n):
-    """Les n premiers mots arabes, sans toucher à l'écriture"""
-    vus, r = 0, []
-    for m in texte.split(' '):
-        if nu(m):
-            vus += len(nu(m).split())
-        if vus > n:
-            break
-        r.append(m)
-    return ' '.join(r)
-
-
 def sqlite_quranenc(src, nom):
     with zipfile.ZipFile(src / 'quranenc' / f'{nom}.zip') as z:
         f = next(n for n in z.namelist() if n.endswith(('.sqlite', '.db')))
@@ -357,7 +321,7 @@ def sqlite_quranenc(src, nom):
 
 def tafsir(cle, e, src):
     notes, langues, versions, coupes = collections.Counter(), {}, {}, []
-    lots, completes = {}, []
+    lots = {}
     if 'table' in e:
         c = sqlite3.connect(f'file:{src / "quran.db"}?mode=ro', uri=True)
         lots['ar'] = c.execute(f"select sura,aya,tafsir from {e['table']} order by sura,aya").fetchall()
@@ -387,14 +351,14 @@ def tafsir(cle, e, src):
                     s.append({'v': e['avec'][s[0]]})
         if l == 'ar':
             for s in seg:
-                if s[0] in coupes and (src / 'quran-com' / f'{cle}-{s[0].replace(":", "-")}.json').exists():
-                    s[2:] = suite(cle, s[0], s[2:], src); completes.append(s[0])
+                if s[0] in coupes:                     # la fin manque : le lecteur l'écrit sous le passage ; jamais complétée par une autre copie
+                    s.append({'c': 1})
         vides[l] = [s[0] for s in seg if len(s) < 3]
         langues[l] = seg
     n, toc = 0, []
     for s, v in enumerate(VERSETS):
         toc.append([NOMS[s][0], n]); n += v
-    return langues, toc, [], {'trous': [], 'coupes': [v for v in coupes if v not in completes], 'completes': completes, 'vides': {l: v for l, v in vides.items() if v}, 'notes_retirees': notes['retirees'], 'notes_mal_fermees': notes['mal_fermees'], 'versions': versions, 'recoupe': None}
+    return langues, toc, [], {'trous': [], 'coupes': coupes, 'vides': {l: v for l, v in vides.items() if v}, 'notes_retirees': notes['retirees'], 'notes_mal_fermees': notes['mal_fermees'], 'versions': versions, 'recoupe': None}
 
 
 def ecrire(cle, langues, toc, sous):

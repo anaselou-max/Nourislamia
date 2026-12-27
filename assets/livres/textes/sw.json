@@ -49,6 +49,7 @@
   "verif": "Inakaguliwa"
  },
  "manque": {
+  "preface": "Dibaji ya mwandishi haipo.",
   "numeros": {
    "one": "Namba {n} haipo kwenye chanzo.",
    "other": "Namba {n} hazipo kwenye chanzo."
@@ -131,6 +132,7 @@
  "avisDifferents": "Maoni yanatofautiana",
  "sansDegre": "Daraja halikutajwa katika toleo hili.",
  "retire": "Maudhui haya yameondolewa kwenye maktaba.",
+ "finCoupee": "Kifungu hakijakamilika: chanzo chetu kinaishia hapa. Sehemu ya mwisho bado haipatikani.",
  "retourQuestion": "Rudi kwenye swali langu",
  "ecoles": {
   "hanafi": "Hanafi",

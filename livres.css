@@ -130,3 +130,5 @@
 .lv .ap-porte>span:not(.lv-cv){flex:1;min-width:0}
 @media(min-width:700px){.lv-planche{width:100%;max-width:640px;justify-self:center}}
 .lv.nuit .verset-note summary,.lv.nuit .verset-note{color:#9CCBB9}.lv.nuit .verset-note div{color:#E9E3D6}
+/* Un passage que la source coupe : dit là où le texte s'arrête */
+.lv-coupe{margin:12px 0;padding:10px 14px;border:1px solid var(--or);border-radius:12px;font-size:.94rem;line-height:1.55;color:var(--ink)}

@@ -47,6 +47,7 @@
   "verif": "Dalam semakan"
  },
  "manque": {
+  "preface": "Mukadimah pengarang tiada.",
   "numeros": {
    "other": "{n} nombor tiada dalam sumber."
   },
@@ -126,6 +127,7 @@
  "avisDifferents": "Pendapat berbeza",
  "sansDegre": "Darjat tidak dinyatakan dalam edisi ini.",
  "retire": "Kandungan ini telah ditarik balik daripada perpustakaan.",
+ "finCoupee": "Petikan tidak lengkap: sumber kami terhenti di sini. Bahagian akhirnya belum tersedia.",
  "retourQuestion": "Kembali ke soalan saya",
  "ecoles": {
   "hanafi": "Hanafi",

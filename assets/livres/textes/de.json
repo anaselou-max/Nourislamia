@@ -49,6 +49,7 @@
   "verif": "In Prüfung"
  },
  "manque": {
+  "preface": "Das Vorwort des Autors fehlt.",
   "numeros": {
    "one": "{n} Nummer fehlt in der Quelle.",
    "other": "{n} Nummern fehlen in der Quelle."
@@ -131,6 +132,7 @@
  "avisDifferents": "Die Meinungen gehen auseinander",
  "sansDegre": "Grad in dieser Ausgabe nicht angegeben.",
  "retire": "Dieser Inhalt wurde aus der Bibliothek entfernt.",
+ "finCoupee": "Unvollständige Textstelle: Unsere Quelle bricht hier ab. Das Ende ist noch nicht verfügbar.",
  "retourQuestion": "Zurück zu meiner Frage",
  "ecoles": {
   "hanafi": "Hanafitisch",

@@ -2197,17 +2197,16 @@
  },
  "baghawi": {
   "caracteres": {
-   "ar": 7533175
+   "ar": 7524586
   },
   "chapitres": 0,
   "controle": {
-   "completes": [
+   "coupes": [
     "4:43",
     "17:4",
     "18:10",
     "33:9"
    ],
-   "coupes": [],
    "notes_mal_fermees": 7,
    "notes_retirees": 7998,
    "recoupe": null,
@@ -2215,7 +2214,7 @@
    "versions": {},
    "vides": {}
   },
-  "empreinte": "ba109e44d47c67730fed7feac6a13e76657c113788896c8e3d5e3ac7fad03d80",
+  "empreinte": "89d67099c3e1ad85db477d7e694118048060bb65b51bc7792789b2bb5321c10d",
   "originaux": {
    "quran.db": "10e61f615ab5e6a3440e8ecc8ba1dc2273d12cd9048752760fe53a44d191cc27"
   },

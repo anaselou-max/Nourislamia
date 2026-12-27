@@ -49,6 +49,7 @@
   "verif": "En vérification"
  },
  "manque": {
+  "preface": "La préface de l'auteur manque.",
   "numeros": {
    "one": "{n} numéro manque dans la source.",
    "other": "{n} numéros manquent dans la source."
@@ -131,6 +132,7 @@
  "avisDifferents": "Les avis diffèrent",
  "sansDegre": "Degré non indiqué dans cette édition.",
  "retire": "Ce contenu a été retiré de la bibliothèque.",
+ "finCoupee": "Passage incomplet : notre source s'arrête ici. La fin n'est pas encore disponible.",
  "retourQuestion": "Retour à ma question",
  "ecoles": {
   "hanafi": "Hanafite",

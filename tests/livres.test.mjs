@@ -133,3 +133,12 @@ d = {'L': {'texte': '* [[L/أ/باب البيع]]\\n* [[L/أ/ باب البيع]
 print(json.dumps(grands.ordonner(d, 'L')))`, lire = h => execFileSync('python3', ['-c', py, fileURLToPath(chemin('outils/bibliotheque'))], { env: { ...process.env, PYTHONHASHSEED: h } }).toString();
   const a = lire('1'); for (const h of ['2', '3', '4', '5']) assert.equal(lire(h), a); assert.equal(JSON.parse(a)[0].length, 4);
 });
+
+test('un passage coupé par sa source le dit, et aucune fin ne vient d\'une autre copie', async () => {
+  const e = R.editions.baghawi, faits = json('assets/livres/imports.json');
+  assert.deepEqual(e.cp, ['4:43', '17:4', '18:10', '33:9']); assert.equal(e.q.coupes, e.cp.length);
+  for (const [id, i] of Object.entries(faits)) assert.equal(i.controle.completes?.length || 0, 0, id);
+  const x = JSON.parse(gunzipSync(readFileSync(chemin('assets/livres/baghawi/index.json.gz')))), marques = [];
+  x.blocs.ar.forEach((h, k) => { for (const s of JSON.parse(gunzipSync(readFileSync(chemin(`assets/livres/baghawi/ar/${String(k).padStart(3, '0')}.json.gz`))))) if (s.at(-1)?.c) marques.push(s[0]); });
+  assert.deepEqual(marques, e.cp);
+});

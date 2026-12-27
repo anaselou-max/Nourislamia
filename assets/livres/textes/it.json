@@ -49,6 +49,7 @@
   "verif": "In verifica"
  },
  "manque": {
+  "preface": "Manca la prefazione dell’autore.",
   "numeros": {
    "one": "Nella fonte manca {n} numero.",
    "other": "Nella fonte mancano {n} numeri."
@@ -131,6 +132,7 @@
  "avisDifferents": "Le opinioni divergono",
  "sansDegre": "Grado non indicato in questa edizione.",
  "retire": "Questo contenuto è stato ritirato dalla biblioteca.",
+ "finCoupee": "Passo incompleto: la nostra fonte si ferma qui. La fine non è ancora disponibile.",
  "retourQuestion": "Torna alla mia domanda",
  "ecoles": {
   "hanafi": "Hanafita",
