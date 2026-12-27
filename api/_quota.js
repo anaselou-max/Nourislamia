@@ -41,6 +41,12 @@ export function regles({ mode, ip, email }, date = new Date()) {
     { nom: 'jour', cle: 'sig:' + qui, max: nombre('LIMIT_SIGNALER_DAY', 20), duree: JOUR },
     { nom: 'total', cle: 'sigtotal', max: nombre('LIMIT_SIGNALER_TOTAL_DAY', 300), duree: JOUR }
   ];
+  // Traductions des livres : une traduction déjà faite n'est pas comptée
+  if (mode === 'livre') return [
+    { nom: 'minute', cle: 'livmin:' + qui, max: nombre('LIMIT_LIVRE_MINUTE', 8), duree: MINUTE },
+    { nom: 'jour', cle: 'liv:' + qui, max: nombre('LIMIT_LIVRE_DAY', 40), duree: JOUR },
+    { nom: 'total', cle: 'livtotal', max: nombre('LIMIT_LIVRE_TOTAL_DAY', 300), duree: JOUR }
+  ];
   // Explications des savants : seules celles qui restent à écrire sont comptées
   if (mode === 'savants') return [
     { nom: 'minute', cle: 'savmin:' + qui, max: nombre('LIMIT_SAVANTS_MINUTE', 5), duree: MINUTE },

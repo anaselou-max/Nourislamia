@@ -13,6 +13,7 @@
   "bukhari",
   "abudawud",
   "nasai",
+  "ibnmajah",
   "malik",
   "adab",
   "shamail",
@@ -24,17 +25,16 @@
   "muslim",
   "riyad",
   "sadi",
-  "ibnkathir"
- ],
- "editions_partielles": [
-  "tirmidhi",
-  "ibnmajah",
-  "bulugh",
+  "ibnkathir",
   "tabari",
   "baghawi"
  ],
+ "editions_partielles": [
+  "tirmidhi",
+  "bulugh"
+ ],
  "oeuvres_externes": 55,
- "traductions_publiees": 10,
+ "traductions_publiees": 15,
  "traductions_integrales": 9,
  "traductions_relues_par_nourislamia": 0,
  "traductions_du_coran": 17,
@@ -52,7 +52,7 @@
   "sadi",
   "ibnkathir"
  ],
- "passages": 78797,
+ "passages": 78800,
  "doublons": {
   "ibnkathir": [
    "Tafsir Ibn Kathir",

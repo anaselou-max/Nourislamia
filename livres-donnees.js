@@ -17,6 +17,26 @@ export function situer(s, q) {
 }
 export const textesDe = s => (s[1] === 'h' ? s.slice(2, 5) : s.slice(2)).filter(x => typeof x === 'string' && x);
 
+// ── À TRADUIRE ── un bloc se découpe toujours de la même façon, sur la page comme sur le serveur : une traduction faite sert à tous.
+// Un lot est une suite de morceaux [passage du bloc, texte du passage, début, fin] ; un long passage occupe plusieurs lots à lui seul.
+const LOT = 3600, PASSAGES = 5;
+export const parties = s => (s[1] === 'h' ? [textesDe(s).join(' ')].filter(Boolean) : s[1] === 'r' ? [] : textesDe(s));
+function couper(t) {
+  const l = []; let a = 0;
+  while (t.length - a > LOT) { const z = t.slice(a, a + LOT); let k = 0; for (const m of [/[.؟!؛][»"')\]]*\s(?=[^]{0,1400}$)/, /،\s(?=[^]{0,900}$)/, /\s(?=\S*$)/]) { const x = m.exec(z); if (x) { k = x.index + x[0].length; break; } } l.push([a, a + (k || LOT)]); a += k || LOT; }
+  l.push([a, t.length]); return l;
+}
+export function lots(B) {
+  const r = []; let l = [], n = 0, q = 0; const clore = () => { if (l.length) r.push(l); l = []; n = q = 0; };
+  B.forEach((s, i) => {
+    const P = parties(s), total = P.reduce((x, t) => x + t.length, 0), titre = s[1] === 'k'; if (!total) return;
+    if (q && (n + total > LOT || q === PASSAGES)) clore();
+    P.forEach((t, k) => couper(t).forEach(([a, b]) => { if (q && n + b - a > LOT) clore(); l.push([i, k, a, b]); n += b - a; if (!titre) q ||= 1; }));
+    if (total > LOT) clore(); else if (!titre) q++;
+  });
+  clore(); return r;
+}
+
 export async function degonfler(octets) {
   const flux = new Blob([octets]).stream().pipeThrough(new DecompressionStream('gzip')); return JSON.parse(await new Response(flux).text());
 }

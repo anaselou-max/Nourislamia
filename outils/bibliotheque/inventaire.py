@@ -37,7 +37,7 @@ def main():
     ajouter = lambda **k: inv.append({**vide, **k})
     for i, e in E['editions'].items():
         c, s = I[i], E['sources'][e['source']]; st, manque = etat(e, c); V = c['controle'].get('vides', {}); ver = c['controle'].get('versions', {})
-        langues = {l: {'e': 'partiel' if V.get(l) and l != 'ar' else st, **({'v': ver[l]} if l in ver else {}), **({'n': len(V[l])} if V.get(l) else {})} for l in c['caracteres']}
+        langues = {l: {'e': 'partiel' if V.get(l) and l != 'ar' else st, **({'v': ver[l]} if l in ver else {}), **({'s': 'quranenc'} if l in e.get('traductions', {}) else {}), **({'n': len(V[l])} if V.get(l) else {})} for l in c['caracteres']}
         nour = 'transmis' if i in SIX + NOUR else 'indexe'
         juges = 'recueil' in e and any(len(s) > 5 and s[5] for f in glob.glob(os.path.join(RACINE, 'assets/livres', i, 'ar', '*.gz')) for s in json.load(gzip.open(f)))      # l'édition rapporte-t-elle des degrés ?
         editions[i] = {'nom': noms.get(i, e['oeuvre']), 't': e['oeuvre'], 'ar': e['ar'], 'a': e['auteur'], 'aar': e['auteur_ar'], 'm': e['mort'], 'r': e['rayon'], 'g': 't' if 'recueil' not in e else 'h', 's': e['source'], 'e': st, 'q': manque,
@@ -48,6 +48,9 @@ def main():
         if d['trous']: anomalies.append('numéros absents : ' + ' '.join(map(str, d['trous'])))
         if d.get('coupes'): anomalies.append('coupés dans la source : ' + ' '.join(d['coupes']))
         for l, v in V.items(): anomalies.append(f'vides ({l}) : ' + ' '.join(v))
+        if d.get('completes'): anomalies.append('fin reprise de Quran.com, raccord vérifié mot pour mot : ' + ' '.join(d['completes']))
+        if d.get('numeros'): anomalies.append('numéros remis en ordre : ' + ', '.join(f'{v} {k}' for k, v in d['numeros'].items()))
+        if e.get('avec'): anomalies.append('expliqués avec le verset suivant : ' + ' '.join(e['avec']))
         if d.get('notes_retirees'): anomalies.append(f"{d['notes_retirees']} notes d'éditeurs modernes mises de côté (droits non établis)")
         if rec and 'compares' in rec: anomalies.append(f"recoupement avec {rec['base']} : {rec['concordants']} passages concordants sur {rec['compares']}")
         elif rec: anomalies.append(f"recoupement avec {rec['base']} : {rec['retrouves']} textes sur {rec['textes']}")
@@ -57,7 +60,7 @@ def main():
                 role='texte cité à la lettre' if i in SIX else 'commentaire donné à Nour' if i in NOUR else 'lecture', attendu=e['attendu'], recu=c['unites'], etat=st, **{'droit_' + k: v for k, v in s['droits'].items()}, licence=s['licence'], reserve=s['reserve'],
                 anomalie=' ; '.join(filter(None, anomalies)), volumes='tomes imprimés inconnus : la source numérote par passage', action={'complet': 'Relecture humaine de la transcription'}.get(st, 'Trouver une édition autorisée qui comble le manque'))
         for l in LANGUES: trad.append({'edition': i, 'titre': e['oeuvre'], 'tome': 'unique', 'langue': l, 'statut': 'original' if l == 'ar' else ('publiée, ' + langues[l]['e']) if l in langues else 'absente',
-            'passages': (c['unites'] - langues[l].get('n', 0)) if l in langues else 0, 'attendus': c['unites'], 'manquants': ' '.join(V.get(l, [])), 'attribution': (s['nom'] + (' ' + ver[l] if l in ver else '')) if l in langues else '', 'relecture': "par l'éditeur ; aucune par NourIslamia" if l in langues else ''})
+            'passages': (c['unites'] - langues[l].get('n', 0)) if l in langues else 0, 'attendus': c['unites'], 'manquants': ' '.join(V.get(l, [])), 'attribution': (E['sources'][langues[l].get('s', e['source'])]['nom'] + (' ' + ver[l] if l in ver else '')) if l in langues else '', 'relecture': "par l'éditeur ; aucune par NourIslamia" if l in langues else ''})
         droits.append({'id': i, 'titre': e['oeuvre'], 'source': s['nom'], 'licence': s['licence'], **s['droits'], 'titulaire': "Texte de l'auteur : domaine public" if e['mort'] else e['auteur'], 'reserve': s['reserve']})
     # Le Coran et ses traductions : lus par le lecteur déjà en place
     ajouter(id='coran', type='texte révélé', titre='Le Coran, récitation Hafs', titre_original='القرآن الكريم', domaine='coran', edition='Mushaf de Médine, 604 pages', editeur='Complexe du Roi Fahd', langue='ar', origine='assets/coran/LISEZMOI.md', preuve='transmis', preuve_detail=PREUVES['transmis'], module='Nour, lecteur, Mémoriser, Hajj, Espace Imam', role='texte cité à la lettre', attendu=6236, recu=6236, etat='complet', action='')

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
-import { creerFonds, plier, situer, extrait, textesDe, sonne } from '../livres-donnees.js';
+import { creerFonds, plier, situer, extrait, textesDe, sonne, lots, parties } from '../livres-donnees.js';
 import '../langues.js';
 const chemin = f => new URL('../' + f, import.meta.url), json = f => JSON.parse(readFileSync(chemin(f))), R = json('assets/livres/registre.json'), IDS = Object.keys(R.editions), N = globalThis.NOUR_LANGUES;
 const F = creerFonds({ registre: R, lireOctets: async f => readFileSync(chemin(f.split('?')[0])) });
@@ -72,4 +72,36 @@ test('les repères d\'un compte ne se voient pas dans un autre', async () => {
   const m = new Map(); globalThis.localStorage = { getItem: k => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: k => m.delete(k) };
   const G = await import('../livres-garde.js');
   m.set('nour_owner', 'A'); G.noter('sadi', '14:7', 'note de A'); assert.equal(G.note('sadi', '14:7'), 'note de A'); m.set('nour_owner', 'B'); assert.equal(G.note('sadi', '14:7'), ''); assert.equal(G.lire().notes.length, 0); m.set('nour_owner', 'A'); assert.equal(G.note('sadi', '14:7'), 'note de A');
+});
+test('un verset expliqué avec un autre mène à une vraie explication', async () => {
+  let n = 0; for (const id of IDS.filter(i => R.editions[i].g === 't')) { const x = await F.sommaire(id); for (const l of Object.keys(R.editions[id].l)) { const S = await F.tranche(id, l, 0, x.n), P = new Map(S.map(s => [s[0], s])); for (const s of S) if (s[2]?.v) { n++; assert.ok(textesDe(P.get(s[2].v)).join('').length, `${id} ${l} ${s[0]} → ${s[2].v}`); } } }
+  assert.ok(n > 5000);
+});
+test('le découpage à traduire ne perd ni ne répète aucun caractère', async () => {
+  for (const id of IDS.filter(i => R.sources[R.editions[i].s].d.traduction === 'oui')) for (const k of [0, (await F.sommaire(id)).blocs.ar.length - 1]) {
+    const B = await F.bloc(id, 'ar', k), vu = new Map(); for (const l of lots(B)) { assert.ok(l.reduce((n, m) => n + m[3] - m[2], 0) < 4200, id); for (const [i, p, a, b] of l) { const c = `${i}/${p}`; assert.equal(vu.get(c) || 0, a, id + c); vu.set(c, b); } }
+    B.forEach((s, i) => parties(s).forEach((t, p) => assert.equal(vu.get(`${i}/${p}`), t.length, `${id} ${s[0]}`)));
+  }
+});
+test('les versets cités ne partent jamais à la traduction, et reviennent avec leur référence', async () => {
+  const { masquer, defaut } = await import('../api/_traduire.js'), un = async (id, ref) => { const p = await F.trouver(id, ref), [s] = await F.tranche(id, 'ar', p.i, p.i + 1); return masquer(parties(s).map(t => ({ ref, t })), R.editions[id]); };
+  const { textes, versets } = await un('ibnkathir', '14:7'), t = textes.join('\n'); assert.ok(versets.length >= 6); assert.deepEqual(versets[0][1], '14:7'); assert.ok(versets.some(v => v[1] === '7:167')); assert.ok(!t.includes('لأزيدنكم ولئن') && !plier(t).includes(plier('وإذ تأذن ربكم'))); assert.ok(!/[{}]/.test(t));
+  assert.deepEqual((await un('bukhari', '8')).versets.filter(v => v[1] === '24:37'), [], 'les cinq piliers ne sont pas un verset');
+  const src = ['قال ⟦1⟧ ثم قال النبي ﷺ', 'باب']; assert.equal(defaut(src, ['Il dit ⟦1⟧, puis le Prophète ﷺ dit', 'Chapitre'], 'fr'), '');
+  for (const [faux, code] of [[['Il dit', 'Chapitre'], 'reperes'], [['Il dit ⟦1⟧'], 'nombre'], [['Il dit ⟦1⟧ {a}', 'x'], 'forme'], [['⟦1⟧ ﴿إن﴾', 'x'], 'verset'], [['⟦1⟧ الحمد لله', 'x'], 'arabe'], [['⟦1⟧', ' '], 'vide'], [['voir https://a.b ⟦1⟧', 'x'], 'forme']]) assert.equal(defaut(src, faux, 'fr'), code);
+});
+test('traduction à la demande : passage contrôlé, droits respectés, une seule fois payée', async t => {
+  const vrai = globalThis.fetch, cle = process.env.ANTHROPIC_API_KEY; t.after(() => { globalThis.fetch = vrai; cle === undefined ? delete process.env.ANTHROPIC_API_KEY : process.env.ANTHROPIC_API_KEY = cle; delete process.env.SUPABASE_SECRET_KEY; });
+  let appels = 0, rendre = x => x.replace(/[\u0600-\u06ff]+/g, 'mot'); delete process.env.SUPABASE_SECRET_KEY;
+  globalThis.fetch = async (u, o) => { if (!String(u).includes('anthropic')) return new Response(readFileSync(chemin(new URL(u).pathname.slice(1)))); appels++; const c = JSON.parse(o.body), m = c.messages[0].content, l = JSON.parse(m.slice(m.lastIndexOf('\n\n') + 1 || 0)); return new Response(`data: ${JSON.stringify({ type: 'content_block_delta', delta: { type: 'text_delta', text: JSON.stringify({ t: l.map(rendre) }) } })}\n\ndata: {"type":"message_delta","delta":{"stop_reason":"end_turn"}}\n\n`); };
+  const { default: h } = await import('../api/livres.js'), demander = async (q, headers = { host: 'n.t', 'sec-fetch-site': 'same-origin' }) => { const r = { entetes: {}, setHeader(k, v) { this.entetes[k] = v; }, status(c) { this.code = c; return this; }, json(x) { this.corps = x; return this; }, end() { return this; } }; await h({ method: 'GET', url: '/api/livres?' + new URLSearchParams(q), headers, socket: { remoteAddress: '9.9.9.9' } }, r); return r; };
+  const v = (await F.sommaire('nawawi')).blocs.ar[0], q = { traduire: 'nawawi', bloc: 0, lot: 0, langue: 'fr', v }; process.env.ANTHROPIC_API_KEY = 'x';
+  assert.equal((await demander(q, { host: 'n.t', 'sec-fetch-site': 'cross-site' })).code, 403); assert.equal(appels, 0);
+  const r = await demander(q); assert.equal(r.code, 200); assert.ok(r.corps.t.length); assert.match(r.entetes['Cache-Control'], /s-maxage/); assert.equal(appels, 1); await demander(q); assert.equal(appels, 1);
+  for (const x of [{ ...q, v: '0'.repeat(12) }, { ...q, traduire: 'mukhtasar', v: (await F.sommaire('mukhtasar')).blocs.ar[0] }, { ...q, lot: 999 }, { ...q, langue: 'ar' }, { ...q, traduire: 'constructor' }, { ...q, langue: 'xx' }]) assert.ok([400, 404].includes((await demander(x)).code)); assert.equal(appels, 1);
+  rendre = () => 'texte ﴿آية﴾'; const mauvais = await demander({ ...q, langue: 'es' }); assert.equal(mauvais.code, 502); assert.equal(mauvais.entetes['Cache-Control'], 'no-store'); assert.equal(appels, 3);
+  process.env.LIMIT_LIVRE_DAY = '0'; t.after(() => delete process.env.LIMIT_LIVRE_DAY); assert.equal((await demander({ ...q, langue: 'it' })).code, 429);
+});
+test('chaque livre du catalogue a son image tirée du relief', () => {
+  const V = new Set(readdirSync(chemin('assets/livres/vues'))); for (const id of [...IDS, ...R.externes.map(x => x.id)]) assert.ok(V.has(id + '.webp'), id); for (const id of ['coran', ...IDS]) assert.ok(V.has(`dos-${id}.webp`), id); for (const n of ['niche', 'niche-seule']) assert.ok(V.has(n + '.webp'));
 });

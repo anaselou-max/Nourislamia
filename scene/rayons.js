@@ -13,7 +13,8 @@ const PLAT = 2.4, CHASSE = 1.9, MORS = 9, NB = 14;                              
 const borne = (x, a, b) => Math.min(b, Math.max(a, x)), mel = (a, b, t) => a + (b - a) * t, doux = t => (t = borne(t, 0, 1), t * t * t * (t * (6 * t - 15) + 10)), X = new Vector3(1, 0, 0), Y = new Vector3(0, 1, 0);
 const hasard = g => () => ((g = Math.imul(g ^ g >>> 15, 1 | g), g ^= g + Math.imul(g ^ g >>> 7, 61 | g), (g ^ g >>> 14) >>> 0) / 4294967296);      // hasard fixe : la même matière à chaque ouverture
 const toile = (l, h, f) => { const c = document.createElement('canvas'); c.width = Math.round(l); c.height = Math.round(h); f(c.getContext('2d', { willReadFrequently: true }), c.width, c.height); return c; };
-const photo = src => new Promise((ok, non) => { const i = new Image(); i.onload = () => i.decode().catch(() => {}).then(() => ok(i)); i.onerror = non; i.src = src; });
+const photos = new Map(), photo = src => { if (!photos.has(src)) photos.set(src, chercher(src).catch(e => { photos.delete(src); throw e; })); return photos.get(src); };      // une photographie n'est lue qu'une fois
+const chercher = src => new Promise((ok, non) => { const i = new Image(); i.onload = () => i.decode().catch(() => {}).then(() => ok(i)); i.onerror = non; i.src = src; });
 
 // ── DORURE ── rouge : la feuille d'or ; vert : la profondeur de la frappe. Le titre est écrit par la police de l'app, jamais dans une image.
 const MOTIFS = {                                           // un dessin par collection, posé dans une case de côté 1
@@ -159,34 +160,86 @@ function piece(R) {
 function pentes(img, n = 1024) {                           // le relief du grain : pentes en rouge et vert, hauteur en bleu
   const c = toile(n, n, x => x.drawImage(img, 0, 0, n, n)), x = c.getContext('2d'), I = x.getImageData(0, 0, n, n), d = I.data, h = new Uint8Array(n * n); for (let i = 0; i < h.length; i++) h[i] = d[i * 4];
   for (let y = 0; y < n; y++) for (let k = 0; k < n; k++) { const i = y * n + k, gx = h[y * n + (k + 1) % n] - h[y * n + (k + n - 1) % n], gy = h[(y + n - 1) % n * n + k] - h[(y + 1) % n * n + k]; d[i * 4] = borne(128 + gx * 1.5, 0, 255); d[i * 4 + 1] = borne(128 + gy * 1.5, 0, 255); d[i * 4 + 2] = h[i]; }
-  return new DataTexture(retourner(d, n), n, n);
+  return retourner(d, n);
+}
+// ── L'ATELIER ── une seule carte graphique pour les rayons et pour les livres de la liste : elle reste prête d'une vue à l'autre
+const url = f => new URL(f, import.meta.url).href, SOURCES = ['rayons-matieres/grain.webp', 'rayons-matieres/noyer.webp', 'matiere/tadelakt-fin.webp', 'livre/travertin-apercu.webp'];
+let atelier = null, relief_ = null;
+export const preparer = () => Promise.all(SOURCES.map(f => photo(url(f))));
+function ouvrirAtelier() {
+  if (atelier) return atelier;
+  const R = new WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' }), A = { R, gens: new Set(), T: null, env: null, tPierre: { value: null }, nette: false }; if (!R.capabilities.isWebGL2) { R.dispose(); throw new Error('WebGL2'); }
+  R.setPixelRatio(1); R.shadowMap.enabled = true; R.shadowMap.type = PCFShadowMap; R.toneMapping = NeutralToneMapping; R.toneMappingExposure = 1; R.setClearColor(0, 0);
+  R.domElement.addEventListener('webglcontextlost', () => { if (atelier !== A) return; atelier = null; for (const f of [...A.gens]) f(); });
+  A.aniso = Math.min(8, R.capabilities.getMaxAnisotropy()); A.matiere = (img, plus) => Object.assign(new Texture(img), { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, colorSpace: SRGBColorSpace, anisotropy: A.aniso, needsUpdate: true }, plus);
+  A.pret = preparer().then(([g, n, m, p]) => {
+    if (atelier !== A) throw new Error('atelier fermé'); const gr = new DataTexture(relief_ ||= pentes(g), 1024, 1024); Object.assign(gr, { wrapS: RepeatWrapping, wrapT: RepeatWrapping, magFilter: LinearFilter, minFilter: LinearMipmapLinearFilter, generateMipmaps: true, anisotropy: A.aniso, needsUpdate: true });
+    A.T = { grain: gr, bois: A.matiere(n), mur: A.matiere(m), cahiers: cahiers() }; A.tPierre.value = A.matiere(p); A.env = piece(R);
+  }); return atelier = A;
+}
+export function fermerAtelier() { const A = atelier; if (!A) return; atelier = null; for (const f of [...A.gens]) f(); if (A.T) Object.values(A.T).forEach(t => t.dispose()); A.tPierre.value?.dispose(); A.env?.dispose(); A.R.dispose(); A.R.forceContextLoss?.(); }
+function agrandir(R, l, h) { const z = R.domElement; if (z.width < l || z.height < h) R.setSize(Math.max(z.width, l), Math.max(z.height, h), false); }
+
+// Relie un livre : deux plats, un dos à nervures, des feuillets, des tranchefiles, puis la dorure
+function relier({ A, garde, N, o, i, id, b, finesse }) {
+  const T = A.T; o.profil = profilDos(o.l); Object.assign(o, { arc: o.profil.arc, mors: o.profil.mors }); const e = o.l / 2, G = new Group(), a = hasard(o.g), fin = { tDecor: { value: null }, tGrain: { value: T.grain }, dTaille: { value: new Vector2(PROF + o.arc, o.h) }, alea: { value: new Vector3(a(), a(), (a() - .5) * .8) } };
+  const cuir = garde(tailler(new MeshStandardMaterial({ color: peauDe(o.cuir, a), roughness: .55, side: DoubleSide }), N.abri, i, { ...CUIR, uniforms: fin })), entre = { value: new Vector2(o.l - 2 * PLAT, 0) }, papier = garde(tailler(new MeshStandardMaterial({ color: '#EFE8D8', roughness: .92 }), N.abri, i, { ...PAPIER, uniforms: { tCahiers: { value: T.cahiers }, pEntre: entre } }));
+  const m = (g, ma, p = G) => { const x = new Mesh(garde(g), ma); x.castShadow = x.receiveShadow = true; p.add(x); return x; }, v = { id, b, G, o, i, t: 0, but: 0, ouvert: 0, cadre: N, fin, entre, papier, m, a: hasard(o.g + 9), boite: { c: new Vector3((o.profil.bombe - PROF) / 2, 0, 0), d: new Vector3((o.profil.bombe + PROF) / 2, o.h / 2, e), a: new Vector3((o.profil.bombe * .35 + PROF) / 2, o.h / 2, e), ca: new Vector3((o.profil.bombe * .35 - PROF) / 2, 0, 0) } };
+  const bas = m(plaque(o.h, true), cuir); bas.position.z = -e + PLAT / 2; v.Volet = new Group(); v.Volet.position.set(-6, 0, e - PLAT / 2); G.add(v.Volet); const haut = m(plaque(o.h, false), cuir, v.Volet); haut.position.x = 6;
+  v.dos = m(dos(o), cuir); v.bloc = m(feuillets(o.h, -e + PLAT + .05, e - PLAT - .05), papier);
+  for (const s of [-1, 1]) { const t = m(new CylinderGeometry(1.05, 1.05, o.l - 2 * PLAT - 1.5, 8, 1), N.fil); t.rotation.x = Math.PI / 2; t.position.set(-3.1, s * (o.h / 2 - CHASSE + .1), 0); }
+  v.dorer = k => { const t = new CanvasTexture(decor(o, k)); t.anisotropy = A.aniso; t.wrapS = t.wrapT = 1001; fin.tDecor.value?.dispose(); fin.tDecor.value = garde(t); v.finesse = k; }; v.dorer(finesse); N.S.add(G); return v;
+}
+const abriVide = () => ({ aM: { value: Array.from({ length: NB }, () => new Matrix4()) }, aD: { value: Array.from({ length: NB }, () => new Vector3()) }, aN: { value: 0 }, aNiche: { value: new Vector2(1e4, 1e4) }, aSol: { value: -1e4 } });
+const filDe = abri => tailler(new MeshStandardMaterial({ color: '#C8AE78', roughness: .8 }), abri, -1, { tete: '', couleur: 'diffuseColor.rgb = mix(vec3(.55,.42,.22), vec3(.06,.13,.10), step(.5, fract(vMonde.x * .45 + vMonde.z * .45 + vMonde.y * .1)));' });
+const graine = id => [...id].reduce((n, c) => n * 31 + c.charCodeAt(0) | 0, 7);
+
+// ── LES LIVRES DE LA LISTE ── chacun pivote doucement de gauche à droite, comme le Coran de sa fiche : même angle, même durée, même point de vue.
+// Tous les livres visibles sont tirés sur une seule planche, puis copiés chacun dans sa toile. L'image fixe de la page reste dessous jusqu'à la première.
+export function creerVolumes({ pixels, vu = () => true, echec = () => {} }) {
+  const A = ouvrirAtelier(), R = A.R, S = new Scene(), abri = abriVide(), fil = filDe(abri), cam = new PerspectiveCamera(30, 1, 10, 3000), lampe = new DirectionalLight('#FFF8EE', 1.9), tout = new Map(), N = { S, abri, fil };
+  const DUREE = 9, ANGLE = .36, TANGAGE = .43, LACET = -.085, TAN = Math.tan(Math.PI / 12); let mort = false, raf = 0, avant = 0, lents = 0, fige = false; lampe.position.set(-420, 330, 560); S.add(lampe);
+  const oeil = new IntersectionObserver(l => { for (const e of l) { const x = tout.get(e.target); if (!x) continue; if (!e.target.isConnected) { oublier(e.target); continue; } x.vu = e.isIntersecting; if (x.vu) x.neuf = true; } if (!raf && !mort) raf = requestAnimationFrame(pas); }, { rootMargin: '60px' });
+  function monter(x) {
+    const jeter = [], garde = q => (jeter.push(q), q), c = x.c, d = c.dataset, l = c.clientWidth, h = c.clientHeight; if (!l) return false; c.width = Math.round(l * pixels); c.height = Math.round(h * pixels);
+    const g = graine(d.id), o = { r: d.r, l: +d.ep, h: HAUT, cuir: getComputedStyle(c).getPropertyValue('--cuir').trim() || '#123F35', titre: d.titre, police: getComputedStyle(c).fontFamily, g };
+    x.v = relier({ A, garde, N, o, i: 0, id: d.id, b: c, finesse: borne(c.height / HAUT * 1.7, 2.4, 6) }); x.v.G.visible = false; x.jeter = jeter; x.pivot = new Group(); S.add(x.pivot); x.pivot.add(x.v.G); x.v.G.position.copy(x.v.boite.c).negate(); x.x = c.getContext('2d'); x.duree = DUREE * (.94 + (hasard(g)() * .12)); x.temps = 0; return true;
+  }
+  const demonter = x => { if (!x.v) return; S.remove(x.pivot); x.jeter.forEach(q => q.dispose()); x.v = null; };
+  function oublier(c) { const x = tout.get(c); if (x) { oeil.unobserve(c); demonter(x); tout.delete(c); } }
+  function tirer(l) {
+    const W = Math.max(...l.map(x => x.c.width)), H = Math.max(...l.map(x => x.c.height)), n = Math.max(1, Math.min(l.length, Math.floor(2048 / W))), m = Math.ceil(l.length / n), z = R.domElement; agrandir(R, W * n, H * m); R.shadowMap.enabled = false; R.setScissorTest(true); S.environment = A.env.texture;
+    l.forEach((x, i) => {
+      const { width: w, height: h } = x.c, cx = i % n * W, cy = Math.floor(i / n) * H, B = x.v.boite.d; x.pivot.rotation.y = ANGLE * Math.sin(x.temps / x.duree * 2 * Math.PI); x.v.G.visible = true;
+      cam.aspect = w / h; const r = Math.max(B.y * 1.24 / TAN, B.x * 1.36 / TAN / cam.aspect); cam.position.set(Math.sin(LACET) * Math.cos(TANGAGE) * r, -Math.sin(TANGAGE) * r, Math.cos(TANGAGE) * Math.cos(LACET) * r); cam.lookAt(0, 0, 0); cam.updateProjectionMatrix();
+      R.setViewport(cx, cy, w, h); R.setScissor(cx, cy, w, h); R.render(S, cam); x.v.G.visible = false;
+    });
+    l.forEach((x, i) => { const { width: w, height: h } = x.c, c = x.x; c.clearRect(0, 0, w, h); ombre(c, w, h, x.pivot.rotation.y); c.drawImage(z, i % n * W, z.height - Math.floor(i / n) * H - h, w, h, 0, 0, w, h); if (!x.c.classList.contains('pret')) x.c.classList.add('pret'); x.neuf = false; });
+    R.shadowMap.enabled = true;
+  }
+  // L'ombre du livre sur le tadelakt, vers la droite ; elle s'élargit un peu quand il tourne
+  function ombre(c, w, h, a) { c.save(); c.translate(w * (.55 + a * .05), h * .90); c.scale(w * (.44 - Math.abs(a) * .06), h * .075); const g = c.createRadialGradient(0, 0, 0, 0, 0, 1); g.addColorStop(0, 'rgba(48,34,22,.42)'); g.addColorStop(.55, 'rgba(48,34,22,.16)'); g.addColorStop(1, 'rgba(48,34,22,0)'); c.fillStyle = g; c.beginPath(); c.arc(0, 0, 1, 0, 7); c.fill(); c.restore(); }
+  function pas(t) {
+    raf = 0; if (mort || !A.env) return; const l = [...tout.values()].filter(x => x.vu); if (!l.length) { avant = 0; return; } if (!vu()) { avant = 0; raf = requestAnimationFrame(pas); return; }
+    const dt = avant ? (t - avant) / 1000 : 0; avant = t; if (dt > .07 && dt < .5) lents++; else if (lents) lents -= .5; if (lents > 45) fige = true;                              // l'appareil peine : les livres s'arrêtent, tels quels
+    let montes = 0; for (const x of l) if (!x.v && montes < 2) { try { if (monter(x)) montes++; } catch (e) { console.warn('[volumes]', e); return dispose(), echec(); } } if (montes) lents = 0;
+    const p = l.filter(x => x.v && (!fige || x.neuf)); for (const x of p) if (!fige) x.temps += Math.min(.05, dt); if (p.length) tirer(p);
+    const loin = [...tout.values()].filter(x => x.v && !x.vu); if (loin.length > 14) demonter(loin[0]);
+    if (!fige || l.some(x => !x.v)) raf = requestAnimationFrame(pas);
+  }
+  const perdu = () => { dispose(); echec(); }; A.gens.add(perdu); A.pret.then(() => { if (!mort && !raf) raf = requestAnimationFrame(pas); }).catch(perdu);
+  function dispose() { if (mort) return; mort = true; A.gens.delete(perdu); cancelAnimationFrame(raf); oeil.disconnect(); for (const x of tout.values()) { demonter(x); x.c.classList.remove('pret'); } tout.clear(); fil.dispose(); }
+  return { dispose, suivre(z) { for (const c of tout.keys()) if (!c.isConnected && !c.dataset.garde) oublier(c); for (const c of z.querySelectorAll('canvas.lv-vol')) if (!tout.has(c)) { tout.set(c, { c, vu: false }); oeil.observe(c); } }, essai: { poser(temps) { fige = true; for (const x of tout.values()) x.temps = temps * x.duree; const l = [...tout.values()].filter(x => x.v); if (l.length) tirer(l); }, etat: () => ({ fige, lents, montes: [...tout.values()].filter(x => x.v).length, vus: [...tout.values()].filter(x => x.vu).length }) } };
 }
 const retourner = (d, n) => { const r = new Uint8Array(d.length), l = n * 4; for (let y = 0; y < n; y++) r.set(d.subarray(y * l, y * l + l), (n - 1 - y) * l); return r; };
 
-export function creerRayons({ zone, defile, pixels, echec, libre = () => 0, conserver = false }) {
-  const R = new WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance', preserveDrawingBuffer: conserver });
-  if (!R.capabilities.isWebGL2) { R.dispose(); throw new Error('WebGL2'); }
-  R.setPixelRatio(1); R.shadowMap.enabled = true; R.shadowMap.type = PCFShadowMap; R.toneMapping = NeutralToneMapping; R.toneMappingExposure = 1; R.setClearColor(0, 0); R.domElement.addEventListener('webglcontextlost', () => echec());
-  const jeter = [], garde = x => (jeter.push(x), x), aniso = Math.min(8, R.capabilities.getMaxAnisotropy()), niches = [], livres = new Map(), url = f => new URL(f, import.meta.url).href;
-  const matiere = (img, plus) => { const t = garde(new Texture(img)); Object.assign(t, { wrapS: MirroredRepeatWrapping, wrapT: MirroredRepeatWrapping, colorSpace: SRGBColorSpace, anisotropy: aniso, needsUpdate: true }, plus); return t; };
+export function creerRayons({ zone, defile, pixels, echec, libre = () => 0 }) {
+  const A = ouvrirAtelier(), R = A.R, perdu = () => { if (!mort) echec(); }; A.gens.add(perdu);
+  const jeter = [], garde = x => (jeter.push(x), x), niches = [], livres = new Map();
   let mort = false, image_ = 0, tire = null, avant = 0, tour = null, T = null, env = null, lent = 0; const vie = new AbortController();
-  const tPierre = { value: null }; let nette = false;
-  const charger = async () => {
-    const [g, n, m, p] = await Promise.all(['rayons-matieres/grain.webp', 'rayons-matieres/noyer.webp', 'matiere/tadelakt-fin.webp', 'livre/travertin-apercu.webp'].map(f => photo(url(f)))); if (mort) return;
-    const gr = garde(pentes(g)); Object.assign(gr, { wrapS: RepeatWrapping, wrapT: RepeatWrapping, magFilter: LinearFilter, minFilter: LinearMipmapLinearFilter, generateMipmaps: true, anisotropy: aniso, needsUpdate: true });
-    T = { grain: gr, bois: matiere(n), mur: matiere(m), cahiers: garde(cahiers()) }; tPierre.value = matiere(p); env = garde(piece(R)); zone.querySelectorAll('.lv-niche').forEach(n => oeil.observe(n));
-  };
-
-  function livre(b, N, o, i) {
-    o.profil = profilDos(o.l); Object.assign(o, { arc: o.profil.arc, mors: o.profil.mors }); const e = o.l / 2, G = new Group(), a = hasard(o.g), fin = { tDecor: { value: null }, tGrain: { value: T.grain }, dTaille: { value: new Vector2(PROF + o.arc, o.h) }, alea: { value: new Vector3(a(), a(), (a() - .5) * .8) } };
-    const cuir = garde(tailler(new MeshStandardMaterial({ color: peauDe(o.cuir, a), roughness: .55, side: DoubleSide }), N.abri, i, { ...CUIR, uniforms: fin })), entre = { value: new Vector2(o.l - 2 * PLAT, 0) }, papier = garde(tailler(new MeshStandardMaterial({ color: '#EFE8D8', roughness: .92 }), N.abri, i, { ...PAPIER, uniforms: { tCahiers: { value: T.cahiers }, pEntre: entre } }));
-    const m = (g, ma, p = G) => { const x = new Mesh(garde(g), ma); x.castShadow = x.receiveShadow = true; p.add(x); return x; }, v = { id: b.dataset.id, b, G, o, i, t: 0, but: 0, ouvert: 0, cadre: N, fin, entre, papier, m, a: hasard(o.g + 9), boite: { c: new Vector3((o.profil.bombe - PROF) / 2, 0, 0), d: new Vector3((o.profil.bombe + PROF) / 2, o.h / 2, e), a: new Vector3((o.profil.bombe * .35 + PROF) / 2, o.h / 2, e), ca: new Vector3((o.profil.bombe * .35 - PROF) / 2, 0, 0) } };
-    const bas = m(plaque(o.h, true), cuir); bas.position.z = -e + PLAT / 2; v.Volet = new Group(); v.Volet.position.set(-6, 0, e - PLAT / 2); G.add(v.Volet); const haut = m(plaque(o.h, false), cuir, v.Volet); haut.position.x = 6;
-    v.dos = m(dos(o), cuir); v.bloc = m(feuillets(o.h, -e + PLAT + .05, e - PLAT - .05), papier);
-    for (const s of [-1, 1]) { const t = m(new CylinderGeometry(1.05, 1.05, o.l - 2 * PLAT - 1.5, 8, 1), N.fil); t.rotation.x = Math.PI / 2; t.position.set(-3.1, s * (o.h / 2 - CHASSE + .1), 0); }
-    dorer(v, 4.5); N.S.add(G); return v;
-  }
-  function dorer(v, k) { const t = new CanvasTexture(decor(v.o, k)); t.anisotropy = aniso; t.wrapS = t.wrapT = 1001; v.fin.tDecor.value?.dispose(); v.fin.tDecor.value = garde(t); v.finesse = k; }
+  const { tPierre } = A;
+  const charger = async () => { await A.pret; if (mort) return; T = A.T; env = A.env; zone.querySelectorAll('.lv-niche').forEach(n => oeil.observe(n)); };
+  const livre = (b, N, o, i) => relier({ A, garde, N, o, i, id: b.dataset.id, b, finesse: 4.5 });
 
   function batir(sec) {
     const P = sec.querySelector('.lv-planche'), rp = P.getBoundingClientRect(), W = Math.round(rp.width), H = Math.round(rp.height), S = new Scene(), C = document.createElement('canvas'); C.className = 'lv-toile'; C.setAttribute('aria-hidden', 'true'); C.width = Math.round((W + 2 * BORD) * pixels); C.height = Math.round((H + DESSUS + SOCLE) * pixels);
@@ -206,10 +259,10 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0, cons
     objet(lisser(plan(gT, (x, y, z) => [x + 300, z * .9 + y])), ma('#fff', .45, BOIS, { tBois: { value: T.bois } }), true); abri.aM.value[0].makeTranslation(0, -(bas - PLANCHE / 2), (FOND - SAILLIE) / 2); abri.aD.value[0].set(lt, PLANCHE / 2, pt / 2);
     const gS = new PlaneGeometry(2 * large, 1100); gS.rotateX(-Math.PI / 2); gS.translate(0, sol, 550.5); objet(plan(gS, (x, y, z) => [x, -z]), ma('#fff', .6, PIERRE, { tPierre }));
     const L = new DirectionalLight('#FFF8EE', 1.9); L.castShadow = true; L.shadow.mapSize.set(2048, 2048); L.shadow.radius = 9; L.shadow.bias = -.0006; L.shadow.normalBias = .55; S.add(L, L.target);
-    const N = { sec, P, W, H, S, cam, C, L, facade(oui) { mur.visible = oui; trou.visible = !oui; }, voile, abri, bas, sol, x: C.getContext('2d'), vu: false, sale: true, livres: [], fil: null }; N.fil = garde(tailler(new MeshStandardMaterial({ color: '#C8AE78', roughness: .8 }), abri, -1, { tete: '', couleur: 'diffuseColor.rgb = mix(vec3(.55,.42,.22), vec3(.06,.13,.10), step(.5, fract(vMonde.x * .45 + vMonde.z * .45 + vMonde.y * .1)));' }));
+    const N = { sec, P, W, H, S, cam, C, L, facade(oui) { mur.visible = oui; trou.visible = !oui; }, voile, abri, bas, sol, x: C.getContext('2d'), vu: false, sale: true, livres: [], fil: null }; N.fil = garde(filDe(abri));
     const B = [...P.querySelectorAll('.lv-tome')], serie = ['hadith'].includes(sec.dataset.r);
     B.forEach((b, i) => {
-      const r = b.getBoundingClientRect(), t = b.querySelector('.lv-ti'), st = getComputedStyle(b), face = sec.classList.contains('lv-seul'), g = [...b.dataset.id].reduce((n, c) => n * 31 + c.charCodeAt(0) | 0, 7), a = hasard(g), l = face ? epaisseur(b) : r.width + 2.4;      // les tomes voisins se touchent
+      const r = b.getBoundingClientRect(), t = b.querySelector('.lv-ti'), st = getComputedStyle(b), face = sec.classList.contains('lv-seul'), g = graine(b.dataset.id), a = hasard(g), l = face ? epaisseur(b) : r.width + 2.4;      // les tomes voisins se touchent
       const o = { r: sec.dataset.r, l, h: serie || face ? HAUT : HAUT * (.945 + .055 * a()), x: r.left + r.width / 2 - rp.left - W / 2, retrait: 5 + (i % 3 === 1 ? 1.5 + a() * 2.7 : a() * .8), cuir: st.getPropertyValue('--cuir').trim() || '#123F35', titre: t.textContent, police: getComputedStyle(t).fontFamily, g, face };
       const v = livre(b, N, o, i + 1); N.livres.push(v); livres.set(v.id, v); placer(v);
     });
@@ -247,14 +300,14 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0, cons
     for (let i = 0; i < p.count; i++) { const s = (B[i * 3] + .5) ** .6, x = mel(x0, x1, s), z = B[i * 3 + 2] + .5, pli = Math.exp(-(x1 - x) / 8) * gorge * Math.min(9, (b - a) * .75), y = envers ? mel(a, b, z) + (z < .5 ? pli : 0) : mel(a, b, z) - (z > .5 ? pli : 0); p.setXYZ(i, x, B[i * 3 + 1] * 2 * h, y); U.setXY(i, Math.abs(nn[i * 3]) > .5 ? B[i * 3 + 1] * 2 * h : x, y); D.setXY(i, Math.abs(nn[i * 3 + 2]) > .5 ? 1 : 0, z); } p.needsUpdate = U.needsUpdate = D.needsUpdate = true; g.computeVertexNormals(); }
 
   // ── IMAGES ──
-  function peindre(N, x, l, h) { const z = R.domElement; if (z.width < l || z.height < h) R.setSize(Math.max(z.width, l), Math.max(z.height, h), false); R.setViewport(0, 0, l, h); R.setScissor(0, 0, l, h); R.setScissorTest(true); R.render(N.S, N.cam); x.clearRect(0, 0, l, h); x.drawImage(z, 0, z.height - h, l, h, 0, 0, l, h); }
+  function peindre(N, x, l, h) { const z = R.domElement; agrandir(R, l, h); R.setViewport(0, 0, l, h); R.setScissor(0, 0, l, h); R.setScissorTest(true); R.render(N.S, N.cam); x.clearRect(0, 0, l, h); x.drawImage(z, 0, z.height - h, l, h, 0, 0, l, h); }
   function viser(cam, pos, q, D, g, d, b, t) { const n = 30; cam.position.copy(pos); cam.quaternion.copy(q); cam.projectionMatrix.makePerspective(g * n / D, d * n / D, t * n / D, b * n / D, n, 4200, cam.coordinateSystem); cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert(); cam.updateMatrixWorld(); }
   function dessiner(N) { q0.identity(); viser(N.cam, p0.set(COTE, OEIL, LOIN), q0, LOIN, -N.W / 2 - BORD - COTE, N.W / 2 + BORD - COTE, -N.H / 2 - SOCLE - OEIL, N.H / 2 + DESSUS - OEIL); N.facade(false); eclairer(N, 0); peindre(N, N.x, N.C.width, N.C.height); N.sale = false; }
   // La seconde toile couvre la page. Au départ, elle cadre exactement la niche ; puis la caméra avance et descend vers la pierre.
   const c1 = new Vector3(), qc = new Quaternion(), cible = new Vector3(), mm = new Matrix4();
   function scene2(v) {
     const N = v.cadre, r = defile.getBoundingClientRect(), n = N.P.getBoundingClientRect(), E = document.createElement('canvas'), pr = defile.parentElement.getBoundingClientRect(); E.className = 'lv-sortie'; E.setAttribute('aria-hidden', 'true'); Object.assign(E.style, { left: r.left - pr.left + 'px', top: r.top - pr.top + 'px', width: r.width + 'px', height: r.height + 'px', opacity: 0 }); defile.parentElement.append(E);
-    tour = { v, N, E, x: E.getContext('2d'), l: r.width, h: r.height, cx: n.left + n.width / 2 - r.left, cy: n.top + n.height / 2 - r.top, k: pixels }; taille(pixels); if (!nette) { nette = true; photo(url('livre/travertin.webp')).then(i => { if (mort) return; tPierre.value = matiere(i); if (tour) { tour.sale = true; reveiller(); } }).catch(() => {}); } if (v.finesse < 8) requestAnimationFrame(() => { if (!mort) { dorer(v, 9); if (tour) tour.sale = true; reveiller(); } });
+    tour = { v, N, E, x: E.getContext('2d'), l: r.width, h: r.height, cx: n.left + n.width / 2 - r.left, cy: n.top + n.height / 2 - r.top, k: pixels }; taille(pixels); if (!A.nette) { A.nette = true; photo(url('livre/travertin.webp')).then(i => { if (mort || atelier !== A) return A.nette = false; tPierre.value?.dispose(); tPierre.value = A.matiere(i); if (tour) { tour.sale = true; reveiller(); } }).catch(() => { A.nette = false; }); } if (v.finesse < 8) requestAnimationFrame(() => { if (!mort) { v.dorer(9); if (tour) tour.sale = true; reveiller(); } });
   }
   const taille = k => { tour.k = k; tour.E.width = Math.round(tour.l * k); tour.E.height = Math.round(tour.h * k); };
   function cadrer(t) {
@@ -295,7 +348,9 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0, cons
     tourner(a) { if (tour) { tour.v.tourne = borne(a, -.32, .32); reveiller(); } },
     ouvrir(id, part = 0) { const v = livres.get(id); if (!v || mort) return Promise.resolve(); v.but = 1; v.part = part; v.tourne = 0; return new Promise(ok => { const go = () => { if (v.t < .93 && !mort) return setTimeout(go, 40); v.ouvre = { ok }; reveiller(); }; go(); setTimeout(ok, 2600); }); },
     // Pour les essais : immobilise le livre à une étape, et mesure les appuis
-    essai: { poser(id, t, lacet = 0, ouvert = 0, part = 0) { const v = livres.get(id); Object.assign(v, { t, but: t, lacet, tourne: lacet, ouvert, part, pas: null }); placer(v); if (t && !tour) scene2(v); if (tour) { tour.sale = true; tour.fine = false; } reveiller(); }, appuis: () => [...livres.values()].map(v => ({ id: v.id, t: v.t, bas: +(v.G.position.y - v.o.h / 2 - v.cadre.bas).toFixed(3), devant: +(v.G.position.z + v.o.profil.bombe).toFixed(2), x: v.o.x, l: v.o.l, h: +v.o.h.toFixed(1), niche: v.cadre.sec.dataset.r })), images: () => R.info.render, camera(id, f) { const v = livres.get(id); f(tour || v.cadre, viser, { Vector3, Quaternion, Matrix4 }, peindre, eclairer); } },
-    dispose(fige) { if (mort) return; mort = true; cancelAnimationFrame(image_); vie.abort(); oeil.disconnect(); if (tour) { const E = tour.E; if (fige) { E.classList.add('part'); setTimeout(() => E.remove(), 320); } else E.remove(); tour = null; } niches.forEach(n => { if (!fige) { n.C.remove(); n.sec.classList.remove('relief'); } n.L.shadow.map?.dispose(); }); jeter.forEach(x => x.dispose()); R.dispose(); R.forceContextLoss?.(); }
+    essai: { poser(id, t, lacet = 0, ouvert = 0, part = 0) { const v = livres.get(id); Object.assign(v, { t, but: t, lacet, tourne: lacet, ouvert, part, pas: null }); placer(v); if (t && !tour) scene2(v); if (tour) { tour.sale = true; tour.fine = false; } reveiller(); }, appuis: () => [...livres.values()].map(v => ({ id: v.id, t: v.t, bas: +(v.G.position.y - v.o.h / 2 - v.cadre.bas).toFixed(3), devant: +(v.G.position.z + v.o.profil.bombe).toFixed(2), x: v.o.x, l: v.o.l, h: +v.o.h.toFixed(1), niche: v.cadre.sec.dataset.r })), images: () => R.info.render, vide(id) { const N = livres.get(id).cadre; N.S.traverse(o => { if (o.isMesh && (o.material.metalness > .5 || N.livres.some(v => { let q = o; while (q && q !== v.G) q = q.parent; return !!q; }))) o.visible = false; }); N.abri.aN.value = 1; dessiner(N); }, camera(id, f) { const v = livres.get(id); f(tour || v.cadre, viser, { Vector3, Quaternion, Matrix4 }, peindre, eclairer); } },
+    dispose(fige) { if (mort) return; mort = true;  cancelAnimationFrame(image_); vie.abort(); oeil.disconnect(); if (tour) { const E = tour.E; if (fige) { E.classList.add('part'); setTimeout(() => E.remove(), 320); } else E.remove(); tour = null; } niches.forEach(n => { if (!fige) { n.C.remove(); n.sec.classList.remove('relief'); } n.L.shadow.map?.dispose(); }); jeter.forEach(x => x.dispose()); A.gens.delete(perdu); },
+    // La page est quittée puis retrouvée : tout reste monté, chaque livre à sa place
+    reposer() { if (mort) return; for (const v of livres.values()) { if (!v.t && !v.ouvert) continue; Object.assign(v, { t: 0, but: 0, ouvert: 0, lacet: 0, tourne: 0, pas: null, ouvre: null }); placer(v); v.cadre.sale = true; } if (tour) { const { E, N } = tour; tour = null; dessiner(N); E.classList.add('part'); setTimeout(() => E.remove(), 320); } tire = null; }
   };
 }

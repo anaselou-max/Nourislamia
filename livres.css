@@ -32,19 +32,25 @@
 .lv-liste strong{font-size:1.05rem}
 .lv-ar{font-family:var(--naskh);font-size:1.15rem;line-height:1.7;color:var(--noir);justify-self:start}
 .lv-etat{align-items:center}.lv-complet{color:#176B45!important}.lv-partiel{color:#8A4B12!important}
-.lv-dos{flex:none;width:18px;height:58px;border-radius:3px 2px 2px 3px;border-block:0;background:linear-gradient(90deg,rgba(255,255,255,.18),transparent 35%,rgba(0,0,0,.28)),repeating-linear-gradient(0deg,transparent 0 9px,var(--or) 9px 10px,transparent 10px 40px),var(--cuir,var(--vert))}
+.lv-cv{position:relative;flex:none;width:86px;height:108px;margin-block:-6px;margin-inline:-8px -2px;font-family:var(--naskh)}
+.lv-cv img,.lv-cv canvas{position:absolute;inset:0;width:100%;height:100%}.lv-cv canvas{opacity:0}.lv-cv canvas.pret{opacity:1}.lv-cv:has(canvas.pret) img{opacity:0}
+.lv .livre-vitrine{filter:drop-shadow(2px 3px 2px rgba(32,43,42,.3)) drop-shadow(5px 8px 7px rgba(32,43,42,.18))}
+.lv-couv .lv-cv{width:136px;height:170px;margin:0}@media(max-width:350px){.lv-cv{width:76px;height:95px}.lv-couv .lv-cv{width:112px;height:140px}}
 .lv-t-v{--cuir:#123F35}.lv-t-n{--cuir:#51382C}.lv-t-b{--cuir:#5B2A2A}.lv-t-i{--cuir:#2C3B4E}
 
-/* Rayonnages : des livres dessinés par la page ; le relief (rayons.js) se pose dessus */
+/* Rayonnages : l'image de chaque livre, tirée du relief (outils/bibliotheque/vues.mjs) ; le relief (rayons.js) se pose dessus */
 .lv-rayons{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px;padding:6px 0 10px;grid-auto-flow:dense}
 .lv .lv-niche{padding:0;border:0;background:none;border-radius:0}.lv-niche{grid-column:1/-1;display:grid;gap:8px;align-content:end}.lv-niche.lv-face{grid-column:auto}
 .lv-niche h3{margin:0;font:500 1rem/1.35 var(--kufi);word-spacing:var(--gap);color:var(--noir);text-align:center;text-wrap:balance}
-.lv-planche{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:0 3px;row-gap:26px;min-height:216px;padding:30px 12px 14px;border-radius:min(120px,30vw) min(120px,30vw) 4px 4px;background:linear-gradient(105deg,rgba(255,250,238,.55),transparent 45%),linear-gradient(#D9CFBC,#EEE7D9 40%);box-shadow:inset 7px 9px 20px rgba(81,56,44,.3),inset -2px 0 6px rgba(81,56,44,.14);border-bottom:12px solid var(--noyer)}
-.lv-tome{position:relative;flex:none;width:calc(var(--ep)*1px);height:168px;padding:16px 0;border:0;border-radius:4px 3px 2px 2px;display:grid;place-items:center;background:linear-gradient(90deg,rgba(255,255,255,.2),transparent 30%,transparent 65%,rgba(0,0,0,.34)),linear-gradient(transparent 9px,var(--or) 9px 10px,transparent 10px 13px,var(--or) 13px 14px,transparent 14px calc(100% - 14px),var(--or) calc(100% - 14px) calc(100% - 13px),transparent calc(100% - 13px) calc(100% - 10px),var(--or) calc(100% - 10px) calc(100% - 9px),transparent calc(100% - 9px)),var(--cuir);box-shadow:3px 2px 5px rgba(40,26,16,.35)}
-.lv-ti{writing-mode:vertical-rl;font:400 1.02rem/1.15 var(--naskh);color:#EBD9AE;max-height:136px;overflow:hidden}
+.lv-planche{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:0 3px;row-gap:26px;min-height:216px;padding:30px 12px 14px;border-radius:min(120px,30vw) min(120px,30vw) 4px 4px;border-bottom:12px solid transparent}
+.lv-planche::before{content:'';position:absolute;inset:-8px -15px auto;height:calc(100% + 42px);border:0 solid transparent;border-image:url(assets/livres/vues/niche.webp) 0 200 fill/0 100px;pointer-events:none}
+.lv-seul .lv-planche::before{border-image:url(assets/livres/vues/niche-seule.webp) 0 160 fill/0 80px}
+.lv-tome{position:relative;flex:none;width:calc(var(--ep)*1px);height:168px;padding:16px 0;border:0;border-radius:4px 3px 2px 2px;display:grid;place-items:center;background:var(--vue) bottom/100% 100% no-repeat}
+.lv-ti{font-family:var(--naskh);opacity:0;pointer-events:none;overflow:hidden;max-height:136px}
 .lv-so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.lv-seul .lv-tome{width:112px;place-content:center;padding:10px;outline:1px solid var(--or);outline-offset:-9px}.lv-seul .lv-ti{writing-mode:horizontal-tb;font-size:1.3rem;line-height:1.7;text-align:center}
-.lv-niche.relief .lv-planche{background:none;box-shadow:none;border-color:transparent}.lv-niche.relief .lv-tome{background:none;box-shadow:none;outline:0;touch-action:pan-y}.lv-niche.relief .lv-ti{opacity:0}
+.lv-seul .lv-tome{width:134px;background:none}.lv-seul .lv-tome::before{content:'';position:absolute;inset:0 -14px -14px;background:var(--vue) center/100% 100% no-repeat}.lv-niche.relief .lv-tome::before{content:none}
+.lv-rayons.attend .lv-tome,.lv-rayons.attend .lv-tome::before{background:none}
+.lv-niche.relief .lv-planche::before{content:none}.lv-niche.relief .lv-tome{background:none;touch-action:pan-y}
 .lv .lv-niche.relief .lv-tome:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .lv-toile{position:absolute;inset:-8px -15px auto;width:calc(100% + 30px);height:calc(100% + 42px);pointer-events:none}
 .lv-sortie{position:absolute;z-index:4;pointer-events:none}.lv-sortie.part{transition:opacity .3s;opacity:0!important}
@@ -52,8 +58,6 @@
 /* Fiche */
 .lv-couv{grid-template-columns:auto minmax(0,1fr)!important;align-items:center}
 .lv-couv>div:last-child{display:grid;gap:5px;justify-items:start}
-.lv-plat{width:112px;height:156px;display:grid;place-content:center;gap:6px;padding:12px;text-align:center;border-radius:3px 5px 5px 3px;background:linear-gradient(100deg,rgba(255,255,255,.16),transparent 40%,rgba(0,0,0,.2)),var(--cuir);outline:1px solid var(--or);outline-offset:-8px;color:#EBD9AE;box-shadow:6px 8px 16px rgba(40,26,16,.3);font-family:var(--naskh);font-size:1.15rem;line-height:1.6}
-.lv-plat small{font-size:.72rem;line-height:1.6}
 .lv-actes{display:grid;gap:10px}
 .lv-langues{display:grid;gap:10px}.lv-langues li{display:grid}.lv-langues small{color:var(--ink-2)}
 
@@ -74,6 +78,10 @@
 .lv .lv-p .ar{font-size:calc(1.42rem*var(--lv));line-height:2.05;margin:0 0 .5em;text-align:start}
 .lv-isnad{color:#566058}.lv-matn{color:#0F1512}
 .lv-tr{font:380 calc(1.06rem*var(--lv))/1.75 var(--read);margin:0 0 .7em}.lv-tr:lang(ur),.lv-tr:lang(fa){line-height:2.1}
+.lv-traduire{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:4px 0;padding:6px 16px;border:1px solid var(--accent);border-radius:99px;background:none;color:var(--accent-d);font-size:.95rem}.lv-traduire svg{width:20px;height:20px;flex:none}.lv-traduire:disabled{opacity:.75}.lv-traduire:disabled svg{animation:lv-tourne 2.4s linear infinite}@keyframes lv-tourne{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.lv-traduire:disabled svg{animation:none}}
+.lv-auto{margin-top:10px;padding-inline-start:12px;border-inline-start:2px solid var(--or);white-space:pre-line}.lv-auto:focus{outline:0}.lv-auto-dit{margin:4px 0 0;font-size:.86rem;line-height:1.5;color:var(--ink-2)}
+.lv-cit [lang=ar]{font-family:var(--naskh);font-size:1.28em;line-height:1.9}.lv-cit button{min-width:44px;min-height:32px;padding:0 4px;border:0;background:none;color:var(--accent-d);font:inherit;font-size:.9em;text-decoration:underline;text-underline-offset:3px}
 .lv-livre{margin:12px 0 4px!important;font:500 1.7rem/1.8 var(--naskh)!important;text-align:center;color:var(--vert)!important}
 .lv-k h3{margin:0;font:500 1.25rem/1.9 var(--naskh);color:#6B4A1E;text-align:center}
 .lv-ici{margin-inline:-14px;padding-inline:14px;background:rgba(185,155,101,.12);box-shadow:inset 3px 0 var(--or)}.lv-ici[dir=rtl]{box-shadow:inset -3px 0 var(--or)}
@@ -117,6 +125,6 @@
 .lv.nuit :is(.ap-b svg,.lv-outils svg){color:#9CCBB9}.lv.nuit mark{background:#6A5520}.lv.nuit .lv-choixl [aria-pressed=true]{background:#22332C}
 .lv.nuit .lv-verset :is(.verset-ar,.verset-sens,.verset-lien,figcaption,a,p){color:#E9E3D6}.lv.nuit .lv-verset .verset{background:#211F1B;border-color:var(--line)}
 @media(prefers-reduced-motion:reduce){.lv *{animation:none!important;transition:none!important}}
-.lv .ap-porte>span:not(.lv-dos){flex:1;min-width:0}
+.lv .ap-porte>span:not(.lv-cv){flex:1;min-width:0}
 @media(min-width:700px){.lv-planche{width:100%;max-width:640px;justify-self:center}}
 .lv.nuit .verset-note summary,.lv.nuit .verset-note{color:#9CCBB9}.lv.nuit .verset-note div{color:#E9E3D6}

@@ -11,7 +11,7 @@ const POUR_NOUR = ['mukhtasar', 'sadi', 'ibnkathir'], MAX_VERSETS = 5, LONG = 15
 // L'adresse vient de Vercel, jamais de la demande : personne ne peut faire lire un autre site au serveur
 const adresse = () => { const h = process.env.VERCEL_ENV === 'production' && process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL; return h && 'https://' + h + '/'; };
 let fonds; const passe = { cookie: '' };
-const unFonds = () => (fonds ||= (async () => {
+export const unFonds = () => (fonds ||= (async () => {
   const [registre, { retires }] = await Promise.all([lire('assets/livres/registre.json'), lire('assets/livres/retraits.json')]);
   const f = creerFonds({ registre, max: 40, lireOctets: async chemin => {
     const [fichier, v] = chemin.split('?v='), site = adresse(); let o;
@@ -31,7 +31,8 @@ export async function passages(versets, lang) {
   const f = await unFonds(), P = new Map(), bons = []; for (const v of versets) { const r = v.replace(/\s/g, ''); if (bons.length < MAX_VERSETS && !bons.includes(r) && await versetExiste(r)) bons.push(r); }
   await Promise.all(bons.flatMap(v => POUR_NOUR.filter(id => f.registre.editions[id] && !f.retires.has(id) && !f.retires.has(`${id}/${v}`)).map(async id => {
     const e = f.registre.editions[id], l = e.l[lang] ? lang : 'ar', p = await f.trouver(id, v); if (!p) return;
-    const [s] = await f.tranche(id, l, p.i, p.i + 1), t = textesDe(s).join('\n'); if (t) P.set(`${id}/${v}`, { nom: e.nom, t: t.length > LONG ? t.slice(0, LONG) + ' […]' : t });
+    let [s] = await f.tranche(id, l, p.i, p.i + 1); if (l !== 'ar' && !textesDe(s).length) [s] = await f.tranche(id, 'ar', p.i, p.i + 1);      // expliqué avec un autre verset dans cette langue : l'original
+    const t = textesDe(s).join('\n'); if (t) P.set(`${id}/${v}`, { nom: e.nom, t: t.length > LONG ? t.slice(0, LONG) + ' […]' : t });
   })));
   return new Map(bons.flatMap(v => POUR_NOUR.map(id => `${id}/${v}`)).filter(k => P.has(k)).map(k => [k, P.get(k)]));
 }

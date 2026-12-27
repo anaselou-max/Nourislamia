@@ -42,16 +42,17 @@
  },
  "baghawi": {
   "caracteres": {
-   "ar": 7524586
+   "ar": 7533175
   },
   "chapitres": 0,
   "controle": {
-   "coupes": [
+   "completes": [
     "4:43",
     "17:4",
     "18:10",
     "33:9"
    ],
+   "coupes": [],
    "notes_mal_fermees": 7,
    "notes_retirees": 7998,
    "recoupe": null,
@@ -59,7 +60,7 @@
    "versions": {},
    "vides": {}
   },
-  "empreinte": "2680140d0eaef10e80c416b743a3df54921683572913e6203c0422b6776bbd86",
+  "empreinte": "ba109e44d47c67730fed7feac6a13e76657c113788896c8e3d5e3ac7fad03d80",
   "originaux": {
    "quran.db": "10e61f615ab5e6a3440e8ecc8ba1dc2273d12cd9048752760fe53a44d191cc27"
   },
@@ -92,25 +93,20 @@
  },
  "bulugh": {
   "caracteres": {
-   "ar": 448976
+   "ar": 448933
   },
   "chapitres": 19,
   "controle": {
+   "numeros": {
+    "corriges": 8,
+    "decoupes": 3
+   },
    "recoupe": null,
    "regroupes": 0,
    "trous": [
-    189,
-    284,
     333,
-    515,
     616,
-    677,
-    711,
-    845,
     873,
-    955,
-    1032,
-    1110,
     1158,
     1159,
     1160,
@@ -148,18 +144,16 @@
     1371,
     1372,
     1373,
-    1449,
-    1473,
-    1554
+    1449
    ]
   },
-  "empreinte": "726bb62b0a8f08fb87d28be914f8d66f296903a9d328fc91ffda8ff496d06eca",
+  "empreinte": "05ecfe06fad4611a717dea33e5b5e27d9141509cde582d26b99eeabd3df42e21",
   "originaux": {
    "hadith.db": "866e30dd1a846c94f8420bee0f3f0f89dbe5ab13ae769b67b9474422efb62943"
   },
   "sections": 16,
-  "segments": 1786,
-  "unites": 1767
+  "segments": 1789,
+  "unites": 1770
  },
  "ibnkathir": {
   "caracteres": {
@@ -189,6 +183,9 @@
   },
   "chapitres": 1537,
   "controle": {
+   "numeros": {
+    "corriges": 1
+   },
    "recoupe": {
     "absents": [],
     "base": "quranlab/hadith ibnmajah-ar",
@@ -196,11 +193,9 @@
     "textes": 4338
    },
    "regroupes": 5,
-   "trous": [
-    1929
-   ]
+   "trous": []
   },
-  "empreinte": "fdbab8644f225222e4d6da4f34beec228631f8201620a8a89a6d6bf679f54e0f",
+  "empreinte": "133dc347b666c149b2f97a31333c7cad19baeab3d9c7187666339485eab48174",
   "originaux": {
    "hadith.db": "866e30dd1a846c94f8420bee0f3f0f89dbe5ab13ae769b67b9474422efb62943"
   },
@@ -405,19 +400,43 @@
  },
  "sadi": {
   "caracteres": {
-   "ar": 3827870
+   "ar": 3827870,
+   "fa": 5246948,
+   "id": 6891016,
+   "ru": 4927941,
+   "tr": 5449150,
+   "ur": 5759023
   },
   "chapitres": 0,
   "controle": {
+   "completes": [],
    "coupes": [],
    "notes_mal_fermees": 3,
    "notes_retirees": 2994,
    "recoupe": null,
    "trous": [],
-   "versions": {},
-   "vides": {}
+   "versions": {
+    "fa": "1.0.0",
+    "id": "1.0.0",
+    "ru": "1.0.0",
+    "tr": "1.0.0",
+    "ur": "1.0.0"
+   },
+   "vides": {
+    "fa": [
+     "2:212",
+     "28:16",
+     "56:43"
+    ],
+    "id": [
+     "72:9"
+    ],
+    "tr": [
+     "2:220"
+    ]
+   }
   },
-  "empreinte": "162d093c831d8e7bfe2ea4175483d33a163757b19d2f3aafb87737dc81dbd84b",
+  "empreinte": "5e0a738553189a2a940cf1e4a1b8e7f696fe74a3d305d483ce668b0d68060be3",
   "originaux": {
    "quran.db": "10e61f615ab5e6a3440e8ecc8ba1dc2273d12cd9048752760fe53a44d191cc27"
   },
@@ -449,25 +468,16 @@
   },
   "chapitres": 0,
   "controle": {
+   "completes": [],
    "coupes": [],
    "notes_mal_fermees": 2,
    "notes_retirees": 68784,
    "recoupe": null,
    "trous": [],
    "versions": {},
-   "vides": {
-    "ar": [
-     "4:168",
-     "26:16",
-     "26:205",
-     "37:25",
-     "37:62",
-     "37:103",
-     "50:13"
-    ]
-   }
+   "vides": {}
   },
-  "empreinte": "2b6d388034e8b5dd973e6ef18d43ae61701b37d689d1c267c179dd70b3a2b985",
+  "empreinte": "c0b55052da3b9f8b198438e2d9e388eeca95c68c745cdb8432875a40ee15c9a4",
   "originaux": {
    "quran.db": "10e61f615ab5e6a3440e8ecc8ba1dc2273d12cd9048752760fe53a44d191cc27"
   },
@@ -481,24 +491,22 @@
   },
   "chapitres": 2170,
   "controle": {
+   "numeros": {
+    "corriges": 2,
+    "renumerotes": 356
+   },
    "recoupe": {
     "absents": [],
     "base": "quranlab/hadith tirmidhi-ar",
     "retrouves": 3924,
     "textes": 3924
    },
-   "regroupes": 350,
+   "regroupes": 3,
    "trous": [
-    455,
-    2089,
-    3368,
-    3717,
-    3758,
-    3759,
-    3799
+    2089
    ]
   },
-  "empreinte": "22f3d81aa02bfbb2a52ccaf1dd9ac38f716b1770abf044660c6dc1a59eaf5b24",
+  "empreinte": "2a8db97ac1289950e77f4e0d85afbe525f50f4869b65955cfcae30580a980e00",
   "originaux": {
    "hadith.db": "866e30dd1a846c94f8420bee0f3f0f89dbe5ab13ae769b67b9474422efb62943"
   },

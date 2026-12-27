@@ -101,6 +101,24 @@ export function propre(p) {
 }
 // Le nombre de mots de suite qui se lisent dans le Coran, écrits hors d'un repère : ils échapperaient au texte contrôlé
 const motsDuCoran = async x => suiteLue(x, (await coran()).plat);
+// ── LE CORAN DANS UN LIVRE ── rend chaque passage coranique cité, avec sa place dans le texte et son verset ; pres : le verset commenté, préféré si la formule se lit à plusieurs endroits
+const places = unefois(async () => { const { textes, debuts, plat } = await coran(), l = []; let n = 0; textes.forEach((t, i) => { if (debuts.includes(i)) n++; l.push(n); n += os(t[0]).length; }); return { plat, l }; });
+export async function coranDans(t, { pres = '', accolades = true } = {}) {
+  const { plat, l } = await places(), { debuts } = await coran(), trouves = [], [ps, pa] = pres.split(':').map(Number), ici = pres ? debuts[ps - 1] + pa - 1 : -1;
+  const lieu = async o => { let choix = -1; for (let k = plat.indexOf(o), n = 0; k >= 0 && n < 400; k = plat.indexOf(o, k + 1), n++) { let a = 0, b = l.length - 1; while (a < b) { const m = (a + b + 1) >> 1; l[m] <= k ? a = m : b = m - 1; } if (choix < 0 || (ici >= 0 && Math.abs(a - ici) < Math.abs(choix - ici))) choix = a; if (ici < 0) break; } return choix < 0 ? '' : lieuDe(choix); };
+  // Un mot court ne reçoit de référence que s'il est dans le verset commenté ou tout près ; sinon il reste en arabe, sans référence
+  const prendre = async (a, b) => { const o = os(t.slice(a, b)); if (!o || !plat.includes(o)) return false; trouves.push({ a, b, ref: (ici >= 0 && await autour(o)) || (o.length > 7 ? await lieu(o) : '') }); return true; };
+  const autour = async o => { for (const d of [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, 6]) { const i = ici + d, r = i >= 0 && i < l.length ? l[i] : -1; if (r >= 0 && plat.slice(r, l[i + 1] ?? plat.length).includes(o)) return lieuDe(i); } return ''; };
+  // Entre accolades, les tafsirs écrivent le Coran : un seul mot suffit
+  if (accolades) for (const m of t.matchAll(/\{([^{}]+)\}/g)) await prendre(m.index, m.index + m[0].length);
+  // Ailleurs, six mots de suite au moins, sans virgule : « établir la prière, donner la zakat » se dit aussi hors du Coran
+  const mots = [...t.matchAll(/[\u0600-\u06ff]+/g)].filter(m => nu(m[0])).map(m => ({ a: m.index, b: m.index + m[0].length })), pris = (a, b) => trouves.some(x => a < x.b && b > x.a);
+  for (let i = 0; i + 6 <= mots.length; i++) {
+    let n = 0; for (let k = 6; i + k <= mots.length; k++) { const a = mots[i].a, b = mots[i + k - 1].b; if (pris(a, b) || /[.؟!:؛،{}()\n]/.test(t.slice(a, b))) break; const o = os(t.slice(a, b)); if (!plat.includes(o)) break; if (o.length >= 20) n = k; }
+    if (n && await prendre(mots[i].a, mots[i + n - 1].b)) i += n - 1;
+  }
+  return trouves.sort((x, y) => x.a - y.a);
+}
 const parolesPlates = unefois(async () => (await recueil()).l.map(h => os(h.t)).join('|')), motsDuRecueil = async x => suiteLue(x, await parolesPlates());
 function suiteLue(x, plat) {
   let max = 0;
