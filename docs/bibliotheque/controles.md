@@ -26,5 +26,6 @@ Tous ont été faits par programme, ici, avant toute mise en ligne. Refaire les 
 
 ## Ce qui n'a pas été vérifié
 - Les réponses de Nour ci-dessus viennent d'une IA simulée ; seuls la recherche, les passages et les contrôles étaient réels.
+- La version d'essai est publiée, mais ce réseau ne permet pas de l'ouvrir d'ici : la lecture des tafsirs par le serveur de Vercel et le refus des livres retirés n'y ont pas été vus fonctionner.
 - Aucun essai sur un vrai téléphone, ni avec un vrai lecteur d'écran.
 - Aucune relecture humaine : ni texte, ni traduction, ni degré, ni droits.
