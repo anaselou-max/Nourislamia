@@ -124,7 +124,7 @@ test('une œuvre n\'a qu\'une fiche, et chaque école a au moins un livre lisibl
   const X = R.externes.map(x => x.id); assert.deepEqual(X.filter(i => R.editions[i]), []); assert.equal(new Set([...IDS, ...X]).size, IDS.length + X.length);
   for (const ec of ['hanafi', 'maliki', 'shafii', 'hanbali']) assert.ok(IDS.some(i => R.editions[i].ec === ec && R.editions[i].e === 'complet'), ec); assert.equal(R.editions.malik.ec, 'maliki'); assert.equal(R.editions.malik.r, 'hadith');
   for (const x of R.externes) assert.equal(x.u, undefined, x.id);      // « u » est l'épaisseur du livre en relief : jamais un lien
-  for (const x of R.externes) if (x.voir) { assert.ok(x.voir[0], x.id); assert.match(x.voir[1], /^https:\/\/hdith\.com\/encyclopedia\/book\/b-\d+$/, x.id); }
+  for (const x of [...R.externes, ...Object.values(R.editions)]) if (x.voir) { assert.ok(x.voir[0], x.id ?? x.t); assert.match(x.voir[1], /^https:\/\/(?:hdith\.com\/encyclopedia\/book\/b-\d+|quran\.com\/6\/1\/tafsirs\/ar-tafseer-al-qurtubi)$/, x.id); }
 });
 test('un import refait donne exactement les mêmes livres : aucun résultat ne dépend du hasard', async t => {
   const { execFileSync } = await import('node:child_process'), { fileURLToPath } = await import('node:url'), py = `
