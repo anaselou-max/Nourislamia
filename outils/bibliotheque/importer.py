@@ -5,11 +5,17 @@
   quran.db             huggingface.co/datasets/tafsircenter/tafsir-mcp-data
   quranenc/<nom>.zip   quranenc.com/downloads/sqlite/<nom>_mokhtasar.zip, et <nom>.json (réponse de translations/updates)
   wikisource/<page>.json  ar.wikisource.org, texte et numéro de révision (« / » écrit « __ »)
+  wikisource-grands/<édition>.json  ar.wikisource.org, écrit par telecharger.py
   recoupe/<nom>.parquet  huggingface.co/datasets/quranlab/hadith, <nom>-ar : seconde base, pour contrôler et pour les avis des savants
 
+Avec « --simuler », dit ce qui serait fait pour chaque édition, sans rien écrire.
 Un import interrompu se relance : une édition n'est remplacée qu'une fois entière, et la relancer donne les mêmes octets.
 Seules les espaces, les marques de direction et les balises sont retirées. Aucune lacune n'est comblée : elle est notée."""
 import collections, concurrent.futures, gzip, hashlib, html, json, pathlib, re, shutil, sqlite3, sys, zipfile
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))        # « -I » n'y met pas le dossier du script
+import grands
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 SORTIE = RACINE / 'assets/livres'
@@ -430,8 +436,32 @@ def empreinte(f):
     return h.hexdigest()
 
 
+def simuler(src, choix):
+    """Ce que l'import ferait, sans rien écrire : une ligne par édition. Une œuvre n'a qu'un identifiant, reconnu au titre et à l'auteur."""
+    faits = json.loads((SORTIE / 'imports.json').read_text())
+    oeuvres = json.loads((RACINE / 'outils/bibliotheque/oeuvres.json').read_text())['oeuvres']
+    cle = lambda ar, a: (re.sub(r'^(كتاب|ال)', '', nu(ar).replace(' ', '')), re.sub(r'[^a-z]', '', a.lower())[-8:])
+    connues = collections.defaultdict(set)
+    for i, o in [*oeuvres.items(), *((i, {'ar': e['ar'], 'auteur': e['auteur']}) for i, e in CONF['editions'].items())]:
+        connues[cle(o['ar'], o['auteur'] or '')].add(i)
+    for i, e in CONF['editions'].items():
+        if choix and i not in choix:
+            continue
+        double = connues[cle(e['ar'], e['auteur'] or '')] - {i}
+        f = src / 'wikisource-grands' / f'{i}.json'
+        if double:
+            action = 'ARRÊT : même titre et même auteur que ' + ', '.join(sorted(double))
+        elif i in faits:
+            action = 'déjà là : rien à faire' if 'grand' not in e else 'déjà là, original identique : rien à faire' if faits[i]['originaux'].get(f.name) == (f.exists() and empreinte(f)) else 'déjà là, original différent : à comparer avant de remplacer'
+        else:
+            action = ('rattacher le texte à la fiche existante' if i in oeuvres else 'ajouter une œuvre absente') + ('' if f.exists() or 'grand' not in e else ' ; original pas encore reçu')
+        print(f'{i:16} {action}')
+
+
 def main():
-    src, choix = pathlib.Path(sys.argv[1]), sys.argv[2:]
+    src, choix = pathlib.Path(sys.argv[1]), [x for x in sys.argv[2:] if x != '--simuler']
+    if '--simuler' in sys.argv:
+        return simuler(src, choix)
     f = SORTIE / 'imports.json'
     faits = json.loads(f.read_text()) if f.exists() else {}
     with concurrent.futures.ProcessPoolExecutor() as p:
@@ -445,9 +475,11 @@ def main():
 
 
 def une(cle, e, src):
-    langues, toc, sous, ctl = (hadiths if 'recueil' in e else textes if e['source'] == 'wikisource' else tafsir)(cle, e, src)
+    langues, toc, sous, ctl = (grands.lire if 'grand' in e else hadiths if 'recueil' in e else textes if e['source'] == 'wikisource' else tafsir)(cle, e, src, *([propre] if 'grand' in e else []))
     h = ecrire(cle, langues, toc, sous)
     fichiers = [src / 'wikisource' / (t.replace('/', '__') + '.json') for t in ctl.get('revisions', {})]
+    if 'grand' in e:
+        fichiers = [src / 'wikisource-grands' / f'{cle}.json']
     fichiers = [src / 'hadith.db', *fichiers] if 'recueil' in e else fichiers if fichiers else [src / 'quran.db'] if 'table' in e else [src / 'quran.db', *sorted((src / 'quranenc').glob('*.zip'))]
     ref = langues['ar']
     return {'empreinte': h, 'originaux': {x.name: empreinte(x) for x in fichiers}, 'segments': len(ref), 'unites': sum(s[1] in 'hvp' for s in ref), 'sections': len(toc), 'chapitres': len(sous),

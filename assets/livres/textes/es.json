@@ -36,7 +36,7 @@
  },
  "aucunPassage": "No se encontró ningún pasaje.",
  "limite": "La búsqueda se detiene en los primeros {n} pasajes.",
- "sansGrands": "En los tafsires extensos se busca desde el libro abierto.",
+ "sansGrands": "En los libros grandes se busca desde el libro abierto.",
  "lireEntier": "Leer completo",
  "lire": "Leer",
  "sommaire": "Índice",
@@ -45,7 +45,8 @@
   "complet": "Texto completo",
   "sans_preface": "Texto completo, sin el prólogo del autor",
   "partiel": "Texto incompleto",
-  "externe": "Texto aún no disponible aquí"
+  "externe": "Texto aún no disponible aquí",
+  "verif": "En revisión"
  },
  "manque": {
   "numeros": {
@@ -59,7 +60,8 @@
   "coupes": {
    "one": "{n} pasaje está cortado en la fuente.",
    "other": "{n} pasajes están cortados en la fuente."
-  }
+  },
+  "fin": "La fuente se detiene antes del final del libro."
  },
  "edition": "La edición",
  "voirEdition": "Ver la edición",
@@ -129,5 +131,25 @@
  "avisDifferents": "Las opiniones difieren",
  "sansDegre": "Grado no indicado en esta edición.",
  "retire": "Este contenido fue retirado de la biblioteca.",
- "retourQuestion": "Volver a mi pregunta"
+ "retourQuestion": "Volver a mi pregunta",
+ "ecoles": {
+  "hanafi": "Hanafí",
+  "maliki": "Malikí",
+  "shafii": "Shafií",
+  "hanbali": "Hanbalí"
+ },
+ "verifAide": "Existe un texto, pero todavía no es lo bastante fiable para leerlo aquí. Se ofrecerá después de comprobarlo.",
+ "lireTomes": "Leer los tomos disponibles",
+ "tomesSur": "{n} de {t} partes están aquí.",
+ "tomesIci": "Disponibles aquí",
+ "tomesAbsents": "Ausentes en la fuente",
+ "partie": "Parte {t}, pasaje {n}",
+ "tomePage": "Tomo {t}, página {n}",
+ "comparerCoran": "Cita para comparar con el Corán:",
+ "ecole": "Escuela",
+ "lireArabe": "Leer en árabe",
+ "extraitDe": "Extracto de",
+ "transcriptionPages": "Comprobada por programa, aún no revisada por una persona. Las páginas son las de una edición impresa, anotadas por la fuente.",
+ "sommaireAide": "La integridad se juzga según el índice de la fuente. Falta compararla con una edición impresa.",
+ "lireSource": "Leer en la fuente: {s}"
 }

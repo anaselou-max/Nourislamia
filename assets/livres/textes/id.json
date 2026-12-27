@@ -34,7 +34,7 @@
  },
  "aucunPassage": "Tidak ada bagian yang ditemukan.",
  "limite": "Pencarian berhenti pada {n} bagian pertama.",
- "sansGrands": "Tafsir yang besar dicari dari dalam kitab yang terbuka.",
+ "sansGrands": "Pencarian dalam kitab besar dilakukan dari kitab yang terbuka.",
  "lireEntier": "Baca lengkap",
  "lire": "Baca",
  "sommaire": "Daftar isi",
@@ -43,7 +43,8 @@
   "complet": "Teks lengkap",
   "sans_preface": "Teks lengkap, tanpa mukadimah penulis",
   "partiel": "Teks belum lengkap",
-  "externe": "Teks belum tersedia di sini"
+  "externe": "Teks belum tersedia di sini",
+  "verif": "Sedang diperiksa"
  },
  "manque": {
   "numeros": {
@@ -54,7 +55,8 @@
   },
   "coupes": {
    "other": "{n} bagian terpotong di sumbernya."
-  }
+  },
+  "fin": "Sumber berhenti sebelum akhir kitab."
  },
  "edition": "Edisi",
  "voirEdition": "Lihat edisi",
@@ -124,5 +126,25 @@
  "avisDifferents": "Pendapat berbeda",
  "sansDegre": "Derajat tidak disebutkan dalam edisi ini.",
  "retire": "Konten ini telah ditarik dari perpustakaan.",
- "retourQuestion": "Kembali ke pertanyaanku"
+ "retourQuestion": "Kembali ke pertanyaanku",
+ "ecoles": {
+  "hanafi": "Hanafi",
+  "maliki": "Maliki",
+  "shafii": "Syafi'i",
+  "hanbali": "Hanbali"
+ },
+ "verifAide": "Ada teksnya, tetapi belum cukup terpercaya untuk dibaca di sini. Teks akan tersedia setelah diperiksa.",
+ "lireTomes": "Baca jilid yang tersedia",
+ "tomesSur": "{n} dari {t} bagian ada di sini.",
+ "tomesIci": "Tersedia di sini",
+ "tomesAbsents": "Tidak ada di sumber",
+ "partie": "Bagian {t}, kutipan {n}",
+ "tomePage": "Jilid {t}, halaman {n}",
+ "comparerCoran": "Kutipan untuk dibandingkan dengan Al-Qur'an:",
+ "ecole": "Mazhab",
+ "lireArabe": "Baca dalam bahasa Arab",
+ "extraitDe": "Cuplikan dari",
+ "transcriptionPages": "Diperiksa oleh program, belum ditinjau oleh seseorang. Nomor halaman mengikuti edisi cetak yang dicatat oleh sumber.",
+ "sommaireAide": "Kelengkapan dinilai dari daftar isi sumber. Masih perlu dibandingkan dengan edisi cetak.",
+ "lireSource": "Baca di sumbernya: {s}"
 }
