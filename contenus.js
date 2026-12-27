@@ -4,6 +4,7 @@ import './langues.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url);
 export const RUBRIQUES = ['coran', 'sira', 'anbiya', 'hadith', 'fiqh', 'aqida', 'akhlaq', 'tibb', 'isnad'];
 const EMO = { aqida: '🕌', akhlaq: '🌸', fiqh: '⚖️', isnad: '⛓️', tibb: '🌿', coran: '📖', sira: '🌙' };
+const LIRE = ['bukhari', 'muslim', 'abudawud', 'tirmidhi', 'nasai', 'ibnmajah'];                                     // recueils dont un numéro ouvre la bibliothèque
 const SITE = { bukhari: 1, muslim: 1, tirmidhi: 1, abudawud: 1, adab: 1 };                                    // recueils présents sur sunnah.com
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -34,6 +35,8 @@ async function outils(langue) {
   return {
     c, K, T, M, nom, dire, rtl, fleche, livre,
     chaine: t => t.map(maillon).join(fleche),
+    // « Lire dans le livre » : seulement pour un numéro présent dans la bibliothèque (livres.js)
+    lire: (l, L) => { const r = l.find(x => LIRE.includes(x[0]) && /^\d+[a-z]?$/.test(x[1])); return r ? ` <button type="button" class="lire-livre" data-action="lireLivre" data-arg="${r[0]}/${K.liens[r[0] + ':' + r[1]] || r[1]}">${esc(L.livre.lire)}</button>` : ''; },
     refs: (l, lien = true) => l.map(r => (lien && SITE[r[0]] && r[1] && r[1] !== 'intro' ? `<a href="https://sunnah.com/${r[0]}:${K.liens[r[0] + ':' + r[1]] || r[1]}" target="_blank" rel="noopener">${esc(livre(r))}</a>` : esc(livre(r)))).join(virgule),
     auteur: s => (s[2] && s[3] ? dire(M.mort, { x: nom(s[1]), h: ch(s[2]), g: ch(s[3]) }) : s[2] ? dire(M.mortH, { x: nom(s[1]), h: ch(s[2]) }) : s[3] ? dire(M.mortG, { x: nom(s[1]), g: ch(s[3]) }) : nom(s[1])),
     degre: d => dire(M.degre, { d: T.degres[d].split(/ ?[(（]/)[0] }), cite: t => dire(M.cite, { t: esc(t) })
@@ -78,7 +81,7 @@ export async function sources({ langue, L }) {
   return { titre: L.mTitle, desc: L.mDesc, html: S.avis + RUBRIQUES.map(id => `<div class="sug-sec" style="margin-top:14px">${esc(L.cats[id])}</div>${cartes(id, O, S, L)}`).join('') };
 }
 export async function source(nom, { langue, L }) {
-  const [O, F] = await Promise.all([outils(langue), partie('fiches', langue, L)]), k = O.K.fiches[nom], f = F.d[nom]; if (!k || !f) throw new Error('fiche inconnue : ' + nom);
+  const [O, F, B] = await Promise.all([outils(langue), partie('fiches', langue, L), lire('assets/livres/registre.json').catch(() => ({ lignes: {} }))]), ouvrage = B.lignes[nom], k = O.K.fiches[nom], f = F.d[nom]; if (!k || !f) throw new Error('fiche inconnue : ' + nom);
   const [intro, methode, titre, sens, ref, chercher, phrase] = f, s = Object.values(O.K.sources).flat().find(x => x[0] === nom);
   const chaine = k.chaine ? O.chaine(k.chaine) + (k.d ? ' — ' + O.degre(k.d) : '') : phrase.replace(/ ← /g, O.fleche), abregee = k.chaine ? k.chaine.includes('…') : phrase.includes('...');
   const section = (t, x) => `<div class="detail-section"><div class="detail-label">${esc(t)}</div><p class="detail-text"${F.sens}>${esc(x)}</p></div>`;
@@ -88,7 +91,7 @@ export async function source(nom, { langue, L }) {
       <div class="detail-hadith"><div class="detail-hadith-title"${F.sens}>${esc(k.nu ? titre : O.dire(O.M.exemple, { t: titre }))}</div>
         ${!k.v && !k.ar ? `<p class="detail-text"${F.sens}>${esc(sens)}</p>` : k.v ? await verset(k.v, langue, L) + (sens ? `<p class="detail-text"${F.sens}>${esc(sens)}</p>` : '') : `${arabe(k.ar)}<div class="detail-trad"${F.sens}>${O.cite(sens)}</div>`}
         ${chaine ? boite(L, chaine, abregee) : ''}<div class="detail-ref"${F.sens}>${esc(ref)}</div></div>
-      ${section(L.dSearch, chercher)}<div class="ask-barre"><button class="ask-cat-btn" data-action="askSource" data-arg="${encodeURIComponent(O.nom(nom))}">${esc(L.dAskAI)}</button></div></div>`
+      ${section(L.dSearch, chercher)}<div class="ask-barre">${ouvrage && B.editions[ouvrage] ? `<button class="ask-cat-btn" data-action="lireLivre" data-arg="${ouvrage}">${esc(L.livre.lire)}</button>` : ''}<button class="ask-cat-btn" data-action="askSource" data-arg="${encodeURIComponent(O.nom(nom))}">${esc(L.dAskAI)}</button></div></div>`
   };
 }
 export async function hadiths({ langue, L }) {
@@ -98,7 +101,7 @@ export async function hadiths({ langue, L }) {
     titre: L.hadithsTitle, desc: N.dire(langue, L.hadithsSub, { n: O.K.hadiths.length }),
     html: `<div class="hadiths-intro">${esc(L.hadithsIntro)}</div>${H.avis}` + Object.keys(par).map(id => `<div class="sug-sec" style="margin-top:16px">${EMO[id]} ${esc(O.T.rubriques[id])}</div>` + par[id].map(([h, [theme, sens]]) => `<div class="hadith-card">
       <div class="hadith-theme"${H.sens}>${esc(theme)}</div>${arabe(h.ar)}<div class="detail-trad"${H.sens}>${O.cite(sens)}</div>${boite(L, O.chaine(h.chaine), h.chaine.includes('…'))}
-      <div class="hadith-foot"><span class="hadith-ref">${O.refs(h.ref)}</span><span class="hadith-degre">${esc(O.T.degres[h.d])}</span></div></div>`).join('')).join('') + `<p class="detail-note">${esc(L.sensNote)}</p>`
+      <div class="hadith-foot"><span class="hadith-ref">${O.refs(h.ref)}</span>${O.lire(h.ref, L)}<span class="hadith-degre">${esc(O.T.degres[h.d])}</span></div></div>`).join('')).join('') + `<p class="detail-note">${esc(L.sensNote)}</p>`
   };
 }
 export async function sujet(cle, question, { langue, L }) {
@@ -108,7 +111,7 @@ export async function sujet(cle, question, { langue, L }) {
     titre: t.titre, desc: couper(t.intro, 90, S.c),
     html: `<div class="detail-view">${S.avis}<div class="cat-intro"${S.sens}>${esc(t.intro)}</div>` + t.s.map(([h, x], i) => `<div class="detail-section"><div class="detail-label"${S.sens}>${esc(h)}</div><p class="detail-text"${S.sens}>${esc(x)}</p>${versets[i] || ''}</div>`).join('') +
       `<div class="detail-hadith"><div class="detail-hadith-title">${esc(L.dProof)}</div>${arabe(k.ar)}<div class="detail-trad"${S.sens}>${O.cite(t.hadith)}</div>${boite(L, O.chaine(k.chaine), k.chaine.includes('…'))}
-      <div class="detail-ref">${O.refs(k.ref)} — ${esc(O.degre(k.d))}</div><p class="detail-note">${esc(L.sensNote)}</p></div>
+      <div class="detail-ref">${O.refs(k.ref)} — ${esc(O.degre(k.d))}</div>${O.lire(k.ref, L)}<p class="detail-note">${esc(L.sensNote)}</p></div>
       <div class="ask-barre"><button class="ask-cat-btn" data-action="askTopic" data-arg="${encodeURIComponent(question)}">${esc(L.dAskAI)}</button></div></div>`
   };
 }

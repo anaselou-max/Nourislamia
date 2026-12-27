@@ -35,6 +35,12 @@ export function regles({ mode, ip, email }, date = new Date()) {
     { nom: 'jour', cle: 'pdf:' + qui, max: nombre('LIMIT_PDF_DAY', 60), duree: JOUR },
     { nom: 'total', cle: 'pdftotal', max: nombre('LIMIT_PDF_TOTAL_DAY', 500), duree: JOUR }
   ];
+  // Erreurs signalées dans un livre
+  if (mode === 'signaler') return [
+    { nom: 'minute', cle: 'sigmin:' + qui, max: nombre('LIMIT_SIGNALER_MINUTE', 3), duree: MINUTE },
+    { nom: 'jour', cle: 'sig:' + qui, max: nombre('LIMIT_SIGNALER_DAY', 20), duree: JOUR },
+    { nom: 'total', cle: 'sigtotal', max: nombre('LIMIT_SIGNALER_TOTAL_DAY', 300), duree: JOUR }
+  ];
   // Explications des savants : seules celles qui restent à écrire sont comptées
   if (mode === 'savants') return [
     { nom: 'minute', cle: 'savmin:' + qui, max: nombre('LIMIT_SAVANTS_MINUTE', 5), duree: MINUTE },

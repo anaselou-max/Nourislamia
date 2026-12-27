@@ -346,7 +346,8 @@
     localStorage.removeItem('nour_imam_nuage'); localStorage.removeItem('nour_imam_qui');
   }
   // La progression de « Mémoriser » non plus (memoire-garde.js)
-  async function progression(o) { try { if (localStorage.getItem('memorisation:' + user.id)) await (await import('./memoire-garde.js')).partir(user.id, o); } catch (e) {} }
+  // Ni les signets et les notes de la bibliothèque (livres-garde.js) : ils restent sur l'appareil, sous le nom du compte, et partent avec lui
+  async function progression(o) { if (o.effacer) localStorage.removeItem('nour_livres:' + user.id); try { if (localStorage.getItem('memorisation:' + user.id)) await (await import('./memoire-garde.js')).partir(user.id, o); } catch (e) {} }
   // Page rechargée : aucune donnée du compte ne reste à l'écran ni en mémoire
   function leave(keepLocal) { user = null; clearTimeout(timer); if (keepLocal) localStorage.removeItem(K.owner); else clearLocal(); localStorage.removeItem(K.auth); location.replace(home()); }
 

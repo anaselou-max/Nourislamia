@@ -20,8 +20,12 @@ function inline(t){
   return esc(t)
     .replace(/\*\*\*(.+?)\*\*\*/g,'<strong><em>$1</em></strong>')
     .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
-    .replace(/\*([^\s*](?:[^*]*[^\s*])?)\*/g,'<em>$1</em>');
+    .replace(/\*([^\s*](?:[^*]*[^\s*])?)\*/g,'<em>$1</em>')
+    // Une référence contrôlée reste un lien, et son adresse se lit aussi sur le papier
+    .replace(/\((sunnah\.com\/([a-z]+):(\w+))\)/g,(m,u,r,n)=>`(<a dir="ltr" href="https://${u}">${u}</a> · ${livre(r+'/'+n)})`)
+    .replace(/\(nour:([a-z]+\/[\d:]+)\)/g,(m,p)=>`(${livre(p)})`);
 }
+const SITE='nimax-eight.vercel.app', livre=p=>`<a dir="ltr" href="https://${SITE}/#livre=${p}">${SITE}/#livre=${p}</a>`;
 // Isole les passages dans l'autre écriture, sans toucher aux balises
 function sens(h,rtl){
   return h.split(/(<[^>]*>|&\w+;)/).map((p,i)=>i%2?p:rtl

@@ -1,10 +1,11 @@
 // api/chat.js — Relais sécurisé vers l'IA de Nour Islamia.
 // La clé API et les consignes restent sur le serveur. Chaque demande est contrôlée puis comptée avant d'être payée.
 import { consignes, RUBRIQUES } from './_consignes.js';
-import { admise, message } from './_langues.js';
+import { admise, message, textes } from './_langues.js';
 import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
 import { ia } from './_ia.js';
+import { laisserPasser, passages, fichesLivres, connusLivres, versetExiste } from './_livres.js';
 import { chercher, connus, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
@@ -27,6 +28,13 @@ export function controler(body) {
   let total = propres.reduce((s, m) => s + m.content.length, 0);
   while (propres.length > 1 && (total > MAX_TOTAL || propres[0].role !== 'user')) total -= propres.shift().content.length;
   return { messages: propres };
+}
+
+// Une vraie réponse qui ne cite aucun verset, aucun hadith ni aucun passage contrôlé le dit elle-même
+const LONGUE = 400;
+async function sansPreuve(t, pose, lang) {
+  if (t.length < LONGUE || pose.size) return ''; for (const [, s, v] of t.matchAll(/\[\[\s*(\d+)\s*:\s*(\d+)/g)) if (await versetExiste(`${s}:${v}`)) return '';
+  const p = (await textes(lang)).livre.sansPreuve; return t.includes(p) ? '' : p;
 }
 
 export default async function handler(req, res) {
@@ -63,23 +71,24 @@ export default async function handler(req, res) {
   const arret = new AbortController();
   res.on('close', () => arret.abort());
   try {
-    let filtre, hadiths = '';
+    let filtre, hadiths = '', livres = '', transmis = [];
     if (question) {
       for (const m of messages) if (m.role === 'assistant') m.content = replier(m.content);
       // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
-      const trouves = await chercher(messages, arret.signal).catch(e => { if (arret.signal.aborted) throw e; console.error('[chat] recherche', e.message); return new Map(); });
-      hadiths = fiches(trouves); filtre = poser(trouves, lang);
+      const trouves = await chercher(messages, arret.signal).catch(e => { if (arret.signal.aborted) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [] }; });
+      laisserPasser(req); const P = await passages(trouves.versets, lang).catch(e => { console.error('[chat] livres', e.message); return new Map(); });
+      hadiths = fiches(trouves.hadiths); livres = fichesLivres(P); transmis = [...trouves.hadiths.keys(), ...P.keys()]; filtre = poser(trouves.hadiths, lang, false, P);
     } else {      // les hadiths repassent par leur repère : le texte, le degré et la référence sont posés de nouveau, dans la langue demandée
-      const texte = replier(messages[0].content), c = mettreDeCote(texte), a = remettre(c.l), b = poser(await connus(texte), lang, true); messages[0].content = c.texte;
+      const texte = replier(messages[0].content), c = mettreDeCote(texte), a = remettre(c.l), b = poser(await connus(texte), lang, true, await connusLivres(texte)); messages[0].content = c.texte;
       filtre = { ajouter: async t => b.ajouter(await a.ajouter(t)), finir: async () => await b.ajouter(await a.finir()) + await b.finir() };
     }
-    const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths });
+    const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths, livres });
     const flux = await ia({ system, messages }, arret.signal);
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
     res.setHeader('Connection', 'keep-alive');
-    const ecrire = e => res.write(`data: ${JSON.stringify(e)}\n\n`), dire = t => { if (t) ecrire({ type: 'content_block_delta', delta: { type: 'text_delta', text: t } }); };
-    const dec = new TextDecoder(); let reste = '';
+    const ecrire = e => res.write(`data: ${JSON.stringify(e)}\n\n`), dire = t => { if (t) dit += t; if (t) ecrire({ type: 'content_block_delta', delta: { type: 'text_delta', text: t } }); };
+    const dec = new TextDecoder(); let reste = '', dit = '';
     for await (const m of flux) {
       const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop();
       for (const x of l) {
@@ -87,7 +96,10 @@ export default async function handler(req, res) {
         const e = JSON.parse(x.slice(5));
         if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') dire(await filtre.ajouter(e.delta.text)); }
         else if (e.type === 'message_start') ecrire({ type: e.type, message: { usage: e.message?.usage } });
-        else if (e.type === 'message_delta') { dire(await filtre.finir()); ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
+        else if (e.type === 'message_delta') {
+          dire(await filtre.finir());
+          if (question) { const manque = await sansPreuve(dit, filtre.pose, lang); if (manque) dire('\n\n' + manque); ecrire({ type: 'nour_preuves', transmis, cites: [...filtre.pose] }); }      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
+          ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
         else if (e.type === 'error') throw new Error('flux ' + e.error?.type);
       }
     }

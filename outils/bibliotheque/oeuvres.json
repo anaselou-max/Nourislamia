@@ -1,0 +1,926 @@
+{
+ "_": "Correspondance entre les 82 lignes du catalogue de l'app et les œuvres. « repere » : une édition imprimée identifiée par la notice de la bibliothèque Shamela (métadonnées seulement, aucun texte pris). Écrit une fois, puis tenu à la main.",
+ "lignes": {
+  "Tafsir Ibn Kathir": "ibnkathir",
+  "Tafsir at-Tabari": "tabari",
+  "Tafsir as-Sa'di": "sadi",
+  "Tafsir al-Baghawi": "baghawi",
+  "Ash-Shama'il al-Muhammadiyya": "shamail",
+  "Sahih al-Bukhari": "bukhari",
+  "Sahih Muslim": "muslim",
+  "Sunan Abi Dawud": "abudawud",
+  "Jami' at-Tirmidhi": "tirmidhi",
+  "Sunan an-Nasa'i": "nasai",
+  "Sunan Ibn Majah": "ibnmajah",
+  "Muwatta' Malik": "malik",
+  "Riyad as-Salihin": "riyad",
+  "Bulugh al-Maram": "bulugh",
+  "Al-Adab al-Mufrad": "adab",
+  "Al-Arba'in an-Nawawiyya": "nawawi",
+  "Riyad as-Salihin (Akhlaq)": "riyad",
+  "Tafsir Ibn Kathir (versets des Prophètes)": "ibnkathir",
+  "Sira Ibn Kathir (Al-Bidaya)": "bidaya",
+  "Al-Bidaya wa an-Nihaya (partie Prophètes)": "bidaya",
+  "Zad al-Ma'ad (Tome 4)": "zadmaad",
+  "Tafsir al-Qurtubi": "qurtubi",
+  "Riwayat Hafs": "hafs",
+  "Riwayat Warsh": "warsh",
+  "Tafsir al-Jalalayn": "jalalayn",
+  "Asbab an-Nuzul (al-Wahidi)": "asbab",
+  "Ahkam al-Quran (al-Jassas)": "jassas",
+  "Sira Ibn Hicham": "ibnhicham",
+  "Le Nectar Cacheté (Rahiq al-Makhtum)": "rahiq",
+  "Zad al-Ma'ad": "zadmaad",
+  "Ash-Shifa": "shifa",
+  "Al-Bidaya wa an-Nihaya": "bidaya",
+  "Qisas al-Anbiya (Ibn Kathir)": "qisas",
+  "Musnad Ahmad": "ahmad",
+  "Nukhbat al-Fikr": "nukhba",
+  "Irwa al-Ghalil": "irwa",
+  "Sahih Ibn Khuzayma": "ibnkhuzayma",
+  "Sahih Ibn Hibban": "ibnhibban",
+  "Mustadrak al-Hakim": "hakim",
+  "Sunan al-Kubra (al-Bayhaqi)": "bayhaqi",
+  "Sunan ad-Darimi": "darimi",
+  "Musannaf Abd ar-Razzaq": "abdrazzaq",
+  "Musannaf Ibn Abi Shayba": "ibnabishayba",
+  "Al-Hidaya (Hanafite)": "hidaya",
+  "Al-Mudawwana (Malikite)": "mudawwana",
+  "Al-Umm (Shafi'ite)": "umm",
+  "Al-Mughni (Hanbalite)": "mughni",
+  "Al-Majmu' (Shafi'ite)": "majmu",
+  "Bidayat al-Mujtahid (Malikite)": "bidayamujtahid",
+  "Majmu' al-Fatawa": "fatawa",
+  "Al-Muhalla": "muhalla",
+  "I'lam al-Muwaqqi'in": "ilam",
+  "Al-Mabsut (as-Sarakhsi)": "mabsut",
+  "Al-Risala (Ibn Abi Zayd)": "risala",
+  "Minhaj at-Talibin (an-Nawawi)": "minhaj",
+  "Zad al-Mustaqni": "mustaqni",
+  "Al-Ashbah wa an-Naza'ir": "ashbah",
+  "Kitab at-Tawhid": "tawhid",
+  "Al-Aqida al-Wasitiyya": "wasitiyya",
+  "Al-Aqida at-Tahawiyya": "tahawiyya",
+  "As-Sanusiyya": "sanusiyya",
+  "Lum'at al-I'tiqad": "luma",
+  "Sharh Usul al-I'tiqad": "lalikai",
+  "Al-Ibana (al-Ash'ari)": "ibana",
+  "As-Sunna (Abdullah ibn Ahmad)": "sunna",
+  "Sharh as-Sunna (al-Barbahari)": "barbahari",
+  "At-Tawhid (Ibn Khuzayma)": "tawhidkhuzayma",
+  "Ihya' Ulum ad-Din": "ihya",
+  "Makarim al-Akhlaq": "makarim",
+  "Kitab az-Zuhd": "zuhd",
+  "At-Tibb an-Nabawi (Ibn Qayyim)": "tibb",
+  "At-Tibb an-Nabawi (adh-Dhahabi)": "tibbdhahabi",
+  "Muqaddimat Ibn as-Salah": "ibnsalah",
+  "Tahdhib al-Kamal": "tahdhib",
+  "Mizan al-I'tidal": "mizan",
+  "Taqrib at-Tahdhib": "taqrib",
+  "Al-Kifaya fi Ilm ar-Riwaya": "kifaya",
+  "Tahqiq al-Arnaout": "arnaout",
+  "Silsilat al-Ahadith as-Sahiha": "sahiha"
+ },
+ "oeuvres": {
+  "qurtubi": {
+   "nom": "Tafsir al-Qurtubi",
+   "ar": "الجامع لأحكام القرآن",
+   "auteur": "Al-Qurtubi",
+   "mort": 671,
+   "rayon": "tafsir",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 5614,
+    "responsable": "أحمد البردوني وإبراهيم أطفيش",
+    "editeur": "دار الكتب المصرية - القاهرة",
+    "tirage": "الثانية، ١٣٨٤ هـ - ١٩٦٤ م",
+    "volumes": "٢٠ جزءا (في ١٠ مجلدات)"
+   }
+  },
+  "hafs": {
+   "nom": "Riwayat Hafs",
+   "ar": "رواية حفص عن عاصم",
+   "auteur": "Hafs ibn Sulayman",
+   "mort": 180,
+   "rayon": "coran",
+   "protege": false,
+   "livre": false
+  },
+  "warsh": {
+   "nom": "Riwayat Warsh",
+   "ar": "رواية ورش عن نافع",
+   "auteur": "Warsh",
+   "mort": 197,
+   "rayon": "coran",
+   "protege": false,
+   "livre": false
+  },
+  "jalalayn": {
+   "nom": "Tafsir al-Jalalayn",
+   "ar": "تفسير الجلالين",
+   "auteur": "Al-Mahalli et as-Suyuti",
+   "mort": 911,
+   "rayon": "tafsir",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4718,
+    "editeur": "دار الحديث - القاهرة",
+    "tirage": "الأولى",
+    "pages": "٨٢٧"
+   }
+  },
+  "asbab": {
+   "nom": "Asbab an-Nuzul (al-Wahidi)",
+   "ar": "أسباب النزول",
+   "auteur": "Al-Wahidi",
+   "mort": 468,
+   "rayon": "tafsir",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4195,
+    "responsable": "عصام بن عبد المحسن الحميدان",
+    "editeur": "دار الإصلاح - الدمام",
+    "tirage": "الثانية، ١٤١٢ هـ - ١٩٩٢ م",
+    "pages": "٤٧٤"
+   }
+  },
+  "jassas": {
+   "nom": "Ahkam al-Quran (al-Jassas)",
+   "ar": "أحكام القرآن",
+   "auteur": "Al-Jassas",
+   "mort": 370,
+   "rayon": "tafsir",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 6074,
+    "responsable": "محمد صادق القمحاوي - عضو لجنة مراجعة المصاحف بالأزهر الشريف",
+    "editeur": "دار إحياء التراث العربي - بيروت"
+   }
+  },
+  "ibnhicham": {
+   "nom": "Sira Ibn Hicham",
+   "ar": "السيرة النبوية",
+   "auteur": "Ibn Hicham",
+   "mort": 218,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 6180,
+    "responsable": "مصطفى السقا [ت ١٣٨٩ هـ]- إبراهيم الأبياري [ت ١٤١٤ هـ]- عبد الحفيظ شلبي",
+    "editeur": "شركة مكتبة ومطبعة مصطفى البابي الحلبي وأولاده بمصر",
+    "tirage": "الثانية، ١٣٧٥ هـ - ١٩٥٥ م",
+    "volumes": "٢"
+   }
+  },
+  "rahiq": {
+   "nom": "Le Nectar Cacheté (Rahiq al-Makhtum)",
+   "ar": "الرحيق المختوم",
+   "auteur": "Safi ar-Rahman al-Mubarakfuri",
+   "mort": 0,
+   "rayon": "sira",
+   "protege": true,
+   "livre": true,
+   "repere": {
+    "fiche": 3543,
+    "editeur": "دار الفكر (طبعة خاصة بدار ومكتبة الهلال) - بيروت",
+    "pages": "٤٥٩"
+   }
+  },
+  "zadmaad": {
+   "nom": "Zad al-Ma'ad",
+   "ar": "زاد المعاد في هدي خير العباد",
+   "auteur": "Ibn al-Qayyim",
+   "mort": 751,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 188,
+    "editeur": "دار عطاءات العلم (الرياض) - دار ابن حزم (بيروت)",
+    "tirage": "الثالثة، ١٤٤٠ هـ - ٢٠١٩ م (الأولى لدار ابن حزم)",
+    "volumes": "٧ (٦ والفهارس)"
+   }
+  },
+  "shifa": {
+   "nom": "Ash-Shifa",
+   "ar": "الشفا بتعريف حقوق المصطفى",
+   "auteur": "Qadi Iyad",
+   "mort": 544,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 6122,
+    "editeur": "دار الفيحاء، عمان - الأردن",
+    "responsable": "محمد أمين قرة علي، أسامة الرفاعي، جمال السيروان، نور الدين قرة علي، عبد الفتاح السيد",
+    "tirage": "الثانية، ١٤٠٧ هـ - ١٩٨٦",
+    "volumes": "٢"
+   }
+  },
+  "bidaya": {
+   "nom": "Al-Bidaya wa an-Nihaya",
+   "ar": "البداية والنهاية",
+   "auteur": "Ibn Kathir",
+   "mort": 774,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1785,
+    "responsable": "د. عبد الله بن عبد المحسن التركي",
+    "editeur": "دار هجر للطباعة والنشر والتوزيع والإعلان",
+    "tirage": "الأولى، (١٤١٧ - ١٤٢٠ هـ)",
+    "volumes": "٢١ (٢٠ والفهارس)"
+   }
+  },
+  "qisas": {
+   "nom": "Qisas al-Anbiya (Ibn Kathir)",
+   "ar": "قصص الأنبياء",
+   "auteur": "Ibn Kathir",
+   "mort": 774,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 868,
+    "responsable": "د. مصطفى عبد الواحد",
+    "editeur": "مطبعة دار التأليف - القاهرة",
+    "tirage": "الأولى، ١٣٨٨ هـ - ١٩٦٨ م"
+   }
+  },
+  "ahmad": {
+   "nom": "Musnad Ahmad",
+   "ar": "مسند الإمام أحمد بن حنبل",
+   "auteur": "Imam Ahmad ibn Hanbal",
+   "mort": 241,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 8129,
+    "responsable": "أحمد محمد شاكر",
+    "editeur": "دار الحديث - القاهرة",
+    "tirage": "الأولى، ١٤١٦ هـ - ١٩٩٥ م",
+    "volumes": "٢٠ (آخر ٢ فهارس)"
+   }
+  },
+  "nukhba": {
+   "nom": "Nukhbat al-Fikr",
+   "ar": "نخبة الفكر في مصطلح أهل الأثر",
+   "auteur": "Ibn Hajar al-Asqalani",
+   "mort": 852,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 592,
+    "responsable": "د عبد المحسن بن محمد القاسم",
+    "tirage": "الثانية، ١٤٤١ هـ - ٢٠٢٠ م",
+    "pages": "٨١"
+   }
+  },
+  "irwa": {
+   "nom": "Irwa al-Ghalil",
+   "ar": "إرواء الغليل في تخريج أحاديث منار السبيل",
+   "auteur": "Al-Albani",
+   "mort": 1420,
+   "rayon": "hadith",
+   "protege": true,
+   "livre": true,
+   "repere": {
+    "fiche": 5927,
+    "editeur": "المكتب الإسلامي - بيروت",
+    "tirage": "الثانية ١٤٠٥ هـ - ١٩٨٥ م",
+    "volumes": "٩ (٨ ومجلد للفهارس)"
+   }
+  },
+  "ibnkhuzayma": {
+   "nom": "Sahih Ibn Khuzayma",
+   "ar": "صحيح ابن خزيمة",
+   "auteur": "Ibn Khuzayma",
+   "mort": 311,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1290,
+    "responsable": "الدكتور: محمد مصطفى الأعظمي [ت ١٤٣٩ هـ]",
+    "editeur": "المكتب الإسلامي - بيروت",
+    "volumes": "٤"
+   }
+  },
+  "ibnhibban": {
+   "nom": "Sahih Ibn Hibban",
+   "ar": "صحيح ابن حبان",
+   "auteur": "Ibn Hibban",
+   "mort": 354,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 518,
+    "responsable": "محمد علي سونمز، خالص آي دمير",
+    "editeur": "دار ابن حزم - بيروت",
+    "tirage": "الأولى، ١٤٣٣ هـ - ٢٠١٢ م",
+    "volumes": "٨ (الأخير فهارس)"
+   }
+  },
+  "hakim": {
+   "nom": "Mustadrak al-Hakim",
+   "ar": "المستدرك على الصحيحين",
+   "auteur": "Al-Hakim an-Naysaburi",
+   "mort": 405,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1268,
+    "editeur": "دار الرسالة العالمية",
+    "tirage": "الأولى، ١٤٣٩ هـ - ٢٠١٨ م",
+    "volumes": "٩"
+   }
+  },
+  "bayhaqi": {
+   "nom": "Sunan al-Kubra (al-Bayhaqi)",
+   "ar": "السنن الكبرى",
+   "auteur": "Al-Bayhaqi",
+   "mort": 458,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 8445,
+    "responsable": "الدكتور عبد الله بن عبد المحسن التركي",
+    "editeur": "مركز هجر للبحوث والدراسات العربية والإسلامية - القاهرة",
+    "tirage": "الأولى، ١٤٣٢ هـ - ٢٠١١ م",
+    "volumes": "٢٤ (آخر ٣ فهارس)"
+   }
+  },
+  "darimi": {
+   "nom": "Sunan ad-Darimi",
+   "ar": "سنن الدارمي",
+   "auteur": "Ad-Darimi",
+   "mort": 255,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true
+  },
+  "abdrazzaq": {
+   "nom": "Musannaf Abd ar-Razzaq",
+   "ar": "المصنف",
+   "auteur": "Abd ar-Razzaq as-San'ani",
+   "mort": 211,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4912,
+    "responsable": "حبيب الرحمن الأعظمي [ت ١٤١٢ هـ]",
+    "editeur": "المجلس العلمي- الهند، توزيع المكتب الإسلامي - بيروت",
+    "tirage": "الثانية، ١٤٠٣ هـ - ١٩٨٣",
+    "volumes": "١٢ (الأخير فهارس)"
+   }
+  },
+  "ibnabishayba": {
+   "nom": "Musannaf Ibn Abi Shayba",
+   "ar": "المصنف",
+   "auteur": "Ibn Abi Shayba",
+   "mort": 235,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 315,
+    "responsable": "سعد بن ناصر بن عبد العزيز أبو حبيب الشثري",
+    "editeur": "دار كنوز إشبيليا للنشر والتوزيع، الرياض - السعودية",
+    "tirage": "الأولى، ١٤٣٦ هـ - ٢٠١٥ م",
+    "volumes": "٢٥ (آخر ٤ فهارس)"
+   }
+  },
+  "hidaya": {
+   "nom": "Al-Hidaya (Hanafite)",
+   "ar": "الهداية في شرح بداية المبتدي",
+   "auteur": "Al-Marghinani",
+   "mort": 593,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4404,
+    "editeur": "دار احياء التراث العربي، بيروت - لبنان",
+    "tirage": "الأولى، ١٤٢٥ هـ - ٢٠٠٤ م",
+    "volumes": "٤"
+   }
+  },
+  "mudawwana": {
+   "nom": "Al-Mudawwana (Malikite)",
+   "ar": "المدونة",
+   "auteur": "Sahnun",
+   "mort": 240,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 566,
+    "editeur": "دار الكتب العلمية",
+    "tirage": "الأولى، ١٤١٥هـ - ١٩٩٤م",
+    "volumes": "٤"
+   }
+  },
+  "umm": {
+   "nom": "Al-Umm (Shafi'ite)",
+   "ar": "الأم",
+   "auteur": "Imam ash-Shafi'i",
+   "mort": 204,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1446,
+    "editeur": "دار الفكر - بيروت",
+    "tirage": "الثانية ١٤٠٣ هـ - ١٩٨٣ م (وأعادوا تصويرها ١٤١٠ هـ -١٩٩٠ م)",
+    "volumes": "٨ (في ٥ مجلدات)"
+   }
+  },
+  "mughni": {
+   "nom": "Al-Mughni (Hanbalite)",
+   "ar": "المغني",
+   "auteur": "Ibn Qudama",
+   "mort": 620,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 2437,
+    "responsable": "الدكتور عبد اللَّه بن عبد المحسن التركي، الدكتور عبد الفتاح محمد الحلو",
+    "editeur": "دار عالم الكتب للطباعة والنشر والتوزيع، الرياض - المملكة العربية السعودية",
+    "tirage": "الثالثة، ١٤١٧ هـ - ١٩٩٧ م",
+    "volumes": "١٥ (الأخير فهارس)"
+   }
+  },
+  "majmu": {
+   "nom": "Al-Majmu' (Shafi'ite)",
+   "ar": "المجموع شرح المهذب",
+   "auteur": "Imam an-Nawawi",
+   "mort": 676,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1618,
+    "editeur": "(إدارة الطباعة المنيرية، مطبعة التضامن الأخوي) - القاهرة",
+    "volumes": "٩ (أصل النووي فقط)"
+   }
+  },
+  "bidayamujtahid": {
+   "nom": "Bidayat al-Mujtahid (Malikite)",
+   "ar": "بداية المجتهد ونهاية المقتصد",
+   "auteur": "Ibn Rushd / Averroès",
+   "mort": 595,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 5841,
+    "editeur": "دار الحديث - القاهرة",
+    "volumes": "٤ (في مجلدين)"
+   }
+  },
+  "fatawa": {
+   "nom": "Majmu' al-Fatawa",
+   "ar": "مجموع الفتاوى",
+   "auteur": "Ibn Taymiyya",
+   "mort": 728,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 2561,
+    "editeur": "مجمع الملك فهد لطباعة المصحف الشريف - المدينة المنورة - السعودية",
+    "responsable": "أسامة بن الزهراء، من فريق عمل الشاملة"
+   }
+  },
+  "muhalla": {
+   "nom": "Al-Muhalla",
+   "ar": "المحلى بالآثار",
+   "auteur": "Ibn Hazm",
+   "mort": 456,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 738,
+    "responsable": "د. عبد الغفار سليمان البنداري، وكتب مقدمتها سنة ١٤٠٥ هـ - ١٩٨٤ م",
+    "editeur": "دار الفكر - بيروت، دون تاريخ نشر (!)",
+    "volumes": "١٢"
+   }
+  },
+  "ilam": {
+   "nom": "I'lam al-Muwaqqi'in",
+   "ar": "إعلام الموقعين عن رب العالمين",
+   "auteur": "Ibn al-Qayyim",
+   "mort": 751,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 5423,
+    "editeur": "دار ابن الجوزي للنشر والتوزيع، المملكة العربية السعودية",
+    "tirage": "الأولى، ١٤٢٣ هـ",
+    "volumes": "٧ (الأول مقدمة التحقيق والأخير فهارس)"
+   }
+  },
+  "mabsut": {
+   "nom": "Al-Mabsut (as-Sarakhsi)",
+   "ar": "المبسوط",
+   "auteur": "As-Sarakhsi",
+   "mort": 483,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1852,
+    "editeur": "مطبعة السعادة - مصر",
+    "volumes": "٣١ (الأخير فهارس: ط دار المعرفة)"
+   }
+  },
+  "risala": {
+   "nom": "Al-Risala (Ibn Abi Zayd)",
+   "ar": "الرسالة",
+   "auteur": "Ibn Abi Zayd al-Qayrawani",
+   "mort": 386,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4244,
+    "editeur": "دار الفكر",
+    "pages": "١٧٠"
+   }
+  },
+  "minhaj": {
+   "nom": "Minhaj at-Talibin (an-Nawawi)",
+   "ar": "منهاج الطالبين وعمدة المفتين",
+   "auteur": "Imam an-Nawawi",
+   "mort": 676,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4487,
+    "responsable": "عوض قاسم أحمد عوض",
+    "editeur": "دار الفكر",
+    "tirage": "الأولى، ١٤٢٥هـ/٢٠٠٥م",
+    "pages": "٣٧٠"
+   }
+  },
+  "mustaqni": {
+   "nom": "Zad al-Mustaqni",
+   "ar": "زاد المستقنع في اختصار المقنع",
+   "auteur": "Al-Hajjawi",
+   "mort": 968,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4122,
+    "responsable": "عبد الرحمن بن علي بن محمد العسكر",
+    "editeur": "دار الوطن للنشر - الرياض",
+    "pages": "٢٤٨"
+   }
+  },
+  "ashbah": {
+   "nom": "Al-Ashbah wa an-Naza'ir",
+   "ar": "الأشباه والنظائر",
+   "auteur": "As-Suyuti",
+   "mort": 911,
+   "rayon": "fiqh",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 5832,
+    "editeur": "دار الكتب العلمية",
+    "tirage": "الأولى، ١٤٠٣ هـ - ١٩٨٣ م",
+    "pages": "٥٤٢"
+   }
+  },
+  "tawhid": {
+   "nom": "Kitab at-Tawhid",
+   "ar": "كتاب التوحيد",
+   "auteur": "Muhammad ibn Abd al-Wahhab",
+   "mort": 1206,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4199,
+    "responsable": "عبد العزيز بن عبد الرحمن السعيد وغيره",
+    "editeur": "جامعة الأمام محمد بن سعود، الرياض، المملكة العربية السعودية",
+    "tirage": "-",
+    "pages": "١٥١"
+   }
+  },
+  "wasitiyya": {
+   "nom": "Al-Aqida al-Wasitiyya",
+   "ar": "العقيدة الواسطية",
+   "auteur": "Ibn Taymiyya",
+   "mort": 728,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 5946,
+    "responsable": "أبو محمد أشرف بن عبد المقصود",
+    "editeur": "أضواء السلف - الرياض",
+    "tirage": "الثانية ١٤٢٠ هـ / ١٩٩٩ م",
+    "pages": "٧١"
+   }
+  },
+  "tahawiyya": {
+   "nom": "Al-Aqida at-Tahawiyya",
+   "ar": "العقيدة الطحاوية",
+   "auteur": "Imam at-Tahawi",
+   "mort": 321,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true
+  },
+  "sanusiyya": {
+   "nom": "As-Sanusiyya",
+   "ar": "أم البراهين",
+   "auteur": "As-Sanusi",
+   "mort": 895,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true
+  },
+  "luma": {
+   "nom": "Lum'at al-I'tiqad",
+   "ar": "لمعة الاعتقاد",
+   "auteur": "Ibn Qudama",
+   "mort": 620,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 7003,
+    "editeur": "وزارة الشؤون الإسلامية والأوقاف والدعوة والإرشاد - المملكة العربية السعودية",
+    "tirage": "الثانية، ١٤٢٠هـ - ٢٠٠٠م",
+    "pages": "٤٦",
+    "volumes": "١"
+   }
+  },
+  "lalikai": {
+   "nom": "Sharh Usul al-I'tiqad",
+   "ar": "شرح أصول اعتقاد أهل السنة والجماعة",
+   "auteur": "Al-Lalika'i",
+   "mort": 418,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 3276,
+    "responsable": "أحمد بن سعد بن حمدان الغامدي [ت ١٤٣٤ هـ]",
+    "editeur": "دار طيبة - السعودية",
+    "tirage": "الثامنة، ١٤٢٣ هـ / ٢٠٠٣ م",
+    "volumes": "٩ أجزاء (٤ مجلدات) - الجزء ٩ تجده منفردا باسم: كرامات الأولياء"
+   }
+  },
+  "ibana": {
+   "nom": "Al-Ibana (al-Ash'ari)",
+   "ar": "الإبانة عن أصول الديانة",
+   "auteur": "Abu al-Hasan al-Ash'ari",
+   "mort": 324,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 2871,
+    "responsable": "د. فوقية حسين محمود",
+    "editeur": "دار الأنصار - القاهرة",
+    "tirage": "الأولى، ١٣٩٧",
+    "pages": "٢٦٠"
+   }
+  },
+  "sunna": {
+   "nom": "As-Sunna (Abdullah ibn Ahmad)",
+   "ar": "السنة",
+   "auteur": "Abdullah ibn Ahmad ibn Hanbal",
+   "mort": 290,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 305,
+    "responsable": "د. محمد بن سعيد بن سالم القحطاني",
+    "editeur": "دار ابن القيم - الدمام",
+    "tirage": "الأولى، ١٤٠٦ هـ - ١٩٨٦ م",
+    "volumes": "٢"
+   }
+  },
+  "barbahari": {
+   "nom": "Sharh as-Sunna (al-Barbahari)",
+   "ar": "شرح السنة",
+   "auteur": "Al-Barbahari",
+   "mort": 329,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 3072,
+    "pages": "١٣٨"
+   }
+  },
+  "tawhidkhuzayma": {
+   "nom": "At-Tawhid (Ibn Khuzayma)",
+   "ar": "كتاب التوحيد وإثبات صفات الرب",
+   "auteur": "Ibn Khuzayma",
+   "mort": 311,
+   "rayon": "aqida",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4769,
+    "responsable": "عبد العزيز بن إبراهيم الشهوان",
+    "editeur": "مكتبة الرشد - السعودية - الرياض",
+    "tirage": "الخامسة، ١٤١٤هـ - ١٩٩٤م",
+    "volumes": "٢"
+   }
+  },
+  "ihya": {
+   "nom": "Ihya' Ulum ad-Din",
+   "ar": "إحياء علوم الدين",
+   "auteur": "Imam al-Ghazali",
+   "mort": 505,
+   "rayon": "ethique",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 3404,
+    "editeur": "دار المعرفة - بيروت",
+    "volumes": "٤"
+   }
+  },
+  "makarim": {
+   "nom": "Makarim al-Akhlaq",
+   "ar": "مكارم الأخلاق",
+   "auteur": "At-Tabarani",
+   "mort": 360,
+   "rayon": "ethique",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 3344,
+    "editeur": "دار الكتب العلمية، بيروت - لبنان",
+    "tirage": "الأولى، ١٤٠٩ هـ - ١٩٨٩ م",
+    "pages": "٣٩٥"
+   }
+  },
+  "zuhd": {
+   "nom": "Kitab az-Zuhd",
+   "ar": "الزهد",
+   "auteur": "Imam Ahmad ibn Hanbal",
+   "mort": 241,
+   "rayon": "ethique",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 3003,
+    "editeur": "دار الكتب العلمية، بيروت - لبنان",
+    "tirage": "الأولى، ١٤٢٠ هـ - ١٩٩٩ م",
+    "volumes": "١"
+   }
+  },
+  "tibb": {
+   "nom": "At-Tibb an-Nabawi (Ibn Qayyim)",
+   "ar": "الطب النبوي",
+   "auteur": "Ibn al-Qayyim",
+   "mort": 751,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 6125,
+    "editeur": "دار الهلال - بيروت",
+    "tirage": "-",
+    "pages": "٣٢٠"
+   }
+  },
+  "tibbdhahabi": {
+   "nom": "At-Tibb an-Nabawi (adh-Dhahabi)",
+   "ar": "الطب النبوي",
+   "auteur": "Adh-Dhahabi",
+   "mort": 748,
+   "rayon": "sira",
+   "protege": false,
+   "livre": true
+  },
+  "ibnsalah": {
+   "nom": "Muqaddimat Ibn as-Salah",
+   "ar": "معرفة أنواع علوم الحديث",
+   "auteur": "Ibn as-Salah",
+   "mort": 643,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 6645,
+    "responsable": "د عائشة عبد الرحمن (بنت الشاطئ) أستاذ الدراسات العليا، كلية الشريعة بفاس، جامعة القرووين.",
+    "editeur": "دار المعارف.",
+    "pages": "٩٥٢"
+   }
+  },
+  "tahdhib": {
+   "nom": "Tahdhib al-Kamal",
+   "ar": "تهذيب الكمال في أسماء الرجال",
+   "auteur": "Al-Mizzi",
+   "mort": 742,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1716,
+    "responsable": "د بشار عواد معروف",
+    "editeur": "مؤسسة الرسالة - بيروت",
+    "tirage": "الأولى، (١٤٠٠ - ١٤١٣ هـ) (١٩٨٠ - ١٩٩٢ م)",
+    "volumes": "٣٥"
+   }
+  },
+  "mizan": {
+   "nom": "Mizan al-I'tidal",
+   "ar": "ميزان الاعتدال",
+   "auteur": "Adh-Dhahabi",
+   "mort": 748,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 1465,
+    "responsable": "علي محمد البجاوي [ت ١٣٩٩ هـ]",
+    "editeur": "دار المعرفة للطباعة والنشر، بيروت - لبنان",
+    "tirage": "الأولى، ١٣٨٢ هـ - ١٩٦٣ م",
+    "volumes": "٤"
+   }
+  },
+  "taqrib": {
+   "nom": "Taqrib at-Tahdhib",
+   "ar": "تقريب التهذيب",
+   "auteur": "Ibn Hajar al-Asqalani",
+   "mort": 852,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 3076,
+    "responsable": "محمد عوامة",
+    "editeur": "دار الرشيد - سوريا",
+    "tirage": "الأولى، ١٤٠٦ - ١٩٨٦",
+    "pages": "٧٦٥"
+   }
+  },
+  "kifaya": {
+   "nom": "Al-Kifaya fi Ilm ar-Riwaya",
+   "ar": "الكفاية في علم الرواية",
+   "auteur": "Al-Khatib al-Baghdadi",
+   "mort": 463,
+   "rayon": "hadith",
+   "protege": false,
+   "livre": true,
+   "repere": {
+    "fiche": 4808,
+    "editeur": "جمعية دائرة المعارف العثمانية - حيدر آباد، الدكن",
+    "tirage": "الأولى، ١٣٥٧ هـ",
+    "pages": "٤٣٧"
+   }
+  },
+  "arnaout": {
+   "nom": "Tahqiq al-Arnaout",
+   "ar": "تحقيق شعيب الأرناؤوط",
+   "auteur": "Shu'ayb al-Arnaout",
+   "mort": 0,
+   "rayon": "hadith",
+   "protege": true,
+   "livre": false
+  },
+  "sahiha": {
+   "nom": "Silsilat al-Ahadith as-Sahiha",
+   "ar": "سلسلة الأحاديث الصحيحة",
+   "auteur": "Al-Albani",
+   "mort": 1420,
+   "rayon": "hadith",
+   "protege": true,
+   "livre": true,
+   "repere": {
+    "fiche": 3398,
+    "editeur": "مكتبة المعارف للنشر والتوزيع، الرياض",
+    "tirage": "الأولى لمكتبة المعارف",
+    "volumes": "٧"
+   }
+  }
+ }
+}

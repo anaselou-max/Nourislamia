@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "Lire dans le livre", "sansPreuve": "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque."},
  "new": "Nouvelle conversation",
  "langL": "Langue",
  "langChercher": "Chercher une langue",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "Toutes les sources",
   "coran": "Le Coran",
-  "memoire": "Mémoriser",
+  "memoire": "Mémoriser", "livres": "Bibliothèque",
   "rites": "Hajj · Omra",
   "hadiths": "{n} Hadiths",
   "qibla": "Qibla · Horaires",

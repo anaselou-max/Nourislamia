@@ -57,6 +57,14 @@ Tests : `node --test`.
 - `outils/coran/traductions.mjs` : reprend les nouvelles versions des traductions. QuranEnc demande de les suivre : à relancer de temps en temps.
 - `api/savants.js` : explication d'une sourate. `api/_tafsirs.js` va chercher les tafsirs, l'IA les résume et cite chaque passage. Elle est gardée dans la table `nour_savants`, donc écrite et payée une seule fois par sourate et par langue. Changer les consignes ou les sources : augmenter `VERSION`.
 
+## La bibliothèque
+- `livres.js` / `livres.css` : rayons, liste, recherche, fiche, lecteur, chargés à l'ouverture. `livres-donnees.js` : lecture des livres, partagée par la page et le serveur. `livres-garde.js` : signets, notes et dernière lecture, sur l'appareil.
+- `scene/rayons.js` : les livres en 3D, compilé dans `assets/rayons.js`. Sans 3D, les mêmes livres sont dessinés par la page.
+- `assets/livres/` : les textes, écrits par `outils/bibliotheque/importer.py` ; sources, droits et retrait d'un texte dans `LISEZMOI.md`. `outils/bibliotheque/inventaire.py` écrit `docs/bibliotheque/`.
+- `api/_livres.js` : passages de tafsir donnés à Nour. `api/livres.js` : retraits et erreurs signalées. `middleware.js` : refuse les fichiers d'un livre retiré.
+- `supabase/009_livres.sql` : signalements, relectures et relecteurs. Pas encore appliquée ; sans elle, un signalement reste sur l'appareil, et l'app le dit. `009_livres_retour.sql` l'annule.
+- Adresse d'un passage : `/#livre=sadi/14:7`.
+
 ## Hajj et Omra
 - `hajj.js` / `hajj.css` : les deux guides, étape par étape, chargés seulement à l'ouverture. L'étape atteinte, le miqat choisi et les comptes de tours restent dans le navigateur (`nour_rites`).
 - `assets/rites/plan.json` : ordre des étapes, photographie et sources de chaque geste. `assets/rites/<langue>.json` : textes, de même forme dans chaque langue.

@@ -6,8 +6,8 @@ import concurrent.futures, hashlib, io, json, subprocess, sys, tarfile, time, ur
 
 FICHIERS = ['index.html', 'account.js', 'bibliotheque.js', 'theme.css', 'theme.js', 'export.js', 'export.css',
             'coran.js', 'coran-voix.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'relief.js', 'visite.js', 'arabe.js', 'arabe.css', 'memoire.js', 'memoire.css', 'memoire-calcul.js', 'memoire-garde.js', 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'imam-plus.js', 'salle.js', 'sw.js', 'manifest.webmanifest', 'priere.js', 'boussole.js', 'magnetisme.js',
-            'langues.js', 'langues', 'contenus.js', 'contenus',
-            'assets', 'api', 'vercel.json', 'package.json', 'package-lock.json']
+            'livres.js', 'livres.css', 'livres-donnees.js', 'livres-garde.js', 'langues.js', 'langues', 'contenus.js', 'contenus',
+            'assets', 'api', 'middleware.js', 'vercel.json', 'package.json', 'package-lock.json']
 
 
 def appel(methode, chemin, corps=None, entetes={}, essais=4):

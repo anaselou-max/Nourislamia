@@ -63,6 +63,16 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Mots suivis (26/12/2026) : pendant Al-Husary, le mot entendu s'éclaire, ici et dans « Mémoriser » (`creerSuiveur`, `coran-voix.js`). Si le compte des mots ne correspond pas, tout le verset reste éclairé. Détails : `assets/coran/LISEZMOI.md`.
 - Mode nuit du Coran (26/12/2026) : « Mode nuit » sous le livre fermé et dans « Sourates ». Couleurs dans `coran-page.js` (`NUIT`), `coran.css` et `nuit()` de `scene/livre.js` ; de jour, rien ne change.
 
+## La bibliothèque
+- Demande du 27/12/2026 : bibliothèque 3D marocaine contemporaine ; sous une affirmation de Nour, « Lire dans le livre » ouvre le bon livre au bon passage, et « Retour à ma question » ramène au même endroit. Faite sur la branche d'essai, pas en ligne.
+- 18 livres lisibles sur 71 œuvres citées : 9 complets, 4 sans la préface, 5 incomplets. Les 55 autres sont « Pas encore ici ». « Lire en entier » seulement si le texte est complet. Ne jamais combler un manque de mémoire.
+- Règle absolue : l'IA cite un tafsir par un repère `[[p:sadi:14:7]]`, jamais par un lien écrit elle-même. Longue réponse sans preuve : la phrase exacte `livre.sansPreuve` est ajoutée par le serveur.
+- L'avis d'une école n'est donné que si un texte fourni le rapporte : les livres des quatre écoles manquent, ces réponses sont donc plus courtes.
+- Reliures dessinées par NourIslamia, l'app le dit ; aucune fausse couverture d'éditeur. Couleurs de la demande : ivoire, tadelakt, vert, noyer, or pour les détails.
+- Chiffres, droits, traductions et contrôles : `docs/bibliotheque/`. Les compteurs de l'app (82 sources) n'ont pas été changés : 82 lignes, 71 œuvres.
+- À décider : accord de sunnah.com pour la numérotation, migration `009_livres.sql`, relecteurs. Aucune relecture humaine.
+- Écartés : la base Shamela (usage personnel seulement) et deux dépôts GitHub dont l'accès a été refusé.
+
 ## Mémoriser
 - Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.
 - Écouter Al-Husary, réciter avec des mots cachés, réciter de mémoire, enchaîner avec le verset d'avant, se juger. Révisions à 1, 3, 7, 14, 30 puis 60 jours. Ni IA, ni chronomètre, ni points, ni série. L'app n'écoute pas la récitation, et le dit.

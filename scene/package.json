@@ -1,10 +1,10 @@
 {
   "name": "nourislamia-scene",
   "private": true,
-  "description": "Sources 3D : scène d'accueil, livre du Coran et boussole de la Qibla. Résultat livré : ../assets/moucharabieh.js, livre.js, boussole.js et trois.js (bibliothèque commune)",
+  "description": "Sources 3D : scène d'accueil, livre du Coran, rayonnages de la bibliothèque et boussole de la Qibla. Résultat livré : ../assets/moucharabieh.js, livre.js, boussole.js, rayons.js et trois.js (bibliothèque commune)",
   "type": "module",
   "scripts": {
-    "build": "esbuild moucharabieh.js livre.js boussole.js --bundle --splitting --chunk-names=trois --format=esm --minify --target=es2020 --legal-comments=eof --outdir=../assets"
+    "build": "esbuild moucharabieh.js livre.js boussole.js rayons.js --bundle --splitting --chunk-names=trois --format=esm --minify --target=es2020 --legal-comments=eof --outdir=../assets"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

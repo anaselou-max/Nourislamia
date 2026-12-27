@@ -1,0 +1,268 @@
+// livres.js — La bibliothèque : rayonnages, liste, fiche d'un livre et lecteur. Chargée seulement à l'ouverture.
+// Les textes viennent de assets/livres/ (livres-donnees.js), les versets du lecteur du Coran (coran.js). Rien n'est écrit ni complété ici.
+// Un livre n'est dit « en entier » que si le registre, écrit après contrôle de l'import, le dit complet.
+import './langues.js';
+import { creerFonds, plier, sonne, situer, extrait, textesDe, REF_LIVRE } from './livres-donnees.js';
+import * as G from './livres-garde.js';
+import { passage as passageCoran, carte } from './coran.js';
+import { lire as lireContenu } from './contenus.js';
+const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const ico = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const I = {
+  fermer: ico('<path d="M6 6l12 12M18 6 6 18"/>'), loupe: ico('<circle cx="11" cy="11" r="6.500"/><path d="m20 20-4-4"/>'), sommaire: ico('<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>'), signet: ico('<path d="M7 4h10v16l-5-4-5 4z"/>'), langue: ico('<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c5 5 5 12 0 17M12 3.500c-5 5-5 12 0 17"/>'),
+  aa: ico('<path d="m3.500 18 4.700-12 4.700 12M5.200 14h6M14.500 18l3-7.500 3 7.500M15.500 15.500h4"/>'), suite: ico('<path d="m9 5 7 7-7 7"/>'), points: ico('<path d="M6 12h.01M12 12h.01M18 12h.01" stroke-width="3"/>'), juste: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>')
+};
+const feuille = f => new Promise((ok, non) => { if (document.querySelector(`link[href$="${f}"]`)) return ok(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL(f, BASE).href; l.onload = ok; l.onerror = () => { l.remove(); non(new Error(f)); }; document.head.append(l); });
+const PAS = 14, GARDES = 84, PETITS = ['nawawi', 'adab', 'shamail', 'riyad', 'bulugh', 'mukhtasar', 'bukhari', 'muslim', 'abudawud', 'tirmidhi', 'nasai', 'ibnmajah', 'malik'];
+
+let fonds = null;
+const unFonds = () => (fonds ||= (async () => {
+  const r = await fetch(new URL('assets/livres/registre.json', BASE), { cache: 'no-cache' }); if (!r.ok) throw new Error('registre'); const registre = await r.json();
+  // Ce qui a été retiré depuis la publication ; sans réponse, le serveur refuse quand même les fichiers retirés
+  try { const x = await fetch('/api/livres', { signal: AbortSignal.timeout(2500) }); if (x.ok) retirer(registre, (await x.json()).retires || []); } catch (e) {}
+  return creerFonds({ registre, lireOctets: async f => { for (let essai = 0; ; essai++) { try { const x = await fetch(new URL(f, BASE)); if (x.status === 451) throw Object.assign(new Error('retiré'), { code: 'retire' }); if (!x.ok) throw new Error('HTTP ' + x.status); return await x.arrayBuffer(); } catch (e) { if (essai === 2 || e.code) throw e; await new Promise(ok => setTimeout(ok, 300 * 3 ** essai)); } } } });
+})().catch(e => { fonds = null; throw e; }));
+function retirer(registre, l) { registre.caches = new Set(l.filter(x => x.includes('/'))); for (const x of l) if (!x.includes('/')) delete registre.editions[x]; }
+
+let ouvert = null;
+export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, entree, entetes, lireVerset }) {
+  if (ouvert) { ouvert(ou); return; }
+  const rendreLeFocus = entree.focus, R = document.createElement('section'), langue = N.disponible('livres', choisie), rtl = N.rtl(langue), depuisQuestion = !!rendreLeFocus?.closest?.('.m-ai');
+  Object.assign(R, { id: 'livres', className: 'ap lv', dir: rtl ? 'rtl' : 'ltr', lang: langue }); R.setAttribute('role', 'dialog'); R.setAttribute('aria-modal', 'true'); R.setAttribute('aria-label', L.menu.livres);
+  R.style.cssText = 'position:fixed;inset:0;z-index:250;background:#FCFBF9'; document.body.append(R);
+  const autour = [...document.body.children].filter(e => e !== R && !e.inert && !/^(SCRIPT|STYLE|LINK)$/.test(e.tagName) && !/^(toast|sas)$/.test(e.id)); autour.forEach(e => { e.inert = true; });
+  let fini = false, u, F, noms = {}, pile = [{ v: 'accueil' }], dessin = 0, scene = null, lecteur = null, arret = null, panneau = null;
+  const $ = s => R.querySelector(s), ch = n => N.chiffres(langue, n), dire = (t, v) => esc(N.dire(langue, t, v)), compter = (t, n) => esc(N.pluriel(langue, t, n)), nomLangue = l => L.langues[l] || l;
+  const E = id => F.registre.editions[id], reglages = () => G.lire().r;
+  const titre = o => (langue === 'ar' ? o.ar : noms[o.nom] || o.t || o.nom), auteur = o => (langue === 'ar' && o.aar) || noms[o.a] || o.a;
+  const ecritureArabe = '<span lang="ar" dir="rtl">', hadith = id => E(id).g === 'h';
+  const nomPassage = (id, ref) => (/^[cl]/.test(ref) ? titre(E(id)) : hadith(id) ? N.dire(langue, u.hadith, { n: ch(ref.replace(/~\d+$/, '')) }) : `\u2066${ch(ref)}\u2069`);
+
+  // ── PARCOURS ── chaque vue, chaque panneau est un pas du parcours commun (index.html)
+  function fermer() {
+    if (fini) return; fini = true; ouvert = null; quitterVue(); Parcours.retirer(entree.pas); entree.pret(); removeEventListener('keydown', touche, true); removeEventListener('resize', tailler);
+    R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); setTimeout(() => R.remove(), 220);
+    (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
+  }
+  const defaire = () => { if (panneau) return fermerPanneau(true); pile.pop(); montrer(true); };
+  const aller = v => { pile.at(-1).y = $('.ap-page')?.scrollTop || 0; pile.push(v); v.pas = Parcours.ouvrir({ d: { s: 1, x: dit(v) }, defaire }); montrer(); };
+  const dit = v => ({ v: v.v, id: v.id, p: v.p, q: v.q, f: v.f });
+  function quitterVue() { arret?.abort(); arret = null; scene?.dispose(true); scene = null; lecteur?.finir(); lecteur = null; if (panneau) { Parcours.retirer(panneau.pas); fermerPanneau(true); } }
+  entree.fermer = fermer; ouvert = x => { if (x) { const [, id, p] = REF_LIVRE.exec(x) || []; if (id) aller({ v: 'lire', id, p }); } };
+  addEventListener('keydown', touche, true); addEventListener('resize', tailler);
+
+  async function demarrer() {
+    R.innerHTML = `<p class="ap-etat" role="status">${esc(L.attente)}</p>`; R.classList.add('vu');
+    try { [F, u, noms] = await Promise.all([unFonds(), N.lire(new URL(N.chemin(`assets/livres/textes/${langue}.json`), BASE)), lireContenu(`contenus/${N.disponible('mots', langue)}.json`).then(c => c.noms || {}).catch(() => ({})), feuille('arabe.css'), feuille('livres.css')]); } catch (e) { panne(demarrer); return entree.pret(); }
+    if (fini) return;
+    const suite = entree.suite.splice(0).filter(p => Parcours.a(p) && p.d.x), [, id, p] = REF_LIVRE.exec(ou) || [];
+    if (id) pile = [{ v: 'lire', id, p, direct: true }];
+    for (const s of suite) { pile.push({ ...s.d.x, pas: s }); s.defaire = defaire; }
+    R.innerHTML = `<header class="ap-haut">${Parcours.bouton(esc(L.retour), 'data-lv="reculer"')}<h1></h1><button class="ap-b" data-lv="fermer" aria-label="${esc(L.fermer)}">${I.fermer}</button></header><main class="ap-page" tabindex="-1"></main><nav class="lv-bas" hidden></nav><div class="lv-panneau" hidden></div>`;
+    await montrer(); entree.pret();
+  }
+  function panne(encore, code) { const e = $('.ap-page') || R; e.innerHTML = `<div class="ap-etat"><p>${esc(code === 'retire' || code === 'inconnu' ? u.retire : L.panne)}</p>${code ? '' : `<button class="ap-plein" data-lv="encore">${esc(L.encore)}</button>`}${e === R ? `<button class="ap-clair" data-lv="fermer">${esc(L.fermer)}</button>` : ''}</div>`; R.encore = encore; }
+  async function montrer(retourne) {
+    quitterVue(); const moi = ++dessin, ici = pile.at(-1), p = $('.ap-page'), bas = $('.lv-bas'); R.dataset.vue = ici.v; bas.hidden = true; R.classList.toggle('nuit', ici.v === 'lire' && !!reglages().nuit);
+    $('.nr span').textContent = ici.direct && depuisQuestion ? u.retourQuestion : L.retour;
+    try { $('.ap-haut h1').textContent = ici.v === 'accueil' ? u.titre : ici.v === 'nour' ? u.sourcesNour : titre(E(ici.id) || F.registre.externes.find(x => x.id === ici.id) || F.edition(ici.id)); await vues[ici.v](p, ici, retourne, () => moi === dessin && !fini); }
+    catch (e) { console.error('[bibliothèque]', e); if (moi === dessin && !fini) panne(() => montrer(retourne), e.code); }
+    if (moi === dessin && !fini && ici.v !== 'lire') p.focus({ preventScroll: true });
+  }
+
+  // ── CATALOGUE ──
+  const etat = o => u.etat[o.e || 'externe'], pastille = o => `<small class="lv-etat lv-${o.e || 'externe'}">${o.e === 'complet' ? I.juste : ''}${esc(etat(o))}</small>`;
+  const tous = () => Object.entries(F.registre.editions).map(([id, e]) => ({ id, ...e })), CORAN = () => ({ id: 'coran', nom: 'Coran', t: L.menu.coran, ar: 'القرآن الكريم', a: '', r: 'coran', e: 'complet', l: {} });
+  const libelle = o => (o.id === 'coran' ? L.menu.coran : titre(o)), cles = o => { const t = [libelle(o), o.t, o.nom, o.ar, o.a, auteur(o)].join(' '); return plier(t) + ' ' + sonne(t); }, trouve = (o, m) => cles(o).includes(m) || cles(o).includes(sonne(m));
+  const FILTRES = { tout: () => true, complet: o => o.e === 'complet', langue: o => o.id === 'coran' || langue === 'ar' || !!o.l?.[langue], externe: o => !o.e };
+  const teinte = o => ({ coran: 'v', tafsir: 'v', hadith: 'n', fiqh: 'b', sira: 'i', ethique: 'n', aqida: 'v' }[o.r]);
+  const ligne = o => `<li><button class="ap-porte" data-lv="livre" data-id="${o.id}"><span class="lv-dos lv-t-${teinte(o)}" aria-hidden="true"></span><span><strong>${esc(libelle(o))}</strong>${langue === 'ar' || o.id === 'coran' ? '' : `<span class="lv-ar" lang="ar" dir="rtl">${esc(o.ar)}</span>`}${o.a ? `<small>${esc(auteur(o))}</small>` : ''}${pastille(o)}</span>${I.suite}</button></li>`;
+  const niche = r => { const larg = Math.min(948, innerWidth - 32) - 24, l = [...(r === 'coran' ? [CORAN()] : []), ...tous().filter(o => o.r === r)]; const k = Math.min(1, (larg - 3 * l.length) / l.reduce((n, o) => n + epais(o), 0)); return l.length && `<section class="lv-niche${l.length < 3 ? ' lv-face' : ''}${l.length < 2 ? ' lv-seul' : ''}" data-r="${r}" aria-label="${esc(u.rayons[r])}"><h3>${esc(u.rayons[r])}</h3><div class="lv-planche">${l.map(o => `<button class="lv-tome lv-t-${teinte(o)}" data-lv="livre" data-id="${o.id}" style="--ep:${(epais(o) * k).toFixed(1)}"><span class="lv-ti" lang="ar" dir="rtl">${esc(o.ar)}</span><span class="lv-so">${esc(libelle(o))}</span></button>`).join('')}</div></section>`; };
+  const epais = o => (o.id === 'coran' ? 40 : Math.round(Math.min(46, 26 + Math.sqrt(o.u) / 5)));
+  const derniere = () => { const x = G.lire().lus.find(x => E(x.id)); return x ? `<button class="ap-porte ap-reprendre" data-lv="reprendre"><span class="lv-dos lv-t-${teinte(E(x.id))}" aria-hidden="true"></span><span><small>${esc(u.reprendre)}</small><strong>${esc(titre(E(x.id)))}</strong><small>${esc(nomPassage(x.id, x.p))}${x.part ? ` · ${ch(Math.round(x.part * 100))} %` : ''}</small></span>${I.suite}</button>` : ''; };
+  const vues = {
+    async accueil(p, v, retourne) {
+      const rayons = reglages().vue !== 'liste';
+      p.innerHTML = `<div class="ap-col lv-accueil"><form class="lv-cherche" role="search"><label for="lv-q">${esc(u.chercher)}</label><div>${I.loupe}<input id="lv-q" type="search" autocomplete="off" enterkeyhint="search" value="${esc(v.q || '')}"></div></form><div class="lv-suite">${derniere()}
+        <button class="ap-porte lv-nour" data-lv="nour"><span><strong>${esc(u.sourcesNour)}</strong><small>${esc(u.sourcesNourAide)}</small></span>${I.suite}</button>
+        <div class="lv-tete"><h2>${esc(u.collections)}</h2><div class="lv-deux" role="group" aria-label="${esc(u.collections)}"><button data-lv="vue" data-k="rayons" aria-pressed="${rayons}">${esc(u.rayonnages)}</button><button data-lv="vue" data-k="liste" aria-pressed="${!rayons}">${esc(u.liste)}</button></div></div></div><div class="lv-corps"></div><p class="ap-aide">${esc(u.reliure)}</p></div>`;
+      corps(v); p.scrollTop = retourne ? v.y || 0 : 0; if (rayons && !v.q) monter3D(p);
+    },
+    nour(p, v, retourne) {
+      const l = tous().filter(o => o.p === 'transmis');
+      p.innerHTML = `<div class="ap-col"><p class="ap-intro">${esc(u.sourcesNourAide)}</p><ul class="lv-liste">${ligne(CORAN())}${l.map(ligne).join('')}</ul></div>`; p.scrollTop = retourne ? v.y || 0 : 0;
+    },
+    async fiche(p, v, retourne) {
+      const o = E(v.id), x = o || F.registre.externes.find(e => e.id === v.id), S = o && F.registre.sources[o.s], case_ = (t, c) => `<dt>${esc(t)}</dt><dd>${c}</dd>`, q = o?.q || {};
+      const manque = o ? [...(q.preface && o.e === 'partiel' ? [esc(u.etat.sans_preface)] : []), ...['numeros', 'vides', 'coupes'].filter(k => q[k]).map(k => compter(u.manque[k], q[k]))].map(t => `<p>${t}</p>`).join('') : '';
+      const langues = o ? Object.keys(o.l).filter(l => l !== 'ar') : [], ed = x.ed || {}, reprend = o && G.lire().lus.find(y => y.id === v.id);
+      p.innerHTML = `<div class="ap-col lv-fiche"><section class="lv-couv"><div class="lv-plat lv-t-${teinte(x)}" aria-hidden="true"><span lang="ar" dir="rtl">${esc(x.ar)}</span>${x.aar ? `<small lang="ar" dir="rtl">${esc(x.aar)}</small>` : ''}</div><div><h2>${esc(titre(x))}</h2>${langue === 'ar' ? '' : `<p class="lv-ar" lang="ar" dir="rtl">${esc(x.ar)}</p>`}<p class="ap-aide">${esc(auteur(x))}</p>${pastille(x)}</div></section>
+        ${o ? `<div class="lv-actes">${reprend ? `<button class="ap-plein" data-lv="ouvrir" data-id="${v.id}" data-p="${esc(reprend.p)}">${esc(u.reprendre)}</button>` : ''}<button class="${reprend ? 'ap-clair' : 'ap-plein'}" data-lv="ouvrir" data-id="${v.id}">${esc(o.e === 'complet' ? u.lireEntier : u.lire)}</button></div>` : `<section><p>${esc(u.externeAide)}</p></section>`}
+        <section><h2>${esc(u.edition)}</h2><dl>${case_(u.auteur, esc(auteur(x)))}${o ? case_(u.provenance, `<a href="${esc(S.u)}" target="_blank" rel="noopener">${esc(S.n)}</a>`) + case_(u.licence, esc(S.l)) + (o.num ? case_(u.numerotation, esc(o.num)) : '') + case_(u.integralite, esc(etat(o)) + manque) + case_(u.transcription, esc(u.transcriptionAide)) + case_(u.religieux, esc(u.religieuxAide))
+          : x.ed ? case_(u.editionConnue, `${ecritureArabe}${esc([ed.responsable, ed.editeur, ed.tirage, ed.volumes].filter(Boolean).join('، '))}</span>`) : ''}</dl></section>
+        ${o ? `<section><h2>${esc(u.traductions)}</h2>${langues.length ? `<ul class="lv-langues">${langues.map(l => `<li><strong>${esc(nomLangue(l))}</strong>${o.l[l].e === 'partiel' ? ` <small>${esc(u.etat.partiel)} · ${compter(u.manque.vides, o.l[l].n)}</small>` : ''}<small>${o.l[l].v ? dire(u.traductionsAide, { v: `\u2066${o.l[l].v}\u2069` }) : ''}</small></li>`).join('')}</ul>${langue !== 'ar' && !o.l[langue] ? `<p class="ap-aide">${dire(u.sansCetteLangue, { l: nomLangue(langue) })}</p>` : ''}` : `<p class="ap-aide">${esc(u.sansTraduction)}</p>`}</section><p class="ap-aide">${esc(u.reliure)}</p>` : ''}</div>`;
+      p.scrollTop = retourne ? v.y || 0 : 0;
+    },
+    lire: ouvrirLecteur
+  };
+  function corps(v) {
+    const z = $('.lv-corps'), q = plier(v.q || ''), f = v.f || 'tout'; $('.lv-suite').hidden = !!q; if (q) { scene?.dispose(); scene = null; }
+    const catalogue = [CORAN(), ...tous(), ...F.registre.externes];
+    if (!q && reglages().vue !== 'liste') { z.innerHTML = `<div class="lv-rayons">${F.registre.rayons.map(niche).filter(Boolean).join('')}</div>`; return; }
+    const l = catalogue.filter(o => FILTRES[f](o) && (!q || sonne(v.q).split(' ').every((m, i) => trouve(o, m) || (q.split(' ')[i] && cles(o).includes(q.split(' ')[i]))))), groupes = F.registre.rayons.map(r => [r, l.filter(o => o.r === r)]).filter(g => g[1].length), [ref, num] = reference(v.q || '');
+    z.innerHTML = `<div class="lv-filtres" role="group">${Object.keys(FILTRES).map(k => `<button data-lv="filtre" data-k="${k}" aria-pressed="${k === f}">${esc(u.filtres[k])}</button>`).join('')}</div>
+      ${q ? `${ref ? `<button class="ap-porte" data-lv="ouvrir" data-id="${ref}" data-p="${esc(num)}"><span><strong>${esc(titre(E(ref)))}</strong><small>${esc(nomPassage(ref, num))}</small></span>${I.suite}</button>` : ''}<button class="ap-clair" data-lv="textes">${I.loupe}${dire(u.chercherTextes, { q: v.q.trim() })}</button><div class="lv-trouve" role="status"></div>` : ''}
+      ${l.length ? groupes.map(([r, x]) => `<h3>${esc(u.rayons[r])} · ${compter(u.livres, x.length)}</h3><ul class="lv-liste">${x.map(ligne).join('')}</ul>`).join('') : `<p class="ap-aide">${esc(u.rien)}</p>`}`;
+  }
+  // « bukhari 1 », « Sa'di 14:7 » : un livre suivi d'un numéro
+  function reference(q) { const m = /^(.+?)[\s,n°]*(\d{1,4}(?::\d{1,3})?)$/i.exec(N.LANGUES && q.replace(/[٠-٩۰-۹]/g, c => c.charCodeAt(0) & 15).trim()); if (!m) return []; const k = sonne(m[1]).split(' '), o = tous().find(o => k.every(x => trouve(o, x)) && m[2].includes(':') === (o.g === 't')); return o ? [o.id, m[2]] : []; }
+  // Cherche dans les textes, livre après livre ; s'arrête à la demande
+  async function dansLesTextes(q, livres, z, arrive) {
+    arret?.abort(); const moi = arret = new AbortController(), max = 60; let n = 0; z.innerHTML = `<p class="lv-cours"><span></span> <button class="ap-lien" data-lv="stop">${esc(u.arreter)}</button></p><ol class="lv-res"></ol>`;
+    const cours = z.querySelector('.lv-cours span'), ol = z.querySelector('ol'); let coupe = false;
+    boucle: for (const [id, l] of livres) {
+      const nom = titre(E(id)); cours.textContent = N.dire(langue, u.enCours, { t: nom });
+      try { for await (const x of F.chercher(id, l, q, moi.signal)) { if (moi.signal.aborted) break boucle; if (x.avance) { cours.textContent = `${N.dire(langue, u.enCours, { t: nom })} ${ch(Math.round(x.avance * 100))} %`; continue; } if (cache(id, x.ref)) continue;
+        const e = extrait(x.t, q); ol.insertAdjacentHTML('beforeend', `<li><button class="lv-resultat" data-lv="${arrive}" data-id="${id}" data-p="${esc(x.ref)}" data-q="${esc(q)}"><small>${esc(livres.length > 1 ? nom + ' · ' : '')}${esc(nomPassage(id, x.ref))}</small><span lang="${l}" dir="${N.rtl(l) ? 'rtl' : 'ltr'}">${marquer(e.t, e.l)}</span></button></li>`); if (++n >= max) { coupe = true; break boucle; } } } catch (e) { if (moi.signal.aborted) break; }
+    }
+    if (arret === moi) arret = null; if (z.isConnected) z.querySelector('.lv-cours').innerHTML = `${n ? compter(u.resultats, n) : esc(u.aucunPassage)}${coupe ? ' ' + dire(u.limite, { n: max }) : ''}${livres.length > 1 ? ` <span class="ap-aide">${esc(u.sansGrands)}</span>` : ''}`;
+  }
+  const marquer = (t, l) => { let r = '', k = 0; for (const [a, b] of l) { if (a < k) continue; r += esc(t.slice(k, a)) + `<mark>${esc(t.slice(a, b))}</mark>`; k = b; } return r + esc(t.slice(k)); };
+  const cache = (id, ref) => F.registre.caches?.has(`${id}/${ref}`);
+
+  // ── RAYONNAGES EN RELIEF ── l'image s'ajoute par-dessus les livres déjà affichés ; sans elle, tout marche pareil
+  const relief = () => !globalThis.nourLeger && !matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.deviceMemory <= 2) && !navigator.connection?.saveData;
+  async function monter3D(p) {
+    if (!relief()) return; const moi = dessin, z = $('.lv-rayons');
+    try { const m = await import(new URL('assets/rayons.js', BASE).href); await document.fonts?.load?.('24px Naskh', 'صحيح').catch(() => {}); if (moi !== dessin || fini || !z.isConnected || $('.lv-suite').hidden) return;
+      scene = m.creerRayons({ zone: z, defile: p, pixels: Math.min(devicePixelRatio || 1, 2), echec() { scene?.dispose(); scene = null; } }); } catch (e) { console.warn('[bibliothèque] sans relief', e.message); }
+  }
+  function toucherLivre(id, bouton) {
+    if (id === 'coran') return lireVerset('');
+    if (!scene || !E(id) || !bouton.closest('.lv-rayons')) return aller({ v: 'fiche', id });
+    const o = E(id); scene.sortir(id); panneau_(`<div class="lv-choisi"><h2>${esc(titre(o))}</h2><p class="ap-aide">${esc(auteur(o))}</p>${pastille(o)}<button class="ap-plein" data-lv="ouvrirLivre" data-id="${id}">${esc(o.e === 'complet' ? u.lireEntier : u.lire)}</button><button class="ap-clair" data-lv="edition" data-id="${id}">${esc(u.voirEdition)}</button></div>`, 'choisi', () => scene?.ranger());
+  }
+
+  // ── LECTEUR ──
+  async function ouvrirLecteur(p, v, retourne, encore) {
+    const e = F.edition(v.id), x = await F.sommaire(v.id), arabe = hadith(v.id) ? 'h' : 't'; let place = await F.trouver(v.id, v.p); if (!encore()) return;
+    const cible = v.p && v.p === (v.vise ??= v.p) ? v.p : ''; if (!place || cache(v.id, place.id)) { toast(place ? u.retire : u.introuvable, 4200); place = { i: 0, id: x.ids[0], exact: true }; } else if (!place.exact) toast(N.dire(langue, u.correspond, { n: ch(v.p) }), 5200);
+    if (!v.p) { const c = x.ids.findIndex(k => k[0] !== 'c'); place = { i: 0, id: x.ids[0], exact: true, premier: c }; }
+    const r = () => ({ mode: 'defile', montre: 'deux', taille: 0, ...reglages() }), trad = () => { const l = reglages().trad?.[v.id] || langue; return l !== 'ar' && e.l[l] ? l : ''; }, voulue = () => reglages().trad?.[v.id] || langue;
+    let a = 0, b = 0, plein = false, minuterie = 0, page = 0, sens = 1, colle = place.i;
+    p.innerHTML = `<div class="lv-lecture"><div class="lv-avis"></div><div class="lv-texte"></div></div>`; const zone = p.firstChild, T = zone.querySelector('.lv-texte');
+    const verset = async (ref, l) => { try { const q = await passageCoran(ref, l); return carte(q, { langue: l, L }); } catch (x) { return ''; } };
+    async function dessiner(d, f) {
+      const o = r(), l = trad(), montre = l ? o.montre : 'orig', [ar, tr] = await Promise.all([montre === 'trad' ? F.tranche(v.id, 'ar', d, f) : F.tranche(v.id, 'ar', d, f), l && montre !== 'orig' ? F.tranche(v.id, l, d, f) : null]);
+      const versets = arabe === 't' ? await Promise.all(ar.map(s => verset(s[0], voulue()))) : [], N_ = G.lire(), S = new Set(N_.signets.filter(s => s.id === v.id).map(s => s.p)), M = new Map(N_.notes.filter(s => s.id === v.id).map(s => [s.p, s.x]));
+      return ar.map((s, i) => morceau(s, tr?.[i], l, montre, versets[i], d + i, S.has(s[0]), M.get(s[0]))).join('');
+    }
+    const paras = (l, cls, lang) => l.map(t => `<p class="${cls}" lang="${lang}" dir="${N.rtl(lang) ? 'rtl' : 'ltr'}">${v.q ? marquer(t, situer(t, v.q)) : esc(t)}</p>`).join('');
+    function morceau(s, t, l, montre, vers, i, marque, note) {
+      const ref = s[0], tete = x.toc.find(y => y[1] === i), titreLivre = tete ? `<h2 class="lv-livre" lang="ar" dir="rtl">${esc(tete[0])}</h2>` : '';
+      if (s[1] === 'r' || cache(v.id, ref)) return `<article dir="${R.dir}" class="lv-p" data-i="${i}" data-id="${esc(ref)}">${titreLivre}<p class="ap-aide">${esc(u.retire)}</p></article>`;
+      if (s[1] === 'k') return `<article dir="${R.dir}" class="lv-p lv-k" data-i="${i}" data-id="${esc(ref)}">${titreLivre}<h3 lang="ar" dir="rtl">${esc(s[2])}</h3>${s[3] ? paras([s[3]], 'ar lv-intro', 'ar') : ''}</article>`;
+      if (s[1] === 'i') return `<article dir="${R.dir}" class="lv-p" data-i="${i}" data-id="${esc(ref)}">${titreLivre}${paras([s[2]], 'ar', 'ar')}</article>`;
+      const degres = s[5]?.length ? `<div class="lv-degres"><strong>${esc(u.degres)}${divergent(s[5]) ? ` · ${esc(u.avisDifferents)}` : ''}</strong><ul>${s[5].map(([q, j]) => `<li><bdi>${esc(q)}</bdi>${N.deuxPoints(langue)}<bdi>${esc(j)}</bdi></li>`).join('')}</ul></div>` : e.j ? `<p class="lv-degres">${esc(u.sansDegre)}</p>` : '';
+      const orig = arabe === 'h' ? `<div class="ar lv-h" lang="ar" dir="rtl">${[s[2], s[3], s[4]].map((y, k) => y && `<span class="${k === 1 && s[2] ? 'lv-matn' : 'lv-isnad'}">${v.q ? marquer(y, situer(y, v.q)) : esc(y)}</span>`).filter(Boolean).join(' ')}</div>` : montre === 'trad' ? '' : paras(textesDe(s), 'ar', 'ar');
+      const traduit = t && montre !== 'orig' ? (textesDe(t).length ? paras(textesDe(t), 'lv-tr', l) : `<p class="ap-aide">${compter(u.manque.vides, 1)}</p>`) : '';
+      return `<article dir="${R.dir}" class="lv-p${ref === cible ? ' lv-ici' : ''}" data-i="${i}" data-id="${esc(ref)}">${titreLivre}<header><strong>${esc(nomPassage(v.id, ref))}</strong>${marque ? `<span class="lv-marque" role="img" aria-label="${esc(u.signets)}">${I.signet}</span>` : ''}<button class="lv-plus" data-lv="actions" data-p="${esc(ref)}" aria-label="${esc(u.actions)} · ${esc(nomPassage(v.id, ref))}">${I.points}</button></header>${vers ? `<div class="lv-verset">${vers}</div>` : ''}${orig}${traduit}${degres}${note ? `<aside class="lv-note"><strong>${esc(u.note)}</strong><p dir="auto">${esc(note)}</p></aside>` : ''}</article>`;
+    }
+    const divergent = l => new Set(l.map(([, j]) => (/da.?if|weak|munkar|mawdu|maudu|shadh/i.test(j) ? 'f' : 'b'))).size > 1;
+    const ici = () => { const h = p.getBoundingClientRect(), l = [...T.children]; return (r().mode === 'pages' ? l.find(e => { const q = e.getClientRects(); return [...q].some(c => c.right > h.left + 8 && c.left < h.right - 8); }) : l.find(e => e.getBoundingClientRect().bottom > h.top + 60)) || l[0]; };
+    function retenir() { const e = ici(); if (!e || !lecteur) return; let q = e; while (q && /^[cl]/.test(q.dataset.id)) q = q.nextElementSibling; const ref = (q || e).dataset.id; if (v.p !== ref) { v.p = ref; if (v.pas) { v.pas.d.x = dit(v); Parcours.noter(); } else if (entree.pas.d) { entree.pas.d.ou = `${v.id}/${ref}`; Parcours.noter(); } } colle = +(q || e).dataset.i; G.lu(v.id, ref, (colle + 1) / x.n); chapitre(colle); }
+    function chapitre(i) { const t = x.toc.findLast(y => y[1] <= i); const z = $('.lv-chap'); if (z && t) z.innerHTML = `${ecritureArabe}${esc(t[0])}</span> · ${ch(Math.max(1, Math.round((i + 1) / x.n * 100)))} %`; }
+    async function etendre(vers) {
+      if (plein) return; plein = true;
+      try {
+        if (vers > 0 && b < x.n) { const h = await dessiner(b, Math.min(x.n, b + PAS)); if (!lecteur) return; T.insertAdjacentHTML('beforeend', h); b = Math.min(x.n, b + PAS); if (b - a > GARDES) { const h0 = p.scrollHeight; for (let k = 0; k < PAS; k++) T.firstChild.remove(); a += PAS; p.scrollTop -= h0 - p.scrollHeight; } }
+        else if (vers < 0 && a > 0) { const d = Math.max(0, a - PAS), h = await dessiner(d, a); if (!lecteur) return; const h0 = p.scrollHeight, y = p.scrollTop; T.insertAdjacentHTML('afterbegin', h); a = d; p.scrollTop = y + p.scrollHeight - h0; if (b - a > GARDES) { for (let k = 0; k < PAS; k++) T.lastChild.remove(); b -= PAS; } }
+      } finally { plein = false; }
+    }
+    // Pages : le navigateur compose les colonnes ; on glisse d'une largeur
+    const large = () => T.clientWidth, pagesEnTout = () => Math.max(1, Math.round((T.scrollWidth + ecart()) / (large() + ecart()))), ecart = () => parseFloat(getComputedStyle(T).columnGap) || 0;
+    const glisser = (dx = 0, vif) => { T.style.transition = vif ? 'none' : ''; T.style.transform = `translateX(${sens * page * (large() + ecart()) + dx}px)`; };
+    async function tourner(n) {
+      if (plein) return; const total = pagesEnTout();
+      if (page + n >= total || page + n < 0) { const d = n > 0 ? b : a - PAS; if (d >= x.n || (n < 0 && a === 0)) return glisser(); plein = true; try { await feuillet(Math.max(0, d)); page = n < 0 ? pagesEnTout() - 1 : 0; glisser(0, true); T.animate?.([{ opacity: .2 }, { opacity: 1 }], 200); } finally { plein = false; } }
+      else { page += n; glisser(); } setTimeout(retenir, 330);
+    }
+    async function feuillet(d) { a = d; b = Math.min(x.n, d + PAS); T.innerHTML = await dessiner(a, b); }
+    async function poser(i) {
+      const o = r(), pages = o.mode === 'pages'; R.style.setProperty('--lv', [1, 1.15, 1.32, 1.5, 1.75][o.taille] || 1); R.classList.toggle('nuit', !!o.nuit); R.classList.toggle('lv-dys', !!o.dys); zone.className = 'lv-lecture' + (pages ? ' lv-pages' : ''); sens = !trad() || o.montre !== 'trad' ? 1 : N.rtl(trad()) ? 1 : -1; T.dir = sens > 0 ? 'rtl' : 'ltr'; T.style.transform = '';
+      const manqueLangue = voulue() !== 'ar' && !e.l[voulue()]; zone.querySelector('.lv-avis').innerHTML = `<p class="lv-chap"></p>${manqueLangue ? `<p>${dire(u.sansCetteLangue, { l: nomLangue(voulue()) })}</p>` : trad() && o.montre !== 'orig' ? `<p>${dire(u.traductionsAide, { v: `\u2066${e.l[trad()].v || '—'}\u2069` })} · <a href="${esc(F.registre.sources[e.s].u)}" target="_blank" rel="noopener">${esc(F.registre.sources[e.s].n)}</a></p>` : ''}`;
+      if (pages) { await feuillet(Math.floor(i / PAS) * PAS); if (!encore()) return; page = 0; glisser(0, true); const c = T.querySelector(`[data-i="${i}"]`); if (c) { const h = T.getBoundingClientRect(), q = c.getClientRects()[0]; page = Math.max(0, Math.floor(Math.abs((sens > 0 ? h.right - q.right : q.left - h.left) + 4) / (large() + ecart()))); } glisser(0, true); }
+      else { a = Math.max(0, i - 4); b = Math.min(x.n, i + PAS); T.innerHTML = await dessiner(a, b); if (!encore()) return; const c = T.querySelector(`[data-i="${i}"]`); p.scrollTop = i === 0 ? 0 : p.scrollTop + c.getBoundingClientRect().top - p.getBoundingClientRect().top - 10; }
+      chapitre(i); colle = i;
+    }
+    // Le sens du doigt : la page suit, puis tourne ou revient
+    let x0 = null, y0 = 0, dx = 0, t0 = 0;
+    const debut = q => { if (r().mode !== 'pages' || q.target.closest('button,a') || q.pointerType === 'mouse') return; x0 = q.clientX; y0 = q.clientY; dx = 0; t0 = q.timeStamp; }, bouge = q => { if (x0 === null) return; dx = q.clientX - x0; if (Math.abs(q.clientY - y0) > Math.abs(dx) + 12) { x0 = null; return glisser(); } if (Math.abs(dx) > 8 && !getSelection()?.toString()) glisser(dx, true); }, fin = q => { if (x0 === null) return; x0 = null; const vite = Math.abs(dx) / Math.max(1, q.timeStamp - t0) > .45; if (!getSelection()?.toString() && (Math.abs(dx) > large() / 3 || (vite && Math.abs(dx) > 24))) tourner(Math.sign(dx) * sens); else glisser(); };
+    const defile = () => { if (r().mode === 'pages') return; clearTimeout(minuterie); minuterie = setTimeout(retenir, 180); if (p.scrollTop < 900) etendre(-1); if (p.scrollHeight - p.scrollTop - p.clientHeight < 1400) etendre(1); };
+    p.addEventListener('scroll', defile, { passive: true }); zone.addEventListener('pointerdown', debut); zone.addEventListener('pointermove', bouge); zone.addEventListener('pointerup', fin); zone.addEventListener('pointercancel', () => { x0 = null; glisser(); });
+    lecteur = { v, e, x, r, trad, voulue, tourner, async refaire(i = colle) { await poser(i); }, aller(ref) { return F.trouver(v.id, ref).then(q => { if (!q) { toast(u.introuvable); return false; } if (!q.exact) toast(N.dire(langue, u.correspond, { n: ch(ref) }), 4200); v.vise = v.p = q.id; return poser(q.i).then(() => { retenir(); return true; }); }); }, finir() { clearTimeout(minuterie); p.removeEventListener('scroll', defile); p.style.overflow = ''; } };
+    const bas = $('.lv-bas'), b_ = (k, i, t) => `<button data-lv="${k}">${i}<span>${esc(t)}</span></button>`; bas.innerHTML = `<div class="lv-tourne"><button data-lv="avant">${esc(u.pagePrecedente)}</button><button data-lv="apres">${esc(u.pageSuivante)}</button></div><div class="lv-outils">${b_('sommaire', I.sommaire, u.sommaire)}${b_('chercher', I.loupe, u.rechercher)}${b_('signets', I.signet, u.signets)}${b_('langues', I.langue, u.traduction)}${b_('affichage', I.aa, u.affichage)}</div>`; bas.hidden = false; zonePages();
+    await poser(place.i); if (!encore()) return; p.focus({ preventScroll: true }); setTimeout(() => { if (encore()) retenir(); }, 400);
+  }
+  const zonePages = () => { $('.lv-tourne').hidden = reglages().mode !== 'pages'; };
+  let retaille = 0, largeur = innerWidth; function tailler() { clearTimeout(retaille); const l = innerWidth; retaille = setTimeout(() => { if (lecteur) lecteur.refaire(); else if (l !== largeur && scene) montrer(true); largeur = l; }, 200); }
+
+  // ── PANNEAUX ── une feuille au bas de l'écran ; « Retour » la referme
+  function panneau_(html, nom, apres) { if (panneau) { Parcours.retirer(panneau.pas); fermerPanneau(true); } const z = $('.lv-panneau'); panneau = { nom, apres, focus: document.activeElement, pas: Parcours.ouvrir({ defaire: () => fermerPanneau(true) }) }; z.innerHTML = `<div class="lv-fond" data-lv="fermerPanneau"></div><div class="lv-feuille" role="dialog" aria-modal="true"><button class="ap-b lv-x" data-lv="fermerPanneau" aria-label="${esc(L.fermer)}">${I.fermer}</button>${html}</div>`; z.hidden = false; z.className = 'lv-panneau lv-pn-' + nom; $('.ap-page').inert = $('.lv-bas').inert = true; z.querySelector('.lv-feuille button:not(.lv-x),.lv-feuille input,.lv-x')?.focus({ preventScroll: true }); }
+  function fermerPanneau(deja) { if (!panneau) return; const q = panneau; panneau = null; arret?.abort(); if (!deja) Parcours.retirer(q.pas); const z = $('.lv-panneau'); z.hidden = true; z.innerHTML = ''; $('.ap-page').inert = $('.lv-bas').inert = false; q.apres?.(); if (q.focus?.isConnected) q.focus.focus({ preventScroll: true }); }
+  const bascule = (k, t, oui) => `<button class="mm-bascule lv-bascule" data-lv="bascule" data-k="${k}" role="switch" aria-checked="${!!oui}"><span>${esc(t)}</span><i></i></button>`;
+  const choix = (k, liste, ici, nom) => `<div class="lv-deux" role="group" aria-label="${esc(nom)}">${liste.map(([c, t, non]) => `<button data-lv="regle" data-k="${k}" data-c="${c}" aria-pressed="${c === ici}"${non ? ' disabled' : ''}>${esc(t)}</button>`).join('')}</div>`;
+  const panneaux = {
+    sommaire() { const { x, v } = lecteur; panneau_(`<h2>${esc(u.sommaire)}</h2><form class="lv-aller"><label>${dire(u.allerAide, { x: hadith(v.id) ? ch(x.ids.find(k => /^\d+$/.test(k) && +k > 40) || 1) : ch('14:7') })}<input inputmode="${hadith(v.id) ? 'numeric' : 'text'}" autocomplete="off" name="n"></label><button class="ap-plein">${esc(u.aller)}</button></form><ol class="lv-toc">${x.toc.map(([t, i], n) => { const f = x.toc[n + 1]?.[1] ?? x.n, s = x.sous.filter(y => y[1] >= i && y[1] < f && y[0].length > 5); return `<li><button data-lv="place" data-i="${i}"><small>${ch(n + 1)}</small>${ecritureArabe}${esc(t)}</span></button>${s.length ? `<button class="ap-lien" data-lv="sous" data-n="${n}" aria-expanded="false">${esc(u.chapitres)} · ${ch(s.length)}</button>` : ''}</li>`; }).join('')}</ol>`, 'sommaire'); },
+    chercher(q = '') { panneau_(`<h2>${esc(u.chercherLivre)}</h2><form class="lv-dans"><input type="search" name="q" autocomplete="off" enterkeyhint="search" dir="auto" aria-label="${esc(u.chercherLivre)}" value="${esc(q)}"><button class="ap-plein">${esc(u.rechercher)}</button></form><div class="lv-trouve" role="status"></div>`, 'chercher'); $('.lv-dans input').focus(); },
+    signets() { const { v } = lecteur, o = G.lire(), l = [...o.notes.map(n => ({ ...n, k: 'n' })), ...o.signets.filter(s => !o.notes.some(n => n.id === s.id && n.p === s.p))].filter(s => s.id === v.id).sort((a, b) => b.t - a.t); panneau_(`<h2>${esc(u.signets)}</h2><p class="ap-aide">${esc(u.notePrivee)}</p>${l.length ? `<ul class="lv-marques">${l.map(s => `<li><button class="lv-resultat" data-lv="saut" data-p="${esc(s.p)}"><small>${esc(nomPassage(v.id, s.p))}</small>${s.x ? `<span dir="auto">${esc(s.x)}</span>` : ''}</button></li>`).join('')}</ul>` : `<p>${esc(u.sansSignet)}</p>`}`, 'signets'); },
+    langues() { const { e, r, trad, voulue } = lecteur, dispo = Object.keys(e.l).filter(l => l !== 'ar'), w = voulue(); panneau_(`<h2>${esc(u.afficher)}</h2>${choix('montre', [['orig', u.original], ['trad', u.traduction, !trad() || hadith(lecteur.v.id)], ['deux', u.deux, !trad()]], trad() ? r().montre : 'orig', u.afficher)}<h2>${esc(u.langueTraduction)}</h2>${dispo.length ? '' : `<p class="ap-aide">${esc(u.sansTraduction)}</p>`}<ul class="lv-choixl">${N.CODES.filter(l => l !== 'ar' && (N.publiee(l) || e.l[l])).sort((a, b) => !!e.l[b] - !!e.l[a]).map(l => `<li><button data-lv="regle" data-k="trad" data-c="${l}" aria-pressed="${l === w}"><span lang="${l}" dir="auto">${esc(N.LANGUES[l].nom)}</span><small>${esc(nomLangue(l))}${e.l[l] ? (e.l[l].e === 'partiel' ? ' · ' + esc(u.etat.partiel) : '') : ' · ' + esc(u.original)}</small></button></li>`).join('')}</ul>`, 'langues'); },
+    affichage() { const o = lecteur.r(); panneau_(`<h2>${esc(u.affichage)}</h2>${choix('mode', [['defile', u.defilement], ['pages', u.pages]], o.mode, u.affichage)}<div class="lv-taille"><button data-lv="taille" data-n="-1" aria-label="${esc(u.tailleMoins)}"${o.taille <= 0 ? ' disabled' : ''}>A−</button><button data-lv="taille" data-n="1" aria-label="${esc(u.taillePlus)}"${o.taille >= 4 ? ' disabled' : ''}>A+</button></div>${bascule('nuit', u.nuit, o.nuit)}${bascule('dys', u.dyslexie, o.dys)}<button class="ap-clair" data-lv="edition" data-id="${lecteur.v.id}">${esc(u.voirEdition)}</button>`, 'affichage'); },
+    actions(p) { const { v, e } = lecteur, b = (k, t) => `<button class="ap-clair" data-lv="${k}" data-p="${esc(p)}">${esc(t)}</button>`; panneau_(`<h2>${esc(nomPassage(v.id, p))}</h2><div class="lv-actes">${b('signet', G.signet(v.id, p) ? u.retirerSignet : u.signet)}${b('note', G.note(v.id, p) ? u.note : u.ecrireNote)}${b('copier', u.copier)}${b('lien', u.lien)}${Object.keys(e.l).length > 1 ? b('comparer', u.comparer) : ''}${hadith(v.id) ? '' : b('autres', u.autres)}${b('edition', u.voirEdition)}${b('signaler', u.signaler)}</div>`, 'actions'); },
+    note(p) { const { v } = lecteur; panneau_(`<h2>${esc(u.note)} · ${esc(nomPassage(v.id, p))}</h2><form class="lv-ecrire" data-k="note" data-p="${esc(p)}"><textarea name="x" rows="6" dir="auto" maxlength="4000" aria-label="${esc(u.note)}">${esc(G.note(v.id, p))}</textarea><p class="ap-aide">${esc(u.notePrivee)}</p><button class="ap-plein">${esc(u.enregistrer)}</button></form>`, 'note'); },
+    signaler(p) { panneau_(`<h2>${esc(u.signaler)}</h2><p>${esc(nomPassage(lecteur.v.id, p))}</p><form class="lv-ecrire" data-k="signaler" data-p="${esc(p)}"><textarea name="x" rows="5" dir="auto" maxlength="2000" required aria-label="${esc(u.signalerAide)}" placeholder="${esc(u.signalerAide)}"></textarea><button class="ap-plein">${esc(u.envoyer)}</button></form>`, 'signaler'); },
+    async comparer(p) { const { v, e } = lecteur, { i } = await F.trouver(v.id, p), l = Object.keys(e.l), t = await Promise.all(l.map(c => F.tranche(v.id, c, i, i + 1))); if (!lecteur) return; panneau_(`<h2>${esc(u.comparer)} · ${esc(nomPassage(v.id, p))}</h2>${l.map((c, k) => `<section class="lv-compare"><h3>${esc(nomLangue(c))}${e.l[c].v ? ` <small dir="ltr">${esc(e.l[c].v)}</small>` : ''}</h3>${textesDe(t[k][0]).map(y => `<p lang="${c}" dir="${N.rtl(c) ? 'rtl' : 'ltr'}"${c === 'ar' ? ' class="ar"' : ''}>${esc(y)}</p>`).join('') || `<p class="ap-aide">${compter(u.manque.vides, 1)}</p>`}</section>`).join('')}`, 'comparer'); },
+    autres(p) { panneau_(`<h2>${esc(u.autres)} · ${esc(nomPassage(lecteur.v.id, p))}</h2><div class="lv-actes">${tous().filter(o => o.g === 't' && o.id !== lecteur.v.id).map(o => `<button class="ap-clair" data-lv="ouvrir" data-id="${o.id}" data-p="${esc(p)}">${esc(titre(o))}</button>`).join('')}</div>`, 'autres'); }
+  };
+  async function texteDe(p) { const { v, e, trad, r } = lecteur, { i } = await F.trouver(v.id, p), l = trad(), [[ar], tr] = await Promise.all([F.tranche(v.id, 'ar', i, i + 1), l && r().montre !== 'orig' ? F.tranche(v.id, l, i, i + 1) : null]); return [textesDe(ar).join(hadith(v.id) ? ' ' : '\n'), ...(tr ? [textesDe(tr[0]).join('\n')] : []), `${titre(e)}, ${nomPassage(v.id, p)} · ${F.registre.sources[e.s].n}${l && tr ? ' ' + (e.l[l].v || '') : ''}\n${lienDe(v.id, p)}`].join('\n\n'); }
+  const lienDe = (id, p) => `${location.origin}${location.pathname}#livre=${id}/${p}`, copier = async t => { try { await navigator.clipboard.writeText(t); toast(u.copie); } catch (e) { toast(L.panne); } };
+  async function signaler(p, x) {
+    const { v, trad } = lecteur, c = { type: 'signaler', edition: v.id, passage: p, langue: trad() || 'ar', message: x }; let recu = false;
+    try { const q = await fetch('/api/livres', { method: 'POST', headers: { 'Content-Type': 'application/json', ...(await entetes?.().catch(() => ({}))) }, body: JSON.stringify(c) }); recu = q.ok; } catch (e) {}
+    if (!recu) G.changer(o => { o.signales = [{ ...c, t: Date.now() }, ...o.signales].slice(0, 40); }); toast(recu ? u.signale : u.signaleGarde, 5200);
+  }
+
+  // ── GESTES ──
+  const reprendrePlace = async () => { await lecteur?.refaire(); };
+  const actions = {
+    fermer, reculer: () => Parcours.reculer(), encore: () => R.encore?.(), fermerPanneau: () => fermerPanneau(), nour: () => aller({ v: 'nour' }), livre: b => toucherLivre(b.dataset.id, b), edition: b => { const id = b.dataset.id || lecteur?.v.id; fermerPanneau(); aller({ v: 'fiche', id }); },
+    reprendre: () => { const x = G.lire().lus.find(x => E(x.id)); aller({ v: 'lire', id: x.id, p: x.p, vise: '' }); }, vue: b => { G.regler({ vue: b.dataset.k }); scene?.dispose(); scene = null; montrer(true); }, filtre: b => { const v = pile.at(-1); v.f = b.dataset.k; if (v.pas) { v.pas.d.x = dit(v); } corps(v); $(`[data-lv=filtre][data-k=${v.f}]`)?.focus({ preventScroll: true }); },
+    textes: () => { const v = pile.at(-1); dansLesTextes(v.q.trim(), PETITS.filter(E).map(id => [id, !/[\u0600-\u06ff]/.test(v.q) && E(id).l[langue] ? langue : 'ar']), $('.lv-trouve'), 'ouvrir'); }, stop: () => arret?.abort(),
+    ouvrir: b => { if (panneau) fermerPanneau(); aller({ v: 'lire', id: b.dataset.id, p: b.dataset.p, q: b.dataset.q }); }, async ouvrirLivre(b) { const id = b.dataset.id, s = scene; if (panneau) panneau.apres = null; fermerPanneau(); if (s) await s.ouvrir(id).catch(() => {}); if (!fini) aller({ v: 'lire', id }); },
+    avant: () => lecteur.tourner(-1), apres: () => lecteur.tourner(1), sommaire: () => panneaux.sommaire(), chercher: () => panneaux.chercher(lecteur.v.q), signets: () => panneaux.signets(), langues: () => panneaux.langues(), affichage: () => panneaux.affichage(), actions: b => panneaux.actions(b.dataset.p),
+    place: b => { const i = +b.dataset.i; fermerPanneau(); lecteur.refaire(i); }, saut: b => { const l = lecteur, p = b.dataset.p; if (b.dataset.q) l.v.q = b.dataset.q; fermerPanneau(); l.aller(p); },
+    sous: b => { const { x } = lecteur, n = +b.dataset.n, i = x.toc[n][1], f = x.toc[n + 1]?.[1] ?? x.n, deja = b.nextElementSibling; b.setAttribute('aria-expanded', !deja); if (deja) return deja.remove(); b.insertAdjacentHTML('afterend', `<ol>${x.sous.filter(y => y[1] >= i && y[1] < f && y[0].length > 5).map(([t, j]) => `<li><button data-lv="place" data-i="${j}">${ecritureArabe}${esc(t)}</span></button></li>`).join('')}</ol>`); },
+    signet: b => { G.basculerSignet(lecteur.v.id, b.dataset.p); fermerPanneau(); reprendrePlace(); }, note: b => panneaux.note(b.dataset.p), signaler: b => panneaux.signaler(b.dataset.p), comparer: b => panneaux.comparer(b.dataset.p), autres: b => panneaux.autres(b.dataset.p), copier: async b => { const t = await texteDe(b.dataset.p); fermerPanneau(); copier(t); }, lien: b => { const p = b.dataset.p; fermerPanneau(); copier(lienDe(lecteur.v.id, p)); },
+    regle: async b => { const { k, c } = b.dataset; if (k === 'trad') G.regler({ trad: { ...reglages().trad, [lecteur.v.id]: c }, ...(lecteur.r().montre === 'orig' ? { montre: 'deux' } : {}) }); else G.regler({ [k]: c }); zonePages(); await reprendrePlace(); panneaux[k === 'mode' ? 'affichage' : 'langues'](); $(`[data-c="${c}"]`)?.focus({ preventScroll: true }); },
+    taille: async b => { G.regler({ taille: Math.max(0, Math.min(4, lecteur.r().taille + +b.dataset.n)) }); await reprendrePlace(); panneaux.affichage(); }, bascule: async b => { const k = b.dataset.k; G.regler({ [k]: !reglages()[k] }); await reprendrePlace(); panneaux.affichage(); $(`[data-k=${k}]`)?.focus({ preventScroll: true }); }
+  };
+  // Le livre sorti du rayon s'ouvre d'un second appui, même derrière la feuille
+  function surLeLivre(b, q) { const o = panneau?.nom === 'choisi' && b.matches('.lv-fond') && $('.lv-panneau [data-lv=ouvrirLivre]'), t = o && $(`.lv-tome[data-id="${o.dataset.id}"]`)?.getBoundingClientRect(); return t && q.clientY > t.top - 20 && q.clientY < t.bottom + 20 && Math.abs(q.clientX - Math.max(t.left + t.width / 2, 70)) < 75 ? actions.ouvrirLivre(o) || true : null; }
+  R.addEventListener('click', q => { const b = q.target.closest('[data-lv]'); if (b && R.contains(b) && !b.disabled) { q.preventDefault(); Promise.resolve(surLeLivre(b, q) || actions[b.dataset.lv]?.(b, q)).catch(e => { console.error('[bibliothèque]', e); toast(e.code === 'retire' ? u.retire : L.panne); }); } });
+  R.addEventListener('input', q => { if (q.target.id !== 'lv-q') return; const v = pile.at(-1), avant = !!plier(v.q || ''); v.q = q.target.value; arret?.abort(); corps(v); if (avant && !plier(v.q) && reglages().vue !== 'liste') monter3D($('.ap-page')); });
+  R.addEventListener('submit', q => {
+    q.preventDefault(); const f = q.target, d = new FormData(f);
+    if (f.matches('.lv-cherche')) { const v = pile.at(-1); if (plier(v.q || '')) { f.querySelector('input').blur(); if (!$('.lv-corps [data-lv=livre]')) actions.textes(); } }
+    else if (f.matches('.lv-aller')) { const l = lecteur, n = String(d.get('n')).replace(/[٠-٩۰-۹০-৯]/g, c => c.charCodeAt(0) & 15).replace(/[৬৭৮৯০-৫]/g, c => c.charCodeAt(0) - 0x9e6).trim(); if (n) l.aller(n).then(ok => ok && fermerPanneau()); }
+    else if (f.matches('.lv-dans')) { const s = String(d.get('q')), { v, trad } = lecteur; if (plier(s)) dansLesTextes(s, [[v.id, !/[\u0600-\u06ff]/.test(s) && trad() ? trad() : 'ar']], $('.lv-panneau .lv-trouve'), 'saut'); }
+    else if (f.matches('.lv-ecrire')) { const p = f.dataset.p, x = String(d.get('x')); if (f.dataset.k === 'note') { G.noter(lecteur.v.id, p, x); fermerPanneau(); reprendrePlace(); } else if (x.trim()) { signaler(p, x.trim()); fermerPanneau(); } }
+  });
+  function touche(q) {
+    if (q.defaultPrevented || document.querySelector('#accOverlay.open')) return;
+    if (q.key === 'Escape') { q.preventDefault(); q.stopPropagation(); return Parcours.reculer(); }
+    if (q.key === 'Tab') { const z = panneau ? $('.lv-feuille') : R, l = [...z.querySelectorAll('button,a[href],input,textarea,summary,[tabindex="0"]')].filter(e => !e.disabled && !e.closest('[inert],[hidden]') && e.getClientRects().length); if (!l.length) return; const i = l.indexOf(document.activeElement); if (q.shiftKey && i <= 0) { q.preventDefault(); l.at(-1).focus(); } else if (!q.shiftKey && i === l.length - 1) { q.preventDefault(); l[0].focus(); } return; }
+    if (lecteur && !panneau && !q.target.closest('input,textarea') && lecteur.r().mode === 'pages') { const s = { ArrowLeft: 1, ArrowRight: -1, PageDown: 2, PageUp: -2 }[q.key]; if (s) { q.preventDefault(); lecteur.tourner(Math.abs(s) === 2 ? s / 2 : s * ($('.lv-texte').dir === 'rtl' ? 1 : -1)); } }
+  }
+  await demarrer();
+}

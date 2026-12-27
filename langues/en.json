@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "Read in the book", "sansPreuve": "I did not find a verifiable reference for this statement in the library."},
  "new": "New conversation",
  "langL": "Language",
  "langChercher": "Search for a language",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "All sources",
   "coran": "The Quran",
-  "memoire": "Memorise",
+  "memoire": "Memorise", "livres": "Library",
   "rites": "Hajj · Umrah",
   "hadiths": "{n} Hadiths",
   "qibla": "Qibla · Prayer times",

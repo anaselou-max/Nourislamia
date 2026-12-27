@@ -379,7 +379,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
     R.innerHTML = page(X.ficheTitre, `${tete}<p class="im-vide" role="status"><span class="im-tour">${I.sablier}</span>${esc(L.attente)}</p>`);
     try { p.refs = (await (await appel({ action: 'resoudre', preche: envoi(p) })).json()).refs; } catch (e) { if (!fini && vue().v === 'fiche') $('.im-vide').innerHTML = `<span>${esc(e.dit || u.erreurs.panneImam)}</span><button class="im-clair" data-im="encore">${esc(L.encore)}</button>`; return; }
     if (fini || vue().v !== 'fiche') return;
-    R.innerHTML = page(X.ficheTitre, `${tete}${p.corps.preuves.map(b => `<article class="im-carte"><div class="im-texte" ${zone(p)}>${citation(b, p)}</div>${b.k === 'h' && p.refs[D.cle(b)] ? `${langue === 'ar' ? '' : `<p class="im-aide">${esc(X.ficheSens)}</p>`}<a class="im-lien" href="https://sunnah.com/${b.ref}" target="_blank" rel="noopener noreferrer">${esc(X.ouvrirSunnah)}</a>` : ''}</article>`).join('')}`);
+    R.innerHTML = page(X.ficheTitre, `${tete}${p.corps.preuves.map(b => `<article class="im-carte"><div class="im-texte" ${zone(p)}>${citation(b, p)}</div>${b.k === 'h' && p.refs[D.cle(b)] ? `${langue === 'ar' ? '' : `<p class="im-aide">${esc(X.ficheSens)}</p>`}<a class="im-lien" href="https://sunnah.com/${b.ref}" target="_blank" rel="noopener noreferrer">${esc(X.ouvrirSunnah)}</a><button type="button" class="lire-livre" data-action="lireLivre" data-arg="${b.ref.replace(':', '/')}">${esc(L.livre.lire)}</button>` : ''}</article>`).join('')}`);
   }
 
   // ── IMPORTER ── le texte de la personne, rangé dans la structure commune, puis contrôlé comme les autres

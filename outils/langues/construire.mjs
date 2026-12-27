@@ -2,7 +2,7 @@
 //   • langues.js : empreinte de chaque fichier (elle change quand le texte change) et parties traduites ;
 //   • vercel.json : empreintes des scripts autorisés ;
 //   • index.html : copie du registre et des textes français, pour que la page s'affiche sans attendre le réseau.
-// À lancer après chaque modification de langues/, contenus/, assets/rites/, assets/arabe/textes/ assets/imam/textes/, assets/memoire/textes/ ou assets/plus/ :
+// À lancer après chaque modification de langues/, contenus/, assets/rites/, assets/arabe/textes/ assets/imam/textes/, assets/memoire/textes/, assets/livres/textes/ ou assets/plus/ :
 //   node outils/langues/construire.mjs             écrit
 //   node outils/langues/construire.mjs --verifier  n'écrit rien, échoue si quelque chose n'est pas à jour (tests)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -60,7 +60,7 @@ function parties(code, commun, fr, ffr) {
     const sans = ({ sens, paroles, sourates, ...o }) => o, entier = json('assets/rites/fr.json'), m = code === 'ar' ? sans(entier) : entier, x = code === 'ar' ? sans(r) : r;
     const forme = o => (o && typeof o === 'object' ? (Array.isArray(o) ? '[' + o.map(forme) + ']' : '{' + Object.keys(o).sort().map(k => k + ':' + forme(o[k])) + '}') : 's'); if (forme(m) === forme(x)) p.push('rites'); else e.push(`assets/rites/${code}.json : structure différente du français`);
   }
-  for (const [partie, dossier] of [['arabe', 'assets/arabe/textes'], ['imam', 'assets/imam/textes'], ['memoire', 'assets/memoire/textes'], ['plus', 'assets/plus']]) {
+  for (const [partie, dossier] of [['arabe', 'assets/arabe/textes'], ['imam', 'assets/imam/textes'], ['memoire', 'assets/memoire/textes'], ['plus', 'assets/plus'], ['livres', 'assets/livres/textes']]) {
     const a = json(`${dossier}/${code}.json`); if (!a) continue;
     const x = controlerTextes(code, a, json(`${dossier}/fr.json`)); if (x.erreurs.length || x.manquent.length) e.push(`${dossier}/${code}.json : ${[...x.erreurs, ...x.manquent].slice(0, 4).join(' ; ')}`); else p.push(partie);
   }
@@ -103,6 +103,7 @@ export function construire() {
     if (lire(`assets/arabe/textes/${code}.json`)) x.a = empreinte(`assets/arabe/textes/${code}.json`);
     if (lire(`assets/imam/textes/${code}.json`)) x.i = empreinte(`assets/imam/textes/${code}.json`);
     if (lire(`assets/memoire/textes/${code}.json`)) x.m = empreinte(`assets/memoire/textes/${code}.json`);
+    if (lire(`assets/livres/textes/${code}.json`)) x.l = empreinte(`assets/livres/textes/${code}.json`);
     if (lire(`assets/plus/${code}.json`)) x.p = empreinte(`assets/plus/${code}.json`);
     if (lire(`contenus/sourates/${code}.json`)) x.s = empreinte(`contenus/sourates/${code}.json`);
     x.parties = ['textes', ...p];
