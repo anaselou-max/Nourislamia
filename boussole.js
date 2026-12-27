@@ -210,8 +210,8 @@ export function creerBoussole(hote, { langue, L }) {
     if (globalThis.nourLeger || navigator.deviceMemory <= 2 || navigator.connection?.saveData) return;                         // appareil modeste ou données limitées : la photographie suffit
     try {
       const m = await import('./assets/boussole.js'); if (mort) return;
-      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, pierre: 'assets/boussole/travertin-creme.webp', vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); $('.qb-volume').style.display = 'none'; volume?.dispose(); volume = null; } });      // la toile éteinte ne doit pas montrer l'icône d'erreur du navigateur
-      volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned'); await v.pret; if (volume !== v) return;
+      const v = m.creer($('.qb-volume'), { cadran: dessin(1536), goutte: GOUTTE, vue: VUE, calme: calme.matches, echec() { scene.classList.remove('volume'); $('.qb-volume').style.display = 'none'; volume?.dispose(); volume = null; } });      // la toile éteinte ne doit pas montrer l'icône d'erreur du navigateur
+      volume = v; v.viser(lieu?.cap ?? 0); v.tourner(affiche); v.aligner(guide === 'aligned');
       requestAnimationFrame(() => requestAnimationFrame(() => { if (volume !== v) return; scene.classList.add('volume'); if (!actif) v.entrer(); }));
     } catch (e) { volume?.dispose(); volume = null; }      // pas de 3D : la photographie est déjà là
   })();

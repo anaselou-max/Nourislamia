@@ -1,15 +1,15 @@
-// La boussole de la Qibla en volume : une boussole de poche en laiton champagne, posée sur une dalle de travertin.
+// La boussole de la Qibla en volume : une boussole de poche en laiton champagne, posée à même le tadelakt de la page.
 // Anneau, col, boîtier, lunette, couronne, cadran, Kaaba, aiguille, pivot et verre sont des pièces séparées.
 // Pendant le guidage la vue est fixe ; en exploration, le doigt la déplace de quelques degrés et elle revient d'elle-même.
 // Une image n'est calculée que lorsqu'il se passe quelque chose ; au repos, rien ne tourne.
 import {
   AddEquation, BufferGeometry, CanvasTexture, CircleGeometry, Color, CustomBlending, DataTexture, DirectionalLight, DoubleSide, EquirectangularReflectionMapping, ExtrudeGeometry,
-  Float32BufferAttribute, FloatType, Group, LatheGeometry, LinearFilter, LinearMipmapLinearFilter, LinearSRGBColorSpace, Mesh, MeshPhysicalMaterial, MeshStandardMaterial, MirroredRepeatWrapping,
+  Float32BufferAttribute, FloatType, Group, LatheGeometry, LinearFilter, LinearMipmapLinearFilter, LinearSRGBColorSpace, Mesh, MeshPhysicalMaterial, MeshStandardMaterial,
   NeutralToneMapping, NoBlending, OneFactor, OrthographicCamera, Path, PCFShadowMap, PerspectiveCamera, PlaneGeometry, RepeatWrapping, RGBAFormat, RingGeometry, Scene, ShaderMaterial, Shape,
-  SRGBColorSpace, TextureLoader, TorusGeometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget
+  SRGBColorSpace, TorusGeometry, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget
 } from 'three';
 
-const RAD = Math.PI / 180, SOL = -.48, HAUT = .16;                      // la pierre, et le sommet de la lunette
+const RAD = Math.PI / 180, SOL = -.48, HAUT = .16;                      // le mur où elle est posée, et le sommet de la lunette
 const JOUR = new Vector3(-.44, .46, .80).normalize();                   // une grande fenêtre voilée, en haut à gauche
 const BAGUE = .985, IVOIRE = .80;                                       // couronne émeraude, puis cadran
 const borne = (x, a, b) => Math.min(b, Math.max(a, x)), doux = (x, a, b) => { x = borne((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
@@ -112,7 +112,7 @@ function facade(A, B, C, D) {                                           // un pa
 }
 
 // vue : la prise de vue, définie dans boussole.js pour que la version photographique tombe exactement au même endroit
-export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE }, calme = false, conserver = false, bercer = null, echec }) {
+export function creer(canvas, { cadran, goutte: larme, vue: { fov: FOV, pente: VUE, hauteur, largeur, centre: CENTRE }, calme = false, conserver = false, bercer = null, echec }) {
   const rendu = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance', failIfMajorPerformanceCaveat: !conserver, preserveDrawingBuffer: conserver });
   rendu.setClearColor(0, 0); rendu.toneMapping = NeutralToneMapping; rendu.toneMappingExposure = .86; rendu.shadowMap.enabled = true; rendu.shadowMap.type = PCFShadowMap;
   const fin = Math.min(8, rendu.capabilities.getMaxAnisotropy()), scene = new Scene(), cam = new PerspectiveCamera(FOV, 1, 1, 30), jetables = [], poses = [];
@@ -197,9 +197,7 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
       gl_FragColor = vec4(.97, .985, 1., a * brille); }`
   }))); verre.rotation.x = Math.PI / 2; verre.renderOrder = 5;
 
-  // ── Travertin et ombre portée ──
-  const roche = garder(new MeshStandardMaterial({ color: 0xEEF3FA, vertexColors: true, roughness: .9, envMap: ciel, envMapIntensity: .6 })), sol = new PlaneGeometry(16.8, 16.8, 48, 48), teinte = [], dalle = pose(sol, roche); { const q = sol.attributes.position; for (let i = 0; i < q.count; i++) { const k = 1.13 - .26 * doux(q.getX(i) * .62 - q.getY(i) * .5, -1.6, 2.2); teinte.push(k, k * .99, k * .97); } sol.setAttribute('color', new Float32BufferAttribute(teinte, 3)); } dalle.position.z = SOL - .001; dalle.renderOrder = -2;
-  const charger = u => new TextureLoader().loadAsync(u).then(t => { if (mort) return t.dispose(); garder(t); t.colorSpace = SRGBColorSpace; t.wrapS = t.wrapT = MirroredRepeatWrapping; t.repeat.set(4, 3); t.offset.set(.5, 0); t.anisotropy = fin; const r = t.clone(); r.colorSpace = LinearSRGBColorSpace; garder(r); roche.map = t; roche.bumpMap = r; roche.bumpScale = 1.4; roche.needsUpdate = true; });
+  // ── Ombre portée ── l'objet est posé sur le tadelakt de la page : aucun sol n'est dessiné, seule l'ombre l'est
   // L'ombre d'une grande source : la silhouette, projetée depuis de nombreux points de la fenêtre puis du ciel, additionnée. Nette au contact, elle s'adoucit en s'éloignant.
   const ETENDUE = 2.6, OY = .25;
   function ombrer() {
@@ -214,13 +212,13 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
     rendu.setRenderTarget(null); rendu.autoClear = true; brut.dispose(); noir.dispose(); ajout.dispose(); g.dispose(); return somme.texture;
   }
   const voile = pose(new PlaneGeometry(ETENDUE * 2, ETENDUE * 2), garder(new ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: null } }, vertexShader: 'varying vec2 q; void main(){ q = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-    fragmentShader: `uniform sampler2D t; varying vec2 q; void main(){ vec2 e = vec2(${(1.5 / 640).toFixed(5)}, 0.); float a = (texture2D(t, q).r * 2. + texture2D(t, q + e.xy).r + texture2D(t, q - e.xy).r + texture2D(t, q + e.yx).r + texture2D(t, q - e.yx).r) / 6.; gl_FragColor = vec4(.135, .098, .055, a * .92); }` }))); voile.position.set(0, OY, SOL + .001); voile.renderOrder = -1;
+    fragmentShader: `uniform sampler2D t; varying vec2 q; void main(){ vec2 e = vec2(${(1.5 / 640).toFixed(5)}, 0.); float a = (texture2D(t, q).r * 2. + texture2D(t, q + e.xy).r + texture2D(t, q - e.xy).r + texture2D(t, q + e.yx).r + texture2D(t, q - e.yx).r) / 6.; ${bercer ? 'gl_FragColor = vec4(.135, .098, .055, a * .92);' : 'gl_FragColor = vec4(.19, .145, .095, smoothstep(.05, 1.12, a) * .86);'} }` }))); voile.position.set(0, OY, SOL + .001); voile.renderOrder = -1;
   voile.material.uniforms.t.value = ombrer();
 
   const soleil = new DirectionalLight(0xFFFCF6, 3.3); soleil.position.copy(JOUR).multiplyScalar(5); soleil.castShadow = true;
   Object.assign(soleil.shadow.camera, { left: -1.25, right: 1.25, top: 1.25, bottom: -1.25, near: 3, far: 7 }); soleil.shadow.mapSize.set(1024, 1024); soleil.shadow.radius = 3; soleil.shadow.normalBias = .01; soleil.shadow.bias = -.0006; scene.add(soleil);
 
-  if (bercer) { roche.visible = false; rendu.shadowMap.autoUpdate = false; rendu.shadowMap.needsUpdate = true; }      // sur l'accueil : l'objet seul, posé sur la page avec son ombre
+  if (bercer) { rendu.shadowMap.autoUpdate = false; rendu.shadowMap.needsUpdate = true; }      // sur l'accueil : l'objet seul, posé sur la page avec son ombre
 
   // ── Vue ──
   let mort = false, raf = 0, entree = null, lx = 0, ly = 0, bx = 0, by = 0, ok = 0, okVoulu = 0, lentes = 0, dernier = 0, az = 0, el = 0, vaz = 0, vel = 0, azVoulu = 0, elVoulu = 0, tenu = false;
@@ -250,7 +248,7 @@ export function creer(canvas, { cadran, goutte: larme, pierre, vue: { fov: FOV, 
   function mesurer() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; rendu.setPixelRatio(conserver ? devicePixelRatio : Math.min(devicePixelRatio || 1, bercer ? 3 : 2.5)); rendu.setSize(w, h, false); cam.aspect = w / h; cam.fov = 2 * Math.atan(Math.max(hauteur, largeur / cam.aspect) / 2 / recul) / RAD; cam.updateProjectionMatrix(); demander(); }
   const veille = new ResizeObserver(mesurer); veille.observe(canvas); const perdu = ev => { ev.preventDefault(); echec?.(); }; canvas.addEventListener('webglcontextlost', perdu); mesurer();
   return {
-    pret: pierre ? charger(pierre) : Promise.resolve(), reveiller: demander,
+    reveiller: demander,
     tourner(cap) { mobile.rotation.z = cap * RAD; demander(); },
     viser(qibla) { aiguille.rotation.z = repere.rotation.z = -qibla * RAD; if (bercer) rendu.shadowMap.needsUpdate = true; demander(); },
     graver(c) { email.map.image = c.image; email.bumpMap.image = c.relief; email.map.needsUpdate = email.bumpMap.needsUpdate = true; demander(); },
