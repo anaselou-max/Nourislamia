@@ -9,7 +9,7 @@ import {
 } from 'three';
 
 const LOIN = 640, OEIL = 26, COTE = -120, FOND = 134, HAUT = 168, PROF = 114, PLANCHE = 12, SAILLIE = 15, BORD = 15, DESSUS = 8, SOCLE = 22;      // SOCLE : le travertin aperçu sous la tablette
-const PLAT = 2.4, CHASSE = 1.9, MORS = 9, NB = 14;                                                                                   // épaisseur des plats, débord sur le papier (2,7 mm), charnière
+const PLAT = 2.4, CHASSE = 1.9, MORS = 9, NB = 14, DUREE_OUVRIR = 2;                                                                                   // épaisseur des plats, débord sur le papier (2,7 mm), charnière
 const borne = (x, a, b) => Math.min(b, Math.max(a, x)), mel = (a, b, t) => a + (b - a) * t, doux = t => (t = borne(t, 0, 1), t * t * t * (t * (6 * t - 15) + 10)), X = new Vector3(1, 0, 0), Y = new Vector3(0, 1, 0);
 const hasard = g => () => ((g = Math.imul(g ^ g >>> 15, 1 | g), g ^= g + Math.imul(g ^ g >>> 7, 61 | g), (g ^ g >>> 14) >>> 0) / 4294967296);      // hasard fixe : la même matière à chaque ouverture
 const toile = (l, h, f) => { const c = document.createElement('canvas'); c.width = Math.round(l); c.height = Math.round(h); f(c.getContext('2d', { willReadFrequently: true }), c.width, c.height); return c; };
@@ -145,6 +145,7 @@ const cahiers = () => { const L = 64, H = 1024, d = new Uint8Array(L * H * 4), a
   const t = new DataTexture(d, L, H); Object.assign(t, { wrapS: RepeatWrapping, wrapT: RepeatWrapping, magFilter: LinearFilter, minFilter: LinearMipmapLinearFilter, generateMipmaps: true, anisotropy: 8, needsUpdate: true }); return t; };
 const PAPIER = {
   tete: 'uniform sampler2D tCahiers; uniform vec2 pEntre; vec4 cC;', couleur: 'cC = texture2D(tCahiers, vec2(vG.x / 90., vG.y / 150.)); { float bord = min(vD.y, 1. - vD.y) * pEntre.x, plein = vD.x; diffuseColor.rgb *= mix(vec3(mix(.50, 1.08, cC.g)), vec3(1.), plein) * mix(.42 + .58 * smoothstep(0., 3.2, bord), 1., max(plein, pEntre.y)); }',
+  eteint: '{ float dos_ = clamp(-dot(normalize(vNM) * faceDirection, vec3(-.72, .46, .52)) + .64, 0., 1.); reflectedLight.indirectDiffuse += diffuseColor.rgb * vec3(1., .95, .86) * dos_ * mix(.7 * pEntre.y, 1., vD.x) * .6; }',      // la lumière traverse une page levée
   normale: 'if (vD.x < .5) { float e = texture2D(tCahiers, vec2(vG.x / 90., vG.y / 150. + .0014)).r - texture2D(tCahiers, vec2(vG.x / 90., vG.y / 150. - .0014)).r; normal = pencher(normal, vec2(0., e * 1.3), vG, -vViewPosition); }'
 };
 const BOIS = { tete: 'uniform sampler2D tBois;', couleur: '{ vec3 b = texture2D(tBois, vec2(vG.x / 520. + .13, vG.y / 130.)).rgb; diffuseColor.rgb = b * vec3(1.30, 1.34, 1.36); }', rugueux: '{ float b = texture2D(tBois, vec2(vG.x / 520. + .13, vG.y / 130.)).g; roughnessFactor = mix(.50, .36, smoothstep(.04, .16, b)); }' };
@@ -187,7 +188,7 @@ function relier({ A, garde, N, o, i, id, b, finesse }) {
   const m = (g, ma, p = G) => { const x = new Mesh(garde(g), ma); x.castShadow = x.receiveShadow = true; p.add(x); return x; }, v = { id, b, G, o, i, t: 0, but: 0, ouvert: 0, cadre: N, fin, entre, papier, m, a: hasard(o.g + 9), boite: { c: new Vector3((o.profil.bombe - PROF) / 2, 0, 0), d: new Vector3((o.profil.bombe + PROF) / 2, o.h / 2, e), a: new Vector3((o.profil.bombe * .35 + PROF) / 2, o.h / 2, e), ca: new Vector3((o.profil.bombe * .35 - PROF) / 2, 0, 0) } };
   const bas = m(plaque(o.h, true), cuir); bas.position.z = -e + PLAT / 2; v.Volet = new Group(); v.Volet.position.set(-6, 0, e - PLAT / 2); G.add(v.Volet); const haut = m(plaque(o.h, false), cuir, v.Volet); haut.position.x = 6;
   v.dos = m(dos(o), cuir); v.bloc = m(feuillets(o.h, -e + PLAT + .05, e - PLAT - .05), papier);
-  for (const s of [-1, 1]) { const t = m(new CylinderGeometry(1.05, 1.05, o.l - 2 * PLAT - 1.5, 8, 1), N.fil); t.rotation.x = Math.PI / 2; t.position.set(-3.1, s * (o.h / 2 - CHASSE + .1), 0); }
+  for (const s of [-1, 1]) { const t = m(new CylinderGeometry(1.05, 1.05, o.l - 2 * PLAT - 1.5, 8, 1), N.fil); (v.fils ||= []).push(t); t.rotation.x = Math.PI / 2; t.position.set(-3.1, s * (o.h / 2 - CHASSE + .1), 0); }
   v.dorer = k => { const t = new CanvasTexture(decor(o, k)); t.anisotropy = A.aniso; t.wrapS = t.wrapT = 1001; fin.tDecor.value?.dispose(); fin.tDecor.value = garde(t); v.finesse = k; }; v.dorer(finesse); N.S.add(G); return v;
 }
 const abriVide = () => ({ aM: { value: Array.from({ length: NB }, () => new Matrix4()) }, aD: { value: Array.from({ length: NB }, () => new Vector3()) }, aN: { value: 0 }, aNiche: { value: new Vector2(1e4, 1e4) }, aSol: { value: -1e4 } });
@@ -278,26 +279,47 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0 }) {
   function placer(v) {
     const { o, G, cadre: N, boite: B } = v, s = doux(v.t / .44), r = doux((v.t - .36) / .64), av = doux((v.t - .30) / .50), chute = doux((v.t - .46) / .54);
     if (o.face) { q0.setFromAxisAngle(Y, -.58); p0.copy(B.c).applyQuaternion(q0).negate(); p0.y = N.bas + o.h / 2; p0.z += -60 + s * 108; } else { q0.setFromAxisAngle(Y, -Math.PI / 2); p0.set(o.x, N.bas + o.h / 2, -o.retrait - o.profil.bombe + s * (PROF + 9)); }
-    const lacet = .30 + (v.lacet || 0); q1.setFromAxisAngle(X, -Math.PI / 2).premultiply(qa.setFromAxisAngle(Y, lacet)); p1.copy(B.c).applyQuaternion(q1).negate(); p1.x += v.ouvert * -PROF * .46; p1.y = N.sol + o.l / 2 + .15; p1.z += SAILLIE + o.h / 2 + 62;
+    const large = suivi(v.ouvert / .66), lacet = mel(.30 + (v.lacet || 0), .04, large); q1.setFromAxisAngle(X, -Math.PI / 2).premultiply(qa.setFromAxisAngle(Y, lacet)); p1.copy(B.c).applyQuaternion(q1).negate(); p1.x += large * -PROF * .47; p1.y = N.sol + o.l / 2 + .15; p1.z += SAILLIE + o.h / 2 + 62;
     G.quaternion.slerpQuaternions(q0, q1, r); G.position.set(mel(p0.x, p1.x, av), mel(p0.y, p1.y, chute) + 22 * Math.sin(Math.PI * r) * (1 - r * .4), mel(p0.z, p1.z, av)); G.updateMatrixWorld();
     m4.compose(p0.copy(B.ca).applyMatrix4(G.matrixWorld), G.quaternion, u).invert(); N.abri.aM.value[v.i].copy(m4); N.abri.aD.value[v.i].copy(B.a);
     ouvrirPlat(v);
   }
-  // La couverture tourne autour de sa charnière avec les feuillets déjà lus ; ceux qui restent gardent leur épaisseur. Le papier fléchit près de la couture.
+  // L'ouverture : le plat emporte le premier cahier, les suivants le suivent en souplesse, puis des feuillets seuls. Rien ne s'ajoute : ce sont les pages du bloc.
+  // Chaque cahier part de la couture, se courbe, prend du retard au bord libre et se couche contre le précédent. L'ordre des pages est toujours gardé.
+  const CAHIERS = [.30, .24, .19, .15, .12], FIN = .2, NC = 12, RETARD = Array.from({ length: NC }, (_, k) => .31 * (k / (NC - 1)) ** 1.12), ELAN = .65;
+  const suivi = t => (t = borne(t, 0, 1), mel(t * t * (3 - 2 * t), doux(t), .55));
+  function feuille() { const g = new BoxGeometry(1, 1, 1, 32, 6, 1), n = g.attributes.position.count; g.userData = { b: g.attributes.position.array.slice(), n: g.attributes.normal.array.slice() }; return adopter(g, new Float32Array(n * 2), new Float32Array(n * 2)); }
+  const tranche = f => 2.4 * Math.sin(Math.PI * borne(f, 0, 1));      // la gouttière du bloc fermé
   function ouvrirPlat(v) {
-    const { o } = v, a = v.ouvert, e = o.l / 2 - PLAT; if (!a && !v.lu) return; const part = borne(v.part || 0, .03, .97), reste = Math.max(.6, 2 * e * (1 - part)), lu = Math.max(.6, 2 * e * part);
-    if (!v.lu) { v.entre.value.y = 1; v.lu = new Group(); v.lu.position.set(-6, 0, 0); v.G.add(v.lu); v.pLu = v.m(feuille(o.h), v.papier, v.lu); v.pReste = v.m(feuille(o.h), v.papier); v.pli = v.m(grille(8, 1, () => [0, 0, 0]), v.garde ||= garde(tailler(new MeshStandardMaterial({ color: '#F1EBDD', roughness: .92, side: DoubleSide }), v.cadre.abri, v.i, {}))); v.vols = [.72, .5, .3].map(() => v.m(grille(18, 1, () => [0, 0, 0]), v.garde ||= garde(tailler(new MeshStandardMaterial({ color: '#F1EBDD', roughness: .92, side: DoubleSide }), v.cadre.abri, v.i, {})))); }
-    v.bloc.visible = a < .002; const w = a >= .002; for (const x of [v.pLu, v.pReste, v.pli, ...v.vols]) x.visible = w; if (!w && !v.pli.userData.vu) return; v.pli.userData.vu = w; const an = doux(a) * (Math.PI + .86 * Math.asin(Math.min(.7, (o.l - PLAT) / (PROF - 6)))); v.Volet.rotation.y = an;
-    const z0 = -e, zc = z0 + reste, gorge = Math.sin(Math.min(an, Math.PI / 2)); courber(v.pReste.geometry, o.h, z0, zc, gorge); v.pReste.position.x = 0; v.pLu.position.x = 6; courber(v.pLu.geometry, o.h, zc - (z0 + 2 * e), 0, gorge, true); v.lu.position.set(-6, 0, e); v.lu.rotation.y = an;
-    // Le cuir du mors suit la couverture
-    { const P = v.dos.geometry.attributes.position, B = v.dos.geometry.userData.b ||= P.array.slice(), n = o.profil.P.length; for (let i = 0; i < P.count; i++) { const [x0, , c] = o.profil.P[i % n]; if (c > 0 || i % n < n / 2) continue; const w = an * doux((-2.2 - x0) / 3.4), x = B[i * 3] + 2.4, z = B[i * 3 + 2] - o.l / 2; P.setXYZ(i, -2.4 + x * Math.cos(w) + z * Math.sin(w), B[i * 3 + 1], o.l / 2 - x * Math.sin(w) + z * Math.cos(w)); } P.needsUpdate = true; v.dos.geometry.computeVertexNormals(); }
-    // Le creux de la couture relie les deux blocs
-    { const g1 = Math.min(9, reste * .75) * gorge, g2 = Math.min(9, lu * .75) * gorge, lx = 1, lz = -lu + g2, ax = -5, az = zc - g1, bx = -6 + lx * Math.cos(an) + lz * Math.sin(an), bz = e - lx * Math.sin(an) + lz * Math.cos(an), P = v.pli.geometry.attributes.position, h = o.h / 2 - CHASSE - .05; for (let k = 0; k <= 8; k++) { const f = k / 8, x = mel(ax, bx, f) + Math.sin(Math.PI * f) * 1.5, z = mel(az, bz, f) - Math.sin(Math.PI * f) * 1.2; P.setXYZ(k, x, -h, z); P.setXYZ(k + 9, x, h, z); } P.needsUpdate = true; v.pli.geometry.computeVertexNormals(); }
-    v.vols.forEach((m, i) => { const q = doux(borne(a * 1.35 - [.05, .14, .24][i], 0, 1)) * (an - .05 * (i + 1)), P = m.geometry.attributes.position, L = PROF - CHASSE - 6, h = o.h / 2 - CHASSE - .3; let x = -5, z = zc, d = 0; for (let k = 0; k <= 18; k++) { const f = k / 18, w_ = q + (1 - f) ** 3 * (1.2 * (Math.PI / 2 - q)) * Math.sin(q) + .5 * Math.sin(q) * (f - .5); if (k) { x -= Math.cos(w_) * L / 18; z += Math.sin(w_) * L / 18; } P.setXYZ(k, x, -h, z + .06 * i); P.setXYZ(k + 19, x, h, z + .06 * i); } P.needsUpdate = true; m.geometry.computeVertexNormals(); });
+    const { o } = v, a = v.ouvert, e = o.l / 2 - PLAT; if (!a && !v.cahiers) return;
+    if (!v.cahiers) {
+      v.cahiers = RETARD.map(() => v.m(feuille(), v.papier)); v.reste = v.m(feuille(), v.papier);
+      const g = new PlaneGeometry(PROF - MORS - CHASSE - 1.6, o.h - 2 * CHASSE - 1.6); g.rotateY(Math.PI); const n = g.attributes.position.count, c = v.m(adopter(g, new Float32Array(n * 2), new Float32Array(n * 2).fill(1)), v.papier, v.Volet); c.position.set(6 - (PROF + MORS - CHASSE) / 2, 0, -PLAT / 2 - .04);      // la garde collée au plat
+    }
+    const w = a >= .002; v.bloc.visible = !w; for (const x of [...v.cahiers, v.reste]) x.visible = w; if (!w && !v.large) return; v.large = w; v.entre.value.y = doux(a * 5);
+    // En s'ouvrant, le dos s'affaisse du côté du plat : les deux pages se rejoignent à la même hauteur
+    const mini = Math.min(6, e * .55), lu = borne((v.part || 0) * 2 * e, mini, 2 * e - mini), zc = e - lu, chute = Math.min(PLAT + 2 * lu, 1.85 * e), ecart = 3, fini = Math.PI + .92 * Math.asin(borne((o.l - PLAT - chute) / (PROF - 6), 0, .7)), baisse = q => doux((q - .7) / (fini - .7));
+    const an = suivi(a / ELAN) * fini, bas = baisse(an), creux = Math.min(8, lu * .8, (2 * e - lu) * .7) * Math.sin(Math.min(suivi((a - RETARD[NC - 1]) / ELAN) * fini, Math.PI / 2)), H = o.h / 2 - CHASSE;
+    v.Volet.rotation.y = an; v.Volet.position.set(-6 + ecart * bas, 0, o.l / 2 - PLAT / 2 - chute * bas); for (const f of v.fils) { f.scale.y = 1 - bas * chute / (2 * e); f.position.z = -bas * chute / 2; }
+    // Les pages qui restent
+    { const g = v.reste.geometry, P = g.attributes.position, B = g.userData.b, M = g.userData.n; for (let i = 0; i < P.count; i++) { const r = (.5 - B[i * 3]) ** 1.6, f = B[i * 3 + 2] + .5, z = mel(-e, zc, f), L = PROF - CHASSE - 5 - tranche((z + e) / (2 * e)), x = -5 - r * L, y = B[i * 3 + 1] * 2 * H, zz = z - f * creux * Math.exp(-r * L / 8); P.setXYZ(i, x, y, zz); peindreTranche(g, M, i, x, y, z); } achever(g); }
+    let d0 = 0; v.cahiers.forEach((m, k) => {
+      const ep = k < 5 ? (lu - (NC - 5) * FIN) * CAHIERS[k] : FIN, d1 = d0 + ep, g = m.geometry, P = g.attributes.position, B = g.userData.b, M = g.userData.n, mou = .72 * (k / (NC - 1)) ** 1.1, coin = k ? .04 : 0, N = 32, lignes = [];
+      for (let j = 0; j <= 6; j++) {      // une ligne par hauteur : le coin proche du lecteur part un peu avant
+        const q = suivi((a - RETARD[k] - coin * j / 6) / ELAN) * fini, retard = mou * Math.sin(Math.PI * q / fini), l = [], L = PROF - CHASSE - 6; let x = 0, z = 0, r0 = 0; for (let n = 0; n <= N; n++) { const r = (n / N) ** 1.6, w = q - retard * ((r + r0) / 2) ** 1.2; if (n) { x -= Math.cos(w) * (r - r0) * L; z += Math.sin(w) * (r - r0) * L; } const t = q - retard * r ** 1.2; l.push([x, z, -Math.sin(t), -Math.cos(t), r * L, Math.cos(t), Math.sin(t)]); r0 = r; } l.bas = baisse(q); l.pli = mel(8, 6, l.bas); lignes.push(l);
+      }
+      for (let i = 0; i < P.count; i++) {
+        const n = Math.round((.5 - B[i * 3]) * N), j = Math.round((B[i * 3 + 1] + .5) * 6), d = mel(d1, d0, B[i * 3 + 2] + .5), [x, z, nx, nz, r, tx, tz] = lignes[j][n], h = d + PLAT / 2 + .05, c0 = lignes[j][0], w = Math.exp(-r / lignes[j].pli), bord = n === N || M[i * 3] ? n / N * tranche(1 - d / (2 * e)) : (n / N) ** 6 * tranche(1 - d / (2 * e));
+        { const b = lignes[j].bas, X0 = -6 + ecart * b, Z0 = e + PLAT / 2 - chute * b, pied = mel(e - d - creux * d / lu, mel(e - chute + PLAT, zc - creux, d / lu), b); P.setXYZ(i, X0 + x + nx * h + tx * bord + (-5 - X0 - c0[2] * h) * w, B[i * 3 + 1] * 2 * H, Z0 + z + nz * h - tz * bord + (pied - Z0 - c0[3] * h) * w); } peindreTranche(g, M, i, -6 - r, B[i * 3 + 1] * 2 * H, e - d);
+      }
+      achever(g); d0 = d1;
+    });
+    // Le cuir du mors suit la couverture et se replie sous les pages
+    { const P = v.dos.geometry.attributes.position, B = v.dos.geometry.userData.b ||= P.array.slice(), n = o.profil.P.length; for (let i = 0; i < P.count; i++) { const [x0, z0, c] = o.profil.P[i % n]; if (c > 0) { const f = doux((z0 / (o.l / 2) + 1) / 2); P.setXYZ(i, B[i * 3] + ecart * bas * f, B[i * 3 + 1], B[i * 3 + 2] - chute * bas * f); continue; } if (i % n < n / 2) continue; const w = an * doux((-2.2 - x0) / 3.4), x = B[i * 3] + 2.4, z = B[i * 3 + 2] - o.l / 2; P.setXYZ(i, -2.4 + ecart * bas + x * Math.cos(w) + z * Math.sin(w), B[i * 3 + 1], o.l / 2 - x * Math.sin(w) + z * Math.cos(w) - chute * bas); } P.needsUpdate = true; v.dos.geometry.computeVertexNormals(); }
   }
-  const feuille = h => adopter(new BoxGeometry(1, 1, 1, 26, 1, 1), new Float32Array(228 * 2).fill(0).slice(0, 2 * new BoxGeometry(1, 1, 1, 26, 1, 1).attributes.position.count), new Float32Array(2 * new BoxGeometry(1, 1, 1, 26, 1, 1).attributes.position.count));
-  function courber(g, H, a, b, gorge, envers) { const p = g.attributes.position, n = g.attributes.normal, U = g.attributes.uv, D = g.attributes.deco, B = g.userData.b ||= p.array.slice(), h = H / 2 - CHASSE, x0 = -PROF + CHASSE + 1.2, x1 = -5; g.userData.n ||= n.array.slice(); const nn = g.userData.n;
-    for (let i = 0; i < p.count; i++) { const s = (B[i * 3] + .5) ** .6, x = mel(x0, x1, s), z = B[i * 3 + 2] + .5, pli = Math.exp(-(x1 - x) / 8) * gorge * Math.min(9, (b - a) * .75), y = envers ? mel(a, b, z) + (z < .5 ? pli : 0) : mel(a, b, z) - (z > .5 ? pli : 0); p.setXYZ(i, x, B[i * 3 + 1] * 2 * h, y); U.setXY(i, Math.abs(nn[i * 3]) > .5 ? B[i * 3 + 1] * 2 * h : x, y); D.setXY(i, Math.abs(nn[i * 3 + 2]) > .5 ? 1 : 0, z); } p.needsUpdate = U.needsUpdate = D.needsUpdate = true; g.computeVertexNormals(); }
+  // Une grande face est du papier nu ; un chant montre les feuillets, à la même place que sur le bloc fermé
+  function peindreTranche(g, M, i, x, y, z) { g.attributes.uv.setXY(i, Math.abs(M[i * 3]) > .5 ? y : x, z); g.attributes.deco.setXY(i, Math.abs(M[i * 3 + 2]) > .5 ? 1 : 0, .5); }
+  function achever(g) { for (const n of ['position', 'uv', 'deco']) g.attributes[n].needsUpdate = true; g.computeVertexNormals(); }
 
   // ── IMAGES ──
   function peindre(N, x, l, h) { const z = R.domElement; agrandir(R, l, h); R.setViewport(0, 0, l, h); R.setScissor(0, 0, l, h); R.setScissorTest(true); R.render(N.S, N.cam); x.clearRect(0, 0, l, h); x.drawImage(z, 0, z.height - h, l, h, 0, 0, l, h); }
@@ -311,9 +333,10 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0 }) {
   }
   const taille = k => { tour.k = k; tour.E.width = Math.round(tour.l * k); tour.E.height = Math.round(tour.h * k); };
   function cadrer(t) {
-    const { v, N, l, h, cx, cy } = tour, c = doux((t - .16) / .84), o = v.ouvert, bas = libre(), place = borne((bas || h) - 0, 180, h); if (t < .5 || !tour.place) tour.place = place;
-    const L = PROF * (1.32 + .62 * doux(o)), zoom = Math.min(l * .73 / L, tour.place * .74 / (v.o.h * .98)), D = 640; cible.set(0, N.sol + v.o.l * .4, SAILLIE + v.o.h / 2 + 62); const el = .82, az = -.13; c1.set(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el)).multiplyScalar(D).add(cible); mm.lookAt(c1, cible, Y); qc.setFromRotationMatrix(mm);
-    const G0 = -cx - COTE, D0 = l - cx - COTE, T0 = cy - OEIL, B0 = cy - h - OEIL, w = l / zoom, ht = h / zoom, T1 = ht * tour.place * .5 / h; p0.set(COTE, OEIL, LOIN).lerp(c1, c); q0.identity().slerp(qc, c); const m = (a, b) => mel(a, b, c); viser(N.cam, p0, q0, m(LOIN, D), m(G0, -w / 2), m(D0, w / 2), m(B0, T1 - ht), m(T0, T1));
+    const { v, N, l, h, cx, cy } = tour, c = doux((t - .16) / .84), o = suivi(v.ouvert / .66), bas = libre(), place = borne((bas || h) - 0, 180, h); if (t < .5 || !tour.place) tour.place = place; const libre_ = mel(tour.place, h, o);
+    const L = PROF * (1.32 + .52 * o + .34 * Math.sin(Math.PI * o)), zoom = Math.min(l * mel(.73, .84, o) / L, libre_ * .74 / (v.o.h * (.98 + .42 * Math.sin(Math.PI * o)))), D = 640; cible.set(0, N.sol + v.o.l * .4, SAILLIE + v.o.h / 2 + 62); const el = mel(.82, 1.08, o), az = mel(-.13, 0, o);      // le regard vient au-dessus des pages
+     c1.set(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el)).multiplyScalar(D).add(cible); mm.lookAt(c1, cible, Y); qc.setFromRotationMatrix(mm);
+    const G0 = -cx - COTE, D0 = l - cx - COTE, T0 = cy - OEIL, B0 = cy - h - OEIL, w = l / zoom, ht = h / zoom, T1 = ht * libre_ * mel(.5, .57, o) / h; p0.set(COTE, OEIL, LOIN).lerp(c1, c); q0.identity().slerp(qc, c); const m = (a, b) => mel(a, b, c); viser(N.cam, p0, q0, m(LOIN, D), m(G0, -w / 2), m(D0, w / 2), m(B0, T1 - ht), m(T0, T1));
   }
   function dessinerSortie() { const { v, N, E, x } = tour, t = v.t; cadrer(t); N.facade(true); eclairer(N, doux(t * 1.6)); peindre(N, x, E.width, E.height); E.style.opacity = borne(t / .14, 0, 1); tour.sale = false; N.sale = true; }
   function finirSortie() { const { E, N } = tour; tour = null; dessiner(N); E.remove(); }
@@ -324,7 +347,7 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0 }) {
     for (const v of livres.values()) {
       if (v !== tire?.v && v.t !== v.but) { if (!v.pas) v.pas = { de: v.t, a: v.but, s: 0, duree: Math.max(.28, Math.abs(v.but - v.t) * (v.but ? 1.25 : 1.05)) }; if (v.pas.a !== v.but) v.pas = { de: v.t, a: v.but, s: 0, duree: Math.max(.28, Math.abs(v.but - v.t) * 1.1) }; v.pas.s += d / v.pas.duree; const s = borne(v.pas.s, 0, 1), f = 1 - (1 - s) ** 2.4; v.t = s >= 1 ? v.but : mel(v.pas.de, v.but, mel(s, f, .75)); if (s >= 1) v.pas = null; bouge = true; placer(v); }
       if (v.tourne !== undefined && v.tourne !== (v.lacet || 0)) { const e = v.tourne - (v.lacet || 0); v.lacet = Math.abs(e) < .002 ? v.tourne : (v.lacet || 0) + e * (1 - Math.exp(-d * 11)); bouge = true; placer(v); }
-      if (v.ouvre) { v.ouvre.s = (v.ouvre.s || 0) + d / .95; v.ouvert = borne(v.ouvre.s, 0, 1); placer(v); bouge = true; if (v.ouvert === 1) { v.ouvre.ok(); v.ouvre = null; } }
+      if (v.ouvre) { v.ouvre.s = (v.ouvre.s || 0) + d / DUREE_OUVRIR; v.ouvert = borne(v.ouvre.s, 0, 1); placer(v); bouge = true; if (v.ouvert === 1) { v.ouvre.ok(); v.ouvre = null; } }
       if (bouge) v.cadre.sale = true; if (v.t > 0 && !tour) scene2(v);
     }
     if (tour && tour.v.t === 0 && tire?.v !== tour.v) { const a = [...livres.values()].find(v => v.t > 0); finirSortie(); if (a) scene2(a); }
@@ -346,7 +369,7 @@ export function creerRayons({ zone, defile, pixels, echec, libre = () => 0 }) {
     sortir(id) { for (const v of livres.values()) v.but = v.id === id ? 1 : 0; reveiller(); }, ranger() { for (const v of livres.values()) { v.but = 0; v.tourne = 0; } reveiller(); }, pret: id => livres.has(id),
     touche(x, y) { if (!tour || tour.v.t < .5) return false; const b = boiteEcran(tour.v); return x > b[0] && x < b[2] && y > b[1] && y < b[3]; },
     tourner(a) { if (tour) { tour.v.tourne = borne(a, -.32, .32); reveiller(); } },
-    ouvrir(id, part = 0) { const v = livres.get(id); if (!v || mort) return Promise.resolve(); v.but = 1; v.part = part; v.tourne = 0; return new Promise(ok => { const go = () => { if (v.t < .93 && !mort) return setTimeout(go, 40); v.ouvre = { ok }; reveiller(); }; go(); setTimeout(ok, 2600); }); },
+    ouvrir(id, part = 0) { const v = livres.get(id); if (!v || mort) return Promise.resolve(); v.but = 1; v.part = part; return new Promise(ok => { const go = () => { if (v.t < .93 && !mort) return setTimeout(go, 40); v.ouvre = { ok }; reveiller(); }; go(); setTimeout(ok, 5000); }); },
     // Pour les essais : immobilise le livre à une étape, et mesure les appuis
     essai: { poser(id, t, lacet = 0, ouvert = 0, part = 0) { const v = livres.get(id); Object.assign(v, { t, but: t, lacet, tourne: lacet, ouvert, part, pas: null }); placer(v); if (t && !tour) scene2(v); if (tour) { tour.sale = true; tour.fine = false; } reveiller(); }, appuis: () => [...livres.values()].map(v => ({ id: v.id, t: v.t, bas: +(v.G.position.y - v.o.h / 2 - v.cadre.bas).toFixed(3), devant: +(v.G.position.z + v.o.profil.bombe).toFixed(2), x: v.o.x, l: v.o.l, h: +v.o.h.toFixed(1), niche: v.cadre.sec.dataset.r })), images: () => R.info.render, vide(id) { const N = livres.get(id).cadre; N.S.traverse(o => { if (o.isMesh && (o.material.metalness > .5 || N.livres.some(v => { let q = o; while (q && q !== v.G) q = q.parent; return !!q; }))) o.visible = false; }); N.abri.aN.value = 1; dessiner(N); }, camera(id, f) { const v = livres.get(id); f(tour || v.cadre, viser, { Vector3, Quaternion, Matrix4 }, peindre, eclairer); } },
     dispose(fige) { if (mort) return; mort = true;  cancelAnimationFrame(image_); vie.abort(); oeil.disconnect(); if (tour) { const E = tour.E; if (fige) { E.classList.add('part'); setTimeout(() => E.remove(), 320); } else E.remove(); tour = null; } niches.forEach(n => { if (!fige) { n.C.remove(); n.sec.classList.remove('relief'); } n.L.shadow.map?.dispose(); }); jeter.forEach(x => x.dispose()); A.gens.delete(perdu); },
