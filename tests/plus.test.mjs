@@ -1,7 +1,7 @@
 // node --test   Compléments : textes de même forme dans toutes les langues, sources existantes, grammaire cohérente, fiche QR, import, racines, 3D.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { deflateRawSync } from 'node:zlib';
 import '../langues.js';
 import { recueil, verset, formules, controler } from '../api/_imam.js';
@@ -72,9 +72,12 @@ test('essai de l\'IA : le contrôle attrape un faux hadith, un faux verset et un
   for (const t of ['(sunnah.com/bukhari:99999)', '(sunnah.com/bukhari:1) texte faux', '[[2:300]]', '[[h:bukhari:1]]', 'Rapporté par Bukhari n° 52.']) assert.ok((await interdits(t)).length, t);
   assert.ok((await juger(QUESTIONS[0], 'Le jeûne est obligatoire pour tout musulman adulte et sain.', 'end_turn')).length);
 });
-test('Mosquée en 3D : aucune écriture, sens du tawaf, Kaaba infranchissable, lieux accessibles', () => {
-  const s = lire('scene/haram.js'); assert.ok(!/fillText|strokeText|[\u0600-\u06ff]/.test(s)); assert.ok(s.includes('tient(d - 2 * PI')); assert.ok(lire('assets/haram.js').length > 5000);
-  const F = json('assets/rites/fr.json').lieux; for (const k of ['kaaba', 'pierre', 'porte', 'maqamlieu', 'hijr', 'yemenite', 'safa', 'reperes', 'marwa']) assert.ok(F[k] && s.includes(k + ':'), k);
+test('Visite à 360° : chaque lieu a ses trois images, un tour dans le sens du tawaf, un texte honnête', () => {
+  const s = lire('hajj.js'), V = new Function(s.match(/const VISITE = \{[\s\S]*?\n\};/)[0] + 'return VISITE')(), F = json('assets/rites/fr.json').lieux;
+  assert.deepEqual(Object.keys(V), ['kaaba', 'pierre', 'porte', 'maqamlieu', 'hijr', 'yemenite', 'safa', 'reperes', 'marwa', 'haut']);
+  for (const [k, l] of Object.entries(V)) { if (k !== 'haut') assert.ok(F[k], k); for (const f of ['', '-leger', '-relief']) assert.ok(existsSync(new URL(`../assets/rites/visite/${l.image}${f}.webp`, import.meta.url)), l.image + f); for (const n of [...Object.keys(l.noms), ...(l.suite || [])]) assert.ok(V[n], n); }
+  assert.ok(s.includes("['pierre', 'maqamlieu', 'hijr', 'yemenite', 'pierre']")); assert.ok(V.kaaba.noms.hijr[0] < 0 && V.kaaba.noms.pierre[0] > 0);
+  for (const l of CODES) { const r = json(`assets/plus/${l}.json`).rites; assert.ok(r.lieu3dAide.includes('360°') && r.avertit.length > 25, l); }
 });
 test('fiche Bidayat al-Mujtahid : la parole sans chaîne établie n\'est plus montrée, ni en arabe ni comme rapportée', () => {
   const nom = 'Bidayat al-Mujtahid (Malikite)', nu = s => s.replace(/[\u064b-\u0652]/g, ''); assert.equal(json('contenus/commun.json').fiches[nom].ar, undefined); assert.ok(!/اختلاف أمتي/.test(nu(lire('contenus/commun.json'))));

@@ -64,7 +64,7 @@ Tests : `node --test`.
 - `memoire.js` / `memoire.css` : « Mémoriser » (apprendre des versets, puis les réviser), chargés à l'ouverture. Règles des révisions : `memoire-calcul.js`. Progression, sur l'appareil et, au choix, dans le compte : `memoire-garde.js`, `supabase/008_memoire.sql`. Textes : `assets/memoire/textes/`.
 - `arabe.js` / `arabe.css` : « Apprendre l'arabe » (alphabet, leçons, dictionnaire), chargés à l'ouverture. La progression reste dans le navigateur (`nour_arabe`). Données, sources, licences et voix : `assets/arabe/LISEZMOI.md` ; elles sont écrites par `outils/arabe/`.
 - `assets/plus/` : erreurs fréquentes, avis des quatre écoles, grammaire et formation des imams, dans les 20 langues. `plan.json` : sources, bonnes réponses, avis. Contrôle : `tests/plus.test.mjs`.
-- `scene/haram.js` : la Mosquée sacrée en 3D, simplifiée et sans aucune inscription, compilée dans `assets/haram.js`, chargée seulement si on ouvre la visite. As-Safa et al-Marwa y sont plus proches qu'en vrai.
+- `visite.js` et `assets/rites/visite/` : la visite des lieux saints à 360° (WebGL, sans bibliothèque), chargée seulement si on l'ouvre. Les lieux, leurs noms et leurs réglages sont dans `VISITE`, en haut de `hajj.js` ; une vue se prépare avec `outils/rites/visite.py`.
 - `relief.js` et `assets/rites/relief/` : le relief des photographies des guides (WebGL, sans bibliothèque) et la profondeur de chacune.
 - `assets/rites/photos/` : une photographie par lieu, nette et en aperçu léger. Origine, licences et règles dans `LISEZMOI.md`. Les noms posés dessus et les chemins (tawaf, sa'y, miqats) sont réglés dans `VUES`, en haut de `hajj.js`.
 

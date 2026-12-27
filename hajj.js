@@ -15,7 +15,7 @@ const ICONES = {
   voix: icone('<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>')
 };
 // Auteurs des photographies d'origine : la licence demande de les nommer
-const CREDIT = '<p class="cr-credit" dir="ltr" lang="en">Photos : Saudi Press Agency, <bdi>M sh شراونة محمد</bdi>, <bdi>معتز توفيق اغبارية</bdi>, saudipics, Tahir mq, Aiman titi, Ashashyou · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Higgsfield</p>';
+const CREDIT = '<p class="cr-credit" dir="ltr" lang="en">Photos : Saudi Press Agency, <bdi>M sh شراونة محمد</bdi>, <bdi>معتز توفيق اغبارية</bdi>, saudipics, Tahir mq, Aiman titi, Ashashyou, Amerrycan Muslim · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Higgsfield</p>';
 // ── DONNÉES ───────────────────────────────────────
 const lire = n => N.lire(new URL(N.chemin(`assets/rites/${n}.json`), BASE));
 const feuille = n => new Promise((ok, non) => {
@@ -47,6 +47,20 @@ const TRAJETS = ({ x, h, y, loin, de, pas }) => Array.from({ length: 7 * PAR + 1
   const n = Math.min(6, Math.floor(i / PAR)), t = i / PAR - n, v = n % 2 ? 1 - t : t, bout = Math.max(0, 1 - Math.min(t, 1 - t) / .09), sens = t < .5 ? -1 : 1, bord = n + sens < 0 || n + sens > 6 ? 0 : sens;
   const p = y + (loin - y) * v, f = (p - h) / (y - h); return [au(x + (de + pas * (n + bord * .5 * (1 - Math.sqrt(1 - bout * bout)))) * f), au(p)];
 });
+// Les lieux de la visite (assets/rites/visite/, moteur dans visite.js). regard : où l'on regarde en arrivant [vers la droite, pente], en radians.
+// pas : jusqu'où l'on recule et avance, en hauteurs d'œil. noms : [direction, tangente de la hauteur, inverse de la distance]
+const VISITE = {
+  kaaba: { image: 'parvis', regard: [0, .1], pas: [.35, 1], suite: ['pierre', 'maqamlieu'], noms: { yemenite: [0, .02, .045], pierre: [.2, .03, .04], hijr: [-.27, .04, .035] } },
+  pierre: { image: 'pierre', regard: [0, .1], pas: [.3, .5], suite: ['maqamlieu'], noms: { pierre: [0, .23, .45], porte: [.6, .62, .3] } },
+  porte: { image: 'maqam', regard: [-.1, .16], pas: [.3, .8], suite: ['pierre'], noms: { porte: [-.1, .34, .08], maqamlieu: [.18, .4, .25], pierre: [-.236, .05, .085] } },
+  maqamlieu: { image: 'maqam', regard: [.17, .1], pas: [.3, .8], suite: ['hijr'], noms: { porte: [-.1, .34, .08], maqamlieu: [.18, .4, .25], pierre: [-.236, .05, .085] } },
+  hijr: { image: 'hijr', regard: [0, .1], pas: [.3, .8], suite: ['yemenite'], noms: { hijr: [0, .62, .15] } },
+  yemenite: { image: 'yemenite', regard: [0, .1], pas: [.3, .5], suite: ['pierre'], noms: { yemenite: [0, .4, .4] } },
+  safa: { image: 'safa', regard: [-1, .05], pas: [.3, .5], suite: ['reperes'], noms: { safa: [-1.1, .2, .2], reperes: [0, .05, .03] } },
+  reperes: { image: 'reperes', regard: [0, .1], pas: [.35, 1.1], suite: ['marwa'], noms: { reperes: [0, .4, .08], safa: [Math.PI, .03, .03], marwa: [0, .03, .02] } },
+  marwa: { image: 'marwa', regard: [0, .08], pas: [.3, .7], suite: ['reperes'], noms: { marwa: [0, .16, .2], reperes: [Math.PI, .05, .03] } },
+  haut: { image: 'terrasse', haut: .5, regard: [0, -.2], pas: [.2, .2], noms: { kaaba: [0, -.08, .02], pierre: [-.045, -.44, .03], maqamlieu: [.25, -.38, .03], hijr: [.19, -.22, .02] } }
+};
 export const VUES = {
   seuil: { r: 4 / 3, fond: '#efe9dc', vise: [.5, .55], lieux: {} },
   miqat: { fond: '#d9d7d3', lieux: { hulayfa: [.52, .225], juhfa: [.25, .235], irq: [.7, .33], qarn: [.84, .585], yalamlam: [.468, .83], tanim: [.375, .4] },
@@ -326,7 +340,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
     const c = cadre();
     for (const n of noms) {
       if (n.e.hidden) continue; n.p = maq.point(n.k); const { x, y } = n.p, dessus = n.d < 0;
-      n.e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; n.e.classList.toggle('dessous', !dessus); n.e.style.setProperty('--fil', Math.max(0, dessus ? -n.d - n.h : n.d) + 'px'); n.e.firstChild.style.transform = `translate(${(debut(n, c, n.dx) - x).toFixed(1)}px,${n.d.toFixed(1)}px)`;
+      n.e.style.transform = `translate(${(x + x0).toFixed(1)}px,${y.toFixed(1)}px)`; n.e.classList.toggle('dessous', !dessus); n.e.style.setProperty('--fil', Math.max(0, dessus ? -n.d - n.h : n.d) + 'px'); n.e.firstChild.style.transform = `translate(${(debut(n, c, n.dx) - x).toFixed(1)}px,${n.d.toFixed(1)}px)`;
     }
   }
   // ── Étapes ──
@@ -439,39 +453,46 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   // Le miqat choisi : son chemin vers La Mecque se dessine sur la vue aérienne
   function venir(k) { noter({ m: k }); R.querySelectorAll('.hj-choix button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); maq.venir(k); }
 
-  // ── LA MOSQUÉE SACRÉE EN 3D ── une vue simplifiée où l'on se déplace (scene/haram.js) ; les photographies restent le guide
-  let H3 = null; const porte3d = k => (globalThis.nourLeger ? '' : `<button class="hj-visite" data-cr="visite" data-k="${k || 'kaaba'}" ${zoneX()}>${ICONES.cube}<span><b>${esc(X.t.lieu3d)}</b><small>${esc(X.t.lieu3dAide)}</small></span>${ICONES[rtl ? 'gauche' : 'droite']}</button>`);
+  // ── LA VISITE ── de vraies photographies prolongées à 360°, où l'on regarde partout et où l'on avance (visite.js)
+  let H3 = null; const porte3d = k => (globalThis.nourLeger ? '' : `<button class="hj-visite" data-cr="visite" data-k="${k || 'kaaba'}" ${zoneX()}><img src="${new URL('assets/rites/photos/seuil-leger.webp', BASE).href}" alt="" loading="lazy" decoding="async"><span><b>${esc(X.t.lieu3d)}</b><small>${esc(X.t.lieu3dAide)}</small></span>${ICONES[rtl ? 'gauche' : 'droite']}</button>`);
   const LIEUX3D = ['kaaba', 'pierre', 'porte', 'maqamlieu', 'hijr', 'yemenite', 'safa', 'reperes', 'marwa'];
   async function visiter(depart) {
-    if (H3) return; taire(); const x = X.t, Z = document.createElement('section'), focus = document.activeElement, autres = [...R.children].filter(e => !e.inert); let vue = null, fin = false, tours = 0, encours = false, q = null, libre = 0; const vie3 = new AbortController(), s = { signal: vie3.signal };
+    if (H3) return; taire(); const x = X.t, Z = document.createElement('section'), focus = document.activeElement, autres = [...R.children].filter(e => !e.inert); let vue = null, fin = false, tours = 0, tour = 0, q = null, libre = 0, sol = depart; const vie3 = new AbortController(), s = { signal: vie3.signal };
     Object.assign(Z, { className: 'hj-3d', lang: X.l, dir: N.rtl(X.l) ? 'rtl' : 'ltr' }); Z.setAttribute('role', 'dialog'); Z.setAttribute('aria-modal', 'true'); Z.setAttribute('aria-label', x.lieu3dAide);
     Z.innerHTML = `<canvas tabindex="0" role="img" aria-label="${esc(x.lieu3dAide)}. ${esc(x.marcher)}"></canvas><div class="hj-3noms" aria-hidden="true"></div><div class="hj-3voile vu"><span role="status">${esc(mots.attente)}</span></div>
       <header>${Parcours.bouton(esc(L.retour), 'data-cr="reculer"')}<button class="hj-3b" data-h="haut" aria-pressed="false">${esc(x.vueHaut)}</button></header>
-      <footer><p class="hj-3dit" role="status">${esc(x.marcher)}</p><nav class="hj-3lieux" aria-label="${esc(x.lieu3d)}">${LIEUX3D.map(k => `<button data-l="${k}">${esc(t.lieux[k][0])}</button>`).join('')}</nav><div class="hj-3actions"><button data-h="avancer">${esc(x.avancer)}</button><button data-h="reculer">${esc(x.reculer)}</button><button class="plein" data-h="tour">${esc(x.faireTour)}</button></div><p class="hj-3avis">${esc(x.avertit)}</p></footer>`;
-    Parcours.ouvrir({ d: { s: 1 }, defaire: () => fermer3() }); const $z = c => Z.querySelector(c), C = $z('canvas'), voile = $z('.hj-3voile'), dit = $z('.hj-3dit'), noms3 = $z('.hj-3noms');
+      <footer><div class="hj-3mot"><b></b><p class="hj-3dit" role="status">${esc(x.marcher)}</p></div><nav class="hj-3lieux" aria-label="${esc(x.lieu3d)}">${LIEUX3D.map(k => `<button data-l="${k}">${esc(t.lieux[k][0])}</button>`).join('')}</nav><div class="hj-3actions"><button data-h="avancer">${esc(x.avancer)}</button><button data-h="reculer">${esc(x.reculer)}</button><button class="plein" data-h="tour">${esc(x.faireTour)}</button></div><p class="hj-3avis">${esc(x.avertit)}</p></footer>`;
+    Parcours.ouvrir({ d: { s: 1 }, defaire: () => fermer3() }); const $z = c => Z.querySelector(c), C = $z('canvas'), voile = $z('.hj-3voile'), dit = $z('.hj-3dit'), titre = $z('.hj-3mot b'), noms3 = $z('.hj-3noms');
     autres.forEach(e => { e.inert = true; }); R.append(Z); requestAnimationFrame(() => Z.classList.add('vu')); $z('.nr').focus({ preventScroll: true });
     function fermer3() { if (fin) return; fin = true; vie3.abort(); H3 = null; autres.forEach(e => { e.inert = false; }); Z.classList.remove('vu'); setTimeout(() => { vue?.dispose(); Z.remove(); }, 240); if (!fini) focus?.focus?.({ preventScroll: true }); }
     H3 = { fermer: fermer3, touche: () => false };
-    const etiquettes = new Map(LIEUX3D.map(k => { const e = document.createElement('span'); e.textContent = t.lieux[k][0]; e.hidden = true; noms3.append(e); return [k, e]; }));
+    const etiquettes = new Map(LIEUX3D.map(k => { const e = document.createElement('button'); e.tabIndex = -1; e.dataset.l = k; e.textContent = t.lieux[k][0]; e.hidden = true; noms3.append(e); return [k, e]; }));
     // Les noms qui se gêneraient s'effacent : le premier de la liste garde sa place
-    const nommer3 = () => { if (!vue) return; const pris = [], l = Z.clientWidth, y0 = $z('header').offsetHeight + 6, y1 = $z('footer').offsetTop - 6, g = vue.galerie; for (const k of LIEUX3D) { const e = etiquettes.get(k), dehors = /^(safa|marwa|reperes)$/.test(k), p = dehors === (g && !vue.enHaut) || k === 'kaaba' && !g ? vue.placer(k) : null; e.hidden = !p; if (!p) continue; const w = e.offsetWidth, h = e.offsetHeight, x = borne(p[0] - w / 2, 6, l - w - 6), y = borne(p[1] - h, y0, y1 - h); if (Math.abs(x + w / 2 - p[0]) > w || pris.some(r => x < r[0] + r[2] + 4 && x + w + 4 > r[0] && y < r[1] + r[3] + 4 && y + h + 4 > r[1])) { e.hidden = true; continue; } pris.push([x, y, w, h]); e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; } };
-    const bouger = f => { if (calme) return f(); voile.classList.add('vu'); setTimeout(() => { if (!fin) { f(); setTimeout(() => voile.classList.remove('vu'), 90); } }, 230); };
-    const haut3 = v => { vue.vue(v); const b = $z('[data-h=haut]'); b.setAttribute('aria-pressed', v); b.textContent = v ? x.vueSol : x.vueHaut; if (v) { dit.textContent = x.lieu3dAide; Z.querySelectorAll('[data-l]').forEach(l => l.setAttribute('aria-pressed', 'false')); } }, compte3 = () => (tours > 6 ? x.sept : dire(x.toursFaits, { n: chiffre(tours) })), arrete = () => { encours = false; $z('[data-h=tour]').disabled = false; };
-    const arrivee = () => { if (encours) { arrete(); tours++; dit.textContent = compte3(); } };
-    const lieu3 = k => { arrete(); Z.querySelectorAll('[data-l]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.l === k); if (b.dataset.l === k) b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calme ? 'auto' : 'smooth' }); }); dit.textContent = t.lieux[k][1]; const f = () => { haut3(false); vue.aller(k, vue.estLoin(k)); }; vue.enHaut || vue.estLoin(k) ? bouger(f) : f(); };
-    const avancer3 = m => { if (encours) return;  if (vue.enHaut) haut3(false); vue.pas(m); };
-    const tour3 = () => { if (encours) return; if (tours > 6) tours = 0; const f = () => { encours = true; $z('[data-h=tour]').disabled = true; dit.textContent = dire(x.toursFaits, { n: chiffre(tours) }); vue.tour(); }; vue.enHaut || calme ? f() : bouger(f); };
-    try {
-      const m = await import(new URL('assets/haram.js', BASE).href); if (fin) return; await new Promise(ok => requestAnimationFrame(() => setTimeout(ok, 30)));
-      vue = m.creerHaram(C, { calme, surImage: nommer3, surArrivee: arrivee });
-    } catch (e) { if (!fin) { console.warn('[rites] 3D', e); voile.firstChild.textContent = x.sans3d; $z('footer').inert = true; $z('[data-h=haut]').disabled = true; } return; }
-    if (fin) return vue.dispose(); C.addEventListener('webglcontextlost', () => { if (!fin) { voile.firstChild.textContent = x.sans3d; voile.classList.add('vu', 'panne'); $z('footer').inert = true; } }, s);
-    const tailler = () => vue.taille(Z.clientWidth, Z.clientHeight), oeil = new ResizeObserver(tailler); oeil.observe(Z); s.signal.addEventListener('abort', () => oeil.disconnect()); tailler(); vue.aller(depart, true); if (depart !== 'kaaba') Z.querySelector(`[data-l=${depart}]`)?.setAttribute('aria-pressed', 'true'); requestAnimationFrame(() => requestAnimationFrame(() => { voile.classList.remove('vu'); voile.firstChild.textContent = ''; }));
-    C.addEventListener('pointerdown', e => { q = { i: e.pointerId, x: e.clientX, y: e.clientY }; C.setPointerCapture(e.pointerId); }, s);
-    C.addEventListener('pointermove', e => { if (q?.i !== e.pointerId) return; const k = 1.5 / Math.min(Z.clientWidth, 700); vue.tourner((e.clientX - q.x) * k, (e.clientY - q.y) * k); q.x = e.clientX; q.y = e.clientY; }, s); for (const n of ['pointerup', 'pointercancel']) C.addEventListener(n, () => { q = null; }, s);
-    C.addEventListener('wheel', e => { e.preventDefault(); if (performance.now() > libre) { libre = performance.now() + 500; avancer3(e.deltaY < 0 ? 4 : -4); } }, { passive: false, signal: vie3.signal });
-    Z.addEventListener('click', e => { const b = e.target.closest('[data-l],[data-h]'); if (!b || !vue) return; if (b.dataset.l) return lieu3(b.dataset.l); ({ haut: () => { arrete(); haut3(!vue.enHaut); }, avancer: () => avancer3(5), reculer: () => avancer3(-5), tour: tour3 })[b.dataset.h](); }, s);
-    H3.touche = e => { if (e.altKey || e.ctrlKey || e.metaKey) return false; const f = { ArrowUp: () => avancer3(4), ArrowDown: () => avancer3(-4), ArrowLeft: () => vue.tourner(.16, 0), ArrowRight: () => vue.tourner(-.16, 0) }[e.key]; f?.(); return !!f; };
+    const nommer3 = () => { if (!vue) return; const pris = [], l = C.clientWidth, y0 = $z('header').offsetHeight + 6, y1 = C.clientHeight - 24, x0 = C.offsetLeft; for (const k of LIEUX3D) { const e = etiquettes.get(k), p = vue.placer(k); e.hidden = !p; if (!p) continue; const w = e.offsetWidth, h = e.offsetHeight, x = borne(p[0] - w / 2, 6, l - w - 6), y = borne(p[1] - h - 12, y0, y1 - h); if (Math.abs(x + w / 2 - p[0]) > w || pris.some(r => x < r[0] + r[2] + 4 && x + w + 4 > r[0] && y < r[1] + r[3] + 4 && y + h + 4 > r[1])) { e.hidden = true; continue; } pris.push([x, y, w, h]); e.style.transform = `translate(${(x + x0).toFixed(1)}px,${y.toFixed(1)}px)`; } };
+    const compte3 = () => (tours > 6 ? x.sept : dire(x.toursFaits, { n: chiffre(tours) })), arrete = () => { tour = 0; $z('[data-h=tour]').disabled = false; };
+    const montrer = k => { const h = k === 'haut', b = $z('[data-h=haut]'); if (!h) sol = k; b.setAttribute('aria-pressed', h); b.textContent = h ? x.vueSol : x.vueHaut; for (const n of ['avancer', 'reculer']) $z(`[data-h=${n}]`).disabled = h; Z.querySelectorAll('nav [data-l]').forEach(e => { e.setAttribute('aria-pressed', e.dataset.l === k); if (e.dataset.l === k) e.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calme ? 'auto' : 'smooth' }); }); titre.textContent = h ? t.lieux.kaaba[0] : t.lieux[k][0]; };
+    const panne3 = e => { if (fin) return; console.warn('[rites] visite', e); voile.firstChild.textContent = e?.message?.startsWith('image') ? mots.panne : x.sans3d; voile.classList.add('vu', 'panne'); $z('footer').inert = true; $z('[data-h=haut]').disabled = true; };
+    // Le voile ne vient que si l'image se fait attendre
+    const rejoindre = async (k, o) => { const g = setTimeout(() => { if (!fin) voile.classList.add('vu'); }, calme ? 0 : 450); try { const ok = await vue.aller(k, o); if (ok && !fin) montrer(k); return ok; } catch (e) { panne3(e); return false; } finally { clearTimeout(g); if (!fin && !voile.classList.contains('panne')) voile.classList.remove('vu'); } };
+    const lieu3 = k => { arrete(); dit.textContent = k === 'haut' ? x.lieu3dAide : t.lieux[k][1]; return rejoindre(k); };
+    const avancer3 = m => { if (tour || vue.lieu === 'haut' || vue.pas(m)) return; const k = m > 0 && vue.devant(); if (k) lieu3(k); };
+    // Un tour : la Pierre noire, le côté de la porte, le Hijr, l'angle yéménite, puis la Pierre noire. À chaque arrêt le regard tourne à droite : la Kaaba passe à gauche, comme dans le tawaf
+    const pause = ms => new Promise(ok => setTimeout(ok, ms));
+    async function tour3() {
+      if (tour) return; if (tours > 6) tours = 0; const moi = tour = performance.now(), vif = () => !fin && tour === moi; $z('[data-h=tour]').disabled = true; dit.textContent = compte3();
+      for (const [i, k] of ['pierre', 'maqamlieu', 'hijr', 'yemenite', 'pierre'].entries()) { if (!await rejoindre(k)) { if (vif()) arrete(); return; } await pause(calme ? 900 : 1500); if (!vif()) return; const [y, p] = VISITE[k].regard; if (!calme && i < 4) { vue.aller(k, { regard: [y + .85, p] }); await pause(1350); if (!vif()) return; } }
+      arrete(); tours++; dit.textContent = compte3(); navigator.vibrate?.(18);
+    }
+    try { const m = await import(new URL('visite.js', BASE).href); if (fin) return; vue = m.creerVisite(C, VISITE, { base: BASE, calme, surImage: nommer3 }); } catch (e) { return panne3(e); }
+    C.addEventListener('webglcontextlost', () => panne3(new Error('contexte perdu')), s);
+    const tailler = () => { Z.style.setProperty('--pied', $z('footer').offsetHeight + 'px'); vue.taille(C.clientWidth, C.clientHeight); }, oeil = new ResizeObserver(tailler); oeil.observe(Z); oeil.observe($z('footer')); s.signal.addEventListener('abort', () => oeil.disconnect()); tailler();
+    if (await rejoindre(depart)) voile.firstChild.textContent = ''; if (fin) return;
+    C.addEventListener('pointerdown', e => { if (q) return; q = { i: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, vx: 0, vy: 0 }; if (tour) arrete(); C.setPointerCapture(e.pointerId); }, s);
+    C.addEventListener('pointermove', e => { if (q?.i !== e.pointerId) return; const l = C.clientWidth, dx = (e.clientX - q.x) / l, dy = (e.clientY - q.y) / l, dt = Math.max(1, e.timeStamp - q.t); vue.tourner(dx, dy); Object.assign(q, { x: e.clientX, y: e.clientY, t: e.timeStamp, vx: q.vx * .6 + dx / dt * .4, vy: q.vy * .6 + dy / dt * .4 }); }, s);
+    for (const n of ['pointerup', 'pointercancel']) C.addEventListener(n, e => { if (q?.i !== e.pointerId) return; if (n === 'pointerup' && e.timeStamp - q.t < 60) vue.lancer(q.vx, q.vy); q = null; }, s);
+    C.addEventListener('wheel', e => { e.preventDefault(); if (performance.now() > libre) { libre = performance.now() + 900; avancer3(e.deltaY < 0 ? 1 : -1); } }, { passive: false, signal: vie3.signal });
+    Z.addEventListener('click', e => { const b = e.target.closest('[data-l],[data-h]'); if (!b || !vue) return; if (b.dataset.l) return lieu3(b.dataset.l); ({ haut: () => lieu3(vue.lieu === 'haut' ? sol : 'haut'), avancer: () => avancer3(1), reculer: () => avancer3(-1), tour: tour3 })[b.dataset.h](); }, s);
+    H3.touche = e => { if (e.altKey || e.ctrlKey || e.metaKey) return false; const f = { ArrowUp: () => avancer3(1), ArrowDown: () => avancer3(-1), ArrowLeft: () => vue.tourner(.16, 0), ArrowRight: () => vue.tourner(-.16, 0) }[e.key]; if (vue) f?.(); return !!f; };
   }
 
   // ── Panneau ── étapes, source, lieu, rappel

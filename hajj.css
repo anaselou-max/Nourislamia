@@ -11,6 +11,10 @@
 .hj-photo .relief{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hj-scene{touch-action:pan-y}
 .hj.large .hj-scene{touch-action:none;cursor:grab}
+.hj-3d>canvas:active{cursor:grabbing}
+/* L'image quittée s'efface en grandissant, comme si l'on continuait d'avancer */
+.hj-3d .hj-3avant{pointer-events:none;transition:opacity 1.05s cubic-bezier(.4,0,.2,1),transform 1.25s cubic-bezier(.25,.5,.3,1)}
+.hj-3d .hj-3avant.part{opacity:0;transform:scale(1.16)}
 .hj-photo .leger{filter:blur(5px)}
 .hj-photo path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
 /* Tours, trajets, miqats : le vert reste le même partout, plus clair la nuit */
@@ -283,21 +287,25 @@
 .hj-visite>span{flex:1;min-width:0;display:grid;gap:2px}
 .hj-visite b{font-size:1rem;font-weight:550;line-height:1.35}
 .hj-visite small{font-size:.9rem;line-height:1.4;color:var(--ink-2)}
+.hj-visite img{width:92px;height:64px;flex:none;border-radius:var(--r);object-fit:cover;object-position:50% 50%}
 .hj-visite svg{width:24px;height:24px;flex:none;color:var(--accent)}
 .hj-visite>svg:last-child{width:18px;height:18px}
 .hj-3d{position:absolute;inset:0;z-index:40;overflow:hidden;background:#E8D9C3;color:var(--ink);opacity:0;transition:opacity .22s}
 .hj-3d.vu{opacity:1}
-.hj-3d canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.hj-3d canvas{position:absolute;top:0;left:0;width:100%;height:calc(100% - var(--pied,268px) + 18px);touch-action:none;cursor:grab}
 .hj-3d canvas:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
 .hj-3voile{position:absolute;inset:0;display:grid;place-content:center;padding:32px;text-align:center;background:#E8D9C3;font-size:1.05rem;opacity:0;pointer-events:none;transition:opacity .22s}
 .hj-3voile.vu{opacity:1}
 .hj-3d header{position:absolute;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 8px) 10px 8px;pointer-events:none}
 .hj-3d header>*{pointer-events:auto}
 .hj-3noms{position:absolute;inset:0;pointer-events:none}
-.hj-3noms span{position:absolute;inset-block-start:0;left:0;max-width:60vw;padding:4px 10px;border-radius:9px;background:rgba(255,254,250,.93);font-size:.88rem;font-weight:500;line-height:1.4;box-shadow:0 1px 5px rgba(60,44,20,.28)}
-.hj-3noms span[hidden]{display:none}
+.hj-3noms button{position:absolute;top:0;left:0;max-width:60vw;min-height:32px;padding:5px 13px;border:1px solid rgba(214,180,112,.75);border-radius:99px;background:rgba(18,26,22,.72);color:#FFFDF6;font-size:.88rem;font-weight:500;line-height:1.4;pointer-events:auto;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.hj-3noms button::before{content:"";position:absolute;inset:-7px 0}
+.hj-3noms button::after{content:"";position:absolute;top:100%;left:50%;width:1px;height:10px;background:rgba(232,204,144,.95)}
+.hj-3noms button[hidden]{display:none}
 .hj-3d .nr{background:#FFFEFA;border-radius:var(--r);color:var(--ink)}.hj-3d .nr::before,.hj-3d .nr::after{opacity:0}
 .hj-3d footer{position:absolute;inset:auto 0 0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr);max-width:640px;margin:0 auto;padding:12px 12px calc(env(safe-area-inset-bottom,0px) + 10px);border-radius:18px 18px 0 0;background:rgba(255,254,250,.995)}
+.hj-3mot b{display:block;font-size:1.15rem;font-weight:600;line-height:1.35;color:var(--noir)}
 .hj-3dit{min-height:2.8em;font-size:.98rem;line-height:1.4;color:var(--noir)}
 .hj-3avis{font-size:.8125rem;line-height:1.4;color:var(--ink-2)}
 .hj-3lieux{display:flex;gap:8px;margin:0 -12px;padding:2px 12px;overflow-x:auto;scrollbar-width:none}
@@ -308,5 +316,8 @@
 .hj-3d .hj-3actions button{flex:1 1 auto}
 .hj-3d .hj-3actions .plein{flex:2 1 9rem;border-color:var(--accent);background:var(--accent);color:var(--on-accent);font-weight:500}
 .hj-3d .plein:disabled{opacity:.55}
-@media(max-height:560px){.hj-3d footer{gap:6px;padding-top:8px;max-width:min(640px,62vw);margin-inline-end:0}.hj-3avis{display:none}.hj-3dit{min-height:0}}
+@media(max-width:360px){.hj-visite img{width:72px;height:72px}.hj-visite>svg:last-child{display:none}}
+/* Grand écran : la photo prend tout, les commandes sont une carte posée en bas. Téléphone couché : les commandes passent sur le côté */
+@media(min-width:900px) and (min-height:561px){.hj-3d canvas{height:100%}.hj-3d footer{inset-block-end:24px;inset-inline:24px auto;width:430px;margin:0;padding:18px 18px 16px;border-radius:20px;box-shadow:0 18px 50px rgba(10,16,12,.34)}.hj-3lieux{flex-wrap:wrap;margin:0;padding:0}}
+@media(max-height:560px) and (orientation:landscape){.hj-3d canvas{width:58%;height:100%}[dir=rtl].hj-3d canvas{left:42%}.hj-3d header{inset-inline-end:42%}.hj-3d footer{inset-block:0;inset-inline:58% 0;max-width:none;margin:0;padding-block:12px;gap:8px;align-content:center;border-radius:0;overflow-y:auto}.hj-3avis{font-size:.78rem}.hj-3dit{min-height:0}}
 @media(prefers-reduced-motion:reduce){.hj-3d,.hj-3voile{transition:none}}
