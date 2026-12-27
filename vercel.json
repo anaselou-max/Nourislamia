@@ -17,7 +17,7 @@
       { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
       { "key": "Permissions-Policy", "value": "camera=(), microphone=(self), payment=(), geolocation=(self), accelerometer=(self), gyroscope=(self), magnetometer=(self)" }
     ] },
-    { "source": "/assets/(fonts|marque|rites/photos|rites/relief|rites/visite|imam/photos|imam/relief|arabe/voix)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }] },
+    { "source": "/assets/(fonts|marque|rayons-matieres|rites/photos|rites/relief|rites/visite|imam/photos|imam/relief|arabe/voix)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }] },
     { "source": "/(assets/coran|assets/rites|assets/arabe|assets/imam|assets/memoire|assets/plus|assets/livres/textes|langues|contenus)/(.*).json", "has": [{ "type": "query", "key": "v" }], "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
     { "source": "/assets/livres/(.*).gz", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }] },
     { "source": "/assets/coran/UthmanicHafs-v-3.0.ttf", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }

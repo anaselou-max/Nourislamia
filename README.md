@@ -59,7 +59,7 @@ Tests : `node --test`.
 
 ## La bibliothèque
 - `livres.js` / `livres.css` : rayons, liste, recherche, fiche, lecteur, chargés à l'ouverture. `livres-donnees.js` : lecture des livres, partagée par la page et le serveur. `livres-garde.js` : signets, notes et dernière lecture, sur l'appareil.
-- `scene/rayons.js` : les livres en 3D, compilé dans `assets/rayons.js`. Sans 3D, les mêmes livres sont dessinés par la page.
+- `scene/rayons.js` : les livres en 3D, compilé dans `assets/rayons.js` ; matières dans `assets/rayons-matieres/`. Sans 3D, les mêmes livres sont dessinés par la page.
 - `assets/livres/` : les textes, écrits par `outils/bibliotheque/importer.py` ; sources, droits et retrait d'un texte dans `LISEZMOI.md`. `outils/bibliotheque/inventaire.py` écrit `docs/bibliotheque/`.
 - `api/_livres.js` : passages de tafsir donnés à Nour. `api/livres.js` : retraits et erreurs signalées. `middleware.js` : refuse les fichiers d'un livre retiré.
 - `supabase/009_livres.sql` : signalements, relectures et relecteurs. Pas encore appliquée ; sans elle, un signalement reste sur l'appareil, et l'app le dit. `009_livres_retour.sql` l'annule.

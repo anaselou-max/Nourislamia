@@ -46,7 +46,8 @@
 .lv-seul .lv-tome{width:112px;place-content:center;padding:10px;outline:1px solid var(--or);outline-offset:-9px}.lv-seul .lv-ti{writing-mode:horizontal-tb;font-size:1.3rem;line-height:1.7;text-align:center}
 .lv-niche.relief .lv-planche{background:none;box-shadow:none;border-color:transparent}.lv-niche.relief .lv-tome{background:none;box-shadow:none;outline:0;touch-action:pan-y}.lv-niche.relief .lv-ti{opacity:0}
 .lv .lv-niche.relief .lv-tome:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.lv-toile{position:absolute;inset:-26px -15px -12px;width:calc(100% + 30px);height:calc(100% + 38px);pointer-events:none}
+.lv-toile{position:absolute;inset:-8px -15px auto;width:calc(100% + 30px);height:calc(100% + 42px);pointer-events:none}
+.lv-sortie{position:absolute;z-index:4;pointer-events:none}.lv-sortie.part{transition:opacity .3s;opacity:0!important}
 
 /* Fiche */
 .lv-couv{grid-template-columns:auto minmax(0,1fr)!important;align-items:center}
@@ -94,7 +95,7 @@
 /* Panneaux */
 .lv-panneau{position:absolute;inset:0;z-index:5;display:grid;align-items:end;justify-items:center}
 .lv-fond{position:absolute;inset:0;background:rgba(32,40,34,.34)}
-.lv-pn-choisi .lv-fond{background:none}
+.lv-pn-choisi .lv-fond{background:none;touch-action:none}
 .lv-feuille{position:relative;width:min(100%,40rem);max-height:min(82%,46rem);overflow:hidden auto;overscroll-behavior:contain;display:grid;gap:14px;grid-template-columns:minmax(0,1fr);padding:20px 18px calc(env(safe-area-inset-bottom,0px) + 20px);border-radius:20px 20px 0 0;background:#FDFBF6;box-shadow:0 -10px 40px rgba(32,40,34,.22);animation:lv-monte .22s ease-out;color:var(--ink)}
 @keyframes lv-monte{from{transform:translateY(24px);opacity:0}}
 .lv-feuille h2{padding-inline-end:44px}.lv-x{position:absolute!important;height:44px;align-self:start;inset-block-start:8px;inset-inline-end:6px;z-index:1}
