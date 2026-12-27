@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "Karanta a cikin littafin", "sansPreuve": "Ban sami madogarar da za a iya tantancewa ba ga wannan magana a cikin ɗakin karatu."},
  "new": "Sabuwar tattaunawa",
  "langL": "Harshe",
  "langChercher": "Nemo harshe",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "Dukkan madogarai",
   "coran": "Alƙur'ani",
-  "memoire": "Haddace Alƙur'ani",
+  "memoire": "Haddace Alƙur'ani", "livres": "Ɗakin karatu",
   "rites": "Hajji · Umara",
   "hadiths": "Hadisai {n}",
   "qibla": "Alƙibla · Lokutan salla",

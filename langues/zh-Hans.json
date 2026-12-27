@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "在书中阅读", "sansPreuve": "我在图书馆中没有找到可以查证这一说法的出处。"},
  "new": "新对话",
  "langL": "语言",
  "langChercher": "搜索语言",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "全部典籍",
   "coran": "古兰经",
-  "memoire": "背诵古兰经",
+  "memoire": "背诵古兰经", "livres": "图书馆",
   "rites": "朝觐 · 副朝",
   "hadiths": "{n} 则圣训",
   "qibla": "朝向 · 礼拜时间",

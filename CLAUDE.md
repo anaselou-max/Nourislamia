@@ -14,7 +14,7 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## État du projet
 - En ligne : https://nimax-eight.vercel.app (projet Vercel `nimax`, non relié à GitHub : fusionner ne publie pas).
-- Base : projet Supabase `nour-islamia`. Migrations 001 à 008 appliquées (006, prêches, 007, limites, et 008, mémorisation, le 26/12/2026).
+- Base : projet Supabase `nour-islamia`. Migrations 001 à 010 appliquées (006, prêches, 007, limites, et 008, mémorisation, le 26/12/2026 ; 009, livres, et 010, traductions, le 27/12/2026).
 - Fait : comptes gratuits avec code par email, 40 questions par mois, icônes en céramique, logo officiel, PDF sous chaque réponse, dossiers et sous-dossiers, lecteur du Coran, guides de la Omra et du Hajj.
 - Le compte garde les questions, pas les réponses. Une réponse reste sur l'appareil, avec sa langue : rouvrir la recherche la montre sans nouvel appel à l'IA. Une recherche ancienne, sans réponse gardée, remet la question dans le champ.
 - Recherches récentes : une corbeille par recherche avec « Annuler » pendant 8 secondes, et « Tout supprimer » avec confirmation. Les recherches rangées dans un dossier y restent.
@@ -62,6 +62,22 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Écoute (demande du 25/12/2026, en ligne depuis le 26/12/2026) : « Écouter ce verset », mini-lecteur, trois lectures (arabe, traduction, arabe puis traduction), « Pause après chaque verset ». L'arabe est toujours Al-Husary seul (confirmé le 26/12/2026 : aucun autre récitateur), enregistrement authentique : aucune synthèse ni imitation. La traduction entendue est celle affichée, même édition et même version, sinon le lecteur le dit. L'ourdou a deux choix : Junagarhi, sans voix, et Jalandhari avec voix, ajouté et gardé à sa demande ; son texte est lu en direct, jamais copié dans ce dépôt. La traduction suit toujours la langue de l'app ; un autre choix ne vaut que tant que cette langue ne change pas (demande du 26/12/2026). Sources, manques et contrôles : partie « Écoute » de `assets/coran/LISEZMOI.md`. Aucun essai sur un vrai téléphone n'a été rapporté.
 - Mots suivis (26/12/2026) : pendant Al-Husary, le mot entendu s'éclaire, ici et dans « Mémoriser » (`creerSuiveur`, `coran-voix.js`). Si le compte des mots ne correspond pas, tout le verset reste éclairé. Détails : `assets/coran/LISEZMOI.md`.
 - Mode nuit du Coran (26/12/2026) : « Mode nuit » sous le livre fermé et dans « Sourates ». Couleurs dans `coran-page.js` (`NUIT`), `coran.css` et `nuit()` de `scene/livre.js` ; de jour, rien ne change.
+
+## La bibliothèque
+- Demande du 27/12/2026 : bibliothèque 3D marocaine contemporaine ; sous une affirmation de Nour, « Lire dans le livre » ouvre le bon livre au bon passage, et « Retour à ma question » ramène au même endroit. Mise en ligne le 27/12/2026, avec son accord.
+- 23 livres lisibles : 16 complets, 5 sans la préface, 2 avec des numéros manquants. Les 50 autres sont « Pas encore ici ». « Lire en entier » seulement si le texte est complet. Ne jamais combler un manque de mémoire.
+- Demande du 27/12/2026 (avec une vidéo) : la 3D directement, sans image plate avant ; dans « Liste », chaque livre pivote doucement comme le Coran de sa fiche ; textes terminés ; traductions dans toutes les langues. Icône du menu en céramique, comme les autres (`bibliotheque.webp`).
+- Images d'attente (`assets/livres/vues/`) tirées de la 3D elle-même par `outils/bibliotheque/vues.mjs` : à refaire après tout changement de `scene/rayons.js` ou du catalogue.
+- Wikisource en arabe (accès accordé le 27/12/2026, CC BY-SA 4.0) : cinq livres et l'introduction de Muslim. Avant d'accepter un texte, comparer ses versets au mushaf : al-Ibana (une dizaine de versets mal recopiés) et la préface de Riyad (fautes de saisie) ont été refusées. La « Risala » du catalogue est celle d'Ibn Abi Zayd, pas celle d'ash-Shafi'i.
+- Traduction à la demande (`api/_traduire.js`) : si aucune traduction publiée n'existe, « Traduire ce passage », écrit par l'IA et dit comme tel. Les versets n'y partent jamais : ils restent en arabe et ouvrent le Coran. Al-Mukhtasar (QuranEnc) ne se traduit pas autrement. Essayée avec une IA simulée seulement ; aucune relecture humaine. Gardée dans `nour_traductions` : écrite et payée une fois par passage et par langue.
+- Règle absolue : l'IA cite un tafsir par un repère `[[p:sadi:14:7]]`, jamais par un lien écrit elle-même. Longue réponse sans preuve : la phrase exacte `livre.sansPreuve` est ajoutée par le serveur.
+- L'avis d'une école n'est donné que si un texte fourni le rapporte : les livres des quatre écoles manquent, ces réponses sont donc plus courtes.
+- Reliures dessinées par NourIslamia, l'app le dit ; aucune fausse couverture d'éditeur. Couleurs de la demande : ivoire, tadelakt, vert, noyer, or pour les détails.
+- Refonte du 27/12/2026 : « reconnaître la même main d'artisan » que le Coran vert. Chaque livre est un vrai volume (plats, mors, dos rond, nervures, coiffes, tranchefiles, feuillets) sur du noyer, dans une niche de tadelakt. Le livre avance d'abord dans l'axe du rayon, tourne une fois dégagé, se pose sur le travertin, s'ouvre à sa charnière et revient exactement à sa place. Médaillon et titre du Coran réservés au Coran ; un motif géométrique par collection.
+- `scene/rayons.js` : l'ombre de contact est calculée d'après la position réelle des livres (`ABRI`) ; jamais d'ombre ni de reflet peints. Les images Higgsfield ne servent que de référence et de matières (`assets/rayons-matieres/LISEZMOI.md`), jamais de décor collé.
+- Chiffres, droits, traductions et contrôles : `docs/bibliotheque/`. Les compteurs de l'app (82 sources) n'ont pas été changés : 82 lignes, 71 œuvres.
+- À décider : accord de sunnah.com pour la numérotation, relecteurs. Aucune relecture humaine.
+- Écartés : la base Shamela (usage personnel seulement) et deux dépôts GitHub dont l'accès a été refusé.
 
 ## Mémoriser
 - Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.

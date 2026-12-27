@@ -22,7 +22,7 @@ ECRANS = [
     ('Menu et rubriques · Menu and topics', 'menu taille confort cats catIntros catDetailDesc askCatBtn clickDetail mTitle mDesc'),
     ('Fiche d’une source · Source sheet', 'dPresentation dMethod dChain dProof dSearch dAskAI dAsk translating sensNote chaineAbregee'),
     ('35 hadiths', 'hadithsTitle hadithsSub hadithsIntro'),
-    ('Réponse de Nour · Nour’s answer', 'aiName badge copy copied share continue continuer exc tok prete lireVerset repGardee repReposer repTraduire repOriginal repTraduite'),
+    ('Réponse de Nour · Nour’s answer', 'aiName badge copy copied share continue continuer exc tok prete lireVerset repGardee repReposer repTraduire repOriginal repTraduite livre'),
     ('PDF', 'pdfDl pdfPrep pdfPret pdfPanne exported expQuestion expAnswer expFooter expVerify'),
     ('Compte · Account', 'compte'), ('Recherches et dossiers · Searches and folders', 'biblio'),
     ('Lecteur du Coran · Qur’an reader', 'coran coranPanne'), ('Qibla et horaires · Qibla and prayer times', 'priere boussole'), ('Villes · Cities', 'villes'),

@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "Lezen in het boek", "sansPreuve": "Ik heb in de bibliotheek geen controleerbare verwijzing voor deze uitspraak gevonden."},
  "new": "Nieuw gesprek",
  "langL": "Taal",
  "langChercher": "Een taal zoeken",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "Alle bronnen",
   "coran": "De Koran",
-  "memoire": "Uit het hoofd leren",
+  "memoire": "Uit het hoofd leren", "livres": "Bibliotheek",
   "rites": "Hadj · Oemra",
   "hadiths": "{n} hadiths",
   "qibla": "Qibla · Gebedstijden",

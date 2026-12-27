@@ -18,6 +18,7 @@ Sans `SUPABASE_URL`, le bouton « Mon compte » reste caché et les questions re
 Limites réglables (variables Vercel, facultatives) : `LIMIT_ACCOUNT_MONTH` (40), `LIMIT_MINUTE` (6), `LIMIT_GUEST_DAY` (15), `LIMIT_TRANSLATE_DAY` (60), `LIMIT_TOTAL_DAY` (500 demandes, tout le service). Le nombre de questions affiché vient de ce réglage (`api/config.js`), dans toutes les langues. `ALLOWED_ORIGINS` : autres adresses autorisées, séparées par des virgules.
 
 Explications des savants (`LIMIT_SAVANTS_MINUTE` 5, `LIMIT_SAVANTS_DAY` 30 par lecteur, `LIMIT_SAVANTS_TOTAL_DAY` 120) : seules celles qui restent à écrire sont comptées.
+Traduction des livres (`LIMIT_LIVRE_MINUTE` 8, `LIMIT_LIVRE_DAY` 40 par lecteur, `LIMIT_LIVRE_TOTAL_DAY` 300) : `api/livres.js`, seules celles qui restent à écrire sont comptées.
 
 Tests : `node --test`.
 
@@ -56,6 +57,15 @@ Tests : `node --test`.
 - `assets/coran/` : texte arabe, police et traductions, avec leurs sources et leurs contrôles dans `LISEZMOI.md`. Ne rien y modifier à la main : les empreintes de `index.json` feraient refuser la page.
 - `outils/coran/traductions.mjs` : reprend les nouvelles versions des traductions. QuranEnc demande de les suivre : à relancer de temps en temps.
 - `api/savants.js` : explication d'une sourate. `api/_tafsirs.js` va chercher les tafsirs, l'IA les résume et cite chaque passage. Elle est gardée dans la table `nour_savants`, donc écrite et payée une seule fois par sourate et par langue. Changer les consignes ou les sources : augmenter `VERSION`.
+
+## La bibliothèque
+- `livres.js` / `livres.css` : rayons, liste, recherche, fiche, lecteur, chargés à l'ouverture. `livres-donnees.js` : lecture des livres, partagée par la page et le serveur. `livres-garde.js` : signets, notes et dernière lecture, sur l'appareil.
+- `scene/rayons.js` : les livres en 3D, compilé dans `assets/rayons.js` ; matières dans `assets/rayons-matieres/`. Sans 3D, les mêmes livres sont dessinés par la page.
+- `assets/livres/` : les textes, écrits par `outils/bibliotheque/importer.py` ; sources, droits et retrait d'un texte dans `LISEZMOI.md`. `outils/bibliotheque/inventaire.py` écrit `docs/bibliotheque/`.
+- `api/_livres.js` : passages de tafsir donnés à Nour. `api/livres.js` : retraits et erreurs signalées. `middleware.js` : refuse les fichiers d'un livre retiré.
+- `supabase/009_livres.sql` : signalements, relectures et relecteurs. Appliquée le 27/12/2026. `009_livres_retour.sql` l'annule.
+- `supabase/010_traductions.sql` : traductions des livres déjà écrites, pour ne les payer qu'une fois. Appliquée le 27/12/2026.
+- Adresse d'un passage : `/#livre=sadi/14:7`.
 
 ## Hajj et Omra
 - `hajj.js` / `hajj.css` : les deux guides, étape par étape, chargés seulement à l'ouverture. L'étape atteinte, le miqat choisi et les comptes de tours restent dans le navigateur (`nour_rites`).

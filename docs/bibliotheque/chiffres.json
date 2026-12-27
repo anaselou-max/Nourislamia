@@ -1,0 +1,92 @@
+{
+ "le": "2026-12-27",
+ "lignes_annoncees": 82,
+ "noms_differents": 79,
+ "references_distinctes": 74,
+ "oeuvres_du_catalogue": 71,
+ "oeuvres_lisibles_ici": 23,
+ "dont_absentes_du_catalogue": [
+  "mukhtasar",
+  "muyassar"
+ ],
+ "editions_integrales": [
+  "bukhari",
+  "muslim",
+  "abudawud",
+  "nasai",
+  "ibnmajah",
+  "malik",
+  "adab",
+  "shamail",
+  "nawawi",
+  "mukhtasar",
+  "muyassar",
+  "nukhba",
+  "ibnsalah",
+  "tahawiyya",
+  "wasitiyya",
+  "tibb"
+ ],
+ "editions_sans_preface": [
+  "riyad",
+  "sadi",
+  "ibnkathir",
+  "tabari",
+  "baghawi"
+ ],
+ "editions_partielles": [
+  "tirmidhi",
+  "bulugh"
+ ],
+ "oeuvres_externes": 50,
+ "traductions_publiees": 15,
+ "traductions_integrales": 9,
+ "traductions_relues_par_nourislamia": 0,
+ "traductions_du_coran": 17,
+ "revues": 0,
+ "articles": 0,
+ "volumes_imprimes_identifies": 0,
+ "oeuvres_transmises_a_nour": [
+  "bukhari",
+  "muslim",
+  "abudawud",
+  "tirmidhi",
+  "nasai",
+  "ibnmajah",
+  "mukhtasar",
+  "sadi",
+  "ibnkathir"
+ ],
+ "passages": 80070,
+ "doublons": {
+  "ibnkathir": [
+   "Tafsir Ibn Kathir",
+   "Tafsir Ibn Kathir (versets des Prophètes)"
+  ],
+  "riyad": [
+   "Riyad as-Salihin",
+   "Riyad as-Salihin (Akhlaq)"
+  ],
+  "adab": [
+   "Al-Adab al-Mufrad",
+   "Al-Adab al-Mufrad"
+  ],
+  "bidaya": [
+   "Sira Ibn Kathir (Al-Bidaya)",
+   "Al-Bidaya wa an-Nihaya",
+   "Al-Bidaya wa an-Nihaya (partie Prophètes)"
+  ],
+  "zadmaad": [
+   "Zad al-Ma'ad",
+   "Zad al-Ma'ad (Tome 4)"
+  ],
+  "nukhba": [
+   "Nukhbat al-Fikr",
+   "Nukhbat al-Fikr"
+  ],
+  "irwa": [
+   "Irwa al-Ghalil",
+   "Irwa al-Ghalil"
+  ]
+ }
+}

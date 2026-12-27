@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "Im Buch lesen", "sansPreuve": "Ich habe in der Bibliothek keinen überprüfbaren Beleg für diese Aussage gefunden."},
  "new": "Neues Gespräch",
  "langL": "Sprache",
  "langChercher": "Sprache suchen",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "Alle Quellen",
   "coran": "Der Koran",
-  "memoire": "Auswendig lernen",
+  "memoire": "Auswendig lernen", "livres": "Bibliothek",
   "rites": "Haddsch · Umra",
   "hadiths": "{n} Hadithe",
   "qibla": "Qibla · Gebetszeiten",

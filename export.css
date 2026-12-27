@@ -186,3 +186,4 @@ th{font-weight:600;border-bottom:2px solid var(--accent)}
   .ar,[lang=ar] :is(p,li,h2,h3,h4,h5,.q),[lang=ur] :is(p,li,h2,h3,h4,h5,.q){padding-top:.2em}
   .pied{margin-top:9mm;padding-top:4mm}
 }
+main a[href],body a[href]{color:#33675C;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}

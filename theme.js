@@ -49,11 +49,12 @@
     "📁": "<path d='M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z'/>",
     "🏮": "<path d='M9 6h6l2 4H7Z'/><path d='M8 10v8h8v-8'/><path d='M6.5 21h11'/><path d='M12 3v3'/><path d='M12 10v8'/>",
     "⛺": "<path d='M3.5 21 14 3'/><path d='M20.5 21 10 3'/><path d='M15.5 21 12 15l-3.5 6'/><path d='M2 21h20'/>",
+    "🗄": "<path d='M4 21V8l8-5 8 5v13Z'/><path d='M4 14h16'/><path d='M8 14V9.5'/><path d='M12 14V8.5'/><path d='M16 14V9.5'/><path d='M8 21v-4.5'/><path d='M12 21v-4.5'/>",
     "⚠": "<path d='m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3'/><path d='M12 9v4'/><path d='M12 17h.01'/>"
   };
   const TARGETS = '.cap-i,.sug-e,.cat-ico,.folder-ico,.vp-ico,#accBtn>span[aria-hidden],.sug-sec,.detail-label,.detail-hadith-title,.detail-isnad-label,.src-card-era,.src-card-more,.ask-cat-btn,.m-ai-badge,.m-act,.mc-btn,#modalTitle,.cat-intro,.qibla-block-title,.qibla-activate-btn,.qibla-btn,.loc-btn,.trad-loading,.prayer-empty,.m-err .m-av';
   // ── FORMES EN CÉRAMIQUE ── assets/icones/<nom>.webp ; les petites étiquettes gardent leur tracé, plus lisible
-  const RELIEF = { "📖": "coran", "🕌": "sira", "⭐": "anbiya", "📜": "hadith", "⚖": "fiqh", "🌙": "aqida", "💎": "diamant", "🌿": "feuille", "🔗": "chaine", "🌟": "khatam", "✨": "eclat", "☝": "doigt", "💧": "goutte", "📿": "perles", "🤲": "dua", "🕋": "kaaba", "⛺": "tawaf", "🏮": "lanterne", "📚": "livres", "🧭": "boussole", "👤": "personne", "📁": "dossier", "📂": "dossier" };
+  const RELIEF = { "📖": "coran", "🕌": "sira", "⭐": "anbiya", "📜": "hadith", "⚖": "fiqh", "🌙": "aqida", "💎": "diamant", "🌿": "feuille", "🔗": "chaine", "🌟": "khatam", "✨": "eclat", "☝": "doigt", "💧": "goutte", "📿": "perles", "🤲": "dua", "🕋": "kaaba", "⛺": "tawaf", "🏮": "lanterne", "📚": "livres", "🗄": "bibliotheque", "🧭": "boussole", "👤": "personne", "📁": "dossier", "📂": "dossier" };
   // Questions de l'accueil dont le pictogramme n'illustrait pas le sujet
   const SUJET = { salat: 'tapis', zakat: 'pieces', sawm: 'lanterne', hajj: 'kaaba', prophet: 'sira' };
   const EN_RELIEF = '.cap-i,.sug-e,.sug-sec,.cat-ico,.folder-ico,#accBtn>span,#modalTitle';

@@ -13,7 +13,7 @@ let appels = [], repondre;
 const flux = t => t.match(/[\s\S]{1,7}/g).map(x => `data: ${JSON.stringify({ type: 'content_block_delta', delta: { type: 'text_delta', text: x } })}\n\n`).join('') + 'data: {"type":"message_delta","delta":{"stop_reason":"end_turn"},"usage":{"output_tokens":1}}\n\n';
 const sse = flux('Salam'), lu = r => r.corps.split('\n').filter(l => l.startsWith('data:')).map(l => JSON.parse(l.slice(5)).delta?.text || '').join('');
 // La première IA prépare la recherche dans le recueil (forme imposée) ; elle est simulée à part
-let plan = { recherches: [], references: [] }, recherches = [];
+let plan = { recherches: [], references: [], versets: [] }, recherches = [];
 globalThis.fetch = async (url, o = {}) => {
   if (String(url).includes('anthropic') && JSON.parse(o.body).output_config?.format) { recherches.push(o.body); return new Response(flux(JSON.stringify(plan)), { status: 200 }); }
   appels.push({ url: String(url), o }); return repondre(String(url), o);
@@ -74,7 +74,7 @@ test('l\'IA pose un repère à la place des versets, et chaque rubrique garde so
   assert.match(await consignes({ versets: 1 }), /N'écris jamais le texte arabe d'un verset/);
   const prophetes = await consignes({ rubrique: 'anbiya' }); for (const l of COMMUN.sources.anbiya) assert.ok(prophetes.includes(l[0]), l[0]); assert.match(prophetes, /UNIQUEMENT/);
   assert.match(await consignes({ rubrique: 'fiqh' }), /hanafite, malikite, chafi'ite, hanbalite/); assert.ok(!(await consignes({})).includes('RUBRIQUE CHOISIE'));
-  assert.match(await consignes({}), new RegExp(`UNIQUEMENT depuis ${Object.values(COMMUN.sources).flat().length} sources`));
+  assert.match(await consignes({}), /UNIQUEMENT depuis les textes que l'application te donne/); assert.ok((await consignes({})).includes(json('langues/fr.json').livre.sansPreuve));
 });
 test('la flèche d\'une chaîne traduite garde son sens de lecture', async () => {
   for (const [lang, oui, non] of [['fr', '←', '→'], ['zh-Hant', '←', '→'], ['ar', '→', '←'], ['ur', '→', '←'], ['fa', '→', '←']]) {
@@ -189,4 +189,22 @@ test('l\'IA ne peut pas imiter une preuve ; les paroles rituelles et les phrases
   assert.ok(!/سبعين/.test(await passer('من قرأ هذا الدعاء, سبعين مرة - غفر الله له, كل ذنب')));
   assert.ok(!/سبعين/.test(await passer('قال «من قرأ هذا الدعاء سبعين مرة غفر الله له كل ذنب» انتهى', 'ar')));
   assert.ok((await passer('1. [[h:bukhari:1]]')).includes(H1.t)); assert.ok(!(await passer('voir [[h:… et [[h:x]] fin')).includes('[['));
+});
+test('un passage de tafsir est donné à l\'IA, cité par un lien, et tout repère inventé disparaît', async () => {
+  plan = { recherches: [], references: [], versets: ['14:7', '2:999'] };
+  const dit = 'La gratitude augmente les bienfaits [[p:sadi:14:7]]. Autre [[p:sadi:2:3]] et (nour:tabari/2:3) et [[p:tabari:14:7]].';
+  for (const pas of [1, 7, 60]) {
+    appels = []; repondre = () => new Response(dit.match(new RegExp(`[\\s\\S]{1,${pas}}`, 'g')).map(x => `data: ${JSON.stringify({ type: 'content_block_delta', delta: { type: 'text_delta', text: x } })}\n\n`).join('') + 'data: {"type":"message_delta","delta":{"stop_reason":"end_turn"},"usage":{}}\n\n', { status: 200 });
+    const r = await appeler(), t = lu(r), s = JSON.parse(appels[0].o.body).system;
+    assert.ok(s.includes('[[p:sadi:14:7]]') && s.includes('[[p:mukhtasar:14:7]]') && s.includes('[[p:ibnkathir:14:7]]')); assert.ok(!s.includes('2:999')); assert.match(t, /\u2068\([^\u2069]*14:7\)\u2069 \(nour:sadi\/14:7\)/);
+    assert.ok(!t.includes('2:3') && !t.includes('tabari') && !t.includes('[['), t); assert.equal(replier(t).match(/\[\[p:sadi:14:7\]\]/g).length, 1);
+    assert.deepEqual(r.corps.match(/"cites":(\[[^\]]*\])/)[1], '["sadi/14:7"]');
+  }
+});
+test('une longue réponse sans aucune preuve le dit, mot pour mot, dans la langue du lecteur', async () => {
+  for (const [lang, fin] of [['fr', "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque."], ['en', json('langues/en.json').livre.sansPreuve]]) {
+    repondre = () => new Response(flux('Une affirmation sans source. '.repeat(20)), { status: 200 }); assert.ok(lu(await appeler({ ...Q, lang })).endsWith(fin));
+    repondre = () => new Response(flux('Une affirmation. '.repeat(30) + '[[14:7]]'), { status: 200 }); assert.ok(!lu(await appeler({ ...Q, lang })).includes(fin));
+    repondre = () => new Response(flux('Une affirmation. '.repeat(30) + '[[14:99]]'), { status: 200 }); assert.ok(lu(await appeler({ ...Q, lang })).endsWith(fin));
+  }
 });

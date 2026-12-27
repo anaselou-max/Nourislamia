@@ -1,4 +1,5 @@
 {
+  "livre": {"lire": "在書中閱讀", "sansPreuve": "我在圖書館中沒有找到可以查證這一說法的出處。"},
  "new": "新對話",
  "langL": "語言",
  "langChercher": "搜尋語言",
@@ -40,7 +41,7 @@
  "menu": {
   "sources": "全部典籍",
   "coran": "古蘭經",
-  "memoire": "背誦古蘭經",
+  "memoire": "背誦古蘭經", "livres": "圖書館",
   "rites": "朝覲 · 副朝",
   "hadiths": "{n} 則聖訓",
   "qibla": "朝向 · 禮拜時間",
