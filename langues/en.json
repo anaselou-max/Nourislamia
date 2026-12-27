@@ -285,7 +285,8 @@
    "W",
    "NW"
   ],
-  "choisir": "Choose a city"
+  "choisir": "Choose a city",
+  "changer": "Change"
  },
  "boussole": {
   "activate": "Activate compass",
@@ -468,8 +469,6 @@
   }
  },
  "coran": {
-  "lire": "Read the Quran",
-  "suite": "Continue reading",
   "sourates": "Surahs",
   "titre": "The Quran",
   "sous": "Madinah Mushaf, 604 pages",

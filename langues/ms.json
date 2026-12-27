@@ -284,7 +284,8 @@
    "B",
    "BL"
   ],
-  "choisir": "Pilih bandar"
+  "choisir": "Pilih bandar",
+  "changer": "Tukar"
  },
  "boussole": {
   "activate": "Hidupkan kompas",
@@ -467,8 +468,6 @@
   }
  },
  "coran": {
-  "lire": "Baca al-Quran",
-  "suite": "Sambung bacaan",
   "sourates": "Senarai surah",
   "titre": "Al-Quran",
   "sous": "Mushaf Madinah, 604 halaman",

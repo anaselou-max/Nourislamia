@@ -284,7 +284,8 @@
    "O",
    "NO"
   ],
-  "choisir": "Scegli una città"
+  "choisir": "Scegli una città",
+  "changer": "Cambia"
  },
  "boussole": {
   "activate": "Attiva la bussola",
@@ -467,8 +468,6 @@
   }
  },
  "coran": {
-  "lire": "Leggi il Corano",
-  "suite": "Riprendi la lettura",
   "sourates": "Sure",
   "titre": "Il Corano",
   "sous": "Mushaf di Medina, 604 pagine",

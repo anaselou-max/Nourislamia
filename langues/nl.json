@@ -285,7 +285,8 @@
    "W",
    "NW"
   ],
-  "choisir": "Kies een stad"
+  "choisir": "Kies een stad",
+  "changer": "Wijzigen"
  },
  "boussole": {
   "activate": "Kompas aanzetten",
@@ -468,8 +469,6 @@
   }
  },
  "coran": {
-  "lire": "De Koran lezen",
-  "suite": "Verder lezen",
   "sourates": "Soera's",
   "titre": "De Koran",
   "sous": "Moeshaf van Medina, 604 pagina's",

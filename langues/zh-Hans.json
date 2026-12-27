@@ -284,7 +284,8 @@
    "西",
    "西北"
   ],
-  "choisir": "选择城市"
+  "choisir": "选择城市",
+  "changer": "更改"
  },
  "boussole": {
   "activate": "开启指南针",
@@ -467,8 +468,6 @@
   }
  },
  "coran": {
-  "lire": "阅读《古兰经》",
-  "suite": "继续阅读",
   "sourates": "章",
   "titre": "古兰经",
   "sous": "麦地那版《古兰经》，604 页",

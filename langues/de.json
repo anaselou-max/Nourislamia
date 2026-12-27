@@ -284,7 +284,8 @@
    "W",
    "NW"
   ],
-  "choisir": "Stadt wählen"
+  "choisir": "Stadt wählen",
+  "changer": "Ändern"
  },
  "boussole": {
   "activate": "Kompass aktivieren",
@@ -467,8 +468,6 @@
   }
  },
  "coran": {
-  "lire": "Koran lesen",
-  "suite": "Weiterlesen",
   "sourates": "Suren",
   "titre": "Der Koran",
   "sous": "Mushaf von Medina, 604 Seiten",

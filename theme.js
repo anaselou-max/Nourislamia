@@ -100,8 +100,8 @@
   // ── SCÈNE D'ACCUEIL ───────────────────────────────
   const stage = document.getElementById('stage'), scroller = document.getElementById('msgsWrap');
   if (!stage || !scroller) return;
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const still = document.getElementById('etagere'), qi = document.getElementById('qi');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = matchMedia('(min-aspect-ratio: 1/1)');
+  const still = stage.querySelector('.stage-still'), qi = document.getElementById('qi');
   const net = navigator.connection || {};
   const modest = () => window.nourLeger || calm.matches || net.saveData || /2g/.test(net.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
 
@@ -112,7 +112,6 @@
     if (!stage.offsetHeight || (qi && qi.value)) return;
     const box = scroller.getBoundingClientRect(), fold = box.height, range = document.createRange(), lines = [];
     document.querySelectorAll('.stage-text>*,.w-desc,.verify-pill,.cap-t,.cap-d').forEach(el => {
-      if (el.matches('.seuil')) { for (const b of el.children) { const q = b.getBoundingClientRect(); lines.push([q.top - box.top + scroller.scrollTop - snapped, q.height]); } return; }
       range.selectNodeContents(el);
       for (const q of range.getClientRects()) if (q.width) lines.push([q.top - box.top + scroller.scrollTop - snapped, q.height]);
     });
@@ -122,8 +121,7 @@
       if (!hit.length) break;
       push = Math.ceil(Math.max(...hit)) + 1;
     }
-    const b = document.getElementById('lire').getBoundingClientRect().bottom - box.top + scroller.scrollTop - snapped;
-    if (push > 90 || (b <= fold && b + push > fold)) push = 0;      // jamais au prix de l'action principale
+    if (push > 90) push = 0;
     if (push !== snapped) { snapped = push; stage.style.setProperty('--snap', push + 'px'); }
   }
   snap();
@@ -131,33 +129,51 @@
   if (document.fonts) document.fonts.ready.then(snap);
   new MutationObserver(snap).observe(document.getElementById('tDesc'), { childList: true });
 
-  // ── LE LIVRE DE L'ACCUEIL ── l'image fixe est toujours là ; la 3D, tirée de la même scène, la recouvre quand le navigateur est libre
-  const etroit = matchMedia('(max-width:560px) and (orientation:portrait)');
-  let view = null, essai = 0;
-  const stop = () => { essai++; still.classList.remove('vif'); if (view) { const v = view; view = null; v.dispose(); v.toile.remove(); } };
-  const enVue = () => { const r = still.getBoundingClientRect(), b = scroller.getBoundingClientRect(); return r.height > 0 && r.bottom > b.top + r.height * .5; };
+  let view = null, canvas = null, now = 0, raf = 0, last = 0, slow = 0, ro = null;
+  const goal = () => Math.min(1, Math.max(0, scroller.scrollTop / Math.max(1, stage.offsetHeight)));
+
+  // Retour à l'image fixe, qui est toujours restée en dessous
+  function stop() {
+    cancelAnimationFrame(raf); raf = 0;
+    scroller.removeEventListener('scroll', wake); if (ro) ro.disconnect();
+    if (canvas) canvas.remove();
+    if (view) { try { view.dispose(); } catch (e) {} }
+    view = canvas = null;
+  }
+  function tick(t) {
+    raf = 0;
+    if (!view || !stage.offsetHeight) return;
+    // Appareil à la peine : on n'insiste pas
+    if (last) { slow = t - last > 55 ? slow + 1 : Math.max(0, slow - 1); if (slow > 10) return stop(); }
+    const g = goal(), d = g - now;
+    now = Math.abs(d) < 0.0008 ? g : now + d * 0.14;
+    view.render(now);
+    if (now !== g) { last = t; raf = requestAnimationFrame(tick); } else last = 0;
+  }
+  function wake() { if (view && !raf) { last = 0; raf = requestAnimationFrame(tick); } }
+  function fit() {
+    const w = still.clientWidth, h = still.clientHeight;
+    if (view && w && h) { view.resize(w, h, wide.matches); view.render(now); }
+  }
+
   async function start() {
-    if (view || modest() || !stage.offsetHeight) return; const moi = ++essai;
+    if (view || modest()) return;
     try {
-      const m = await import(new URL('coran.js', document.baseURI).href), v = await m.accueil(still, { echec: stop, murale: etroit.matches }); if (!v) return; if (moi !== essai) { v.dispose(); v.toile.remove(); return; }
-      view = v; requestAnimationFrame(() => requestAnimationFrame(() => { if (view === v) still.classList.add('vif'); }));
-      if (/3g/.test(net.effectiveType || '')) return; const i = await v.nette(); if (view === v) v.dalle(i);
-    } catch (e) { console.error('[accueil]', e); stop(); }
+      const { createScene } = await import(new URL('assets/moucharabieh.js', document.baseURI).href);
+      canvas = document.createElement('canvas');
+      canvas.className = 'stage-3d'; canvas.setAttribute('aria-hidden', 'true');
+      canvas.addEventListener('webglcontextlost', stop);
+      view = createScene(canvas, { pixelRatio: Math.min(devicePixelRatio || 1, 2) });
+      now = goal();
+      still.appendChild(canvas);
+      fit();
+      requestAnimationFrame(() => canvas && canvas.classList.add('on'));
+      scroller.addEventListener('scroll', wake, { passive: true });
+      ro = new ResizeObserver(fit); ro.observe(still);
+    } catch (e) { stop(); }
   }
-  // Où reprendre, et la prochaine prière si une ville est choisie
-  async function situer() {
-    try { if (!(lsLire('nour_coran', {}).p | 0)) return renderSeuil(); const m = await import(new URL('coran.js', document.baseURI).href), l = APP.lang; if (view) view.marquer((m.marquePage().p - 1) / 603); renderSeuil(); ouLire = await m.situation(l, L); renderSeuil(); } catch (e) {}
-  }
-  async function prier() { try { prochaine = APP_PRAYER.loc ? (await import(new URL('priere.js', document.baseURI).href)).prochaine(APP_PRAYER) : null; renderSeuil(); } catch (e) {} }
-  window.nourAccueil = { depart: (l, h) => (view && enVue() ? view.depart(l, h) : null), get vue() { return view; } };
-  addEventListener('nour-lecture', situer); addEventListener('nour-horaires', prier); addEventListener('nour-langue', situer);
-  setInterval(() => { if (!document.hidden && stage.offsetHeight && APP_PRAYER.loc) prier(); }, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden && APP_PRAYER.loc) prier(); });
-  // Le livre suit à peine le doigt ou la souris ; glisser vers le haut fait défiler la page
-  const suivre = e => { if (!view) return; const r = still.getBoundingClientRect(); view.regarder((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); }, rendre = () => { if (view) view.regarder(0, 0); };
-  still.addEventListener('pointermove', suivre); for (const t of ['pointerleave', 'pointerup', 'pointercancel']) still.addEventListener(t, rendre);
-  etroit.addEventListener('change', () => { if (view) { stop(); start(); } });
   calm.addEventListener('change', () => (calm.matches ? stop() : start()));
   addEventListener('nour-leger', () => (modest() ? stop() : start()));
-  const later = () => { const f = () => { prier(); start().then(situer); }; 'requestIdleCallback' in window ? requestIdleCallback(f, { timeout: 2500 }) : setTimeout(f, 600); };
+  const later = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 600));
   if (document.readyState === 'complete') later(); else addEventListener('load', later);
 })();

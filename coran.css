@@ -13,9 +13,6 @@
   opacity:0;transition:opacity .26s;overscroll-behavior:none;-webkit-user-select:none;user-select:none
 }
 .cr.vu{opacity:1}
-/* Le livre retourne à sa place sur l'accueil : les commandes s'effacent d'abord */
-.cr.sort{pointer-events:none}
-.cr.sort>:not(.cr-scene){opacity:0!important;transition:opacity .16s!important}
 /* Le Coran est posé sur le travertin, son papier reste uni ; les guides de la Omra et du Hajj gardent la leur */
 :where(.cr) button{touch-action:manipulation}
 .cr svg{width:20px;height:20px;flex:none}

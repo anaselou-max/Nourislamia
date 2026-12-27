@@ -285,7 +285,8 @@
    "O",
    "NO"
   ],
-  "choisir": "Choisir une ville"
+  "choisir": "Choisir une ville",
+  "changer": "Changer"
  },
  "boussole": {
   "activate": "Activer la boussole",
@@ -468,8 +469,6 @@
   }
  },
  "coran": {
-  "lire": "Lire le Coran",
-  "suite": "Reprendre ma lecture",
   "sourates": "Sourates",
   "titre": "Le Coran",
   "sous": "Mushaf de Médine, 604 pages",

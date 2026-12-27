@@ -284,7 +284,8 @@
    "Magh",
    "KaskMagh"
   ],
-  "choisir": "Chagua jiji"
+  "choisir": "Chagua jiji",
+  "changer": "Badilisha"
  },
  "boussole": {
   "activate": "Washa dira",
@@ -467,8 +468,6 @@
   }
  },
  "coran": {
-  "lire": "Soma Qur'ani",
-  "suite": "Endelea kusoma",
   "sourates": "Sura",
   "titre": "Qur'ani",
   "sous": "Msahafu wa Madina, kurasa 604",

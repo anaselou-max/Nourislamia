@@ -64,9 +64,9 @@ export function qibla(lat, lng) {
 }
 const afficher = h => { if (h === null || Number.isNaN(h)) return '--:--'; const m = Math.round(heure(h) * 60) % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); };
 
-// AlAdhan quand le réseau répond, gardé un jour dans le navigateur ; sinon le calcul ci-dessus
 const cleHoraires = (lat, lng, jour, { method, asr }) => `pt_${lat.toFixed(3)}_${lng.toFixed(3)}_${method}_${asr}_${jour.a}-${String(jour.m).padStart(2, '0')}-${String(jour.j).padStart(2, '0')}`;
 function gardes(lat, lng, zone, jour, r) { try { const o = JSON.parse(localStorage.getItem(cleHoraires(lat, lng, jour, r))); if (o?.ts && Date.now() - o.ts < 864e5 && (!zone || o.tz === zone)) return o.times; } catch (e) {} return null; }
+// AlAdhan quand le réseau répond, gardé un jour dans le navigateur ; sinon le calcul ci-dessus
 async function horaires(lat, lng, zone, jour, { method, asr }) {
   const cle = cleHoraires(lat, lng, jour, { method, asr }), deja = gardes(lat, lng, zone, jour, { method, asr }); if (deja) return deja;
   if (!navigator.onLine) return null;
@@ -93,26 +93,26 @@ async function villesDuMonde(q, langue, L) {
   return villesLocales(q, L);
 }
 
-// ── ÉCRAN ─────────────────────────────────────────
-// reglages : { method, asr, loc } ; garder(cle) les enregistre
-const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, suivanteDe = (t, h) => ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].find(k => t[k] !== null && t[k] > h) || 'fajr';
-// Pour l'accueil : la même prochaine prière que sur l'écran des horaires, sans aucune demande au réseau. Sans ville choisie, rien.
-export function prochaine({ loc, method, asr }) {
-  if (!loc) return null; const jour = horloge(zoneDe(loc)), t = gardes(loc.lat, loc.lng, zoneDe(loc), jour, { method, asr }) || calculer(loc.lat, loc.lng, jour, method, asr), cle = suivanteDe(t, jour.h);
-  return t[cle] === null ? null : { cle, heure: afficher(t[cle]) };
+const villesConnues = L => VILLES.map(v => ({ n: L.villes[v.id], lat: v.lat, lng: v.lng, tz: v.tz }));
+const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, nomDe = (l, L) => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
+const suivanteDe = (t, h) => ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].find(k => t[k] !== null && t[k] > h) || 'fajr';
+// Pour l'accueil : la même prochaine prière que sur l'écran des horaires, calculée tout de suite. Sans ville choisie, rien.
+// actualiser : les horaires d'AlAdhan, demandés une seule fois par jour, ville et réglages ; vrai s'ils viennent d'arriver
+let demande = '';
+export async function actualiser({ loc, method, asr }) {
+  if (!loc) return false; const zone = zoneDe(loc), jour = horloge(zone), cle = cleHoraires(loc.lat, loc.lng, jour, { method, asr });
+  if (cle === demande || !navigator.onLine || gardes(loc.lat, loc.lng, zone, jour, { method, asr })) return false; demande = cle; return !!await horaires(loc.lat, loc.lng, zone, jour, { method, asr });
 }
-export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
-  arreter();
-  const p = L.priere, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s);
-  const nomDe = l => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
-  const duree = h => N.duree(langue, Math.round(h * 60));
-  corps.innerHTML = `<div class="prayer-view"><div class="loc-search"><input type="text" class="loc-input" id="locInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}" value="${reglages.loc ? esc(nomDe(reglages.loc)) : ''}"><button class="loc-btn" type="button" aria-label="${esc(p.useGeo)}" title="${esc(p.useGeo)}">📍</button></div><div class="loc-results" id="locResults" aria-live="polite"></div><div id="prayerContent">${reglages.loc ? '' : `<div class="prayer-empty">🕌<br>${esc(p.noLoc)}</div><button class="qibla-activate-btn" type="button" data-choisir>${esc(p.choisir)}</button>`}</div></div>`;
-  const vue = corps.firstElementChild, champ = vue.querySelector('input'), liste = vue.querySelector('.loc-results'), fond = vue.querySelector('#prayerContent');
-  let trouvees = [], attente = 0, tour = 0;
-  const avis = t => { trouvees = []; liste.innerHTML = t ? `<div class="loc-loading">${esc(t)}</div>` : ''; };
-  const proposer = l => { trouvees = l; liste.innerHTML = l.map((v, i) => `<button class="loc-res" type="button" data-ville="${i}">${esc(v.n)}</button>`).join(''); };
-  const choisir = l => { reglages.loc = l; garder('loc'); champ.value = nomDe(l); avis(''); montrer(); };
+export function prochaine({ loc, method, asr }, langue, L) {
+  if (!loc) return null; const jour = horloge(zoneDe(loc)), t = gardes(loc.lat, loc.lng, zoneDe(loc), jour, { method, asr }) || calculer(loc.lat, loc.lng, jour, method, asr), cle = suivanteDe(t, jour.h);
+  return { cle, heure: N.chiffres(langue, afficher(t[cle])), dans: t[cle] === null ? '' : N.dire(langue, L.priere.in, { t: N.duree(langue, Math.round(heure(t[cle] - jour.h) * 60)) }), ville: String(loc.name).startsWith('📍') ? L.priere.useGeo : nomDe(loc, L) };
+}
 
+// La recherche d'une ville : la même sur l'écran des horaires et depuis l'accueil
+function chercher(vue, champ, liste, { langue, L, toast, choisir, vide = '' }) {
+  const p = L.priere; let trouvees = [], attente = 0;
+  const avis = t => { trouvees = []; liste.innerHTML = t ? `<div class="loc-loading">${esc(t)}</div>` : ''; if (!t && vide) proposer(villesConnues(L)); };
+  const proposer = l => { trouvees = l; liste.innerHTML = l.map((v, i) => `<button class="loc-res" type="button" data-ville="${i}">${esc(v.n)}</button>`).join(''); };
   champ.addEventListener('input', () => {
     const q = champ.value; clearTimeout(attente); if (!q.trim()) return avis('');
     const l = villesLocales(q, L); if (l.length) proposer(l);
@@ -121,9 +121,7 @@ export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
   vue.addEventListener('click', e => {
     const v = e.target.closest('[data-ville]'); if (v) { const x = trouvees[+v.dataset.ville]; return choisir({ lat: x.lat, lng: x.lng, name: x.n, tz: x.tz || null }); }
     if (e.target.closest('.loc-btn')) return localiser();
-    if (e.target.closest('[data-choisir]')) { champ.focus(); champ.scrollIntoView({ block: 'center' }); }
   });
-  vue.addEventListener('change', e => { const k = { pMethodSel: 'method', pAsrSel: 'asr' }[e.target.id]; if (k) { reglages[k] = e.target.value; garder(k); montrer(); vue.querySelector('#' + e.target.id)?.focus({ preventScroll: true }); } });
   function localiser() {
     if (!navigator.geolocation) return toast(p.geoFail);
     avis(p.locating);
@@ -131,6 +129,27 @@ export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
       ({ coords: { latitude: lat, longitude: lng } }) => { if (vue.isConnected) choisir({ lat, lng, name: `📍 ${lat.toFixed(3)}, ${lng.toFixed(3)}`, tz: Intl.DateTimeFormat().resolvedOptions().timeZone || null }); },
       () => { avis(''); toast(p.geoFail); }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
   }
+  if (vide) avis(''); return avis;
+}
+// Depuis l'accueil : choisir ou changer la ville, puis revenir aussitôt
+export function choisirVille(corps, { langue, L, toast, choisir }) {
+  const p = L.priere;
+  corps.innerHTML = `<div class="prayer-view ville-vue"><button class="loc-btn ville-ici" type="button">📍 <span>${esc(p.useGeo)}</span></button><input type="text" class="loc-input" id="villeInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}"><div class="loc-results" aria-live="polite"></div></div>`;
+  const vue = corps.firstElementChild; chercher(vue, vue.querySelector('input'), vue.querySelector('.loc-results'), { langue, L, toast, choisir, vide: true });
+}
+
+// ── ÉCRAN ─────────────────────────────────────────
+// reglages : { method, asr, loc } ; garder(cle) les enregistre
+export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
+  arreter();
+  const p = L.priere, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s);
+  const duree = h => N.duree(langue, Math.round(h * 60));
+  corps.innerHTML = `<div class="prayer-view"><div class="loc-search"><input type="text" class="loc-input" id="locInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}" value="${reglages.loc ? esc(nomDe(reglages.loc, L)) : ''}"><button class="loc-btn" type="button" aria-label="${esc(p.useGeo)}" title="${esc(p.useGeo)}">📍</button></div><div class="loc-results" id="locResults" aria-live="polite"></div><div id="prayerContent">${reglages.loc ? '' : `<div class="prayer-empty">🕌<br>${esc(p.noLoc)}</div><button class="qibla-activate-btn" type="button" data-choisir>${esc(p.choisir)}</button>`}</div></div>`;
+  const vue = corps.firstElementChild, champ = vue.querySelector('input'), liste = vue.querySelector('.loc-results'), fond = vue.querySelector('#prayerContent');
+  let tour = 0;
+  const avis = chercher(vue, champ, liste, { langue, L, toast, choisir: l => { reglages.loc = l; garder('loc'); champ.value = nomDe(l, L); avis(''); montrer(); } });
+  vue.addEventListener('click', e => { if (e.target.closest('[data-choisir]')) { champ.focus(); champ.scrollIntoView({ block: 'center' }); } });
+  vue.addEventListener('change', e => { const k = { pMethodSel: 'method', pAsrSel: 'asr' }[e.target.id]; if (k) { reglages[k] = e.target.value; garder(k); montrer(); vue.querySelector('#' + e.target.id)?.focus({ preventScroll: true }); } });
 
   // Le calcul s'affiche tout de suite, puis AlAdhan le remplace si le réseau répond
   function montrer() {
@@ -141,7 +160,7 @@ export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
   // La boussole vient en premier et reste en place : ni un changement de réglage ni l'arrivée des horaires ne l'interrompent
   function orienter() {
     if (!vue.querySelector('.qibla-block')) { fond.innerHTML = '<div class="qibla-block"></div><div class="prayer-day"></div>'; ouverte = creerBoussole(fond.firstElementChild, { langue, L }); }
-    const { lat, lng, name } = reglages.loc, q = qibla(lat, lng); ouverte.placer({ lat, lng, cap: q.cap, km: q.km, ville: String(name).startsWith('📍') ? `${p.useGeo} (${name.slice(2).trim()})` : nomDe(reglages.loc) });
+    const { lat, lng, name } = reglages.loc, q = qibla(lat, lng); ouverte.placer({ lat, lng, cap: q.cap, km: q.km, ville: String(name).startsWith('📍') ? `${p.useGeo} (${name.slice(2).trim()})` : nomDe(reglages.loc, L) });
   }
   function peindre(t, enLigne) {
     const zone = zoneDe(reglages.loc), ici = horloge(zone), chezMoi = horloge();

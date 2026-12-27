@@ -47,5 +47,5 @@ test('mode nuit : l’encre et les titres restent très lisibles sur le papier, 
 
 test('livre 3D : chaque scène déclare la lumière du soir, sinon tout serait noir', () => {
   const src = readFileSync(new URL('../scene/livre.js', import.meta.url), 'utf8'), l = src.match(/const commun = \{.+/g);
-  assert.equal(l.length, 3); for (const x of l) for (const u of ['lumiere', 'reflet', 'soir']) assert.match(x, new RegExp(`${u}: \\{ value`));
+  assert.equal(l.length, 2); for (const x of l) for (const u of ['lumiere', 'reflet', 'soir']) assert.match(x, new RegExp(`${u}: \\{ value`));
 });
