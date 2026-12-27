@@ -29,7 +29,7 @@ Tous ont été faits par programme, ici, avant toute mise en ligne. Refaire les 
 | Migration 009, base locale | Appliquée deux fois sans erreur, annulée ; un compte ne lit ni les notes d'un autre, ni les signalements |
 
 ## Ce qui n'a pas été vérifié
-- La traduction à la demande n'a jamais été essayée avec la vraie IA : la clé n'existe que chez Vercel.
+- La traduction à la demande a été essayée avec la vraie IA sur le site en ligne : un extrait en français, un en ourdou, un en swahili. Leur sens n'a été relu par personne, et les autres langues n'ont pas été essayées.
 - Les textes de Wikisource n'ont été comparés à aucune seconde copie.
 - Les réponses de Nour ci-dessus viennent d'une IA simulée ; seuls la recherche, les passages et les contrôles étaient réels.
 - La version d'essai est publiée, mais ce réseau ne permet pas de l'ouvrir d'ici : la lecture des tafsirs par le serveur de Vercel et le refus des livres retirés n'y ont pas été vus fonctionner.
