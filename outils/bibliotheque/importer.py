@@ -4,6 +4,7 @@
   hadith.db            paquet npm « hadith » 1.3.0, data/hadith.db
   quran.db             huggingface.co/datasets/tafsircenter/tafsir-mcp-data
   quranenc/<nom>.zip   quranenc.com/downloads/sqlite/<nom>_mokhtasar.zip, et <nom>.json (réponse de translations/updates)
+  wikisource/<page>.json  ar.wikisource.org, texte et numéro de révision (« / » écrit « __ »)
   recoupe/<nom>.parquet  huggingface.co/datasets/quranlab/hadith, <nom>-ar : seconde base, pour contrôler et pour les avis des savants
 
 Un import interrompu se relance : une édition n'est remplacée qu'une fois entière, et la relancer donne les mêmes octets.
@@ -140,9 +141,15 @@ def hadiths(cle, e, src):
         for o in ordre:
             if o not in faits:
                 titre_chapitre(reste[o])
-    recus = set().union(*(numeros(s[0].split('~')[0]) for s in seg if s[1] == 'h'))
+    revisions = {}
+    if e.get('introduction'):                          # l'introduction du livre, reprise d'une autre source nommée
+        intro, revisions = passages_wiki(src, [e['introduction']], 'l0-')
+        toc[:] = [['المقدمة', 0], *([t, i + len(intro)] for t, i in toc)]
+        sous[:] = [*([s[2], i] for i, s in enumerate(intro) if s[1] == 'k'), *([t, i + len(intro)] for t, i in sous)]
+        seg[:0] = intro
+    recus = set().union(*(numeros(s[0].split('~')[0]) for s in seg if s[1] == 'h'), *({int(n) for n in re.findall(r'(?:^| )\[(\d+)\] ', s[2])} for s in seg if s[0].startswith('l0-')))
     trous = [n for n in range(1, e['attendu'] + 1) if n not in recus]
-    return {'ar': seg}, toc, sous, {**controle(e, src, seg, trous), 'numeros': reprises}
+    return {'ar': seg}, toc, sous, {**controle(e, src, seg, trous), 'numeros': reprises, **({'revisions': revisions} if revisions else {})}
 
 
 def avis(e, src):
@@ -156,6 +163,85 @@ def avis(e, src):
         if l is not None and len(l):
             r[n] = [[g['grader'], g['grade']] for g in l if g['grade']]
     return r
+
+
+ORDRE = 'الأول الثاني الثالث الرابع الخامس السادس السابع الثامن التاسع'.split()
+def types_ibn_salah():
+    """Les 65 catégories, dans l'ordre, telles que Wikisource les nomme"""
+    d = {10: 'العاشر', 20: 'العشرون', 30: 'الثلاثون', 40: 'الأربعون', 50: 'الخمسون', 60: 'الستون'}
+    for n in range(1, 66):
+        u, t = n % 10, n - n % 10
+        nom = d.get(n) or (ORDRE[u - 1] if n < 10 else ('الحادي' if u == 1 else ORDRE[u - 1]) + (' عشر' if t == 10 else ' و' + d[t]))
+        yield 'النوع ' + nom
+
+
+def page_wiki(src, titre):
+    return json.loads((src / 'wikisource' / (titre.replace('/', '__') + '.json')).read_text())
+
+
+def sans_wiki(t):
+    """Retire la mise en page du wiki, jamais un mot du livre. Les renvois de versets notés <ref>[Sourate: 1]</ref> restent, entre crochets."""
+    t = re.sub(r'\[\[(?:تصنيف|ملف):(?:\[\[[^\]]*\]\]|[^\[\]])*\]\]', '', t)
+    t = re.sub(r'<ref[^>]*>(.*?)</ref>', lambda m: ' ' + m[1].strip(), t, flags=re.S)
+    t = re.sub(r'\{\{\s*(?:صل|ص)\s*\}\}', 'ﷺ', t)
+    while re.search(r'\{\{[^{}]*\}\}', t):
+        t = re.sub(r'\{\{[^{}]*\}\}', '', t)
+    t = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', t)
+    t = re.sub(r"</?[a-z][^>]*>|__\S+?__|\'{2,}", '', t)
+    return html.unescape(t)
+
+
+def passages_wiki(src, titres, pre=''):
+    """Un titre = un chapitre ; un passage = un ou plusieurs paragraphes entiers, 500 lettres environ, numéroté dans l'ordre"""
+    seg, n, k, tas, revisions = [], 0, 0, [], {}
+
+    def poser():
+        nonlocal n, tas
+        if tas:
+            n += 1
+            seg.append([f'{pre}{n}', 'i' if pre else 'p', *([' '.join(tas)] if pre else tas)])
+            tas = []
+    for titre in titres:
+        o = page_wiki(src, titre)
+        revisions[titre] = o['revision']
+        for ligne in sans_wiki(o['texte'].lstrip('<')).split('\n'):
+            m = re.fullmatch(r'\s*(=+)(.+?)=+\s*', ligne)
+            x = propre(re.sub(r'^[*#:;]+\s*', '', (m[2] if m else ligne)))
+            if not re.search(r'[\u0621-\u064a]', x):
+                continue
+            if m:
+                poser()
+                k += 1
+                seg.append([f'c{pre}{k}', 'k', x.strip('[] ')])
+            else:
+                tas.append(x)
+                if sum(map(len, tas)) >= 500:
+                    poser()
+        poser()
+    return seg, revisions
+
+
+def corriger_versets(e, seg):
+    """Un verset mal saisi reprend les mots du mushaf ; chaque correction est déclarée dans editions.json et publiée dans l'inventaire"""
+    for faux, juste, _ in e.get('versets_corriges', []):
+        vus = [(s, i) for s in seg for i, x in enumerate(s) if i > 1 and isinstance(x, str) and faux in x]
+        assert len(vus) == 1, (faux, len(vus))
+        s, i = vus[0]
+        s[i] = s[i].replace(faux, juste)
+
+
+def textes(cle, e, src):
+    titres = [e['page']] if 'page' in e else [f"{e['pages']}/{x}" for x in ['المقدمة', *types_ibn_salah()]]
+    seg, revisions = passages_wiki(src, titres)
+    corriger_versets(e, seg)
+    toc = [[s[2], i] for i, s in enumerate(seg) if s[1] == 'k']
+    if not toc or toc[0][1]:
+        toc.insert(0, [e['ar'], 0])
+    # Première et dernière phrases attendues : une page coupée ne passe pas
+    corps = ' '.join(nu(x) for s in seg for x in s[2:])
+    for borne in (e['debut'], e['fin']):
+        assert nu(borne) in corps, (cle, borne)
+    return {'ar': seg}, toc, [], {'trous': [], 'revisions': revisions}
 
 
 def controle(e, src, seg, trous):
@@ -359,11 +445,12 @@ def main():
 
 
 def une(cle, e, src):
-    langues, toc, sous, ctl = (hadiths if 'recueil' in e else tafsir)(cle, e, src)
+    langues, toc, sous, ctl = (hadiths if 'recueil' in e else textes if e['source'] == 'wikisource' else tafsir)(cle, e, src)
     h = ecrire(cle, langues, toc, sous)
-    fichiers = [src / 'hadith.db'] if 'recueil' in e else [src / 'quran.db'] if 'table' in e else [src / 'quran.db', *sorted((src / 'quranenc').glob('*.zip'))]
+    fichiers = [src / 'wikisource' / (t.replace('/', '__') + '.json') for t in ctl.get('revisions', {})]
+    fichiers = [src / 'hadith.db', *fichiers] if 'recueil' in e else fichiers if fichiers else [src / 'quran.db'] if 'table' in e else [src / 'quran.db', *sorted((src / 'quranenc').glob('*.zip'))]
     ref = langues['ar']
-    return {'empreinte': h, 'originaux': {x.name: empreinte(x) for x in fichiers}, 'segments': len(ref), 'unites': sum(s[1] in 'hv' for s in ref), 'sections': len(toc), 'chapitres': len(sous),
+    return {'empreinte': h, 'originaux': {x.name: empreinte(x) for x in fichiers}, 'segments': len(ref), 'unites': sum(s[1] in 'hvp' for s in ref), 'sections': len(toc), 'chapitres': len(sous),
             'caracteres': {l: sum(len(x) for s in seg for x in s[2:] if isinstance(x, str)) for l, seg in langues.items()}, 'controle': ctl}
 
 

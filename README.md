@@ -18,6 +18,7 @@ Sans `SUPABASE_URL`, le bouton « Mon compte » reste caché et les questions re
 Limites réglables (variables Vercel, facultatives) : `LIMIT_ACCOUNT_MONTH` (40), `LIMIT_MINUTE` (6), `LIMIT_GUEST_DAY` (15), `LIMIT_TRANSLATE_DAY` (60), `LIMIT_TOTAL_DAY` (500 demandes, tout le service). Le nombre de questions affiché vient de ce réglage (`api/config.js`), dans toutes les langues. `ALLOWED_ORIGINS` : autres adresses autorisées, séparées par des virgules.
 
 Explications des savants (`LIMIT_SAVANTS_MINUTE` 5, `LIMIT_SAVANTS_DAY` 30 par lecteur, `LIMIT_SAVANTS_TOTAL_DAY` 120) : seules celles qui restent à écrire sont comptées.
+Traduction des livres (`LIMIT_LIVRE_MINUTE` 8, `LIMIT_LIVRE_DAY` 40 par lecteur, `LIMIT_LIVRE_TOTAL_DAY` 300) : `api/livres.js`, seules celles qui restent à écrire sont comptées.
 
 Tests : `node --test`.
 
@@ -63,6 +64,7 @@ Tests : `node --test`.
 - `assets/livres/` : les textes, écrits par `outils/bibliotheque/importer.py` ; sources, droits et retrait d'un texte dans `LISEZMOI.md`. `outils/bibliotheque/inventaire.py` écrit `docs/bibliotheque/`.
 - `api/_livres.js` : passages de tafsir donnés à Nour. `api/livres.js` : retraits et erreurs signalées. `middleware.js` : refuse les fichiers d'un livre retiré.
 - `supabase/009_livres.sql` : signalements, relectures et relecteurs. Pas encore appliquée ; sans elle, un signalement reste sur l'appareil, et l'app le dit. `009_livres_retour.sql` l'annule.
+- `supabase/010_traductions.sql` : traductions des livres déjà écrites, pour ne les payer qu'une fois. Pas encore appliquée ; sans elle, seuls le cache de Vercel et celui de l'appareil les gardent.
 - Adresse d'un passage : `/#livre=sadi/14:7`.
 
 ## Hajj et Omra

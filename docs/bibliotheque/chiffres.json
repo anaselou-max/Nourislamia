@@ -4,13 +4,14 @@
  "noms_differents": 79,
  "references_distinctes": 74,
  "oeuvres_du_catalogue": 71,
- "oeuvres_lisibles_ici": 18,
+ "oeuvres_lisibles_ici": 23,
  "dont_absentes_du_catalogue": [
   "mukhtasar",
   "muyassar"
  ],
  "editions_integrales": [
   "bukhari",
+  "muslim",
   "abudawud",
   "nasai",
   "ibnmajah",
@@ -19,10 +20,14 @@
   "shamail",
   "nawawi",
   "mukhtasar",
-  "muyassar"
+  "muyassar",
+  "nukhba",
+  "ibnsalah",
+  "tahawiyya",
+  "wasitiyya",
+  "tibb"
  ],
  "editions_sans_preface": [
-  "muslim",
   "riyad",
   "sadi",
   "ibnkathir",
@@ -33,7 +38,7 @@
   "tirmidhi",
   "bulugh"
  ],
- "oeuvres_externes": 55,
+ "oeuvres_externes": 50,
  "traductions_publiees": 15,
  "traductions_integrales": 9,
  "traductions_relues_par_nourislamia": 0,
@@ -52,7 +57,7 @@
   "sadi",
   "ibnkathir"
  ],
- "passages": 78800,
+ "passages": 80070,
  "doublons": {
   "ibnkathir": [
    "Tafsir Ibn Kathir",

@@ -16,6 +16,9 @@ Relancer l'outil redonne les mêmes fichiers. Sources, versions et droits : `out
 - Hadiths : paquet npm `hadith` 1.3.0, licence MIT déclarée. Ce dépôt reprend la numérotation de sunnah.com, dont l'accord n'a pas été demandé.
 - Tafsirs : données du Centre Tafsir (`tafsircenter/tafsir-mcp-data`), CC BY 4.0.
 - Al-Mukhtasar et ses traductions : QuranEnc.com, sans modification, version écrite dans chaque fiche.
+- As-Sa'di en russe, turc, indonésien, ourdou et persan : QuranEnc.com. Cinq passages y sont vides, l'app le dit.
+- Nukhba, Ibn as-Salah, at-Tahawiyya, al-Wasitiyya, at-Tibb an-Nabawi (Ibn al-Qayyim) et l'introduction de Muslim : Wikisource en arabe, CC BY-SA 4.0, révisions notées dans `imports.json`. Saisie de contributeurs, sans relecture signalée ; les intertitres peuvent venir d'eux. Leurs « § » sont comptés ici, ce ne sont pas des numéros d'édition.
+- `vues/` : images tirées de la 3D par `outils/bibliotheque/vues.mjs`.
 
 ## Retirer un texte
 `python3 outils/bibliotheque/retirer.py sadi/14:7` (un passage) ou `sadi` (le livre entier), puis publier. La page, la recherche et Nour l'oublient ensemble ; `middleware.js` refuse les fichiers d'un livre retiré.

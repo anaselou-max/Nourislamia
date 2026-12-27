@@ -24,7 +24,8 @@ export async function morceau({ livre, bloc, lot, v }) {
 export async function masquer(l, e) {
   const versets = [], textes = [];
   for (const m of l) {
-    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g === 't' || e.nom === 'Sahih al-Bukhari' }); let r = '', k = 0;
+    if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');       // ces livres citent aussi le Coran entre parenthèses
+    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g !== 'h' || e.nom === 'Sahih al-Bukhari' }); let r = '', k = 0;
     for (const x of c) { versets.push([m.t.slice(x.a, x.b).replace(/[{}]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
     textes.push((r + m.t.slice(k)).replace(/\{(\d+(?:\s*[-،]\s*\d+)*)\}/g, '($1)').replace(/\{/g, '« ').replace(/\}/g, ' »'));       // numéros de versets et paroles du Prophète : des signes que la traduction garde
   }
