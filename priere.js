@@ -65,9 +65,10 @@ export function qibla(lat, lng) {
 const afficher = h => { if (h === null || Number.isNaN(h)) return '--:--'; const m = Math.round(heure(h) * 60) % 1440; return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); };
 
 // AlAdhan quand le réseau répond, gardé un jour dans le navigateur ; sinon le calcul ci-dessus
+const cleHoraires = (lat, lng, jour, { method, asr }) => `pt_${lat.toFixed(3)}_${lng.toFixed(3)}_${method}_${asr}_${jour.a}-${String(jour.m).padStart(2, '0')}-${String(jour.j).padStart(2, '0')}`;
+function gardes(lat, lng, zone, jour, r) { try { const o = JSON.parse(localStorage.getItem(cleHoraires(lat, lng, jour, r))); if (o?.ts && Date.now() - o.ts < 864e5 && (!zone || o.tz === zone)) return o.times; } catch (e) {} return null; }
 async function horaires(lat, lng, zone, jour, { method, asr }) {
-  const cle = `pt_${lat.toFixed(3)}_${lng.toFixed(3)}_${method}_${asr}_${jour.a}-${String(jour.m).padStart(2, '0')}-${String(jour.j).padStart(2, '0')}`;
-  try { const o = JSON.parse(localStorage.getItem(cle)); if (o?.ts && Date.now() - o.ts < 864e5 && (!zone || o.tz === zone)) return o.times; } catch (e) {}
+  const cle = cleHoraires(lat, lng, jour, { method, asr }), deja = gardes(lat, lng, zone, jour, { method, asr }); if (deja) return deja;
   if (!navigator.onLine) return null;
   try {
     const u = `https://api.aladhan.com/v1/timings/${String(jour.j).padStart(2, '0')}-${String(jour.m).padStart(2, '0')}-${jour.a}?latitude=${lat}&longitude=${lng}&method=${METHODES[method]?.api ?? 3}&school=${asr === 'hanafi' ? 1 : 0}${zone ? '&timezonestring=' + encodeURIComponent(zone) : ''}`;
@@ -94,10 +95,16 @@ async function villesDuMonde(q, langue, L) {
 
 // ── ÉCRAN ─────────────────────────────────────────
 // reglages : { method, asr, loc } ; garder(cle) les enregistre
+const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, suivanteDe = (t, h) => ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].find(k => t[k] !== null && t[k] > h) || 'fajr';
+// Pour l'accueil : la même prochaine prière que sur l'écran des horaires, sans aucune demande au réseau. Sans ville choisie, rien.
+export function prochaine({ loc, method, asr }) {
+  if (!loc) return null; const jour = horloge(zoneDe(loc)), t = gardes(loc.lat, loc.lng, zoneDe(loc), jour, { method, asr }) || calculer(loc.lat, loc.lng, jour, method, asr), cle = suivanteDe(t, jour.h);
+  return t[cle] === null ? null : { cle, heure: afficher(t[cle]) };
+}
 export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
   arreter();
   const p = L.priere, dire = (t, v) => N.dire(langue, t, v), ch = s => N.chiffres(langue, s);
-  const zoneDe = l => connueParPlace(l)?.tz || l.tz || null, nomDe = l => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
+  const nomDe = l => (connueParPlace(l) ? L.villes[connueParPlace(l).id] : l.name);      // la ville garde sa place et son fuseau, son nom suit la langue
   const duree = h => N.duree(langue, Math.round(h * 60));
   corps.innerHTML = `<div class="prayer-view"><div class="loc-search"><input type="text" class="loc-input" id="locInput" autocomplete="off" aria-label="${esc(p.locPlaceholder)}" placeholder="${esc(p.locPlaceholder)}" value="${reglages.loc ? esc(nomDe(reglages.loc)) : ''}"><button class="loc-btn" type="button" aria-label="${esc(p.useGeo)}" title="${esc(p.useGeo)}">📍</button></div><div class="loc-results" id="locResults" aria-live="polite"></div><div id="prayerContent">${reglages.loc ? '' : `<div class="prayer-empty">🕌<br>${esc(p.noLoc)}</div><button class="qibla-activate-btn" type="button" data-choisir>${esc(p.choisir)}</button>`}</div></div>`;
   const vue = corps.firstElementChild, champ = vue.querySelector('input'), liste = vue.querySelector('.loc-results'), fond = vue.querySelector('#prayerContent');
@@ -138,7 +145,7 @@ export function ouvrir(corps, { langue, L, reglages, garder, toast }) {
   }
   function peindre(t, enLigne) {
     const zone = zoneDe(reglages.loc), ici = horloge(zone), chezMoi = horloge();
-    const suivante = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].find(k => t[k] !== null && t[k] > ici.h) || 'fajr';
+    const suivante = suivanteDe(t, ici.h);
     fond.querySelector('.prayer-day').innerHTML = `<div class="next-prayer"><div class="src-badge-wrap"><span class="src-badge ${enLigne ? 'online' : 'offline'}">● ${enLigne ? 'AlAdhan' : esc(p.offline)}</span></div>
       <div class="next-label">${esc(p.next)}</div><div class="next-name">${esc(p[suivante])}</div><div class="next-time">${ch(afficher(t[suivante]))}${t[suivante] === null ? '' : ' · ' + esc(dire(p.in, { t: duree(heure(t[suivante] - ici.h)) }))}</div>
       ${ici.decalage !== chezMoi.decalage ? `<div class="next-ici">${esc(dire(p.heure, { v: ch(afficher(ici.h)) }))}</div>` : ''}</div>

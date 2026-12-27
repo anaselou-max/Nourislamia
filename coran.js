@@ -110,6 +110,22 @@ export async function vitrine(hote, options = {}) {
   } catch (e) { finir(); return null; }
 }
 
+// Le livre de l'accueil, fermé sur son étagère. Même règle : l'image fixe, de même cadrage, est déjà affichée dessous.
+export async function accueil(hote, options = {}) {
+  const [m, M] = await Promise.all([import(new URL('assets/livre.js', BASE).href), matieres(), police()]); if (!hote.isConnected || !M.plat || !M.travertin) return null;
+  const relief = document.createElement('canvas'), toile = document.createElement('canvas'), k = 1.4; relief.width = 1000 * k; relief.height = Math.round(COUV * k); reliure(relief.getContext('2d', { alpha: false }), COUV, k, true);
+  toile.setAttribute('aria-hidden', 'true'); hote.append(toile);
+  try { return Object.assign(m.creerAccueil(toile, { relief, matieres: M, HC: COUV, part: (marquePage().p - 1) / (PAGES - 1), pixels: Math.min(devicePixelRatio || 1, 3), ...options }), { toile, nette: () => dalle() }); } catch (e) { toile.remove(); throw e; }
+}
+// Où le lecteur s'est arrêté : page, et verset s'il en avait choisi un
+// La même place, écrite dans la langue du lecteur : « Al-Baqara, verset 255 » ou « Al-Baqara, p. 42 » ; la page est chargée d'avance, le livre s'ouvre sans attendre
+export async function situation(langue, L) {
+  const m = marquePage(); await preparer(langue); await bloc('texte', m.p).catch(() => {});
+  const ici = m.v >= premierDe(m.p) && m.v < premierDe(m.p + 1), r = ici ? m.v : premierDe(m.p), s = sourateDe(r);
+  return { p: m.p, langue, texte: nommer(s, langue).nom + N.virgule(langue) + (ici ? N.dire(langue, L.coran.verset, { a: r - debuts[s - 1] + 1 }) : N.dire(langue, L.coran.abrege, { p: m.p })) };
+}
+export const marquePage = () => { const s = souvenir(); return { p: Math.min(PAGES, Math.max(1, s.p | 0 || 1)), v: Number.isInteger(s.v) ? s.v : -1, lu: !!s.p }; };
+
 // ── ÉDITIONS ── une édition publiée par langue ; le lecteur garde la main sur son choix
 const auteur = (l, langue) => (langueEd(l) === langue && index.traductions[l].local) || index.traductions[l].nom;
 const sensEdition = l => (N.rtl(langueEd(l)) || l === 'nqo' ? 'rtl' : 'ltr');
@@ -219,8 +235,8 @@ function creerPlat(toile, { peindre, H, double, pixels, surChange }) {
 let E = null;                                              // lecteur ouvert
 
 // L : textes de la langue ; ou : « 2:255 » pour ouvrir le livre à ce verset, sa traduction à côté
-export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '', entree: porte }) {
-  if (E) return;
+export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '', direct = false, entree: porte }) {
+  E?.sortie?.(); if (E) return;      // sortie : le livre d'avant finissait de se refermer
   const t = { ...L.coran, fermer: L.fermer, attente: L.attente, panne: L.panne, encore: L.encore }, rtl = N.rtl(langue), rendreLeFocus = porte.focus;
   const dire = (s, v) => N.dire(langue, s, v), chiffre = n => N.chiffres(langue, n), virgule = rtl ? '، ' : langue.startsWith('zh') ? '、' : ', ';
   const garder = souvenir();
@@ -241,10 +257,13 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   function fermer() {
     if (fini) return; fini = true;
     Parcours.retirer(porte.pas); porte.pret(); removeEventListener('keydown', touche, true); observateur?.disconnect(); arretSavants?.abort(); vie?.abort(); son.arreter(); suiveur.arreter();
-    R.classList.remove('vu'); autour.forEach(e => { e.inert = false; }); if (teinte) teinte.content = couleur;
-    setTimeout(() => { livre?.dispose(); R.remove(); E = null; }, 260);
+    autour.forEach(e => { e.inert = false; }); if (teinte) teinte.content = couleur;
+    const partir = () => { livre?.dispose(); R.remove(); if (E?.R === R) E = null; }, depart = direct && livre?.refermer && (livre.ouvert || E.ouvre) && !garder.n && placeAccueil(); dispatchEvent(new Event('nour-lecture'));
+    if (depart) { R.classList.add('sort'); E.sortie = partir; livre.refermer(depart, .62).then(() => { R.classList.remove('vu'); setTimeout(partir, 260); }); }      // le livre se referme là où il était posé, sur l'accueil
+    else { R.classList.remove('vu'); E.sortie = partir; setTimeout(partir, 260); }
     (rendreLeFocus?.getClientRects().length && rendreLeFocus !== document.body ? rendreLeFocus : document.querySelector('.menu-btn'))?.focus?.({ preventScroll: true });
   }
+  const placeAccueil = () => globalThis.nourAccueil?.depart(R.clientWidth, R.clientHeight) || null;
   // « Retour » : le panneau d'avant, puis la page d'avant un saut, puis le livre posé, puis la sortie (parcours commun, index.html)
   let pasLivre = null, pasPanneaux = [], sourdine = false;     // sourdine : l'écran change sans ajouter de pas
   const enSilence = f => { const m = sourdine; sourdine = true; try { return f(); } finally { sourdine = m; } };
@@ -257,7 +276,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   // ── Ossature ──
   async function demarrer() {
     vie?.abort(); vie = new AbortController();
-    R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:var(--ink-2)">${esc(t.attente)}</p>`; R.classList.add('vu');
+    R.innerHTML = `<p class="cr-etat" style="position:absolute;inset:0;display:grid;place-content:center;color:var(--ink-2)">${esc(t.attente)}</p>`; if (!direct) R.classList.add('vu');
     let cible = null;
     try { await preparer(langue); if (ou) { cible = situerPassage(ou).r; page = pageDe(cible); } await Promise.all([bloc('texte', page), document.fonts.load('16px "Readex Pro"')]); } catch (e) { return panne(e); }
     if (fini) return; E.matieres = await matieres();
@@ -283,6 +302,11 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     monter(false); observateur = new ResizeObserver(ajuster); observateur.observe(R);
     E.son = $('.cr-son'); if (E.son) observateur.observe(E.son); gestes($('.cr-scene')); tirer($('.cr-ptete'));
     $('.cr-corps').addEventListener('scroll', suivreLecture, { passive: true });
+    if (direct && cible === null) {                        // depuis l'accueil : pas de seuil, le livre s'ouvre de sa place ; « Retour » y ramène
+      porte.suite.splice(0).filter(Parcours.a).forEach(Parcours.retirer.bind(Parcours)); pasLivre = porte.pas;
+      const depart = garder.n ? null : placeAccueil(), n = garder.o | 0, reprise = marquePage().v; noter({ o: Math.min(n + 1, 9) });
+      const fin = ouvrir(page, depart, n < 3 ? .86 : .64); R.classList.add('vu'); porte.pret(); fin.then(() => reprendreVerset(reprise), () => {}); return;
+    }
     livre.arriver(); porte.pret(); $('[data-cr=ouvrir]').focus({ preventScroll: true });
     const suite = porte.suite.splice(0).filter(Parcours.a);      // page rechargée : le livre se rouvre à la même page
     if (suite[1]) Parcours.retirer(suite[1]); if (suite[0] && cible === null) { pasLivre = suite[0]; pasLivre.defaire = reposerLivre; ouvrir(page); }
@@ -335,7 +359,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     livre?.dispose(); toile?.remove(); mises.clear();
     format = mesurer(); R.classList.toggle('large', format.cote); R.classList.toggle('double', format.double);
     toile = document.createElement('canvas'); toile.setAttribute('aria-hidden', 'true'); $('.cr-scene').append(toile);
-    const options = { peindre, page, H: format.H, HC: COUV, matieres: E.matieres, double: format.double, pixels: Math.min(devicePixelRatio || 1, 3), surChange: tournee };
+    const options = { peindre, page, signet: direct, H: format.H, HC: COUV, matieres: E.matieres, double: format.double, pixels: Math.min(devicePixelRatio || 1, 3), surChange: tournee };
     livre = null;
     try { if (E.creer && !E.plat) livre = E.creer(toile, options); } catch (e) { E.plat = true; const c = document.createElement('canvas'); c.setAttribute('aria-hidden', 'true'); toile.replaceWith(c); toile = c; }
     livre ||= creerPlat(toile, options); if (garder.n) livre.nuit?.(true);
@@ -352,10 +376,16 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     Object.assign(format, f, { H: format.H }); livre.redimensionner(f.l, f.h, marges(f)); placerPanneau(); centrer(); titreVisible();
   }
 
-  async function ouvrir(n = page) {
+  const noterVerset = r => { if (visibles().includes(garder.p)) noter({ p: pageDe(r), v: r }); };      // une citation ouverte en passant ne déplace pas le marque-page
+  // Le verset où l'on s'était arrêté s'éclaire un instant, puis le texte reste seul
+  function reprendreVerset(r) {
+    if (fini || vue || !livre.ouvert || !(r >= 0)) return; const p = pageDe(r), m = mises.get(p); if (!m || !visibles().includes(p)) return;
+    const b = bandes(m, r, r); livre.eclairer(p, b, [r, r]); recentrer(); setTimeout(() => { if (!fini && !vue && choisi < 0 && son.etat.r < 0) livre?.eclairer(0, null); }, 3200);
+  }
+  async function ouvrir(n = page, depart, duree) {
     if (livre.ouvert || E.ouvre === 1) return;
     await assurer(n); if (fini) return;
-    page = n; const l = livre, fin = livre.ouvrir(n); entree(); await fin; if (l === livre) installer();
+    page = n; const l = livre, fin = livre.ouvrir(n, depart, duree); entree(); await fin; if (l === livre) installer();
   }
   const enHaut = () => { if (livre.debord > 2) livre.decaler(-1e4); };       // page plus haute que l'écran : on commence par ses premières lignes
   // Le seuil s'efface et les commandes de lecture apparaissent
@@ -374,7 +404,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   const visibles = () => (livre?.ouvert || E.ouvre ? livre.pages() : [page]);
 
   function tournee() {
-    const v = visibles(); page = v[0]; if (!visite) noter({ p: page }); visite = false; if (v.every(n => arrivee('texte', n))) voisins(page); else assurer(page).catch(() => {});
+    if (fini) return; const v = visibles(); page = v[0]; if (!visite && !v.includes(garder.p)) noter({ p: page, v: -1 }); visite = false; if (v.every(n => arrivee('texte', n))) voisins(page); else assurer(page).catch(() => {});
     if (choisi >= 0) { choisi = -1; livre.eclairer(0, null); }
     const ecoute = son.etat.r; if (ecoute >= 0) { if (conduit) { if (surPage(ecoute)) choisi = ecoute; } else if (!surPage(ecoute)) suivi = false; conduit = false; }
     enHaut(); $('.cr-geste').classList.remove('vu'); situer(); if (vue === 'traduire') traduction(); else if (vue === 'savants') { $('.cr-chips')?.remove(); $('.cr-corps').insertAdjacentHTML('afterbegin', puces(E.savant)); }
@@ -404,7 +434,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   function gestes(z) {
     let q = null;
     z.addEventListener('touchstart', e => { if (e.cancelable) e.preventDefault(); }, { passive: false });      // évite le « retour » du navigateur au bord de l'écran
-    z.addEventListener('pointerdown', e => { if (e.button || q) return; try { z.setPointerCapture(e.pointerId); } catch (x) {} q = { id: e.pointerId, x0: e.clientX, y0: e.clientY, x: e.clientX, t: e.timeStamp, t0: e.timeStamp, v: 0, axe: '', d: livre.decalage }; if (livre.ouvert) livre.effleurer(e.clientX, e.clientY); });
+    z.addEventListener('pointerdown', e => { if (e.button || q) return; livre.achever?.(); try { z.setPointerCapture(e.pointerId); } catch (x) {} q = { id: e.pointerId, x0: e.clientX, y0: e.clientY, x: e.clientX, t: e.timeStamp, t0: e.timeStamp, v: 0, axe: '', d: livre.decalage }; if (livre.ouvert) livre.effleurer(e.clientX, e.clientY); });
     z.addEventListener('pointermove', e => {
       if (!q) { if (e.pointerType === 'mouse' && !livre.ouvert) livre.regarder(e.clientX / format.l * 2 - 1, e.clientY / format.h * 2 - 1); return; }
       if (e.pointerId !== q.id) return;
@@ -543,7 +573,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   // Le verset lu dans la traduction s'éclaire sur la page arabe
   function choisir(r, defiler) {
     const p = visibles().find(n => r >= premierDe(n) && r < premierDe(n + 1)), m = mises.get(p); if (!p || !m) return;
-    choisi = r;
+    choisi = r; noterVerset(r);
     if (vue !== 'traduire') { if (vue === 'savants' && !format.cote) return; panneau('traduire'); return; }
     R.querySelectorAll('.cr-v.on').forEach(e => e.classList.remove('on')); const a = article(r), l = plage(r); a?.classList.add('on');
     if (a && defiler) { const c = $('.cr-corps'); muet = performance.now() + 700; c.scrollTo({ top: a.offsetTop - (c.clientHeight - cache - sousSon()) * .12, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
@@ -650,7 +680,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
   // Le verset entendu s'éclaire sur la page, sans ouvrir la traduction
   function eclairerPage(r, essai = 0) {
     if (fini || vue || r !== son.etat.r) return; const p = pageDe(r), m = mises.get(p); if (!m || !visibles().includes(p)) { if (essai < 8) setTimeout(eclairerPage, 200, r, essai + 1); return; }
-    choisi = r; livre.eclairer(p, bandes(m, r, r), [r, r]); recentrer();
+    choisi = r; noterVerset(r); livre.eclairer(p, bandes(m, r, r), [r, r]); recentrer();
   }
   async function accompagner(r) {
     if (surPage(r)) { if (vue === 'traduire') article(r) && choisir(r, true); else if (!vue) eclairerPage(r); return; }

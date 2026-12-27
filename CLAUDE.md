@@ -137,6 +137,10 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 
 ## Direction artistique
 - Les neuf thèmes de l'accueil : deux colonnes sur téléphone, trois fois trois au-delà. Ni mot coupé ni case vide, dans aucune langue.
+- « La Maison de la Lumière » (demande du 27/12/2026, en version d'essai, pas encore en ligne) : sur l'accueil, le vrai Coran vert, de trois quarts sur une étagère de travertin scellée dans le mur, à la place du moucharabieh. Un seul bouton, « Lire le Coran » ou « Reprendre ma lecture » avec la sourate et le verset, puis la prochaine prière (rien n'est demandé au réseau ; sans ville choisie : « Qibla · Horaires »). Rien d'autre n'a été retiré.
+- Ce livre est celui du lecteur (`creerAccueil`, `scene/livre.js`) : mêmes pièces, même cuir, même lumière. Toucher le livre l'ouvre depuis sa place exacte (`depart`), à la page gardée, sans seuil ; un second geste termine l'ouverture ; « Retour » le referme sur l'étagère. Le menu « Le Coran » garde son livre posé, inchangé et sans signet.
+- Le signet de soie est vert, comme le bouton, et sort du bloc à la hauteur de la page gardée. `nour_coran` garde aussi le verset (`v`) ; une citation ouverte en passant ne le déplace pas.
+- Images fixes `assets/livre/accueil*.webp` tirées de la 3D par `outils/coran/accueil.mjs` : à refaire après tout changement de `creerAccueil` ou de la couverture. Suite prévue après son accord : les autres rubriques, une par une.
 - Page d'accueil simple et fluide, jamais chargée : la basmala, le hadith et le second champ de question ont été retirés à la demande. Le seul champ est celui du bas, toujours visible.
 - Les titres de thèmes de l'accueil sont grands et sans icône, pour se distinguer des questions qui, elles, ont une icône.
 - La langue se choisit par un bouton en haut de la page, à l'opposé du menu, jamais dans la colonne. Pas de drapeaux : chaque langue est écrite dans sa langue, avec son nom traduit à côté.

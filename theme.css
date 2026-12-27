@@ -302,26 +302,28 @@ body .acc-btn:hover{background:var(--stone)}
 /* ═══ ACCUEIL ═══════════════════════════════════ */
 .msgs-wrap{flex:1;scroll-padding-block:12px;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth}
 .welcome{animation:fadeUp .5s ease both}
-.stage{
-  --decor:clamp(104px,24vh,240px);
-  --decor:clamp(104px,24svh,240px);
-  position:relative;isolation:isolate;padding-top:calc(var(--decor) + var(--snap,0px))
-}
-/* Le relief se dissipe vers le fond avant d'atteindre le titre */
-.stage-still{
-  position:absolute;inset:0 0 auto;width:100%;height:calc(var(--decor) + var(--snap,0px) + 14px);display:block;overflow:hidden;
-  -webkit-mask:linear-gradient(#000 38%,rgba(0,0,0,.55) 68%,transparent);mask:linear-gradient(#000 38%,rgba(0,0,0,.55) 68%,transparent)
-}
-.stage-still img,.stage-3d{position:absolute;inset:0;width:100%;height:100%;display:block}
-.stage-still img{object-fit:cover}
-.stage-3d{opacity:0;transition:opacity .9s ease}
-.stage-3d.on{opacity:1}
-.stage-text{position:relative;z-index:1;padding:4px 20px 0}
+/* Le Coran, posé sur son étagère de travertin ; le mur est celui de la page (scene/livre.js, creerAccueil) */
+.etagere{position:relative;height:calc(var(--etagere) + var(--snap,0px));overflow:hidden;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.stage{--etagere:clamp(168px,33vh,340px);--etagere:clamp(168px,33svh,340px);position:relative}
+.etagere img,.etagere canvas{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.etagere canvas{opacity:0;transition:opacity .35s}
+.etagere.vif canvas{opacity:1}
+.etagere.vif img{opacity:0;transition:opacity .2s .35s}
+.seuil{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:12px}
+.seuil-lire{display:grid;gap:1px;flex:0 1 340px;min-width:min(100%,250px);min-height:60px;padding:9px 20px 10px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent);text-align:start;line-height:1.35;transition:background .15s,transform .15s}
+.seuil-lire strong{font-size:1.06rem;font-weight:500}
+.seuil-lire span{font-size:.86rem;min-height:1.35em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seuil-lire:active,.etagere:active~.stage-text .seuil-lire{background:var(--accent-d);transform:scale(.985)}
+.seuil-priere{min-height:44px;padding:6px 0;border:0;background:none;color:var(--noir);font-size:.95rem;text-align:start}
+.seuil-priere span{text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:4px}
+.seuil-priere strong{font-weight:550;white-space:nowrap}
+@media(hover:hover){.seuil-lire:hover{background:var(--accent-d)}.seuil-priere:hover span{text-decoration-color:currentColor}}
+.stage-text{position:relative;z-index:1;padding:12px 20px 0}
 .stage-text>*{max-width:720px;margin-inline:auto}
 /* Réservé au grand titre de l'accueil : la taille suit l'écran, et aussi le réglage de texte de l'appareil */
 .annonce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .modal-title:focus{outline:0}
-.w-brand{font:normal 400 clamp(2.6rem,1rem + 9.3vw,5.1rem)/1.05 'Nour Titre',Georgia,serif;letter-spacing:normal;color:#243F37;-webkit-text-stroke:.007em #243F37;margin-bottom:12px}
+.w-brand{font:normal 400 min(clamp(2.6rem,1rem + 9.3vw,5.1rem),13.6vw)/1.05 'Nour Titre',Georgia,serif;letter-spacing:normal;color:#243F37;-webkit-text-stroke:.007em #243F37;margin-bottom:12px}
 .w-ar{font-family:var(--read);font-size:1.05rem;line-height:1.9;color:var(--noir);margin-top:4px}
 
 /* Sans fond : il recouvrirait les signes placés sous la dernière ligne arabe */
@@ -646,7 +648,9 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .sas strong{font:500 1.5rem/1.3 var(--kufi);word-spacing:var(--gap)}
 .sas span{color:var(--ink-2)}
 .sas .nr span{color:inherit}
-.sas-coran,.sas-rites{background:#E9E4D9}
+.sas.direct{background:none;animation:none}
+.sas.direct>*{animation:fadeUp .2s .45s both}
+.sas-coran:not(.direct),.sas-rites{background:#E9E4D9}
 .sas-imam{background:url(assets/imam/photos/mosquee-leger.webp) 60% 40%/cover,#E9E1D3}
 .sas-imam>div{align-self:end;margin-bottom:12vh;padding:20px 34px;border-radius:24px;background:rgba(255,254,252,.86)}
 @media(orientation:landscape){.sas-imam{background-image:url(assets/imam/photos/mosquee-large-leger.webp)}}
@@ -681,8 +685,18 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 @media(min-width:769px){
   .sheet,.stage-text{padding-inline:40px}
 }
+/* Grand écran : le texte et le livre côte à côte */
+@media(min-width:1000px) and (min-height:481px){
+  .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:center;gap:16px;max-width:1060px;margin-inline:auto;padding:0 40px}
+  .stage-text{grid-row:1;padding:0}
+  .stage-text .w-brand{font-size:clamp(3rem,4.4vw,4.2rem)}
+  .etagere{grid-column:2;height:auto;aspect-ratio:1.5;max-height:56vh;width:100%}
+  .sheet>*{max-width:980px}
+}
 @media(max-height:480px){
-  .stage{--decor:72px}
+  .stage{--etagere:150px}
+  .stage .w-brand{font-size:2.3rem;margin-bottom:4px}
+  @media(min-width:600px){.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.stage-text{grid-row:1;padding-top:0}.etagere{grid-column:2;height:min(210px,54vh)}.seuil{margin-top:6px}}
   .input-foot{display:none}
 }
 @media(prefers-reduced-motion:reduce){
