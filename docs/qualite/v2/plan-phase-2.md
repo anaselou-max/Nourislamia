@@ -13,7 +13,7 @@ Texte conservé dans l'app, « complet » au sens du registre : aucune partie ma
 | Al-Muwafaqat | ash-Shatibi | malikite, méthode | complet | 1 313 |
 | Al-Umm | ash-Shafi'i | chafi'ite | complet | 7 050 |
 | Ar-Risala | ash-Shafi'i | chafi'ite, méthode | complet | 457 |
-| Al-Mughni | Ibn Qudama | hanbalite, droit comparé | **des tomes manquent** | 6 278 |
+| Al-Mughni | Ibn Qudama | hanbalite, droit comparé | **incomplet : 32 parties absentes sur 74** | 6 278 |
 | Al-Muhalla | Ibn Hazm | zahirite | complet | 8 625 |
 | I'lam al-Muwaqqi'in | Ibn al-Qayyim | hanbalite, méthode | complet | 2 883 |
 | Majmu' al-Fatawa | Ibn Taymiyya | hanbalite, avis | complet | 22 761 |
