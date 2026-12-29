@@ -85,6 +85,13 @@ test('sujet sensible : jamais de verdict, un renvoi vers un savant dans chaque l
   const { orienter } = await import('../api/_sensible.js'); for (const l of LANGUES) { const p = (await textes(l)).livre.savant; assert.ok((await orienter('…', l)).endsWith(p), l); assert.equal(await orienter(p, l), p, l); } const { sujetSensible } = await import('../api/_sensible.js'); for (const x of Object.values(q)) assert.equal(sujetSensible(x), 'divorce'); assert.equal(sujetSensible('Que dit le Coran de la patience ?', 'personnel'), 'personnel'); assert.equal(sujetSensible(q.fr, ''), 'divorce');
 });
 
+test('Espace Imam : une attribution sans preuve demande un regard ; un prêche juste n\'en reçoit aucun', async () => {
+  const { resoudre } = await import('../api/_imam.js'), T = x => ({ k: 'texte', x }), p = corps => ({ lang: 'fr', corps }), refs = (await resoudre([{ k: 'v', ref: '2:183' }, { k: 'h', ref: 'bukhari:13' }], 'fr')).refs;
+  const juste = p({ intro: [T('Mes frères, mes sœurs, prenons soin les uns des autres.'), T('Allah dit :'), { k: 'v', ref: '2:183' }, T('Ce verset nous appelle au jeûne.')], preuves: [T('Le Prophète ﷺ a dit :'), { k: 'h', ref: 'bukhari:13', sens: 'x' }, T('Il nous enseigne ici à aimer pour les autres ce que nous aimons pour nous.')] }); assert.deepEqual(await V.controlerPreche(juste, refs), []);
+  const l = await V.controlerPreche(p({ intro: [T('Tous les savants sont unanimes : le café est interdit.')], preuves: [T('Selon l\'imam an-Nawawi, il faut dormir tôt.')], lecons: [T('Soyons patients.')] }), {}); assert.deepEqual(l.map(x => [x.partie, x.gravite, x.code]), [['intro', 'verifier', 'paroleLibre'], ['preuves', 'verifier', 'paroleLibre']]);
+  assert.deepEqual(await V.controlerPreche(p({ intro: [T('Tous les savants sont unanimes.')] }), {}, [{ code: 'paroleLibre', partie: 'intro', extrait: 'Tous les savants sont unanimes.' }]), []);
+});
+
 // ── MESURES ET COÛTS ──
 test('une mesure ne contient que des nombres et des noms techniques, jamais la question ni la réponse', async () => {
   role.reponse = () => flux(BONNE); await demander({ messages: [{ role: 'user', content: 'ZEBRE Karim karim@x.test divorce' }] }); const l = JSON.parse(lignes.find(x => x.startsWith('[mesure]')).slice(9)); assert.deepEqual(Object.keys(l).sort(), [...CHAMPS].sort());

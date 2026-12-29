@@ -228,6 +228,18 @@ ${A.U.filter(refusee).map(u => `- « ${u.t.trim().slice(0, 300)} » : ${[...u.fa
 
 Réécris la réponse entière, avec les mêmes règles. Retire chaque affirmation que les textes ne prouvent pas, ou ramène-la à ce qu'ils disent exactement, avec son repère. N'ajoute aucune affirmation nouvelle sans repère. Si la question reste sans preuve, dis-le simplement et renvoie vers un savant. Ne parle pas de ce contrôle et n'écris rien avant ni après la réponse.`;
 
+// ── ESPACE IMAM ── les mêmes règles d'attribution, partie par partie. L'imam décide : ces points demandent un regard, ils n'effacent rien.
+const POUR_IMAM = new Set(['prophete', 'parole', 'compagnon', 'savant', 'savants', 'ecole', 'consensus', 'isnad', 'suite']);
+export async function controlerPreche(p, refs, deja = []) {
+  const vus = new Set(deja.filter(x => x.code === 'paroleLibre').map(x => x.partie + x.extrait)), l = [], hadiths = new Map(Object.values(refs).filter(r => r.i).map(h => [h.i, h]));
+  for (const [s, blocs] of Object.entries(p.corps)) {
+    const lignes = blocs.map(b => (b.k === 'texte' ? b.x.replace(/\s*\n\s*/g, ' ') : b.k === 'v' ? `[[${b.ref}]]` : b.k === 'h' ? `[[h:${b.ref}]]` : '')), A = await analyser(lignes.join('\n'), { lang: p.lang, hadiths });
+    // Une invocation contrôlée de l'app est une source, comme un verset ou un hadith
+    blocs.forEach((b, k) => { if (b.k !== 'texte' || [blocs[k + 1], blocs[k - 1]].some(x => x?.k === 'd')) return; const u = A.U.find(u => u.l === k && u.fautes.some(f => POUR_IMAM.has(f.code))), cle = s + b.x.slice(0, 240); if (u && !vus.has(cle)) { vus.add(cle); l.push({ code: 'paroleLibre', gravite: 'verifier', partie: s, extrait: u.t.trim().slice(0, 240) }); } });
+  }
+  return l;
+}
+
 // ── ENSEMBLE ── texte proposé → contrôle → une correction au plus, recontrôlée → texte publiable. Une panne du contrôle est une erreur : rien n'est publié.
 // corriger(message) rend le nouveau texte ; reste() dit combien d'appels sont encore permis
 export async function verifier(texte, C, { corriger, reste = () => 0, signal, note = () => {} } = {}) {

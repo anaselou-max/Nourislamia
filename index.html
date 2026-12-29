@@ -800,6 +800,8 @@ function addLoader(){
   d.innerHTML=`<div class="m-av"><div class="nour-logo" role="img" aria-label="Nour Islamia"></div></div><div class="m-ai-inner"><div class="m-ai-b"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>`;
   msgs.appendChild(d);scrollBot();
 }
+// Dit ce qui se fait vraiment, à côté des trois points
+function etapeLoader(e){ const z=$('loader')?.querySelector('.m-ai-b'), t=L.etapes[e]; if(!z||!t) return; let s=z.querySelector('.m-etape'); if(!s){ s=document.createElement('span');s.className='m-etape';z.appendChild(s); } s.textContent=t; $('annonce').textContent=t; }
 function rmLoader(){const l=$('loader');if(l)l.remove()}
 function addErr(msg){
   const d=document.createElement('div');d.className='m-ai m-err';
@@ -816,15 +818,15 @@ async function apiHeaders(){
   return h;
 }
 // Lit la réponse au fil de son écriture. Rend { texte, usage } ; une erreur du serveur porte son message.
-async function demander(corps, avance){
+async function demander(corps, avance, etape){
   const body=new Blob([JSON.stringify(corps)]);          // keepalive : la réponse arrive même si l'on change d'app ; refusé au-delà de 64 Ko
   const res=await fetch('/api/chat',{method:'POST',headers:await apiHeaders(),body,keepalive:body.size<6e4});
   if(!res.ok||(res.headers.get('content-type')||'').includes('application/json')){
     const data=await res.json().catch(()=>({}));
     throw {dire:(data.error&&data.error.message)||L.compte.eOther};
   }
-  let texte='',buf='';const usage={input_tokens:0,output_tokens:0},reader=res.body.getReader(),decoder=new TextDecoder();
-  avance('');
+  let texte='',buf='';const usage={input_tokens:0,output_tokens:0},reader=res.body.getReader(),decoder=new TextDecoder();let faute='';
+  if(!etape) avance('');
   while(true){
     const {done,value}=await reader.read();
     if(done)break;
@@ -837,6 +839,8 @@ async function demander(corps, avance){
       try{
         const ev=JSON.parse(payload);
         if(ev.type==='content_block_delta'&&ev.delta&&ev.delta.text){texte+=ev.delta.text;avance(texte);}
+        else if(ev.type==='nour_etape'){ if(etape) etape(ev.etape); }
+        else if(ev.type==='nour_erreur')faute=ev.message||L.serveur.panne;
         else if(ev.type==='message_start'&&ev.message&&ev.message.usage)usage.input_tokens=ev.message.usage.input_tokens||0;
         else if(ev.type==='message_delta'){
           if(ev.usage)usage.output_tokens=ev.usage.output_tokens||0;
@@ -845,6 +849,8 @@ async function demander(corps, avance){
       }catch(err){}
     }
   }
+  if(faute) throw {dire:faute};
+  if(corps.mode==='chat'&&!usage.stop_reason) throw {dire:L.compte.eNet};      // coupée en route : une réponse incomplète ne se garde pas
   return {texte,usage};
 }
 async function send(){
@@ -862,19 +868,19 @@ async function send(){
   let d=null;
   try{
     const b={q,r:'',l:lang,t:Date.now(),tr:{},encours:true};
-    const {texte,usage}=await demander({mode:'chat',lang,rubrique,versets:1,messages:APP.hist.slice(-8)},t=>{
+    const {texte,usage}=await demander({mode:'chat',lang,rubrique,versets:1,etapes:1,messages:APP.hist.slice(-8)},t=>{
       if(!d){rmLoader();d=addAI(b);}
-      b.r=t;ecrireBulle(d);scrollBot();
-    });
+      b.r=t;ecrireBulle(d);
+    },etapeLoader);
     b.encours=false;b.usage=usage;
-    ecrireBulle(d);habillerBulle(d);scrollBot();
+    ecrireBulle(d);habillerBulle(d);d.scrollIntoView({block:'start'});      // elle arrive entière : la lecture commence en haut
     notifyDone(texte);$('annonce').textContent=L.prete;
     APP.hist.push({role:'assistant',content:texte});
     garderReponse(b);
     APP.tokens+=(usage.input_tokens||0)+(usage.output_tokens||0);
     APP.exch++;
     compteur();
-  }catch(e){rmLoader();addErr(e.dire||L.compte.eNet);$('annonce').textContent=e.dire||L.compte.eNet;}
+  }catch(e){rmLoader();if(d)d.remove();APP.hist.pop();addErr(e.dire||L.compte.eNet);$('annonce').textContent=e.dire||L.compte.eNet;}
   APP.busy=false;sendBtn.disabled=false;qi.focus();
 }
 

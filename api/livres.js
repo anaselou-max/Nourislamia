@@ -5,6 +5,8 @@ import { regles, prendre, rendre, base } from './_quota.js';
 import { origineAdmise, lectureAdmise, compte } from './_acces.js';
 import { laisserPasser } from './_livres.js';
 import { morceau, connue, traduire } from './_traduire.js';
+import { mesurer } from './_mesures.js';
+import { plafondAtteint } from './_couts.js';
 
 const REF = /^[\w:~,-]{1,24}$/;
 export function controler(b, editions) {
@@ -22,8 +24,9 @@ async function traduction(req, res, p, refuser) {
   const deja = await connue(q); if (deja) return rendu(deja);
   if (!lectureAdmise(req)) return refuser(403, 'origine');
   if (!process.env.ANTHROPIC_API_KEY) return refuser(503, 'panne');
+  if (await plafondAtteint()) return refuser(503, 'total');
   liste = regles({ mode: 'livre', ip: ip(req) }); const limite = await prendre(liste); if (limite) return refuser(limite === 'total' ? 503 : 429, limite);
-  try { return rendu(await traduire(q, m)); }
+  try { return rendu(await mesurer({ mode: 'livre', langue: q.langue }, async s => { const r = await traduire(q, m); await s.finir('fait'); return r; })); }
   catch (e) { console.error('[livres] traduction', e.message); if (process.env.SUPABASE_SECRET_KEY) await rendre(e.gratuit ? liste : liste.filter(r => r.nom === 'jour')); return refuser(502, 'panne'); }
 }
 export default async function handler(req, res) {
