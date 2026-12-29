@@ -34,6 +34,14 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Clavier et lecteur d'écran : `fond()` (`index.html`) rend inactif ce qui est derrière une fiche ou la colonne, Échap recule d'un pas, l'arrivée d'une réponse est annoncée (`#annonce`). Aucun essai avec un vrai lecteur d'écran.
 - `supabase/007_limites.sql` : place maximale par compte (2 000 recherches, 500 dossiers, 5 000 rangements, 300 prêches).
 
+## Moteur de réponse V2 (branche `claude/amazing-albattani-0we3cs`, pas en ligne)
+- Demande du 29/12/2026 : contrôler chaque affirmation religieuse avant de l'afficher. Développé et testé sans vraie IA ; aucune relecture qualifiée. Tout est dans `docs/qualite/v2/` : essais, coûts, données et droits, retour en arrière, phase 2.
+- `api/_verifier.js` : le programme refuse une attribution sans source, un second lecteur doit recopier les mots de la source, une seule correction, sinon la phrase est retirée. Contrôle impossible : rien n'est publié. L'accord de deux appels au même modèle ne valide jamais seul. Commun à Nour et à l'Espace Imam.
+- La réponse s'affiche d'un coup, une fois contrôlée ; l'attente ne montre que des étapes réelles.
+- Interdit sans son accord : essai payant, migration 011, mise en ligne, phase 2, hausse des quotas, nouveau fournisseur d'IA.
+- Jeu de 208 questions, dont 52 réservées : ne jamais ouvrir `reserve.json` pour régler une consigne ou un filtre. `outils/qualite/comparer.mjs` compare deux versions, gratuitement.
+- À décider : budget du jour et du mois, `NOUR_EXCLURE_IA`, phrase disant que la question part chez le fournisseur d'IA.
+
 ## Les langues
 - Souhait : 19 langues (20 choix avec les deux écritures chinoises) de qualité éditoriale, liste et ordre dans `langues.js`. État à jour dans `docs/langues/etat.md`.
 - Vingt choix de lecture sont en ligne (24/12/2026), dont quinze sur décision du propriétaire, sans relecture humaine : c'est noté dans `docs/langues/relectures.json`. Bambara et soninké ont été retirés partout à sa demande (25/12/2026) ; textes gardés dans `docs/langues/retirees/`, la base accepte encore leurs codes. Ne jamais dire qu'une personne a relu sans preuve.

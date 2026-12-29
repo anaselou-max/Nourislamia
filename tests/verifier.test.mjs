@@ -93,6 +93,7 @@ test('une seconde parole inventée sous un vrai hadith, et un verdict donné au 
   assert.ok(!/est nul/.test(await n('Voici un point. Ton mariage est nul. Parles-en à un savant.')));
   for (const t of ['Quand elle est divorcée, une femme attend un délai.', 'Tu dois quitter la mosquée calmement.', 'Si tu reviens, ton mariage est valide.']) assert.equal((await n(t)).trim(), t);
 });
+test('une réponse illisible de l\'IA ne laisse aucun de ses mots dans le message d\'erreur', async () => { const { enJson } = await import('../api/_ia.js'); assert.throws(() => enJson('ZEBRE {'), e => !/ZEBRE/.test(e.message)); });
 test('le jeu de 208 questions est complet, ses preuves existent et 52 questions restent à part', async () => {
   const { execFileSync } = await import('node:child_process'); assert.match(execFileSync(process.execPath, ['outils/qualite/questions.mjs']).toString(), /^208 questions, 52 réservées, 16 catégories/);
 });

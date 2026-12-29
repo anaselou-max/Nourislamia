@@ -4,7 +4,7 @@ import { consignes, RUBRIQUES, VERSION } from './_consignes.js';
 import { admise, message, textes } from './_langues.js';
 import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
-import { ia, entier } from './_ia.js';
+import { ia, entier, enJson } from './_ia.js';
 import { laisserPasser, passages, fichesLivres, connusLivres, versetExiste } from './_livres.js';
 import { chercher, rassembler, connus, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
 import { mesurer } from './_mesures.js';
@@ -129,7 +129,7 @@ export default async function handler(req, res) {
       const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop();
       for (const x of l) {
         if (!x.startsWith('data:')) continue;
-        const e = JSON.parse(x.slice(5));
+        const e = enJson(x.slice(5));
         if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') dire(await b.ajouter(await a.ajouter(e.delta.text))); }
         else if (e.type === 'message_start') ecrire({ type: e.type, message: { usage: e.message?.usage } });
         else if (e.type === 'message_delta') { dire(await b.ajouter(await a.finir()) + await b.finir()); ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }

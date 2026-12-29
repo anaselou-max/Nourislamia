@@ -4,7 +4,7 @@ export const MODELE = 'claude-sonnet-5-6';
 
 const evenements = async function* (flux) {
   const dec = new TextDecoder(); let reste = '';
-  for await (const m of flux) { const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop(); for (const x of l) if (x.startsWith('data:')) yield JSON.parse(x.slice(5)); }
+  for await (const m of flux) { const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop(); for (const x of l) if (x.startsWith('data:')) yield enJson(x.slice(5)); }
 };
 // Laisse passer le flux tel quel et note, au passage, le modèle servi et les jetons
 async function* surveiller(flux, note) {
@@ -28,6 +28,8 @@ export async function ia(corps, signal, role = 'reponse') {
   return note ? surveiller(r.body, note) : r.body;
 }
 // Le texte au fil de l'écriture ; une réponse coupée ou refusée est une erreur
+// Le message d'erreur de JSON.parse recopie un morceau du texte lu : il finirait dans les journaux
+export const enJson = t => { try { return JSON.parse(t); } catch (e) { throw new Error('réponse illisible'); } };
 export async function* ecrit(flux) {
   let motif = '';
   for await (const e of evenements(flux)) {
@@ -45,5 +47,5 @@ export async function entier(flux) {
 export const objet = proprietes => ({ type: 'object', additionalProperties: false, required: Object.keys(proprietes), properties: proprietes }), CHAINE = { type: 'string' }, LISTE = { type: 'array', items: CHAINE };
 export async function structure(corps, schema, signal, role = 'structure') {
   let t = ''; for await (const x of ecrit(await ia({ ...corps, output_config: { effort: 'low', ...corps.output_config, format: { type: 'json_schema', schema } } }, signal, role))) t += x;
-  return JSON.parse(t);
+  return enJson(t);
 }
