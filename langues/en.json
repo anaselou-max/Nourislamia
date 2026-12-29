@@ -1,5 +1,5 @@
 {
-  "livre": {"lire": "Read in the book", "sansPreuve": "I did not find a verifiable reference for this statement in the library.", "savant": "This answer helps you understand; it does not settle your situation. Explain the facts to a qualified scholar."},
+  "livre": {"lire": "Read in the book", "sansPreuve": "I did not find a verifiable reference for this statement in the library.", "points": "Some points in this answer could not be verified and were removed.", "savant": "This answer helps you understand; it does not settle your situation. Explain the facts to a qualified scholar."},
  "etapes": {"analyse": "Analysing the question", "sources": "Searching the sources", "preparation": "Preparing the answer", "verification": "Checking the references"},
  "new": "New conversation",
  "langL": "Language",

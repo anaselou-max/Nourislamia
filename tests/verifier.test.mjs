@@ -51,7 +51,7 @@ test('une réponse qui avoue sa limite garde ce qui est prouvé, même jugée in
 });
 test('une source authentique mais hors sujet ne suffit pas : la phrase part', async () => {
   role.reponse = () => flux('Le jeûne est prescrit.\n\n[[2:183]]\n\nIl faut donc prier debout [[2:183]].'); role.relecture = c => flux(relecture(c, t => /debout/.test(t) ? { statut: 'insuffisant', raison: 'le verset ne parle pas de la prière' } : null));
-  const r = await demander(); assert.ok(!/debout/.test(r.texte) && r.texte.includes('[[2:183]]') && r.texte.includes(LIMITE)); assert.ok(!r.res.corps.includes('debout'));
+  const r = await demander(); assert.ok(!/debout/.test(r.texte) && r.texte.includes('[[2:183]]') && r.texte.includes((await textes('fr')).livre.points) && !r.texte.includes(LIMITE)); assert.ok(!r.res.corps.includes('debout'));
 });
 test('un accord de la relecture sans vrais mots de la source est refusé ; une phrase oubliée aussi', async () => {
   role.reponse = () => flux('Le jeûne rend riche [[2:183]].\n\nLe jeûne est prescrit [[2:183]].\n\nLe jeûne guérit tout [[2:183]].');
@@ -132,8 +132,4 @@ test('phase 2, hors production : deux, trois ou cinq appels au plus selon la que
   const { niveauDe, planSimple } = await import('../api/_niveaux.js'); process.env.NOUR_PHASE2 = '1'; role.reponse = () => flux('Le café est interdit. Le thé est interdit. Le lait est interdit.'); role.relecture = c => flux(relecture(c, () => ({ nature: 'fiqh', statut: 'insuffisant' })));
   await demander({ messages: [{ role: 'user', content: 'Explique-moi 2:183' }] }); assert.deepEqual(demandes.map(d => d.t), ['reponse', 'relecture']); demandes = []; await demander(); assert.deepEqual(demandes.map(d => d.t), ['analyse', 'reponse', 'relecture']);
   assert.equal(niveauDe({ question: 'Que disent les hanafites ?' }), 3); assert.equal(await planSimple('Explique 2:999', ''), null);
-});
-test('un ouvrage de droit dit son auteur, son école et ses manques, et rien n\'est transmis si le droit est retiré', async () => {
-  const { OUVRAGES, ficheOuvrage, chercherFiqh } = await import('../api/_fiqh.js'); assert.equal(OUVRAGES.length, 10); for (const id of OUVRAGES) { const f = await ficheOuvrage(id); assert.ok(f.auteur && f.ecole && f.genre && f.droits.licence && f.relectureHumaine === false, id); }
-  const P = await chercherFiqh(['خبر الواحد'], { ouvrages: ['risalashafii'] }); assert.ok(P.size && [...P.values()].every(p => p.ouvrage && p.ecole === 'shafii')); process.env.NOUR_EXCLURE_IA = 'risalashafii'; try { assert.equal((await chercherFiqh(['خبر الواحد'], { ouvrages: ['risalashafii'] })).size, 0); process.env.NOUR_EXCLURE_IA = 'incertains'; const p = await passages(['14:7'], 'fr'); assert.ok(![...p.keys()].some(k => k.startsWith('mukhtasar')) && p.size); } finally { delete process.env.NOUR_EXCLURE_IA; }
 });

@@ -3,7 +3,7 @@
 import { N, lire, textes } from './_langues.js';
 
 // À changer à chaque modification d'une consigne : les mesures disent avec quelle version une réponse a été écrite
-export const VERSION = 'v2-2026-12-29';
+export const VERSION = 'v3-2026-12-29';
 
 export const RUBRIQUES = ['coran', 'sira', 'anbiya', 'hadith', 'fiqh', 'aqida', 'akhlaq', 'tibb', 'isnad'];
 
@@ -105,7 +105,7 @@ ${REPONSE[c]}
   };
 }
 
-export async function consignes(mode, lang, { rubrique = '', hadiths = '', livres = '', sensible = '' } = {}) {
+export async function consignes(mode, lang, { rubrique = '', hadiths = '', livres = '', sensible = '', dossier = '' } = {}) {
   const { G, nom, texte } = await langueDe(lang);
   if (mode === 'chat') {
     const commun = await lire('contenus/commun.json'), fr = await lire('langues/fr.json'), { sansPreuve } = (await textes(lang)).livre;
@@ -116,7 +116,7 @@ RUBRIQUE CHOISIE PAR LE LECTEUR : ${fr.cats[rubrique]}
 - Livres nommés dans cette rubrique du catalogue : ${commun.sources[rubrique].map(s => s[0]).join(' ; ')}. Tu ne les as pas tous sous les yeux : n'en cite que les textes fournis ci-dessus ; les autres se conseillent seulement comme lecture.
 - ${rubrique === 'anbiya' ? 'Réponds UNIQUEMENT à partir du Coran, des hadiths contrôlés et des passages fournis, sans légende ni Israiliyyat. Si le récit ne s\'y trouve pas, dis-le.' : 'Le Coran, les hadiths contrôlés et les passages fournis servent de preuves.'}
 - Si la question sort de cette rubrique, dis-le en une phrase et indique la rubrique qui convient.`;
-    return N.dire('fr', PROMPT, mots) + limite + sensible + '\n\n' + texte;
+    return N.dire('fr', PROMPT, mots) + limite + sensible + (dossier && '\n\n' + dossier) + '\n\n' + texte;
   }
   if (mode === 'translate') return `Tu es un traducteur expert en sciences islamiques. Traduis vers ${nom} le texte reçu, et rien d'autre.
 

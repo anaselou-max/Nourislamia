@@ -13,3 +13,9 @@ export async function planSimple(question, sensible) {
 }
 // Niveau 3 : sujet sensible, avis des écoles, accord des savants, longue question ou demande jugée difficile à la préparation
 export const niveauDe = ({ question, sensible, plan }) => (sensible || plan?.difficile || question.length > 700 || Object.values(ECOLES).some(r => voit(r, question)) || voit(CONSENSUS, question) ? 3 : 2);
+// Trois profondeurs préparées, sans réglage dans l'app : seule « essentiel » sert aujourd'hui. preuves, contraires, ecoles : passages au plus ; contexte et total : en caractères.
+export const PROFONDEURS = {
+  essentiel: { preuves: 3, contraires: 1, ecoles: 1, contexte: 2600, total: 26000, longueur: 'courte' },
+  approfondi: { preuves: 5, contraires: 2, ecoles: 2, contexte: 4000, total: 48000, longueur: 'développée' },
+  chercheur: { preuves: 8, contraires: 3, ecoles: 3, contexte: 6000, total: 90000, longueur: 'complète, avec les références et les divergences entre textes' }
+};

@@ -1,5 +1,5 @@
 {
-  "livre": {"lire": "Baca di dalam kitab", "sansPreuve": "Saya tidak menemukan rujukan yang dapat diperiksa untuk pernyataan ini di perpustakaan.", "savant": "Jawaban ini membantu memahami, bukan memutuskan keadaanmu. Sampaikan faktanya kepada ulama yang kompeten."},
+  "livre": {"lire": "Baca di dalam kitab", "sansPreuve": "Saya tidak menemukan rujukan yang dapat diperiksa untuk pernyataan ini di perpustakaan.", "points": "Beberapa bagian jawaban ini tidak dapat diverifikasi sehingga dihapus.", "savant": "Jawaban ini membantu memahami, bukan memutuskan keadaanmu. Sampaikan faktanya kepada ulama yang kompeten."},
  "etapes": {"analyse": "Menganalisis pertanyaan", "sources": "Mencari dalam sumber", "preparation": "Menyiapkan jawaban", "verification": "Memeriksa rujukan"},
  "new": "Percakapan baru",
  "langL": "Bahasa",

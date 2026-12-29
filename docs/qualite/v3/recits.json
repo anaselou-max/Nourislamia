@@ -46,25 +46,25 @@
    }
   },
   "tirmidhi": {
-   "recits": 4053,
+   "recits": 3995,
    "dans le recueil contrôlé": 678,
    "non lus par l’IA, par nature estimée": {
-    "parole": 2237,
-    "acte": 496,
-    "mention": 418,
-    "indetermine": 62,
-    "compagnon": 106,
+    "parole": 2213,
+    "acte": 492,
+    "mention": 403,
+    "indetermine": 57,
+    "compagnon": 101,
     "approbation": 22,
-    "successeur": 19,
-    "description": 15
+    "successeur": 15,
+    "description": 14
    }
   },
   "nasai": {
-   "recits": 5768,
+   "recits": 5763,
    "dans le recueil contrôlé": 1074,
    "non lus par l’IA, par nature estimée": {
-    "acte": 951,
-    "parole": 2487,
+    "acte": 950,
+    "parole": 2483,
     "mention": 757,
     "indetermine": 156,
     "compagnon": 209,
@@ -74,13 +74,13 @@
    }
   },
   "ibnmajah": {
-   "recits": 4345,
+   "recits": 4338,
    "dans le recueil contrôlé": 898,
    "non lus par l’IA, par nature estimée": {
-    "parole": 2218,
-    "mention": 417,
-    "acte": 631,
-    "compagnon": 90,
+    "parole": 2214,
+    "mention": 416,
+    "acte": 630,
+    "compagnon": 89,
     "indetermine": 45,
     "approbation": 30,
     "description": 11,
@@ -89,19 +89,19 @@
   }
  },
  "total": {
-  "parole": 15762,
-  "compagnon": 1423,
-  "acte": 4799,
-  "mention": 4227,
+  "parole": 15730,
+  "compagnon": 1417,
+  "acte": 4793,
+  "mention": 4211,
   "approbation": 271,
-  "indetermine": 1308,
-  "description": 142,
+  "indetermine": 1303,
+  "description": 141,
   "commentaire": 29,
-  "successeur": 357,
+  "successeur": 353,
   "avis": 1
  },
  "controle": 5798,
  "reserves_imam": 377,
- "signales": 10862,
+ "signales": 26563,
  "note": "Natures estimées par programme, sans relecture humaine. « acte » veut dire : le texte rapporte un fait du Prophète ﷺ sans parole directe reconnue."
 }

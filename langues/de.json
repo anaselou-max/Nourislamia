@@ -1,5 +1,5 @@
 {
-  "livre": {"lire": "Im Buch lesen", "sansPreuve": "Ich habe in der Bibliothek keinen überprüfbaren Beleg für diese Aussage gefunden.", "savant": "Diese Antwort hilft beim Verstehen; sie entscheidet nicht über deine Lage. Schildere die Tatsachen einem fachkundigen Gelehrten."},
+  "livre": {"lire": "Im Buch lesen", "sansPreuve": "Ich habe in der Bibliothek keinen überprüfbaren Beleg für diese Aussage gefunden.", "points": "Einige Punkte dieser Antwort konnten nicht überprüft werden und wurden entfernt.", "savant": "Diese Antwort hilft beim Verstehen; sie entscheidet nicht über deine Lage. Schildere die Tatsachen einem fachkundigen Gelehrten."},
  "etapes": {"analyse": "Frage wird analysiert", "sources": "Suche in den Quellen", "preparation": "Antwort wird vorbereitet", "verification": "Belege werden geprüft"},
  "new": "Neues Gespräch",
  "langL": "Sprache",

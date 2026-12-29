@@ -2,6 +2,7 @@
 // Ajouter un ouvrage : une ligne dans outils/corpus/registre.mjs, puis « node outils/corpus/indexer.mjs ». Aucun code propre à un livre.
 // Le texte rendu est toujours celui du livre. Les étiquettes (nature, marques) viennent d'un programme : elles orientent, elles ne valident rien.
 import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { lire } from './_langues.js';
@@ -56,6 +57,7 @@ const QUESTION = /^(?:\(? ?(?:و?اما |فاما )?(?:المسال[هة]|الم
 const SUITE = /^(?:واما|فاما|فمن|ومن|وقال|وقالت|فقال|فقالت|وسبب|والسبب|وانما|فان|وان|ولذلك|لكن|ولكن|الا ان|غير ان|وعمده|وحجه|واحتج|وروي|وكذلك|ويويد|والاصل|ثم|فقد|وهو|وهي|وهذا|والذي|والفريق|ومنهم|فمنهم|وجوابه|قلت|والثاني|والثالث|فالاول)(?= |$|:)/;
 const finie = t => /[.؟!»"”)}]\s*$/.test(t);
 
+// « 473~2 » : un second passage que la source numérote 473. Il garde ce repère, que le lecteur sait ouvrir.
 // Les unités d'un livre : un passage d'exposé en est une ; un passage de transmission en donne une par auteur. ref reste celui que le lecteur peut ouvrir.
 export function decouper(id, passages, x, f) {
   const U = [], titres = [...x.toc.map(([t, i]) => [i, 0, t]), ...(x.sous || []).map(([t, i]) => [i, 1, t])].sort((a, b) => a[0] - b[0] || a[1] - b[1]); let k = 0, livre = '', sous = '', h = '', q = 0, chapitre = 0;
@@ -133,4 +135,17 @@ export async function signaler(requetes, { max = 4, seuil = .82, natures = ['act
   const d = await lesRecits(), noms = Object.keys(NATURES), T = new Map();
   for (const q of requetes.slice(0, 8)) { const G = await preparer(q); if (G.filter(g => g.poids === 1).length < 2) continue; for (const [i, s] of A.interroger(d.index, G)) { const n = noms[d.natures[i]]; if (s.couverture < seuil || !natures.includes(n)) continue; const v = s.note * s.couverture; if (!T.has(i) || T.get(i).note < v) T.set(i, { ref: d.refs[i], nature: n, pertinence: s.couverture, note: v }); } }
   return [...T.values()].sort((a, b) => b.note - a.note).slice(0, max);
+}
+
+// ── HADITHS CONTRÔLÉS ── part des mots de chaque recherche présents dans le hadith ou le titre de son chapitre. Sert à écarter un hadith hors sujet.
+let duRecueil = null;
+const leRecueil = () => (duRecueil ||= (async () => { const o = join(process.cwd(), 'assets/'), d = JSON.parse(gunzipSync(await readFile(o + 'corpus/recueil.json.gz'))); if (d.version !== VERSION_INDEX || createHash('sha256').update(await readFile(o + 'imam/hadiths.json.gz')).digest('hex').slice(0, 12) !== d.empreinte) throw new Error('recueil : index périmé'); const { l } = await (await import('./_imam.js')).recueil(); return { l, index: A.ouvrir(d.index), rang: new Map(l.map((h, i) => [h.i, i])) }; })().catch(e => { duRecueil = null; throw e; }));
+export async function pertinenceHadiths(refs, requetes) {
+  const { index, rang } = await leRecueil(), M = new Map(refs.map(r => [r, { pertinence: 0, par: [] }]));
+  for (const q of requetes) { const S = A.interroger(index, await preparer(q)); for (const r of refs) { const c = S.get(rang.get(r))?.couverture || 0, m = M.get(r); if (c >= .67) m.par.push(q); if (c > m.pertinence) m.pertinence = c; } }
+  return M;
+}
+// Les hadiths contrôlés les plus proches d'une phrase, avec la part de ses mots retrouvée
+export async function prochesDuRecueil(phrase, { max = 6, seuil = .6 } = {}) {
+  const { l, index } = await leRecueil(); return [...A.interroger(index, await preparer(phrase))].filter(([, s]) => s.couverture >= seuil).sort((a, b) => b[1].couverture - a[1].couverture || b[1].note - a[1].note).slice(0, max).map(([i, s]) => ({ ...l[i], couverture: s.couverture }));
 }

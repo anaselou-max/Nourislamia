@@ -44,22 +44,24 @@ async function sansPreuve(t, pose, lang) {
 
 // ── UNE RÉPONSE ── analyse, sources, écriture, contrôle : le lecteur ne reçoit que le texte contrôlé. dire(étape) annonce une étape au moment où elle commence.
 export async function repondre({ messages, lang, rubrique, req, signal, s, dire }) {
-  s.version = VERSION; const question = messages.at(-1).content, avant = messages.slice(0, -1), large = phase2(); let sujet = sujetSensible(question);
+  s.version = VERSION; s.absents = []; const question = messages.at(-1).content, avant = messages.slice(0, -1), large = phase2(); let sujet = sujetSensible(question);
   const simple = large && !avant.length ? await planSimple(question, sujet) : null; if (large) s.limites.appels = NIVEAUX[s.niveau = simple ? 1 : 3].appels;
   if (!simple) dire('analyse');
   // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
-  const trouves = await s.etape('analyse', () => (simple ? rassembler(simple) : chercher(messages, signal))).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [], plan: {} }; });
+  const trouves = await s.etape('analyse', () => (simple ? rassembler(simple) : chercher(messages, signal, large))).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [], plan: {} }; });
   sujet = sujetSensible(question, trouves.plan?.sensible); if (large && !simple) s.limites.appels = NIVEAUX[s.niveau = niveauDe({ question, sensible: sujet, plan: trouves.plan })].appels;
   dire('sources');
+  let D = null, hadiths = trouves.hadiths; const plan = trouves.plan || {};
   const P = await s.etape('sources', async () => {
-    laisserPasser(req); const versets = [...trouves.versets];
-    if (large) for (const l of await Promise.all((trouves.plan?.recherches || []).slice(0, 3).map(async q => (await import('./_imam.js')).chercherVersets(q, 2)))) for (const v of l) if (!versets.includes(v)) versets.push(v);
-    const P = await passages(versets, lang).catch(e => { console.error('[chat] livres', e.message); return new Map(); });
-    if (large && s.niveau === 3) for (const [k, p] of await (await import('./_fiqh.js')).chercherFiqh((trouves.plan?.recherches || []).slice(0, 4)).catch(e => { console.error('[chat] ouvrages', e.message); return new Map(); })) P.set(k, p);
+    laisserPasser(req); const versets = [...trouves.versets], M = large && await import('./_moteur.js'), requetes = [...(plan.recherches || []), ...(plan.sous_questions || []).flatMap(q => q.recherches || [])];
+    if (large) for (const l of await Promise.all((plan.recherches || []).slice(0, 3).map(async q => (await import('./_imam.js')).chercherVersets(q, 2)))) for (const v of l) if (!versets.includes(v)) versets.push(v);
+    const P = await passages(versets, lang, large ? { requetes, strict: true } : {}).catch(e => { console.error('[chat] livres', e.message); s.absents.push('tafsirs'); return new Map(); });
+    // Le moteur V3 cherche dans les ouvrages, écarte les hadiths hors sujet et prépare le dossier. En panne, la réponse se fait sans lui et le dit dans la trace.
+    if (large) { D = await M.documenter({ question, plan, hadiths }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
     return P;
   });
-  const transmis = [...trouves.hadiths.keys(), ...P.keys()]; s.sources_trouvees = transmis.length;
-  const system = await consignes('chat', lang, { rubrique, hadiths: fiches(trouves.hadiths), livres: fichesLivres(P) + (large && [...P.values()].some(p => p.ouvrage) ? '\n' + (await import('./_fiqh.js')).CONSIGNE_FIQH : ''), sensible: blocSensible(sujet, trouves.plan?.precisions) });
+  const transmis = [...hadiths.keys(), ...P.keys()]; s.sources_trouvees = transmis.length;
+  const system = await consignes('chat', lang, { rubrique, hadiths: fiches(hadiths), livres: fichesLivres(P), sensible: blocSensible(sujet, D ? D.demandes : plan.precisions), dossier: D?.texte || '' });
   dire('preparation');
   const ecrire = async (messages, role) => {
     const { texte, motif } = await entier(await ia({ system, messages }, signal, role)); if (motif === 'refusal') return '';
@@ -68,13 +70,14 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   };
   const brut = await s.etape('ecriture', () => ecrire(messages, 'reponse'));
   dire('verification');
-  const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths: trouves.hadiths, passages: P, sensible: sujet };
+  const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet };
   const V = await s.etape('verification', () => verifier(brut, C, { signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
-  const filtre = poser(trouves.hadiths, lang, false, P), texte = sujet ? await orienter(V.texte, lang) : V.texte; let fin = await filtre.ajouter(texte) + await filtre.finir();
+  const filtre = poser(hadiths, lang, false, P), texte = sujet ? await orienter(V.texte, lang) : V.texte; let fin = await filtre.ajouter(texte) + await filtre.finir();
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
-  if (s.plafond) s.trace = { plan: trouves.plan, transmis, sensible: sujet, brut, fiches: V.fiches, manques: V.manques, consignes: system.length };
-  return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees }, controle: V };
+  const suivi = D ? D.bilan(D, filtre.pose, V.statuts) : null;
+  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, sensible: sujet, brut, fiches: V.fiches, manques: V.manques, consignes: system.length };
+  return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, ...(suivi && { points: suivi.sous.map(({ id, final }) => ({ id, final })) }) }, controle: V };
 }
 
 export default async function handler(req, res) {
@@ -89,6 +92,8 @@ export default async function handler(req, res) {
   let body;
   try { body = req.body; } catch (e) { return refuser(400, 'forme'); }         // JSON illisible
   if (body && admise(body.lang)) lang = body.lang;
+  // Version d'essai seulement, sans IA et sans dépense : dit si tous les textes que Nour doit lire sont bien là
+  if (process.env.VERCEL_ENV === 'preview' && body?.mode === 'prealable') return res.status(200).json(await (await import('./_prealable.js')).prealable());
   const { messages, erreur } = controler(body);
   if (erreur) return refuser(erreur === 'long' ? 413 : 400, erreur);
 

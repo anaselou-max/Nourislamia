@@ -1,5 +1,5 @@
 {
-  "livre": {"lire": "Ler no livro", "sansPreuve": "Não encontrei na biblioteca uma referência verificável para esta afirmação.", "savant": "Esta resposta ajuda a compreender; ela não decide a sua situação. Exponha os fatos a um sábio competente."},
+  "livre": {"lire": "Ler no livro", "sansPreuve": "Não encontrei na biblioteca uma referência verificável para esta afirmação.", "points": "Alguns pontos desta resposta não puderam ser verificados e foram retirados.", "savant": "Esta resposta ajuda a compreender; ela não decide a sua situação. Exponha os fatos a um sábio competente."},
  "etapes": {"analyse": "Análise da pergunta", "sources": "Busca nas fontes", "preparation": "Preparação da resposta", "verification": "Verificação das referências"},
  "new": "Nova conversa",
  "langL": "Idioma",

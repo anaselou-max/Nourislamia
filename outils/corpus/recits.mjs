@@ -16,10 +16,14 @@ for (const id of LIVRES) {
   for (const [ref, U] of par) {
     const i = `${id}:${ref}`; if (lus.has(i)) { deja++; continue; }
     const u = U.find(v => C.DU_PROPHETE.includes(v.nature)) || U[0]; compte[u.nature] = (compte[u.nature] || 0) + 1; bilan.total[u.nature] = (bilan.total[u.nature] || 0) + 1;
-    if (!['acte', 'approbation', 'description', 'mention', 'compagnon'].includes(u.nature)) continue; refs.push(i); natures.push(N.indexOf(u.nature)); docs.push([[U.map(v => v.t).join(' '), 1], [u.titre, 1]]);
+    if (!['acte', 'approbation', 'description', 'mention', 'compagnon', 'parole'].includes(u.nature)) continue; refs.push(i); natures.push(N.indexOf(u.nature)); docs.push([[U.map(v => v.t).join(' '), 1], [u.titre, 1]]);
   }
   bilan.livres[id] = { recits: par.size, 'dans le recueil contrôlé': deja, 'non lus par l’IA, par nature estimée': compte };
 }
 const o = gzipSync(JSON.stringify({ version: C.VERSION_INDEX, empreintes: Object.fromEntries(LIVRES.map(i => [i, f.registre.editions[i].h])), refs, natures, index: A.serrer(A.construire(docs)) }), { level: 9 });
-writeFileSync('assets/corpus/recits.json.gz', o); bilan.signales = refs.length; bilan.note = 'Natures estimées par programme, sans relecture humaine. « acte » veut dire : le texte rapporte un fait du Prophète ﷺ sans parole directe reconnue.';
+writeFileSync('assets/corpus/recits.json.gz', o);
+// Le recueil contrôlé, avec le même outil de recherche : il sert à écarter un hadith hors sujet, jamais à en ajouter un
+const { createHash } = await import('node:crypto'), { readFileSync } = await import('node:fs');
+writeFileSync('assets/corpus/recueil.json.gz', gzipSync(JSON.stringify({ version: C.VERSION_INDEX, empreinte: createHash('sha256').update(readFileSync('assets/imam/hadiths.json.gz')).digest('hex').slice(0, 12), index: A.serrer(A.construire(l.map(h => [[h.t, 1], [h.k, 1]]))) }), { level: 9 }));
+bilan.signales = refs.length; bilan.note = 'Natures estimées par programme, sans relecture humaine. « acte » veut dire : le texte rapporte un fait du Prophète ﷺ sans parole directe reconnue.';
 writeFileSync('docs/qualite/v3/recits.json', JSON.stringify(bilan, null, 1) + '\n'); console.log(JSON.stringify(bilan), (o.length / 1024).toFixed(0) + ' Ko');

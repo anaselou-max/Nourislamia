@@ -30,6 +30,10 @@ def temoin(base, cle):
     except urllib.error.HTTPError: ok = False
     print('livres lisibles par le serveur :', ok); assert ok, 'arrêt avant tout appel payant'
     return c
+def prealable(base, cle, c):
+    # Contrôle gratuit, sans IA, fait par la version d'essai elle-même : un texte manquant arrête tout avant la première dépense
+    r = urllib.request.Request(base + '/api/chat', method='POST', data=b'{"mode":"prealable"}', headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle, 'Cookie': c})
+    e = json.load(urllib.request.urlopen(r, timeout=120)); [print(x['etat'], x['nom'], x.get('raison') or x.get('douteux') or '') for x in e['composants']]; assert e['pret'], 'arrêt avant tout appel payant : un texte manque'
 def coupe(*_): raise KeyboardInterrupt      # une coupure passe quand même par la révocation
 def main():
     signal.signal(signal.SIGTERM, coupe); signal.signal(signal.SIGHUP, coupe)
@@ -38,7 +42,7 @@ def main():
     except FileNotFoundError: faits = []
     depense = sum(x['essai']['engage'] for x in faits); refaire = sys.argv[4].split(',') if len(sys.argv) > 4 else []; vus = {x['id'] for x in faits}; anciens = acces(); cle = None
     try:
-        cle = next(iter(set(api('PATCH', '/v1/projects/nimax/protection-bypass', {'generate': {}})['protectionBypass']) - anciens)); time.sleep(5); c = temoin(base, cle)
+        cle = next(iter(set(api('PATCH', '/v1/projects/nimax/protection-bypass', {'generate': {}})['protectionBypass']) - anciens)); time.sleep(5); c = temoin(base, cle); prealable(base, cle, c)
         for q in json.load(open('docs/qualite/v2/essai-14.json'))['questions']:
             if refaire and q['id'] not in refaire or not refaire and q['id'] in vus: continue
             if refaire: q = {**q, 'id': q['id'] + '-bis'}
