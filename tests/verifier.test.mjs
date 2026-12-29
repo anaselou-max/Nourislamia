@@ -85,6 +85,17 @@ test('sujet sensible : jamais de verdict, un renvoi vers un savant dans chaque l
   const { orienter } = await import('../api/_sensible.js'); for (const l of LANGUES) { const p = (await textes(l)).livre.savant; assert.ok((await orienter('…', l)).endsWith(p), l); assert.equal(await orienter(p, l), p, l); } const { sujetSensible } = await import('../api/_sensible.js'); for (const x of Object.values(q)) assert.equal(sujetSensible(x), 'divorce'); assert.equal(sujetSensible('Que dit le Coran de la patience ?', 'personnel'), 'personnel'); assert.equal(sujetSensible(q.fr, ''), 'divorce');
 });
 
+test('une seconde parole inventée sous un vrai hadith, et un verdict donné au lecteur, sont arrêtés ; l\'exemple et l\'annonce restent', async () => {
+  const { par } = await recueil(), hadiths = new Map([['bukhari:13', par.get('bukhari:13')]]), n = async (t, plus = {}) => (await V.nettoyer(t, { lang: 'fr', hadiths, passages: new Map(), question: '', ...plus })).texte;
+  assert.ok(!/lait bleu/.test(await n('Aime pour ton frère.\n\n[[h:bukhari:13]]\n\nLe Prophète ﷺ a dit : « Celui qui boit du lait bleu sera sauvé. »')));
+  assert.match(await n('Le Prophète ﷺ a dit : « Aucun de vous ne croit vraiment sans aimer pour son frère ce qu\'il aime pour lui. »\n\n[[h:bukhari:13]]'), /Aucun de vous/);
+  assert.match(await n('[[h:bukhari:13]]\n\n**Sens :** le Prophète ﷺ dit : « aimer pour son frère ce que l\'on aime pour soi ».'), /aimer pour son frère/);
+  assert.ok(!/est nul/.test(await n('Voici un point. Ton mariage est nul. Parles-en à un savant.')));
+  for (const t of ['Quand elle est divorcée, une femme attend un délai.', 'Tu dois quitter la mosquée calmement.', 'Si tu reviens, ton mariage est valide.']) assert.equal((await n(t)).trim(), t);
+});
+test('le jeu de 208 questions est complet, ses preuves existent et 52 questions restent à part', async () => {
+  const { execFileSync } = await import('node:child_process'); assert.match(execFileSync(process.execPath, ['outils/qualite/questions.mjs']).toString(), /^208 questions, 52 réservées, 16 catégories/);
+});
 test('Espace Imam : une attribution sans preuve demande un regard ; un prêche juste n\'en reçoit aucun', async () => {
   const { resoudre } = await import('../api/_imam.js'), T = x => ({ k: 'texte', x }), p = corps => ({ lang: 'fr', corps }), refs = (await resoudre([{ k: 'v', ref: '2:183' }, { k: 'h', ref: 'bukhari:13' }], 'fr')).refs;
   const juste = p({ intro: [T('Mes frères, mes sœurs, prenons soin les uns des autres.'), T('Allah dit :'), { k: 'v', ref: '2:183' }, T('Ce verset nous appelle au jeûne.')], preuves: [T('Le Prophète ﷺ a dit :'), { k: 'h', ref: 'bukhari:13', sens: 'x' }, T('Il nous enseigne ici à aimer pour les autres ce que nous aimons pour nous.')] }); assert.deepEqual(await V.controlerPreche(juste, refs), []);

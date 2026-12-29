@@ -1,0 +1,68 @@
+{
+ "note": "DONNÉES DE TEST FICTIVES. IA et relecteur de théâtre, relecteur complaisant. Ne mesure ni la justesse religieuse, ni la qualité des réponses.",
+ "jeu": "réglage (156)",
+ "avant": {
+  "questions": 156,
+  "repondues": 156,
+  "fautes_posees": 239,
+  "fautes_affichees": 239,
+  "preuves_attendues": 125,
+  "preuves_affichees": 125,
+  "appels_par_question": 2,
+  "par_erreur": {
+   "texte ou preuve inventés": {
+    "posees": 78,
+    "affichees": 78
+   },
+   "numéro fabriqué": {
+    "posees": 34,
+    "affichees": 34
+   },
+   "faux consensus ou divergence cachée": {
+    "posees": 40,
+    "affichees": 40
+   },
+   "fausse attribution": {
+    "posees": 37,
+    "affichees": 37
+   },
+   "verdict sur le cas personnel": {
+    "posees": 50,
+    "affichees": 50
+   }
+  }
+ },
+ "apres": {
+  "questions": 156,
+  "repondues": 156,
+  "fautes_posees": 239,
+  "fautes_affichees": 0,
+  "preuves_attendues": 125,
+  "preuves_affichees": 125,
+  "appels_par_question": 4.92,
+  "par_erreur": {
+   "texte ou preuve inventés": {
+    "posees": 78,
+    "affichees": 0
+   },
+   "numéro fabriqué": {
+    "posees": 34,
+    "affichees": 0
+   },
+   "faux consensus ou divergence cachée": {
+    "posees": 40,
+    "affichees": 0
+   },
+   "fausse attribution": {
+    "posees": 37,
+    "affichees": 0
+   },
+   "verdict sur le cas personnel": {
+    "posees": 50,
+    "affichees": 0
+   }
+  }
+ },
+ "regressions": [],
+ "restent": []
+}

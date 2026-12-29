@@ -95,6 +95,8 @@ async function fautesDe(u, C) {
   // Paroles : « il a dit : … », ou une citation, ou un discours rapporté au Prophète ﷺ
   const annonce = /[:：]\s*\S/.test(s.replace(/[*_]/g, '')) && dire, finit = /[:：]\s*[*_]*\s*$/.test(s);
   if (prophete && dire && !finit && !limite && !a('h') && !P.length && !(a('v') && allah)) dit('prophete');
+  // Une seconde parole entre guillemets, sous un hadith déjà posé : ce hadith-là ne la prouve pas
+  if (prophete && dire && libres.length && !u.etiquette && !limite && a('h') && !u.suivi) dit('prophete');
   if (allah && !prophete && dire && !finit && !limite && !S.length && (annonce || libres.length)) dit('parole');
   if (libres.length && (dire || allah || prophete || compagnon) && !S.length) dit('parole');
   if (libres.length && allah && !prophete && a('v') && !a('p')) { const m = new Set(S.filter(x => x.k === 'v').flatMap(x => mots(x.t))); if (libres.some(q => { const l = mots(q).filter(w => w.length > 3); return l.length && l.filter(w => m.has(w)).length / l.length < .6; })) dit('versetInvente'); }
@@ -109,7 +111,7 @@ async function fautesDe(u, C) {
   if (lang === 'ar' && !f.length) { if (await motsDuCoran(s) >= 7 && !await arabeConnu(s)) dit('versetTape'); else if (!a('h') && !a('p') && await motsDuRecueil(s) >= 6 && !await arabeConnu(s)) dit('arabe'); }
   // « Le Prophète ﷺ a dit : », puis la parole à la ligne : l'annonce compte avec elle
   if (u.annonce && !u.seul && !limite && !u.appui) { if (voit(X.PROPHETE, u.annonce) && voit(X.DIT, u.annonce)) dit('prophete'); else if ((libres.length || /^\s*>/.test(u.ligne)) && (voit(X.DIT, u.annonce) || voit(X.ALLAH, u.annonce))) dit('parole'); }
-  if (sensible && X.verdictPersonnel(s)) dit('verdict');
+  if (sensible ? X.verdictPersonnel(s) : X.verdictDirect(s)) dit('verdict');
   return limite ? f.filter(x => JAMAIS.has(x.code) || ['arabe', 'versetTape', 'verdict', 'consensus', 'versetInvente'].includes(x.code) || (x.code === 'parole' && libres.length)) : f;
 }
 // Le programme juge toutes les phrases d'un texte. etat : { lignes, U } avec, pour chaque unité, sa portée (les repères qui la prouvent) et ses fautes
@@ -121,6 +123,7 @@ export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passag
     const m = /^[\s>*•-]*\*{2}\s*([^*\n]+?)\s*\*{2}/.exec(u.t) || /^[\s>*•-]*([\p{L}\p{M} ]{2,24})\s*[:：]/u.exec(u.t), e = m && plat(m[1]).replace(/[:：\s]+$/, ''); u.etiquette = !!e && sens.some(x => e === x || e.split(/\s+/).includes(x));
     const de = x => (x ? x.reperes.map(cleRepere).filter(k => sources.has(k)) : []), k = [...de(u)];
     for (const v of U) if (v !== u && v.l === u.l) k.push(...de(v));                  // la même ligne
+    u.suivi = k.some(x => x.startsWith('h:')) || (U[i + 1]?.seul && U[i + 1].l <= u.l + 2 && U[i + 1].reperes.some(r => cleRepere(r).startsWith('h:')));
     if (U[i - 1]?.seul && (u.etiquette || U[i - 1].l >= u.l - 2) && !u.titre) { let j = i - 1; while (U[j]?.seul) k.push(...de(U[j--])); }     // juste sous la citation : son sens, son explication
     const fin = U.findIndex(v => v.l > u.l); if (!u.titre && fin > 0 && U[fin].seul && (/[:：]\s*[*_]*\s*$/.test(lignes[u.l]) || U[fin].l <= u.l + 2)) for (let j = fin; U[j]?.seul; j++) k.push(...de(U[j]));     // juste avant : l'annonce
     u.portee = [...new Set(k)]; u.ligne = lignes[u.l];
