@@ -60,6 +60,8 @@ async function verifie(t) {
   const B = await enBloc(); for (let i = 0; i + 4 <= m.length; i++) if (!B.includes(' ' + m.slice(i, i + 4).join(' ') + ' ')) { console.warn('[chat] texte arabe non contrôlé retiré'); return false; }
   return true;
 }
+// Le même contrôle pour une citation courte : trois mots de suite suffisent à demander une source
+export async function arabeConnu(t) { const m = nu(t).split(' ').filter(Boolean), n = Math.min(4, m.length); if (n < 3) return true; const B = await enBloc(); for (let i = 0; i + n <= m.length; i++) if (!B.includes(' ' + m.slice(i, i + n).join(' ') + ' ')) return false; return true; }
 const PASSAGE = /[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc](?:[^\p{L}\n[\]]|[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc])*/gu, CITE = /«[^»\n]*»|“[^”\n]*”|﴿[^﴾\n]*﴾|"[^"\n]*"/g;
 const VOYELLES = /[\u064b-\u0652]/g;
 async function sansArabeLibre(s, lang) {
