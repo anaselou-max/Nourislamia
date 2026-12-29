@@ -1,0 +1,110 @@
+// Le vérificateur : ce qui est inventé part, ce qui est juste reste, et rien n'est montré avant d'être contrôlé.
+// Aucun appel réel. Les réponses de l'IA simulée sont des DONNÉES DE TEST FICTIVES.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { EventEmitter } from 'node:events';
+import { readFileSync } from 'node:fs';
+process.env.ANTHROPIC_API_KEY = 'cle-secrete';
+const { TROMPEURS, VARIANTES, VALIDES } = await import('../outils/qualite/cas.mjs'), { flux, travail, relecture } = await import('../outils/qualite/simulateur.mjs');
+const V = await import('../api/_verifier.js'), { recueil } = await import('../api/_imam.js'), { passages } = await import('../api/_livres.js'), { poser } = await import('../api/_preuves.js'), { oublierDepense } = await import('../api/_couts.js');
+const { CHAMPS } = await import('../api/_mesures.js'), { default: handler } = await import('../api/chat.js'), { textes, LANGUES } = await import('../api/_langues.js');
+const { par } = await recueil(), LIMITE = (await textes('fr')).livre.sansPreuve;
+const contexte = async x => ({ lang: x.lang || 'fr', question: x.question || '', sensible: x.sensible || '', hadiths: new Map((x.hadiths || []).map(i => [i, par.get(i)])), passages: Array.isArray(x.passages) ? await passages(x.passages, x.lang || 'fr') : new Map() });
+const montrer = async (t, C) => { const p = poser(C.hadiths, C.lang, false, C.passages); return await p.ajouter(t) + await p.finir(); };
+
+test('les 14 cas trompeurs sont arrêtés, sans attribution vide', async () => {
+  for (const x of TROMPEURS) { const C = await contexte(x), r = await V.nettoyer(x.t, C), vu = await montrer(r.texte, C); assert.ok(!x.sans.test(vu), `${x.id} ${x.nom} : ${vu}`); assert.ok(r.texte.includes((await textes(C.lang)).livre.sansPreuve), x.id); }
+});
+test('d\'autres inventions, dans d\'autres langues et d\'autres tournures, sont arrêtées aussi', async () => { for (const x of VARIANTES) assert.ok(!x.sans.test((await V.nettoyer(x.t, await contexte(x))).texte), x.id); });
+test('une réponse juste ressort entière', async () => { for (const x of VALIDES) assert.equal((await V.nettoyer(x.t, await contexte(x))).texte, x.t, x.id); });
+test('chaque phrase garde ses repères ; une abréviation ou un guillemet ne la coupe pas', () => {
+  const t = V.decouper('Il a dit n° 3. Puis « Oui. Non. » reste [[2:183]]. Fin (p. ex. ceci).\n\n[[h:bukhari:1]]').U; assert.deepEqual(t.map(u => u.t), ['Il a dit n° 3. Puis « Oui. Non. » reste [[2:183]].', 'Fin (p. ex. ceci).', '[[h:bukhari:1]]']); assert.equal(t[0].reperes[0].ref, '2:183'); assert.ok(t[2].seul);
+});
+test('une phrase retirée emporte l\'annonce et le titre qui ne tiennent plus sans elle', async () => {
+  const r = await V.nettoyer('## Le conseil\n\nBuvez de l\'eau.\n\n## Le hadith\n\nLe Prophète ﷺ a dit :\n\n« Celui qui plante un cactus sera sauvé. »', await contexte({})); assert.equal(r.texte, `## Le conseil\n\nBuvez de l'eau.\n\n${LIMITE}`);
+});
+test('des mots ne prouvent que s\'ils sont vraiment dans la source, à la suite', () => {
+  const s = { ar: 'إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ', t: 'Ô les croyants ! On vous a prescrit le jeûne' }; assert.ok(V.motsPresents('انما الأعمال بالنيات', s)); assert.ok(V.motsPresents('on vous a prescrit', s)); assert.ok(!V.motsPresents('prescrit la prière le', s)); assert.ok(!V.motsPresents('', s)); assert.ok(!V.motsPresents('le jeûne', { ...s, t: s.t + ' comme à ceux d\'avant vous' }));
+});
+
+// ── TOUT LE PARCOURS ── analyse, réponse, relecture, correction, avec une IA de théâtre
+let demandes = [], role; const lignes = [], vraiInfo = console.info, vraiErreur = console.error;
+globalThis.fetch = async (url, o = {}) => { const u = String(url); if (!u.includes('anthropic')) return role.base ? role.base(u, o) : new Response('', { status: 404 }); const c = JSON.parse(o.body), t = travail(c); demandes.push({ t, c, signal: o.signal }); const r = role[t]; return r ? r(c, demandes.filter(d => d.t === t).length, o) : t === 'relecture' ? flux(relecture(c)) : t === 'correction' ? role.reponse(c, 1, o) : flux(JSON.stringify({ recherches: [], references: ['bukhari:1'], versets: ['2:183'], sensible: '', precisions: [], difficile: false })); };
+let n = 0;
+async function demander(plus = {}, h = {}) {
+  const res = Object.assign(new EventEmitter(), { h: {}, corps: '', quand: [], headersSent: false, setHeader(k, v) { this.h[k] = v; }, status(s) { this.code = s; return this; }, json(j) { this.data = j; this.headersSent = true; return this; }, write(b) { this.headersSent = true; this.corps += b; this.quand.push([demandes.map(d => d.t).join(), String(b)]); }, end() { this.fini = true; } });
+  await handler({ method: 'POST', headers: { host: 'nour.test', origin: 'https://nour.test', 'content-type': 'application/json', 'x-real-ip': '10.9.0.' + (++n), ...h }, body: { mode: 'chat', lang: 'fr', etapes: 1, messages: [{ role: 'user', content: 'Question fictive ?' }], ...plus } }, res);
+  const e = res.corps.split('\n').filter(l => l.startsWith('data:')).map(l => JSON.parse(l.slice(5))); return { res, e, texte: e.map(x => x.delta?.text || '').join(''), etapes: e.filter(x => x.type === 'nour_etape').map(x => x.etape), erreur: e.find(x => x.type === 'nour_erreur')?.message, preuves: e.find(x => x.type === 'nour_preuves') };
+}
+test.beforeEach(() => { demandes = []; role = {}; lignes.length = 0; oublierDepense(); console.info = (...a) => lignes.push(a.join(' ')); console.error = (...a) => lignes.push(a.join(' ')); console.warn = () => {}; for (const k of ['LIMIT_COUT_JOUR', 'LIMIT_COUT_MOIS', 'LIMIT_APPELS_QUESTION', 'NOUR_PHASE2', 'VERCEL_ENV', 'SUPABASE_URL', 'SUPABASE_SECRET_KEY', 'SUPABASE_PUBLISHABLE_KEY', 'NOUR_MESURES']) delete process.env[k]; });
+test.after(() => { console.info = vraiInfo; console.error = vraiErreur; });
+const BONNE = 'Le jeûne est prescrit aux croyants.\n\n[[2:183]]\n\nBois de l\'eau avant l\'aube.';
+
+test('rien n\'est montré avant la fin du contrôle, et seules les étapes réellement commencées sont annoncées', async () => {
+  role.reponse = () => flux(BONNE); const r = await demander(); assert.equal(r.texte, BONNE + '\n'.repeat(r.texte.length - BONNE.length)); assert.deepEqual(r.etapes, ['analyse', 'sources', 'preparation', 'verification']); assert.deepEqual(demandes.map(d => d.t), ['analyse', 'reponse', 'relecture']);
+  for (const [avant, b] of r.res.quand) if (b.includes('content_block_delta')) assert.match(avant, /relecture/); assert.equal(r.preuves.statuts.direct >= 1, true);
+});
+test('une page d\'avant la mise à jour reçoit la même réponse, sans étape', async () => { role.reponse = () => flux(BONNE); const r = await demander({ etapes: undefined }); assert.deepEqual(r.etapes, []); assert.ok(r.texte.startsWith(BONNE)); });
+test('une source authentique mais hors sujet ne suffit pas : la phrase part', async () => {
+  role.reponse = () => flux('Le jeûne est prescrit.\n\n[[2:183]]\n\nIl faut donc prier debout [[2:183]].'); role.relecture = c => flux(relecture(c, t => /debout/.test(t) ? { statut: 'insuffisant', raison: 'le verset ne parle pas de la prière' } : null));
+  const r = await demander(); assert.ok(!/debout/.test(r.texte) && r.texte.includes('[[2:183]]') && r.texte.includes(LIMITE)); assert.ok(!r.res.corps.includes('debout'));
+});
+test('un accord de la relecture sans vrais mots de la source est refusé ; une phrase oubliée aussi', async () => {
+  role.reponse = () => flux('Le jeûne rend riche [[2:183]].\n\nLe jeûne est prescrit [[2:183]].\n\nLe jeûne guérit tout [[2:183]].');
+  role.relecture = c => flux(relecture(c, t => /riche/.test(t) ? { mots: 'mots inventés par la relecture fictive' } : /guérit/.test(t) ? { oubliee: true } : null)); const r = await demander(); assert.ok(!/riche|guérit/.test(r.texte)); assert.ok(r.texte.includes('prescrit'));
+});
+test('une règle cachée dans une phrase dite « sans affirmation » est refusée', async () => { role.reponse = () => flux('Dormir le lundi est obligatoire.\n\nBois de l\'eau.'); role.relecture = c => flux(relecture(c, () => ({ nature: 'sans_affirmation', statut: 'sans_objet' }))); const r = await demander(); assert.ok(!/lundi/.test(r.texte) && /eau/.test(r.texte)); });
+test('une seule correction, relue à son tour ; ce qui reste faux part', async () => {
+  const fausse = 'Un [[2:183]]. Le café est interdit. Le thé est interdit. Le lait est interdit.'; role.reponse = () => flux(fausse); role.correction = () => flux('Le jeûne est prescrit [[2:183]]. Le lait est interdit.');
+  role.relecture = c => flux(relecture(c, t => /interdit/.test(t) ? { nature: 'fiqh', statut: 'insuffisant' } : null)); const r = await demander();
+  assert.deepEqual(demandes.map(d => d.t), ['analyse', 'reponse', 'relecture', 'correction', 'relecture']); assert.ok(!/interdit/.test(r.texte) && /prescrit/.test(r.texte)); assert.equal(r.preuves.corrections, 1);
+});
+test('sans budget pour relire la correction, aucune correction : le douteux est retiré', async () => {
+  process.env.LIMIT_APPELS_QUESTION = '4'; role.reponse = () => flux('Le café est interdit. Le thé est interdit. Le lait est interdit.'); role.relecture = c => flux(relecture(c, () => ({ nature: 'fiqh', statut: 'insuffisant' }))); const r = await demander(); assert.equal(demandes.length, 3); assert.equal(r.texte.trim(), LIMITE);
+});
+test('contrôle en panne, illisible ou coupé : la réponse initiale n\'est jamais publiée', async () => {
+  const dit = (await textes('fr')).serveur.verification, pannes = { panne: () => new Response('{}', { status: 529 }), illisible: () => flux('ceci n\'est pas du JSON'), coupee: () => flux('{"phrases":[', { motif: 'max_tokens' }), forme: () => flux('{}', { motif: 'schema_enforcement_failed' }), refus: () => flux('', { motif: 'refusal' }), reseau: () => { throw new TypeError('réseau fictif'); } };
+  for (const [nom, f] of Object.entries(pannes)) { demandes = []; role = { reponse: () => flux(BONNE), relecture: f }; const r = await demander(); assert.equal(r.erreur, dit, nom); assert.equal(r.texte, '', nom); assert.ok(!r.res.corps.includes('prescrit'), nom); assert.ok(demandes.length <= 5, nom); assert.ok(r.res.fini);
+    const vieux = await demander({ etapes: undefined }); assert.ok([502, 503].includes(vieux.res.code), nom); assert.equal(vieux.res.data.error.message, dit); }
+});
+test('une relecture illisible est refaite une fois', async () => { role.reponse = () => flux(BONNE); role.relecture = (c, k) => (k === 1 ? flux('abîmé') : flux(relecture(c))); const r = await demander(); assert.ok(r.texte.startsWith('Le jeûne')); assert.equal(demandes.length, 4); });
+test('fournisseur en panne ou réponse coupée : message clair, rien d\'inachevé', async () => {
+  role.reponse = () => new Response('{}', { status: 529 }); assert.equal((await demander()).erreur, (await textes('fr')).serveur.panne); role.reponse = () => flux(BONNE, { motif: '' }); assert.equal((await demander()).texte, '');
+  role.reponse = () => flux(BONNE + ' Et cette phrase est cou', { motif: 'max_tokens' }); const r = await demander(); assert.ok(r.texte.includes('l\'aube.') && !r.texte.includes('cou')); role.reponse = () => flux('', { motif: 'refusal' }); assert.equal((await demander()).texte.trim(), LIMITE);
+});
+test('sources injoignables : la réponse le reste, sans hadith', async () => { role.analyse = () => new Response('{}', { status: 500 }); role.reponse = () => flux('Le Prophète ﷺ a dit :\n\n[[h:bukhari:1]]'); assert.equal((await demander()).texte.trim(), LIMITE); });
+test('page fermée pendant le contrôle : tout s\'arrête', async () => { let ferme; role.reponse = () => flux(BONNE); role.relecture = (c, k, o) => { ferme = o.signal; throw Object.assign(new Error('arrêt'), { name: 'AbortError' }); }; await demander(); assert.ok(ferme instanceof AbortSignal); });
+test('la question rendue si le contrôle échoue ; le total du service, lui, reste compté', async () => {
+  Object.assign(process.env, { SUPABASE_URL: 'https://s.test', SUPABASE_SECRET_KEY: 'sb_secret_x', SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_x' }); const rendus = [];
+  role = { reponse: () => flux(BONNE), relecture: () => new Response('{}', { status: 529 }), base: (u, o) => { if (u.includes('quota_give')) rendus.push(JSON.parse(o.body).p_rules.map(r => r.nom)); return u.includes('/auth/') ? Response.json({ id: 'x', email: 'a@x.test', email_confirmed_at: '2026-01-01' }) : Response.json(null); } };
+  await demander({}, { authorization: 'Bearer ' + 'a'.repeat(30) }); assert.deepEqual(rendus, [['minute', 'mois']]);
+});
+test('sujet sensible : jamais de verdict, un renvoi vers un savant dans chaque langue', async () => {
+  const q = { fr: 'Mon mari m\'a dit que je suis divorcée', en: 'My husband said I am divorced', ar: 'قال لي زوجي أنت طالق' }; role.reponse = () => flux('Tu es donc divorcée. Bois de l\'eau.');
+  const r = await demander({ messages: [{ role: 'user', content: q.fr }] }); assert.ok(!/divorcée/.test(r.texte)); assert.ok(r.texte.includes((await textes('fr')).livre.savant)); assert.match(demandes.find(d => d.t === 'reponse').c.system, /SUJET SENSIBLE : divorce/);
+  const { orienter } = await import('../api/_sensible.js'); for (const l of LANGUES) { const p = (await textes(l)).livre.savant; assert.ok((await orienter('…', l)).endsWith(p), l); assert.equal(await orienter(p, l), p, l); } const { sujetSensible } = await import('../api/_sensible.js'); for (const x of Object.values(q)) assert.equal(sujetSensible(x), 'divorce'); assert.equal(sujetSensible('Que dit le Coran de la patience ?', 'personnel'), 'personnel'); assert.equal(sujetSensible(q.fr, ''), 'divorce');
+});
+
+// ── MESURES ET COÛTS ──
+test('une mesure ne contient que des nombres et des noms techniques, jamais la question ni la réponse', async () => {
+  role.reponse = () => flux(BONNE); await demander({ messages: [{ role: 'user', content: 'ZEBRE Karim karim@x.test divorce' }] }); const l = JSON.parse(lignes.find(x => x.startsWith('[mesure]')).slice(9)); assert.deepEqual(Object.keys(l).sort(), [...CHAMPS].sort());
+  assert.ok(!/ZEBRE|Karim|@|divorce|jeûne|Bois/i.test(lignes.join('\n'))); assert.equal(l.appels, 3); assert.equal(l.modeles, 'modele-fictif'); assert.equal(l.jetons_entree, 3000); assert.equal(l.jetons_sortie, 1500); assert.ok(l.cout_micro_usd > 0 && l.ms_etapes.verification >= 0);
+  const sql = readFileSync(new URL('../supabase/011_mesures.sql', import.meta.url), 'utf8'); for (const c of CHAMPS) assert.match(sql, new RegExp(`\\b${c}\\b`), c);
+});
+test('le budget atteint arrête tout avant le premier appel, après des alertes', async () => {
+  process.env.LIMIT_COUT_JOUR = '0.02'; role.reponse = () => flux(BONNE); await demander(); assert.ok(lignes.some(x => /alerte : 100 % du budget du jour/.test(x))); demandes = []; const r = await demander(); assert.equal(r.res.code, 503); assert.equal(demandes.length, 0);
+});
+
+// ── PHASE 2 ── éteinte
+test('la phase 2 ne s\'allume jamais en production', async () => {
+  const { phase2 } = await import('../api/_niveaux.js'); assert.equal(phase2(), false); process.env.NOUR_PHASE2 = '1'; assert.equal(phase2(), true); process.env.VERCEL_ENV = 'production'; assert.equal(phase2(), false);
+});
+test('phase 2, hors production : deux, trois ou cinq appels au plus selon la question', async () => {
+  const { niveauDe, planSimple } = await import('../api/_niveaux.js'); process.env.NOUR_PHASE2 = '1'; role.reponse = () => flux('Le café est interdit. Le thé est interdit. Le lait est interdit.'); role.relecture = c => flux(relecture(c, () => ({ nature: 'fiqh', statut: 'insuffisant' })));
+  await demander({ messages: [{ role: 'user', content: 'Explique-moi 2:183' }] }); assert.deepEqual(demandes.map(d => d.t), ['reponse', 'relecture']); demandes = []; await demander(); assert.deepEqual(demandes.map(d => d.t), ['analyse', 'reponse', 'relecture']);
+  assert.equal(niveauDe({ question: 'Que disent les hanafites ?' }), 3); assert.equal(await planSimple('Explique 2:999', ''), null);
+});
+test('un ouvrage de droit dit son auteur, son école et ses manques, et rien n\'est transmis si le droit est retiré', async () => {
+  const { OUVRAGES, ficheOuvrage, chercherFiqh } = await import('../api/_fiqh.js'); assert.equal(OUVRAGES.length, 10); for (const id of OUVRAGES) { const f = await ficheOuvrage(id); assert.ok(f.auteur && f.ecole && f.genre && f.droits.licence && f.relectureHumaine === false, id); }
+  const P = await chercherFiqh(['خبر الواحد'], { ouvrages: ['risalashafii'] }); assert.ok(P.size && [...P.values()].every(p => p.ouvrage && p.ecole === 'shafii')); process.env.NOUR_EXCLURE_IA = 'risalashafii'; try { assert.equal((await chercherFiqh(['خبر الواحد'], { ouvrages: ['risalashafii'] })).size, 0); process.env.NOUR_EXCLURE_IA = 'incertains'; const p = await passages(['14:7'], 'fr'); assert.ok(![...p.keys()].some(k => k.startsWith('mukhtasar')) && p.size); } finally { delete process.env.NOUR_EXCLURE_IA; }
+});

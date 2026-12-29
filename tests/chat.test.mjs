@@ -14,8 +14,9 @@ const flux = t => t.match(/[\s\S]{1,7}/g).map(x => `data: ${JSON.stringify({ typ
 const sse = flux('Salam'), lu = r => r.corps.split('\n').filter(l => l.startsWith('data:')).map(l => JSON.parse(l.slice(5)).delta?.text || '').join('');
 // La première IA prépare la recherche dans le recueil (forme imposée) ; elle est simulée à part
 let plan = { recherches: [], references: [], versets: [] }, recherches = [];
+const { relecture, travail } = await import('../outils/qualite/simulateur.mjs');      // la seconde lecture est simulée à part elle aussi
 globalThis.fetch = async (url, o = {}) => {
-  if (String(url).includes('anthropic') && JSON.parse(o.body).output_config?.format) { recherches.push(o.body); return new Response(flux(JSON.stringify(plan)), { status: 200 }); }
+  if (String(url).includes('anthropic') && JSON.parse(o.body).output_config?.format) { const c = JSON.parse(o.body); if (travail(c) === 'relecture') return new Response(flux(relecture(c)), { status: 200 }); recherches.push(o.body); return new Response(flux(JSON.stringify(plan)), { status: 200 }); }
   appels.push({ url: String(url), o }); return repondre(String(url), o);
 };
 const ia = () => new Response(sse, { status: 200 });

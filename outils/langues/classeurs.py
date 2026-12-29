@@ -26,7 +26,7 @@ ECRANS = [
     ('PDF', 'pdfDl pdfPrep pdfPret pdfPanne exported expQuestion expAnswer expFooter expVerify'),
     ('Compte · Account', 'compte'), ('Recherches et dossiers · Searches and folders', 'biblio'),
     ('Lecteur du Coran · Qur’an reader', 'coran coranPanne'), ('Qibla et horaires · Qibla and prayer times', 'priere boussole'), ('Villes · Cities', 'villes'),
-    ('Messages d’erreur · Error messages', 'serveur retour fermer attente panne encore ritesPanne'), ('Hajj et Omra · Hajj and Umrah', 'rites')]
+    ('Messages d’erreur · Error messages', 'serveur etapes retour fermer attente panne encore ritesPanne'), ('Hajj et Omra · Hajj and Umrah', 'rites')]
 ECRAN = {k: (i, e) for i, (e, l) in enumerate(ECRANS) for k in l.split()}
 FICHE = ['présentation · introduction', 'méthode · method', 'titre de l’exemple · example title', 'sens ou commentaire · meaning or comment', 'référence · reference', 'à y chercher · what to look for', 'chaîne · chain']
 ETAPE = {'t': 'titre · title', 'ou': 'lieu · place', 'q': 'moment · time', 'g': 'geste · action', 'd': 'parole · words', 'n': 'à savoir · note'}

@@ -55,7 +55,7 @@ export async function resoudre(blocs, l) {
 export const fixes = async l => (await resoudre(VERSETS_FIXES.map(ref => ({ k: 'v', ref })), l)).refs;
 
 // ── RECHERCHE ── BM25 sur l'arabe : le texte, puis le titre du chapitre où le savant l'a rangé
-function indexer(docs) {
+export function indexer(docs) {
   const inv = new Map(), longs = docs.map((d, i) => { let n = 0; for (const [t, poids] of d) for (const j of jetons(t)) { n += poids; let m = inv.get(j); if (!m) inv.set(j, m = new Map()); m.set(i, (m.get(i) || 0) + poids); } return n; }), moy = longs.reduce((a, b) => a + b, 0) / docs.length;
   return q => { const s = new Map(); for (const j of new Set(jetons(q))) { const m = inv.get(j); if (!m) continue; const idf = Math.log(1 + (docs.length - m.size + .5) / (m.size + .5)); for (const [i, f] of m) s.set(i, (s.get(i) || 0) + idf * f * 2.2 / (f + 1.2 * (.4 + .6 * longs[i] / moy))); } return s; };
 }

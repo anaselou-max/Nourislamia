@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Leggi nel libro", "sansPreuve": "Non ho trovato nella biblioteca un riferimento verificabile per questa affermazione."},
+  "livre": {"lire": "Leggi nel libro", "sansPreuve": "Non ho trovato nella biblioteca un riferimento verificabile per questa affermazione.", "savant": "Questa risposta aiuta a capire; non decide la tua situazione. Esponi i fatti a un sapiente competente."},
+ "etapes": {"analyse": "Analisi della domanda", "sources": "Ricerca nelle fonti", "preparation": "Preparazione della risposta", "verification": "Verifica dei riferimenti"},
  "new": "Nuova conversazione",
  "langL": "Lingua",
  "langChercher": "Cerca una lingua",
@@ -555,6 +556,7 @@
   "total": "Il servizio ha raggiunto il suo limite di oggi. Torna domani.",
   "long": "La tua domanda è troppo lunga. Accorciala.",
   "panne": "Il servizio non è disponibile al momento. Riprova più tardi.",
+  "verification": "Non è stato possibile verificare la risposta, perciò non viene mostrata. Riprova tra poco.",
   "pdfCompte": "Accedi per scaricare il PDF.",
   "pdfLimite": "Troppi PDF di seguito. Riprova più tardi.",
   "pdfPanne": "PDF non disponibile al momento.",

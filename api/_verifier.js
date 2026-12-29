@@ -231,11 +231,13 @@ Réécris la réponse entière, avec les mêmes règles. Retire chaque affirmati
 // ── ENSEMBLE ── texte proposé → contrôle → une correction au plus, recontrôlée → texte publiable. Une panne du contrôle est une erreur : rien n'est publié.
 // corriger(message) rend le nouveau texte ; reste() dit combien d'appels sont encore permis
 export async function verifier(texte, C, { corriger, reste = () => 0, signal, note = () => {} } = {}) {
-  const lireTout = async t => { const A = await analyser(t, C); return { A, L: await lireReponse(A, C, signal) }; };
+  // Une lecture illisible ou coupée est redemandée une fois, s'il reste un appel ; ensuite c'est une panne du contrôle
+  const lireTout = async (t, essais = 1) => { const A = await analyser(t, C); try { return { A, L: await lireReponse(A, C, signal) }; } catch (e) { if (essais && !signal?.aborted && !e.statut && !e.budget && reste() > 0) { note('relecture refaite : ' + e.message); return lireTout(t, 0); } throw Object.assign(new Error('contrôle impossible : ' + e.message), { verification: true, statut: e.statut, gratuit: e.gratuit }); } };
+  if (!texte.trim()) return { texte: (await textes(C.lang)).livre.sansPreuve, statuts: {}, corrections: 0, retirees: 0, abstention: true, avant: [], fiches: [], manques: [] };      // l'IA a refusé d'écrire
   let { A, L } = await lireTout(texte), corrections = 0; const premieres = fiches(A), mal = A.U.filter(refusee), jugees = A.U.filter(u => u.statut && u.statut !== 'sans_objet' || u.fautes.length).length;
   // Une phrase ou deux de trop se retirent sans payer une correction ; au-delà, ou si la réponse est à côté, l'IA se corrige une fois, si la correction peut être relue
   if (corriger && (mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond) && reste() >= 2) try {
-    const t = await corriger(aCorriger(A, L)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; if (B.L.repond || !L.repond) { texte = t; ({ A, L } = B); } }
+    const t = await corriger(aCorriger(A, L)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length <= mal.length) { texte = t; ({ A, L } = B); } }
   } catch (e) { if (signal?.aborted) throw e; note('correction abandonnée : ' + e.message); }                 // la première version, déjà jugée, reste : ses phrases refusées partent
   const f = fiches(A), l = A.U.filter(refusee).map(u => u.id), r = l.length ? retirer(A, l) : { texte: A.lignes.join('\n').trim(), retirees: 0 }, propre = await nettoyer(r.texte, C);
   let fin = propre.texte; if (r.retirees && !propre.retirees) fin = await direLimite(fin, C.lang); const statuts = {}; for (const u of A.U) if (u.statut && u.statut !== 'sans_objet') statuts[u.statut] = (statuts[u.statut] || 0) + 1;

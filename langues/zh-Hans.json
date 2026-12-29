@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "在书中阅读", "sansPreuve": "我在图书馆中没有找到可以查证这一说法的出处。"},
+  "livre": {"lire": "在书中阅读", "sansPreuve": "我在图书馆中没有找到可以查证这一说法的出处。", "savant": "本回答帮助你理解，并不对你的情况作出裁断。请把事实告诉有资格的学者。"},
+ "etapes": {"analyse": "分析问题", "sources": "查找资料", "preparation": "准备回答", "verification": "核对出处"},
  "new": "新对话",
  "langL": "语言",
  "langChercher": "搜索语言",
@@ -555,6 +556,7 @@
   "total": "服务已达到今日上限。请明天再来。",
   "long": "您的问题太长。请缩短。",
   "panne": "服务暂时不可用。请稍后再试。",
+  "verification": "回答未能通过核对，因此没有显示。请稍后再试。",
   "pdfCompte": "请登录后下载 PDF。",
   "pdfLimite": "连续生成的 PDF 过多。请稍后再试。",
   "pdfPanne": "PDF 暂时不可用。",

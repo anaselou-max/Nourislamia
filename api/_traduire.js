@@ -7,6 +7,7 @@ import { unFonds } from './_livres.js';
 import { coranDans, nu } from './_imam.js';
 import { structure, objet, LISTE } from './_ia.js';
 import { base } from './_quota.js';
+import { transmissible } from './_droits.js';
 
 export const VERSION = 1;                                   // à augmenter pour tout faire retraduire
 const erreur = code => Object.assign(new Error(code), { code });
@@ -14,7 +15,7 @@ const erreur = code => Object.assign(new Error(code), { code });
 // Le morceau demandé, lu dans nos fichiers contrôlés ; la page ne fournit jamais le texte
 export async function morceau({ livre, bloc, lot, v }) {
   const f = await unFonds(), e = Object.hasOwn(f.registre.editions, livre) && f.registre.editions[livre];
-  if (!e || f.retires.has(livre) || f.registre.sources[e.s].d.traduction !== 'oui') throw erreur('interdit');
+  if (!e || f.retires.has(livre) || f.registre.sources[e.s].d.traduction !== 'oui' || !await transmissible(livre)) throw erreur('interdit');
   const x = await f.sommaire(livre); if (x.blocs.ar[bloc] !== v) throw erreur('perime');
   const B = await f.bloc(livre, 'ar', bloc), L = lots(B)[lot]; if (!L) throw erreur('interdit');
   const l = L.map(([i, k, a, b]) => ({ ref: B[i][0], t: parties(B[i])[k].slice(a, b) })); if (l.some(m => f.retires.has(`${livre}/${m.ref}`))) throw erreur('interdit');
@@ -73,7 +74,7 @@ export async function traduire(q, { e, l }) {
   const p = (async () => {
     const { textes, versets } = await masquer(l, e), system = await consignes(q.langue, e); let mal = '';
     for (let essai = 0; essai < 2; essai++) {
-      const { t } = await structure({ max_tokens: 16000, system, messages: [{ role: 'user', content: (mal ? `Un premier essai a été refusé par le contrôle (${{ nombre: 'nombre de morceaux', reperes: 'repères ⟦⟧ perdus ou déplacés', court: 'texte raccourci', vide: 'morceau vide' }[mal] || 'arabe ou signe ajouté'}). Sois exact.\n\n` : '') + JSON.stringify(textes) }] }, objet({ t: LISTE }), AbortSignal.timeout(110000));
+      const { t } = await structure({ max_tokens: 16000, system, messages: [{ role: 'user', content: (mal ? `Un premier essai a été refusé par le contrôle (${{ nombre: 'nombre de morceaux', reperes: 'repères ⟦⟧ perdus ou déplacés', court: 'texte raccourci', vide: 'morceau vide' }[mal] || 'arabe ou signe ajouté'}). Sois exact.\n\n` : '') + JSON.stringify(textes) }] }, objet({ t: LISTE }), AbortSignal.timeout(110000), 'traduction');
       mal = defaut(textes, t, q.langue); if (mal) { console.error('[traduire]', k, mal); continue; }
       const r = { t, versets }; if (memoire.size > 800) memoire.delete(memoire.keys().next().value); memoire.set(k, r);
       if (process.env.SUPABASE_SECRET_KEY) await base('nour_traductions', { corps: { cle: k, livre: q.livre, langue: q.langue, corps: r }, headers: { Prefer: 'resolution=ignore-duplicates' } }).catch(() => {});

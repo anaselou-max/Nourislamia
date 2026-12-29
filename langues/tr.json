@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Kitapta oku", "sansPreuve": "Bu ifade için kütüphanede doğrulanabilir bir kaynak bulamadım."},
+  "livre": {"lire": "Kitapta oku", "sansPreuve": "Bu ifade için kütüphanede doğrulanabilir bir kaynak bulamadım.", "savant": "Bu yanıt anlamana yardımcı olur; durumun hakkında hüküm vermez. Olanları ehil bir âlime anlat."},
+ "etapes": {"analyse": "Soru inceleniyor", "sources": "Kaynaklarda aranıyor", "preparation": "Yanıt hazırlanıyor", "verification": "Kaynaklar doğrulanıyor"},
  "new": "Yeni sohbet",
  "langL": "Dil",
  "langChercher": "Dil ara",
@@ -555,6 +556,7 @@
   "total": "Hizmet günlük sınırına ulaştı. Yarın tekrar gelin.",
   "long": "Sorunuz çok uzun. Kısaltın.",
   "panne": "Hizmet şu anda kullanılamıyor. Daha sonra tekrar deneyin.",
+  "verification": "Yanıt doğrulanamadığı için gösterilmiyor. Birazdan yeniden dene.",
   "pdfCompte": "PDF indirmek için giriş yapın.",
   "pdfLimite": "Art arda çok fazla PDF oluşturuldu. Daha sonra tekrar deneyin.",
   "pdfPanne": "PDF şu anda hazırlanamıyor.",

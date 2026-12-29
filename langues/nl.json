@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Lezen in het boek", "sansPreuve": "Ik heb in de bibliotheek geen controleerbare verwijzing voor deze uitspraak gevonden."},
+  "livre": {"lire": "Lezen in het boek", "sansPreuve": "Ik heb in de bibliotheek geen controleerbare verwijzing voor deze uitspraak gevonden.", "savant": "Dit antwoord helpt je begrijpen; het beslist niet over jouw situatie. Leg de feiten voor aan een bevoegde geleerde."},
+ "etapes": {"analyse": "Vraag analyseren", "sources": "Zoeken in de bronnen", "preparation": "Antwoord voorbereiden", "verification": "Verwijzingen controleren"},
  "new": "Nieuw gesprek",
  "langL": "Taal",
  "langChercher": "Een taal zoeken",
@@ -556,6 +557,7 @@
   "total": "De dienst heeft zijn daglimiet bereikt. Kom morgen terug.",
   "long": "Je vraag is te lang. Maak die korter.",
   "panne": "De dienst is nu niet beschikbaar. Probeer het later opnieuw.",
+  "verification": "Het antwoord kon niet worden gecontroleerd en wordt daarom niet getoond. Probeer het zo meteen opnieuw.",
   "pdfCompte": "Log in om de PDF te downloaden.",
   "pdfLimite": "Te veel PDF's na elkaar. Probeer het later opnieuw.",
   "pdfPanne": "PDF nu niet beschikbaar.",
