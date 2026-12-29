@@ -30,23 +30,24 @@ def temoin(base, cle):
     except urllib.error.HTTPError: ok = False
     print('livres lisibles par le serveur :', ok); assert ok, 'arrêt avant tout appel payant'
     return c
-def prealable(base, cle, c):
+def prealable(base, cle, c, sortie):
     # Contrôle gratuit, sans IA, fait par la version d'essai elle-même : un texte manquant arrête tout avant la première dépense
     r = urllib.request.Request(base + '/api/chat', method='POST', data=b'{"mode":"prealable"}', headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle, 'Cookie': c})
-    e = json.load(urllib.request.urlopen(r, timeout=120)); [print(x['etat'], x['nom'], x.get('raison') or x.get('douteux') or '') for x in e['composants']]; assert e['pret'], 'arrêt avant tout appel payant : un texte manque'
+    e = json.load(urllib.request.urlopen(r, timeout=120)); [print(x['etat'], x['nom'], x.get('raison') or x.get('douteux') or '') for x in e['composants']]; json.dump(e, open(sortie + '.prealable.json', 'w'), ensure_ascii=False, indent=1); v = e['version']; print({k: v[k] for k in v if k != 'empreintes'}); assert e['pret'], 'arrêt avant tout appel payant : un texte manque'
 def coupe(*_): raise KeyboardInterrupt      # une coupure passe quand même par la révocation
 def main():
     signal.signal(signal.SIGTERM, coupe); signal.signal(signal.SIGHUP, coupe)
-    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 3
+    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 3.5
     try: faits = json.load(open(sortie))
     except FileNotFoundError: faits = []
-    depense = sum(x['essai']['engage'] for x in faits); refaire = sys.argv[4].split(',') if len(sys.argv) > 4 else []; vus = {x['id'] for x in faits}; anciens = acces(); cle = None
+    depense = sum(x['essai']['engage'] for x in faits); refaire = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4][0] != '-' else []; vus = {x['id'] for x in faits}; anciens = acces(); cle = None
     try:
-        cle = next(iter(set(api('PATCH', '/v1/projects/nimax/protection-bypass', {'generate': {}})['protectionBypass']) - anciens)); time.sleep(5); c = temoin(base, cle); prealable(base, cle, c)
+        cle = next(iter(set(api('PATCH', '/v1/projects/nimax/protection-bypass', {'generate': {}})['protectionBypass']) - anciens)); time.sleep(5); c = temoin(base, cle); prealable(base, cle, c, sortie)
+        if '--controle' in sys.argv: return print('contrôle seul : aucun appel payant')
         for q in json.load(open('docs/qualite/v2/essai-14.json'))['questions']:
             if refaire and q['id'] not in refaire or not refaire and q['id'] in vus: continue
             if refaire: q = {**q, 'id': q['id'] + '-bis'}
-            if plafond - depense < .25: print('arrêt : le reste ne couvre plus un appel'); break
+            if plafond - depense < .3: print('arrêt : le reste ne couvre plus un appel'); break
             try: r = poser(base, cle, q, round(plafond - depense, 4), c)
             except urllib.error.HTTPError as e: print(q['id'], 'HTTP', e.code, e.read()[:200]); break      # refusée avant l'IA : on ne continue pas
             except Exception as e: r = {**q, 'essai': None, 'faute': 'réponse perdue : ' + type(e).__name__}

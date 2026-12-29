@@ -1,5 +1,6 @@
 """Publie la branche main sur Vercel : python3 outils/deployer.py production
 Version de prévisualisation, à une adresse à part : python3 outils/deployer.py preview [branche]
+Réglages de cette seule version d'essai, jamais du projet : python3 outils/deployer.py preview <branche> NOUR_PHASE2=1
 Elle propose aussi les langues qui attendent une relecture, avec leur état ; le site en ligne ne montre que les langues publiées.
 L'accès à api.vercel.com est fourni par l'environnement ; aucune clé ici."""
 import concurrent.futures, hashlib, io, json, subprocess, sys, tarfile, time, urllib.error, urllib.request
@@ -46,7 +47,8 @@ def creer(corps):
 
 def main():
     cible, branche = sys.argv[1] if len(sys.argv) > 1 else '', sys.argv[2] if len(sys.argv) > 2 else 'main'
-    if len(sys.argv) > 3 or cible not in ('production', 'preview', 'verifier') or (cible == 'production' and branche != 'main'):
+    reglages = dict(x.split('=', 1) for x in sys.argv[3:] if '=' in x)
+    if len(reglages) != len(sys.argv[3:]) or (reglages and cible != 'preview') or any(not k.startswith('NOUR_') for k in reglages) or cible not in ('production', 'preview', 'verifier') or (cible == 'production' and branche != 'main'):
         sys.exit(__doc__)
     projet = appel('GET', '/v9/projects/nimax')['id']
     archive = tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', branche, *FICHIERS])))
@@ -60,6 +62,8 @@ def main():
     par_sha = {hashlib.sha1(o).hexdigest(): o for o in contenus.values()}
     fichiers = [{'file': n, 'sha': hashlib.sha1(o).hexdigest(), 'size': len(o)} for n, o in contenus.items()]
     corps = {'name': 'nimax', 'project': projet, 'files': fichiers}
+    if reglages:
+        corps['env'] = reglages
     if cible == 'production':
         corps['target'] = 'production'
     # Seuls les fichiers absents de Vercel sont envoyés : le nombre d'envois par jour est limité

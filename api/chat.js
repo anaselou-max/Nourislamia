@@ -76,7 +76,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
   const suivi = D ? D.bilan(D, filtre.pose, V.statuts) : null;
-  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, sensible: sujet, brut, fiches: V.fiches, manques: V.manques, consignes: system.length };
+  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, fiches: V.fiches, manques: V.manques, consignes: system.length };
   return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, ...(suivi && { points: suivi.sous.map(({ id, final }) => ({ id, final })) }) }, controle: V };
 }
 
