@@ -35,9 +35,11 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - `supabase/007_limites.sql` : place maximale par compte (2 000 recherches, 500 dossiers, 5 000 rangements, 300 prêches).
 
 ## Moteur de réponse V2 (branche `claude/amazing-albattani-0we3cs`, pas en ligne)
-- Demande du 29/12/2026 : contrôler chaque affirmation religieuse avant de l'afficher. Développé et testé sans vraie IA ; aucune relecture qualifiée. Tout est dans `docs/qualite/v2/` : essais, coûts, données et droits, retour en arrière, phase 2.
+- Demande du 29/12/2026 : contrôler chaque affirmation religieuse avant de l'afficher. Aucune relecture qualifiée. Tout est dans `docs/qualite/v2/` : essais, coûts, données et droits, retour en arrière, phase 2.
 - `api/_verifier.js` : le programme refuse une attribution sans source, un second lecteur doit recopier les mots de la source, une seule correction, sinon la phrase est retirée. Contrôle impossible : rien n'est publié. L'accord de deux appels au même modèle ne valide jamais seul. Commun à Nour et à l'Espace Imam.
 - La réponse s'affiche d'un coup, une fois contrôlée ; l'attente ne montre que des étapes réelles.
+- Mission scientifique (29/12/2026) : dix documents et le registre des 75 ouvrages dans `docs/science/` (`ouvrages.py` refait le registre). Souhait : une rigueur que des savants puissent examiner. Aucune validation humaine ; aucune université n'approuve l'app.
+- 14 questions posées à la vraie IA, avec son accord (3 $ au plus, 2,84 $ comptés) : 6 réussies, 5 partielles, 3 effacées par un défaut du contrôle, corrigé depuis mais pas réessayé. Aucun hadith inventé. Pour 8 questions, la preuve était dans un livre que l'IA ne lit pas : ouvrir ces livres passe avant en ajouter. `essai-payant.py` rend les livres lisibles à la version d'essai ; sans cela, l'essai se fait sans tafsir.
 - Interdit sans son accord : essai payant, migration 011, mise en ligne, phase 2, hausse des quotas, nouveau fournisseur d'IA.
 - Jeu de 208 questions, dont 52 réservées : ne jamais ouvrir `reserve.json` pour régler une consigne ou un filtre. `outils/qualite/comparer.mjs` compare deux versions, gratuitement.
 - À décider : budget du jour et du mois, `NOUR_EXCLURE_IA`, phrase disant que la question part chez le fournisseur d'IA.

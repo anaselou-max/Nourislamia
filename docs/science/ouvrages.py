@@ -9,6 +9,7 @@ IA_MOTS = {'bukhari', 'muslim', 'abudawud', 'tirmidhi', 'nasai', 'ibnmajah'}    
 IA_VERSET = {'mukhtasar', 'sadi', 'ibnkathir'}                                     # api/_livres.js, POUR_NOUR
 IA_SOURATE = {'mukhtasar', 'muyassar', 'sadi', 'ibnkathir', 'tabari', 'baghawi'}   # api/_tafsirs.js, lus en direct, hors conversation
 PHASE2 = {'mabsut', 'malik', 'bidayamujtahid', 'muwafaqat', 'umm', 'risalashafii', 'mughni', 'muhalla', 'ilam', 'fatawa'}      # api/_fiqh.js, éteint
+usages = lire('docs/science/usages-universitaires.json')      # documents officiels lus le 29/12/2026, voir 04
 f = R / 'docs/science/essai-resultats.json'
 essai = json.loads(f.read_text()) if f.exists() else []
 vus = lambda q, cle: {str(x).split(':')[0].split('/')[0] for x in (q.get(cle) or [])}
@@ -42,7 +43,7 @@ for x in inv:
         'droit_indexation': inc(d.get('index_ia')), 'droit_diffusion': inc(d.get('partage')), 'droit_transmission_ia': inc(d.get('index_ia')), 'licence': inc(x['licence']), 'controle_documentaire': inc(x['anomalie']),
         'recherche_lecteur': 'oui' if ici else 'non', 'recherche_ia_conversation': 'par mots, sur un extrait choisi' if i in IA_MOTS else 'par numéro de verset seulement' if i in IA_VERSET else 'non',
         'autre_acces_ia': '; '.join(filter(None, ['explication d’une sourate, lue en direct sur Quran.com ou QuranEnc' if i in IA_SOURATE else '', 'préparé pour la phase 2, éteint' if i in PHASE2 else ''])) or 'aucun',
-        'statuts': ' '.join(s), 'usage_universitaire': inc(a.get('usage')), 'reserves': inc('; '.join(filter(None, [x['reserve'], o.get('x', '')]))), 'validation_humaine': 'aucune'})
+        'statuts': ' '.join(s), 'usage_universitaire': ' ; '.join(f"{u['categorie']} : {u['cadre']}, {u['cours']}, p. {u['page']}" for u in usages if u['ouvrage'] == i) or 'aucun document officiel lu ne le cite', 'reserves': inc('; '.join(filter(None, [x['reserve'], o.get('x', '')]))), 'validation_humaine': 'aucune'})
 (R / 'docs/science/ouvrages.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')
 with (R / 'docs/science/ouvrages.csv').open('w', encoding='utf-8-sig', newline='') as g:
     w = csv.DictWriter(g, sortie[0]); w.writeheader(); w.writerows(sortie)

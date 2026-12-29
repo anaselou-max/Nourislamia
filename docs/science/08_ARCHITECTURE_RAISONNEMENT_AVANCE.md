@@ -58,6 +58,17 @@ Pour le n° 4 : dire « interdit » à partir d'un seul ordre est un travail de 
 3. Comparaison : deux textes authentiques, une tension apparente.
 4. Conciliation : seulement si un auteur présent la rapporte ; sinon « je ne peux pas trancher avec mes sources ».
 
+## Ce que les 14 essais réels changent *[Vérifié par un test réel]*
+| Constat | Étape | Décision |
+| --- | --- | --- |
+| Une réponse honnête mais incomplète était effacée (R05, R07, R11) | 18 | Corrigé, testé ; à réessayer avec la vraie IA |
+| La preuve existe dans un livre que l'IA ne lit pas (R02, R04, R05, R07, R09 à R12) | 6 | Allumer la recherche dans les livres, d'abord en version privée |
+| Ibn Kathir coupé à 1 500 caractères avant le passage utile (R10) | 6 | Découper les longs tafsirs et choisir par mots |
+| 14 hadiths hors sujet envoyés (R05) | 7 | Seuil, et recherche par discipline |
+| Verset resté seul après le retrait de sa phrase (R14) | 14 | Retirer le verset avec sa phrase |
+| « Je n'ai pas trouvé de référence » sans dire pour quoi (R01, R09, R13) | 16 | Nommer le point non trouvé, ou se taire |
+| Phrase d'annonce juste, retirée (R01) | 15 | Ne pas juger une phrase qui ne fait qu'annoncer un texte contrôlé |
+
 ## Coût
 Étapes 5, 7, 8, 9, 10 : aucun appel de plus ; environ 1 500 à 4 000 jetons d'entrée en plus, soit 0,004 à 0,01 $ par question. *[Estimé, au tarif d'entrée de 2,50 $ par million, écriture du cache]*
 

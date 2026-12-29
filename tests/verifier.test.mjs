@@ -45,6 +45,10 @@ test('rien n\'est montré avant la fin du contrôle, et seules les étapes réel
   for (const [avant, b] of r.res.quand) if (b.includes('content_block_delta')) assert.match(avant, /relecture/); assert.equal(r.preuves.statuts.direct >= 1, true);
 });
 test('une page d\'avant la mise à jour reçoit la même réponse, sans étape', async () => { role.reponse = () => flux(BONNE); const r = await demander({ etapes: undefined }); assert.deepEqual(r.etapes, []); assert.ok(r.texte.startsWith(BONNE)); });
+test('une réponse qui avoue sa limite garde ce qui est prouvé, même jugée incomplète ; à côté de la question, rien n\'est publié', async () => {
+  role.relecture = c => flux(relecture(c, () => null, { repond: false })); role.reponse = () => flux('Le jeûne est prescrit [[2:183]].\n\n' + LIMITE); role.correction = role.reponse;
+  assert.ok((await demander()).texte.includes('Le jeûne est prescrit')); role.reponse = role.correction = () => flux('Le jeûne est prescrit [[2:183]].'); const r = await demander(); assert.ok(!r.texte.includes('jeûne') && r.texte.includes(LIMITE));
+});
 test('une source authentique mais hors sujet ne suffit pas : la phrase part', async () => {
   role.reponse = () => flux('Le jeûne est prescrit.\n\n[[2:183]]\n\nIl faut donc prier debout [[2:183]].'); role.relecture = c => flux(relecture(c, t => /debout/.test(t) ? { statut: 'insuffisant', raison: 'le verset ne parle pas de la prière' } : null));
   const r = await demander(); assert.ok(!/debout/.test(r.texte) && r.texte.includes('[[2:183]]') && r.texte.includes(LIMITE)); assert.ok(!r.res.corps.includes('debout'));
