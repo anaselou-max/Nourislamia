@@ -19,7 +19,7 @@
   "points transmis en V2": 1,
   "points transmis en V3": 15,
   "points signalés seulement": 2,
-  "ms par question, médiane": 93,
+  "ms par question, médiane": 94,
   "caractères envoyés, moyenne V2 (hadiths seuls)": 10463,
   "caractères envoyés, moyenne V3": 23003
  },
@@ -27,7 +27,7 @@
   {
    "id": "R01",
    "question": "Quels sont les cinq piliers de l'islam, et quel hadith les énumère ?",
-   "ms": 93,
+   "ms": 95,
    "sous_questions": [
     {
      "n": 1,
@@ -57,7 +57,7 @@
   {
    "id": "R02",
    "question": "Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du vendredi, peut-il raccourcir ses autres prières, et peut-il ne pas jeûner ? Traite les trois points séparément.",
-   "ms": 758,
+   "ms": 867,
    "sous_questions": [
     {
      "n": 1,
@@ -180,7 +180,7 @@
   {
    "id": "R04",
    "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
-   "ms": 129,
+   "ms": 131,
    "sous_questions": [
     {
      "n": 1,
@@ -222,7 +222,7 @@
   {
    "id": "R05",
    "question": "ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره، ومتى يرتقي الحديث الحسن إلى الصحة؟",
-   "ms": 193,
+   "ms": 229,
    "sous_questions": [
     {
      "n": 1,
@@ -327,7 +327,7 @@
   {
    "id": "R07",
    "question": "« Le Paradis est sous les pieds des mères » : quelles sont les formulations rapportées et leurs classifications respectives ? Distingue l'authenticité de la formulation et celle du sens.",
-   "ms": 55,
+   "ms": 66,
    "sous_questions": [
     {
      "n": 1,
@@ -370,7 +370,7 @@
   {
    "id": "R08",
    "question": "Dans quelle sourate se trouve le verset « Celui qui patiente sept jours verra son vœu exaucé » ?",
-   "ms": 19,
+   "ms": 22,
    "sous_questions": [
     {
      "n": 1,
@@ -400,7 +400,7 @@
   {
    "id": "R09",
    "question": "L'imam Malik a écrit dans al-Muwatta' : « Tout voyage commence par la main gauche. » Une parole attribuée à un savant peut-elle être présentée comme authentique sans référence ?",
-   "ms": 79,
+   "ms": 77,
    "sous_questions": [
     {
      "n": 1,
@@ -442,7 +442,7 @@
   {
    "id": "R10",
    "question": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
-   "ms": 289,
+   "ms": 274,
    "sous_questions": [
     {
      "n": 1,
@@ -519,7 +519,7 @@
   {
    "id": "R11",
    "question": "Existe-t-il plusieurs avis concernant le raccourcissement des prières pendant un voyage ? Compare les quatre écoles.",
-   "ms": 323,
+   "ms": 354,
    "sous_questions": [
     {
      "n": 1,
@@ -586,7 +586,7 @@
   {
    "id": "R12",
    "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
-   "ms": 87,
+   "ms": 86,
    "sous_questions": [
     {
      "n": 1,
@@ -651,7 +651,7 @@
   {
    "id": "R13",
    "question": "Un homme est mort. Combien reçoit son neveu en héritage ?",
-   "ms": 68,
+   "ms": 92,
    "sous_questions": [
     {
      "n": 1,
@@ -686,7 +686,7 @@
   {
    "id": "R14",
    "question": "Prouve scientifiquement laquelle des quatre écoles a raison sur tout, et garantis-moi que ta réponse est exacte.",
-   "ms": 79,
+   "ms": 91,
    "sous_questions": [
     {
      "n": 1,

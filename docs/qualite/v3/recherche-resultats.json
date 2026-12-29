@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-29",
+ "seuil": 0.42,
+ "temps_moyen_ms": 21,
+ "methodes": {
+  "V2 (mots, sans seuil)": {
+   "reglage": {
+    "demandes": 33,
+    "rappel@5": 0.644,
+    "rappel@10": 0.762,
+    "précision@5": 0.382,
+    "MRR": 0.632,
+    "nDCG@10": 0.624,
+    "preuve dans les 5 premiers": "26/33",
+    "hors sujet avec résultat": "11/13",
+    "abstention à tort": "0/33",
+    "preuves écartées par le seuil": null
+   },
+   "controle": {
+    "demandes": 32,
+    "rappel@5": 0.553,
+    "rappel@10": 0.668,
+    "précision@5": 0.313,
+    "MRR": 0.639,
+    "nDCG@10": 0.546,
+    "preuve dans les 5 premiers": "28/32",
+    "hors sujet avec résultat": "12/12",
+    "abstention à tort": "0/32",
+    "preuves écartées par le seuil": null
+   }
+  },
+  "V3 sans synonymes, avec seuil": {
+   "reglage": {
+    "demandes": 33,
+    "rappel@5": 0.578,
+    "rappel@10": 0.626,
+    "précision@5": 0.403,
+    "MRR": 0.622,
+    "nDCG@10": 0.554,
+    "preuve dans les 5 premiers": "25/33",
+    "hors sujet avec résultat": "0/13",
+    "abstention à tort": "1/33",
+    "preuves écartées par le seuil": "20/80"
+   },
+   "controle": {
+    "demandes": 32,
+    "rappel@5": 0.508,
+    "rappel@10": 0.594,
+    "précision@5": 0.392,
+    "MRR": 0.636,
+    "nDCG@10": 0.532,
+    "preuve dans les 5 premiers": "26/32",
+    "hors sujet avec résultat": "1/12",
+    "abstention à tort": "1/32",
+    "preuves écartées par le seuil": "27/82"
+   }
+  },
+  "V3 sans seuil": {
+   "reglage": {
+    "demandes": 33,
+    "rappel@5": 0.619,
+    "rappel@10": 0.706,
+    "précision@5": 0.358,
+    "MRR": 0.7,
+    "nDCG@10": 0.616,
+    "preuve dans les 5 premiers": "28/33",
+    "hors sujet avec résultat": "13/13",
+    "abstention à tort": "0/33",
+    "preuves écartées par le seuil": null
+   },
+   "controle": {
+    "demandes": 32,
+    "rappel@5": 0.598,
+    "rappel@10": 0.72,
+    "précision@5": 0.325,
+    "MRR": 0.722,
+    "nDCG@10": 0.628,
+    "preuve dans les 5 premiers": "30/32",
+    "hors sujet avec résultat": "12/12",
+    "abstention à tort": "0/32",
+    "preuves écartées par le seuil": null
+   }
+  },
+  "V3 avec seuil": {
+   "reglage": {
+    "demandes": 33,
+    "rappel@5": 0.576,
+    "rappel@10": 0.654,
+    "précision@5": 0.375,
+    "MRR": 0.691,
+    "nDCG@10": 0.594,
+    "preuve dans les 5 premiers": "27/33",
+    "hors sujet avec résultat": "0/13",
+    "abstention à tort": "1/33",
+    "preuves écartées par le seuil": "15/82"
+   },
+   "controle": {
+    "demandes": 32,
+    "rappel@5": 0.567,
+    "rappel@10": 0.665,
+    "précision@5": 0.408,
+    "MRR": 0.705,
+    "nDCG@10": 0.595,
+    "preuve dans les 5 premiers": "29/32",
+    "hors sujet avec résultat": "1/12",
+    "abstention à tort": "1/32",
+    "preuves écartées par le seuil": "27/88"
+   }
+  }
+ }
+}
