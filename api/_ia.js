@@ -1,5 +1,8 @@
 // api/_ia.js — Appels à l'IA, partagés par la conversation (chat.js), l'Espace Imam (imam.js) et les traductions.
 import { suivi } from './_mesures.js';
+import { cout } from './_couts.js';
+// Ce qu'un appel peut coûter au plus : un jeton par caractère envoyé (c'est toujours moins), et toute la sortie permise
+export const maximum = (modele, envoi) => cout(modele, { entree: 0, ecriture: JSON.stringify(envoi).length + 1000, cache: 0, sortie: envoi.max_tokens });
 export const MODELE = 'claude-sonnet-5-6';
 
 const evenements = async function* (flux) {
@@ -18,11 +21,13 @@ async function* surveiller(flux, note) {
   } finally { note.fin(motif || 'coupé'); }
 }
 export async function ia(corps, signal, role = 'reponse') {
-  const s = suivi(), modele = corps.model || MODELE; if (s) s.permettre();
-  const note = s && s.ouvrir(role, modele);
+  const s = suivi(), modele = corps.model || MODELE, envoi = { model: MODELE, max_tokens: 16000, stream: true, fallbacks: 'default', ...corps };
+  if (s?.plafond) delete envoi.fallbacks;      // un seul modèle, donc une seule facture possible par appel
+  const pire = s?.plafond ? maximum(modele, envoi) : 0; if (s) s.permettre(pire);
+  const note = s && s.ouvrir(role, modele); if (pire) s.appels.at(-1).pire = pire;
   const r = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },
-    body: JSON.stringify({ model: MODELE, max_tokens: 16000, stream: true, fallbacks: 'default', ...corps })
+    body: JSON.stringify(envoi)
   }).catch(e => { note?.fin('réseau'); throw Object.assign(e, { gratuit: true }); });
   if (!r.ok) { const d = await r.json().catch(() => ({})); note?.fin('http ' + r.status); throw Object.assign(new Error('Anthropic ' + r.status + ' ' + (d.error && d.error.type)), { statut: r.status, gratuit: true }); }      // gratuit : l'IA n'a pas travaillé, la demande peut être rendue
   return note ? surveiller(r.body, note) : r.body;

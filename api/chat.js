@@ -73,6 +73,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const filtre = poser(trouves.hadiths, lang, false, P), texte = sujet ? await orienter(V.texte, lang) : V.texte; let fin = await filtre.ajouter(texte) + await filtre.finir();
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
+  if (s.plafond) s.trace = { plan: trouves.plan, transmis, sensible: sujet, brut, fiches: V.fiches, manques: V.manques, consignes: system.length };
   return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees }, controle: V };
 }
 
@@ -115,10 +116,12 @@ export default async function handler(req, res) {
   await mesurer({ mode: body.mode, langue: lang }, async s => { try {
     if (question) {
       for (const m of messages) if (m.role === 'assistant') m.content = replier(m.content);
+      if (process.env.VERCEL_ENV === 'preview' && body.essai > 0) s.plafond = Math.min(3, +body.essai);      // essai payant accordé : jamais en production
       const etapes = body.etapes === 1; if (etapes) souffle = setInterval(() => { if (res.headersSent) res.write(': \n\n'); }, 15000);      // le réseau d'un téléphone coupe une attente muette
       const r = await repondre({ messages, lang, rubrique: body.rubrique || '', req, signal, s, dire: etape => { if (etapes) ecrire({ type: 'nour_etape', etape }); } });
       clearInterval(souffle); const t = s.total(); ecrire({ type: 'message_start', message: { usage: { input_tokens: t.entree + t.cache + t.ecriture } } });
       dire(r.texte); ecrire({ type: 'nour_preuves', ...r.preuves });      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
+      if (s.plafond) ecrire({ type: 'nour_essai', ...s.trace, engage: s.engage(), appels: s.appels, etapes: s.etapes });
       ecrire({ type: 'message_delta', delta: { stop_reason: 'end_turn' }, usage: { output_tokens: t.sortie } }); await s.finir(r.controle.abstention ? 'abstention' : 'reponse'); return res.end();
     }
     // Traduire une réponse déjà contrôlée : les hadiths repassent par leur repère, le texte, le degré et la référence sont posés de nouveau, dans la langue demandée
@@ -139,6 +142,7 @@ export default async function handler(req, res) {
     dire(await b.ajouter(await a.finir()) + await b.finir());
     await s.finir('traduction'); res.end();
   } catch (e) {
+    if (s.plafond) ecrire({ type: 'nour_essai', faute: e.message, engage: s.engage(), appels: s.appels, etapes: s.etapes });
     clearInterval(souffle); if (arret.signal.aborted) return;
     console.error('[chat]', e.message); const code = e.verification ? 'verification' : 'panne', envoye = res.headersSent;
     // Une réponse non contrôlée n'est jamais montrée. La question est rendue ; si la réponse a été écrite, elle reste comptée dans le total du service

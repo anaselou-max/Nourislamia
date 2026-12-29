@@ -15,7 +15,9 @@ export function creerSuivi({ mode, langue = '', plafond = {} } = {}) {
     total: () => appels.reduce((t, a) => ({ entree: t.entree + a.entree, cache: t.cache + a.cache, ecriture: t.ecriture + a.ecriture, sortie: t.sortie + a.sortie, usd: t.usd + a.usd }), { entree: 0, cache: 0, ecriture: 0, sortie: 0, usd: 0 }),
     reste: () => Math.max(0, L.appels - appels.length),
     // Demandé avant chaque appel payant : au-delà d'une limite, l'appel ne part pas
-    permettre() { const t = s.total(); if (appels.length >= L.appels || t.entree + t.cache + t.ecriture + t.sortie >= L.jetons || t.usd >= L.question) throw Object.assign(new Error('limite de la demande atteinte'), { budget: true, gratuit: !appels.length }); },
+    // Essai payant (version d'essai seulement) : un appel ne part que si son coût le plus élevé possible tient encore dans le plafond ; un appel sans facture lisible compte pour ce maximum
+    plafond: 0, engage: () => appels.reduce((t, a) => t + (['end_turn', 'max_tokens', 'refusal', 'stop_sequence'].includes(a.motif) ? a.usd : a.pire || 0), 0),
+    permettre(pire = 0) { if (s.plafond && s.engage() + pire > s.plafond) throw Object.assign(new Error('plafond de l\'essai atteint'), { budget: true, gratuit: !appels.length }); const t = s.total(); if (appels.length >= L.appels || t.entree + t.cache + t.ecriture + t.sortie >= L.jetons || t.usd >= L.question) throw Object.assign(new Error('limite de la demande atteinte'), { budget: true, gratuit: !appels.length }); },
     ouvrir(role, modele) { const a = { role, modele, entree: 0, cache: 0, ecriture: 0, sortie: 0, usd: 0, ms: 0, motif: '' }, d = performance.now(); appels.push(a); return { usage: (m, u) => compter(a, m, u), fin: motif => { a.ms = Math.round(performance.now() - d); if (motif) a.motif = motif; } }; },
     async etape(nom, f) { const d = performance.now(); try { return await f(); } finally { etapes[nom] = (etapes[nom] || 0) + Math.round(performance.now() - d); } },
     // Une seule ligne, faite des seuls champs permis ; rend cette ligne

@@ -94,6 +94,12 @@ test('une seconde parole inventée sous un vrai hadith, et un verdict donné au 
   for (const t of ['Quand elle est divorcée, une femme attend un délai.', 'Tu dois quitter la mosquée calmement.', 'Si tu reviens, ton mariage est valide.']) assert.equal((await n(t)).trim(), t);
 });
 test('une réponse illisible de l\'IA ne laisse aucun de ses mots dans le message d\'erreur', async () => { const { enJson } = await import('../api/_ia.js'); assert.throws(() => enJson('ZEBRE {'), e => !/ZEBRE/.test(e.message)); });
+test('essai payant : un appel dont le coût maximal dépasse le plafond ne part pas ; sans facture lisible, le maximum est compté', async () => {
+  const { creerSuivi } = await import('../api/_mesures.js'), { maximum } = await import('../api/_ia.js'), s = creerSuivi({ mode: 'chat' }); s.plafond = .5;
+  const pire = maximum('claude-sonnet-5-6', { max_tokens: 16000, x: 'a'.repeat(20000) }); assert.ok(pire > .21 && pire < .22);
+  s.permettre(pire); const a = s.ouvrir('a', 'claude-sonnet-5-6'); a.usage('', { input_tokens: 5, output_tokens: 1 }); a.fin('coupé'); s.appels[0].pire = pire; assert.equal(s.engage(), pire); s.permettre(pire);
+  s.ouvrir('b', 'claude-sonnet-5-6').fin('réseau'); s.appels[1].pire = pire; assert.throws(() => s.permettre(pire), e => e.budget);
+});
 test('le jeu de 208 questions est complet, ses preuves existent et 52 questions restent à part', async () => {
   const { execFileSync } = await import('node:child_process'); assert.match(execFileSync(process.execPath, ['outils/qualite/questions.mjs']).toString(), /^208 questions, 52 réservées, 16 catégories/);
 });
