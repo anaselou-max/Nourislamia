@@ -1,0 +1,107 @@
+{
+ "livres": {
+  "bukhari": {
+   "recits": 7283,
+   "dans le recueil contrôlé": 1181,
+   "non lus par l’IA, par nature estimée": {
+    "parole": 3273,
+    "compagnon": 426,
+    "acte": 1084,
+    "mention": 966,
+    "approbation": 72,
+    "indetermine": 187,
+    "description": 55,
+    "commentaire": 6,
+    "successeur": 33
+   }
+  },
+  "muslim": {
+   "recits": 7391,
+   "dans le recueil contrôlé": 1328,
+   "non lus par l’IA, par nature estimée": {
+    "commentaire": 23,
+    "parole": 3021,
+    "indetermine": 616,
+    "mention": 1011,
+    "acte": 850,
+    "compagnon": 334,
+    "successeur": 145,
+    "description": 20,
+    "approbation": 43
+   }
+  },
+  "abudawud": {
+   "recits": 5276,
+   "dans le recueil contrôlé": 638,
+   "non lus par l’IA, par nature estimée": {
+    "acte": 787,
+    "parole": 2526,
+    "successeur": 99,
+    "compagnon": 258,
+    "mention": 658,
+    "indetermine": 242,
+    "approbation": 49,
+    "description": 18,
+    "avis": 1
+   }
+  },
+  "tirmidhi": {
+   "recits": 4053,
+   "dans le recueil contrôlé": 678,
+   "non lus par l’IA, par nature estimée": {
+    "parole": 2237,
+    "acte": 496,
+    "mention": 418,
+    "indetermine": 62,
+    "compagnon": 106,
+    "approbation": 22,
+    "successeur": 19,
+    "description": 15
+   }
+  },
+  "nasai": {
+   "recits": 5768,
+   "dans le recueil contrôlé": 1074,
+   "non lus par l’IA, par nature estimée": {
+    "acte": 951,
+    "parole": 2487,
+    "mention": 757,
+    "indetermine": 156,
+    "compagnon": 209,
+    "approbation": 55,
+    "successeur": 56,
+    "description": 23
+   }
+  },
+  "ibnmajah": {
+   "recits": 4345,
+   "dans le recueil contrôlé": 898,
+   "non lus par l’IA, par nature estimée": {
+    "parole": 2218,
+    "mention": 417,
+    "acte": 631,
+    "compagnon": 90,
+    "indetermine": 45,
+    "approbation": 30,
+    "description": 11,
+    "successeur": 5
+   }
+  }
+ },
+ "total": {
+  "parole": 15762,
+  "compagnon": 1423,
+  "acte": 4799,
+  "mention": 4227,
+  "approbation": 271,
+  "indetermine": 1308,
+  "description": 142,
+  "commentaire": 29,
+  "successeur": 357,
+  "avis": 1
+ },
+ "controle": 5798,
+ "reserves_imam": 377,
+ "signales": 10862,
+ "note": "Natures estimées par programme, sans relecture humaine. « acte » veut dire : le texte rapporte un fait du Prophète ﷺ sans parole directe reconnue."
+}
