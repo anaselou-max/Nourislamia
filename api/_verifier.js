@@ -105,7 +105,7 @@ async function fautesDe(u, C) {
   const annonce = /[:：]\s*\S/.test(s.replace(/[*_]/g, '')) && dire, finit = /[:：]\s*[*_]*\s*$/.test(s);
   if (prophete && dire && !finit && !limite && !a('h') && !P.length && !(a('v') && allah)) dit('prophete');
   // Un livre de la bibliothèque rapporte ; il ne suffit pas à prêter une parole au Prophète ﷺ : la phrase nomme alors celui qui rapporte, et le passage contient bien autre chose que l'avis d'un Compagnon ou de Malik
-  if (prophete && dire && !finit && !limite && !a('h') && P.length && P.every(p => p.ouvrage) && (!P.some(p => noms.includes(X.auteurDe[p.livre])) || P.every(p => p.livre === 'malik' && p.natures.every(n => ['compagnon', 'successeur', 'avis', 'pratique'].includes(n))))) dit('prophete');
+  if (prophete && dire && !finit && !limite && !a('h') && P.length && P.every(p => p.ouvrage) && (!P.some(p => (u.nomme?.length ? u.nomme : noms).includes(X.auteurDe[p.livre])) || P.every(p => p.livre === 'malik' && p.natures.every(n => ['compagnon', 'successeur', 'avis', 'pratique'].includes(n))))) dit('prophete');
   if (voit(X.RETENU, s) && !limite && !etiquetteSeule && !P.some(p => X.RETENU_AR.test(enArabe(p.t)) || voit(X.RETENU, p.t))) dit('retenu');
   if (voit(X.INEXISTANT, s)) dit('inexistant');
   if (!limite && !u.titre && await forceChangee(s, S, lang)) dit('force');
@@ -143,6 +143,10 @@ export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passag
     u.portee = [...new Set(k)]; u.ligne = lignes[u.l];
     const liste = /^\s*(?:[-*•>|]|\d+[.)])/.test(u.ligne); let j = i - 1; while (j >= 0 && (U[j].l === u.l || (liste && /^\s*(?:[-*•>|]|\d+[.)])/.test(lignes[U[j].l])))) j--;      // la ligne qui annonce celle-ci, par-dessus sa liste
     const avant = !u.titre && U[j] && !U[j].seul && /[:：]\s*[*_]*\s*$/.test(U[j].t) ? U[j].t : ''; u.annonce = avant; u.prudent = liste && !!avant && voit(X.LIMITE, avant);
+    // « Il mentionne aussi… » : l'auteur est celui de la phrase d'avant
+    { let j = i - 1; while (j >= 0 && U[j].seul) j--; const n = nomsDans(X.NOMS, u.t.replace(REPERES, ' ')); u.nomme = n.length || !U[j] || U[j].titre || U[j].section !== u.section || !renvoie(u.t) ? n : U[j].nomme || []; }
+    // « **Le récit selon lequel…** », seul sur sa ligne, puis « Je ne l'ai pas trouvé » : un intitulé, pas une affirmation
+    if (/^\s*\*\*[^*]+\*\*\s*$/.test(u.ligne) && !u.reperes.length && U[i + 1] && !U[i + 1].seul && !U[i + 1].titre && voit(X.LIMITE, U[i + 1].t)) u.prudent = true;
     // « Ibn as-Salah distingue deux sortes : » se prouve par la liste qu'elle ouvre
     u.liste = []; if (!u.titre && !u.seul && /[:：]\s*[*_]*\s*$/.test(u.t)) for (const v of U.slice(i + 1)) { if (!/^\s*(?:[-*•|]|\d+[.)])\s/.test(lignes[v.l]) || v.section !== u.section) break; u.liste.push(...de(v)); }
     u.appui = !!u.portee.length || U.some(v => v.section === u.section && v.id > j && de(v).length);
