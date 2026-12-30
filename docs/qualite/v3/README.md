@@ -1,6 +1,7 @@
 # Moteur V3 : état, preuves, limites
 
-29/12/2026. Branche `claude/amazing-albattani-0we3cs`. **Rien n'est en ligne**, aucun appel payant, aucune migration appliquée, aucune relecture humaine.
+29/12/2026. Branche `claude/amazing-albattani-0we3cs`. **Rien n'est en ligne**, aucune migration appliquée, aucune relecture humaine.
+**Essai réel du 30/12/2026 :** 14 questions, 2,67 $, deux fautes critiques trouvées puis corrigées, pas encore réessayées. Bilan : [`docs/science/phase-2c/`](../../science/phase-2c/README.md). La suite de cette page décrit l'état d'avant cet essai.
 La V3 s'allume avec `NOUR_PHASE2=1`, en version d'essai seulement : en production, ce réglage est ignoré (un test le vérifie).
 
 ## Parcours d'une question
