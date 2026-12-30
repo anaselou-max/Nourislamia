@@ -5,7 +5,7 @@
 ## À savoir d'abord
 1. Quatre vrais essais : **trois réussis, un partiel**. Aucun hadith inventé, à ma lecture.
 2. **Notre moteur ne se généralise pas** : 10 % sur 91 questions neuves, contre 47 % sur les questions connues.
-3. La recherche par le sens, avec un modèle libre, gratuit et local : **40 %** sur les mêmes questions. Elle manque donc encore plus de la moitié.
+3. La recherche par le sens, avec BGE-M3, modèle libre essayé ici sans service extérieur : **59 %** sur les mêmes questions, et 13 sujets inconnus sur 23 contre 1. Elle manque donc encore quatre questions sur dix, et répond même quand il n'y a rien à trouver.
 4. **C'est l'IA qui rend la recherche possible** : elle nomme en arabe ce que le dictionnaire ignore. Notre seuil jetait ensuite de bons passages.
 5. Sans ce seuil : 7 → 12 passages attendus sur 14, sur les quatre questions du diagnostic. Avec plus de hors sujet.
 6. Contrôle logique structuré : bon sur des fautes fabriquées, **0 sur 26** en raisonnement neuf. Débranché.

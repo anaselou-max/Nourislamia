@@ -31,14 +31,16 @@ Mesurée avec le code lui-même : [final](../../qualite/v4.5/ablation-fin.json),
 
 Mots et racines sont presque interchangeables : retirer l'un coûte peu. Aucun des deux n'est indispensable tant que l'autre reste. Le graphe ajoute 17 réponses fausses à des questions qui restaient sans réponse.
 
-`gte` seul donne 17 %, 34 %, 40 % : la fusion n'est qu'à égalité avec lui.
+`gte` seul donne 16 %, 34 %, 40 % : la fusion n'est qu'à égalité avec lui.
+
+**Avec le meilleur modèle, la fusion nuit.** BGE-M3 seul : 40 %, 56 %, **59 %**. Fondu avec racines et dictionnaire (poids double) : 15 %, 41 %, 50 %. Une recherche hybride n'est donc **pas justifiée** pour une question brute : le bon modèle de sens seul fait mieux. Les poids n'ont pas été réglés après coup sur ce jeu.
 
 ## Avec les recherches écrites par l'IA
 Les quatre plans réels, rejoués. Passages attendus dans les 10 premiers, sur 14 :
 
-| Mots + racines | `gte` | `e5-base` | Mots + `gte` | Mots + `e5-base` |
-|---|---|---|---|---|
-| **10** | 6 | 8 | 10 | **11** |
+| Mots + racines | `gte` | `e5-base` | BGE-M3 | Mots + `gte` | Mots + `e5-base` | Mots + BGE-M3 |
+|---|---|---|---|---|---|---|
+| **10** | 6 | 8 | 7 | 10 | **11** | 10 |
 
 **Quand l'IA traduit déjà la question en termes arabes, le sens n'ajoute presque rien.** Quatre questions seulement, qui ont servi au diagnostic : un indice à confirmer.
 

@@ -7,10 +7,11 @@ Jeu écrit avant toute mesure, réglages figés avant : [protocole](../../qualit
 |---|---|---|
 | Moteur 3A, un bon passage dans les 10 premiers | 47 % | **10 %** |
 | `gte`, recherche par le sens | 60 % | **40 %** |
+| BGE-M3, recherche par le sens | 64 % | **59 %** |
 
 **Le progrès de la phase 3A venait surtout de questions vues en enrichissant le dictionnaire.** Il ne se généralise pas.
 
-Sujets absents du dictionnaire (lot C, 23 questions) : moteur **1**, `gte` **6**, `e5-base` **9**.
+Sujets absents du dictionnaire (lot C, 23 questions) : moteur **1**, `gte` **6**, `e5-base` **9**, BGE-M3 **13**.
 
 ## Ce qui a été construit
 **Planificateur** (`_planificateur.js`, `NOUR_PLAN=1`, éteint). Dans l'appel d'analyse déjà payé, l'IA propose : intention, discipline, concepts, faits, manques, hypothèses, termes arabes, variantes, ouvrages, recherches contraires, une clarification. Un concept reste une **hypothèse**. Le programme retire toute référence, tout lien et toute règle religieuse écrits dans le plan. **Jamais essayé avec la vraie IA.**
