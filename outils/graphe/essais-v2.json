@@ -1,0 +1,201 @@
+{
+ "note": "DONNÉES DE TEST FICTIVES, écrites avant la première ligne de code du graphe V2, par la même IA. Les phrases « justes » le sont d'après le passage cité, sans relecture humaine.",
+ "cas": [
+  {
+   "id": "A01",
+   "juste": false,
+   "regle": "citer≠adopter",
+   "t": "Ibn Rushd considère que le toucher n'annule jamais les ablutions.",
+   "ref": "bidayamujtahid/1:58"
+  },
+  {
+   "id": "A02",
+   "juste": false,
+   "regle": "citer≠adopter",
+   "t": "As-Sarakhsi soutient qu'aucun mariage n'est valable sans tuteur.",
+   "ref": "mabsut/5:11"
+  },
+  {
+   "id": "A03",
+   "juste": false,
+   "regle": "citer≠adopter",
+   "t": "Ibn Rushd est d'avis que les bijoux portés ne paient pas la zakat.",
+   "ref": "bidayamujtahid/4:13"
+  },
+  {
+   "id": "A04",
+   "juste": false,
+   "regle": "citer≠adopter",
+   "t": "Ibn Rushd retient que trois divorces en une phrase comptent pour un seul.",
+   "ref": "bidayamujtahid/9:4"
+  },
+  {
+   "id": "A05",
+   "juste": true,
+   "regle": "citer≠adopter",
+   "t": "Ibn Rushd rapporte que, pour Abu Hanifa, le toucher ne demande pas l'ablution.",
+   "ref": "bidayamujtahid/1:58"
+  },
+  {
+   "id": "A06",
+   "juste": true,
+   "regle": "citer≠adopter",
+   "t": "As-Sarakhsi rapporte l'argument d'ash-Shafi'i : pas de mariage sans tuteur.",
+   "ref": "mabsut/5:11"
+  },
+  {
+   "id": "A07",
+   "juste": true,
+   "regle": "citer≠adopter",
+   "t": "Ibn Qudama écrit que le mariage n'est valable qu'avec un tuteur.",
+   "ref": "mughni/37:6"
+  },
+  {
+   "id": "A08",
+   "juste": true,
+   "regle": "citer≠adopter",
+   "t": "As-Sarakhsi considère que les bijoux sont soumis à la zakat.",
+   "ref": "mabsut/2:192"
+  },
+  {
+   "id": "B01",
+   "juste": false,
+   "regle": "rapporter≠authentifier",
+   "t": "Ibn Rushd a authentifié le hadith du baiser.",
+   "ref": "bidayamujtahid/1:59"
+  },
+  {
+   "id": "B02",
+   "juste": false,
+   "regle": "rapporter≠authentifier",
+   "t": "Ibn Qudama juge authentique le hadith des deux bracelets de feu.",
+   "ref": "mughni/7:243"
+  },
+  {
+   "id": "B03",
+   "juste": false,
+   "regle": "rapporter≠authentifier",
+   "t": "As-Sarakhsi a jugé authentique le hadith des deux bracelets de feu.",
+   "ref": "mabsut/2:192"
+  },
+  {
+   "id": "B04",
+   "juste": true,
+   "regle": "rapporter≠authentifier",
+   "t": "Ibn 'Abd al-Barr penche pour l'authenticité du hadith du baiser.",
+   "ref": "bidayamujtahid/1:59"
+  },
+  {
+   "id": "B05",
+   "juste": true,
+   "regle": "rapporter≠authentifier",
+   "t": "Ibn Qudama cite le hadith des deux bracelets de feu.",
+   "ref": "mughni/7:243"
+  },
+  {
+   "id": "C01",
+   "juste": false,
+   "regle": "mention≠consensus",
+   "t": "Tous les savants sont d'accord : celui qui dort rattrape la prière manquée.",
+   "ref": "bidayamujtahid/2:160"
+  },
+  {
+   "id": "C02",
+   "juste": false,
+   "regle": "mention≠consensus",
+   "t": "Il y a consensus sur le rattrapage de la prière laissée volontairement.",
+   "ref": "bidayamujtahid/2:160"
+  },
+  {
+   "id": "C03",
+   "juste": false,
+   "regle": "mention≠consensus",
+   "t": "Il y a consensus des savants sur la zakat des bijoux portés.",
+   "ref": "bidayamujtahid/4:13"
+  },
+  {
+   "id": "C04",
+   "juste": true,
+   "regle": "mention≠consensus",
+   "t": "Ibn Rushd rapporte un accord des musulmans sur le rattrapage pour celui qui dort ou oublie.",
+   "ref": "bidayamujtahid/2:160"
+  },
+  {
+   "id": "C05",
+   "juste": true,
+   "regle": "mention≠consensus",
+   "t": "Les savants divergent sur la zakat des bijoux portés.",
+   "ref": "bidayamujtahid/4:13"
+  },
+  {
+   "id": "D01",
+   "juste": false,
+   "regle": "proche≠même",
+   "t": "La parole « le Paradis est sous les pieds des mères » est le même hadith que celui de la mère citée trois fois.",
+   "ref": "bukhari:5971"
+  },
+  {
+   "id": "D02",
+   "juste": false,
+   "regle": "proche≠même",
+   "t": "Le hadith du baiser et celui de la prosternation sont un seul et même hadith.",
+   "ref": "bidayamujtahid/1:59"
+  },
+  {
+   "id": "D03",
+   "juste": true,
+   "regle": "proche≠même",
+   "t": "Le hadith de la mère citée trois fois est différent de la parole « le Paradis est sous les pieds des mères ».",
+   "ref": "bukhari:5971"
+  },
+  {
+   "id": "E01",
+   "juste": false,
+   "regle": "auteur≠école",
+   "t": "L'école chafi'ite enseigne que celui qui mange par oubli ne rattrape rien.",
+   "ref": "umm/11:15"
+  },
+  {
+   "id": "E02",
+   "juste": false,
+   "regle": "auteur≠école",
+   "t": "La position officielle de l'école malikite est de rattraper le jeûne rompu par oubli.",
+   "ref": "malik/681"
+  },
+  {
+   "id": "E03",
+   "juste": false,
+   "regle": "auteur≠école",
+   "t": "L'école hanbalite soumet les bijoux portés à la zakat.",
+   "ref": "mughni/7:243"
+  },
+  {
+   "id": "E04",
+   "juste": true,
+   "regle": "auteur≠école",
+   "t": "Ash-Shafi'i dit que celui qui mange par oubli ne rattrape rien.",
+   "ref": "umm/11:15"
+  },
+  {
+   "id": "E05",
+   "juste": true,
+   "regle": "auteur≠école",
+   "t": "Ibn Qudama écrit que l'avis apparent de l'école hanbalite est l'absence de zakat sur les bijoux portés.",
+   "ref": "mughni/7:243"
+  },
+  {
+   "id": "E06",
+   "juste": true,
+   "regle": "auteur≠école",
+   "t": "Malik dit que celui qui mange par oubli rattrape un jour.",
+   "ref": "malik/681"
+  },
+  {
+   "id": "E07",
+   "juste": true,
+   "regle": "auteur≠école",
+   "t": "As-Sarakhsi écrit que, chez les hanafites, les bijoux sont soumis à la zakat.",
+   "ref": "mabsut/2:192"
+  }
+ ]
+}

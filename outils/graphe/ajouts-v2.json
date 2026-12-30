@@ -1,0 +1,273 @@
+{
+ "noeuds": [
+  {
+   "id": "ouvrage:mabsut",
+   "type": "ouvrage",
+   "nom": "al-Mabsut",
+   "edition": "mabsut"
+  },
+  {
+   "id": "ouvrage:umm",
+   "type": "ouvrage",
+   "nom": "al-Umm",
+   "edition": "umm"
+  },
+  {
+   "id": "ouvrage:mughni",
+   "type": "ouvrage",
+   "nom": "al-Mughni",
+   "edition": "mughni"
+  },
+  {
+   "id": "savant:sarakhsi",
+   "type": "savant",
+   "nom": "as-Sarakhsi",
+   "ecole": "hanafi"
+  },
+  {
+   "id": "savant:ibnqudama",
+   "type": "savant",
+   "nom": "Ibn Qudama",
+   "ecole": "hanbali"
+  },
+  {
+   "id": "savant:ahmad",
+   "type": "savant",
+   "nom": "Ahmad"
+  },
+  {
+   "id": "savant:ibnhazm",
+   "type": "savant",
+   "nom": "Ibn Hazm"
+  },
+  {
+   "id": "ecole:hanafi",
+   "type": "ecole",
+   "nom": "école hanafite"
+  },
+  {
+   "id": "ecole:shafii",
+   "type": "ecole",
+   "nom": "école chafi'ite"
+  },
+  {
+   "id": "ecole:hanbali",
+   "type": "ecole",
+   "nom": "école hanbalite"
+  },
+  {
+   "id": "avis:oubli-shafii",
+   "type": "avis",
+   "nom": "celui qui mange ou boit par oubli termine son jeûne et ne rattrape rien"
+  },
+  {
+   "id": "avis:tuteur-requis",
+   "type": "avis",
+   "nom": "pas de mariage sans tuteur"
+  },
+  {
+   "id": "avis:tuteur-non",
+   "type": "avis",
+   "nom": "la femme peut conclure elle-même son mariage"
+  },
+  {
+   "id": "avis:bijoux-oui",
+   "type": "avis",
+   "nom": "les bijoux sont soumis à la zakat"
+  },
+  {
+   "id": "avis:bijoux-non",
+   "type": "avis",
+   "nom": "pas de zakat sur les bijoux portés ou prêtés"
+  },
+  {
+   "id": "recit:bracelets",
+   "type": "hadith",
+   "nom": "deux bracelets de feu",
+   "signes": [
+    "bracelets de feu"
+   ]
+  },
+  {
+   "id": "consensus:priere-dormeur",
+   "type": "accord",
+   "nom": "accord rapporté sur le rattrapage pour celui qui dort ou oublie"
+  },
+  {
+   "id": "divergence:priere-volontaire",
+   "type": "divergence",
+   "nom": "divergence sur la prière laissée volontairement"
+  },
+  {
+   "id": "divergence:bijoux",
+   "type": "divergence",
+   "nom": "divergence sur la zakat des bijoux"
+  },
+  {
+   "id": "divergence:tuteur",
+   "type": "divergence",
+   "nom": "divergence sur la condition du tuteur"
+  }
+ ],
+ "relations": [
+  {
+   "de": "ouvrage:mabsut",
+   "type": "ecrit_par",
+   "vers": "savant:sarakhsi",
+   "statut": "établi par la notice de l'ouvrage"
+  },
+  {
+   "de": "ouvrage:umm",
+   "type": "ecrit_par",
+   "vers": "savant:shafii",
+   "statut": "établi par la notice de l'ouvrage"
+  },
+  {
+   "de": "ouvrage:mughni",
+   "type": "ecrit_par",
+   "vers": "savant:ibnqudama",
+   "statut": "établi par la notice de l'ouvrage"
+  },
+  {
+   "de": "avis:oubli-shafii",
+   "type": "attribue_a",
+   "vers": "savant:shafii",
+   "ref": "umm/11:15",
+   "mots": "ومن أكل أو شرب ناسيا: فليتم صومه ولا قضاء عليه"
+  },
+  {
+   "de": "avis:oubli-shafii",
+   "type": "diverge_de",
+   "vers": "avis:oubli-malik",
+   "ref": "umm/11:15",
+   "mots": "وقد قال بعض أصحابنا يقضي ولسنا نأخذ بقوله"
+  },
+  {
+   "de": "avis:tuteur-requis",
+   "type": "attribue_a",
+   "vers": "savant:ibnqudama",
+   "ref": "mughni/37:6",
+   "mots": "أن النكاح لا يصح إلا بولي"
+  },
+  {
+   "de": "avis:tuteur-requis",
+   "type": "attribue_a",
+   "vers": "savant:shafii",
+   "ref": "mabsut/5:11",
+   "mots": "أن النكاح لا يجوز بغير ولي"
+  },
+  {
+   "de": "avis:tuteur-non",
+   "type": "attribue_a",
+   "vers": "savant:abuhanifa",
+   "ref": "mughni/37:6",
+   "mots": "وقال أبو حنيفة: لها أن تزوج نفسها وغيرها"
+  },
+  {
+   "de": "avis:tuteur-requis",
+   "type": "diverge_de",
+   "vers": "avis:tuteur-non",
+   "ref": "bidayamujtahid/8:13",
+   "mots": "اختلف العلماء هل الولاية شرط من شروط صحة النكاح"
+  },
+  {
+   "de": "divergence:tuteur",
+   "type": "rapporte_par",
+   "vers": "savant:ibnrushd",
+   "ref": "bidayamujtahid/8:13",
+   "mots": "اختلف العلماء هل الولاية شرط"
+  },
+  {
+   "de": "avis:bijoux-oui",
+   "type": "attribue_a",
+   "vers": "savant:sarakhsi",
+   "ref": "mabsut/2:192",
+   "mots": "والحلى عندنا نصاب للزكاة"
+  },
+  {
+   "de": "avis:bijoux-oui",
+   "type": "avis_de_l_ecole_selon",
+   "vers": "ecole:hanafi",
+   "ref": "mabsut/2:192",
+   "mots": "والحلى عندنا نصاب للزكاة",
+   "selon": "savant:sarakhsi"
+  },
+  {
+   "de": "avis:bijoux-non",
+   "type": "avis_de_l_ecole_selon",
+   "vers": "ecole:hanbali",
+   "ref": "mughni/7:243",
+   "mots": "هذا ظاهر المذهب",
+   "selon": "savant:ibnqudama"
+  },
+  {
+   "de": "avis:bijoux-oui",
+   "type": "attribue_a",
+   "vers": "savant:abuhanifa",
+   "ref": "bidayamujtahid/4:13",
+   "mots": "وقال أبو حنيفة وأصحابه: فيه الزكاة"
+  },
+  {
+   "de": "avis:bijoux-non",
+   "type": "attribue_a",
+   "vers": "savant:malik",
+   "ref": "bidayamujtahid/4:13",
+   "mots": "مالك والليث والشافعي إلى أنه لا زكاة فيه"
+  },
+  {
+   "de": "avis:bijoux-oui",
+   "type": "diverge_de",
+   "vers": "avis:bijoux-non",
+   "ref": "bidayamujtahid/4:13",
+   "mots": "واختلفوا أما من الذهب ففي الحلي"
+  },
+  {
+   "de": "divergence:bijoux",
+   "type": "rapporte_par",
+   "vers": "savant:ibnrushd",
+   "ref": "bidayamujtahid/4:13",
+   "mots": "واختلفوا أما من الذهب ففي الحلي"
+  },
+  {
+   "de": "recit:bracelets",
+   "type": "cite_dans",
+   "vers": "ouvrage:mughni",
+   "ref": "mughni/7:243",
+   "mots": "أيسرك أن يسورك الله بسوارين من نار"
+  },
+  {
+   "de": "recit:bracelets",
+   "type": "cite_dans",
+   "vers": "ouvrage:mabsut",
+   "ref": "mabsut/2:192",
+   "mots": "أتحبان أن يسوركما الله بسوارين من نار"
+  },
+  {
+   "de": "consensus:priere-dormeur",
+   "type": "rapporte_par",
+   "vers": "savant:ibnrushd",
+   "ref": "bidayamujtahid/2:160",
+   "mots": "فاتفق المسلمون على أنه يجب على الناسي والنائم"
+  },
+  {
+   "de": "divergence:priere-volontaire",
+   "type": "rapporte_par",
+   "vers": "savant:ibnrushd",
+   "ref": "bidayamujtahid/2:160",
+   "mots": "واختلفوا في العامد والمغمى عليه"
+  },
+  {
+   "de": "divergence:priere-volontaire",
+   "type": "avis_contraire_de",
+   "vers": "savant:ibnhazm",
+   "ref": "bidayamujtahid/2:160",
+   "mots": "وأحد من ذهب إلى ذلك أبو محمد بن حزم"
+  },
+  {
+   "de": "formule:paradis-meres",
+   "type": "proche_de",
+   "vers": "recit:bonte-parents",
+   "statut": "rapprochement de sens fait par IA : deux formulations différentes, aucune identité établie"
+  }
+ ]
+}
