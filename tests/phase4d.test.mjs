@@ -64,3 +64,12 @@ test('un passage écarté ne laisse pas sa place à un autre : la sélection ret
 test('une école dont le seul passage est écarté redevient « insuffisamment documentée »', async () => {
   for (const id of ['Q04', 'Q12']) { const D = await ouvrir(E.find(x => x.id === id), '4d'); for (const e of Object.values(D.ecoles)) { for (const a of e.avis) assert.ok(D.passages.has(a.passage)); assert.equal(e.etat, e.avis.length ? 'avis rapporté' : 'insuffisamment documentée'); } for (const t of D.nommes) for (const k of t.transmis) assert.ok(D.passages.has(k)); }
 });
+// Vu en rejouant les 28 plans réels : 7 passages cités par la vraie IA auraient été perdus
+test('la suite d’une phrase coupée reste avec elle, et un livre de science du hadith répond avec peu de mots', async () => {
+  const [L, u] = await unite('bidayamujtahid/1:3'), v = L.U[u.i + 1]; assert.equal(u.ouverte, true); assert.equal(S.liee(v, 1, u), true); assert.equal(S.liee({ t: 'واما المسالة الثانية' }, 1, { t: 'x. x', ouverte: true }), true); assert.equal(S.liee({ t: 'واما المسالة. الثانية', ouverte: true }, -1, { t: 'x' }), true); assert.equal(S.liee({ t: 'واما المسالة الثانية' }, 1, { t: 'x' }), false); assert.equal(S.liee({ t: 'واما المسالة الثانية' }, 1, { t: 'x', ouverte: true }), false);
+  const etude = { ...ETUDE, discipline: 'mustalah', sous_questions: [{ texte: 'x', recherches: ['ضعيف روي من وجوه', 'الحسن لغيره تعدد الطرق'] }], concepts: [], expressions: [], variantes: ['انجبار الحديث الضعيف'], conditions: [], contraires: [] };
+  assert.equal((await juger('nukhba/3', etude)).garde, true); assert.equal((await juger('bidayamujtahid/5:17', etude)).garde, false);
+});
+test('le second commentaire reste s’il répond lui-même à une recherche du plan', async () => {
+  const P = new Map([['sadi/4:11', { t: 'أ' }], ['ibnkathir/4:11', { t: 'من شك في عدد الركعات فلم يدر كم صلى' }], ['sadi/4:12', { t: 'ب' }], ['ibnkathir/4:12', { t: 'ب' }]]); assert.deepEqual([...S.commentaires(P, { ...ETUDE, intention: 'situation personnelle' }, await S.trieur(ETUDE)).keys()], ['sadi/4:11', 'ibnkathir/4:11', 'sadi/4:12']);
+});

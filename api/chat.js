@@ -14,7 +14,7 @@ import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
 import { phase2, planifie, planComplet, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
 import { controle4c, contexteCible, selection4d } from './_version.js';
-import { commentaires } from './_selection.js';
+import { commentaires, trieur } from './_selection.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000, DELAI = 240000;
 
@@ -69,7 +69,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const P = await s.etape('sources', async () => {
     laisserPasser(req); const versets = large ? await versetsAOuvrir(trouves.versets, plan.recherches) : [...trouves.versets], M = large && await import('./_moteur.js'), requetes = [...(plan.recherches || []), ...(plan.sous_questions || []).flatMap(q => q.recherches || [])];
     const lus = await passages(versets, lang, large ? { requetes, strict: true } : {}).catch(e => { console.error('[chat] livres', e.message); s.absents.push('tafsirs'); return new Map(); });
-    const P = large && selection4d() ? commentaires(lus, plan.etude) : lus;
+    const P = large && selection4d() ? commentaires(lus, plan.etude, plan.etude && await trieur(plan.etude)) : lus;
     // Le moteur V3 cherche dans les ouvrages, écarte les hadiths hors sujet et prépare le dossier. En panne, la réponse se fait sans lui et le dit dans la trace.
     if (large) { D = await M.documenter({ question, plan, hadiths, planifie: planifie() || complet, fondue: fondue() }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
     return P;
