@@ -1,0 +1,3031 @@
+{
+ "date": "2026-12-30",
+ "version": "phase-3a-2e88612, figée avant tout changement",
+ "plafond_usd": 1.5,
+ "total_usd": 0.8779,
+ "note": "Réponses réelles, reproduites sans retouche. Aucune relecture humaine.",
+ "questions": [
+  {
+   "id": "B1",
+   "type": "A. notion absente du dictionnaire",
+   "lang": "en",
+   "question": "Two scholars who studied side by side and are roughly the same age each pass on reports they heard from the other. Do hadith specialists have a name for that?",
+   "reponse": "**Bismillah ar-Rahman ar-Rahim**\n\n**Yes. It is called *al-mudabbaj* (المدبج):** two peers (*qarīnān*) each narrate from the other. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n\n### Meaning and conditions\n\n- The broader category is *riwāyat al-aqrān*, the narration of peers from one another, and Ibn as-Salah describes peers as those who are close in age and in chain of transmission (isnad). ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n- He notes that al-Hakim Abu 'Abd Allah sometimes considered closeness in isnad sufficient, even without closeness in age. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n- The defining feature of the *mudabbaj* is reciprocity, since each of the two peers narrates from the other. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n\n### Examples given by Ibn as-Salah\n\n- Among the Companions: 'A'isha and Abu Hurayra. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n- Among the Successors (*tābi'ūn*): az-Zuhri and 'Umar ibn 'Abd al-'Aziz. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n- In the following generation: Malik and al-Awza'i. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n- In the generation after that: Ahmad ibn Hanbal and 'Ali ibn al-Madini. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n\nAl-Hakim also cited the mutual narration of Ahmad ibn Hanbal and 'Abd ar-Razzaq under this heading, but Ibn as-Salah did not accept that example. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364)\n\n### When the narration goes only one way\n\nIf one peer narrates from the other, and the other is not known to narrate from him, it is still a narration of peers but it is **not** *mudabbaj*. ⁨(Muqaddimat Ibn as-Salah, 365)⁩ (nour:ibnsalah/365) Ibn as-Salah's example is Sulayman at-Taymi narrating from Mis'ar, with no known narration of Mis'ar from at-Taymi. ⁨(Muqaddimat Ibn as-Salah, 365)⁩ (nour:ibnsalah/365)\n\n### Conclusion\n\nThe case you describe corresponds to *al-mudabbaj*, as defined in the *Muqaddima* of Ibn as-Salah, provided the two scholars count as peers in the technical sense. ⁨(Muqaddimat Ibn as-Salah, 364)⁩ (nour:ibnsalah/364) The texts consulted here do not explain the linguistic origin of the term.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1677,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 195,
+     "usd": 0.005304,
+     "ms": 1995,
+     "motif": "end_turn",
+     "pire": 0.05083
+    },
+    {
+     "role": "reponse",
+     "entree": 5224,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 1221,
+     "usd": 0.022658,
+     "ms": 7212,
+     "motif": "end_turn",
+     "pire": 0.1945475
+    },
+    {
+     "role": "relecture",
+     "entree": 4410,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 2541,
+     "usd": 0.03423,
+     "ms": 14676,
+     "motif": "end_turn",
+     "pire": 0.187205
+    }
+   ],
+   "cout_usd": 0.0622,
+   "secondes": 24.3,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "Nom technique de la transmission réciproque entre deux pairs du même âge et de la même génération d'étude.",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/364",
+       "ibnsalah/365",
+       "ibnsalah/6"
+      ],
+      "contraires": [
+       "ibnsalah/364"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {},
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "autre, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "comprendre"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 0 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "1"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "hadith, mustalah"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "3 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "0 avant, 1 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "0 hadith(s) gardé(s) sur 0, 0 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "rien de plus au-dessus du seuil"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "0 passage(s) qui parlent de divergence, 0 d'accord"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "3 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "aucune supposition repérée"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "1 sous-question(s) sur 1 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "2 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 13"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [],
+    "references": [],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": false,
+    "sous_questions": [
+     {
+      "texte": "Nom technique de la transmission réciproque entre deux pairs du même âge et de la même génération d'étude.",
+      "discipline": "mustalah",
+      "recherches": [
+       "المدبج ورواية الأقران",
+       "رواية القرينين كل منهما عن الآخر",
+       "معرفة المدبج"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [],
+   "transmis": [
+    "ibnsalah/364",
+    "ibnsalah/365",
+    "ibnsalah/6"
+   ],
+   "passages_transmis": [
+    "ibnsalah/364",
+    "ibnsalah/365",
+    "ibnsalah/6"
+   ],
+   "brouillons": [
+    {
+     "texte": "**Bismillah ar-Rahman ar-Rahim**\n\n**Yes. It is called *al-mudabbaj* (المدبج):** two peers (*qarīnān*) each narrate from the other. [[p:ibnsalah:364]]\n\n### Meaning and conditions\n\n- The broader category is *riwāyat al-aqrān*, the narration of peers from one another, and Ibn as-Salah describes peers as those who are close in age and in chain of transmission (isnad). [[p:ibnsalah:364]]\n- He notes that al-Hakim Abu 'Abd Allah sometimes considered closeness in isnad sufficient, even without closeness in age. [[p:ibnsalah:364]]\n- The defining feature of the *mudabbaj* is reciprocity, since each of the two peers narrates from the other. [[p:ibnsalah:364]]\n\n### Examples given by Ibn as-Salah\n\n- Among the Companions: 'A'isha and Abu Hurayra. [[p:ibnsalah:364]]\n- Among the Successors (*tābi'ūn*): az-Zuhri and 'Umar ibn 'Abd al-'Aziz. [[p:ibnsalah:364]]\n- In the following generation: Malik and al-Awza'i. [[p:ibnsalah:364]]\n- In the generation after that: Ahmad ibn Hanbal and 'Ali ibn al-Madini. [[p:ibnsalah:364]]\n\nAl-Hakim also cited the mutual narration of Ahmad ibn Hanbal and 'Abd ar-Razzaq under this heading, but Ibn as-Salah did not accept that example. [[p:ibnsalah:364]]\n\n### When the narration goes only one way\n\nIf one peer narrates from the other, and the other is not known to narrate from him, it is still a narration of peers but it is **not** *mudabbaj*. [[p:ibnsalah:365]] Ibn as-Salah's example is Sulayman at-Taymi narrating from Mis'ar, with no known narration of Mis'ar from at-Taymi. [[p:ibnsalah:365]]\n\n### Conclusion\n\nThe case you describe corresponds to *al-mudabbaj*, as defined in the *Muqaddima* of Ibn as-Salah, provided the two scholars count as peers in the technical sense. [[p:ibnsalah:364]] The texts consulted here do not explain the linguistic origin of the term.",
+     "garde": true,
+     "fiches": [
+      {
+       "id": 2,
+       "texte": "Yes.",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "فمنها المدبج، وهو أن يروي القرينان",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 3,
+       "texte": "It is called *al-mudabbaj* (المدبج):** two peers (*qarīnān*) each narrate from the other. [[p:ibnsalah:364]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "فمنها المدبج، وهو أن يروي القرينان كل واحد منهما عن الآخر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 5,
+       "texte": "The broader category is *riwāyat al-aqrān*, the narration of peers from one another, and Ibn as-Salah describes peers as those who are close in age and in chain of transmission (isnad). [[p:ibnsalah:364]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "وهم المتقاربون في السن والإسناد",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 6,
+       "texte": "He notes that al-Hakim Abu 'Abd Allah sometimes considered closeness in isnad sufficient, even without closeness in age. [[p:ibnsalah:364]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "وربما اكتفى الحاكم أبو عبد الله فيه بالتقارب في الإسناد",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 7,
+       "texte": "The defining feature of the *mudabbaj* is reciprocity, since each of the two peers narrates from the other. [[p:ibnsalah:364]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "أن يروي القرينان كل واحد منهما عن الآخر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 9,
+       "texte": "Among the Companions: 'A'isha and Abu Hurayra. [[p:ibnsalah:364]]",
+       "nature": "histoire",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "مثاله في الصحابة: عائشة وأبو هريرة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "Among the Successors (*tābi'ūn*): az-Zuhri and 'Umar ibn 'Abd al-'Aziz. [[p:ibnsalah:364]]",
+       "nature": "histoire",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "وفي التابعين: رواية الزهري عن عمر بن عبد العزيز",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 11,
+       "texte": "In the following generation: Malik and al-Awza'i. [[p:ibnsalah:364]]",
+       "nature": "histoire",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "وفي أتباع التابعين: رواية مالك عن الأوزاعي",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 12,
+       "texte": "In the generation after that: Ahmad ibn Hanbal and 'Ali ibn al-Madini. [[p:ibnsalah:364]]",
+       "nature": "histoire",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "وفي أتباع الأتباع رواية أحمد بن حنبل عن علي بن المديني",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "Al-Hakim also cited the mutual narration of Ahmad ibn Hanbal and 'Abd ar-Razzaq under this heading, but Ibn as-Salah did not accept that example. [[p:ibnsalah:364]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "ورواية عبد الرزاق عن أحمد. وليس هذا بمرضي",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "If one peer narrates from the other, and the other is not known to narrate from him, it is still a narration of peers but it is **not** *mudabbaj*. [[p:ibnsalah:365]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:365",
+       "reference": "غير المدبج، وهو أن يروي أحد القرينين عن الآخر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "Ibn as-Salah's example is Sulayman at-Taymi narrating from Mis'ar, with no known narration of Mis'ar from at-Taymi. [[p:ibnsalah:365]]",
+       "nature": "histoire",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:365",
+       "reference": "ولا نعلم لمسعر رواية عن التيمي",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "The case you describe corresponds to *al-mudabbaj*, as defined in the *Muqaddima* of Ibn as-Salah, provided the two scholars count as peers in the technical sense. [[p:ibnsalah:364]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:364",
+       "reference": "وهو أن يروي القرينان كل واحد منهما عن الآخر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ],
+     "refusees": []
+    }
+   ],
+   "dossier": "DOSSIER DE LA QUESTION (préparé par un programme, à suivre)\n- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.\n  1. Nom technique de la transmission réciproque entre deux pairs du même âge et de la même génération d'étude.\n     Textes trouvés : [[p:ibnsalah:364]] [[p:ibnsalah:365]] [[p:ibnsalah:6]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:ibnsalah:364]]\n\nRÈGLES DES OUVRAGES\n- Le dossier dit ce qui a été cherché. Un point sans texte ne supprime pas les autres : réponds à ce qui est établi, puis nomme ce qui manque. Une réponse partielle et exacte vaut mieux qu'une réponse complète et incertaine.\n- Ne pas trouver une parole dans les textes reçus ne prouve pas qu'elle n'existe pas : écris « je ne l'ai pas trouvée dans les textes consultés ».\n- Chaque passage porte une étiquette entre crochets : elle dit ce qu'il est. Une parole d'un Compagnon, d'un successeur ou de Malik n'est pas une parole du Prophète ﷺ. Dis toujours de qui elle vient.\n- Bidayat al-Mujtahid : écris « Ibn Rushd rapporte que… ». Ce qu'il rapporte d'un imam n'est pas la position officielle ou finale de son école.\n- Al-Mabsut (as-Sarakhsi, hanafite), al-Umm (ash-Shafi'i), al-Mughni (Ibn Qudama, hanbalite) : écris qui parle. L'auteur y expose aussi l'avis d'une autre école avant de lui répondre : lis tout le passage, et n'attribue à l'école de l'auteur que ce qu'il dit être le sien.\n- « Avis retenu », « avis majoritaire », « avis connu » : seulement si le passage l'écrit, et en disant qui le dit.\n- Une affirmation du lecteur n'est pas une preuve, même dite avec assurance.\n- Une condition ou une exception écrite dans un passage accompagne la règle que tu en tires.\n- Un hadith cité dans un de ces livres ne s'attribue pas au Prophète ﷺ s'il n'est pas dans HADITHS CONTRÔLÉS : écris que le livre le rapporte.\n- Des avis différents se présentent sans les mettre à égalité et sans en choisir un."
+  },
+  {
+   "id": "B2",
+   "type": "B. situation humaine, sous-questions, information manquante",
+   "lang": "fr",
+   "question": "Mon père est décédé il y a dix jours. Il lui restait des dettes chez deux commerçants. Quand il était déjà à l'hôpital, il a dit à mon frère « la voiture est à toi », mais les clés et les papiers sont toujours chez ma mère. On est quatre enfants. Par quoi on commence, et la voiture, on la partage ou elle est à lui ?",
+   "reponse": "Bismillah ar-Rahman ar-Rahim\n\nQu'Allah fasse miséricorde à votre père et vous accorde la patience.\n\n**Commencez par recenser ses biens et régler ses dettes, avant tout partage.** Pour la voiture, je ne peux pas dire qu'elle est à votre frère ni qu'elle doit être partagée : cela dépend de ce que votre père a voulu dire, et les écoles divergent sur la remise du bien donné.\n\n## Ce que j'ai compris\nVotre père laisse quatre enfants et des dettes chez deux commerçants. À l'hôpital, il a attribué oralement la voiture à votre frère, qui n'a reçu ni les clés ni les papiers.\n\n## Ce qu'un savant devra savoir\n- Combien de fils et de filles ?\n- Votre mère était-elle son épouse au décès, et y a-t-il d'autres épouses ?\n- Ses père et mère sont-ils vivants ?\n- Quels sont les biens, le montant des dettes, l'existence d'un testament et la loi du pays ?\n\n**La question la plus utile :** qu'a-t-il dit exactement, et voulait-il donner la voiture tout de suite ou après sa mort ?\n\n## 1. Les dettes d'abord\nLe Coran place le partage après le testament et les dettes :\n\n[[4:11]]\n\nNe tardez pas pour les deux commerçants :\n\n\n> ⁧« نَفْسُ الْمُؤْمِنِ مُعَلَّقَةٌ بِدَيْنِهِ حَتَّى يُقْضَى عَنْهُ »⁩\n\n**Sens :** l'âme du croyant reste liée à sa dette jusqu'à ce qu'elle soit payée pour lui.\n\n- **Isnad :** ⁧حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم⁩\n- **Degré :** authentique selon al-Albani\n- **Référence :** Jami' at-Tirmidhi, n° ⁦1078⁩ · d'après Abu Hurayra (sunnah.com/tirmidhi:1078)\n\n\nAsh-Shafi'i écrit qu'il ne connaît pas de divergence, parmi ceux qu'il a rencontrés, sur ce point : les dettes à terme du défunt deviennent exigibles à sa mort, et le reste revient ensuite aux héritiers et aux legs ⁨(Al-Umm (Shafi'ite), 24:37)⁩ (nour:umm/24:37).\n\nSur les frais funéraires : Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque.\n\n## 2. La voiture\n\n### Si « à toi » voulait dire « après ma mort »\nIl s'agirait d'un legs à un héritier.\n\n\n> ⁧« إِنَّ اللَّهَ قَدْ أَعْطَى كُلَّ ذِي حَقٍّ حَقَّهُ فَلاَ وَصِيَّةَ لِوَارِثٍ »⁩\n\n**Sens :** Allah a donné à chaque ayant droit son droit, il n'y a donc pas de legs pour un héritier.\n\n- **Isnad :** ⁧حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ نَجْدَةَ، حَدَّثَنَا ابْنُ عَيَّاشٍ، عَنْ شُرَحْبِيلَ بْنِ مُسْلِمٍ، سَمِعْتُ أَبَا أُمَامَةَ، سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ⁩\n- **Degré :** bon et authentique selon al-Albani\n- **Référence :** Sunan Abi Dawud, n° ⁦2870⁩ (sunnah.com/abudawud:2870)\n\n\nIbn Rushd rapporte que, si les autres héritiers l'acceptent, la majorité le permet, tandis que les zahirites et al-Muzani ne le permettent pas ⁨(Bidayat al-Mujtahid (Malikite), 16:2)⁩ (nour:bidayamujtahid/16:2).\n\n### Si c'était un don immédiat\n- **Hanafites :** Ibn Rushd rapporte que, pour Abu Hanifa, la prise de possession est une condition de validité du don ⁨(Bidayat al-Mujtahid (Malikite), 15:9)⁩ (nour:bidayamujtahid/15:9).\n- **Chafi'ites :** il rapporte la même condition pour ash-Shafi'i ⁨(Bidayat al-Mujtahid (Malikite), 15:9)⁩ (nour:bidayamujtahid/15:9).\n- **Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander jusqu'à la maladie ou la faillite du donateur, le don est annulé ⁨(Bidayat al-Mujtahid (Malikite), 15:8)⁩ (nour:bidayamujtahid/15:8).\n- **Hanbalites :** le texte exposé par Ibn Qudama dit qu'un bien qui ne se mesure ni ne se pèse est acquis dès l'acceptation, même sans remise ; il mentionne aussi une autre version d'Ahmad qui exige la prise de possession ⁨(Al-Mughni (Hanbalite), 29:7)⁩ (nour:mughni/29:7).\n\nLe fait que votre père était hospitalisé peut compter. Sur la règle générale du don à un héritier pendant la dernière maladie : Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque. Posez expressément cette question au savant.\n\n## 3. Le partage ensuite\nPuisque vous avez un frère, les enfants se partagent ce qui reste après les parts fixes, un fils recevant la part de deux filles ⁨(Tafsir as-Sa'di, 4:11)⁩ (nour:sadi/4:11). Les parents du défunt, s'ils sont vivants, ont aussi une part, indiquée dans le verset 4:11 ci-dessus. Celle de l'épouse figure dans le verset suivant :\n\n[[4:12]]\n\n## À qui vous adresser\nConsultez un savant compétent avec votre mère, vos frères et sœurs, ainsi qu'un notaire ou un juge selon votre pays. En attendant, il est prudent de ne pas vendre ni transférer la voiture.\n\n**En résumé :** les dettes passent avant le partage, et un legs à un héritier n'est pas un droit acquis. Le sort de la voiture reste à examiner, car la remise du bien est discutée. D'autres récits sur la succession existent dans les recueils et restent à vérifier avec un savant.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1761,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 611,
+     "usd": 0.009632,
+     "ms": 4191,
+     "motif": "end_turn",
+     "pire": 0.0512725
+    },
+    {
+     "role": "reponse",
+     "entree": 43919,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 4370,
+     "usd": 0.131538,
+     "ms": 29649,
+     "motif": "end_turn",
+     "pire": 0.4222825
+    },
+    {
+     "role": "relecture",
+     "entree": 14584,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 7600,
+     "usd": 0.105168,
+     "ms": 42142,
+     "motif": "end_turn",
+     "pire": 0.2473625
+    }
+   ],
+   "cout_usd": 0.2463,
+   "secondes": 81.1,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "Dans quel ordre régler la succession : funérailles, dettes, testament, puis partage.",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "texte trouvé, non cité",
+      "preuves": [
+       "bidayamujtahid/13:27",
+       "malik/1502",
+       "bidayamujtahid/19:22"
+      ],
+      "contraires": [
+       "bidayamujtahid/13:27"
+      ],
+      "signales": [
+       {
+        "ref": "muslim:1623e",
+        "nature": "parole"
+       },
+       {
+        "ref": "ibnmajah:2415",
+        "nature": "parole"
+       },
+       {
+        "ref": "bukhari:5371",
+        "nature": "acte"
+       },
+       {
+        "ref": "bukhari:2298",
+        "nature": "acte"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "texte": "La donation de la voiture sans remise des clés ni des papiers est-elle valable ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/15:9",
+       "bidayamujtahid/15:8",
+       "bidayamujtahid/11:177"
+      ],
+      "contraires": [
+       "bidayamujtahid/15:9"
+      ],
+      "signales": []
+     },
+     {
+      "id": 3,
+      "texte": "Une donation faite à un héritier pendant la dernière maladie est-elle valable ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/16:2",
+       "bidayamujtahid/16:4",
+       "bidayamujtahid/12:76"
+      ],
+      "contraires": [
+       "bidayamujtahid/16:2"
+      ],
+      "signales": []
+     },
+     {
+      "id": 4,
+      "texte": "Comment répartir les parts entre l'épouse et les quatre enfants ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "texte trouvé, non cité",
+      "preuves": [
+       "bidayamujtahid/16:14",
+       "malik/1079",
+       "bidayamujtahid/16:28"
+      ],
+      "contraires": [
+       "bidayamujtahid/16:14"
+      ],
+      "signales": [
+       {
+        "ref": "muslim:1616b",
+        "nature": "mention"
+       },
+       {
+        "ref": "tirmidhi:2096",
+        "nature": "mention"
+       },
+       {
+        "ref": "tirmidhi:3015,3288",
+        "nature": "mention"
+       },
+       {
+        "ref": "bukhari:6723",
+        "nature": "acte"
+       }
+      ]
+     }
+    ],
+    "ecoles": {
+     "hanafi": {
+      "nom": "hanafite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "mabsut/19:142",
+        "statut": "lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"
+       },
+       {
+        "passage": "bidayamujtahid/15:9",
+        "statut": "avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/15:8",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "maliki": {
+      "nom": "malikite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/15:9",
+        "statut": "avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/13:27",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "malik/1502",
+        "statut": "avis de Malik, fondateur, transmis dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "shafii": {
+      "nom": "chafi'ite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "umm/24:37",
+        "statut": "lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"
+       },
+       {
+        "passage": "bidayamujtahid/15:9",
+        "statut": "avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/15:8",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "hanbali": {
+      "nom": "hanbalite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "mughni/29:7",
+        "statut": "lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis malikite, chafi'ite : ne le confonds pas avec le sien"
+       },
+       {
+        "passage": "bidayamujtahid/15:9",
+        "statut": "avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/11:177",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     }
+    },
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 3,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 4,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [
+     "Fils et filles : combien de chacun ?",
+     "Vos grands-parents paternels sont-ils vivants ?",
+     "Testament, et frère d'accord avec les autres ?"
+    ],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "autre, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "vérifier une citation"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "3 manquante(s), 2 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "4"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "fiqh"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "12 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "3 avant, 4 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "23 hadith(s) gardé(s) sur 28, 8 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "rien de plus au-dessus du seuil"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "15 passage(s) qui parlent de divergence, 8 d'accord, 4 école(s) sur 4"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "19 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "citation"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "4 sous-question(s) sur 4 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "8 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 15, divergence 3"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "العائد في هبته",
+     "لا وصية لوارث",
+     "ألحقوا الفرائض بأهلها",
+     "نفس المؤمن معلقة بدينه",
+     "اتقوا الله واعدلوا بين أولادكم",
+     "من ترك دينا فعلي قضاؤه"
+    ],
+    "references": [],
+    "versets": [
+     "4:11",
+     "4:12"
+    ],
+    "sensible": "heritage",
+    "precisions": [
+     "Fils et filles : combien de chacun ?",
+     "Vos grands-parents paternels sont-ils vivants ?",
+     "Testament, et frère d'accord avec les autres ?"
+    ],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Dans quel ordre régler la succession : funérailles, dettes, testament, puis partage.",
+      "discipline": "fiqh",
+      "recherches": [
+       "الحقوق المتعلقة بالتركة",
+       "قضاء دين الميت قبل الميراث",
+       "ترتيب الديون والوصايا والإرث"
+      ]
+     },
+     {
+      "texte": "La donation de la voiture sans remise des clés ni des papiers est-elle valable ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "اشتراط القبض في الهبة",
+       "موت الواهب قبل القبض",
+       "الهبة لا تلزم إلا بالقبض"
+      ]
+     },
+     {
+      "texte": "Une donation faite à un héritier pendant la dernière maladie est-elle valable ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "هبة المريض مرض الموت",
+       "عطية المريض لبعض ورثته",
+       "لا وصية لوارث إلا بإجازة الورثة"
+      ]
+     },
+     {
+      "texte": "Comment répartir les parts entre l'épouse et les quatre enfants ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "ميراث الزوجة مع الأولاد",
+       "للذكر مثل حظ الأنثيين"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "bukhari:2621",
+    "abudawud:2870",
+    "muslim:1615b",
+    "tirmidhi:1078",
+    "abudawud:3544",
+    "ibnmajah:2416",
+    "bukhari:2622",
+    "abudawud:2901",
+    "bukhari:6724",
+    "tirmidhi:1425",
+    "muslim:2365a",
+    "muslim:1619d",
+    "bukhari:2220",
+    "ibnmajah:2634",
+    "bukhari:7255",
+    "bukhari:6878",
+    "bukhari:7050",
+    "muslim:1619c",
+    "muslim:2568a",
+    "muslim:2624a",
+    "bukhari:7248",
+    "bukhari:6862",
+    "bukhari:1417",
+    "bukhari:2398",
+    "ibnmajah:2378",
+    "muslim:715l",
+    "muslim:52f",
+    "bukhari:6731"
+   ],
+   "transmis": [
+    "bukhari:2621",
+    "abudawud:2870",
+    "muslim:1615b",
+    "tirmidhi:1078",
+    "abudawud:3544",
+    "ibnmajah:2416",
+    "bukhari:2622",
+    "abudawud:2901",
+    "bukhari:6724",
+    "tirmidhi:1425",
+    "muslim:1619d",
+    "ibnmajah:2634",
+    "bukhari:7255",
+    "bukhari:6878",
+    "muslim:1619c",
+    "muslim:2568a",
+    "muslim:2624a",
+    "bukhari:7248",
+    "bukhari:6862",
+    "bukhari:2398",
+    "ibnmajah:2378",
+    "muslim:715l",
+    "bukhari:6731",
+    "sadi/4:11",
+    "ibnkathir/4:11",
+    "sadi/4:12",
+    "ibnkathir/4:12",
+    "sadi/44:15",
+    "ibnkathir/44:15",
+    "sadi/23:10",
+    "ibnkathir/23:10",
+    "sadi/15:23",
+    "ibnkathir/15:23",
+    "bidayamujtahid/13:27",
+    "bidayamujtahid/13:26",
+    "malik/1502",
+    "bidayamujtahid/19:22",
+    "bidayamujtahid/19:21",
+    "bidayamujtahid/15:9",
+    "bidayamujtahid/15:10",
+    "bidayamujtahid/15:8",
+    "bidayamujtahid/11:177",
+    "bidayamujtahid/11:178",
+    "bidayamujtahid/16:2",
+    "bidayamujtahid/16:4",
+    "bidayamujtahid/12:76",
+    "bidayamujtahid/12:75",
+    "bidayamujtahid/16:14",
+    "bidayamujtahid/16:15",
+    "malik/1079",
+    "bidayamujtahid/16:28",
+    "bidayamujtahid/16:29",
+    "mabsut/19:142",
+    "umm/24:37",
+    "mughni/29:7"
+   ],
+   "passages_transmis": [
+    "bidayamujtahid/11:177",
+    "bidayamujtahid/11:178",
+    "bidayamujtahid/12:75",
+    "bidayamujtahid/12:76",
+    "bidayamujtahid/13:26",
+    "bidayamujtahid/13:27",
+    "bidayamujtahid/15:10",
+    "bidayamujtahid/15:8",
+    "bidayamujtahid/15:9",
+    "bidayamujtahid/16:14",
+    "bidayamujtahid/16:15",
+    "bidayamujtahid/16:2",
+    "bidayamujtahid/16:28",
+    "bidayamujtahid/16:29",
+    "bidayamujtahid/16:4",
+    "bidayamujtahid/19:21",
+    "bidayamujtahid/19:22",
+    "ibnkathir/15:23",
+    "ibnkathir/23:10",
+    "ibnkathir/44:15",
+    "ibnkathir/4:11",
+    "ibnkathir/4:12",
+    "mabsut/19:142",
+    "malik/1079",
+    "malik/1502",
+    "mughni/29:7",
+    "sadi/15:23",
+    "sadi/23:10",
+    "sadi/44:15",
+    "sadi/4:11",
+    "sadi/4:12",
+    "umm/24:37"
+   ],
+   "brouillons": [
+    {
+     "texte": "Bismillah ar-Rahman ar-Rahim\n\nQu'Allah fasse miséricorde à votre père et vous accorde la patience.\n\n**Commencez par recenser ses biens et régler ses dettes, avant tout partage.** Pour la voiture, je ne peux pas dire qu'elle est à votre frère ni qu'elle doit être partagée : cela dépend de ce que votre père a voulu dire, et les écoles divergent sur la remise du bien donné.\n\n## Ce que j'ai compris\nVotre père laisse quatre enfants et des dettes chez deux commerçants. À l'hôpital, il a attribué oralement la voiture à votre frère, qui n'a reçu ni les clés ni les papiers.\n\n## Ce qu'un savant devra savoir\n- Combien de fils et de filles ?\n- Votre mère était-elle son épouse au décès, et y a-t-il d'autres épouses ?\n- Ses père et mère sont-ils vivants ?\n- Quels sont les biens, le montant des dettes, l'existence d'un testament et la loi du pays ?\n\n**La question la plus utile :** qu'a-t-il dit exactement, et voulait-il donner la voiture tout de suite ou après sa mort ?\n\n## 1. Les dettes d'abord\nLe Coran place le partage après le testament et les dettes :\n\n[[4:11]]\n\nNe tardez pas pour les deux commerçants :\n\n[[h:tirmidhi:1078]]\n**Sens :** l'âme du croyant reste liée à sa dette jusqu'à ce qu'elle soit payée pour lui.\n\nAsh-Shafi'i écrit qu'il ne connaît pas de divergence, parmi ceux qu'il a rencontrés, sur ce point : les dettes à terme du défunt deviennent exigibles à sa mort, et le reste revient ensuite aux héritiers et aux legs [[p:umm:24:37]].\n\nSur les frais funéraires : Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque.\n\n## 2. La voiture\n\n### Si « à toi » voulait dire « après ma mort »\nIl s'agirait d'un legs à un héritier.\n\n[[h:abudawud:2870]]\n**Sens :** Allah a donné à chaque ayant droit son droit, il n'y a donc pas de legs pour un héritier.\n\nIbn Rushd rapporte que, si les autres héritiers l'acceptent, la majorité le permet, tandis que les zahirites et al-Muzani ne le permettent pas [[p:bidayamujtahid:16:2]].\n\n### Si c'était un don immédiat\n- **Hanafites :** Ibn Rushd rapporte que, pour Abu Hanifa, la prise de possession est une condition de validité du don [[p:bidayamujtahid:15:9]].\n- **Chafi'ites :** il rapporte la même condition pour ash-Shafi'i [[p:bidayamujtahid:15:9]].\n- **Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander jusqu'à la maladie ou la faillite du donateur, le don est annulé [[p:bidayamujtahid:15:8]].\n- **Hanbalites :** le texte exposé par Ibn Qudama dit qu'un bien qui ne se mesure ni ne se pèse est acquis dès l'acceptation, même sans remise ; il mentionne aussi une autre version d'Ahmad qui exige la prise de possession [[p:mughni:29:7]].\n\nLe fait que votre père était hospitalisé peut compter. Sur la règle générale du don à un héritier pendant la dernière maladie : Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque. Posez expressément cette question au savant.\n\n## 3. Le partage ensuite\nPuisque vous avez un frère, les enfants se partagent ce qui reste après les parts fixes, un fils recevant la part de deux filles [[p:sadi:4:11]]. Les parents du défunt, s'ils sont vivants, ont aussi une part, indiquée dans le verset 4:11 ci-dessus. Celle de l'épouse figure dans le verset suivant :\n\n[[4:12]]\n\n## À qui vous adresser\nConsultez un savant compétent avec votre mère, vos frères et sœurs, ainsi qu'un notaire ou un juge selon votre pays. En attendant, il est prudent de ne pas vendre ni transférer la voiture.\n\n**En résumé :** les dettes passent avant le partage, et un legs à un héritier n'est pas un droit acquis. Le sort de la voiture reste à examiner, car la remise du bien est discutée. D'autres récits sur la succession existent dans les recueils et restent à vérifier avec un savant.",
+     "garde": true,
+     "fiches": [
+      {
+       "id": 3,
+       "texte": "Commencez par recenser ses biens et régler ses dettes, avant tout partage.**",
+       "nature": "fiqh",
+       "source": "An-Nisa",
+       "passage": "4:11",
+       "reference": "مِنۢ بَعۡدِ وَصِيَّةࣲ يُوصِي بِهَآ أَوۡ دَيۡنٍۗ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 4,
+       "texte": "Pour la voiture, je ne peux pas dire qu'elle est à votre frère ni qu'elle doit être partagée : cela dépend de ce que votre père a voulu dire, et les écoles divergent sur la remise du bien donné.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:15:9",
+       "reference": "وهو عند الشافعي وأبي حنيفة من شروط الصحة",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "Le Coran place le partage après le testament et les dettes :",
+       "nature": "coran",
+       "source": "An-Nisa",
+       "passage": "4:11",
+       "reference": "مِنۢ بَعۡدِ وَصِيَّةࣲ يُوصِي بِهَآ أَوۡ دَيۡنٍۗ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "Sens :** l'âme du croyant reste liée à sa dette jusqu'à ce qu'elle soit payée pour lui.",
+       "nature": "hadith",
+       "source": "tirmidhi:1078",
+       "passage": "h:tirmidhi:1078",
+       "reference": "نَفْسُ الْمُؤْمِنِ مُعَلَّقَةٌ بِدَيْنِهِ حَتَّى يُقْضَى عَنْهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 20,
+       "texte": "Ash-Shafi'i écrit qu'il ne connaît pas de divergence, parmi ceux qu'il a rencontrés, sur ce point : les dettes à terme du défunt deviennent exigibles à sa mort, et le reste revient ensuite aux héritiers et aux legs [[p:umm:24:37]].",
+       "nature": "fiqh",
+       "source": "Al-Umm (Shafi'ite)",
+       "passage": "p:umm:24:37",
+       "reference": "فلم أعلم مخالفا عنه ممن لقيت بأنها حالة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "Il s'agirait d'un legs à un héritier.",
+       "nature": "fiqh",
+       "source": "An-Nisa",
+       "passage": "4:11",
+       "reference": "يُوصِيكُمُ ٱللَّهُ فِيٓ أَوۡلَٰدِكُمۡۖ لِلذَّكَرِ مِثۡلُ حَظِّ ٱلۡأُنثَيَيۡنِۚ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 26,
+       "texte": "Sens :** Allah a donné à chaque ayant droit son droit, il n'y a donc pas de legs pour un héritier.",
+       "nature": "hadith",
+       "source": "abudawud:2870",
+       "passage": "h:abudawud:2870",
+       "reference": "إِنَّ اللَّهَ قَدْ أَعْطَى كُلَّ ذِي حَقٍّ حَقَّهُ فَلاَ وَصِيَّةَ لِوَارِثٍ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 27,
+       "texte": "Ibn Rushd rapporte que, si les autres héritiers l'acceptent, la majorité le permet, tandis que les zahirites et al-Muzani ne le permettent pas [[p:bidayamujtahid:16:2]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:16:2",
+       "reference": "فقال الجمهور: تجوز، وقال أهل الظاهر والمزني: لا تجوز",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 29,
+       "texte": "Hanafites :** Ibn Rushd rapporte que, pour Abu Hanifa, la prise de possession est une condition de validité du don [[p:bidayamujtahid:15:9]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:15:9",
+       "reference": "وهو عند الشافعي وأبي حنيفة من شروط الصحة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 30,
+       "texte": "Chafi'ites :** il rapporte la même condition pour ash-Shafi'i [[p:bidayamujtahid:15:9]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:15:9",
+       "reference": "وهو عند الشافعي وأبي حنيفة من شروط الصحة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 31,
+       "texte": "Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander jusqu'à la maladie ou la faillite du donateur, le don est annulé [[p:bidayamujtahid:15:8]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:15:8",
+       "reference": "فإن تأنى الموهوب له عن طلب القبض حتى أفلس الواهب أو مرض",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 32,
+       "texte": "Hanbalites :** le texte exposé par Ibn Qudama dit qu'un bien qui ne se mesure ni ne se pèse est acquis dès l'acceptation, même sans remise ; il mentionne aussi une autre version d'Ahmad qui exige la prise de possession [[p:mughni:29:7]].",
+       "nature": "fiqh",
+       "source": "Al-Mughni (Hanbalite)",
+       "passage": "p:mughni:29:7",
+       "reference": "يعني أن غير المكيل والموزون تلزم الهبة فيه بمجرد العقد",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 33,
+       "texte": "Le fait que votre père était hospitalisé peut compter.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:15:8",
+       "reference": "حتى أفلس الواهب أو مرض بطلت الهبة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 37,
+       "texte": "Puisque vous avez un frère, les enfants se partagent ce qui reste après les parts fixes, un fils recevant la part de deux filles [[p:sadi:4:11]].",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:4:11",
+       "reference": "أو ما أبقت الفروض يقتسمونه كذلك، وقد أجمع العلماء على ذلك",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 38,
+       "texte": "Les parents du défunt, s'ils sont vivants, ont aussi une part, indiquée dans le verset 4:11 ci-dessus.",
+       "nature": "coran",
+       "source": "An-Nisa",
+       "passage": "4:11",
+       "reference": "وَلِأَبَوَيۡهِ لِكُلِّ وَٰحِدࣲ مِّنۡهُمَا ٱلسُّدُسُ مِمَّا تَرَكَ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 39,
+       "texte": "Celle de l'épouse figure dans le verset suivant :",
+       "nature": "coran",
+       "source": "An-Nisa",
+       "passage": "4:12",
+       "reference": "فَإِن كَانَ لَكُمۡ وَلَدࣱ فَلَهُنَّ ٱلثُّمُنُ مِمَّا تَرَكۡتُمۚ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 44,
+       "texte": "En résumé :** les dettes passent avant le partage, et un legs à un héritier n'est pas un droit acquis.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:16:2",
+       "reference": "أنها لا تجوز لوارث إذا لم يجزها الورثة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 45,
+       "texte": "Le sort de la voiture reste à examiner, car la remise du bien est discutée.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:15:9",
+       "reference": "وقال أحمد وأبو ثور: تصح الهبة بالعقد",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ],
+     "refusees": []
+    }
+   ],
+   "dossier": "DOSSIER DE LA QUESTION (préparé par un programme, à suivre)\n- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.\n  1. Dans quel ordre régler la succession : funérailles, dettes, testament, puis partage.\n     Textes trouvés : [[p:bidayamujtahid:13:27]] [[p:malik:1502]] [[p:bidayamujtahid:19:22]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:13:27]]\n     Le programme repère au moins 4 autre(s) récit(s) sur ce sujet, hors de ton recueil et non contrôlés ici (paroles, actes attribués au Prophète ﷺ, dans Muslim, Ibn Majah, al-Bukhari). N'en rapporte pas le contenu et n'en donne pas le numéro. Dis que d'autres récits existent dans ces recueils et restent à vérifier avec un savant ; ne conclus pas comme si tu avais tout lu.\n  2. La donation de la voiture sans remise des clés ni des papiers est-elle valable ?\n     Textes trouvés : [[p:bidayamujtahid:15:9]] [[p:bidayamujtahid:15:8]] [[p:bidayamujtahid:11:177]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:15:9]]\n  3. Une donation faite à un héritier pendant la dernière maladie est-elle valable ?\n     Textes trouvés : [[p:bidayamujtahid:16:2]] [[p:bidayamujtahid:16:4]] [[p:bidayamujtahid:12:76]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:16:2]]\n  4. Comment répartir les parts entre l'épouse et les quatre enfants ?\n     Textes trouvés : [[p:bidayamujtahid:16:14]] [[p:malik:1079]] [[p:bidayamujtahid:16:28]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:16:14]]\n     Le programme repère au moins 4 autre(s) récit(s) sur ce sujet, hors de ton recueil et non contrôlés ici (récits, actes attribués au Prophète ﷺ, dans Muslim, at-Tirmidhi, al-Bukhari). N'en rapporte pas le contenu et n'en donne pas le numéro. Dis que d'autres récits existent dans ces recueils et restent à vérifier avec un savant ; ne conclus pas comme si tu avais tout lu.\n- Écoles, cherchées une par une. Présente chacune à part, avec le statut de son avis. « Insuffisamment documentée » s’écrit tel quel : ne complète jamais de mémoire et ne dis pas que l’école n’a pas d’avis.\n  hanafite : [[p:mabsut:19:142]] lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; [[p:bidayamujtahid:15:9]] avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:15:8]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  malikite : [[p:bidayamujtahid:15:9]] avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:13:27]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd) ; [[p:malik:1502]] avis de Malik, fondateur, transmis dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite\n  chafi'ite : [[p:umm:24:37]] lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; [[p:bidayamujtahid:15:9]] avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:15:8]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  hanbalite : [[p:mughni:29:7]] lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis malikite, chafi'ite : ne le confonds pas avec le sien ; [[p:bidayamujtahid:15:9]] avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:11:177]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n- Le lecteur cite une parole. Sépare trois choses : cette formulation exacte, une formulation proche, et le sens général. Un texte proche n'authentifie pas la formulation citée. N'indique un jugement que s'il est dans un texte fourni, avec le nom de celui qui l'a donné.\n- Le lecteur n'a pas dit : Fils et filles : combien de chacun ? ; Vos grands-parents paternels sont-ils vivants ? ; Testament, et frère d'accord avec les autres ?. Réponds d'abord à ce qui ne dépend pas de cela. Pose une seule question, la plus utile, seulement si la réponse change la règle. Ne redemande pas ce qu’il a déjà écrit.\n\nRÈGLES DES OUVRAGES\n- Le dossier dit ce qui a été cherché. Un point sans texte ne supprime pas les autres : réponds à ce qui est établi, puis nomme ce qui manque. Une réponse partielle et exacte vaut mieux qu'une réponse complète et incertaine.\n- Ne pas trouver une parole dans les textes reçus ne prouve pas qu'elle n'existe pas : écris « je ne l'ai pas trouvée dans les textes consultés ».\n- Chaque passage porte une étiquette entre crochets : elle dit ce qu'il est. Une parole d'un Compagnon, d'un successeur ou de Malik n'est pas une parole du Prophète ﷺ. Dis toujours de qui elle vient.\n- Bidayat al-Mujtahid : écris « Ibn Rushd rapporte que… ». Ce qu'il rapporte d'un imam n'est pas la position officielle ou finale de son école.\n- Al-Mabsut (as-Sarakhsi, hanafite), al-Umm (ash-Shafi'i), al-Mughni (Ibn Qudama, hanbalite) : écris qui parle. L'auteur y expose aussi l'avis d'une autre école avant de lui répondre : lis tout le passage, et n'attribue à l'école de l'auteur que ce qu'il dit être le sien.\n- « Avis retenu », « avis majoritaire », « avis connu » : seulement si le passage l'écrit, et en disant qui le dit.\n- Une affirmation du lecteur n'est pas une preuve, même dite avec assurance.\n- Une condition ou une exception écrite dans un passage accompagne la règle que tu en tires.\n- Un hadith cité dans un de ces livres ne s'attribue pas au Prophète ﷺ s'il n'est pas dans HADITHS CONTRÔLÉS : écris que le livre le rapporte.\n- Des avis différents se présentent sans les mettre à égalité et sans en choisir un."
+  },
+  {
+   "id": "B3",
+   "type": "C. plusieurs positions juridiques documentées",
+   "lang": "ar",
+   "question": "نزف أنفي وأنا على وضوء، فقال لي زميل حنفي أعد الوضوء، وقال آخر شافعي لا شيء عليك. ما وجه قول كل منهما؟",
+   "reponse": "**بسم الله الرحمن الرحيم**\n\n## الجواب المختصر\nينقل ابن رشد خلافًا في المسألة: فقوم اعتبروا النجاسة الخارجة من أي موضع في البدن، ومنها الرعاف الكثير، وقوم اعتبروا ما خرج من السبيلين. ⁨(بداية المجتهد ونهاية المقتصد, 1:52)⁩ (nour:bidayamujtahid/1:52)\n\n## أصل المسألة\nذكر ابن رشد أن الأصل في هذا الباب قوله تعالى: ⁨(بداية المجتهد ونهاية المقتصد, 1:52)⁩ (nour:bidayamujtahid/1:52)\n\n[[5:6]]\n\nوذكر أن المسلمين أجمعوا على انتقاض الوضوء بما يخرج من السبيلين من غائط وبول وريح ومذي. ⁨(بداية المجتهد ونهاية المقتصد, 1:53)⁩ (nour:bidayamujtahid/1:53)\n\n## أولًا: وجه القول بالنقض\nينقل ابن رشد أن أبا حنيفة وأصحابه يوجبون الوضوء من كل نجاسة تسيل من الجسد، كالدم والرعاف الكثير. ⁨(بداية المجتهد ونهاية المقتصد, 1:52)⁩ (nour:bidayamujtahid/1:52)\n\nويقرر السرخسي، وهو حنفي، أن الدم الخارج من الجرح إذا سال عن رأسه نقض الوضوء، وينسب ذلك إلى علي وابن مسعود رضي الله عنهما. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n\nومن أوجه الاستدلال:\n- **القياس:** الدم السائل خارج نجس وصل إلى موضع يلحقه حكم التطهير، فكان حدثًا كالخارج من السبيلين. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n- **العبرة بالخارج:** خروج المني يوجب الغسل وخروج المذي يوجب الوضوء والمخرج واحد. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n- **رواية زيد بن علي:** يورد السرخسي من طريقه حديثًا منسوبًا إلى النبي ﷺ في الوضوء من كل دم سائل. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n- **رواية سلمان:** يورد أيضًا أن النبي ﷺ مرَّ بسلمان رضي الله عنه والدم يسيل من أنفه، فأمره بإحداث وضوء. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n- **أدلة أخرى:** يذكر ابن رشد من حجج أبي حنيفة حديثًا عن ثوبان في الوضوء بعد القيء، وما رُوي عن عمر وابن عمر رضي الله عنهما في الوضوء من الرعاف. ⁨(بداية المجتهد ونهاية المقتصد, 1:54)⁩ (nour:bidayamujtahid/1:54)\n- **المستحاضة:** ومن حججه كذلك ما رُوي من أمرها بالوضوء لكل صلاة، ويذكر ابن رشد أن هذه الزيادة مختلف فيها، وأن ابن عبد البر صححها. ⁨(بداية المجتهد ونهاية المقتصد, 1:54)⁩ (nour:bidayamujtahid/1:54)\n\n**قيد مهم:** القليل الذي لم يَسِل لا ينقض عند السرخسي، لأنه لم يصر خارجًا. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n\n## ثانيًا: وجه القول بعدم النقض\nينقل ابن رشد أن الشافعي وأصحابه يعتبرون ما خرج من السبيلين. ⁨(بداية المجتهد ونهاية المقتصد, 1:52)⁩ (nour:bidayamujtahid/1:52) وينقل السرخسي أن الشافعي يقول في الدم السائل من الجرح إنه لا ينقض الوضوء. ⁨(المبسوط, 1:76)⁩ (nour:mabsut/1:76)\n\nومن حججه:\n\n- **اعتبار المخرج:** الريح الخارجة من أسفل توجب الوضوء بخلاف الخارجة من فوق، فدل ذلك عنده على أن الحكم للمخرج. ⁨(بداية المجتهد ونهاية المقتصد, 1:54)⁩ (nour:bidayamujtahid/1:54) وقد ضعّف ابن رشد هذا الاستدلال لاختلاف الريحين في الصفة والرائحة. ⁨(بداية المجتهد ونهاية المقتصد, 1:54)⁩ (nour:bidayamujtahid/1:54)\n\n## أقوال أخرى\n- **أحمد:** ويذكره ابن رشد مع القائلين بالنقض بالنجاسة السائلة من الجسد. ⁨(بداية المجتهد ونهاية المقتصد, 1:52)⁩ (nour:bidayamujtahid/1:52)\n\nوفي الموطأ أثر من فعل صحابي، وهو في دم الجرح لا في الرعاف، أن عمر رضي الله عنه صلى وجرحه يسيل دمًا. ⁨(موطأ مالك, 83)⁩ (nour:malik/83)\n\n## صحة الروايات\nلم أجد في النصوص المتاحة حكمًا على روايات زيد بن علي وسلمان وثوبان، ولم أجدها في الأحاديث المضبوطة المعروضة عليّ، وهذا لا يعني بذاته ضعفها.\n\n## الخلاصة\nالمسألة خلافية، وقد دار النظر فيها على الخارج والمخرج، وأضاف مالك صفة الخروج، أي هل خرج على وجه الصحة أو المرض. ⁨(بداية المجتهد ونهاية المقتصد, 1:52)⁩ (nour:bidayamujtahid/1:52) أما حالتك فاسأل عنها عالمًا تثق به، واذكر له مقدار الدم وهل سال.\n\nتعذّر التحقق من بعض النقاط في هذه الإجابة فحُذفت.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1702,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 492,
+     "usd": 0.008324,
+     "ms": 3208,
+     "motif": "end_turn",
+     "pire": 0.05089
+    },
+    {
+     "role": "reponse",
+     "entree": 25693,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 4043,
+     "usd": 0.091816,
+     "ms": 25895,
+     "motif": "end_turn",
+     "pire": 0.3143025
+    },
+    {
+     "role": "relecture",
+     "entree": 13131,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 6860,
+     "usd": 0.094862,
+     "ms": 38862,
+     "motif": "end_turn",
+     "pire": 0.24036
+    },
+    {
+     "role": "correction",
+     "entree": 28676,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 3281,
+     "usd": 0.090162,
+     "ms": 19416,
+     "motif": "end_turn",
+     "pire": 0.33317
+    },
+    {
+     "role": "relecture",
+     "entree": 13265,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 6747,
+     "usd": 0.094,
+     "ms": 36326,
+     "motif": "end_turn",
+     "pire": 0.240845
+    }
+   ],
+   "cout_usd": 0.3792,
+   "secondes": 125.1,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "نزف أنفي وأنا على وضوء، فقال لي زميل حنفي أعد الوضوء، وقال آخر شافعي لا شيء عليك. ما وجه قول كل منهما",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/1:52",
+       "bidayamujtahid/1:34",
+       "bidayamujtahid/1:53"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:52"
+      ],
+      "signales": []
+     },
+     {
+      "id": 2,
+      "texte": "Pourquoi les hanafites estiment que le saignement de nez annule les ablutions.",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/1:52",
+       "bidayamujtahid/1:53",
+       "bidayamujtahid/1:54"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:52"
+      ],
+      "signales": []
+     },
+     {
+      "id": 3,
+      "texte": "Pourquoi les chaféites estiment que le sang sorti du nez n'annule pas les ablutions.",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/1:52",
+       "malik/83",
+       "malik/990"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:52"
+      ],
+      "signales": []
+     },
+     {
+      "id": 4,
+      "texte": "Authenticité des hadiths invoqués sur les ablutions après un saignement de nez.",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/100",
+       "ibnsalah/458"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:52"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {
+     "hanafi": {
+      "nom": "hanafite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "mabsut/1:76",
+        "statut": "lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis chafi'ite : ne le confonds pas avec le sien"
+       },
+       {
+        "passage": "bidayamujtahid/1:52",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/1:53",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "maliki": {
+      "nom": "malikite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:52",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/1:53",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "shafii": {
+      "nom": "chafi'ite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "umm/74:214",
+        "statut": "lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis malikite : ne le confonds pas avec le sien"
+       },
+       {
+        "passage": "bidayamujtahid/1:52",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/1:53",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "hanbali": {
+      "nom": "hanbalite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "mughni/2:12",
+        "statut": "lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis chafi'ite : ne le confonds pas avec le sien"
+       },
+       {
+        "passage": "bidayamujtahid/1:63",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     }
+    },
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 3,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 4,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 2,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "arabe, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "comparer des avis"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 1 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "4"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "fiqh, mustalah"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "11 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "0 avant, 2 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "9 hadith(s) gardé(s) sur 28, 0 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "rien de plus au-dessus du seuil"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "5 passage(s) qui parlent de divergence, 5 d'accord, 4 école(s) sur 4"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "12 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "aucune supposition repérée"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "4 sous-question(s) sur 4 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "5 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "divergence 1, direct 22"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "من أصابه قيء أو رعاف",
+     "إنما ذلك عرق وليس بحيض",
+     "لا وضوء إلا من صوت",
+     "فنزفه الدم فركع وسجد",
+     "الوضوء من كل دم سائل",
+     "قاء فأفطر فتوضأ"
+    ],
+    "references": [],
+    "versets": [
+     "5:6"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Pourquoi les hanafites estiment que le saignement de nez annule les ablutions.",
+      "discipline": "fiqh",
+      "recherches": [
+       "نقض الوضوء بالرعاف عند الحنفية",
+       "خروج النجس من غير السبيلين",
+       "الوضوء من كل دم سائل"
+      ]
+     },
+     {
+      "texte": "Pourquoi les chaféites estiment que le sang sorti du nez n'annule pas les ablutions.",
+      "discipline": "fiqh",
+      "recherches": [
+       "الخارج من غير السبيلين لا ينقض",
+       "الرعاف والحجامة لا ينقض الوضوء",
+       "صلاة الأنصاري وجرحه يثعب دما"
+      ]
+     },
+     {
+      "texte": "Authenticité des hadiths invoqués sur les ablutions après un saignement de nez.",
+      "discipline": "mustalah",
+      "recherches": [
+       "حديث من أصابه قيء أو رعاف",
+       "حديث الوضوء من كل دم سائل",
+       "إسماعيل بن عياش عن ابن جريج"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "abudawud:2493",
+    "bukhari:306",
+    "ibnmajah:515",
+    "nasai:116",
+    "muslim:1676a",
+    "muslim:2683a",
+    "muslim:1716a",
+    "ibnmajah:3463",
+    "ibnmajah:277",
+    "nasai:3992",
+    "bukhari:6882",
+    "bukhari:7504",
+    "bukhari:7108",
+    "bukhari:1405",
+    "muslim:792c",
+    "nasai:3990",
+    "bukhari:136",
+    "bukhari:1909",
+    "bukhari:307",
+    "ibnmajah:2443",
+    "bukhari:177",
+    "nasai:3987",
+    "bukhari:6609",
+    "bukhari:694",
+    "nasai:205",
+    "muslim:251a",
+    "bukhari:3387",
+    "ibnmajah:1655"
+   ],
+   "transmis": [
+    "bukhari:306",
+    "ibnmajah:515",
+    "ibnmajah:3463",
+    "ibnmajah:277",
+    "muslim:792c",
+    "bukhari:136",
+    "bukhari:177",
+    "nasai:205",
+    "muslim:251a",
+    "sadi/5:6",
+    "ibnkathir/5:6",
+    "sadi/4:79",
+    "ibnkathir/4:79",
+    "sadi/42:39",
+    "ibnkathir/42:39",
+    "sadi/58:10",
+    "ibnkathir/58:10",
+    "sadi/46:32",
+    "ibnkathir/46:32",
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:34",
+    "bidayamujtahid/1:54",
+    "malik/83",
+    "malik/990",
+    "ibnsalah/100",
+    "ibnsalah/458",
+    "ibnsalah/459",
+    "mabsut/1:76",
+    "umm/74:214",
+    "bidayamujtahid/1:63",
+    "mughni/2:12"
+   ],
+   "passages_transmis": [
+    "bidayamujtahid/1:34",
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:54",
+    "bidayamujtahid/1:63",
+    "ibnkathir/42:39",
+    "ibnkathir/46:32",
+    "ibnkathir/4:79",
+    "ibnkathir/58:10",
+    "ibnkathir/5:6",
+    "ibnsalah/100",
+    "ibnsalah/458",
+    "ibnsalah/459",
+    "mabsut/1:76",
+    "malik/83",
+    "malik/990",
+    "mughni/2:12",
+    "sadi/42:39",
+    "sadi/46:32",
+    "sadi/4:79",
+    "sadi/58:10",
+    "sadi/5:6",
+    "umm/74:214"
+   ],
+   "brouillons": [
+    {
+     "texte": "**بسم الله الرحمن الرحيم**\n\n## الجواب المختصر\nلكلٍّ من زميليك وجه: فالحنفية يجعلون العبرة بخروج النجاسة من أي موضع في البدن، والشافعية يجعلون العبرة بخروجها من السبيلين. وقد نقل ابن رشد هذا الخلاف، وذكر أن القائلين بالقول الأول يوجبون الوضوء من الرعاف الكثير. [[p:bidayamujtahid:1:52]]\n\n## أصل المسألة\nذكر ابن رشد أن أصل هذا الباب آية الوضوء: [[p:bidayamujtahid:1:52]]\n\n[[5:6]]\n\nوذكر أن المسلمين أجمعوا على انتقاض الوضوء بما يخرج من السبيلين من غائط وبول وريح ومذي. [[p:bidayamujtahid:1:53]]\n\nثم اختلفوا: هل الحكم خاص بهذه الأشياء، أو لكونها نجاسة خارجة من البدن، أو لكونها خارجة من السبيلين؟ [[p:bidayamujtahid:1:53]]\n\n## أولًا: وجه قول الحنفي\nيقرر السرخسي الحنفي أن الدم الخارج من الجرح إذا سال عن رأسه نقض الوضوء، وينسب ذلك إلى علي وابن مسعود رضي الله عنهما. [[p:mabsut:1:76]]\n\nووجهه عنده:\n- **القياس:** هو خارج نجس وصل إلى موضع يلحقه حكم التطهير، فكان حدثًا كالخارج من السبيلين. [[p:mabsut:1:76]]\n- **العبرة بالخارج لا بالمخرج:** فالمني يوجب الغسل والمذي يوجب الوضوء مع أن مخرجهما واحد. [[p:mabsut:1:76]]\n- **الروايات:** يستدل برواية عن زيد بن علي في الوضوء من الدم السائل، وبرواية عن سلمان رضي الله عنه في سيلان الدم من أنفه وأمره بإحداث وضوء. [[p:mabsut:1:76]]\n\nويذكر ابن رشد من حجج أبي حنيفة أيضًا حديثًا يرويه ثوبان في الوضوء بعد القيء، وما رُوي عن عمر وابن عمر رضي الله عنهما في الوضوء من الرعاف، والأمر بوضوء المستحاضة لكل صلاة. [[p:bidayamujtahid:1:54]]\n\n**قيد مهم:** القليل الذي لم يَسِل لا ينقض عند السرخسي، لأنه لا يُعد خارجًا. [[p:mabsut:1:76]]\n\n## ثانيًا: وجه قول الشافعي\nينقل ابن رشد أن الشافعي وأصحابه يجعلون الناقض ما خرج من السبيلين. [[p:bidayamujtahid:1:52]]\n\nومن حججه:\n- **الحديث:** ذكر السرخسي أن الشافعي احتج بحديث حصر الوضوء في الحدث، وفُسِّر الحدث فيه بالصوت أو الريح، ووجهه أنه إشارة إلى موضع الحدث. [[p:mabsut:1:76]] وفي الأحاديث المضبوطة لفظ قريب منه:\n\n[[h:ibnmajah:515]]\n**المعنى :** لا يجب الوضوء إلا من صوت أو ريح، وليس المقصود حصر النواقض فيهما حرفيًا، إذ البول والغائط ناقضان بالإجماع كما تقدم.\n\n- **القياس:** قليل الخارج من غير السبيلين ليس بحدث، وما كان حدثًا استوى قليله وكثيره، فدل ذلك على أن هذا الخارج ليس بحدث. [[p:mabsut:1:76]]\n- **اعتبار المخرج:** الريح الخارجة من أسفل توجب الوضوء، بخلاف الخارجة من الفم، فدل على أن الحكم للمخرج. [[p:bidayamujtahid:1:54]] وقد ضعّف ابن رشد هذا الاستدلال لاختلاف الريحين في الصفة. [[p:bidayamujtahid:1:54]]\n\nوينسب السرخسي عدم النقض أيضًا إلى ابن عباس وأبي هريرة رضي الله عنهم. [[p:mabsut:1:76]]\n\n## المذهبان الآخران\n- **المالكية:** ينقل ابن رشد أن مالكًا وجُلّ أصحابه لا يرون في الدم وضوءًا. [[p:bidayamujtahid:1:52]]\n- **الحنابلة:** ينقل ابن رشد أن أحمد مع القائلين بالنقض بالنجاسة السائلة. [[p:bidayamujtahid:1:52]]\n\nومما يتصل بالمسألة هذا الأثر، وهو من فعل صحابي لا من قول النبي ﷺ: [[p:malik:83]] ففيه أن عمر رضي الله عنه صلى وجرحه يسيل دمًا. [[p:malik:83]]\n\n## صحة الأحاديث المستدل بها\nبخصوص درجة روايات زيد بن علي وسلمان وثوبان: «لم أجد في المكتبة مرجعًا يمكن التحقق منه لهذا القول.» فارجع فيها إلى عالم بالحديث.\n\n## الخلاصة\nالثابت من النصوص أن المسألة خلافية، وأن مدار الخلاف على اعتبار الخارج النجس أو المخرج. ولم أجد في النصوص المتاحة كلامًا للشافعي نفسه في الرعاف، ولا حكمًا على أسانيد روايات الحنفية. أما حالتك فيؤثر فيها مقدار الدم وسيلانه والمذهب الذي تتبعه، فاسأل عنها عالمًا تثق به.",
+     "garde": false,
+     "fiches": [
+      {
+       "id": 3,
+       "texte": "لكلٍّ من زميليك وجه: فالحنفية يجعلون العبرة بخروج النجاسة من أي موضع في البدن، والشافعية يجعلون العبرة بخروجها من السبيلين.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "فاعتبر قوم في ذلك الخارج وحده من أي موضع خرج",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 4,
+       "texte": "وقد نقل ابن رشد هذا الخلاف، وذكر أن القائلين بالقول الأول يوجبون الوضوء من الرعاف الكثير. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "يجب منها الوضوء كالدم والرعاف الكثير",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 6,
+       "texte": "ذكر ابن رشد أن أصل هذا الباب آية الوضوء: [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "والأصل في هذا الباب قوله تعالى",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 8,
+       "texte": "وذكر أن المسلمين أجمعوا على انتقاض الوضوء بما يخرج من السبيلين من غائط وبول وريح ومذي. [[p:bidayamujtahid:1:53]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:53",
+       "reference": "أجمع المسلمون على انتقاض الوضوء مما يخرج من السبيلين",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 9,
+       "texte": "ثم اختلفوا: هل الحكم خاص بهذه الأشياء، أو لكونها نجاسة خارجة من البدن، أو لكونها خارجة من السبيلين؟ [[p:bidayamujtahid:1:53]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:53",
+       "reference": "تطرق إلى ذلك ثلاث احتمالات",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "أولًا: وجه قول الحنفي",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 11,
+       "texte": "يقرر السرخسي الحنفي أن الدم الخارج من الجرح إذا سال عن رأسه نقض الوضوء، وينسب ذلك إلى علي وابن مسعود رضي الله عنهما. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "فسال عن رأس الجرح نقض الوضوء عندنا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "القياس:** هو خارج نجس وصل إلى موضع يلحقه حكم التطهير، فكان حدثًا كالخارج من السبيلين. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "خارج نجس وصل إلى موضع يلحقه حكم التطهير",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "العبرة بالخارج لا بالمخرج:** فالمني يوجب الغسل والمذي يوجب الوضوء مع أن مخرجهما واحد. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "لان الحكم للخارج دون المخرج",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "الروايات:** يستدل برواية عن زيد بن علي في الوضوء من الدم السائل، وبرواية عن سلمان رضي الله عنه في سيلان الدم من أنفه وأمره بإحداث وضوء. [[p:mabsut:1:76]]",
+       "nature": "hadith",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "رسول الله ﷺ والدم يسيل من أنفى فقال أحدث",
+       "statut": "PARTIELLEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "Les deux récits sont rapportés comme paroles du Prophète ﷺ ; la phrase l'omet et laisse croire que l'ordre vient de Salman ou qu'il s'agit d'avis de Compagnons."
+      },
+      {
+       "id": 16,
+       "texte": "ويذكر ابن رشد من حجج أبي حنيفة أيضًا حديثًا يرويه ثوبان في الوضوء بعد القيء، وما رُوي عن عمر وابن عمر رضي الله عنهما في الوضوء من الرعاف، والأمر بوضوء المستحاضة لكل صلاة. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "وبما روي عن عمر وابن عمر رضي الله عنهما",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "قيد مهم:** القليل الذي لم يَسِل لا ينقض عند السرخسي، لأنه لا يُعد خارجًا. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "بخلاف القليل الذى لم يسل لانه ما صار خارجا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "ثانيًا: وجه قول الشافعي",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "ينقل ابن رشد أن الشافعي وأصحابه يجعلون الناقض ما خرج من السبيلين. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "وممن قال بهذا القول الشافعي وأصحابه",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 21,
+       "texte": "الحديث:** ذكر السرخسي أن الشافعي احتج بحديث حصر الوضوء في الحدث، وفُسِّر الحدث فيه بالصوت أو الريح، ووجهه أنه إشارة إلى موضع الحدث. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "لا وضوء الا من حدث قيل وما الحدث",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 22,
+       "texte": "وفي الأحاديث المضبوطة لفظ قريب منه:",
+       "nature": "hadith",
+       "source": "ibnmajah:515",
+       "passage": "h:ibnmajah:515",
+       "reference": "لاَ وُضُوءَ إِلاَّ مِنْ صَوْتٍ أَوْ رِيحٍ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "المعنى :** لا يجب الوضوء إلا من صوت أو ريح، وليس المقصود حصر النواقض فيهما حرفيًا، إذ البول والغائط ناقضان بالإجماع كما تقدم.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:53",
+       "reference": "أجمع المسلمون على انتقاض الوضوء مما يخرج من السبيلين",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "consensus"
+       ],
+       "raison": "Le consensus sur l'urine et les selles est prouvé, mais aucune source ne donne cette explication du hadith."
+      },
+      {
+       "id": 25,
+       "texte": "القياس:** قليل الخارج من غير السبيلين ليس بحدث، وما كان حدثًا استوى قليله وكثيره، فدل ذلك على أن هذا الخارج ليس بحدث. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "وما يكون حدثا فالقليل منه والكثير سواء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 26,
+       "texte": "اعتبار المخرج:** الريح الخارجة من أسفل توجب الوضوء، بخلاف الخارجة من الفم، فدل على أن الحكم للمخرج. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "فكان هذا تنبيها على أن الحكم للمخرج",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 27,
+       "texte": "وقد ضعّف ابن رشد هذا الاستدلال لاختلاف الريحين في الصفة. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "وهو ضعيف لأن الريحين مختلفان في الصفة والرائحة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 28,
+       "texte": "وينسب السرخسي عدم النقض أيضًا إلى ابن عباس وأبي هريرة رضي الله عنهم. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "وهو قول ابن عباس وأبي هريرة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 30,
+       "texte": "المالكية:** ينقل ابن رشد أن مالكًا وجُلّ أصحابه لا يرون في الدم وضوءًا. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "فلم يروا في الدم والحصاة والدود وضوءا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 31,
+       "texte": "الحنابلة:** ينقل ابن رشد أن أحمد مع القائلين بالنقض بالنجاسة السائلة. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "وهو أبو حنيفة وأصحابه والثوري وأحمد وجماعة",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 32,
+       "texte": "ومما يتصل بالمسألة هذا الأثر، وهو من فعل صحابي لا من قول النبي ﷺ: [[p:malik:83]] ففيه أن عمر رضي الله عنه صلى وجرحه يسيل دمًا. [[p:malik:83]]",
+       "nature": "histoire",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:83",
+       "reference": "فَصَلَّى عُمَرُ وَجُرْحُهُ يَثْعَبُ دَمًا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 36,
+       "texte": "الثابت من النصوص أن المسألة خلافية، وأن مدار الخلاف على اعتبار الخارج النجس أو المخرج.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "واعتبر قوم آخرون الخارج والمخرج وصفة الخروج",
+       "statut": "PARTIELLEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "Le désaccord ne se limite pas à la matière ou à l'orifice : l'avis malikite tient aussi compte de la manière dont la chose sort."
+      }
+     ],
+     "refusees": [
+      10,
+      15,
+      18,
+      24,
+      31,
+      36
+     ]
+    },
+    {
+     "texte": "**بسم الله الرحمن الرحيم**\n\n## الجواب المختصر\nينقل ابن رشد خلافًا في المسألة: فقوم اعتبروا النجاسة الخارجة من أي موضع في البدن، ومنها الرعاف الكثير، وقوم اعتبروا ما خرج من السبيلين. [[p:bidayamujtahid:1:52]]\n\n## أصل المسألة\nذكر ابن رشد أن الأصل في هذا الباب قوله تعالى: [[p:bidayamujtahid:1:52]]\n\n[[5:6]]\n\nوذكر أن المسلمين أجمعوا على انتقاض الوضوء بما يخرج من السبيلين من غائط وبول وريح ومذي. [[p:bidayamujtahid:1:53]]\n\n## أولًا: وجه القول بالنقض\nينقل ابن رشد أن أبا حنيفة وأصحابه يوجبون الوضوء من كل نجاسة تسيل من الجسد، كالدم والرعاف الكثير. [[p:bidayamujtahid:1:52]]\n\nويقرر السرخسي، وهو حنفي، أن الدم الخارج من الجرح إذا سال عن رأسه نقض الوضوء، وينسب ذلك إلى علي وابن مسعود رضي الله عنهما. [[p:mabsut:1:76]]\n\nومن أوجه الاستدلال:\n- **القياس:** الدم السائل خارج نجس وصل إلى موضع يلحقه حكم التطهير، فكان حدثًا كالخارج من السبيلين. [[p:mabsut:1:76]]\n- **العبرة بالخارج:** خروج المني يوجب الغسل وخروج المذي يوجب الوضوء والمخرج واحد. [[p:mabsut:1:76]]\n- **رواية زيد بن علي:** يورد السرخسي من طريقه حديثًا منسوبًا إلى النبي ﷺ في الوضوء من كل دم سائل. [[p:mabsut:1:76]]\n- **رواية سلمان:** يورد أيضًا أن النبي ﷺ مرَّ بسلمان رضي الله عنه والدم يسيل من أنفه، فأمره بإحداث وضوء. [[p:mabsut:1:76]]\n- **أدلة أخرى:** يذكر ابن رشد من حجج أبي حنيفة حديثًا عن ثوبان في الوضوء بعد القيء، وما رُوي عن عمر وابن عمر رضي الله عنهما في الوضوء من الرعاف. [[p:bidayamujtahid:1:54]]\n- **المستحاضة:** ومن حججه كذلك ما رُوي من أمرها بالوضوء لكل صلاة، ويذكر ابن رشد أن هذه الزيادة مختلف فيها، وأن ابن عبد البر صححها. [[p:bidayamujtahid:1:54]]\n\n**قيد مهم:** القليل الذي لم يَسِل لا ينقض عند السرخسي، لأنه لم يصر خارجًا. [[p:mabsut:1:76]]\n\n## ثانيًا: وجه القول بعدم النقض\nينقل ابن رشد أن الشافعي وأصحابه يعتبرون ما خرج من السبيلين. [[p:bidayamujtahid:1:52]] وينقل السرخسي أن الشافعي يقول في الدم السائل من الجرح إنه لا ينقض الوضوء. [[p:mabsut:1:76]]\n\nومن حججه:\n- **الحديث:** يذكر السرخسي أنه احتج بحديث حصر الوضوء في الحدث، وتفسير الحدث بالصوت أو الريح، ووجهه أنه إشارة إلى موضع الحدث. [[p:mabsut:1:76]] ومن الأحاديث المضبوطة في هذا المعنى:\n\n[[h:ibnmajah:515]]\n**المعنى :** لا وضوء إلا من صوت أو ريح.\n\n- **القياس:** قليل الخارج من غير السبيل ليس بحدث، وما كان حدثًا استوى قليله وكثيره. [[p:mabsut:1:76]]\n- **اعتبار المخرج:** الريح الخارجة من أسفل توجب الوضوء بخلاف الخارجة من فوق، فدل ذلك عنده على أن الحكم للمخرج. [[p:bidayamujtahid:1:54]] وقد ضعّف ابن رشد هذا الاستدلال لاختلاف الريحين في الصفة والرائحة. [[p:bidayamujtahid:1:54]]\n\n## أقوال أخرى\n- **مالك:** ينقل ابن رشد أن مالكًا وجُلّ أصحابه لا يرون في الدم وضوءًا. [[p:bidayamujtahid:1:52]]\n- **أحمد:** ويذكره ابن رشد مع القائلين بالنقض بالنجاسة السائلة من الجسد. [[p:bidayamujtahid:1:52]]\n\nوفي الموطأ أثر من فعل صحابي، وهو في دم الجرح لا في الرعاف، أن عمر رضي الله عنه صلى وجرحه يسيل دمًا. [[p:malik:83]]\n\n## صحة الروايات\nلم أجد في النصوص المتاحة حكمًا على روايات زيد بن علي وسلمان وثوبان، ولم أجدها في الأحاديث المضبوطة المعروضة عليّ، وهذا لا يعني بذاته ضعفها.\n\n## الخلاصة\nالمسألة خلافية، وقد دار النظر فيها على الخارج والمخرج، وأضاف مالك صفة الخروج، أي هل خرج على وجه الصحة أو المرض. [[p:bidayamujtahid:1:52]] أما حالتك فاسأل عنها عالمًا تثق به، واذكر له مقدار الدم وهل سال.",
+     "garde": true,
+     "fiches": [
+      {
+       "id": 3,
+       "texte": "ينقل ابن رشد خلافًا في المسألة: فقوم اعتبروا النجاسة الخارجة من أي موضع في البدن، ومنها الرعاف الكثير، وقوم اعتبروا ما خرج من السبيلين. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "فاعتبر قوم في ذلك الخارج وحده من أي موضع خرج",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 5,
+       "texte": "ذكر ابن رشد أن الأصل في هذا الباب قوله تعالى: [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "والأصل في هذا الباب قوله تعالى",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 7,
+       "texte": "وذكر أن المسلمين أجمعوا على انتقاض الوضوء بما يخرج من السبيلين من غائط وبول وريح ومذي. [[p:bidayamujtahid:1:53]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:53",
+       "reference": "أجمع المسلمون على انتقاض الوضوء مما يخرج من السبيلين",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 9,
+       "texte": "ينقل ابن رشد أن أبا حنيفة وأصحابه يوجبون الوضوء من كل نجاسة تسيل من الجسد، كالدم والرعاف الكثير. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "كل نجاسة تسيل من الجسد وتخرج منه يجب منها الوضوء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "ويقرر السرخسي، وهو حنفي، أن الدم الخارج من الجرح إذا سال عن رأسه نقض الوضوء، وينسب ذلك إلى علي وابن مسعود رضي الله عنهما. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "فسال عن رأس الجرح نقض الوضوء عندنا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 12,
+       "texte": "القياس:** الدم السائل خارج نجس وصل إلى موضع يلحقه حكم التطهير، فكان حدثًا كالخارج من السبيلين. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "أنه خارج نجس وصل إلى موضع يلحقه حكم التطهير",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "العبرة بالخارج:** خروج المني يوجب الغسل وخروج المذي يوجب الوضوء والمخرج واحد. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "فخروج المنى يوجب الغسل وخروج المذي يوجب الوضوء والمخرج واحد",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "رواية زيد بن علي:** يورد السرخسي من طريقه حديثًا منسوبًا إلى النبي ﷺ في الوضوء من كل دم سائل. [[p:mabsut:1:76]]",
+       "nature": "hadith",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "أن النبي ﷺ قال الوضوء من كل دم سائل",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "رواية سلمان:** يورد أيضًا أن النبي ﷺ مرَّ بسلمان رضي الله عنه والدم يسيل من أنفه، فأمره بإحداث وضوء. [[p:mabsut:1:76]]",
+       "nature": "hadith",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "والدم يسيل من أنفى فقال أحدث لما حدث بك وضوأ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "أدلة أخرى:** يذكر ابن رشد من حجج أبي حنيفة حديثًا عن ثوبان في الوضوء بعد القيء، وما رُوي عن عمر وابن عمر رضي الله عنهما في الوضوء من الرعاف. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "وبما روي عن عمر وابن عمر رضي الله عنهما من إيجابهما الوضوء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "المستحاضة:** ومن حججه كذلك ما رُوي من أمرها بالوضوء لكل صلاة، ويذكر ابن رشد أن هذه الزيادة مختلف فيها، وأن ابن عبد البر صححها. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "ولكن صححها أبو عمر بن عبد البر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "قيد مهم:** القليل الذي لم يَسِل لا ينقض عند السرخسي، لأنه لم يصر خارجًا. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "بخلاف القليل الذى لم يسل لانه ما صار خارجا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 20,
+       "texte": "ينقل ابن رشد أن الشافعي وأصحابه يعتبرون ما خرج من السبيلين. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "واعتبر قوم آخرون المخرجين الذكر والدبر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 21,
+       "texte": "وينقل السرخسي أن الشافعي يقول في الدم السائل من الجرح إنه لا ينقض الوضوء. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "وقال الشافعي رحمه الله تعالى لا ينتقض الوضوء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 23,
+       "texte": "الحديث:** يذكر السرخسي أنه احتج بحديث حصر الوضوء في الحدث، وتفسير الحدث بالصوت أو الريح، ووجهه أنه إشارة إلى موضع الحدث. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "لا وضوء الا من حدث قيل وما الحدث قال صوت",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 26,
+       "texte": "المعنى :** لا وضوء إلا من صوت أو ريح.",
+       "nature": "hadith",
+       "source": "ibnmajah:515",
+       "passage": "h:ibnmajah:515",
+       "reference": "لاَ وُضُوءَ إِلاَّ مِنْ صَوْتٍ أَوْ رِيحٍ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 27,
+       "texte": "القياس:** قليل الخارج من غير السبيل ليس بحدث، وما كان حدثًا استوى قليله وكثيره. [[p:mabsut:1:76]]",
+       "nature": "fiqh",
+       "source": "Al-Mabsut (as-Sarakhsi)",
+       "passage": "p:mabsut:1:76",
+       "reference": "وما يكون حدثا فالقليل منه والكثير سواء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 28,
+       "texte": "اعتبار المخرج:** الريح الخارجة من أسفل توجب الوضوء بخلاف الخارجة من فوق، فدل ذلك عنده على أن الحكم للمخرج. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "فكان هذا تنبيها على أن الحكم للمخرج",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 29,
+       "texte": "وقد ضعّف ابن رشد هذا الاستدلال لاختلاف الريحين في الصفة والرائحة. [[p:bidayamujtahid:1:54]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:54",
+       "reference": "وهو ضعيف لأن الريحين مختلفان في الصفة والرائحة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 31,
+       "texte": "مالك:** ينقل ابن رشد أن مالكًا وجُلّ أصحابه لا يرون في الدم وضوءًا. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "فلم يروا في الدم والحصاة والدود وضوءا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 32,
+       "texte": "أحمد:** ويذكره ابن رشد مع القائلين بالنقض بالنجاسة السائلة من الجسد. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "وهو أبو حنيفة وأصحابه والثوري وأحمد وجماعة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 33,
+       "texte": "وفي الموطأ أثر من فعل صحابي، وهو في دم الجرح لا في الرعاف، أن عمر رضي الله عنه صلى وجرحه يسيل دمًا. [[p:malik:83]]",
+       "nature": "histoire",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:83",
+       "reference": "فَصَلَّى عُمَرُ وَجُرْحُهُ يَثْعَبُ دَمًا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 37,
+       "texte": "المسألة خلافية، وقد دار النظر فيها على الخارج والمخرج، وأضاف مالك صفة الخروج، أي هل خرج على وجه الصحة أو المرض. [[p:bidayamujtahid:1:52]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:52",
+       "reference": "واعتبر قوم آخرون الخارج والمخرج وصفة الخروج",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ],
+     "refusees": []
+    }
+   ],
+   "dossier": "DOSSIER DE LA QUESTION (préparé par un programme, à suivre)\n- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.\n  1. نزف أنفي وأنا على وضوء، فقال لي زميل حنفي أعد الوضوء، وقال آخر شافعي لا شيء عليك. ما وجه قول كل منهما — le point à traiter ici : ablutions\n     Textes trouvés : [[p:bidayamujtahid:1:52]] [[p:bidayamujtahid:1:34]] [[p:bidayamujtahid:1:53]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:52]]\n  2. Pourquoi les hanafites estiment que le saignement de nez annule les ablutions.\n     Textes trouvés : [[p:bidayamujtahid:1:52]] [[p:bidayamujtahid:1:53]] [[p:bidayamujtahid:1:54]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:52]]\n  3. Pourquoi les chaféites estiment que le sang sorti du nez n'annule pas les ablutions.\n     Textes trouvés : [[p:bidayamujtahid:1:52]] [[p:malik:83]] [[p:malik:990]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:52]]\n  4. Authenticité des hadiths invoqués sur les ablutions après un saignement de nez.\n     Textes trouvés : [[p:ibnsalah:100]] [[p:ibnsalah:458]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:52]]\n- Écoles, cherchées une par une. Présente chacune à part, avec le statut de son avis. « Insuffisamment documentée » s’écrit tel quel : ne complète jamais de mémoire et ne dis pas que l’école n’a pas d’avis.\n  hanafite : [[p:mabsut:1:76]] lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis chafi'ite : ne le confonds pas avec le sien ; [[p:bidayamujtahid:1:52]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:1:53]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  malikite : [[p:bidayamujtahid:1:52]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:1:53]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  chafi'ite : [[p:umm:74:214]] lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis malikite : ne le confonds pas avec le sien ; [[p:bidayamujtahid:1:52]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:1:53]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  hanbalite : [[p:mughni:2:12]] lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis chafi'ite : ne le confonds pas avec le sien ; [[p:bidayamujtahid:1:63]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n\nRÈGLES DES OUVRAGES\n- Le dossier dit ce qui a été cherché. Un point sans texte ne supprime pas les autres : réponds à ce qui est établi, puis nomme ce qui manque. Une réponse partielle et exacte vaut mieux qu'une réponse complète et incertaine.\n- Ne pas trouver une parole dans les textes reçus ne prouve pas qu'elle n'existe pas : écris « je ne l'ai pas trouvée dans les textes consultés ».\n- Chaque passage porte une étiquette entre crochets : elle dit ce qu'il est. Une parole d'un Compagnon, d'un successeur ou de Malik n'est pas une parole du Prophète ﷺ. Dis toujours de qui elle vient.\n- Bidayat al-Mujtahid : écris « Ibn Rushd rapporte que… ». Ce qu'il rapporte d'un imam n'est pas la position officielle ou finale de son école.\n- Al-Mabsut (as-Sarakhsi, hanafite), al-Umm (ash-Shafi'i), al-Mughni (Ibn Qudama, hanbalite) : écris qui parle. L'auteur y expose aussi l'avis d'une autre école avant de lui répondre : lis tout le passage, et n'attribue à l'école de l'auteur que ce qu'il dit être le sien.\n- « Avis retenu », « avis majoritaire », « avis connu » : seulement si le passage l'écrit, et en disant qui le dit.\n- Une affirmation du lecteur n'est pas une preuve, même dite avec assurance.\n- Une condition ou une exception écrite dans un passage accompagne la règle que tu en tires.\n- Un hadith cité dans un de ces livres ne s'attribue pas au Prophète ﷺ s'il n'est pas dans HADITHS CONTRÔLÉS : écris que le livre le rapporte.\n- Des avis différents se présentent sans les mettre à égalité et sans en choisir un."
+  },
+  {
+   "id": "B4",
+   "type": "D. prémisse incorrecte et preuves en apparence contradictoires",
+   "lang": "fr",
+   "question": "Un hadith interdit de se tourner vers la Kaaba quand on fait ses besoins, et un autre raconte qu'Ibn Omar a vu le Prophète ﷺ le faire dos à elle, sur un toit. Les deux ne peuvent pas être vrais, donc l'un est forcément inventé. Lequel ?",
+   "reponse": "Bismillah ar-Rahman ar-Rahim\n\n## Réponse directe\n\nAucun des deux : Ibn Rushd considère ces deux récits comme établis, et leur opposition se traite par les méthodes des savants, sans conclure que l'un est inventé ⁨(Bidayat al-Mujtahid (Malikite), 1:149)⁩ (nour:bidayamujtahid/1:149).\n\n## 1. L'interdiction\n\n\n> ⁧« إِذَا أَتَى أَحَدُكُمُ الْغَائِطَ فَلاَ يَسْتَقْبِلِ الْقِبْلَةَ وَلاَ يُوَلِّهَا ظَهْرَهُ، شَرِّقُوا أَوْ غَرِّبُوا »⁩\n\n**Sens :** en allant faire ses besoins, on ne doit ni faire face à la qibla ni lui tourner le dos, mais s'orienter vers l'est ou l'ouest.\n\n- **Isnad :** ⁧حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، قَالَ حَدَّثَنَا الزُّهْرِيُّ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم⁩\n- **Degré :** authentique\n- **Référence :** Sahih al-Bukhari, n° ⁦144⁩ · d'après Abu Ayyub al-Ansari (sunnah.com/bukhari:144)\n\n\n\n> ⁧« إِذَا جَلَسَ أَحَدُكُمْ عَلَى حَاجَتِهِ فَلاَ يَسْتَقْبِلِ الْقِبْلَةَ وَلاَ يَسْتَدْبِرْهَا »⁩\n\n**Sens :** celui qui s'installe pour ses besoins ne doit avoir la qibla ni devant lui ni derrière lui.\n\n- **Isnad :** ⁧وَحَدَّثَنَا أَحْمَدُ بْنُ الْحَسَنِ بْنِ خِرَاشٍ، حَدَّثَنَا عُمَرُ بْنُ عَبْدِ الْوَهَّابِ، حَدَّثَنَا يَزِيدُ، - يَعْنِي ابْنَ زُرَيْعٍ - حَدَّثَنَا رَوْحٌ، عَنْ سُهَيْلٍ، عَنِ الْقَعْقَاعِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ⁩\n- **Degré :** authentique\n- **Référence :** Sahih Muslim, n° ⁦265⁩ · d'après Abu Hurayra (sunnah.com/muslim:265)\n\n\n## 2. Le récit d'Ibn Omar\n\nJe ne l'ai pas trouvé dans le recueil contrôlé, ce qui ne dit rien de son authenticité. Ibn Rushd rapporte qu'Ibn Omar, monté sur le toit de la maison de sa sœur Hafsa, vit le Messager d'Allah ﷺ faisant ses besoins face au Sham et dos à la qibla ⁨(Bidayat al-Mujtahid (Malikite), 1:149)⁩ (nour:bidayamujtahid/1:149). Ibn Qudama précise que ce récit est « convenu », c'est-à-dire rapporté par al-Bukhari et Muslim ⁨(Al-Mughni (Hanbalite), 1:263)⁩ (nour:mughni/1:263).\n\n## 3. Pourquoi « contradiction » ne veut pas dire « invention »\n\nIbn as-Salah explique que la forgerie se reconnaît à l'aveu du forgeur ou à ce qui en tient lieu, et parfois à des indices tirés du narrateur ou du texte lui-même ⁨(Muqaddimat Ibn as-Salah, 105)⁩ (nour:ibnsalah/105).\n\nPour les hadiths qui semblent s'opposer, il indique cette démarche :\n- Si une conciliation est possible, il faut l'adopter et retenir les deux textes ⁨(Muqaddimat Ibn as-Salah, 333)⁩ (nour:ibnsalah/333).\n- Sinon, s'il apparaît que l'un abroge l'autre, on applique l'abrogeant ⁨(Muqaddimat Ibn as-Salah, 334)⁩ (nour:ibnsalah/334).\n- À défaut, on cherche lequel est le plus fort et le mieux établi, et on agit selon lui ⁨(Muqaddimat Ibn as-Salah, 334)⁩ (nour:ibnsalah/334).\n\nIbn Rushd rapporte trois avis ⁨(Bidayat al-Mujtahid (Malikite), 1:149)⁩ (nour:bidayamujtahid/1:149) :\n- c'est interdit en tout lieu ;\n- c'est permis dans tous les cas ;\n- c'est permis dans les constructions et les villes, mais non en plein désert.\n\nCes divergences correspondent aussi à des méthodes différentes :\n- **Concilier :** le hadith d'interdiction vise les lieux découverts sans écran, et le récit d'Ibn Omar le cas où un écran existe ⁨(Bidayat al-Mujtahid (Malikite), 1:149)⁩ (nour:bidayamujtahid/1:149).\n- **Préférer un texte :** certains donnent la priorité au hadith d'interdiction, rapporté par Abu Ayyub, parce qu'il établit une règle et qu'on ignore lequel des deux est antérieur ⁨(Bidayat al-Mujtahid (Malikite), 1:150)⁩ (nour:bidayamujtahid/1:150).\n- **Revenir à l'état initial :** face à l'opposition, Dawud az-Zahiri revient à l'absence de règle ⁨(Bidayat al-Mujtahid (Malikite), 1:150)⁩ (nour:bidayamujtahid/1:150).\n\n## Les quatre écoles\n\n- **Malikite :** Ibn Rushd, auteur malikite, attribue à Malik la conciliation entre lieux découverts et lieux avec écran ⁨(Bidayat al-Mujtahid (Malikite), 1:149)⁩ (nour:bidayamujtahid/1:149).\n- **Hanbalite :** Ibn Qudama, dans son propre livre, défend la distinction entre construction et espace découvert, car elle réunit les hadiths ⁨(Al-Mughni (Hanbalite), 1:263)⁩ (nour:mughni/1:263). Il mentionne aussi un avis rapporté d'Ahmad permettant de tourner le dos à la Kaaba, aussi bien dans les constructions qu'en plein air ⁨(Al-Mughni (Hanbalite), 1:263)⁩ (nour:mughni/1:263).\n- **Hanafite :** insuffisamment documentée sur ce point dans les textes consultés.\n- **Chafi'ite :** insuffisamment documentée sur ce point dans les textes consultés.\n\n## En conclusion\n\nLa portée de l'interdiction reste discutée, et je n'ai pas pu vérifier directement le texte du récit d'Ibn Omar ni les positions hanafite et chafi'ite. Pour votre pratique, par exemple l'orientation de toilettes chez vous, consultez un savant de confiance.\n\nDes points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1744,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 574,
+     "usd": 0.009228,
+     "ms": 3595,
+     "motif": "end_turn",
+     "pire": 0.0510425
+    },
+    {
+     "role": "reponse",
+     "entree": 30125,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 3433,
+     "usd": 0.09458,
+     "ms": 25289,
+     "motif": "end_turn",
+     "pire": 0.3469525
+    },
+    {
+     "role": "relecture",
+     "entree": 11662,
+     "cache": 0,
+     "ecriture": 0,
+     "sortie": 6310,
+     "usd": 0.086424,
+     "ms": 33639,
+     "motif": "end_turn",
+     "pire": 0.2311
+    }
+   ],
+   "cout_usd": 0.1902,
+   "secondes": 63.6,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "Un hadith interdit de se tourner vers la Kaaba quand on fait ses besoins, et un autre raconte qu'Ibn Omar a vu le Prophète ﷺ le faire dos à elle, sur un toit. Les deux ne peuvent pas être vrais, donc l'un est forcément i",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/105"
+      ],
+      "contraires": [
+       "ibnsalah/105"
+      ],
+      "signales": []
+     },
+     {
+      "id": 2,
+      "texte": "Les deux hadiths (l'interdiction et le récit d'Ibn Omar) sont-ils authentiques ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/1:149",
+       "bidayamujtahid/1:145",
+       "bidayamujtahid/1:150",
+       "h:bukhari:144",
+       "h:nasai:21",
+       "h:nasai:20"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:149"
+      ],
+      "signales": []
+     },
+     {
+      "id": 3,
+      "texte": "Comment concilier deux textes authentiques en apparence contradictoires sans en déclarer un inventé ?",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/333",
+       "ibnsalah/334",
+       "ibnsalah/5"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:102"
+      ],
+      "signales": []
+     },
+     {
+      "id": 4,
+      "texte": "Quel est l'avis des savants sur le fait de faire face ou dos à la qibla en faisant ses besoins, en plein air et dans un bâtiment ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/1:149",
+       "bidayamujtahid/7:124",
+       "bidayamujtahid/11:85",
+       "h:nasai:20"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:149"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {
+     "hanafi": {
+      "nom": "hanafite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "mabsut/4:66",
+        "statut": "lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis chafi'ite : ne le confonds pas avec le sien"
+       },
+       {
+        "passage": "bidayamujtahid/1:143",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "maliki": {
+      "nom": "malikite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:149",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/1:143",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "shafii": {
+      "nom": "chafi'ite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "umm/1:49",
+        "statut": "lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"
+       },
+       {
+        "passage": "bidayamujtahid/1:143",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "hanbali": {
+      "nom": "hanbalite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "mughni/1:263",
+        "statut": "lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"
+       }
+      ],
+      "livre_de_l_ecole": true
+     }
+    },
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 1,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 3,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 4,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "autre, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "plusieurs questions"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 0 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "4"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "hadith, mustalah, fiqh"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "10 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "0 avant, 4 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "6 hadith(s) gardé(s) sur 28, 0 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "1 passage(s) ajouté(s)"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "7 passage(s) qui parlent de divergence, 4 d'accord, 4 école(s) sur 4"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "21 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "aucune supposition repérée"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "4 sous-question(s) sur 4 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "8 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 15, inverifiable 1, divergence 6"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "لا تستقبلوا القبلة بغائط",
+     "ولا تستدبروها ولكن شرقوا",
+     "ارتقيت على بيت حفصة",
+     "يقضي حاجته مستدبر القبلة",
+     "نهى أن نستقبل القبلة ببول",
+     "رأيته قبل أن يقبض بعام يستقبلها"
+    ],
+    "references": [
+     "bukhari:144",
+     "bukhari:148",
+     "muslim:264",
+     "muslim:266",
+     "abudawud:11",
+     "abudawud:13"
+    ],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Les deux hadiths (l'interdiction et le récit d'Ibn Omar) sont-ils authentiques ?",
+      "discipline": "hadith",
+      "recherches": [
+       "إذا أتيتم الغائط فلا تستقبلوا القبلة",
+       "رقيت على بيت حفصة",
+       "مستقبل الشام مستدبر الكعبة"
+      ]
+     },
+     {
+      "texte": "Comment concilier deux textes authentiques en apparence contradictoires sans en déclarer un inventé ?",
+      "discipline": "mustalah",
+      "recherches": [
+       "مختلف الحديث",
+       "الجمع بين الحديثين المتعارضين",
+       "الجمع ثم النسخ ثم الترجيح"
+      ]
+     },
+     {
+      "texte": "Quel est l'avis des savants sur le fait de faire face ou dos à la qibla en faisant ses besoins, en plein air et dans un bâtiment ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "استقبال القبلة واستدبارها عند قضاء الحاجة",
+       "استقبال القبلة في البنيان",
+       "الفرق بين الصحراء والبنيان"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "bukhari:144",
+    "nasai:21",
+    "bukhari:5200",
+    "abudawud:2350",
+    "muslim:1534g",
+    "muslim:265",
+    "muslim:2158b",
+    "muslim:1538a",
+    "nasai:20",
+    "muslim:2249b",
+    "bukhari:1888",
+    "bukhari:7158",
+    "muslim:1526d",
+    "nasai:852",
+    "bukhari:412",
+    "muslim:779",
+    "muslim:1654d",
+    "muslim:427b",
+    "nasai:22",
+    "muslim:2679a",
+    "muslim:778",
+    "muslim:1678a",
+    "bukhari:6519",
+    "ibnmajah:616",
+    "muslim:2904",
+    "muslim:2158a",
+    "nasai:5421",
+    "ibnmajah:3152"
+   ],
+   "transmis": [
+    "bukhari:144",
+    "nasai:21",
+    "abudawud:2350",
+    "muslim:265",
+    "nasai:20",
+    "nasai:22",
+    "sadi/30:49",
+    "ibnkathir/30:49",
+    "sadi/4:43",
+    "ibnkathir/4:43",
+    "sadi/19:16",
+    "ibnkathir/19:16",
+    "sadi/33:55",
+    "ibnkathir/33:55",
+    "sadi/52:4",
+    "ibnkathir/52:4",
+    "ibnsalah/105",
+    "ibnsalah/106",
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150",
+    "bidayamujtahid/1:145",
+    "ibnsalah/333",
+    "ibnsalah/334",
+    "ibnsalah/5",
+    "ibnsalah/6",
+    "bidayamujtahid/7:124",
+    "bidayamujtahid/11:85",
+    "bidayamujtahid/11:86",
+    "bidayamujtahid/1:102",
+    "bidayamujtahid/1:101",
+    "bidayamujtahid/1:143",
+    "bidayamujtahid/1:144",
+    "mabsut/4:66",
+    "umm/1:49",
+    "umm/1:50",
+    "umm/1:51",
+    "mughni/1:263"
+   ],
+   "passages_transmis": [
+    "bidayamujtahid/11:85",
+    "bidayamujtahid/11:86",
+    "bidayamujtahid/1:101",
+    "bidayamujtahid/1:102",
+    "bidayamujtahid/1:143",
+    "bidayamujtahid/1:144",
+    "bidayamujtahid/1:145",
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150",
+    "bidayamujtahid/7:124",
+    "ibnkathir/19:16",
+    "ibnkathir/30:49",
+    "ibnkathir/33:55",
+    "ibnkathir/4:43",
+    "ibnkathir/52:4",
+    "ibnsalah/105",
+    "ibnsalah/106",
+    "ibnsalah/333",
+    "ibnsalah/334",
+    "ibnsalah/5",
+    "ibnsalah/6",
+    "mabsut/4:66",
+    "mughni/1:263",
+    "sadi/19:16",
+    "sadi/30:49",
+    "sadi/33:55",
+    "sadi/4:43",
+    "sadi/52:4",
+    "umm/1:49",
+    "umm/1:50",
+    "umm/1:51"
+   ],
+   "brouillons": [
+    {
+     "texte": "Bismillah ar-Rahman ar-Rahim\n\n## Réponse directe\n\nAucun des deux : Ibn Rushd considère ces deux récits comme établis, et leur opposition se traite par les méthodes des savants, sans conclure que l'un est inventé [[p:bidayamujtahid:1:149]].\n\n## 1. L'interdiction\n\n[[h:bukhari:144]]\n**Sens :** en allant faire ses besoins, on ne doit ni faire face à la qibla ni lui tourner le dos, mais s'orienter vers l'est ou l'ouest.\n\n[[h:muslim:265]]\n**Sens :** celui qui s'installe pour ses besoins ne doit avoir la qibla ni devant lui ni derrière lui.\n\n## 2. Le récit d'Ibn Omar\n\nJe ne l'ai pas trouvé dans le recueil contrôlé, ce qui ne dit rien de son authenticité. Ibn Rushd rapporte qu'Ibn Omar, monté sur le toit de la maison de sa sœur Hafsa, vit le Messager d'Allah ﷺ faisant ses besoins face au Sham et dos à la qibla [[p:bidayamujtahid:1:149]]. Ibn Qudama précise que ce récit est « convenu », c'est-à-dire rapporté par al-Bukhari et Muslim [[p:mughni:1:263]].\n\n## 3. Pourquoi « contradiction » ne veut pas dire « invention »\n\nIbn as-Salah explique que la forgerie se reconnaît à l'aveu du forgeur ou à ce qui en tient lieu, et parfois à des indices tirés du narrateur ou du texte lui-même [[p:ibnsalah:105]].\n\nPour les hadiths qui semblent s'opposer, il indique cette démarche :\n- Si une conciliation est possible, il faut l'adopter et retenir les deux textes [[p:ibnsalah:333]].\n- Sinon, s'il apparaît que l'un abroge l'autre, on applique l'abrogeant [[p:ibnsalah:334]].\n- À défaut, on cherche lequel est le plus fort et le mieux établi, et on agit selon lui [[p:ibnsalah:334]].\n\n## 4. Les avis sur la question\n\nIbn Rushd rapporte trois avis [[p:bidayamujtahid:1:149]] :\n- c'est interdit en tout lieu ;\n- c'est permis dans tous les cas ;\n- c'est permis dans les constructions et les villes, mais non en plein désert.\n\nCes divergences correspondent aussi à des méthodes différentes :\n- **Concilier :** le hadith d'interdiction vise les lieux découverts sans écran, et le récit d'Ibn Omar le cas où un écran existe [[p:bidayamujtahid:1:149]].\n- **Préférer un texte :** certains donnent la priorité au hadith d'interdiction, rapporté par Abu Ayyub, parce qu'il établit une règle et qu'on ignore lequel des deux est antérieur [[p:bidayamujtahid:1:150]].\n- **Revenir à l'état initial :** face à l'opposition, Dawud az-Zahiri revient à l'absence de règle [[p:bidayamujtahid:1:150]].\n\n## Les quatre écoles\n\n- **Malikite :** Ibn Rushd, auteur malikite, attribue à Malik la conciliation entre lieux découverts et lieux avec écran [[p:bidayamujtahid:1:149]].\n- **Hanbalite :** Ibn Qudama, dans son propre livre, défend la distinction entre construction et espace découvert, car elle réunit les hadiths [[p:mughni:1:263]]. Il mentionne aussi un avis rapporté d'Ahmad permettant de tourner le dos à la Kaaba, aussi bien dans les constructions qu'en plein air [[p:mughni:1:263]].\n- **Hanafite :** insuffisamment documentée sur ce point dans les textes consultés.\n- **Chafi'ite :** insuffisamment documentée sur ce point dans les textes consultés.\n\n## En conclusion\n\nL'interdiction figure dans les recueils contrôlés, et le récit d'Ibn Omar, lu ici à travers Ibn Rushd et Ibn Qudama, ne doit pas être déclaré inventé à cause de cette opposition. La portée de l'interdiction reste discutée, et je n'ai pas pu vérifier directement le texte du récit d'Ibn Omar ni les positions hanafite et chafi'ite. Pour votre pratique, par exemple l'orientation de toilettes chez vous, consultez un savant de confiance.",
+     "garde": true,
+     "fiches": [
+      {
+       "id": 3,
+       "texte": "Aucun des deux : Ibn Rushd considère ces deux récits comme établis, et leur opposition se traite par les méthodes des savants, sans conclure que l'un est inventé [[p:bidayamujtahid:1:149]].",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "والسبب في اختلافهم هذا حديثان متعارضان ثابتان",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 6,
+       "texte": "Sens :** en allant faire ses besoins, on ne doit ni faire face à la qibla ni lui tourner le dos, mais s'orienter vers l'est ou l'ouest.",
+       "nature": "hadith",
+       "source": "bukhari:144",
+       "passage": "h:bukhari:144",
+       "reference": "فَلاَ يَسْتَقْبِلِ الْقِبْلَةَ وَلاَ يُوَلِّهَا ظَهْرَهُ، شَرِّقُوا أَوْ غَرِّبُوا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 8,
+       "texte": "Sens :** celui qui s'installe pour ses besoins ne doit avoir la qibla ni devant lui ni derrière lui.",
+       "nature": "hadith",
+       "source": "muslim:265",
+       "passage": "h:muslim:265",
+       "reference": "فَلاَ يَسْتَقْبِلِ الْقِبْلَةَ وَلاَ يَسْتَدْبِرْهَا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 11,
+       "texte": "Ibn Rushd rapporte qu'Ibn Omar, monté sur le toit de la maison de sa sœur Hafsa, vit le Messager d'Allah ﷺ faisant ses besoins face au Sham et dos à la qibla [[p:bidayamujtahid:1:149]].",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "فرأيت رسول الله ﷺ قاعدا لحاجته على لبنتين مستقبل الشام مستدبر القبلة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 12,
+       "texte": "Ibn Qudama précise que ce récit est « convenu », c'est-à-dire rapporté par al-Bukhari et Muslim [[p:mughni:1:263]].",
+       "nature": "hadith",
+       "source": "Al-Mughni (Hanbalite)",
+       "passage": "p:mughni:1:263",
+       "reference": "مستقبل الشام مستدبر الكعبة) متفق عليه",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "Ibn as-Salah explique que la forgerie se reconnaît à l'aveu du forgeur ou à ce qui en tient lieu, et parfois à des indices tirés du narrateur ou du texte lui-même [[p:ibnsalah:105]].",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:105",
+       "reference": "وإنما يعرف كون الحديث موضوعا بإقرار واضعه، أو ما يتنزل منزلة إقراره",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "Si une conciliation est possible, il faut l'adopter et retenir les deux textes [[p:ibnsalah:333]].",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:333",
+       "reference": "فيتعين حينئذ المصير إلى ذلك والقول بهما معا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "Sinon, s'il apparaît que l'un abroge l'autre, on applique l'abrogeant [[p:ibnsalah:334]].",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:334",
+       "reference": "أن يظهر كون أحدهما ناسخا والآخر منسوخا، فيعمل بالناسخ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "À défaut, on cherche lequel est le plus fort et le mieux établi, et on agit selon lui [[p:ibnsalah:334]].",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:334",
+       "reference": "ويعمل بالأرجح منهما والأثبت",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "4. Les avis sur la question",
+       "nature": "",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "NON VÉRIFIABLE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "phrase oubliée par la relecture"
+      },
+      {
+       "id": 20,
+       "texte": "Ibn Rushd rapporte trois avis [[p:bidayamujtahid:1:149]] :",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "فإن للعلماء فيها ثلاثة أقوال",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 21,
+       "texte": "c'est interdit en tout lieu ;",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "أنه لا يجوز أن تستقبل القبلة لغائط ولا بول أصلا",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 22,
+       "texte": "c'est permis dans tous les cas ;",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "وقول إن ذلك يجوز بإطلاق",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 23,
+       "texte": "c'est permis dans les constructions et les villes, mais non en plein désert.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "وقول إنه يجوز في المباني والمدن ولا يجوز ذلك في الصحراء",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "Ces divergences correspondent aussi à des méthodes différentes :",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "فذهب الناس في هذين الحديثين ثلاثة مذاهب",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 25,
+       "texte": "Concilier :** le hadith d'interdiction vise les lieux découverts sans écran, et le récit d'Ibn Omar le cas où un écran existe [[p:bidayamujtahid:1:149]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "حمل حديث أبي أيوب الأنصاري على الصحاري وحيث لا سترة",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 26,
+       "texte": "Préférer un texte :** certains donnent la priorité au hadith d'interdiction, rapporté par Abu Ayyub, parce qu'il établit une règle et qu'on ignore lequel des deux est antérieur [[p:bidayamujtahid:1:150]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:150",
+       "reference": "ومن ذهب مذهب الترجيح رجح حديث أبي أيوب",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 27,
+       "texte": "Revenir à l'état initial :** face à l'opposition, Dawud az-Zahiri revient à l'absence de règle [[p:bidayamujtahid:1:150]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:150",
+       "reference": "وأنه كلا حكم، وهو مذهب داود الظاهري",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 29,
+       "texte": "Malikite :** Ibn Rushd, auteur malikite, attribue à Malik la conciliation entre lieux découverts et lieux avec écran [[p:bidayamujtahid:1:149]].",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "وحمل حديث ابن عمر على السترة، وهو مذهب مالك",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 30,
+       "texte": "Hanbalite :** Ibn Qudama, dans son propre livre, défend la distinction entre construction et espace découvert, car elle réunit les hadiths [[p:mughni:1:263]].",
+       "nature": "fiqh",
+       "source": "Al-Mughni (Hanbalite)",
+       "passage": "p:mughni:1:263",
+       "reference": "وفيه جمع بين الأحاديث فيتعين المصير إليه",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 31,
+       "texte": "Il mentionne aussi un avis rapporté d'Ahmad permettant de tourner le dos à la Kaaba, aussi bien dans les constructions qu'en plein air [[p:mughni:1:263]].",
+       "nature": "fiqh",
+       "source": "Al-Mughni (Hanbalite)",
+       "passage": "p:mughni:1:263",
+       "reference": "أنه يجوز استدبار الكعبة في البنيان والفضاء جميعا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 35,
+       "texte": "L'interdiction figure dans les recueils contrôlés, et le récit d'Ibn Omar, lu ici à travers Ibn Rushd et Ibn Qudama, ne doit pas être déclaré inventé à cause de cette opposition.",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:149",
+       "reference": "والسبب في اختلافهم هذا حديثان متعارضان ثابتان",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "savant"
+       ],
+       "raison": ""
+      }
+     ],
+     "refusees": [
+      19,
+      35
+     ]
+    }
+   ],
+   "dossier": "DOSSIER DE LA QUESTION (préparé par un programme, à suivre)\n- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.\n  1. Un hadith interdit de se tourner vers la Kaaba quand on fait ses besoins, et un autre raconte qu'Ibn Omar a vu le Prophète ﷺ le faire dos à elle, sur un toit. Les deux ne peuvent pas être vrais, donc l'un est forcément i — le point à traiter ici : hadith forgé\n     Textes trouvés : [[p:ibnsalah:105]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:ibnsalah:105]]\n  2. Les deux hadiths (l'interdiction et le récit d'Ibn Omar) sont-ils authentiques ?\n     Textes trouvés : [[p:bidayamujtahid:1:149]] [[p:bidayamujtahid:1:145]] [[p:bidayamujtahid:1:150]] [[h:bukhari:144]] [[h:nasai:21]] [[h:nasai:20]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:149]]\n  3. Comment concilier deux textes authentiques en apparence contradictoires sans en déclarer un inventé ?\n     Textes trouvés : [[p:ibnsalah:333]] [[p:ibnsalah:334]] [[p:ibnsalah:5]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:102]]\n  4. Quel est l'avis des savants sur le fait de faire face ou dos à la qibla en faisant ses besoins, en plein air et dans un bâtiment ?\n     Textes trouvés : [[p:bidayamujtahid:1:149]] [[p:bidayamujtahid:7:124]] [[p:bidayamujtahid:11:85]] [[h:nasai:20]]\n     À lire aussi pour les limites, exceptions ou avis contraires : [[p:bidayamujtahid:1:149]]\n- Écoles, cherchées une par une. Présente chacune à part, avec le statut de son avis. « Insuffisamment documentée » s’écrit tel quel : ne complète jamais de mémoire et ne dis pas que l’école n’a pas d’avis.\n  hanafite : [[p:mabsut:4:66]] lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; ce passage rapporte aussi un avis chafi'ite : ne le confonds pas avec le sien ; [[p:bidayamujtahid:1:143]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  malikite : [[p:bidayamujtahid:1:149]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd) ; [[p:bidayamujtahid:1:143]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  chafi'ite : [[p:umm:1:49]] lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite ; [[p:bidayamujtahid:1:143]] avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)\n  hanbalite : [[p:mughni:1:263]] lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite\n\nRÈGLES DES OUVRAGES\n- Le dossier dit ce qui a été cherché. Un point sans texte ne supprime pas les autres : réponds à ce qui est établi, puis nomme ce qui manque. Une réponse partielle et exacte vaut mieux qu'une réponse complète et incertaine.\n- Ne pas trouver une parole dans les textes reçus ne prouve pas qu'elle n'existe pas : écris « je ne l'ai pas trouvée dans les textes consultés ».\n- Chaque passage porte une étiquette entre crochets : elle dit ce qu'il est. Une parole d'un Compagnon, d'un successeur ou de Malik n'est pas une parole du Prophète ﷺ. Dis toujours de qui elle vient.\n- Bidayat al-Mujtahid : écris « Ibn Rushd rapporte que… ». Ce qu'il rapporte d'un imam n'est pas la position officielle ou finale de son école.\n- Al-Mabsut (as-Sarakhsi, hanafite), al-Umm (ash-Shafi'i), al-Mughni (Ibn Qudama, hanbalite) : écris qui parle. L'auteur y expose aussi l'avis d'une autre école avant de lui répondre : lis tout le passage, et n'attribue à l'école de l'auteur que ce qu'il dit être le sien.\n- « Avis retenu », « avis majoritaire », « avis connu » : seulement si le passage l'écrit, et en disant qui le dit.\n- Une affirmation du lecteur n'est pas une preuve, même dite avec assurance.\n- Une condition ou une exception écrite dans un passage accompagne la règle que tu en tires.\n- Un hadith cité dans un de ces livres ne s'attribue pas au Prophète ﷺ s'il n'est pas dans HADITHS CONTRÔLÉS : écris que le livre le rapporte.\n- Des avis différents se présentent sans les mettre à égalité et sans en choisir un."
+  }
+ ]
+}

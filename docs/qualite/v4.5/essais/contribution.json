@@ -1,0 +1,343 @@
+[
+ {
+  "id": "B1",
+  "dictionnaire": [],
+  "attendus": [
+   "ibnsalah/364",
+   "nukhba/18"
+  ],
+  "sans_ia": {
+   "passages": [],
+   "bons": [],
+   "hors": null,
+   "sous": 1
+  },
+  "avec_ia": {
+   "passages": [
+    "ibnsalah/364",
+    "ibnsalah/365",
+    "ibnsalah/6"
+   ],
+   "bons": [
+    "ibnsalah/364"
+   ],
+   "hors": null,
+   "sous": 1
+  },
+  "transmis": [
+   "ibnsalah/364",
+   "ibnsalah/365",
+   "ibnsalah/6"
+  ],
+  "transmis_bons": [
+   "ibnsalah/364"
+  ],
+  "cites": [
+   "ibnsalah/364",
+   "ibnsalah/365"
+  ],
+  "cites_bons": [
+   "ibnsalah/364"
+  ],
+  "recherches_arabes": 3
+ },
+ {
+  "id": "B2",
+  "dictionnaire": [],
+  "attendus": [
+   "bidayamujtahid/15:5",
+   "bidayamujtahid/15:6",
+   "bidayamujtahid/15:7",
+   "bidayamujtahid/15:8"
+  ],
+  "sans_ia": {
+   "passages": [],
+   "bons": [],
+   "hors": null,
+   "sous": 1
+  },
+  "avec_ia": {
+   "passages": [
+    "bidayamujtahid/13:27",
+    "bidayamujtahid/13:26",
+    "malik/1502",
+    "bidayamujtahid/19:22",
+    "bidayamujtahid/19:21",
+    "bidayamujtahid/15:9",
+    "bidayamujtahid/15:10",
+    "bidayamujtahid/15:8",
+    "bidayamujtahid/11:177",
+    "bidayamujtahid/11:178",
+    "bidayamujtahid/16:2",
+    "bidayamujtahid/16:4",
+    "bidayamujtahid/12:76",
+    "bidayamujtahid/12:75",
+    "bidayamujtahid/16:14",
+    "bidayamujtahid/16:15",
+    "malik/1079",
+    "bidayamujtahid/16:28",
+    "bidayamujtahid/16:29",
+    "mabsut/19:142",
+    "umm/24:37",
+    "mughni/29:7"
+   ],
+   "bons": [
+    "bidayamujtahid/15:8"
+   ],
+   "hors": null,
+   "sous": 4
+  },
+  "transmis": [
+   "sadi/4:11",
+   "ibnkathir/4:11",
+   "sadi/4:12",
+   "ibnkathir/4:12",
+   "sadi/44:15",
+   "ibnkathir/44:15",
+   "sadi/23:10",
+   "ibnkathir/23:10",
+   "sadi/15:23",
+   "ibnkathir/15:23",
+   "bidayamujtahid/13:27",
+   "bidayamujtahid/13:26",
+   "malik/1502",
+   "bidayamujtahid/19:22",
+   "bidayamujtahid/19:21",
+   "bidayamujtahid/15:9",
+   "bidayamujtahid/15:10",
+   "bidayamujtahid/15:8",
+   "bidayamujtahid/11:177",
+   "bidayamujtahid/11:178",
+   "bidayamujtahid/16:2",
+   "bidayamujtahid/16:4",
+   "bidayamujtahid/12:76",
+   "bidayamujtahid/12:75",
+   "bidayamujtahid/16:14",
+   "bidayamujtahid/16:15",
+   "malik/1079",
+   "bidayamujtahid/16:28",
+   "bidayamujtahid/16:29",
+   "mabsut/19:142",
+   "umm/24:37",
+   "mughni/29:7"
+  ],
+  "transmis_bons": [
+   "bidayamujtahid/15:8"
+  ],
+  "cites": [
+   "umm/24:37",
+   "bidayamujtahid/16:2",
+   "bidayamujtahid/15:9",
+   "bidayamujtahid/15:8",
+   "mughni/29:7",
+   "sadi/4:11"
+  ],
+  "cites_bons": [
+   "bidayamujtahid/15:8"
+  ],
+  "recherches_arabes": 17
+ },
+ {
+  "id": "B3",
+  "dictionnaire": [],
+  "attendus": [
+   "bidayamujtahid/1:52",
+   "bidayamujtahid/1:53",
+   "bidayamujtahid/1:54",
+   "malik/78"
+  ],
+  "sans_ia": {
+   "passages": [
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:34",
+    "mabsut/1:79",
+    "umm/74:214",
+    "bidayamujtahid/1:63",
+    "mughni/2:9"
+   ],
+   "bons": [
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53"
+   ],
+   "hors": null,
+   "sous": 1
+  },
+  "avec_ia": {
+   "passages": [
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:34",
+    "bidayamujtahid/1:54",
+    "malik/83",
+    "malik/990",
+    "ibnsalah/100",
+    "ibnsalah/458",
+    "ibnsalah/459",
+    "mabsut/1:76",
+    "umm/74:214",
+    "bidayamujtahid/1:63",
+    "mughni/2:12"
+   ],
+   "bons": [
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:54"
+   ],
+   "hors": null,
+   "sous": 4
+  },
+  "transmis": [
+   "sadi/5:6",
+   "ibnkathir/5:6",
+   "sadi/4:79",
+   "ibnkathir/4:79",
+   "sadi/42:39",
+   "ibnkathir/42:39",
+   "sadi/58:10",
+   "ibnkathir/58:10",
+   "sadi/46:32",
+   "ibnkathir/46:32",
+   "bidayamujtahid/1:52",
+   "bidayamujtahid/1:53",
+   "bidayamujtahid/1:34",
+   "bidayamujtahid/1:54",
+   "malik/83",
+   "malik/990",
+   "ibnsalah/100",
+   "ibnsalah/458",
+   "ibnsalah/459",
+   "mabsut/1:76",
+   "umm/74:214",
+   "bidayamujtahid/1:63",
+   "mughni/2:12"
+  ],
+  "transmis_bons": [
+   "bidayamujtahid/1:52",
+   "bidayamujtahid/1:53",
+   "bidayamujtahid/1:54"
+  ],
+  "cites": [
+   "bidayamujtahid/1:52",
+   "bidayamujtahid/1:53",
+   "mabsut/1:76",
+   "bidayamujtahid/1:54",
+   "malik/83"
+  ],
+  "cites_bons": [
+   "bidayamujtahid/1:52",
+   "bidayamujtahid/1:53",
+   "bidayamujtahid/1:54"
+  ],
+  "recherches_arabes": 15
+ },
+ {
+  "id": "B4",
+  "dictionnaire": [
+   "hadith_mawdu",
+   "toilettes"
+  ],
+  "attendus": [
+   "bidayamujtahid/1:149",
+   "bidayamujtahid/1:150",
+   "malik/459",
+   "malik/460"
+  ],
+  "sans_ia": {
+   "passages": [
+    "ibnsalah/105",
+    "ibnsalah/106",
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150",
+    "bidayamujtahid/1:145"
+   ],
+   "bons": [
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150"
+   ],
+   "hors": null,
+   "sous": 2
+  },
+  "avec_ia": {
+   "passages": [
+    "ibnsalah/105",
+    "ibnsalah/106",
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150",
+    "bidayamujtahid/1:145",
+    "ibnsalah/333",
+    "ibnsalah/334",
+    "ibnsalah/5",
+    "ibnsalah/6",
+    "bidayamujtahid/7:124",
+    "bidayamujtahid/11:85",
+    "bidayamujtahid/11:86",
+    "bidayamujtahid/1:102",
+    "bidayamujtahid/1:101",
+    "bidayamujtahid/1:143",
+    "bidayamujtahid/1:144",
+    "mabsut/4:66",
+    "umm/1:49",
+    "umm/1:50",
+    "umm/1:51",
+    "mughni/1:263"
+   ],
+   "bons": [
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150"
+   ],
+   "hors": null,
+   "sous": 4
+  },
+  "transmis": [
+   "sadi/30:49",
+   "ibnkathir/30:49",
+   "sadi/4:43",
+   "ibnkathir/4:43",
+   "sadi/19:16",
+   "ibnkathir/19:16",
+   "sadi/33:55",
+   "ibnkathir/33:55",
+   "sadi/52:4",
+   "ibnkathir/52:4",
+   "ibnsalah/105",
+   "ibnsalah/106",
+   "bidayamujtahid/1:149",
+   "bidayamujtahid/1:150",
+   "bidayamujtahid/1:145",
+   "ibnsalah/333",
+   "ibnsalah/334",
+   "ibnsalah/5",
+   "ibnsalah/6",
+   "bidayamujtahid/7:124",
+   "bidayamujtahid/11:85",
+   "bidayamujtahid/11:86",
+   "bidayamujtahid/1:102",
+   "bidayamujtahid/1:101",
+   "bidayamujtahid/1:143",
+   "bidayamujtahid/1:144",
+   "mabsut/4:66",
+   "umm/1:49",
+   "umm/1:50",
+   "umm/1:51",
+   "mughni/1:263"
+  ],
+  "transmis_bons": [
+   "bidayamujtahid/1:149",
+   "bidayamujtahid/1:150"
+  ],
+  "cites": [
+   "bidayamujtahid/1:149",
+   "mughni/1:263",
+   "ibnsalah/105",
+   "ibnsalah/333",
+   "ibnsalah/334",
+   "bidayamujtahid/1:150"
+  ],
+  "cites_bons": [
+   "bidayamujtahid/1:149",
+   "bidayamujtahid/1:150"
+  ],
+  "recherches_arabes": 15
+ }
+]

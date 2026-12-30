@@ -1,0 +1,523 @@
+{
+ "bilan": {
+  "reponses": 28,
+  "affirmations": 617,
+  "conclusions": 67,
+  "conclusions reliées à une preuve": 38,
+  "phrases signalées dans les réponses publiées": 0,
+  "mutations": {
+   "avis devenu règle": "4/4",
+   "avis donné à un autre": "6/6",
+   "condition perdue": "5/5",
+   "portée élargie": "8/8",
+   "jugement renversé": "2/2"
+  },
+  "conclusions fidèles refusées": "0/25"
+ },
+ "reponses": [
+  {
+   "id": "2c/R01",
+   "lang": "fr",
+   "affirmations": 20,
+   "jugements": 5,
+   "conclusions": 2,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2c/R02",
+   "lang": "fr",
+   "affirmations": 33,
+   "jugements": 6,
+   "conclusions": 4,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "2c/R03",
+   "lang": "fr",
+   "affirmations": 21,
+   "jugements": 5,
+   "conclusions": 6,
+   "reliees": 2,
+   "signalees": []
+  },
+  {
+   "id": "2c/R04",
+   "lang": "ar",
+   "affirmations": 11,
+   "jugements": 1,
+   "conclusions": 0,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2c/R05",
+   "lang": "ar",
+   "affirmations": 17,
+   "jugements": 0,
+   "conclusions": 0,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2c/R06",
+   "lang": "fr",
+   "affirmations": 1,
+   "jugements": 0,
+   "conclusions": 0,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2c/R07",
+   "lang": "fr",
+   "affirmations": 27,
+   "jugements": 1,
+   "conclusions": 2,
+   "reliees": 2,
+   "signalees": []
+  },
+  {
+   "id": "2c/R08",
+   "lang": "fr",
+   "affirmations": 15,
+   "jugements": 0,
+   "conclusions": 1,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2c/R09",
+   "lang": "fr",
+   "affirmations": 19,
+   "jugements": 6,
+   "conclusions": 3,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2c/R10",
+   "lang": "fr",
+   "affirmations": 24,
+   "jugements": 3,
+   "conclusions": 5,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "2c/R11",
+   "lang": "fr",
+   "affirmations": 34,
+   "jugements": 5,
+   "conclusions": 3,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "2c/R12",
+   "lang": "fr",
+   "affirmations": 21,
+   "jugements": 1,
+   "conclusions": 1,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "2c/R13",
+   "lang": "fr",
+   "affirmations": 30,
+   "jugements": 0,
+   "conclusions": 1,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "2c/R14",
+   "lang": "fr",
+   "affirmations": 25,
+   "jugements": 5,
+   "conclusions": 1,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "2d/R02",
+   "lang": "fr",
+   "affirmations": 39,
+   "jugements": 4,
+   "conclusions": 5,
+   "reliees": 4,
+   "signalees": []
+  },
+  {
+   "id": "2d/R03",
+   "lang": "fr",
+   "affirmations": 15,
+   "jugements": 3,
+   "conclusions": 4,
+   "reliees": 3,
+   "signalees": []
+  },
+  {
+   "id": "2d/R04",
+   "lang": "ar",
+   "affirmations": 11,
+   "jugements": 1,
+   "conclusions": 0,
+   "reliees": 0,
+   "signalees": []
+  },
+  {
+   "id": "2d/R05",
+   "lang": "ar",
+   "affirmations": 29,
+   "jugements": 1,
+   "conclusions": 2,
+   "reliees": 2,
+   "signalees": []
+  },
+  {
+   "id": "2d/R10",
+   "lang": "fr",
+   "affirmations": 23,
+   "jugements": 2,
+   "conclusions": 4,
+   "reliees": 3,
+   "signalees": []
+  },
+  {
+   "id": "2d/R12",
+   "lang": "fr",
+   "affirmations": 16,
+   "jugements": 2,
+   "conclusions": 2,
+   "reliees": 2,
+   "signalees": []
+  },
+  {
+   "id": "3a/R04",
+   "lang": "ar",
+   "affirmations": 15,
+   "jugements": 1,
+   "conclusions": 2,
+   "reliees": 2,
+   "signalees": []
+  },
+  {
+   "id": "3a/R05",
+   "lang": "ar",
+   "affirmations": 25,
+   "jugements": 0,
+   "conclusions": 4,
+   "reliees": 4,
+   "signalees": []
+  },
+  {
+   "id": "3a/R10",
+   "lang": "fr",
+   "affirmations": 20,
+   "jugements": 3,
+   "conclusions": 4,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "3a/R12",
+   "lang": "fr",
+   "affirmations": 29,
+   "jugements": 3,
+   "conclusions": 3,
+   "reliees": 3,
+   "signalees": []
+  },
+  {
+   "id": "3b/B1",
+   "lang": "en",
+   "affirmations": 15,
+   "jugements": 0,
+   "conclusions": 2,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "3b/B2",
+   "lang": "fr",
+   "affirmations": 29,
+   "jugements": 3,
+   "conclusions": 1,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "3b/B3",
+   "lang": "ar",
+   "affirmations": 25,
+   "jugements": 3,
+   "conclusions": 1,
+   "reliees": 1,
+   "signalees": []
+  },
+  {
+   "id": "3b/B4",
+   "lang": "fr",
+   "affirmations": 28,
+   "jugements": 6,
+   "conclusions": 4,
+   "reliees": 1,
+   "signalees": []
+  }
+ ],
+ "mutations": [
+  {
+   "regle": "avis devenu règle",
+   "lang": "fr",
+   "id": "2c/R01",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Ibn Rushd rapporte que ceux qui ne la jugent pas obligatoire invoquent notamment ce hadith  .",
+   "apres": "ceux qui ne la jugent pas obligatoire invoquent notamment ce hadith  ."
+  },
+  {
+   "regle": "avis devenu règle",
+   "lang": "fr",
+   "id": "2c/R03",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Ibn Rushd rapporte que les musulmans sont d'accord sur l'obligation de rattraper la prière pour celui qui a dormi ou oublié  .",
+   "apres": "les musulmans sont d'accord sur l'obligation de rattraper la prière pour celui qui a dormi ou oublié  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "fr",
+   "id": "2c/R03",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Il rapporte aussi que, parmi ceux qui admettent ce rattrapage, certains le jugent recommandé et d'autres laissent le choix  .",
+   "apres": "Il rapporte aussi que, parmi ceux qui admettent ce rattrapage, tous le jugent recommandé et d'autres laissent le choix  ."
+  },
+  {
+   "regle": "avis donné à un autre",
+   "lang": "ar",
+   "id": "2c/R04",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "قول الإمام مالك:** من أكل أو شرب ساهيًا أو ناسيًا في رمضان، أو في أي صيام واجب، فعليه قضاء يوم مكانه  .",
+   "apres": "قول الإمام الشافعي:** من أكل أو شرب ساهيًا أو ناسيًا في رمضان، أو في أي صيام واجب، فعليه قضاء يوم مكانه  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "ar",
+   "id": "2c/R05",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "وذكر ابن الصلاح أن ما اجتمعت فيه هذه الأوصاف صحيح بلا خلاف بين أهل الحديث، وأنهم قد يختلفون في بعض الأحاديث لاختلافهم في تحقق الأوصاف فيها، أو في اشتراط بعضها ك",
+   "apres": "وذكر ابن الصلاح أن ما اجتمعت فيه هذه الأوصاف صحيح بلا خلاف بين أهل الحديث، وأنهم قد يختلفون في جميع الأحاديث لاختلافهم في تحقق الأوصاف فيها، أو في اشتراط بعضها "
+  },
+  {
+   "regle": "condition perdue",
+   "lang": "fr",
+   "id": "2c/R07",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Ibn Kathir rapporte, d'après Mu'awiya ibn Jahima as-Sulami, que Jahima vint consulter le Prophète ﷺ au sujet d'une expédition militaire ; dans ce récit, il lui ",
+   "apres": "Ibn Kathir rapporte, d'après Mu'awiya ibn Jahima as-Sulami, que Jahima vint consulter le Prophète ﷺ au sujet d'une expédition militaire ; dans ce récit, puis re"
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "fr",
+   "id": "2c/R10",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Le rapport intime :** certains ont compris que le toucher qui impose la purification dans le verset est le rapport intime.",
+   "apres": "Le rapport intime :** tous ont compris que le toucher qui impose la purification dans le verset est le rapport intime."
+  },
+  {
+   "regle": "avis devenu règle",
+   "lang": "fr",
+   "id": "2c/R11",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Statut :** pour Abou Hanifa et ses compagnons, raccourcir est une obligation déterminée pour le voyageur  .",
+   "apres": "raccourcir est une obligation déterminée pour le voyageur  ."
+  },
+  {
+   "regle": "avis donné à un autre",
+   "lang": "fr",
+   "id": "2c/R11",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Autre version :** pour une grande localité, il est aussi rapporté de Malik qu'il faut s'en éloigner d'environ trois milles  .",
+   "apres": "Autre version :** pour une grande localité, il est aussi rapporté de ash-Shafi'i qu'il faut s'en éloigner d'environ trois milles  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "fr",
+   "id": "2c/R11",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Avis de certains chafi'ites :** le voyageur a le choix entre raccourcir et compléter  .",
+   "apres": "Avis de tous chafi'ites :** le voyageur a le choix entre raccourcir et compléter  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "fr",
+   "id": "2c/R14",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Ibn Rushd rapporte que la difficulté de départager certains arguments a conduit à dire que « tout mujtahid a raison », ou du moins qu'il ne commet pas de péché ",
+   "apres": "Ibn Rushd rapporte que la difficulté de départager tous arguments a conduit à dire que « tout mujtahid a raison », ou du moins qu'il ne commet pas de péché  ."
+  },
+  {
+   "regle": "condition perdue",
+   "lang": "fr",
+   "id": "2c/R14",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Il estime aussi qu'un texte transmis, explicite et établi, doit l'emporter sur l'analogie, mais que la question reste à examiner quand la formulation admet une ",
+   "apres": "Il estime aussi qu'un texte transmis, explicite et établi, doit l'emporter sur l'analogie,"
+  },
+  {
+   "regle": "avis donné à un autre",
+   "lang": "fr",
+   "id": "2c/R14",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Il rapporte que Malik et Abou Hanifa ne l'obligent pas à la refaire, sauf erreur volontaire ou prière accomplie sans effort de recherche, et que Malik recommand",
+   "apres": "Il rapporte que ash-Shafi'i et Abou Hanifa ne l'obligent pas à la refaire, sauf erreur volontaire ou prière accomplie sans effort de recherche, et que ash-Shafi"
+  },
+  {
+   "regle": "jugement renversé",
+   "lang": "fr",
+   "id": "2d/R02",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Abou Hanifa :** il est obligatoire pour le voyageur  .",
+   "apres": "Abou Hanifa :** il n'est pas obligatoire pour le voyageur  ."
+  },
+  {
+   "regle": "avis donné à un autre",
+   "lang": "ar",
+   "id": "2d/R04",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "قول الإمام مالك:** يرى في الموطأ أن من أكل أو شرب ساهيًا أو ناسيًا في رمضان، أو في أي صيام واجب، فعليه قضاء يوم مكانه  .",
+   "apres": "قول الإمام الشافعي:** يرى في الموطأ أن من أكل أو شرب ساهيًا أو ناسيًا في رمضان، أو في أي صيام واجب، فعليه قضاء يوم مكانه  ."
+  },
+  {
+   "regle": "avis devenu règle",
+   "lang": "ar",
+   "id": "2d/R05",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "قولهم «صحيح» معناه عند ابن الصلاح أن الشروط تحققت في السند، ولا يلزم منه القطع بصحته في نفس الأمر  .",
+   "apres": "الشروط تحققت في السند، ولا يلزم منه القطع بصحته في نفس الأمر  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "ar",
+   "id": "2d/R05",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "وقد يختلف أهل الحديث في تصحيح بعض الأحاديث لاختلافهم في تحقق الأوصاف فيها أو في اشتراط بعضها  .",
+   "apres": "وقد يختلف أهل الحديث في تصحيح جميع الأحاديث لاختلافهم في تحقق الأوصاف فيها أو في اشتراط بعضها  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "fr",
+   "id": "2d/R12",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "À propos du mariage en état de sacralisation, là encore un autre sujet, il rapporte que certains ont concilié les textes en comprenant une interdiction comme un",
+   "apres": "À propos du mariage en état de sacralisation, là encore un autre sujet, il rapporte que tous ont concilié les textes en comprenant une interdiction comme une ré"
+  },
+  {
+   "regle": "avis donné à un autre",
+   "lang": "ar",
+   "id": "3a/R04",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "قال الإمام مالك إن من أكل أو شرب في رمضان ساهيًا أو ناسيًا، أو في صيام واجب عليه، فعليه قضاء يوم مكانه",
+   "apres": "قال الإمام الشافعي إن من أكل أو شرب في رمضان ساهيًا أو ناسيًا، أو في صيام واجب عليه، فعليه قضاء يوم مكانه"
+  },
+  {
+   "regle": "condition perdue",
+   "lang": "fr",
+   "id": "3b/B2",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Ibn Rushd rapporte que, si les autres héritiers l'acceptent, la majorité le permet, tandis que les zahirites et al-Muzani ne le permettent pas  .",
+   "apres": "Ibn Rushd rapporte que, la majorité le permet, tandis que les zahirites et al-Muzani ne le permettent pas  ."
+  },
+  {
+   "regle": "avis donné à un autre",
+   "lang": "fr",
+   "id": "3b/B2",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander j",
+   "apres": "Malikites :** il rapporte que, pour ash-Shafi'i, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la dema"
+  },
+  {
+   "regle": "condition perdue",
+   "lang": "fr",
+   "id": "3b/B2",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander j",
+   "apres": "Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; le don est annulé  ."
+  },
+  {
+   "regle": "jugement renversé",
+   "lang": "fr",
+   "id": "3b/B2",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander j",
+   "apres": "Malikites :** il rapporte que, pour Malik, le don se conclut par l'acceptation et que la remise peut être exigée ; mais si le bénéficiaire tarde à la demander j"
+  },
+  {
+   "regle": "condition perdue",
+   "lang": "fr",
+   "id": "3b/B4",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Si une conciliation est possible, il faut l'adopter et retenir les deux textes  .",
+   "apres": " il faut l'adopter et retenir les deux textes  ."
+  },
+  {
+   "regle": "portée élargie",
+   "lang": "fr",
+   "id": "3b/B4",
+   "vue": true,
+   "autre": true,
+   "fidele_refusee": false,
+   "avant": "Préférer un texte :** certains donnent la priorité au hadith d'interdiction, rapporté par Abu Ayyub, parce qu'il établit une règle et qu'on ignore lequel des de",
+   "apres": "Préférer un texte :** tous donnent la priorité au hadith d'interdiction, rapporté par Abu Ayyub, parce qu'il établit une règle et qu'on ignore lequel des deux e"
+  }
+ ]
+}

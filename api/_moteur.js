@@ -5,6 +5,7 @@ import { enrichir } from './_concepts.js';
 import { situation } from './_situations.js';
 import { affirmations } from './_logique.js';
 import { plat } from './_lexique.js';
+import { definir } from './_planificateur.js';
 import { formulations } from './_formulations.js';
 import * as C from './_corpus.js';
 import * as A from './_arabe.js';
@@ -65,7 +66,7 @@ async function passage(L, U, role) {
 }
 
 // ── RÉUNIR LES PREUVES ── sans IA. plan : ce que l'IA a préparé ; hadiths : la liste contrôlée ; rend le dossier de la question
-export async function documenter({ question, plan = {}, hadiths = new Map(), compris: lu = comprendre(question), concepts = true, J = journal(), profondeur = 'essentiel' }) {
+export async function documenter({ question, plan = {}, hadiths = new Map(), compris: lu = comprendre(question), concepts = true, J = journal(), profondeur = 'essentiel', planifie = false }) {
   // Le dictionnaire aide à chercher ; s'il manque, la recherche d'avant sert seule
   let compris = lu; if (concepts) try { compris = enrichir(lu, question); } catch (e) { console.error('[concepts]', e.message); }
   // Une situation racontée : on cherche les passages des cas possibles, et l'on dit ce qui manque. Une demande de comparaison n'en dépend pas.
@@ -78,6 +79,8 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   const disciplines = [...new Set([...compris.disciplines, ...sous.map(s => s.d).filter(Boolean)])]; J.fait(6, 'programme', disciplines.join(', ') || 'non reconnue');
   const nommes = compris.ouvrages.filter(o => permis.includes(o)); J.fait(7, 'programme', `${permis.length} ouvrage(s) permis${nommes.length ? `, ${nommes.length} nommé(s) par le lecteur` : ''}`);
 
+  // Le plan proposé par l'IA ajoute des recherches et des définitions ; il n'enlève rien et ne prouve rien
+  const etude = planifie ? plan.etude : null; if (etude && sous[0]) sous[0].requetes = [...new Set([...sous[0].requetes, ...etude.concepts.filter(c => c.role === 'principal').map(c => c.arabe), ...etude.variantes])].slice(0, 10);
   const memo = new Map(), pris = new Set(), recherches = [], etendus = { avant: 0, apres: 0, coupes: 0 };
   // Un passage entre avec son contexte : chaque unité garde son propre repère
   const ajouter = async (x, role, s) => {
@@ -99,6 +102,8 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     recherches.push({ sous: s.id, livres: r.livres, trouves: r.pris.length, meilleur_ecarte: r.pris.length ? null : Math.round((r.ecartes[0]?.pertinence || 0) * 100) / 100 }); trouves += r.pris.length;
     for (const x of r.pris) s.preuves.push(await ajouter(x, 'preuve', s));
   }
+  let definitions; if (etude && sous[0]) { definitions = []; for (const d of await definir(etude)) { if (d.passage) sous[0].preuves.push(await ajouter({ livre: d.livre, u: d.u, pertinence: 1 }, 'définition', sous[0])); definitions.push({ terme: d.terme, etat: d.etat, passage: d.passage && passages.has(d.passage) ? d.passage : null }); }
+    if (etude.contraires.length) for (const x of (await C.chercher(etude.contraires, { memo, livres: permis, max: 2 })).pris) sous[0].contraires.push(await ajouter(x, 'limite', sous[0])); }
   J.fait(8, 'programme', `${trouves} passage(s) retenu(s)`);
   // Le livre nommé par le lecteur est cherché en entier avant de dire qu'on n'y a rien trouvé
   const proche = x => !!plan.citation_ar && x.par.includes(plan.citation_ar) && x.pertinence >= CITATION_PROCHE;
@@ -133,7 +138,7 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   for (const s of sous) { s.preuves = [...new Set(s.preuves)].filter(k => k.startsWith('h:') || passages.has(k)); s.etat = s.preuves.length ? 'textes proches trouvés' : s.signales.length ? 'récits signalés seulement' : 'aucun texte trouvé'; }
   J.fait(15, 'programme', `${sous.filter(s => s.preuves.length).length} sous-question(s) sur ${sous.length} avec un texte`);
   J.fait(16, 'programme', `${sous.filter(s => !s.preuves.length).length} sans texte`);
-  return { question, compris, sous, passages, hadiths: H, ecartes: Math.max(0, hadiths.size - H.size), ecoles, recherches, demandes, formulations: F, J, profondeur };
+  return { question, compris, sous, passages, hadiths: H, ecartes: Math.max(0, hadiths.size - H.size), ecoles, recherches, demandes, formulations: F, J, profondeur, ...(definitions && { definitions }) };
 }
 
 const RECUEILS = { bukhari: 'al-Bukhari', muslim: 'Muslim', abudawud: 'Abu Dawud', tirmidhi: 'at-Tirmidhi', nasai: "an-Nasa'i", ibnmajah: 'Ibn Majah' }, r0 = l => 'dans ' + [...new Set(l.map(r => RECUEILS[r.ref.split(':')[0]]))].join(', ');
@@ -153,6 +158,7 @@ export function dossier(D) {
     const p = s.preuves.map(k => `[[${k.startsWith('h:') ? k : 'p:' + k.replace('/', ':')}]]`).slice(0, 8), x = s.contraires.map(k => `[[p:${k.replace('/', ':')}]]`);
     l.push(`  ${s.id}. ${s.texte.replace(/\s+/g, ' ')}${D.sous.length > 1 && s.sujets.length && !s.ia ? ` — le point à traiter ici : ${s.sujets.map(nomDe).join(', ')}` : ''}\n     ${p.length ? `Textes trouvés : ${p.join(' ')}` : "Aucun texte trouvé : dis-le pour ce point seulement, garde ce qui est établi pour les autres"}${x.length ? `\n     À lire aussi pour les limites, exceptions ou avis contraires : ${x.join(' ')}` : ''}${s.signales.length ? `\n     Le programme repère au moins ${s.signales.length} autre(s) récit(s) sur ce sujet, hors de ton recueil et non contrôlés ici (${[...new Set(s.signales.map(r => (r.nature === 'acte' ? 'actes' : r.nature === 'approbation' ? 'approbations' : r.nature === 'parole' ? 'paroles' : 'récits')))].join(', ')} attribués au Prophète ﷺ, ${r0(s.signales)}). N'en rapporte pas le contenu et n'en donne pas le numéro. Dis que d'autres récits existent dans ces recueils et restent à vérifier avec un savant ; ne conclus pas comme si tu avais tout lu.` : ''}`);
   }
+  for (const d of D.definitions || []) l.push(`- Terme proposé par une IA pour chercher, pas encore une preuve : « ${d.terme} ». ${d.passage ? `Lis la définition dans [[p:${d.passage.replace('/', ':')}]] et vérifie qu'elle correspond à la question avant de l'employer.` : 'Dans les livres consultés : aucune définition trouvée. Ne présente pas ce terme comme établi.'}`);
   const E = Object.values(D.ecoles); if (E.length) l.push('- Écoles, cherchées une par une. Présente chacune à part, avec le statut de son avis. « Insuffisamment documentée » s’écrit tel quel : ne complète jamais de mémoire et ne dis pas que l’école n’a pas d’avis.', ...E.map(e => `  ${e.nom} : ${e.avis.length ? e.avis.map(a => `[[p:${a.passage.replace('/', ':')}]] ${a.statut}`).join(' ; ') : 'insuffisamment documentée dans les textes reçus'}`));
   for (const r of D.recherches.filter(r => r.nomme)) l.push(`- Livre nommé par le lecteur, ${r.titre} : le programme a cherché dans ses ${r.unites} passages (${r.complet ? 'aucune partie manquante connue' : 'texte incomplet'}). ${r.trouves ? 'Des passages proches sont dans les textes fournis : vérifie s’ils disent vraiment cela.' : `Rien d'approchant${r.citation ? ', avec les mots traduits en arabe par une IA' : ''}. Dis que cette recherche n'a rien donné. Une recherche par mots ne prouve pas que la phrase n'existe nulle part.`}`);
   if (c.pieges.includes('consensus')) l.push('- Le lecteur suppose un accord de tous les savants. Vérifie-le dans les textes : si l’un rapporte une divergence, dis-le clairement et donne les avis rapportés.');
