@@ -9,7 +9,8 @@ import { laisserPasser, passages, fichesLivres, connusLivres, versetExiste } fro
 import { chercher, rassembler, connus, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
 import { mesurer } from './_mesures.js';
 import { plafondAtteint } from './_couts.js';
-import { decouper, retirer, verifier } from './_verifier.js';
+import { analyser, decouper, retirer, publier, verifier } from './_verifier.js';
+import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
 import { phase2, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
 
@@ -70,13 +71,15 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   };
   const brut = await s.etape('ecriture', () => ecrire(messages, 'reponse'));
   dire('verification');
-  const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet };
-  const V = await s.etape('verification', () => verifier(brut, C, { signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
-  const filtre = poser(hadiths, lang, false, P), texte = sujet ? await orienter(V.texte, lang) : V.texte; let fin = await filtre.ajouter(texte) + await filtre.finir();
+  const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet, liens: large };
+  const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels, s.appels.length + 2); } }), signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
+  let filtre, fin; const montrer = async t => { filtre = poser(hadiths, lang, false, P); fin = await filtre.ajouter(sujet ? await orienter(t, lang) : t) + await filtre.finir(); }; await montrer(V.texte);
+  // Dernière vérification, sur le texte tel qu'il s'affiche : une phrase que la mise en forme a coupée part, avec ce qui en dépend
+  if (!V.abstention) { const B = await analyser(V.texte, C), coupees = nonAffichees(B, fin); if (coupees.length) { const x = await publier(B, coupees, C); V.texte = x.texte; V.retirees += x.retirees; V.defauts.push(...coupees.map(id => ({ code: 'affichage', t: B.U.find(u => u.id === id).t }))); await montrer(x.texte); } }
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
   const suivi = D ? D.bilan(D, filtre.pose, V.statuts) : null;
-  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, manques: V.manques, consignes: system.length };
+  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, manques: V.manques, defauts: V.defauts, graves: V.graves, ciblee: V.ciblee, ecarts: V.ecarts, registre: V.analyse ? registre(V.analyse, { question_id: 'q', corpus: process.env.NOUR_ESSAI || '', modele: s.appels.at(-1)?.modele || '', sous: (D?.sous || []).map(x => ({ id: String(x.id), refs: x.preuves.map(k => (k.startsWith('h:') ? k : 'p:' + k.replace('/', ':'))) })) }) : [], consignes: system.length };
   return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, ...(suivi && { points: suivi.sous.map(({ id, final }) => ({ id, final })) }) }, controle: V };
 }
 
@@ -132,19 +135,22 @@ export default async function handler(req, res) {
     // Traduire une réponse déjà contrôlée : les hadiths repassent par leur repère, le texte, le degré et la référence sont posés de nouveau, dans la langue demandée
     const texte = replier(messages[0].content), c = mettreDeCote(texte), a = remettre(c.l), b = poser(await connus(texte), lang, true, await connusLivres(texte)); messages[0].content = c.texte; s.version = VERSION;
     const flux = await ia({ system: await consignes(body.mode, lang), messages }, signal, 'traduction'); ouvrir();
+    // Moteur V3 : la traduction est relue par programme avant de partir ; une preuve, une personne ou une négation perdue l'arrête
+    const tampon = phase2() ? { t: '' } : null, sortir = t => { if (tampon) tampon.t += t; else dire(t); }, recu = async t => { if (tampon && t) tampon.brut = (tampon.brut || '') + t; return b.ajouter(t); };
     const dec = new TextDecoder(); let reste = '';
     for await (const m of flux) {
       const l = (reste + dec.decode(m, { stream: true })).split('\n'); reste = l.pop();
       for (const x of l) {
         if (!x.startsWith('data:')) continue;
         const e = enJson(x.slice(5));
-        if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') dire(await b.ajouter(await a.ajouter(e.delta.text))); }
+        if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') sortir(await recu(await a.ajouter(e.delta.text))); }
         else if (e.type === 'message_start') ecrire({ type: e.type, message: { usage: e.message?.usage } });
-        else if (e.type === 'message_delta') { dire(await b.ajouter(await a.finir()) + await b.finir()); ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
+        else if (e.type === 'message_delta') { sortir(await recu(await a.finir()) + await b.finir()); if (tampon) continue; ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
         else if (e.type === 'error') throw new Error('flux ' + e.error?.type);
       }
     }
-    dire(await b.ajouter(await a.finir()) + await b.finir());
+    sortir(await recu(await a.finir()) + await b.finir());
+    if (tampon) { const g = controleTraduction(texte, tampon.brut || '', body.de && admise(body.de) ? body.de : 'fr', lang).filter(x => !x.regarder && x.code !== 'lignes'); if (g.length) throw Object.assign(new Error('traduction incohérente : ' + g.map(x => x.code)), { verification: true }); dire(tampon.t); ecrire({ type: 'message_delta', delta: { stop_reason: 'end_turn' }, usage: { output_tokens: s.total().sortie } }); }
     await s.finir('traduction'); res.end();
   } catch (e) {
     if (s.plafond) ecrire({ type: 'nour_essai', faute: e.message, engage: s.engage(), appels: s.appels, etapes: s.etapes });

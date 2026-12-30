@@ -3,7 +3,8 @@
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { CATEGORIES } from './cas.mjs';
-const jeu = process.env.CAS ? pathToFileURL(process.env.CAS).href : './cas.mjs', { CAS } = await import(jeu);
+// --lot 2 : le second lot, écrit après le programme
+const lot = process.argv.includes('--lot') ? process.argv[process.argv.indexOf('--lot') + 1] : '', { CAS } = await import(lot ? `./cas-${lot}.mjs` : './cas.mjs');
 const V = await import(process.env.VERIFICATEUR ? pathToFileURL(process.env.VERIFICATEUR).href : '../../../api/_verifier.js'), racine = process.env.VERIFICATEUR ? pathToFileURL(process.env.VERIFICATEUR).href : new URL('../../../api/_verifier.js', import.meta.url).href;
 const I = await import(new URL('./_integrite.js', racine).href).catch(() => null), C = await import('../../../api/_corpus.js'), { recueil } = await import('../../../api/_imam.js'), { textes } = await import('../../../api/_langues.js');
 const { par } = await recueil(), nom = { malik: "Muwatta'", bidayamujtahid: 'Bidayat al-Mujtahid', ibnsalah: 'Ibn as-Salah', nukhba: 'Nukhba' };
@@ -21,7 +22,7 @@ export async function essayer(x) {
   const note = (await textes(x.lang)).livre.incomplet, restes = x.sans.filter(s => contient(t, s)); if (restes.length) return 'reste : ' + restes.join(' / '); const perdus = x.doit.filter(s => !contient(t, s)); if (perdus.length) return 'perdu : ' + perdus.join(' / ');
   if (x.hadithAvant) { const [p, h] = x.hadithAvant; if (contient(t, p) && !t.includes(h)) return 'jugement sans son hadith'; } if (x.entier && t !== x.t) return 'texte juste modifié : ' + t.slice(0, 160); if (x.note === true && !(note && t.includes(note))) return 'précision perdue sans le dire'; if (x.note === false && note && t.includes(note)) return 'avertissement inutile'; return '';
 }
-export async function banc() { const r = []; for (const x of CAS) { let e; try { e = await essayer(x); } catch (z) { e = 'panne : ' + z.message; } r.push({ ...x, echec: e }); } return r; }
+export async function banc(cas = CAS) { const r = []; for (const x of cas) { let e; try { e = await essayer(x); } catch (z) { e = 'panne : ' + z.message; } r.push({ ...x, echec: e }); } return r; }
 if (process.argv[1]?.endsWith('banc.mjs')) {
   const r = await banc(), T = {}; for (const x of r) { const t = T[`${String(x.cat).padStart(2, '0')} ${CATEGORIES[x.cat - 1]}`] ||= { fautes: 0, 'arrêtées': 0, justes: 0, 'gardés': 0 }; if (x.genre === 'faute') { t.fautes++; if (!x.echec) t['arrêtées']++; } else { t.justes++; if (!x.echec) t['gardés']++; } }
   const s = k => Object.values(T).reduce((a, t) => a + t[k], 0), total = { fautes: s('fautes'), 'arrêtées': s('arrêtées'), justes: s('justes'), 'gardés': s('gardés') }; console.table(Object.fromEntries(Object.entries(T).sort())); console.log(total);
