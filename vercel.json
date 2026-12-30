@@ -5,7 +5,7 @@
       "maxDuration": 60,
       "includeFiles": "{export.css,{langues,contenus}/**,assets/{fonts,marque,coran,imam}/**,node_modules/{@sparticuz/chromium/bin/**,@fontsource/*/{400,600}.css,@fontsource/*/files/*-{400,600}-normal.woff2}}"
     },
-    "api/chat.js": { "maxDuration": 300, "includeFiles": "{langues/*.json,contenus/**,assets/coran/index.json,assets/coran/*/*.json,assets/corpus/**,assets/imam/{*,textes/*},assets/livres/{*,{sadi,mukhtasar,ibnkathir,nukhba,ibnsalah,malik,bidayamujtahid,mabsut,umm,mughni}/**},assets/rites/sources.json}" },
+    "api/chat.js": { "maxDuration": 300, "includeFiles": "{langues/*.json,contenus/**,assets/coran/index.json,assets/coran/*/*.json,assets/corpus/**,assets/imam/{*,textes/*},assets/livres/{*,{sadi,mukhtasar,ibnkathir,nukhba,ibnsalah,malik,bidayamujtahid,mabsut,umm,mughni,zadmaad,ilam}/**},assets/rites/sources.json}" },
     "api/imam.js": { "maxDuration": 300, "includeFiles": "{langues/*.json,contenus/{commun.json,sourates/*},assets/coran/index.json,assets/coran/*/*.json,assets/livres/{registre,retraits}.json,assets/imam/{*,textes/*},assets/rites/sources.json}" },
     "api/livres.js": { "maxDuration": 120, "includeFiles": "{langues/*.json,contenus/commun.json,assets/coran/index.json,assets/coran/texte/*.json,assets/livres/{registre,retraits}.json}" },
     "api/savants.js": { "includeFiles": "{langues/*.json,contenus/commun.json}" }

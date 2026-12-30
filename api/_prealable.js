@@ -5,7 +5,7 @@ import { lectures, passages, unFonds, fichesLivres } from './_livres.js';
 import { incertain, transmissible } from './_droits.js';
 import { verset, recueil } from './_imam.js';
 import { phase2, planComplet } from './_niveaux.js';
-import { controle4b, controle4c, contexteCible, livresNommes, selection4d } from './_version.js';
+import { controle4b, controle4c, contexteCible, livresNommes, selection4d, quatreNiveaux } from './_version.js';
 import { MODELE } from './_ia.js';
 import { VERSION } from './_consignes.js';
 import { limites } from './_couts.js';
@@ -26,6 +26,7 @@ export async function prealable() {
   });
   await voir('tafsirs reçus par Nour', async () => { const p = await passages(['14:7', '2:153'], 'fr', { strict: true }); if (p.size < 3) throw new Error(`${p.size} passage(s) au lieu de 4`); return { controles: p.size }; });
   for (const id of await C.ouvrages('generation').then(l => l.filter(i => !TAFSIRS.includes(i)))) await voir('ouvrage ' + id, async () => { if (!await C.generable(id)) return { douteux: 'droit non établi : non transmis' }; const L = await C.livre(id); return { titre: L.fiche.titre, auteur: L.fiche.auteur_affiche, provenance: L.fiche.provenance, licence: L.fiche.licence, controles: L.U.length, ...(!L.prepare && { douteux: 'index périmé, refait en mémoire' }) }; });
+  for (const id of C.demandesEnPrive()) await voir('livre ouvert en privé ' + id, async () => { if (!await C.generable(id)) return { douteux: 'droit non établi : non transmis' }; const L = await C.livre(id); return { titre: L.fiche.titre, provenance: L.fiche.provenance, licence: L.fiche.licence, controles: L.U.length }; });
   await voir('recueil : pertinence', async () => ({ controles: (await C.pertinenceHadiths(['bukhari:1'], ['الأعمال بالنيات'])).get('bukhari:1').pertinence >= .5 ? 1 : (() => { throw new Error('bukhari:1 jugé hors sujet'); })() }));
   await voir('récits signalés', async () => { const r = await C.signaler(['الشرب قائما']); if (!r.length) throw new Error('aucun récit'); return { controles: r.length }; });
   await voir('textes de l’app', async () => { if (!(await textes('ar')).livre.points) throw new Error('phrase absente'); return { controles: 1 }; });
@@ -38,6 +39,6 @@ export async function prealable() {
   await voir('découpage d’un tafsir long', async () => { const p = (await passages(['2:282'], 'fr', { requetes: ['كتابة الدين'], strict: true })).get('ibnkathir/2:282'); if (!/\[…\]/.test(p?.t || '')) throw new Error('coupe non signalée'); return { controles: p.t.length }; });
   await voir('vérificateur', async () => { const { analyser } = await import('./_verifier.js'), A = await analyser('Le Prophète ﷺ a dit que le café est interdit.', { lang: 'fr', question: '', hadiths: new Map(), passages: new Map() }); if (!A.U.some(u => u.fautes.length)) throw new Error('une fausse attribution passe'); return { controles: 1 }; });
   const G = Object.values((await C.registre()).ouvrages), n = k => G.filter(o => o.niveaux[k]).map(o => o.id), { l: H } = await recueil();
-  const version = { consignes: VERSION, essai: process.env.NOUR_ESSAI || '', phase2: phase2(), correction: process.env.NOUR_CORRECTION === '1', controle_4b: controle4b(), controle_4c: controle4c(), contexte_4c: contexteCible(), selection_4d: selection4d(), livres_nommes: livresNommes(), plan: planComplet(), modele: MODELE, limites: limites(), hadiths: { controles: H.length, donnes_a_l_ia: H.filter(h => !h.m).length }, lisibles: n('lecture').length, recherchables: n('recherche'), transmissibles: n('generation'), empreintes: Object.fromEntries(G.filter(o => o.niveaux.recherche).map(o => [o.id, o.empreinte])) };
+  const version = { consignes: VERSION, essai: process.env.NOUR_ESSAI || '', phase2: phase2(), correction: process.env.NOUR_CORRECTION === '1', controle_4b: controle4b(), controle_4c: controle4c(), contexte_4c: contexteCible(), selection_4d: selection4d(), quatre_niveaux: quatreNiveaux(), livres_en_prive: C.demandesEnPrive(), livres_nommes: livresNommes(), plan: planComplet(), modele: MODELE, limites: limites(), hadiths: { controles: H.length, donnes_a_l_ia: H.filter(h => !h.m).length }, lisibles: n('lecture').length, recherchables: n('recherche'), transmissibles: n('generation'), empreintes: Object.fromEntries(G.filter(o => o.niveaux.recherche).map(o => [o.id, o.empreinte])) };
   const lus = { disque: lectures.disque - avant.disque, site: lectures.site - avant.site }; return { pret: l.every(x => x.etat === 'présent'), lectures: lus, version, composants: l };
 }

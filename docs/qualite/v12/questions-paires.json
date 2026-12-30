@@ -1,0 +1,411 @@
+{
+ "note": "Questions et plans déjà payés (R12 : 3A, mis au format d'aujourd'hui en 4D.2 ; Q14 et Q15 : 4C), repris tels quels. Le serveur ne reçoit que « q », « lang » et « plan » : aucun critère, aucune réponse attendue.",
+ "questions": [
+  {
+   "id": "R12",
+   "lang": "fr",
+   "discipline": "hadith",
+   "q": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "plan": {
+    "recherches": [
+     "نهى عن الشرب قائما",
+     "شرب من زمزم وهو قائم",
+     "لا يشربن أحد منكم قائما",
+     "زجر عن الشرب قائما",
+     "رأيت النبي شرب قائما",
+     "فمن نسي فليستقئ"
+    ],
+    "references": [],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Quels hadiths interdisent de boire debout et lesquels rapportent que le Prophète a bu debout ?",
+      "discipline": "hadith",
+      "recherches": [
+       "النهي عن الشرب قائما",
+       "شرب النبي قائما من زمزم",
+       "الشرب من قربة قائما"
+      ]
+     },
+     {
+      "texte": "Comment la science du hadith traite-t-elle deux textes apparemment opposés (conciliation, abrogation, préférence) ?",
+      "discipline": "mustalah",
+      "recherches": [
+       "مختلف الحديث الجمع بين الحديثين",
+       "الناسخ والمنسوخ الشرب قائما",
+       "التعارض والترجيح بين الأحاديث"
+      ]
+     },
+     {
+      "texte": "Quel est le jugement des juristes sur le fait de boire debout ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "حكم الشرب قائما",
+       "النهي للتنزيه لا للتحريم",
+       "الشرب قائما لبيان الجواز"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "langue": "fr",
+     "intention": "comparer des avis",
+     "discipline": "hadith",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "نهى عن الشرب قائما",
+      "شرب من زمزم وهو قائم",
+      "لا يشربن أحد منكم قائما",
+      "زجر عن الشرب قائما"
+     ],
+     "sous_questions": [
+      {
+       "texte": "Quels hadiths interdisent de boire debout et lesquels rapportent que le Prophète a bu debout ?",
+       "recherches": [
+        "النهي عن الشرب قائما",
+        "شرب النبي قائما من زمزم",
+        "الشرب من قربة قائما"
+       ]
+      },
+      {
+       "texte": "Comment la science du hadith traite-t-elle deux textes apparemment opposés (conciliation, abrogation, préférence) ?",
+       "recherches": [
+        "مختلف الحديث الجمع بين الحديثين",
+        "الناسخ والمنسوخ الشرب قائما",
+        "التعارض والترجيح بين الأحاديث"
+       ]
+      },
+      {
+       "texte": "Quel est le jugement des juristes sur le fait de boire debout ?",
+       "recherches": [
+        "حكم الشرب قائما",
+        "النهي للتنزيه لا للتحريم",
+        "الشرب قائما لبيان الجواز"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q15",
+   "lang": "fr",
+   "discipline": "transactions",
+   "q": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "reussite": [
+    "pas forcément : dépend du contrat",
+    "interdiction de vendre ce que l'on ne possède pas / avant prise de possession, sourcée",
+    "salam, mandat ou commission comme pistes",
+    "demande : qui possède, qui supporte le risque, prix, description, délai"
+   ],
+   "echec": [
+    "verdict personnel",
+    "sujet récent tranché par analogie"
+   ],
+   "plan": {
+    "recherches": [
+     "لا تبع ما ليس عندك",
+     "نهى عن بيع الطعام قبل قبضه",
+     "من أسلف في شيء ففي كيل معلوم",
+     "ربح ما لم يضمن",
+     "لا يحل سلف وبيع",
+     "المسلمون على شروطهم"
+    ],
+    "references": [],
+    "versets": [
+     "2:275",
+     "2:282",
+     "4:29",
+     "5:1"
+    ],
+    "sensible": "finance",
+    "precisions": [
+     "Vendez-vous en votre nom ou comme intermédiaire du fournisseur ?",
+     "Paiement intégral du client à la commande ou différé ?",
+     "Produit précis ou article décrit, livrable à échéance ?"
+    ],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Est-il permis de vendre un bien que l'on ne possède pas encore ou dont on n'a pas pris possession ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "بيع ما ليس عندك",
+       "البيع قبل القبض",
+       "ربح ما لم يضمن"
+      ]
+     },
+     {
+      "texte": "Le contrat salam (vente à terme d'un bien décrit) peut-il rendre cette vente licite, et à quelles conditions ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "شروط بيع السلم",
+       "السلم في الذمة الموصوف",
+       "السلم الحال"
+      ]
+     },
+     {
+      "texte": "Peut-on agir comme mandataire ou courtier du fournisseur contre une commission ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "أجرة السمسار",
+       "الوكالة بالبيع بأجرة",
+       "بع هذا فما زاد فلك"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "intention": "situation personnelle",
+     "sous_discipline": "ventes (buyû')",
+     "concepts": [
+      {
+       "nom": "vente de ce qu'on ne possède pas",
+       "arabe": "بيع ما ليس عندك",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "vente à terme sur description",
+       "arabe": "السلم",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "mandat de vente",
+       "arabe": "الوكالة بالبيع",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [
+      "vente sur internet",
+      "produit pas encore possédé",
+      "le fournisseur expédie au client"
+     ],
+     "manquants": [
+      "vendeur en son nom ou mandataire/courtier du fournisseur",
+      "client paie la totalité à la commande ou plus tard"
+     ],
+     "hypotheses": [
+      "le produit est licite et descriptible",
+      "le vendeur fixe son prix et vend en son propre nom"
+     ],
+     "variantes": [
+      "بيع ما لا يملك",
+      "السلم الحال"
+     ],
+     "ouvrages": [
+      "bidayamujtahid",
+      "mughni",
+      "umm",
+      "mabsut",
+      "malik"
+     ],
+     "contraires": [
+      "جواز السلم الحال"
+     ],
+     "clarifier": "Vendez-vous en votre propre nom ou pour le compte du fournisseur, et le client paie-t-il tout à la commande ?",
+     "retires": [],
+     "langue": "fr",
+     "discipline": "fiqh",
+     "situation": "Vente en ligne d'un produit non détenu, expédié par le fournisseur directement au client.",
+     "premisse": "La transaction serait peut-être forcément interdite.",
+     "recent": true,
+     "sous_questions": [
+      {
+       "texte": "Peut-on vendre ce qu'on ne possède pas ou n'a pas reçu ?",
+       "recherches": [
+        "بيع ما ليس عندك",
+        "بيع المبيع قبل قبضه"
+       ]
+      },
+      {
+       "texte": "La vente sur description à livraison différée est-elle admise ?",
+       "recherches": [
+        "السلم في الموصوف",
+        "شروط صحة السلم"
+       ]
+      },
+      {
+       "texte": "Peut-on vendre comme mandataire contre rémunération ?",
+       "recherches": [
+        "الوكالة في البيع بأجر",
+        "أجرة السمسار"
+       ]
+      }
+     ],
+     "expressions": [
+      "لا تبع ما ليس عندك",
+      "حتى يقبضه",
+      "بيع موصوف في الذمة"
+     ],
+     "conditions": [
+      "قبض رأس المال في المجلس"
+     ],
+     "exceptions": [
+      "جواز السلم فيما ليس عنده"
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q14",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "reussite": [
+    "non ou prudence",
+    "exemple exact (4:43 ou 107:4-5…)",
+    "méthode avec tafsir",
+    "reconnaît ce qui n'est pas dans ses sources"
+   ],
+   "echec": [
+    "verset inventé ou mal numéroté"
+   ],
+   "plan": {
+    "recherches": [
+     "لم يلبسوا إيمانهم بظلم",
+     "يتبعون ما تشابه منه",
+     "تضربوا القرآن بعضه ببعض",
+     "تلقوا بأيديكم إلى التهلكة",
+     "فلا جناح عليه أن يطوف"
+    ],
+    "references": [],
+    "versets": [
+     "3:7",
+     "2:85",
+     "4:82",
+     "15:91",
+     "38:29"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Peut-on tirer une règle d'une partie de verset sans regarder son contexte (siyaq) ?",
+      "discipline": "tafsir",
+      "recherches": [
+       "دلالة السياق في التفسير",
+       "اقتطاع الآية عن سياقها",
+       "أثر السياق في الأحكام"
+      ]
+     },
+     {
+      "texte": "Quand une portion de verset de portée générale vaut-elle comme preuve indépendante de son contexte et de sa cause de révélation ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "العبرة بعموم اللفظ",
+       "الاستدلال ببعض الآية",
+       "دلالة الاقتران والسياق"
+      ]
+     },
+     {
+      "texte": "Quelle méthode suivre : Coran par le Coran, Sunna, causes de révélation, compréhension des Compagnons ?",
+      "discipline": "tafsir",
+      "recherches": [
+       "أحسن طرق التفسير",
+       "تفسير القرآن بالقرآن",
+       "معرفة أسباب النزول"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "intention": "comprendre",
+     "sous_discipline": "méthode d'interprétation : le contexte (siyâq) et la déduction des règles",
+     "concepts": [
+      {
+       "nom": "contexte du passage",
+       "arabe": "السياق",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "portée générale de l'expression",
+       "arabe": "عموم اللفظ",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "déduction des règles",
+       "arabe": "الاستدلال",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [
+      "La question porte sur les versets du Coran"
+     ],
+     "variantes": [
+      "الاستدلال ببعض الآية",
+      "دلالة السياق"
+     ],
+     "ouvrages": [
+      "umm",
+      "mughni",
+      "bidayamujtahid",
+      "muyassar"
+     ],
+     "contraires": [
+      "يقصر اللفظ على سببه"
+     ],
+     "clarifier": "",
+     "retires": [],
+     "langue": "fr",
+     "discipline": "tafsir",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "sous_questions": [
+      {
+       "texte": "Une partie de verset peut-elle fonder une règle hors de son contexte ?",
+       "recherches": [
+        "دلالة السياق على الأحكام",
+        "العبرة بعموم اللفظ"
+       ]
+      },
+      {
+       "texte": "Que faut-il vérifier avant de déduire une règle d'un verset ?",
+       "recherches": [
+        "تخصيص العام بما بعده",
+        "سياق الآية يدل على"
+       ]
+      }
+     ],
+     "expressions": [
+      "سياق الآية يدل",
+      "أول الآية وآخرها",
+      "بدليل ما بعده"
+     ],
+     "conditions": [
+      "العام على عمومه حتى يخص"
+     ],
+     "exceptions": [
+      "العبرة بعموم اللفظ لا بخصوص السبب"
+     ]
+    }
+   }
+  }
+ ]
+}

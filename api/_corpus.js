@@ -19,7 +19,7 @@ export const registre = () => lire('assets/corpus/registre.json');
 // Livres possédés, ouverts un par un pour une version d'essai : NOUR_LIVRES=zadmaad,ilam (phase 4D.2). Ignoré en production. Chacun a été étudié (docs/science/phase-4d2/08) : texte complet, droits « oui », disciplines dites ici.
 // Le registre n'est pas changé : un tel livre n'entre ni dans la recherche générale, ni dans la rareté des mots, ni dans l'avis d'une école.
 export const ETUDIES = { zadmaad: ['fiqh', 'hadith'], ilam: ['fiqh'], muwafaqat: ['tafsir'], risalashafii: ['tafsir'], fatawa: ['fiqh', 'hadith'] };
-const demandesEnPrive = () => (process.env.VERCEL_ENV === 'production' ? [] : (process.env.NOUR_LIVRES || '').split(',').map(s => s.trim().toLowerCase()).filter(id => Object.hasOwn(ETUDIES, id)));
+export const demandesEnPrive = () => (process.env.VERCEL_ENV === 'production' ? [] : (process.env.NOUR_LIVRES || '').split(',').map(s => s.trim().toLowerCase()).filter(id => Object.hasOwn(ETUDIES, id)));
 export async function fiche(id) {
   const r = await registre(), o = Object.hasOwn(r.ouvrages, id) ? r.ouvrages[id] : null; if (!o || o.connecte || !demandesEnPrive().includes(id)) return o;
   if (!o.completude.startsWith('complet') || !Object.values(o.droits).every(d => d === 'oui')) return o; return { ...o, connecte: true, renfort: true, prive: true, forme: 'expose', niveaux: { ...o.niveaux, generation: true } };
