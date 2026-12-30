@@ -9,3 +9,5 @@ export const controle4c = () => controle4b() && process.env.NOUR_CONTROLE !== '4
 // Le contexte trié après ces essais : plus de commentaire de verset hors sujet, et l'expression exacte d'abord. NOUR_CONTEXTE=4b rend la sélection essayée.
 export const contexteCible = () => hors() && process.env.NOUR_CONTEXTE !== '4b';
 export const livresNommes = () => hors() && process.env.NOUR_NOMMES !== '0';
+// La sélection de la phase 4D : un passage ne part à l'IA que s'il répond à une recherche précise du plan, avec sa fonction. NOUR_SELECTION=4c rend la sélection d'avant, à l'identique (docs/qualite/v9/reference.json).
+export const selection4d = () => hors() && process.env.NOUR_SELECTION !== '4c';
