@@ -1,6 +1,7 @@
 // api/_integrite.js — Le sens tient-il encore quand une phrase part, est réécrite ou traduite ? Programme seul, sans IA et sans dépense.
 // Chaque phrase connaît celles dont elle dépend, par leur numéro. Après chaque changement, on vérifie que ce qui reste parle toujours de la même chose.
 // Les mots des 20 langues servent à reconnaître un lien ; la décision, elle, se prend sur les numéros. Listes écrites par IA, sans relecture humaine.
+import { controle4b } from './_version.js';
 import * as X from './_lexique.js';
 const { plat, voit } = X, REPERES = /\[\[\s*([^\]\n]*?)\s*\]\]/g;
 const net = s => (plat(s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_>#]/g, '')).replace(/[’‘ʼ']/g, '').replace(/\s+/g, ' ').trim() + ' ');
@@ -55,7 +56,7 @@ export function lier(A, renvoie) {
     u.depend = []; u.precise = 0; u.liaison = ''; if (u.seul || u.titre || u.etiquette || soi(net(u.t), A.lang)) return;
     const p = avant(i), s = net(u.t), g = A.lang || 'fr', m = milieu(s, g), lie = (x, type) => { if (x && x !== u && !u.depend.some(d => d.id === x.id && d.type === type)) u.depend.push({ id: x.id, type, famille: FAMILLES[type] }); };
     const h = u.reperes.some(r => r.k === 'h'), enTete = U.find(v => v.l === u.l && !v.seul), sujet = enTete && enTete !== u && libelle(enTete) ? enTete : null;
-    if (sujet && GENERIQUE.test(net(sujet.t).replace(/^\s*\d+[.)]\s*/, ''))) lie(sujet, 'presentation'); else if (sujet && !nomme(u.t)) lie(sujet, 'sujet');
+    if (sujet && controle4b() && GENERIQUE.test(net(sujet.t).replace(/^\s*\d+[.)]\s*/, ''))) lie(sujet, 'presentation'); else if (sujet && !nomme(u.t)) lie(sujet, 'sujet');
     if (!p) return; const bon = p.etiquette ? null : p;
     if (bon) {
       if (deux(s, g) && nomsDe(u.t).length < 2) { lie(bon, 'comparaison'); let j = U.indexOf(bon), q = null; while (--j >= 0) if (!U[j].seul) { q = U[j]; break; } if (q && !q.titre && !q.etiquette && q.section === u.section) lie(q, 'comparaison'); }

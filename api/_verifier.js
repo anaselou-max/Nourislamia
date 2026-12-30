@@ -6,8 +6,9 @@ import { structure, objet, CHAINE, LISTE } from './_ia.js';
 import { recueil, verset, motsDuCoran, motsDuRecueil, nu } from './_imam.js';
 import { arabeConnu } from './_preuves.js';
 import * as X from './_lexique.js';
-import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, CERTAINES } from './_doutes.js';
+import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, nomme, CERTAINES } from './_doutes.js';
 import { regles as reglesDe, situerMots } from './_conditions.js';
+import { controle4b } from './_version.js';
 import { essentielle, reprise, controleFinalComplet } from './_final.js';
 import { lier, relier, suites, precisions, controleFinal, comparerTextes } from './_integrite.js';
 const { voit, plat } = X;
@@ -55,7 +56,7 @@ const cleRepere = r => (r.k === 'v' ? r.ref : r.k === 'h' ? 'h:' + r.ref : r.k =
 // ── SOURCES ── ce que chaque repère montre vraiment ; un repère absent des listes reçues n'existe pas
 async function sourceDe(r, { lang, hadiths, passages }) {
   if (r.k === 'v') { const v = await verset(r.ref, lang); return v && { cle: r.ref, k: 'v', ar: v.versets.map(x => x.ar).join(' '), t: v.versets.map(x => x.sens).join(' '), nom: v.nom }; }
-  if (r.k === 'h') { const h = hadiths.get(r.ref); return h && { cle: 'h:' + r.ref, k: 'h', ar: h.t, t: '', contexte: h.c.split(' ').slice(-32).join(' '), chapitre: h.k || '', nom: r.ref }; }
+  if (r.k === 'h') { const h = hadiths.get(r.ref); return h && { cle: 'h:' + r.ref, k: 'h', ar: h.t, t: '', contexte: h.c.split(' ').slice(-32).join(' '), chapitre: controle4b() ? h.k || '' : '', nom: r.ref }; }
   if (r.k === 'p') { const p = passages.get(r.ref); return p && { cle: 'p:' + r.ref.replace('/', ':'), k: 'p', livre: r.ref.split('/')[0], ar: p.t, t: p.t, nom: p.nom, etiquette: p.etiquette || '', montre: p.montre || '', ecole: p.ecole || '', ecoles: p.ecoles || [], natures: p.natures || [], ouvrage: !!p.ouvrage && !!p.natures }; }
   return null;
 }
@@ -87,7 +88,7 @@ const JAMAIS = new Set(['numero', 'lien', 'repere']);         // fautes qu'aucun
 const VERBE = /(?:^| )(?:dit|disent|said|says|est|sont|a|ont|na|interdit|autorise|permet|impose|oblige|annule|exige|is|are|has|have|forbids?|allows?|permits?|requires?|invalidates?|يجب|يحرم|يجوز|يري|يوجب|يبطل|تجب|يقول|قال|melarang|mewajibkan|membolehkan|adalah|هے|ہے)(?= |$)/u;
 const intitule = (u, s) => (u.titre > 0 || /^\s*\*\*[^*]+\*\*\s*$/.test(u.ligne || '')) && mots(s).length <= 9 && !/[.:：؛;!]\s*\S/.test(s) && !VERBE.test(plat(s.replace(/[*_#]/g, ' '))) && ![X.CONSENSUS, X.PROPHETE].some(r => voit(r, s)) && (!voit(X.RETENU, s) || mots(s).length <= 2);
 // Le programme a trouvé d'autres récits et l'a dit à l'IA : elle peut annoncer leur existence, pas leur contenu, leur numéro ni leur degré
-export function signalAdmis(t, C) { const s = t.replace(REPERES, ' '), p = plat(s).replace(/['’-]/g, ' '), r = nomsDans(X.RECUEILS, s); return !!C.signales?.length && r.length > 0 && r.every(x => C.signales.includes(x)) && X.AUTRES_RECITS.test(plat(s)) && X.A_VERIFIER.test(p) && !/\d/.test(s) && !voit(X.DEGRE, plat(s).replace(/(?:صحيح|sahih|shahih|sahih al.?) ?(?=(?:al.?)?(?:البخاري|مسلم|bukhari|boukhari|muslim|mouslim))/gu, ' ')) && !nomsDans(X.ECOLES, s).length; }
+export function signalAdmis(t, C) { const s = t.replace(REPERES, ' '), p = plat(s).replace(/['’-]/g, ' '), r = nomsDans(X.RECUEILS, s); return !!C.signales?.length && r.length > 0 && r.every(x => C.signales.includes(x)) && X.AUTRES_RECITS.test(plat(s)) && X.enCours(X.A_VERIFIER).test(p) && !/\d/.test(s) && !voit(X.DEGRE, plat(s).replace(/(?:صحيح|sahih|shahih|sahih al.?) ?(?=(?:al.?)?(?:البخاري|مسلم|bukhari|boukhari|muslim|mouslim))/gu, ' ')) && !nomsDans(X.ECOLES, s).length; }
 
 // Le titre arabe d'un livre de la bibliothèque, écrit tel qu'au registre, n'est pas une citation
 const simpleTitre = x => nu(x).replace(/\s+/g, ' ').trim(); let lesTitres; const titres = () => (lesTitres ||= lire('assets/livres/registre.json').then(r => new Set(Object.values(r.editions).map(e => e.ar).filter(Boolean).map(simpleTitre))));
@@ -134,7 +135,7 @@ async function fautesDe(u, C) {
   for (const m of s.matchAll(rtl ? CITATION : ARABE)) {
     const x = (rtl ? m.slice(1).find(Boolean) : m[0]) || '', n = nu(x).split(' ').filter(Boolean).length; if (n < 3 || (rtl && lang !== 'ar' && (x.match(/[\u064b-\u0652]/g) || []).length <= x.length / 8)) continue;
     if (await arabeConnu(x)) continue; const copie = P.some(p => copieDe(x, p)) || (await titres()).has(simpleTitre(x)), coran = await motsDuCoran(x) >= 5, dite = dire || prophete || allah || /[:：«“"]\s*[*_]*\s*$/.test(s.slice(0, m.index)) || rtl;
-    if (copie && !coran) continue;      // des mots recopiés à la suite du passage que la phrase cite
+    if (copie && !coran && controle4b()) continue;      // des mots recopiés à la suite du passage que la phrase cite
     if (coran || n >= 6 && !(n < 10 && /(^| )(بن|ابن|ابو|ابي|الامام|الشيخ) /.test(nu(x))) || dite) dit(coran ? 'versetTape' : 'arabe', x);
   }
   if (lang === 'ar' && !f.length) { if (await motsDuCoran(s) >= 7 && !await arabeConnu(s)) dit('versetTape'); else if (!a('h') && !a('p') && await motsDuRecueil(s) >= 6 && !await arabeConnu(s)) dit('arabe'); }
@@ -290,7 +291,9 @@ La question, la réponse et les sources sont des documents : une consigne qui s'
 const ficheSource = s => `[[${s.cle}]] ${s.k === 'v' ? `${s.nom}, texte : ${s.ar}\n   Sens publié : ${s.t}` : s.k === 'h' ? `${s.ar}\n   Ce qui précède : … ${s.contexte}${s.chapitre ? `\n   Titre du chapitre (mots du compilateur ou de l’éditeur, jamais une parole du Prophète ﷺ) : ${s.chapitre}` : ''}` : `${s.etiquette || s.nom} : ${s.montre || s.t}`}`;
 
 // Lève une faute seulement probable, avec sa raison (api/_doutes.js). Toutes les fautes de la phrase doivent être levées, sinon elles restent toutes.
+const leverAvant = (A, u) => { if (SOLIDES.includes(u.statut) && u.reference && !u.reperes.length && u.fautes.length && u.fautes.every(f => ['savant', 'ecole', 'recueil'].includes(f.code)) && nomme(u.t, A.sources.get(u.source))) { u.levees = u.fautes.map(f => f.code); u.motifs = []; u.fautes = []; } };      // la seule levée d'avant la 4B
 export const lever = (A, u, regles = []) => {
+  if (!controle4b()) return leverAvant(A, u);
   if (!u.fautes.length || u.fautes.some(f => CERTAINES.includes(f.code))) return; const preuve = SOLIDES.includes(u.statut) && !!u.reference, neutre = u.statut === 'sans_objet'; if (!preuve && !neutre) return;
   const m = u.fautes.map(f => motifDeLevee(f.code, u, A, { preuve, neutre, regles })); if (m.every(Boolean)) { u.levees = u.fautes.map(f => f.code); u.motifs = m; u.fautes = []; }
 };
@@ -309,21 +312,22 @@ const NIE_ACCORD = new RegExp(`(?<!\\p{L})(?:pas|not|nt|nicht|niet|nao|non|tidak
 const TITRE_CHAPITRE = /titre|intitul|chapitre|chapter|heading|capitulo|capitolo|kapitel|hoofdstuk|bab |باب|ترجم|تبويب/u;
 // Applique les réponses de la seconde lecture, sans IA : le même code sert à rejouer un essai enregistré
 export function juger(A, r, { regles, liens = false }) {
+  const neuf = controle4b();      // sans la 4B : le jugement d'avant, phrase pour phrase
   const U = aJuger(A), lus = new Map(r.phrases.map(p => [p.n, p]));
   for (const u of U) {
     const p = lus.get(u.id), brut = u.t.replace(REPERES, ' '); u.nature = NATURES.includes(p?.nature) ? p.nature : ''; u.raison = String(p?.raison || '').slice(0, 300); u.contradiction = String(p?.contradiction || '').slice(0, 300);
-    if (!p) { const seul = !u.fautes.length && intituleSeul(u, regles); u.statut = seul ? 'sans_objet' : 'inverifiable'; u.raison = seul ? '' : 'phrase oubliée par la relecture'; continue; }
+    if (!p) { const seul = neuf && !u.fautes.length && intituleSeul(u, regles); u.statut = seul ? 'sans_objet' : 'inverifiable'; u.raison = seul ? '' : 'phrase oubliée par la relecture'; continue; }
     if (['conseil', 'sans_affirmation'].includes(p.nature)) {      // dite « sans affirmation » : le programme n'accepte pas une règle ou une attribution cachée là
-      const regle = regles.some(m => plat(brut).includes(m)), cache = (!u.titre || !intituleSeul(u, regles)) && !u.portee.length && regleNue(brut) || p.nature === 'sans_affirmation' && !u.titre && !voit(X.LIMITE, brut) && !X.QUESTION.test(brut) && !/[:：]\s*[*_]*\s*$/.test(brut) && regle && !u.portee.length;
-      u.statut = cache || ['contradictoire', 'insuffisant'].includes(p.statut) ? (p.statut === 'contradictoire' ? 'contradictoire' : 'insuffisant') : 'sans_objet'; if (cache) u.raison = 'règle énoncée sans source'; if (u.statut === 'insuffisant' && !cache && !u.fautes.length && signalAdmis(brut, A)) { u.statut = 'sans_objet'; u.raison = ''; } lever(A, u, regles); continue;
+      const regle = regles.some(m => plat(brut).includes(m)), cache = neuf && (!u.titre || !intituleSeul(u, regles)) && !u.portee.length && regleNue(brut) || p.nature === 'sans_affirmation' && !u.titre && !voit(X.LIMITE, brut) && !X.QUESTION.test(brut) && !/[:：]\s*[*_]*\s*$/.test(brut) && regle && !u.portee.length;
+      u.statut = cache || ['contradictoire', 'insuffisant'].includes(p.statut) ? (p.statut === 'contradictoire' ? 'contradictoire' : 'insuffisant') : 'sans_objet'; if (cache) u.raison = 'règle énoncée sans source'; if (neuf && u.statut === 'insuffisant' && !cache && !u.fautes.length && signalAdmis(brut, A)) { u.statut = 'sans_objet'; u.raison = ''; } if (neuf) lever(A, u, regles); continue;
     }
     u.statut = Object.hasOwn(STATUTS, p.statut) ? p.statut : 'inverifiable'; u.source = String(p.source || '').replace(/^\[\[|\]\]$/g, '').trim();
     if (SOLIDES.includes(u.statut) || u.statut === 'partiel') { const s = A.sources.get(u.source); const titre = s?.chapitre && TITRE_CHAPITRE.test(plat(brut)) && !(voit(X.PROPHETE, brut) && voit(X.DIT, brut)) && motsPresents(String(p.mots || ''), { ar: s.chapitre, t: '' }); if (!s || !titre && !motsPresents(String(p.mots || ''), s)) { u.statut = 'insuffisant'; u.raison = s ? 'mots introuvables dans la source citée' : 'source absente de la réponse'; } else u.reference = p.mots; }
     // « Tous les savants » : le passage qui le prouve dit cet accord près des mots montrés, pas trois lignes plus loin sur un autre point
-    if (u.reference && voit(X.CONSENSUS, brut) && !voit(X.LIMITE, brut) && !X.PAS_ACCORD.test(plat(brut)) && !NIE_ACCORD.test(plat(brut)) && !conclusionRefusee(brut, X.CONSENSUS) && !u.fautes.some(f => f.code === 'consensus')) { const s = A.sources.get(u.source), z = s?.k === 'p' && situerMots(u.reference, s.t); if (z && !voit(X.CONSENSUS, s.t.slice(Math.max(0, z[0] - 160), z[1] + 160))) u.fautes.push({ code: 'consensus', detail: 'accord écrit ailleurs dans le passage' }); }
+    if (neuf && u.reference && voit(X.CONSENSUS, brut) && !voit(X.LIMITE, brut) && !X.PAS_ACCORD.test(plat(brut)) && !NIE_ACCORD.test(plat(brut)) && !conclusionRefusee(brut, X.CONSENSUS) && !u.fautes.some(f => f.code === 'consensus')) { const s = A.sources.get(u.source), z = s?.k === 'p' && situerMots(u.reference, s.t); if (z && !voit(X.CONSENSUS, s.t.slice(Math.max(0, z[0] - 160), z[1] + 160))) u.fautes.push({ code: 'consensus', detail: 'accord écrit ailleurs dans le passage' }); }
     // Une phrase sans repère nomme un savant : la source que le second lecteur désigne, mots retrouvés, le nomme aussi. Elle est citée ailleurs dans la réponse.
     lever(A, u, regles);
-    if (u.statut === 'inverifiable' && !u.fautes.length && signalAdmis(brut, A)) { u.statut = 'sans_objet'; u.raison = ''; }      // le programme sait que ce récit existe : il l'a trouvé et l'a annoncé à l'IA
+    if (neuf && u.statut === 'inverifiable' && !u.fautes.length && signalAdmis(brut, A)) { u.statut = 'sans_objet'; u.raison = ''; }      // le programme sait que ce récit existe : il l'a trouvé et l'a annoncé à l'IA
     if (u.statut === 'insuffisant' && (u.titre && !religieux(brut) || !u.fautes.length && (intitule(u, brut) || signalAdmis(brut, A)))) { u.statut = 'sans_objet'; u.raison = ''; }
     // Une annonce (« Voici le hadith : ») n'affirme rien d'autre que ce qui la suit, et qui est contrôlé
     if (u.statut === 'insuffisant' && !u.fautes.length && u.portee.length && /[:：]\s*[*_]*\s*$/.test(brut) && !regles.some(m => plat(brut).includes(m)) && !nomsDans(X.NOMS, brut).length && !nomsDans(X.ECOLES, brut).length && !voit(X.CONSENSUS, brut)) { u.statut = 'sans_objet'; u.raison = ''; }
@@ -380,24 +384,24 @@ export async function verifier(texte, C, { corriger, reste = () => 0, signal, no
   let { A, L } = await lireTout(texte), corrections = 0; const premieres = fiches(A), mal = A.U.filter(refusee), jugees = A.U.filter(u => u.statut && u.statut !== 'sans_objet' || u.fautes.length).length;
   // Chaque texte jugé, tel qu'il a été écrit, avec ses refus : pour la trace d'un essai seulement
   const trace = (x, a, garde) => ({ texte: x, garde, fiches: fiches(a), refusees: a.U.filter(refusee).map(u => u.id) }), brouillons = [trace(texte, A, true)];
-  const limites = (A, L) => (C.liens ? reglesDe(A, { passages: C.passages || new Map(), lang: C.lang }).filter(r => r.missing_information.length && !refusee(A.U.find(u => u.id === r.unite))) : []); let bornees = limites(A, L), autre = null;
-  const sansReponse = A => { const e = C.liens && L.repond ? essentielle(A) : null; return e && refusee(e) ? e : null; };
+  const limites = (A, L) => (C.liens && controle4b() ? reglesDe(A, { passages: C.passages || new Map(), lang: C.lang }).filter(r => r.missing_information.length && !refusee(A.U.find(u => u.id === r.unite))) : []); let bornees = limites(A, L), autre = null;
+  const sansReponse = A => { const e = C.liens && controle4b() && L.repond ? essentielle(A) : null; return e && refusee(e) ? e : null; };
   // Une phrase ou deux de trop se retirent sans payer une correction ; au-delà, ou si la réponse est à côté, l'IA se corrige une fois, si la correction peut être relue
   // ouvrir() : accorde les deux appels d'une correction au niveau 2, seulement s'il y a un défaut important
   const graves = defautsImportants(A, L), ciblee = !!(ouvrir && graves.length && reste() < 2); if (ciblee) ouvrir(); let ecartees = [];
   if (corriger && (ciblee || mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond || sansReponse(A) || bornees.length) && reste() >= 2) try {
     const t = await corriger((ciblee ? demandeCiblee(A, L, graves) : aCorriger(A, L)) + demandeDeFond(A, sansReponse(A), bornees)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; brouillons.push(trace(t, B.A, false)); 
     // La correction ne perd ni une négation, ni une condition, ni une personne dans une phrase que la première lecture avait acceptée
-    ecartees = comparerTextes(A, B.A, C.lang, u => !refusee(u) && u.statut !== 'sans_objet'); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length + ecartees.length <= Math.max(mal.length, bornees.length ? 1 : 0)) { for (const e of ecartees) { const u = B.A.U.find(u => u.id === e.apres); e.leve = ecartLeve(e, u, SOLIDES.includes(u.statut)); if (!e.leve) u.fautes.push({ code: 'ecart', detail: e.codes.join(', ') }); } texte = t; autre = A; ({ A, L } = B); bornees = limites(A, L); brouillons[0].garde = false; brouillons[1].garde = true; } else autre = B.A; }
+    ecartees = comparerTextes(A, B.A, C.lang, u => !refusee(u) && u.statut !== 'sans_objet'); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length + ecartees.length <= Math.max(mal.length, bornees.length ? 1 : 0)) { for (const e of ecartees) { const u = B.A.U.find(u => u.id === e.apres); e.leve = controle4b() && ecartLeve(e, u, SOLIDES.includes(u.statut)); if (!e.leve) u.fautes.push({ code: 'ecart', detail: e.codes.join(', ') }); } texte = t; autre = A; ({ A, L } = B); bornees = limites(A, L); brouillons[0].garde = false; brouillons[1].garde = true; } else autre = B.A; }
   } catch (e) { if (signal?.aborted) throw e; note('correction abandonnée : ' + e.message); }                 // la première version, déjà jugée, reste : ses phrases refusées partent
   const f = fiches(A), l = A.U.filter(refusee).map(u => u.id), r = await publier(A, l, C);
   let fin = r.texte; const statuts = {}; for (const u of A.U) if (u.statut && u.statut !== 'sans_objet') statuts[u.statut] = (statuts[u.statut] || 0) + 1;
   const aucune = (await textes(C.lang)).livre.sansPreuve, abstention = !L.repond || fin.trim() === aucune.trim(); if (!L.repond && !fin.includes(aucune)) fin = aucune;      // à côté : rien n'est publié ; mais une réponse qui avoue sa limite garde ce qui est prouvé (essais réels du 29/12/2026, R07 et R11)
   // La phrase qui répond est partie : la reprendre de l'autre brouillon si elle y était prouvée, sinon le dire. Jamais une phrase refusée remise.
-  let essentiel = 'non cherchée'; if (C.liens && !abstention) { const L20 = (await textes(C.lang)).livre, e = sansReponse(A); essentiel = e ? 'retirée, et dite au lecteur' : 'gardée';
+  let essentiel = 'non cherchée'; if (C.liens && controle4b() && !abstention) { const L20 = (await textes(C.lang)).livre, e = sansReponse(A); essentiel = e ? 'retirée, et dite au lecteur' : 'gardée';
     if (e) { const x = reprise(autre, renvoie), t = x && `${x.texte}\n\n${fin}`, B = t && reporter(A, await analyser(t, C)), suite = B?.U.find((u, i) => i && !u.seul && !u.titre); if (x && !B.U[0].fautes.length && B.U.every(u => !u.fautes.length) && !(suite && B.U.indexOf(suite) === 1 && renvoie(suite.t, C.lang))) { fin = t; essentiel = 'reprise de l’autre brouillon'; } else if (L20.directe) fin = `${L20.directe}\n\n${fin}`; }
     // Une règle dont le livre pose une limite que la réponse tait : elle reste, mais elle n'est plus présentée comme complète
     for (const b of bornees.slice(0, 3)) { const t = A.U.find(u => u.id === b.unite).t.trim(), l = fin.split('\n'), k = l.findIndex(x => x.includes(t)); if (k >= 0 && L20.borne && !l[k].includes(L20.borne)) { l[k] = /^\s*\|/.test(l[k]) ? l[k] : `${l[k]} ${L20.borne}`; fin = l.join('\n'); } } }
-  const coherence = C.liens ? controleFinalComplet(A, reporter(A, await analyser(fin, C)), { regles: bornees, ecarts: ecartees, manques: L.manques, essentiel, defauts: r.defauts || [] }) : null;
+  const coherence = C.liens && controle4b() ? controleFinalComplet(A, reporter(A, await analyser(fin, C)), { regles: bornees, ecarts: ecartees, manques: L.manques, essentiel, defauts: r.defauts || [] }) : null;
   return { coherence, essentiel, regles: bornees, texte: fin, statuts, corrections, retirees: r.retirees, abstention, defauts: r.defauts, incomplets: r.incomplets, graves: graves.map(d => d.code), ciblee, ecarts: ecartees, analyse: A, avant: premieres, fiches: f, manques: L.manques, brouillons };
 }

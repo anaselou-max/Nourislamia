@@ -1,0 +1,7 @@
+// api/_version.js — Les composants de la phase 4B, chacun avec son interrupteur. En production, ces réglages sont ignorés et tout reste éteint :
+// fusionner ou publier cette branche ne met donc pas ces nouveautés en service. Les allumer demandera un accord et un changement de code ici.
+const hors = () => process.env.VERCEL_ENV !== 'production';
+// Le contrôle corrigé en 4B (faux refus levés, titres de chapitre montrés, conditions, réponse essentielle). NOUR_CONTROLE=4a rend, phrase pour phrase, le contrôle d'avant (commit b82e329).
+export const controle4b = () => hors() && process.env.NOUR_CONTROLE !== '4a';
+// L'ouverture des livres que le plan nomme : deux fois plus de texte. NOUR_NOMMES=0 la coupe.
+export const livresNommes = () => hors() && process.env.NOUR_NOMMES !== '0';

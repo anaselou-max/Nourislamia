@@ -13,6 +13,7 @@ import { parPlan } from './_recherche.js';
 import * as A from './_arabe.js';
 import { recueil } from './_imam.js';
 import { PROFONDEURS } from './_niveaux.js';
+import { livresNommes } from './_version.js';
 import { ouvrirLesNommes, avantCoupe, PLACE } from './_nommes.js';
 import { limitesDesPassages } from './_conditions.js';
 import { statutSous } from './_final.js';
@@ -115,7 +116,7 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   let definitions; if (etude && sous[0]) { definitions = []; for (const d of await definir(etude)) { if (d.passage) sous[0].preuves.push(await ajouter({ livre: d.livre, u: d.u, pertinence: 1 }, 'définition', sous[0])); definitions.push({ terme: d.terme, etat: d.etat, passage: d.passage && passages.has(d.passage) ? d.passage : null }); }
     const limites = [...etude.contraires, ...(entier?.conditions || []), ...(entier?.exceptions || [])]; if (limites.length) for (const x of (await C.chercher(limites, { memo, livres: permis, max: 2 })).pris) sous[0].contraires.push(await ajouter(x, 'limite', sous[0])); }
   // Les livres que le plan nomme sont ouverts pour de bon, avec leur propre place. Un livre fermé ou muet est écrit dans la trace, avec la raison.
-  let nommesPar = []; if (entier) { const { choix, trace } = await ouvrirLesNommes(entier); nommesPar = trace;
+  let nommesPar = []; if (entier && livresNommes()) { const { choix, trace } = await ouvrirLesNommes(entier); nommesPar = trace;
     for (const x of choix) { const s = sous.find(s => s.requetes.includes(x.q)) || sous[0], k = await ajouter(x, entier.recent ? 'analogie' : 'livre nommé', s, { place: PLACE, page: true }); if (passages.has(k)) { x.trace.transmis.push(k); (s.nommes ||= []).push(k); s.preuves.push(k); trouves++; } else x.trace.rejets.push({ passage: k, cause: 'faute de place' }); } }
   J.fait(8, 'programme', `${trouves} passage(s) retenu(s)`);
   // Le livre nommé par le lecteur est cherché en entier avant de dire qu'on n'y a rien trouvé

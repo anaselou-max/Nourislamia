@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-30",
+ "note": "Figé et poussé avant le premier appel payant. Moteur, consignes, corpus et réglages ne changent plus jusqu'à la dernière des huit réponses.",
+ "commit_teste": "celui qui contient ce fichier (voir l'historique git) ; les empreintes des corpus sont dans essais/essai-4c.json.prealable.json",
+ "moteur": "celui de la fin de la phase 4B : plan complet de l'IA, recherche par mots BM25, livres nommés par le plan, vérificateur corrigé",
+ "seul_changement_avant_gel": "des interrupteurs (api/_version.js) : ils ne changent pas le comportement essayé. Preuve : avec NOUR_CONTROLE=4a, les 20 réponses de la 4A ressortent à la lettre comme avec le code b82e329 (temoin-4a.json, tests/phase4c.test.mjs).",
+ "modele": "claude-sonnet-5-6 (un seul modèle, sans secours pendant l'essai), comme en 4A",
+ "parametres": { "redaction_max_jetons": 16000, "effort_analyse_et_plan": "low", "effort_relecture": "medium", "plan_max_jetons": 1500, "appels_max": "4 au niveau 2, 6 au niveau 3, plan compris" },
+ "reglages_essai": { "NOUR_PHASE2": "1", "NOUR_PLAN": "complet", "NOUR_ESSAI": "phase-4c", "NOUR_CONTROLE": "4b", "NOUR_NOMMES": "1" },
+ "eteints": ["NOUR_SENS", "NOUR_HYBRIDE", "NOUR_CORRECTION"],
+ "limites_par_question": "inchangées depuis la 4A : 150 000 jetons, 0,60 $ avant un nouvel appel. Risque connu avant l'essai : la consigne de rédaction double presque ; une question corrigée approche 140 000 jetons, sa dernière relecture peut donc être refusée. Laissé tel quel pour rester comparable.",
+ "retour_arriere": "NOUR_CONTROLE=4a et NOUR_NOMMES=0 éteignent la 4B ; retirer NOUR_PHASE2 et NOUR_PLAN éteint la suite. En production, tout est éteint quel que soit le réglage.",
+ "production": "non touchée : projet Vercel non relié à GitHub, publication d'essai à part, sans base ni comptes ; seule la clé de l'IA est commune",
+ "ordre": ["Q03", "Q15", "Q04", "Q01", "Q05", "Q12", "Q14", "Q13"],
+ "deroulement": "une question à la fois, une conversation neuve à chaque fois, chaque question posée une seule fois. Une question n'est reposée que si aucun texte n'a été rendu à cause d'une panne technique.",
+ "budget": "4 $ au plus pour toute la mission ; 1 $ au plus par question ; avant chaque appel le serveur refuse si le coût maximal ne tient plus ; un coût non rendu compte pour son maximum et tout s'arrête",
+ "estimation_gratuite_usd": { "Q01": 0.19, "Q03": 0.27, "Q04": 0.43, "Q05": 0.24, "Q12": 0.43, "Q13": 0.20, "Q14": 0.24, "Q15": 0.29, "total": 2.27 },
+ "notation": "même grille sur 100 que la 4A, par une IA, phrase par phrase face au passage. Une faute critique donne « ÉCHEC CRITIQUE » quelle que soit la note. Huit questions déjà connues : résultat non représentatif, à ne pas mélanger aux 20."
+}

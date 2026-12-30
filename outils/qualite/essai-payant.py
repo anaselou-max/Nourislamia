@@ -38,7 +38,7 @@ def prealable(base, cle, c, sortie):
 def coupe(*_): raise KeyboardInterrupt      # une coupure passe quand même par la révocation
 def main():
     signal.signal(signal.SIGTERM, coupe); signal.signal(signal.SIGHUP, coupe)
-    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 6      # phase 4A : 6 $ accordés pour toute la mission
+    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 4      # phase 4C : 4 $ accordés pour toute la mission
     try: faits = json.load(open(sortie))
     except FileNotFoundError: faits = []
     depense = sum(x['essai']['engage'] for x in faits); refaire = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4][0] != '-' else []; vus = {x['id'] for x in faits}; anciens = acces(); cle = None

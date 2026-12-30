@@ -6,6 +6,7 @@ import { structure, objet, CHAINE, LISTE } from './_ia.js';
 import { THEMES } from './_lexique.js';
 import { recueil, chercherHadiths, formules, nu } from './_imam.js';
 import { reference, normaliser } from './_livres.js';
+import { controle4b } from './_version.js';
 import { REF_HADITH, degre, lieu } from '../imam-document.js';
 
 const D = '\u2067', F = '\u2069', MAX = 28;                  // un texte arabe contrôlé est isolé entre ces deux signes invisibles
@@ -79,7 +80,7 @@ export async function arabeConnu(t) { const m = nu(t).split(' ').filter(Boolean)
 const PASSAGE = /[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc](?:[^\p{L}\n[\]]|[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc])*/gu, CITE = /«[^»\n]*»|“[^”\n]*”|﴿[^﴾\n]*﴾|"[^"\n]*"/g;
 const VOYELLES = /[\u064b-\u0652]/g;
 async function sansArabeLibre(s, lang, livres = new Map()) {
-  const recus = [...livres.values()].map(p => ` ${nu(p.t || '')} `.replace(/\s+/g, ' ')), copie = x => { const e = nu(x).replace(/\s+/g, ' ').trim(); return e.split(' ').length >= 3 && recus.some(t => t.includes(` ${e} `)); };      // mot pour mot dans un passage que l'app a donné à l'IA
+  const recus = (controle4b() ? [...livres.values()] : []).map(p => ` ${nu(p.t || '')} `.replace(/\s+/g, ' ')), copie = x => { const e = nu(x).replace(/\s+/g, ' ').trim(); return e.split(' ').length >= 3 && recus.some(t => t.includes(` ${e} `)); };      // mot pour mot dans un passage que l'app a donné à l'IA
   // En arabe, en ourdou et en persan, seules les citations sont contrôlées ; en ourdou et en persan, seulement si elles portent les voyelles de l'arabe
   const l = [...s.matchAll(ECRITURE_ARABE.includes(lang) ? CITE : PASSAGE)].map(m => m[0]).filter(x => lang === 'ar' || !ECRITURE_ARABE.includes(lang) || (x.match(VOYELLES) || []).length > x.length / 8);
   const siennes = nu((await textes(lang)).livre.sansPreuve);      // la phrase de l'app elle-même, entre guillemets, n'est pas une citation (essai réel R05)
