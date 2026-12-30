@@ -17,8 +17,10 @@ Mêmes livres (Muwatta', Nukhba, Ibn as-Salah, Bidayat al-Mujtahid : 4 905 passa
 | multilingual-e5-base | 15 % | 31 % | 37 % | 8 % | 0,221 | 0,196 | 0 | 57 | 0 sur 12 |
 | gte-multilingual-base | 16 % | 34 % | 40 % | 10 % | 0,247 | 0,198 | 0 | 55 | 0 sur 12 |
 | BGE-M3 | 40 % | 56 % | 59 % | 15 % | 0,454 | 0,354 | 0 | 37 | 0 sur 12 |
+| Qwen3-Embedding-0.6B | 6 % | 16 % | 19 % | 4 % | 0,089 | 0,071 | 0 | 74 | 0 sur 12 |
 | gte + racines + dictionnaire | 12 % | 31 % | 41 % | 9 % | 0,201 | 0,177 | 0 | 54 | 0 sur 12 |
 | BGE-M3 + racines + dictionnaire | 15 % | 41 % | 50 % | 11 % | 0,257 | 0,226 | 0 | 45 | 0 sur 12 |
+| Qwen3 + racines + dictionnaire | 9 % | 20 % | 30 % | 6 % | 0,141 | 0,117 | 0 | 64 | 0 sur 12 |
 | gte + racines + dictionnaire, avec silence | 12 % | 31 % | 40 % | 9 % | 0,200 | 0,175 | 3 | 52 | 10 sur 12 |
 
 « Précision à 5 » est basse par construction : beaucoup de questions n'ont qu'une ou deux pages attendues.
@@ -29,36 +31,37 @@ Mêmes livres (Muwatta', Nukhba, Ibn as-Salah, Bidayat al-Mujtahid : 4 905 passa
 - BGE-M3 moins moteur : **49 points, entre 37 et 62**. Solide.
 - BGE-M3 moins `gte` : **20 points, entre 10 et 30**.
 - BGE-M3 fondu avec racines et dictionnaire, moins BGE-M3 seul : -9 points, entre -18 et 0. Notre dictionnaire le dégrade.
+- BGE-M3 moins Qwen3 en 8 bits : **41 points, entre 29 et 53**.
 - `gte` moins `e5-base` : 2 points, entre -9 et 13. Pas de différence démontrée.
 - fusion moins `gte` seul : 1 points, entre -8 et 10. Pas de différence démontrée.
 
 ## Par type de question, 10 premiers
-| | Questions | Moteur actuel (mots, dictionnaire, seuils) | multilingual-e5-base | gte-multilingual-base | BGE-M3 |
-|---|---|---|---|---|---|
-| B, sujets connus | 14 | 7 % | 21 % | 50 % | 64 % |
-| C, absents du dictionnaire | 23 | 4 % | 39 % | 26 % | 56 % |
-| D, sept langues | 28 | 0 % | 54 % | 43 % | 75 % |
-| F, termes proches | 10 | 20 % | 20 % | 20 % | 20 % |
-| G, plusieurs preuves | 8 | 38 % | 38 % | 75 % | 75 % |
-| H, exceptions | 8 | 25 % | 25 % | 38 % | 38 % |
+| | Questions | Moteur actuel (mots, dictionnaire, seuils) | multilingual-e5-base | gte-multilingual-base | BGE-M3 | Qwen3-Embedding-0.6B |
+|---|---|---|---|---|---|---|
+| B, sujets connus | 14 | 7 % | 21 % | 50 % | 64 % | 21 % |
+| C, absents du dictionnaire | 23 | 4 % | 39 % | 26 % | 56 % | 17 % |
+| D, sept langues | 28 | 0 % | 54 % | 43 % | 75 % | 21 % |
+| F, termes proches | 10 | 20 % | 20 % | 20 % | 20 % | 20 % |
+| G, plusieurs preuves | 8 | 38 % | 38 % | 75 % | 75 % | 12 % |
+| H, exceptions | 8 | 25 % | 25 % | 38 % | 38 % | 12 % |
 
 ## Par langue
-| | Questions | Moteur actuel (mots, dictionnaire, seuils) | multilingual-e5-base | gte-multilingual-base | BGE-M3 |
-|---|---|---|---|---|---|
-| français | 20 | 0 % | 30 % | 40 % | 60 % |
-| anglais | 19 | 10 % | 47 % | 42 % | 63 % |
-| arabe | 11 | 0 % | 36 % | 36 % | 64 % |
-| darija | 9 | 11 % | 44 % | 22 % | 56 % |
-| malais | 10 | 0 % | 40 % | 40 % | 50 % |
-| ourdou | 11 | 9 % | 18 % | 55 % | 55 % |
-| indonésien | 11 | 46 % | 46 % | 36 % | 64 % |
+| | Questions | Moteur actuel (mots, dictionnaire, seuils) | multilingual-e5-base | gte-multilingual-base | BGE-M3 | Qwen3-Embedding-0.6B |
+|---|---|---|---|---|---|---|
+| français | 20 | 0 % | 30 % | 40 % | 60 % | 20 % |
+| anglais | 19 | 10 % | 47 % | 42 % | 63 % | 26 % |
+| arabe | 11 | 0 % | 36 % | 36 % | 64 % | 27 % |
+| darija | 9 | 11 % | 44 % | 22 % | 56 % | 33 % |
+| malais | 10 | 0 % | 40 % | 40 % | 50 % | 10 % |
+| ourdou | 11 | 9 % | 18 % | 55 % | 55 % | 9 % |
+| indonésien | 11 | 46 % | 46 % | 36 % | 64 % | 0 % |
 
 ## Par discipline
-| | Questions | Moteur actuel (mots, dictionnaire, seuils) | multilingual-e5-base | gte-multilingual-base | BGE-M3 |
-|---|---|---|---|---|---|
-| droit | 41 | 17 % | 32 % | 49 % | 66 % |
-| science du hadith | 24 | 8 % | 12 % | 29 % | 25 % |
-| hadith | 26 | 0 % | 69 % | 35 % | 81 % |
+| | Questions | Moteur actuel (mots, dictionnaire, seuils) | multilingual-e5-base | gte-multilingual-base | BGE-M3 | Qwen3-Embedding-0.6B |
+|---|---|---|---|---|---|---|
+| droit | 41 | 17 % | 32 % | 49 % | 66 % | 27 % |
+| science du hadith | 24 | 8 % | 12 % | 29 % | 25 % | 12 % |
+| hadith | 26 | 0 % | 69 % | 35 % | 81 % | 12 % |
 
 Dix questions ou moins par ligne pour plusieurs groupes : une question pèse dix points.
 

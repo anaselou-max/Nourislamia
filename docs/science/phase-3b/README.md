@@ -23,7 +23,7 @@
 | Graphe V3 | oui, relié à rien | oui | non | non | non |
 | Registre des questions non résolues | oui, relié à rien | oui | non | non | non |
 
-**@@TESTS@@ tests automatiques**, tous réussis.
+**438 tests automatiques**, tous réussis.
 
 ## Documents
 1. [Quatre essais](01_QUATRE_ESSAIS_INEDITS.md), [textes complets](01_ANNEXE_TEXTES_COMPLETS.md)

@@ -9,8 +9,11 @@ Tout a tourné ici, sur processeur. **Aucun livre ni question envoyé à un serv
 | multilingual-e5-base | MIT | 279 Mo | 20 ms | 0,9 Go | 17 Mo | 245 s | 31 % | **37 %** | 0,196 |
 | gte-multilingual-base | Apache 2.0 | 340 Mo | 22 ms | 1,3 Go | 17 Mo | 293 s | 34 % | **40 %** | 0,198 |
 | BGE-M3 | MIT | 569 Mo | 31 à 53 ms | 1,5 Go | 22,6 Mo | 1 291 s* | 56 % | **59 %** | 0,354 |
+| Qwen3-Embedding-0.6B | Apache 2.0 | 614 Mo | 160 ms | 2,4 Go | 22,6 Mo | 1 361 s* | 16 % | **19 %** | 0,071 |
 
 \* D'autres calculs tournaient : durée surévaluée. Mémoire : le plus haut relevé pendant la préparation des livres ; pour une question, 0,5 à 1,1 Go.
+
+**Qwen3 : prudence.** L'exemple officiel du modèle est retrouvé (0,756 et 0,619), donc le calcul est bon. Mais sa forme en 8 bits est bruitée : la même phrase, calculée seule ou avec d'autres, n'est ressemblante à elle-même qu'à 0,93, et les textes sans rapport se ressemblent trop (0,24 et 0,25). Son 19 % juge cette forme-là, **pas le modèle complet**, non essayé.
 
 ## Reclasseurs, jeu de développement
 Sur les 20 premiers de « gte + racines + dictionnaire ».

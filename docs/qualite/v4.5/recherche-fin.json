@@ -193,14 +193,38 @@
    "faux": 45,
    "abst": "0/12"
   },
-  "e5s+e5b+gte+bgem3": {
+  "qwen": {
+   "n": 91,
+   "R@1": 0.055,
+   "R@5": 0.165,
+   "R@10": 0.187,
+   "P@5": 0.035,
+   "MRR": 0.089,
+   "nDCG": 0.071,
+   "vides": 0,
+   "faux": 74,
+   "abst": "0/12"
+  },
+  "qwen+2xisri+dictionnaire": {
+   "n": 91,
+   "R@1": 0.088,
+   "R@5": 0.198,
+   "R@10": 0.297,
+   "P@5": 0.062,
+   "MRR": 0.141,
+   "nDCG": 0.117,
+   "vides": 0,
+   "faux": 64,
+   "abst": "0/12"
+  },
+  "e5s+e5b+gte+bgem3+qwen": {
    "n": 91,
    "R@1": 0.132,
    "R@5": 0.462,
    "R@10": 0.527,
-   "P@5": 0.125,
-   "MRR": 0.252,
-   "nDCG": 0.227,
+   "P@5": 0.13,
+   "MRR": 0.259,
+   "nDCG": 0.231,
    "vides": 0,
    "faux": 43,
    "abst": "0/12"
@@ -333,12 +357,26 @@
      "R@10": 0.5,
      "MRR": 0.248
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 14,
+     "R@1": 0.071,
+     "R@5": 0.143,
+     "R@10": 0.214,
+     "MRR": 0.099
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 14,
+     "R@1": 0.071,
+     "R@5": 0.143,
+     "R@10": 0.357,
+     "MRR": 0.113
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 14,
      "R@1": 0.286,
      "R@5": 0.571,
      "R@10": 0.714,
-     "MRR": 0.383
+     "MRR": 0.416
     },
     "gte+2xisri+dico, silence": {
      "n": 14,
@@ -461,12 +499,26 @@
      "R@10": 0.478,
      "MRR": 0.229
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 23,
-     "R@1": 0.087,
+     "R@1": 0.043,
+     "R@5": 0.174,
+     "R@10": 0.174,
+     "MRR": 0.085
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 23,
+     "R@1": 0.043,
+     "R@5": 0.174,
+     "R@10": 0.174,
+     "MRR": 0.098
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 23,
+     "R@1": 0.13,
      "R@5": 0.435,
      "R@10": 0.478,
-     "MRR": 0.212
+     "MRR": 0.224
     },
     "gte+2xisri+dico, silence": {
      "n": 23,
@@ -589,12 +641,26 @@
      "R@10": 0.643,
      "MRR": 0.257
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 28,
+     "R@1": 0.071,
+     "R@5": 0.179,
+     "R@10": 0.214,
+     "MRR": 0.103
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 28,
+     "R@1": 0.107,
+     "R@5": 0.179,
+     "R@10": 0.286,
+     "MRR": 0.149
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 28,
      "R@1": 0,
      "R@5": 0.5,
      "R@10": 0.536,
-     "MRR": 0.193
+     "MRR": 0.201
     },
     "gte+2xisri+dico, silence": {
      "n": 28,
@@ -717,12 +783,26 @@
      "R@10": 0.2,
      "MRR": 0.114
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 10,
-     "R@1": 0.1,
+     "R@1": 0,
+     "R@5": 0.2,
+     "R@10": 0.2,
+     "MRR": 0.04
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 10,
+     "R@1": 0,
+     "R@5": 0.2,
+     "R@10": 0.3,
+     "MRR": 0.08
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 10,
+     "R@1": 0,
      "R@5": 0.3,
      "R@10": 0.3,
-     "MRR": 0.145
+     "MRR": 0.12
     },
     "gte+2xisri+dico, silence": {
      "n": 10,
@@ -845,12 +925,26 @@
      "R@10": 0.625,
      "MRR": 0.563
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 8,
+     "R@1": 0,
+     "R@5": 0.125,
+     "R@10": 0.125,
+     "MRR": 0.063
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 8,
+     "R@1": 0.375,
+     "R@5": 0.375,
+     "R@10": 0.5,
+     "MRR": 0.396
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 8,
      "R@1": 0.5,
      "R@5": 0.625,
      "R@10": 0.75,
-     "MRR": 0.547
+     "MRR": 0.546
     },
     "gte+2xisri+dico, silence": {
      "n": 8,
@@ -973,12 +1067,26 @@
      "R@10": 0.375,
      "MRR": 0.229
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 8,
+     "R@1": 0.125,
+     "R@5": 0.125,
+     "R@10": 0.125,
+     "MRR": 0.125
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 8,
+     "R@1": 0,
+     "R@5": 0.25,
+     "R@10": 0.375,
+     "MRR": 0.106
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 8,
      "R@1": 0.125,
      "R@5": 0.25,
      "R@10": 0.375,
-     "MRR": 0.188
+     "MRR": 0.172
     },
     "gte+2xisri+dico, silence": {
      "n": 8,
@@ -1103,12 +1211,26 @@
      "R@10": 0.45,
      "MRR": 0.186
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 20,
+     "R@1": 0.1,
+     "R@5": 0.2,
+     "R@10": 0.2,
+     "MRR": 0.138
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 20,
+     "R@1": 0,
+     "R@5": 0.15,
+     "R@10": 0.15,
+     "MRR": 0.048
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 20,
      "R@1": 0.15,
      "R@5": 0.45,
      "R@10": 0.45,
-     "MRR": 0.264
+     "MRR": 0.25
     },
     "gte+2xisri+dico, silence": {
      "n": 20,
@@ -1231,12 +1353,26 @@
      "R@10": 0.579,
      "MRR": 0.298
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 19,
-     "R@1": 0.105,
-     "R@5": 0.579,
+     "R@1": 0.053,
+     "R@5": 0.211,
+     "R@10": 0.263,
+     "MRR": 0.108
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 19,
+     "R@1": 0.053,
+     "R@5": 0.263,
+     "R@10": 0.421,
+     "MRR": 0.151
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 19,
+     "R@1": 0.158,
+     "R@5": 0.526,
      "R@10": 0.579,
-     "MRR": 0.265
+     "MRR": 0.3
     },
     "gte+2xisri+dico, silence": {
      "n": 19,
@@ -1359,12 +1495,26 @@
      "R@10": 0.455,
      "MRR": 0.303
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 11,
+     "R@1": 0.091,
+     "R@5": 0.182,
+     "R@10": 0.273,
+     "MRR": 0.124
+    },
+    "qwen+2xisri+dictionnaire": {
      "n": 11,
      "R@1": 0.182,
-     "R@5": 0.364,
+     "R@5": 0.182,
+     "R@10": 0.455,
+     "MRR": 0.218
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 11,
+     "R@1": 0.091,
+     "R@5": 0.455,
      "R@10": 0.636,
-     "MRR": 0.295
+     "MRR": 0.253
     },
     "gte+2xisri+dico, silence": {
      "n": 11,
@@ -1487,12 +1637,26 @@
      "R@10": 0.556,
      "MRR": 0.269
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 9,
      "R@1": 0.111,
-     "R@5": 0.444,
+     "R@5": 0.333,
+     "R@10": 0.333,
+     "MRR": 0.17
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 9,
+     "R@1": 0.111,
+     "R@5": 0.222,
      "R@10": 0.556,
-     "MRR": 0.233
+     "MRR": 0.208
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 9,
+     "R@1": 0.111,
+     "R@5": 0.556,
+     "R@10": 0.556,
+     "MRR": 0.287
     },
     "gte+2xisri+dico, silence": {
      "n": 9,
@@ -1615,12 +1779,26 @@
      "R@10": 0.4,
      "MRR": 0.142
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 10,
-     "R@1": 0.2,
+     "R@1": 0,
+     "R@5": 0.1,
+     "R@10": 0.1,
+     "MRR": 0.02
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 10,
+     "R@1": 0,
+     "R@5": 0,
+     "R@10": 0,
+     "MRR": 0
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 10,
+     "R@1": 0.1,
      "R@5": 0.4,
      "R@10": 0.4,
-     "MRR": 0.245
+     "MRR": 0.233
     },
     "gte+2xisri+dico, silence": {
      "n": 10,
@@ -1743,12 +1921,26 @@
      "R@10": 0.545,
      "MRR": 0.278
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 11,
      "R@1": 0,
-     "R@5": 0.455,
+     "R@5": 0.091,
+     "R@10": 0.091,
+     "MRR": 0.023
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 11,
+     "R@1": 0.091,
+     "R@5": 0.273,
+     "R@10": 0.273,
+     "MRR": 0.159
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 11,
+     "R@1": 0.091,
+     "R@5": 0.364,
      "R@10": 0.545,
-     "MRR": 0.141
+     "MRR": 0.186
     },
     "gte+2xisri+dico, silence": {
      "n": 11,
@@ -1871,12 +2063,26 @@
      "R@10": 0.545,
      "MRR": 0.344
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 11,
+     "R@1": 0,
+     "R@5": 0,
+     "R@10": 0,
+     "MRR": 0
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 11,
+     "R@1": 0.273,
+     "R@5": 0.273,
+     "R@10": 0.273,
+     "MRR": 0.273
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 11,
      "R@1": 0.182,
      "R@5": 0.455,
      "R@10": 0.545,
-     "MRR": 0.301
+     "MRR": 0.281
     },
     "gte+2xisri+dico, silence": {
      "n": 11,
@@ -2001,12 +2207,26 @@
      "R@10": 0.537,
      "MRR": 0.331
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 41,
-     "R@1": 0.22,
-     "R@5": 0.537,
+     "R@1": 0.122,
+     "R@5": 0.244,
+     "R@10": 0.268,
+     "MRR": 0.16
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 41,
+     "R@1": 0.146,
+     "R@5": 0.268,
+     "R@10": 0.415,
+     "MRR": 0.206
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 41,
+     "R@1": 0.195,
+     "R@5": 0.512,
      "R@10": 0.61,
-     "MRR": 0.345
+     "MRR": 0.34
     },
     "gte+2xisri+dico, silence": {
      "n": 41,
@@ -2129,12 +2349,26 @@
      "R@10": 0.333,
      "MRR": 0.153
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
      "n": 24,
-     "R@1": 0.042,
-     "R@5": 0.25,
+     "R@1": 0,
+     "R@5": 0.083,
+     "R@10": 0.125,
+     "MRR": 0.023
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 24,
+     "R@1": 0.083,
+     "R@5": 0.208,
      "R@10": 0.292,
-     "MRR": 0.114
+     "MRR": 0.136
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
+     "n": 24,
+     "R@1": 0.083,
+     "R@5": 0.292,
+     "R@10": 0.292,
+     "MRR": 0.14
     },
     "gte+2xisri+dico, silence": {
      "n": 24,
@@ -2257,12 +2491,26 @@
      "R@10": 0.615,
      "MRR": 0.237
     },
-    "e5s+e5b+gte+bgem3": {
+    "qwen": {
+     "n": 26,
+     "R@1": 0,
+     "R@5": 0.115,
+     "R@10": 0.115,
+     "MRR": 0.04
+    },
+    "qwen+2xisri+dictionnaire": {
+     "n": 26,
+     "R@1": 0,
+     "R@5": 0.077,
+     "R@10": 0.115,
+     "MRR": 0.043
+    },
+    "e5s+e5b+gte+bgem3+qwen": {
      "n": 26,
      "R@1": 0.077,
      "R@5": 0.538,
      "R@10": 0.615,
-     "MRR": 0.234
+     "MRR": 0.24
     },
     "gte+2xisri+dico, silence": {
      "n": 26,
@@ -2292,7 +2540,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "b02": {
@@ -2312,7 +2562,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "b03": {
@@ -2332,7 +2584,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 7,
-   "e5s+e5b+gte+bgem3": 5,
+   "qwen": 1,
+   "qwen+2xisri+dictionnaire": 5,
+   "e5s+e5b+gte+bgem3+qwen": 4,
    "gte+2xisri+dico, silence": 2
   },
   "b04": {
@@ -2352,7 +2606,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": null
   },
   "b05": {
@@ -2372,7 +2628,9 @@
    "gte+2xisri+dictionnaire": 8,
    "bgem3": 3,
    "bgem3+2xisri+dictionnaire": 6,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 8,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": null
   },
   "b06": {
@@ -2392,7 +2650,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "b07": {
@@ -2412,7 +2672,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 5,
    "bgem3+2xisri+dictionnaire": 6,
-   "e5s+e5b+gte+bgem3": 10,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 10,
    "gte+2xisri+dico, silence": null
   },
   "b08": {
@@ -2432,7 +2694,9 @@
    "gte+2xisri+dictionnaire": 3,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 7,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 7,
    "gte+2xisri+dico, silence": 3
   },
   "b09": {
@@ -2452,7 +2716,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": 7,
+   "qwen+2xisri+dictionnaire": 7,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 1
   },
   "b10": {
@@ -2472,7 +2738,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": null
   },
   "b11": {
@@ -2492,7 +2760,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": 4,
+   "qwen+2xisri+dictionnaire": 9,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 2
   },
   "b12": {
@@ -2512,7 +2782,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": null
   },
   "b13": {
@@ -2532,7 +2804,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 2
   },
   "b14": {
@@ -2552,7 +2826,9 @@
    "gte+2xisri+dictionnaire": 5,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": 5
   },
   "c01": {
@@ -2572,7 +2848,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 2,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": null
   },
   "c02": {
@@ -2592,7 +2870,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 5,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": null
   },
   "c03": {
@@ -2612,7 +2892,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c04": {
@@ -2632,7 +2914,9 @@
    "gte+2xisri+dictionnaire": 4,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 4
   },
   "c05": {
@@ -2652,7 +2936,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c06": {
@@ -2672,7 +2958,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": null
   },
   "c07": {
@@ -2692,7 +2980,9 @@
    "gte+2xisri+dictionnaire": 10,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": 2,
+   "qwen+2xisri+dictionnaire": 2,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": 10
   },
   "c08": {
@@ -2712,7 +3002,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c09": {
@@ -2732,7 +3024,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c10": {
@@ -2752,7 +3046,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 10,
+   "qwen": 5,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 4,
    "gte+2xisri+dico, silence": null
   },
   "c11": {
@@ -2772,7 +3068,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 3,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": 5,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 8,
    "gte+2xisri+dico, silence": null
   },
   "c12": {
@@ -2792,7 +3090,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c13": {
@@ -2812,7 +3112,9 @@
    "gte+2xisri+dictionnaire": 8,
    "bgem3": 5,
    "bgem3+2xisri+dictionnaire": 7,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": 8
   },
   "c14": {
@@ -2832,7 +3134,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c15": {
@@ -2852,7 +3156,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 2,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": 4,
+   "qwen+2xisri+dictionnaire": 4,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 1
   },
   "c16": {
@@ -2872,7 +3178,9 @@
    "gte+2xisri+dictionnaire": 10,
    "bgem3": 3,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 4,
    "gte+2xisri+dico, silence": 10
   },
   "c17": {
@@ -2892,7 +3200,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c18": {
@@ -2912,7 +3222,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 5,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 5,
    "gte+2xisri+dico, silence": 1
   },
   "c19": {
@@ -2932,7 +3244,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": 1,
+   "qwen+2xisri+dictionnaire": 2,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 1
   },
   "c20": {
@@ -2952,7 +3266,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c21": {
@@ -2972,7 +3288,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c22": {
@@ -2992,7 +3310,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 5,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "c23": {
@@ -3012,7 +3332,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d1-fr": {
@@ -3032,7 +3354,9 @@
    "gte+2xisri+dictionnaire": 6,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": 6
   },
   "d2-fr": {
@@ -3052,7 +3376,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 8,
    "bgem3+2xisri+dictionnaire": 10,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d3-fr": {
@@ -3072,7 +3398,9 @@
    "gte+2xisri+dictionnaire": 5,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": 4,
+   "qwen+2xisri+dictionnaire": 4,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": 5
   },
   "d4-fr": {
@@ -3092,7 +3420,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d1-en": {
@@ -3112,7 +3442,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": null
   },
   "d2-en": {
@@ -3132,7 +3464,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 3,
    "bgem3+2xisri+dictionnaire": 6,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d3-en": {
@@ -3152,7 +3486,9 @@
    "gte+2xisri+dictionnaire": 4,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": 5,
+   "qwen+2xisri+dictionnaire": 6,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": 4
   },
   "d4-en": {
@@ -3172,7 +3508,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d1-ar": {
@@ -3192,7 +3530,9 @@
    "gte+2xisri+dictionnaire": 3,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 8,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 8,
+   "e5s+e5b+gte+bgem3+qwen": 8,
    "gte+2xisri+dico, silence": 3
   },
   "d2-ar": {
@@ -3212,7 +3552,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": null
   },
   "d3-ar": {
@@ -3232,7 +3574,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": 1,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": 1
   },
   "d4-ar": {
@@ -3252,7 +3596,9 @@
    "gte+2xisri+dictionnaire": 5,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": 9,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": 5
   },
   "d1-darija": {
@@ -3272,7 +3618,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": 3,
+   "qwen+2xisri+dictionnaire": 2,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": 2
   },
   "d2-darija": {
@@ -3292,7 +3640,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 5,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d3-darija": {
@@ -3312,7 +3662,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": 1,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": 1
   },
   "d4-darija": {
@@ -3332,7 +3684,9 @@
    "gte+2xisri+dictionnaire": 7,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": 9,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 7,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": 7
   },
   "d1-ms": {
@@ -3352,7 +3706,9 @@
    "gte+2xisri+dictionnaire": 6,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": 6
   },
   "d2-ms": {
@@ -3372,7 +3728,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d3-ms": {
@@ -3392,7 +3750,9 @@
    "gte+2xisri+dictionnaire": 3,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": 5,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": 3
   },
   "d4-ms": {
@@ -3412,7 +3772,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d1-id": {
@@ -3432,7 +3794,9 @@
    "gte+2xisri+dictionnaire": 6,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 4,
    "gte+2xisri+dico, silence": 6
   },
   "d2-id": {
@@ -3452,7 +3816,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 4,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d3-id": {
@@ -3472,7 +3838,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 2,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": null
   },
   "d4-id": {
@@ -3492,7 +3860,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d1-ur": {
@@ -3512,7 +3882,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 3,
    "gte+2xisri+dico, silence": null
   },
   "d2-ur": {
@@ -3532,7 +3904,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 7,
    "bgem3+2xisri+dictionnaire": 7,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "d3-ur": {
@@ -3552,7 +3926,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 4,
    "gte+2xisri+dico, silence": 2
   },
   "d4-ur": {
@@ -3572,7 +3948,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "e01": {
@@ -3592,7 +3970,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e02": {
@@ -3612,7 +3992,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e03": {
@@ -3632,7 +4014,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e04": {
@@ -3652,7 +4036,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e05": {
@@ -3672,7 +4058,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e06": {
@@ -3692,7 +4080,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e07": {
@@ -3712,7 +4102,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e08": {
@@ -3732,7 +4124,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "répond"
   },
   "e09": {
@@ -3752,7 +4146,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e10": {
@@ -3772,7 +4168,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "e11": {
@@ -3792,7 +4190,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "répond"
   },
   "e12": {
@@ -3812,7 +4212,9 @@
    "gte+2xisri+dictionnaire": "répond",
    "bgem3": "répond",
    "bgem3+2xisri+dictionnaire": "répond",
-   "e5s+e5b+gte+bgem3": "répond",
+   "qwen": "répond",
+   "qwen+2xisri+dictionnaire": "répond",
+   "e5s+e5b+gte+bgem3+qwen": "répond",
    "gte+2xisri+dico, silence": "se tait"
   },
   "f01": {
@@ -3832,7 +4234,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "f02": {
@@ -3852,7 +4256,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "f03": {
@@ -3872,7 +4278,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 2,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": null
   },
   "f04": {
@@ -3892,7 +4300,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "f05": {
@@ -3912,7 +4322,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "f06": {
@@ -3932,7 +4344,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": 5,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 2,
    "gte+2xisri+dico, silence": null
   },
   "f07": {
@@ -3952,7 +4366,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "f08": {
@@ -3972,7 +4388,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 5,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 2,
+   "e5s+e5b+gte+bgem3+qwen": 5,
    "gte+2xisri+dico, silence": 1
   },
   "f09": {
@@ -3992,7 +4410,9 @@
    "gte+2xisri+dictionnaire": 10,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": 7,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 10,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": 10
   },
   "f10": {
@@ -4012,7 +4432,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": 5,
+   "qwen+2xisri+dictionnaire": 5,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "g01": {
@@ -4032,7 +4454,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 8,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": 2,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": null
   },
   "g02": {
@@ -4052,7 +4476,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 2
   },
   "g03": {
@@ -4072,7 +4498,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "g04": {
@@ -4092,7 +4520,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 1
   },
   "g05": {
@@ -4112,7 +4542,9 @@
    "gte+2xisri+dictionnaire": 4,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 4
   },
   "g06": {
@@ -4132,7 +4564,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 3,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 4,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 1,
+   "e5s+e5b+gte+bgem3+qwen": 6,
    "gte+2xisri+dico, silence": 1
   },
   "g07": {
@@ -4152,7 +4586,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "g08": {
@@ -4172,7 +4608,9 @@
    "gte+2xisri+dictionnaire": 4,
    "bgem3": 2,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 8,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 6,
+   "e5s+e5b+gte+bgem3+qwen": 5,
    "gte+2xisri+dico, silence": 4
   },
   "h01": {
@@ -4192,7 +4630,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "h02": {
@@ -4212,7 +4652,9 @@
    "gte+2xisri+dictionnaire": 2,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 1,
-   "e5s+e5b+gte+bgem3": 3,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 10,
+   "e5s+e5b+gte+bgem3+qwen": 4,
    "gte+2xisri+dico, silence": 2
   },
   "h03": {
@@ -4232,7 +4674,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": 4,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": 6,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 8,
    "gte+2xisri+dico, silence": null
   },
   "h04": {
@@ -4252,7 +4696,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": 1,
+   "qwen+2xisri+dictionnaire": 2,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "h05": {
@@ -4272,7 +4718,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "h06": {
@@ -4292,7 +4740,9 @@
    "gte+2xisri+dictionnaire": null,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": null,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": null
   },
   "h07": {
@@ -4312,7 +4762,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": 1,
    "bgem3+2xisri+dictionnaire": 2,
-   "e5s+e5b+gte+bgem3": 1,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": null,
+   "e5s+e5b+gte+bgem3+qwen": 1,
    "gte+2xisri+dico, silence": 1
   },
   "h08": {
@@ -4332,7 +4784,9 @@
    "gte+2xisri+dictionnaire": 1,
    "bgem3": null,
    "bgem3+2xisri+dictionnaire": 3,
-   "e5s+e5b+gte+bgem3": null,
+   "qwen": null,
+   "qwen+2xisri+dictionnaire": 4,
+   "e5s+e5b+gte+bgem3+qwen": null,
    "gte+2xisri+dico, silence": 1
   }
  }

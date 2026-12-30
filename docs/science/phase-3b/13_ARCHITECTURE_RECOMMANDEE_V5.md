@@ -3,7 +3,7 @@
 ## Les sept réponses
 1. **Quelle technologie améliore réellement la recherche ?** La recherche par le sens, quand la question arrive brute : **59 % avec BGE-M3**, contre 10 % pour notre moteur. Avec les termes arabes de l'IA, mots et racines **sans seuil** font presque aussi bien, gratuitement (10 contre 11 sur 14, quatre questions).
 2. **Quel composant aide à comprendre un concept inconnu ?** L'IA. Elle nomme en arabe ce que le dictionnaire ignore. Ensuite le sens : 13 sujets inconnus sur 23 avec BGE-M3, contre 1.
-3. **Quelle technologie est inutile ?** Les lemmes CAMeL (pas mieux que les racines, base sous GPL v2), les reclasseurs essayés (ils dégradent), la suite exacte, le graphe et la limite par livre dans la recherche. Le dictionnaire, ajouté au meilleur modèle de sens, le dégrade (59 → 50 %).
+3. **Quelle technologie est inutile ?** Les lemmes CAMeL (pas mieux que les racines, base sous GPL v2), les reclasseurs essayés (aucun gain net). Qwen3 en 8 bits est faible, mais sa forme complète n'a pas été essayée, la suite exacte, le graphe et la limite par livre dans la recherche. Le dictionnaire, ajouté au meilleur modèle de sens, le dégrade (59 → 50 %).
 4. **Garder BM25 ?** Oui, sans son seuil. Il est rapide, explicable, gratuit, et bon dès que la demande est en arabe. Seul, il ne suffit pas.
 5. **Un fournisseur d'embeddings externe est-il nécessaire ?** Non. Des modèles libres tournent sur un simple processeur, sans envoyer un livre à personne.
 6. **Un deuxième LLM justifie-t-il une expérimentation ?** Pas maintenant. Les fautes vues viennent de la recherche et de notre contrôle, pas de l'intelligence de l'IA. Aucun deuxième modèle n'a été essayé : on ne peut rien en dire de plus.
