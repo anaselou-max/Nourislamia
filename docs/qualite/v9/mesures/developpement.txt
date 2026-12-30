@@ -1,0 +1,38 @@
+sans note Q01 mabsut/30:28
+sans note Q03 mughni/8:14
+sans note Q03 mughni/8:56
+sans note Q15 mughni/13:159
+sans note Q15 malik/1337
+sans note Q12 bidayamujtahid/6:32
+sans note Q12 umm/4:22
+sans note Q12 mughni/13:332
+A moteur 4C                             490 passages | hors sujet ou risqués 221 (45.1 %) dont H,I 24 | redondants 37 | A 51/51 B 30/30 D 28/28 C 86/86 E 36/36 | précision 47 % | ~239 k jetons
+B sous-questions strictes               270 passages | hors sujet ou risqués 69 (25.6 %) dont H,I 14 | redondants 28 | A 41/51 B 23/30 D 21/28 C 70/86 E 17/36 | précision 64 % | ~145 k jetons
+C fonction documentaire                 382 passages | hors sujet ou risqués 131 (34.3 %) dont H,I 21 | redondants 33 | A 51/51 B 30/30 D 27/28 C 79/86 E 30/36 | précision 57 % | ~193 k jetons
+D voisins contrôlés                     433 passages | hors sujet ou risqués 173 (40.0 %) dont H,I 23 | redondants 33 | A 51/51 B 30/30 D 27/28 C 83/86 E 35/36 | précision 52 % | ~216 k jetons
+E = C + réponses et exceptions liées    393 passages | hors sujet ou risqués 140 (35.6 %) dont H,I 23 | redondants 33 | A 51/51 B 30/30 D 27/28 C 81/86 E 30/36 | précision 56 % | ~199 k jetons
+F second commentaire s’il répond        482 passages | hors sujet ou risqués 221 (45.9 %) dont H,I 24 | redondants 29 | A 51/51 B 30/30 D 28/28 C 86/86 E 36/36 | précision 48 % | ~234 k jetons
+G moteur 4D (E + F)                     385 passages | hors sujet ou risqués 140 (36.4 %) dont H,I 23 | redondants 25 | A 51/51 B 30/30 D 27/28 C 81/86 E 30/36 | précision 57 % | ~194 k jetons
+H = G + modèle libre, seuil -6          329 passages | hors sujet ou risqués 106 (32.2 %) dont H,I 19 | redondants 21 | A 49/51 B 29/30 D 23/28 C 78/86 E 22/36 | précision 61 % | ~171 k jetons
+H = G + modèle libre, seuil -4          256 passages | hors sujet ou risqués 57 (22.3 %) dont H,I 12 | redondants 21 | A 46/51 B 26/30 D 19/28 C 69/86 E 17/36 | précision 69 % | ~132 k jetons
+H = G + modèle libre, seuil -2          166 passages | hors sujet ou risqués 20 (12.0 %) dont H,I 4 | redondants 18 | A 34/51 B 15/30 D 14/28 C 54/86 E 11/36 | précision 77 % | ~86 k jetons
+  rôle preuve                                  166 passages | hors sujet ou risqués 37 (22.3 %) dont H,I 7 | redondants 6 | A 40/51 B 21/30 D 17/28 C 28/86 E 16/36 | précision 73 % | ~90 k jetons
+  rôle limite ou avis opposé                    17 passages | hors sujet ou risqués 9 (52.9 %) dont H,I 1 | redondants 2 | A 0/51 B 2/30 D 1/28 C 3/86 E 0/36 | précision 35 % | ~7 k jetons
+  rôle définition                                4 passages | hors sujet ou risqués 2 (50.0 %) dont H,I 1 | redondants 0 | A 0/51 B 0/30 D 2/28 C 0/86 E 0/36 | précision 50 % | ~2 k jetons
+  rôle suite d’un passage                       86 passages | hors sujet ou risqués 46 (53.5 %) dont H,I 8 | redondants 2 | A 5/51 B 5/30 D 6/28 C 15/86 E 7/36 | précision 44 % | ~43 k jetons
+  rôle appoint                                  64 passages | hors sujet ou risqués 46 (71.9 %) dont H,I 6 | redondants 1 | A 3/51 B 1/30 D 1/28 C 7/86 E 5/36 | précision 27 % | ~26 k jetons
+  rôle commentaire                              48 passages | hors sujet ou risqués 0 (0.0 %) dont H,I 0 | redondants 14 | A 3/51 B 1/30 D 0/28 C 28/86 E 2/36 | précision 71 % | ~26 k jetons
+Q03 34 → 32, mauvais 11 → 9, A+B 9/9, D 4/4, 3710 ms
+Q15 50 → 40, mauvais 16 → 13, A+B 8/8, D 5/6, 4477 ms
+Q04 47 → 41, mauvais 27 → 21, A+B 10/10, D 2/2, 2651 ms
+Q01 38 → 28, mauvais 28 → 18, A+B 4/4, D 0/0, 2686 ms
+Q05 45 → 39, mauvais 15 → 13, A+B 6/6, D 1/1, 2622 ms
+Q12 66 → 53, mauvais 23 → 14, A+B 6/6, D 9/9, 3918 ms
+Q14 42 → 37, mauvais 13 → 10, A+B 4/4, D 4/4, 2253 ms
+Q13 26 → 16, mauvais 11 → 2, A+B 2/2, D 0/0, 1888 ms
+D1 28 → 26, mauvais 10 → 9, A+B 11/11, D 0/0, 2332 ms
+D2 27 → 26, mauvais 14 → 13, A+B 7/7, D 0/0, 1626 ms
+D3 18 → 17, mauvais 6 → 5, A+B 5/5, D 0/0, 946 ms
+D4 33 → 27, mauvais 17 → 11, A+B 9/9, D 2/2, 2022 ms
+D5 36 → 3, mauvais 30 → 2, A+B 0/0, D 0/0, 1306 ms
+perdus A, B ou D : Q15 bidayamujtahid/11:43 D
