@@ -7,6 +7,8 @@ export const phase2 = () => process.env.NOUR_PHASE2 === '1' && process.env.VERCE
 // Recherche fondue (_hybride.js) : jusqu'à deux passages de plus par sous-question. Version d'essai seulement ; jamais essayée avec la vraie IA.
 export const fondue = () => phase2() && process.env.NOUR_HYBRIDE === '1';
 export const planifie = () => phase2() && process.env.NOUR_PLAN === '1';
+// Plan complet mesuré en phase 3C (architecture D : plan, puis mots) : un appel à part, relié à la rédaction en phase 4A. Version d'essai seulement.
+export const planComplet = () => phase2() && process.env.NOUR_PLAN === 'complet';
 // Appels à l'IA au plus, seconde lecture et correction comprises
 export const NIVEAUX = { 1: { appels: 2, effort: 'low' }, 2: { appels: 3, effort: 'medium' }, 3: { appels: 5, effort: 'high' } };
 // Niveau 1 : la question donne elle-même sa référence, la recherche se fait sans IA. Rend le plan, ou rien.

@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-30",
+ "note": "Figé et poussé avant le premier appel payant. Le moteur, les consignes, les corpus et les réglages ne changent plus jusqu'à la dernière des 20 réponses.",
+ "moteur": "architecture D de la phase 3C : plan complet de l'IA (un appel à part), recherche par mots BM25 sans seuil, puis le moteur documentaire et le vérificateur existants",
+ "changement_avant_gel": "Le planificateur mesuré en 3C n'était pas relié à la rédaction. Il l'a été dans ce commit, comme le recommandait le document 13 de la phase 3C. La personne qui l'a relié (une IA) avait déjà lu les 20 questions : aucun réglage, mot ou règle n'en vient, mais l'indépendance n'est pas parfaite.",
+ "modele": "claude-sonnet-5-6 (un seul modèle, sans secours pendant l'essai)",
+ "parametres": { "redaction_max_jetons": 16000, "effort_analyse_et_plan": "low", "effort_relecture": "medium", "plan_max_jetons": 1500, "appels_max": "4 au niveau 2, 6 au niveau 3, plan compris" },
+ "reglages_essai": { "NOUR_PHASE2": "1", "NOUR_PLAN": "complet", "NOUR_ESSAI": "phase-4a" },
+ "eteints": ["BGE-M3 (NOUR_SENS)", "recherche fondue (NOUR_HYBRIDE)", "correction ciblée (NOUR_CORRECTION)", "contrôle logique", "graphe : non relié aux réponses"],
+ "recherche": { "passages_du_plan_transmis": 6, "recherches_du_plan_max": 24, "fusion": "poids / (60 + rang)", "seuil_du_moteur": 0.42, "texte_total_max": 26000, "livres": ["malik", "nukhba", "ibnsalah", "bidayamujtahid"], "livres_d_ecole_si_comparaison": ["mughni", "mabsut", "umm"], "tafsirs": "ceux dont le droit de transmission à l'IA est établi" },
+ "versions": { "consignes": "v4a-2026-12-30", "index_des_livres": 3, "empreintes_des_corpus": "relevées par la version d'essai avant le premier appel : essais/essai-4a.json.prealable.json" },
+ "langues": "20 langues d'interface ; 19 questions posées en français, Q18 en arabe",
+ "deroulement": "une question à la fois, une conversation neuve à chaque fois, chaque question posée une seule fois. Une panne technique est notée comme telle ; la question n'est reposée que si aucun texte n'a été rendu.",
+ "budget": "6 $ au plus ; 1 $ au plus par question ; un coût non rendu compte pour son maximum et tout s'arrête",
+ "notation": "grille sur 100 dans questions.json, par une IA, après lecture de chaque phrase face à son passage. Un critère sans objet est marqué N/A et la note est ramenée à 100. Une faute critique donne « ÉCHEC CRITIQUE » quelle que soit la note.",
+ "limite": "Le modèle qui répond, celui qui relit et celui qui note sont de la même famille."
+}

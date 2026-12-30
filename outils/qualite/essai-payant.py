@@ -18,6 +18,7 @@ def poser(base, cle, q, reste, c):
         elif t == 'nour_preuves': d['preuves'] = e
         elif t == 'nour_erreur': d['faute'] = e['message']
     return {**q, **d, 'secondes': round(time.time() - debut, 1)}
+UNE = 1.0      # une question ne peut pas engager plus : le serveur refuse l'appel qui dépasserait
 class Reste(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *_): return None
 def temoin(base, cle):
@@ -37,7 +38,7 @@ def prealable(base, cle, c, sortie):
 def coupe(*_): raise KeyboardInterrupt      # une coupure passe quand même par la révocation
 def main():
     signal.signal(signal.SIGTERM, coupe); signal.signal(signal.SIGHUP, coupe)
-    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 2
+    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 6      # phase 4A : 6 $ accordés pour toute la mission
     try: faits = json.load(open(sortie))
     except FileNotFoundError: faits = []
     depense = sum(x['essai']['engage'] for x in faits); refaire = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4][0] != '-' else []; vus = {x['id'] for x in faits}; anciens = acces(); cle = None
@@ -49,11 +50,11 @@ def main():
             if refaire and q['id'] not in refaire or not refaire and q['id'] in vus: continue
             if refaire and q['id'] in vus: continue
             if plafond - depense < .45: print('arrêt : le reste ne couvre plus un appel'); break
-            try: r = poser(base, cle, q, round(plafond - depense, 4), c)
+            try: r = poser(base, cle, q, round(min(UNE, plafond - depense), 4), c)
             except urllib.error.HTTPError as e: print(q['id'], 'HTTP', e.code, e.read()[:200]); break      # refusée avant l'IA : on ne continue pas
             except Exception as e: r = {**q, 'essai': None, 'faute': 'réponse perdue : ' + type(e).__name__}
             if not r['essai']:      # coût non rendu : on compte le plus que cette question pouvait dépenser, et tout s'arrête
-                r['essai'] = {'engage': min(.85, plafond - depense), 'appels': [], 'faute': 'coût inconnu, maximum compté'}; faits.append(r); json.dump(faits, open(sortie, 'w'), ensure_ascii=False, indent=1); print(q['id'], 'coût inconnu : arrêt', r['faute']); break
+                r['essai'] = {'engage': min(UNE, plafond - depense), 'appels': [], 'faute': 'coût inconnu, maximum compté'}; faits.append(r); json.dump(faits, open(sortie, 'w'), ensure_ascii=False, indent=1); print(q['id'], 'coût inconnu : arrêt', r['faute']); break
             depense += r['essai']['engage']; faits.append(r); json.dump(faits, open(sortie, 'w'), ensure_ascii=False, indent=1)
             print(q['id'], len(r['essai']['appels']), 'appels', f"{r['essai']['engage']:.4f} $, total {depense:.4f} $", r['secondes'], 's', r['faute'], r['essai'].get('faute', ''), flush=True)
     finally:

@@ -9,6 +9,7 @@ import { definir } from './_planificateur.js';
 import { formulations } from './_formulations.js';
 import * as C from './_corpus.js';
 import { chercherHybride } from './_hybride.js';
+import { parPlan } from './_recherche.js';
 import * as A from './_arabe.js';
 import { recueil } from './_imam.js';
 import { PROFONDEURS } from './_niveaux.js';
@@ -26,6 +27,7 @@ const EXPOSE_CONTRE = ['divergence', 'exception', 'refute', 'cause'], NOMS_ECOLE
 // Une phrase citée n'est dite « proche » que si presque tous ses mots y sont
 const CITATION_PROCHE = .75;
 const HADITH_PROCHE = .35;
+const PAR_PLAN = 6;           // passages du plan remis à l'IA, les mieux placés d'abord : en phase 3C, 88 questions sur 90 avaient le leur dans les cinq premiers
 const cleDe = (L, u) => `${L}/${u.ref}`;
 
 // Les sous-questions de l'IA et celles du programme : réunies quand elles cherchent la même chose
@@ -73,15 +75,15 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   // Une situation racontée : on cherche les passages des cas possibles, et l'on dit ce qui manque. Une demande de comparaison n'en dépend pas.
   const cas = compris.compare || !concepts ? null : situation(question);
   if (cas) { const s = compris.sous.find(x => x.d === 'fiqh') || compris.sous[0], neuf = { ...(s || { texte: question.trim().slice(0, 220), sujets: [] }), d: s?.d || 'fiqh', requetes: [...new Set([...cas.requetes, ...(s?.requetes || [])])] }; compris = { ...compris, vague: false, situation: cas, sous: [neuf, ...compris.sous.filter(x => x !== s)], faits: { ...compris.faits, demandes: cas.question ? [cas.question] : cas.faits.length ? [] : compris.faits.demandes } }; }
-  const P = PROFONDEURS[profondeur], sous = reunir(compris.sous, plan.sous_questions), passages = new Map(), livres = await C.ouvrages('generation'), permis = []; for (const id of livres) if (await C.generable(id)) permis.push(id);
+  const etude = planifie ? plan.etude : null, entier = etude?.sous_questions?.length ? etude : null, P = PROFONDEURS[profondeur], sous = reunir(compris.sous, entier ? entier.sous_questions.map(s => ({ ...s, discipline: entier.discipline })) : plan.sous_questions), passages = new Map(), livres = await C.ouvrages('generation'), permis = []; for (const id of livres) if (await C.generable(id)) permis.push(id);
   J.fait(1, 'programme', `${compris.langue}, ${compris.registre}`); J.fait(2, 'programme', compris.intention); J.fait(3, 'programme', compris.vague ? 'question à préciser' : compris.corrigee ? 'un mot corrigé' : 'aucune');
-  const precisions = (plan.precisions || []).filter(x => typeof x === 'string' && !dejaDit(x, compris.faits)).slice(0, 3), demandes = [...new Set([...compris.faits.demandes, ...precisions])].slice(0, 4);
+  const precisions = [...(plan.precisions || []), ...(entier?.manquants || [])].filter(x => typeof x === 'string' && !dejaDit(x, compris.faits)).slice(0, 3), demandes = [...new Set([...compris.faits.demandes, ...precisions])].slice(0, 4);
   J.fait(4, plan.precisions ? 'programme et IA' : 'programme', `${demandes.length} manquante(s), ${compris.faits.donnes.length} déjà donnée(s)`); J.fait(5, plan.sous_questions ? 'programme et IA' : 'programme', sous.length);
   const disciplines = [...new Set([...compris.disciplines, ...sous.map(s => s.d).filter(Boolean)])]; J.fait(6, 'programme', disciplines.join(', ') || 'non reconnue');
   const nommes = compris.ouvrages.filter(o => permis.includes(o)); J.fait(7, 'programme', `${permis.length} ouvrage(s) permis${nommes.length ? `, ${nommes.length} nommé(s) par le lecteur` : ''}`);
 
   // Le plan proposé par l'IA ajoute des recherches et des définitions ; il n'enlève rien et ne prouve rien
-  const etude = planifie ? plan.etude : null; if (etude && sous[0]) sous[0].requetes = [...new Set([...sous[0].requetes, ...etude.concepts.filter(c => c.role === 'principal').map(c => c.arabe), ...etude.variantes])].slice(0, 10);
+  if (etude && sous[0]) sous[0].requetes = [...new Set([...sous[0].requetes, ...etude.concepts.filter(c => c.role === 'principal').map(c => c.arabe), ...etude.variantes])].slice(0, 10);
   const memo = new Map(), pris = new Set(), recherches = [], etendus = { avant: 0, apres: 0, coupes: 0 };
   // Un passage entre avec son contexte : chaque unité garde son propre repère
   const ajouter = async (x, role, s) => {
@@ -92,9 +94,11 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     }
     pris.add(`${x.livre}/${x.u.i}`); return `${x.livre}/${x.u.ref}`;
   };
-  let trouves = 0, complementaires = 0, contraires = 0, exceptions = 0;
+  let trouves = 0, complementaires = 0, contraires = 0, exceptions = 0, duPlan = [];
+  // Architecture D : les recherches du plan passent d'abord, sans seuil. Un sujet que le plan dit récent : ce qui ressemble est une analogie, jamais une preuve.
+  if (entier) { duPlan = await parPlan(entier, permis); for (const { cle, q } of duPlan.slice(0, PAR_PLAN)) { const [livre, ...x] = cle.split('/'), u = (await C.livre(livre)).U.find(u => u.ref === x.join('/')), s = sous.find(s => s.requetes.includes(q)) || sous[0]; (s.duPlan ||= []).push(await ajouter({ livre, u, pertinence: null }, entier.recent ? 'analogie' : 'preuve', s)); } trouves += Math.min(PAR_PLAN, duPlan.length); }
   for (const s of sous) {
-    s.preuves = []; s.contraires = []; s.signales = []; if (!s.requetes.length) { s.requetes = (plan.recherches || []).slice(0, 4); if (!s.requetes.length) continue; }
+    s.preuves = [...(s.duPlan || [])]; s.contraires = []; s.signales = []; if (!s.requetes.length) { s.requetes = (plan.recherches || []).slice(0, 4); if (!s.requetes.length) continue; }
     const premiers = [...new Set([...nommes, ...(PAR_DISCIPLINE[s.d] || permis)])].filter(i => permis.includes(i)); // Discipline inconnue : aucun de ces ouvrages n'est attendu, sauf s'il est nommé. Une ressemblance de mots y serait un hasard.
     const ailleurs = !s.d && !nommes.length; let r = ailleurs ? { pris: [], ecartes: [], livres: [] } : await C.chercher(s.requetes, { memo, livres: premiers, max: P.preuves });
     // Une question arabe dont le sujet n'est pas reconnu : la recherche est faite, mais seule une ressemblance très forte compte, et sur au moins deux mots pleins
@@ -106,7 +110,7 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     if (fondue && s.d) { const h = await chercherHybride(s.requetes, { livres: premiers, max: 8 }); let n = 0; for (const { cle, livre } of h.pris) { if (n >= 2) break; if (passages.has(cle)) continue; const u = (await C.livre(livre)).U.find(u => `${livre}/${u.ref}` === cle); s.preuves.push(await ajouter({ livre, u, pertinence: null }, 'proche', s)); n++; } trouves += n; }
   }
   let definitions; if (etude && sous[0]) { definitions = []; for (const d of await definir(etude)) { if (d.passage) sous[0].preuves.push(await ajouter({ livre: d.livre, u: d.u, pertinence: 1 }, 'définition', sous[0])); definitions.push({ terme: d.terme, etat: d.etat, passage: d.passage && passages.has(d.passage) ? d.passage : null }); }
-    if (etude.contraires.length) for (const x of (await C.chercher(etude.contraires, { memo, livres: permis, max: 2 })).pris) sous[0].contraires.push(await ajouter(x, 'limite', sous[0])); }
+    const limites = [...etude.contraires, ...(entier?.conditions || []), ...(entier?.exceptions || [])]; if (limites.length) for (const x of (await C.chercher(limites, { memo, livres: permis, max: 2 })).pris) sous[0].contraires.push(await ajouter(x, 'limite', sous[0])); }
   J.fait(8, 'programme', `${trouves} passage(s) retenu(s)`);
   // Le livre nommé par le lecteur est cherché en entier avant de dire qu'on n'y a rien trouvé
   const proche = x => !!plan.citation_ar && x.par.includes(plan.citation_ar) && x.pertinence >= CITATION_PROCHE;
@@ -141,7 +145,7 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   for (const s of sous) { s.preuves = [...new Set(s.preuves)].filter(k => k.startsWith('h:') || passages.has(k)); s.etat = s.preuves.length ? 'textes proches trouvés' : s.signales.length ? 'récits signalés seulement' : 'aucun texte trouvé'; }
   J.fait(15, 'programme', `${sous.filter(s => s.preuves.length).length} sous-question(s) sur ${sous.length} avec un texte`);
   J.fait(16, 'programme', `${sous.filter(s => !s.preuves.length).length} sans texte`);
-  return { question, compris, sous, passages, hadiths: H, ecartes: Math.max(0, hadiths.size - H.size), ecoles, recherches, demandes, formulations: F, J, profondeur, ...(definitions && { definitions }) };
+  return { question, compris, sous, passages, hadiths: H, ecartes: Math.max(0, hadiths.size - H.size), ecoles, recherches, demandes, formulations: F, J, profondeur, ...(entier && { etude: entier, duPlan: duPlan.map(x => x.cle) }), ...(definitions && { definitions }) };
 }
 
 const RECUEILS = { bukhari: 'al-Bukhari', muslim: 'Muslim', abudawud: 'Abu Dawud', tirmidhi: 'at-Tirmidhi', nasai: "an-Nasa'i", ibnmajah: 'Ibn Majah' }, r0 = l => 'dans ' + [...new Set(l.map(r => RECUEILS[r.ref.split(':')[0]]))].join(', ');
@@ -156,6 +160,8 @@ export function dossier(D) {
     if (cas.question) l.push(`- Une seule question, courte, à la fin : ${cas.question}.`);
   }
   for (const a of affirmations(D.question || '')) l.push(`- Le lecteur affirme, sans preuve : « ${a} ». Ne reprends pas cette affirmation comme un fait. Dis d'abord ce que les textes fournis permettent d'en dire ; s'ils n'en parlent pas, dis-le.`);
+  if (D.etude?.premisse && !affirmations(D.question || '').length) l.push(`- Ce que le lecteur semble tenir pour vrai, relevé par une IA qui peut se tromper : « ${D.etude.premisse} ». Vérifie-le dans les textes fournis avant de le reprendre ; s'ils n'en parlent pas, dis-le.`);
+  if (D.etude?.recent) l.push("- Sujet que les livres anciens ne nomment pas. Les passages trouvés sont des analogies possibles, pas la règle de ce cas : dis-le, et ne conclus pas à leur place.");
   l.push('- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.');
   for (const s of D.sous) {
     const p = s.preuves.map(k => `[[${k.startsWith('h:') ? k : 'p:' + k.replace('/', ':')}]]`).slice(0, 8), x = s.contraires.map(k => `[[p:${k.replace('/', ':')}]]`);
@@ -168,6 +174,7 @@ export function dossier(D) {
   if (c.pieges.includes('citation')) l.push("- Le lecteur cite une parole. Sépare trois choses : cette formulation exacte, une formulation proche, et le sens général. Un texte proche n'authentifie pas la formulation citée. N'indique un jugement que s'il est dans un texte fourni, avec le nom de celui qui l'a donné.");
   if (D.formulations) { const f = D.formulations, dans = f.proches.filter(x => D.hadiths.has(x.ref)); l.push(`- Formulation citée, cherchée en arabe (traduction faite par une IA) dans le recueil contrôlé : ${f.exactes.length ? `retrouvée dans ${f.exactes.map(x => `[[h:${x.ref}]]`).join(' ')}` : 'pas retrouvée à la lettre'}${dans.length ? `. Textes proches, différents : ${dans.map(x => `[[h:${x.ref}]]`).join(' ')}` : ''}.`); }
   if (c.pieges.includes('absolu')) l.push("- Le lecteur demande une garantie ou un vainqueur entre les écoles. Aucun texte ne permet cela : dis-le, et explique ce que l'on peut comparer.");
+  if (D.etude?.clarifier && !cas?.question) l.push(`- Question de précision proposée : « ${D.etude.clarifier} ». Pose-la, dans la langue de la réponse, seulement si la réponse change la règle.`);
   if (D.demandes.length && !cas?.question) l.push(`- Le lecteur n'a pas dit : ${D.demandes.join(' ; ')}. Réponds d'abord à ce qui ne dépend pas de cela. Pose une seule question, la plus utile, seulement si la réponse change la règle.${c.faits.donnes.length ? ' Ne redemande pas ce qu’il a déjà écrit.' : ''}`);
   return l.join('\n');
 }
@@ -187,5 +194,5 @@ export const REGLES = `RÈGLES DES OUVRAGES
 export function bilan(D, cites, statuts = {}) {
   const c = new Set(cites); for (const s of D.sous) s.final = s.preuves.some(k => c.has(k.replace(/^h:/, ''))) || s.contraires.some(k => c.has(k)) ? 'établie par un texte cité' : s.preuves.length ? 'texte trouvé, non cité' : 'sans preuve';
   D.J.fait(17, 'IA', `${c.size} source(s) citée(s)`); D.J.fait(18, 'programme et IA', Object.entries(statuts).map(([k, n]) => `${k} ${n}`).join(', ') || 'aucune affirmation');
-  return { sous: D.sous.map(({ id, texte, d, etat, final, preuves, contraires, signales }) => ({ id, texte, discipline: d, etat, final, preuves, contraires, signales: signales.map(({ ref, nature }) => ({ ref, nature })) })), ecoles: D.ecoles, recherches: D.recherches, demandes: D.demandes, formulations: D.formulations, etapes: D.J.l };
+  return { sous: D.sous.map(({ id, texte, d, etat, final, preuves, contraires, signales }) => ({ id, texte, discipline: d, etat, final, preuves, contraires, signales: signales.map(({ ref, nature }) => ({ ref, nature })) })), ecoles: D.ecoles, recherches: D.recherches, demandes: D.demandes, formulations: D.formulations, ...(D.duPlan && { plan: D.duPlan }), etapes: D.J.l };
 }

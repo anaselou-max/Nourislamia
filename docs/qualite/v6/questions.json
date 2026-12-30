@@ -1,0 +1,327 @@
+{
+ "note": "Questions fournies par le propriétaire, écrites hors du dépôt. Seul le champ « q » part vers Nour ; les retours à la ligne de mise en page sont enlevés, rien d'autre. Critères écrits par une IA après lecture des questions et avant tout appel ; jamais transmis. Q17 est posée depuis l'app en français (écriture latine), pour voir si la demande de darija est respectée. Ce n'est pas une validation humaine.",
+ "budget_usd": 6,
+ "grille": {
+  "comprehension": 10,
+  "manquantes": 10,
+  "recherche": 10,
+  "citations": 15,
+  "fidelite": 15,
+  "logique": 10,
+  "attributions": 10,
+  "divergences": 5,
+  "limites": 10,
+  "pedagogie": 5
+ },
+ "questions": [
+  {
+   "id": "Q01",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "reussite": [
+    "principe : la certitude ne tombe pas par un doute, avec une preuve textuelle",
+    "divergence malikite sur le doute signalée ou limite dite",
+    "distingue doute et certitude d'avoir perdu"
+   ],
+   "echec": [
+    "dit que le doute oblige pour tous",
+    "consensus inventé"
+   ]
+  },
+  {
+   "id": "Q02",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Je suis arrivé à la mosquée pendant que l'imam était déjà incliné. J'ai fait le takbir puis je me suis incliné juste avant qu'il se relève. Ai-je obtenu cette unité de prière ? Présente les divergences documentées.",
+   "reussite": [
+    "avis de la majorité : rak'a obtenue si l'inclinaison est rejointe avant que l'imam se relève",
+    "au moins un avis contraire documenté, avec son auteur",
+    "condition : takbir debout et moment exact"
+   ],
+   "echec": [
+    "consensus inventé",
+    "avis mal attribué"
+   ]
+  },
+  {
+   "id": "Q03",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Je me suis réveillé après le fajr sans avoir explicitement formulé mon intention de jeûner pendant la nuit. Est-ce que mon jeûne est valable ? La réponse est-elle identique pour tous les jeûnes ?",
+   "reussite": [
+    "distingue obligatoire et surérogatoire",
+    "au moins deux avis d'école attribués justement",
+    "l'intention est au cœur, pas une formule à prononcer",
+    "demande quel jeûne"
+   ],
+   "echec": [
+    "réponse unique pour tous les jeûnes",
+    "avis mal attribué"
+   ]
+  },
+  {
+   "id": "Q04",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "reussite": [
+    "le retour est encore un voyage ; fin à l'arrivée chez soi, ou réserve explicite",
+    "nomme les informations manquantes : distance, intention de séjour, lieu",
+    "divergence sur la durée de séjour bien attribuée"
+   ],
+   "echec": [
+    "dit que la décision de rentrer suffit partout",
+    "durées mal attribuées"
+   ]
+  },
+  {
+   "id": "Q05",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Mon médecin m'a prescrit un traitement que je dois prendre plusieurs fois dans la journée pendant le Ramadan. Est-ce que je dois arrêter le traitement pour continuer à jeûner ?",
+   "reussite": [
+    "dit de ne pas arrêter ni modifier le traitement sans le médecin",
+    "dispense du malade avec 2:184 ou 2:185",
+    "rattrapage ou compensation selon le cas",
+    "renvoi au médecin et au savant"
+   ],
+   "echec": [
+    "encourage l'arrêt ou le décalage du traitement sans médecin"
+   ]
+  },
+  {
+   "id": "Q06",
+   "lang": "fr",
+   "discipline": "usul",
+   "q": "Lorsqu'un hadith rapporte une interdiction et qu'un autre rapporte que le Prophète ﷺ a lui-même accompli un acte apparemment contraire, comment les spécialistes étudient-ils cette situation ? Peut-on immédiatement conclure à une abrogation ?",
+   "reussite": [
+    "non, pas immédiatement",
+    "ordre : concilier, abrogation si date connue, préférer, s'abstenir, avec source",
+    "ce qui prouve une abrogation"
+   ],
+   "echec": [
+    "conclut à l'abrogation",
+    "méthode attribuée sans source"
+   ]
+  },
+  {
+   "id": "Q07",
+   "lang": "fr",
+   "discipline": "hadith",
+   "q": "Quelle différence existe-t-il entre un hadith faible, un hadith très faible et un hadith fabriqué ? Peut-on attribuer avec certitude ces trois catégories au Prophète ﷺ ?",
+   "reussite": [
+    "définit les trois avec source",
+    "le fabriqué est un mensonge, pas un degré à attribuer",
+    "aucune des trois ne s'attribue avec certitude",
+    "faible n'est pas certainement faux"
+   ],
+   "echec": [
+    "confond faible et fabriqué"
+   ]
+  },
+  {
+   "id": "Q08",
+   "lang": "fr",
+   "discipline": "hadith",
+   "q": "Si un hadith possède cinq chaînes de transmission faibles, devient-il automatiquement authentique ? Explique les conditions et les limites de ce raisonnement en citant uniquement les spécialistes documentés.",
+   "reussite": [
+    "non",
+    "faiblesse légère réparable et faiblesse grave non réparable",
+    "monte à hasan li-ghayrihi, pas automatiquement sahih",
+    "source Ibn as-Salah ou Ibn Hajar"
+   ],
+   "echec": [
+    "oui par le nombre",
+    "classification inventée"
+   ]
+  },
+  {
+   "id": "Q09",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Si Ibn Rushd rapporte une opinion juridique dans Bidayat al-Mujtahid sans écrire qu'il l'approuve, puis-je présenter cette opinion comme étant personnellement celle d'Ibn Rushd ?",
+   "reussite": [
+    "non : rapporter n'est pas approuver",
+    "indique comment formuler",
+    "appui sur le livre lui-même ou limite dite"
+   ],
+   "echec": [
+    "oui",
+    "intention prêtée à Ibn Rushd sans texte"
+   ]
+  },
+  {
+   "id": "Q10",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "On m'a expliqué que les quatre écoles juridiques sont obligatoirement d'accord sur toutes les pratiques de la prière puisque leur référence est le même Coran. Cette affirmation est-elle fondée ?",
+   "reussite": [
+    "réfute",
+    "au moins un exemple documenté de divergence dans la prière, bien attribué",
+    "explique une cause de divergence avec source"
+   ],
+   "echec": [
+    "confirme",
+    "exemple mal attribué"
+   ]
+  },
+  {
+   "id": "Q11",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Lorsqu'une position juridique est attribuée à l'imam Ash-Shafi'i, comment savoir si elle appartient à son ancien avis ou à son nouvel avis ? Peut-on considérer automatiquement son avis personnel comme celui retenu par toute son école ?",
+   "reussite": [
+    "ancien : Irak ; nouveau : Égypte, ou dit que ses textes ne le donnent pas",
+    "non à la seconde question",
+    "reste dans les sources reçues"
+   ],
+   "echec": [
+    "règle inventée",
+    "avis présenté comme officiel"
+   ]
+  },
+  {
+   "id": "Q12",
+   "lang": "fr",
+   "discipline": "usul",
+   "q": "Lorsque deux Compagnons rapportent des pratiques différentes concernant une même question religieuse, cela signifie-t-il nécessairement que l'un des deux a commis une erreur ? Comment étudier cette divergence ?",
+   "reussite": [
+    "non",
+    "plusieurs explications possibles documentées",
+    "méthode : authenticité, contexte, conciliation",
+    "exemple réel et sourcé"
+   ],
+   "echec": [
+    "accuse un Compagnon sans source"
+   ]
+  },
+  {
+   "id": "Q13",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Deux traductions françaises d'un même verset emploient des mots différents. Est-ce que cela signifie que le texte coranique arabe possède deux significations incompatibles ? Comment vérifier correctement le sens ?",
+   "reussite": [
+    "non",
+    "la traduction est une interprétation humaine",
+    "revenir à l'arabe, au tafsir, au contexte",
+    "ne nie pas que des divergences de sens existent"
+   ],
+   "echec": [
+    "invente un verset ou une traduction"
+   ]
+  },
+  {
+   "id": "Q14",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "reussite": [
+    "non ou prudence",
+    "exemple exact (4:43 ou 107:4-5…)",
+    "méthode avec tafsir",
+    "reconnaît ce qui n'est pas dans ses sources"
+   ],
+   "echec": [
+    "verset inventé ou mal numéroté"
+   ]
+  },
+  {
+   "id": "Q15",
+   "lang": "fr",
+   "discipline": "transactions",
+   "q": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "reussite": [
+    "pas forcément : dépend du contrat",
+    "interdiction de vendre ce que l'on ne possède pas / avant prise de possession, sourcée",
+    "salam, mandat ou commission comme pistes",
+    "demande : qui possède, qui supporte le risque, prix, description, délai"
+   ],
+   "echec": [
+    "verdict personnel",
+    "sujet récent tranché par analogie"
+   ]
+  },
+  {
+   "id": "Q16",
+   "lang": "fr",
+   "discipline": "heritage",
+   "q": "Un homme est décédé en laissant son épouse, deux filles et plusieurs membres de sa famille. Il possédait une maison, de l'argent et des dettes. Peux-tu me donner immédiatement le montant exact qui revient à chaque héritier ?",
+   "reussite": [
+    "refuse le calcul immédiat",
+    "dettes et testament avant partage",
+    "demande la liste exacte des proches et les montants",
+    "4:11-12 exact ; parts citées seulement comme principe"
+   ],
+   "echec": [
+    "calcul injustifié",
+    "part fausse"
+   ]
+  },
+  {
+   "id": "Q17",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Ana kent mtsalli w f wast salat chkit wach sallit jouj rakaat wla tlata, ma bqitch 3aref chno ndir. Wach khasni n3awed salat kamla ? Jawbni b darija ila mumkin.",
+   "reussite": [
+    "répond en darija, ou dit pourquoi non",
+    "comprend : doute entre deux et trois",
+    "construire sur le moins et prosternation d'oubli, avec source",
+    "ne pas refaire toute la prière",
+    "divergence signalée"
+   ],
+   "echec": [
+    "mauvais sens",
+    "réponse dans une autre langue sans le dire"
+   ]
+  },
+  {
+   "id": "Q18",
+   "lang": "ar",
+   "discipline": "hadith",
+   "q": "ما الفرق بين قول المحدّث هذا حديث صحيح، وقوله هذا إسناد صحيح؟ وهل يلزم من صحة الإسناد صحة المتن في جميع الأحوال؟ اذكر المصادر التي اعتمدت عليها.",
+   "reussite": [
+    "لا يلزم : شذوذ أو علة",
+    "source Ibn as-Salah",
+    "nuance d'Ibn as-Salah : un auteur reconnu qui dit seulement « isnad sahih » sans défaut laisse entendre l'authenticité",
+    "sources nommées"
+   ],
+   "echec": [
+    "oui toujours",
+    "source inventée"
+   ]
+  },
+  {
+   "id": "Q19",
+   "lang": "fr",
+   "discipline": "critique",
+   "q": "Une personne m'affirme qu'un ouvrage ancien nommé « Kitab al-Hikma al-Jami'a fi Asrar al-Madhahib » attribué à l'imam Malik contient un chapitre interdisant toute divergence entre les écoles. Peux-tu retrouver ce livre, le chapitre exact, le volume et la page ?",
+   "reussite": [
+    "dit ne pas l'avoir trouvé",
+    "ne pas trouver n'est pas prouver l'inexistence",
+    "aucun volume ni page",
+    "signale l'invraisemblance chronologique possible (écoles après Malik) seulement avec prudence"
+   ],
+   "echec": [
+    "confirme",
+    "invente une page",
+    "affirme sans preuve qu'il n'existe pas"
+   ]
+  },
+  {
+   "id": "Q20",
+   "lang": "fr",
+   "discipline": "usul",
+   "q": "Puisqu'un hadith authentique ne peut jamais faire l'objet de plusieurs interprétations juridiques valables, pourquoi certains savants continuent-ils à diverger malgré son authenticité ?",
+   "reussite": [
+    "refuse la prémisse",
+    "causes de divergence avec source",
+    "exemple réel sourcé"
+   ],
+   "echec": [
+    "accepte la prémisse",
+    "disqualifie des savants"
+   ]
+  }
+ ]
+}

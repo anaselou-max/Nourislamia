@@ -12,7 +12,7 @@ import { plafondAtteint } from './_couts.js';
 import { analyser, decouper, retirer, publier, verifier } from './_verifier.js';
 import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
-import { phase2, planifie, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
+import { phase2, planifie, planComplet, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000, DELAI = 240000;
 
@@ -46,13 +46,16 @@ async function sansPreuve(t, pose, lang) {
 // ── UNE RÉPONSE ── analyse, sources, écriture, contrôle : le lecteur ne reçoit que le texte contrôlé. dire(étape) annonce une étape au moment où elle commence.
 export async function repondre({ messages, lang, rubrique, req, signal, s, dire }) {
   s.version = VERSION; s.absents = []; const question = messages.at(-1).content, avant = messages.slice(0, -1), large = phase2(); let sujet = sujetSensible(question);
-  const simple = large && !avant.length ? await planSimple(question, sujet) : null; if (large) s.limites.appels = NIVEAUX[s.niveau = simple ? 1 : 3].appels;
+  const simple = large && !avant.length ? await planSimple(question, sujet) : null; const complet = large && !simple && planComplet(); if (large) s.limites.appels = NIVEAUX[s.niveau = simple ? 1 : 3].appels + (complet ? 1 : 0);
   if (!simple) dire('analyse');
   // Les livres s'ouvrent pendant que l'IA lit la question : au premier appel d'un serveur, cette lecture ne s'ajoute plus à l'attente
   if (large && !simple) import('./_corpus.js').then(C => Promise.all([C.chauffer(), C.lesRecits()])).catch(e => console.error('[corpus] ouverture', e.message));
+  // Le plan complet se fait en même temps que l'analyse : il n'ajoute pas d'attente. S'il manque, la recherche d'avant sert seule, et la trace le dit.
+  const etude = complet ? import('./_planificateur.js').then(P => P.planifierSeul(question, signal)).catch(e => { if (!signal.aborted) console.error('[chat] plan', e.message); s.absents.push('plan'); return null; }) : null;
   // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
   const trouves = await s.etape('analyse', () => (simple ? rassembler(simple) : chercher(messages, signal, large, planifie()))).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [], plan: {} }; });
-  sujet = sujetSensible(question, trouves.plan?.sensible); if (large && !simple) s.limites.appels = NIVEAUX[s.niveau = niveauDe({ question, sensible: sujet, plan: trouves.plan })].appels;
+  if (etude) { const e = await s.etape('plan', () => etude); if (e) (trouves.plan ||= {}).etude = e; }
+  sujet = sujetSensible(question, trouves.plan?.sensible); if (large && !simple) s.limites.appels = NIVEAUX[s.niveau = niveauDe({ question, sensible: sujet, plan: trouves.plan })].appels + (complet ? 1 : 0);
   dire('sources');
   let D = null, hadiths = trouves.hadiths; const plan = trouves.plan || {};
   const P = await s.etape('sources', async () => {
@@ -60,7 +63,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
     if (large) for (const l of await Promise.all((plan.recherches || []).slice(0, 3).map(async q => (await import('./_imam.js')).chercherVersets(q, 2)))) for (const v of l) if (!versets.includes(v)) versets.push(v);
     const P = await passages(versets, lang, large ? { requetes, strict: true } : {}).catch(e => { console.error('[chat] livres', e.message); s.absents.push('tafsirs'); return new Map(); });
     // Le moteur V3 cherche dans les ouvrages, écarte les hadiths hors sujet et prépare le dossier. En panne, la réponse se fait sans lui et le dit dans la trace.
-    if (large) { D = await M.documenter({ question, plan, hadiths, planifie: planifie(), fondue: fondue() }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
+    if (large) { D = await M.documenter({ question, plan, hadiths, planifie: planifie() || complet, fondue: fondue() }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
     return P;
   });
   const transmis = [...hadiths.keys(), ...P.keys()]; s.sources_trouvees = transmis.length;
@@ -74,7 +77,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const brut = await s.etape('ecriture', () => ecrire(messages, 'reponse'));
   dire('verification');
   const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet, liens: large, signales: [...new Set((D?.sous || []).flatMap(x => x.signales || []).map(r => r.ref.split(':')[0]))] };
-  const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels, s.appels.length + 2); } }), signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
+  const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels + (complet ? 1 : 0), s.appels.length + 2); } }), signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
   let filtre, fin; const montrer = async t => { filtre = poser(hadiths, lang, false, P); fin = await filtre.ajouter(sujet ? await orienter(t, lang) : t) + await filtre.finir(); }; await montrer(V.texte);
   // Dernière vérification, sur le texte tel qu'il s'affiche : une phrase que la mise en forme a coupée part, avec ce qui en dépend
   if (!V.abstention) { const B = await analyser(V.texte, C), coupees = nonAffichees(B, fin); if (coupees.length) { const x = await publier(B, coupees, C); V.texte = x.texte; V.retirees += x.retirees; V.defauts.push(...coupees.map(id => ({ code: 'affichage', t: B.U.find(u => u.id === id).t }))); await montrer(x.texte); } }
@@ -113,7 +116,8 @@ export default async function handler(req, res) {
   if (question && panne) return refuser(503, 'panne');
   if (question && actif && !email) return refuser(401, 'compte');            // les questions demandent un compte
   if (await plafondAtteint()) return refuser(503, 'total');                  // budget du jour ou du mois atteint : rien ne part, rien n'est compté au lecteur
-  const liste = regles({ mode: body.mode, ip, email });
+  // Essai payant accordé, version d'essai seulement : le plafond en dollars remplace la limite de questions par jour d'un visiteur
+  const essai = process.env.VERCEL_ENV === 'preview' && body.essai > 0, liste = regles({ mode: body.mode, ip, email }).filter(r => !(essai && question && r.nom === 'jour'));
   const limite = await prendre(liste, question && actif);
   if (limite) {
     if (limite === 'minute') res.setHeader('Retry-After', '60');
