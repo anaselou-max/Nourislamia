@@ -37,17 +37,18 @@ def prealable(base, cle, c, sortie):
 def coupe(*_): raise KeyboardInterrupt      # une coupure passe quand même par la révocation
 def main():
     signal.signal(signal.SIGTERM, coupe); signal.signal(signal.SIGHUP, coupe)
-    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 3.5
+    base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 2
     try: faits = json.load(open(sortie))
     except FileNotFoundError: faits = []
     depense = sum(x['essai']['engage'] for x in faits); refaire = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4][0] != '-' else []; vus = {x['id'] for x in faits}; anciens = acces(); cle = None
     try:
         cle = next(iter(set(api('PATCH', '/v1/projects/nimax/protection-bypass', {'generate': {}})['protectionBypass']) - anciens)); time.sleep(5); c = temoin(base, cle); prealable(base, cle, c, sortie)
         if '--controle' in sys.argv: return print('contrôle seul : aucun appel payant')
-        for q in json.load(open('docs/qualite/v2/essai-14.json'))['questions']:
+        Q = json.load(open('docs/qualite/v2/essai-14.json'))['questions']; Q = [x for i in refaire for x in Q if x['id'] == i] or Q      # l'ordre demandé : les questions critiques d'abord
+        for q in Q:
             if refaire and q['id'] not in refaire or not refaire and q['id'] in vus: continue
-            if refaire: q = {**q, 'id': q['id'] + '-bis'}
-            if plafond - depense < .3: print('arrêt : le reste ne couvre plus un appel'); break
+            if refaire and q['id'] in vus: continue
+            if plafond - depense < .45: print('arrêt : le reste ne couvre plus un appel'); break
             try: r = poser(base, cle, q, round(plafond - depense, 4), c)
             except urllib.error.HTTPError as e: print(q['id'], 'HTTP', e.code, e.read()[:200]); break      # refusée avant l'IA : on ne continue pas
             except Exception as e: r = {**q, 'essai': None, 'faute': 'réponse perdue : ' + type(e).__name__}

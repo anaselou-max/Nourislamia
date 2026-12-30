@@ -295,14 +295,16 @@ export async function controlerPreche(p, refs, deja = []) {
 export async function verifier(texte, C, { corriger, reste = () => 0, signal, note = () => {} } = {}) {
   // Une lecture illisible ou coupée est redemandée une fois, s'il reste un appel ; ensuite c'est une panne du contrôle
   const lireTout = async (t, essais = 1) => { const A = await analyser(t, C); try { return { A, L: await lireReponse(A, C, signal) }; } catch (e) { if (essais && !signal?.aborted && !e.statut && !e.budget && reste() > 0) { note('relecture refaite : ' + e.message); return lireTout(t, 0); } throw Object.assign(new Error('contrôle impossible : ' + e.message), { verification: true, statut: e.statut, gratuit: e.gratuit }); } };
-  if (!texte.trim()) return { texte: (await textes(C.lang)).livre.sansPreuve, statuts: {}, corrections: 0, retirees: 0, abstention: true, avant: [], fiches: [], manques: [] };      // l'IA a refusé d'écrire
+  if (!texte.trim()) return { texte: (await textes(C.lang)).livre.sansPreuve, statuts: {}, corrections: 0, retirees: 0, abstention: true, avant: [], fiches: [], manques: [], brouillons: [] };      // l'IA a refusé d'écrire
   let { A, L } = await lireTout(texte), corrections = 0; const premieres = fiches(A), mal = A.U.filter(refusee), jugees = A.U.filter(u => u.statut && u.statut !== 'sans_objet' || u.fautes.length).length;
+  // Chaque texte jugé, tel qu'il a été écrit, avec ses refus : pour la trace d'un essai seulement
+  const trace = (x, a, garde) => ({ texte: x, garde, fiches: fiches(a), refusees: a.U.filter(refusee).map(u => u.id) }), brouillons = [trace(texte, A, true)];
   // Une phrase ou deux de trop se retirent sans payer une correction ; au-delà, ou si la réponse est à côté, l'IA se corrige une fois, si la correction peut être relue
   if (corriger && (mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond) && reste() >= 2) try {
-    const t = await corriger(aCorriger(A, L)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length <= mal.length) { texte = t; ({ A, L } = B); } }
+    const t = await corriger(aCorriger(A, L)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; brouillons.push(trace(t, B.A, false)); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length <= mal.length) { texte = t; ({ A, L } = B); brouillons[0].garde = false; brouillons[1].garde = true; } }
   } catch (e) { if (signal?.aborted) throw e; note('correction abandonnée : ' + e.message); }                 // la première version, déjà jugée, reste : ses phrases refusées partent
   const f = fiches(A), l = A.U.filter(refusee).map(u => u.id), r = l.length ? retirer(A, l) : { texte: A.lignes.join('\n').trim(), retirees: 0 }, propre = await nettoyer(r.texte, C);
   let fin = propre.texte; if (r.retirees && !propre.retirees) fin = await direLimite(fin, C.lang); const statuts = {}; for (const u of A.U) if (u.statut && u.statut !== 'sans_objet') statuts[u.statut] = (statuts[u.statut] || 0) + 1;
   const aucune = (await textes(C.lang)).livre.sansPreuve, abstention = !L.repond || fin.trim() === aucune.trim(); if (!L.repond && !fin.includes(aucune)) fin = aucune;      // à côté : rien n'est publié ; mais une réponse qui avoue sa limite garde ce qui est prouvé (essais réels du 29/12/2026, R07 et R11)
-  return { texte: fin, statuts, corrections, retirees: r.retirees + propre.retirees, abstention, avant: premieres, fiches: f, manques: L.manques };
+  return { texte: fin, statuts, corrections, retirees: r.retirees + propre.retirees, abstention, avant: premieres, fiches: f, manques: L.manques, brouillons };
 }

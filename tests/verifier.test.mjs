@@ -156,3 +156,13 @@ test('« Ibn as-Salah distingue deux sortes : » est prouvé par sa liste, pas p
   assert.deepEqual(await f('Ibn as-Salah distingue deux sortes :\n- la première [[p:ibnsalah:28]]\n- la seconde [[p:ibnsalah:28]]'), []); assert.deepEqual(await f('Ibn as-Salah distingue deux sortes :\n- la première [[p:malik:681]]'), ['savant']);
 });
 test('la phrase de l\'app citée entre guillemets n\'est pas effacée comme une fausse citation', async () => { const s = (await textes('ar')).livre.sansPreuve, t = `فجوابي فيها: «${s}»`; assert.ok((await montrer(t, { ...await contexte({}), lang: 'ar' })).includes(s)); });
+
+// ── PHASE 2D ── la trace de l'essai garde chaque brouillon, et la borne de coût ne peut pas être dépassée
+test('essai : chaque brouillon jugé et ses refus sont gardés à part, sans changer le texte publié', async () => {
+  const C = await contexte({}), t1 = 'Le café est interdit selon les quatre écoles.\n\nLe thé est interdit selon les quatre écoles.\n\nLe lait est interdit selon les quatre écoles.', t2 = 'Buvez de l\'eau.';
+  role = {}; const r = await V.verifier(t1, C, { reste: () => 3, corriger: async () => t2 });
+  assert.deepEqual(r.brouillons.map(b => b.texte), [t1, t2]); assert.ok(r.brouillons[0].refusees.length >= 3); assert.equal(r.brouillons[1].garde, true); assert.equal(r.brouillons[0].garde, false); assert.ok(r.texte.includes(t2));
+});
+test('la borne de coût compte les octets : un texte arabe ne peut pas coûter plus que prévu', async () => {
+  const { maximum } = await import('../api/_ia.js'), t = 'صِيَامُ'.repeat(1000), envoi = { max_tokens: 100, messages: [{ role: 'user', content: t }] }; assert.ok(maximum('claude-sonnet-5-6', envoi) >= Buffer.byteLength(t) * 2.5 / 1e6);
+});

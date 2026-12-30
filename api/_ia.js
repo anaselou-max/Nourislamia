@@ -1,8 +1,8 @@
 // api/_ia.js — Appels à l'IA, partagés par la conversation (chat.js), l'Espace Imam (imam.js) et les traductions.
 import { suivi } from './_mesures.js';
 import { cout } from './_couts.js';
-// Ce qu'un appel peut coûter au plus : un jeton par caractère envoyé (c'est toujours moins), et toute la sortie permise
-export const maximum = (modele, envoi) => cout(modele, { entree: 0, ecriture: JSON.stringify(envoi).length + 1000, cache: 0, sortie: envoi.max_tokens });
+// Ce qu'un appel peut coûter au plus : un jeton par octet envoyé (un jeton couvre au moins un octet), et toute la sortie permise
+export const maximum = (modele, envoi) => cout(modele, { entree: 0, ecriture: Buffer.byteLength(JSON.stringify(envoi)) + 1000, cache: 0, sortie: envoi.max_tokens });
 export const MODELE = 'claude-sonnet-5-6';
 
 const evenements = async function* (flux) {

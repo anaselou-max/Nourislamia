@@ -76,7 +76,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
   const suivi = D ? D.bilan(D, filtre.pose, V.statuts) : null;
-  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, fiches: V.fiches, manques: V.manques, consignes: system.length };
+  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, manques: V.manques, consignes: system.length };
   return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, ...(suivi && { points: suivi.sous.map(({ id, final }) => ({ id, final })) }) }, controle: V };
 }
 
@@ -121,7 +121,7 @@ export default async function handler(req, res) {
   await mesurer({ mode: body.mode, langue: lang }, async s => { try {
     if (question) {
       for (const m of messages) if (m.role === 'assistant') m.content = replier(m.content);
-      if (process.env.VERCEL_ENV === 'preview' && body.essai > 0) s.plafond = Math.min(3, +body.essai);      // essai payant accordé : jamais en production
+      if (process.env.VERCEL_ENV === 'preview' && body.essai > 0) s.plafond = Math.min(2, +body.essai);      // essai payant accordé : jamais en production
       const etapes = body.etapes === 1; if (etapes) souffle = setInterval(() => { if (res.headersSent) res.write(': \n\n'); }, 15000);      // le réseau d'un téléphone coupe une attente muette
       const r = await repondre({ messages, lang, rubrique: body.rubrique || '', req, signal, s, dire: etape => { if (etapes) ecrire({ type: 'nour_etape', etape }); } });
       clearInterval(souffle); const t = s.total(); ecrire({ type: 'message_start', message: { usage: { input_tokens: t.entree + t.cache + t.ecriture } } });
