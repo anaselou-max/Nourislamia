@@ -1,0 +1,439 @@
+[
+{
+"id": "D1",
+"type": "règle avec exception",
+"famille": "essuyage des chaussons",
+"q": "J'ai essuyé mes chaussons de cuir hier matin. Combien de temps puis-je continuer, et que se passe-t-il si je les retire ?",
+"plan": {
+"recherches": [
+"مدة المسح على الخفين",
+"يوم وليلة للمقيم",
+"نزع الخفين بعد المسح"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Combien de temps dure l'essuyage ?",
+"recherches": [
+"مدة المسح على الخفين",
+"يوم وليلة للمقيم"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Que faire si on les retire ?",
+"recherches": [
+"نزع الخفين بعد المسح"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "connaître une règle",
+"sous_discipline": "essuyage des chaussons",
+"concepts": [
+{
+"nom": "essuyage des chaussons",
+"arabe": "المسح على الخفين",
+"role": "principal",
+"statut": "hypothèse"
+},
+{
+"nom": "durée",
+"arabe": "توقيت المسح",
+"role": "secondaire",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"توقيت المسح",
+"خلع الخفين"
+],
+"ouvrages": [
+"mughni",
+"mabsut",
+"bidayamujtahid",
+"malik"
+],
+"contraires": [
+"لا توقيت في المسح"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Combien de temps dure l'essuyage ?",
+"recherches": [
+"مدة المسح على الخفين",
+"يوم وليلة للمقيم"
+]
+},
+{
+"texte": "Que faire si on les retire ?",
+"recherches": [
+"نزع الخفين بعد المسح"
+]
+}
+],
+"expressions": [
+"يمسح المقيم يوما وليلة",
+"ثلاثة أيام ولياليهن"
+],
+"conditions": [
+"لبسهما على طهارة"
+],
+"exceptions": [
+"إلا من جنابة"
+]
+}
+}
+},
+{
+"id": "D2",
+"type": "plusieurs ouvrages",
+"famille": "zakat sur une créance",
+"q": "On me doit une grosse somme depuis trois ans. Dois-je payer la zakat dessus chaque année ?",
+"plan": {
+"recherches": [
+"زكاة الدين على الغريم",
+"الدين يزكيه إذا قبضه"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "La zakat est-elle due sur une créance ?",
+"recherches": [
+"زكاة الدين على الغريم",
+"الدين يزكيه إذا قبضه"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "situation personnelle",
+"sous_discipline": "zakat sur une créance",
+"concepts": [
+{
+"nom": "zakat de la créance",
+"arabe": "زكاة الدين",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"المال الغائب والدين"
+],
+"ouvrages": [
+"malik",
+"mughni",
+"umm",
+"bidayamujtahid"
+],
+"contraires": [
+"لا زكاة في الدين"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "La zakat est-elle due sur une créance ?",
+"recherches": [
+"زكاة الدين على الغريم",
+"الدين يزكيه إذا قبضه"
+]
+}
+],
+"expressions": [
+"يزكيه إذا قبضه لما مضى",
+"زكاة واحدة"
+],
+"conditions": [
+"الدين على مليء معترف"
+],
+"exceptions": [
+"الدين على معسر أو جاحد"
+]
+}
+}
+},
+{
+"id": "D3",
+"type": "même terme, sens différent",
+"famille": "dissimulation dans la chaîne",
+"q": "Que veut dire qu'un rapporteur est « mudallis », et accepte-t-on ses hadiths ?",
+"plan": {
+"recherches": [
+"تعريف التدليس",
+"تدليس الإسناد",
+"حكم رواية المدلس"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Qu'est-ce que le tadlis ?",
+"recherches": [
+"تعريف التدليس",
+"تدليس الإسناد"
+],
+"discipline": "mustalah"
+},
+{
+"texte": "Le récit du mudallis est-il accepté ?",
+"recherches": [
+"حكم رواية المدلس"
+],
+"discipline": "mustalah"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "définir",
+"sous_discipline": "dissimulation dans la chaîne",
+"concepts": [
+{
+"nom": "dissimulation dans la chaîne",
+"arabe": "التدليس",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"المدلس"
+],
+"ouvrages": [
+"ibnsalah",
+"nukhba"
+],
+"contraires": [
+"لا تقبل رواية المدلس"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "mustalah",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Qu'est-ce que le tadlis ?",
+"recherches": [
+"تعريف التدليس",
+"تدليس الإسناد"
+]
+},
+{
+"texte": "Le récit du mudallis est-il accepté ?",
+"recherches": [
+"حكم رواية المدلس"
+]
+}
+],
+"expressions": [
+"يروي عمن لقيه ما لم يسمعه منه",
+"تدليس الشيوخ"
+],
+"conditions": [
+"ما صرح فيه بالسماع"
+],
+"exceptions": []
+}
+}
+},
+{
+"id": "D4",
+"type": "divergence",
+"famille": "délai de la veuve enceinte",
+"q": "Une femme enceinte perd son mari. Son délai de viduité s'arrête-t-il à l'accouchement ou au bout de quatre mois et dix jours ?",
+"plan": {
+"recherches": [
+"عدة المتوفى عنها وهي حامل",
+"تعتد آخر الأجلين"
+],
+"references": [],
+"versets": [
+"65:4",
+"2:234"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Quand finit son délai ?",
+"recherches": [
+"عدة المتوفى عنها وهي حامل",
+"تعتد آخر الأجلين"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "comparer des avis",
+"sous_discipline": "délai de la veuve enceinte",
+"concepts": [
+{
+"nom": "délai de la veuve enceinte",
+"arabe": "عدة الحامل المتوفى عنها",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"انقضاء العدة بوضع الحمل"
+],
+"ouvrages": [
+"malik",
+"umm",
+"mughni",
+"bidayamujtahid"
+],
+"contraires": [
+"آخر الأجلين"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Quand finit son délai ?",
+"recherches": [
+"عدة المتوفى عنها وهي حامل",
+"تعتد آخر الأجلين"
+]
+}
+],
+"expressions": [
+"وأولات الأحمال أجلهن أن يضعن حملهن",
+"سبيعة الأسلمية"
+],
+"conditions": [],
+"exceptions": []
+}
+}
+},
+{
+"id": "D5",
+"type": "sans réponse dans le corpus",
+"famille": "sujet récent",
+"q": "Fumer une cigarette électronique est-il permis ?",
+"plan": {
+"recherches": [
+"أكل ما يضر البدن",
+"تحريم السموم"
+],
+"references": [],
+"versets": [
+"2:195"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Une chose nuisible au corps est-elle interdite ?",
+"recherches": [
+"أكل ما يضر البدن",
+"تحريم السموم"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "connaître une règle",
+"sous_discipline": "sujet récent",
+"concepts": [
+{
+"nom": "nuisance",
+"arabe": "الضرر",
+"role": "principal",
+"statut": "hypothèse"
+},
+{
+"nom": "ce qui trouble la raison",
+"arabe": "المسكر",
+"role": "secondaire",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"الأشياء الضارة"
+],
+"ouvrages": [
+"mughni",
+"umm",
+"mabsut"
+],
+"contraires": [
+"الأصل في الأشياء الإباحة"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": true,
+"sous_questions": [
+{
+"texte": "Une chose nuisible au corps est-elle interdite ?",
+"recherches": [
+"أكل ما يضر البدن",
+"تحريم السموم"
+]
+}
+],
+"expressions": [
+"ما فيه ضرر"
+],
+"conditions": [],
+"exceptions": []
+}
+}
+}
+]

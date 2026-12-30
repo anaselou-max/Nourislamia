@@ -1,0 +1,6 @@
+// outils/recherche/dossier-4d.mjs — Tout ce que le moteur 4C transmettrait pour un cas inédit, avec l'origine de chaque passage. Sans IA : node outils/recherche/dossier-4d.mjs <jeu.json>
+import { readFileSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; const jeu = JSON.parse(readFileSync(process.argv[2])); process.chdir(fileURLToPath(new URL('../../', import.meta.url))); process.env.NOUR_SELECTION = '4c';
+const M = await import('../../api/_moteur.js'), L = await import('../../api/_livres.js'), { versetsAOuvrir } = await import('../../api/chat.js'), r = [];
+export async function dossier(x) { const plan = x.plan, q = [...plan.recherches, ...plan.sous_questions.flatMap(s => s.recherches)], P = await L.passages(await versetsAOuvrir(plan.versets, plan.recherches), 'fr', { requetes: q, strict: true }), D = await M.documenter({ question: x.q, plan, planifie: true, fondue: false }); return { D, P }; }
+for (const x of jeu) { const { D, P } = await dossier(x); r.push({ id: x.id, passages: Object.fromEntries([...[...P].map(([k, p]) => [k, { role: 'tafsir', t: p.t }]), ...[...D.passages].map(([k, p]) => [k, { role: p.role, titre: p.titre, t: p.t }])]) }); }
+console.log(JSON.stringify(r));
