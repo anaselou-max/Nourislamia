@@ -1,7 +1,7 @@
 // api/_integrite.js — Le sens tient-il encore quand une phrase part, est réécrite ou traduite ? Programme seul, sans IA et sans dépense.
 // Chaque phrase connaît celles dont elle dépend, par leur numéro. Après chaque changement, on vérifie que ce qui reste parle toujours de la même chose.
 // Les mots des 20 langues servent à reconnaître un lien ; la décision, elle, se prend sur les numéros. Listes écrites par IA, sans relecture humaine.
-import { controle4b, controle4c } from './_version.js';
+import { controle4b, controle4c, controle4d3 } from './_version.js';
 import * as X from './_lexique.js';
 const { plat, voit } = X, REPERES = /\[\[\s*([^\]\n]*?)\s*\]\]/g;
 const net = s => (plat(s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_>#]/g, '')).replace(/[’‘ʼ']/g, '').replace(/\s+/g, ' ').trim() + ' ');
@@ -92,12 +92,15 @@ export function sansLiaison(u) {
 }
 // Une phrase se comprend seule si elle nomme son sujet, montre son propre verset ou hadith, ou ne fait que conseiller
 const autonome = (u, limite, suivie) => !!(u.depend || []).length || nomme(u.t) || voit(X.PROPHETE, u.t) || voit(X.COMPAGNONS, u.t) || u.reperes.some(r => r.k === 'v' || r.k === 'h') || limite(u) || suivie || (!u.portee?.length && u.statut === 'sans_objet');      // un lien connu, et toujours là, vaut mieux qu'un doute
+// Un titre, ou une ligne entière en gras, sépare ces deux phrases
+const autrePartie = (A, a, u) => A.lignes.slice(a.l + 1, u.l).some(l => /^\s*(?:#{1,6}\s+\S|\*\*[^*]+\*\*\s*:?\s*$)/.test(l));
 // Qui part avec les phrases refusées ? Rend { parti, reecrites, notes } ; notes : numéros après lesquels dire qu'une précision manque.
 export function suites(A, parti, { limite = u => voit(X.LIMITE, u.t) } = {}) {
   const par = new Map(A.U.map(u => [u.id, u])), reecrites = new Map(); let change = false;
   const refus = [...parti].map(i => par.get(i)).filter(u => u && !u.seul && !u.titre).map(u => ({ u, m: motsForts(u.t) }));
   for (const u of A.U) {
-    if (parti.has(u.id) || u.seul || u.titre) continue; const perdus = (u.depend || []).filter(d => parti.has(d.id) && d.type !== 'presentation');
+    if (parti.has(u.id) || u.seul || u.titre) continue; const libre = controle4d3() && u.statut === 'sans_objet' && !u.portee?.length && !u.fautes?.length && PUCE.test(A.lignes[u.l]);      // une question posée au lecteur n'affirme rien : un lien donné par la seconde lecture vers une autre partie ne l'emporte pas (4D.3, Q15)
+    const perdus = (u.depend || []).filter(d => parti.has(d.id) && d.type !== 'presentation' && !(libre && d.type === 'lecture' && autrePartie(A, par.get(d.id), u)));
     if (perdus.length) {
       const durs = perdus.filter(d => !['contraste', 'conclusion'].includes(d.type)); const t = durs.length || !u.liaison ? null : propre(u) || limite(u) ? sansLiaison(u) : null;
       if (t) reecrites.set(u.id, t); else { parti.add(u.id); change = true; continue; }

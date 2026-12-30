@@ -1,0 +1,3 @@
+// outils/recherche/lire-neuf.mjs — Montre les passages transmis pour le jeu neuf de la 4D.3, afin de les noter avant la mesure : node outils/recherche/lire-neuf.mjs <cas>
+import { readFileSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; process.chdir(fileURLToPath(new URL('../../', import.meta.url))); const M = await import('../../api/_moteur.js');
+for (const x of JSON.parse(readFileSync('docs/qualite/v12/jeu-neuf.json')).filter(x => process.argv.includes(x.id))) { const D = await M.documenter({ question: x.q, plan: structuredClone(x.plan), planifie: true }); console.log('#', x.id, x.q); for (const [k, p] of D.passages) console.log(`${k} <${(p.titre || '').split('←').at(-1).trim().slice(0, 45)}> ${p.t.replace(/\s+/g, ' ').slice(0, 330)}`); }

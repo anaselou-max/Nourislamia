@@ -13,7 +13,8 @@ import { parPlan } from './_recherche.js';
 import * as A from './_arabe.js';
 import { recueil } from './_imam.js';
 import { PROFONDEURS } from './_niveaux.js';
-import { livresNommes, selection4d } from './_version.js';
+import { livresNommes, selection4d, applicable } from './_version.js';
+import { sujetDe, qualifier, avertir } from './_applicabilite.js';
 import { trieur, liee } from './_selection.js';
 import { ouvrirLesNommes, avantCoupe, PLACE, RESERVE } from './_nommes.js';
 import { limitesDesPassages } from './_conditions.js';
@@ -162,6 +163,8 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   // Le tri : ce qui a été écarté sort partout à la fois, pour qu'aucune école, aucun livre nommé, aucune définition ne renvoie à un texte non transmis
   const retires = []; if (tri) { for (const e of ecartes4d.values()) if (passages.delete(e.passage)) retires.push(e); const la = k => passages.has(k);
     for (const e of Object.values(ecoles)) { e.avis = e.avis.filter(a => la(a.passage)); if (!e.avis.length) e.etat = 'insuffisamment documentée'; } for (const t of nommesPar) { for (const k of t.transmis.filter(k => !la(k))) t.rejets.push({ passage: k, cause: ecartes4d.get(k)?.cause || 'non transmis' }); t.transmis = t.transmis.filter(la); } for (const d of definitions || []) if (d.passage && !la(d.passage)) d.passage = null; }
+  // Un passage proche d'un autre acte ou sans la notion demandée reste transmis, avec ce doute écrit sur son étiquette
+  if (entier && applicable()) { const S = sujetDe(entier); for (const [k, p] of passages) { const j = qualifier(S, { titre: p.titre, texte: p.t, livre: k.split('/')[0], fonction: p.fonction }); if (j.doutes.length) { p.doutes = j.doutes.map(d => d.quoi); p.etiquette += avertir(j); } } }
   const T = [...passages.values()], divergent = T.filter(p => /اختلف|خلاف/.test(A.pliee(p.t))).length, accord = T.filter(p => /اتفق|اجمع|الاجماع|لا خلاف/.test(A.pliee(p.t))).length; exceptions = T.filter(p => /(?:^| )(?:الا|استثن|ما لم)/.test(A.pliee(p.t))).length;
   J.fait(12, 'programme', `${divergent} passage(s) qui parlent de divergence, ${accord} d'accord${avis ? `, ${Object.values(ecoles).filter(e => e.avis.length).length} école(s) sur 4` : ''}`); J.fait(13, 'programme', `${exceptions} passage(s) avec une condition ou une exception`);
   J.fait(14, 'programme', compris.pieges.join(', ') || 'aucune supposition repérée');

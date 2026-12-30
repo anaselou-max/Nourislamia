@@ -1,6 +1,6 @@
 // api/_consignes.js — Consignes données à l'IA. Elles restent sur le serveur : la page ne peut pas les remplacer.
 // Les mots religieux de chaque langue viennent du glossaire (langues/glossaire.json) : les mêmes pour l'interface, les réponses et les relecteurs.
-import { N, lire, textes } from './_langues.js';
+import { N, lire, textes } from './_langues.js'; import { controle4d3 } from './_version.js';
 
 // À changer à chaque modification d'une consigne : les mesures disent avec quelle version une réponse a été écrite
 export const VERSION = 'v4a-2026-12-30';
@@ -105,6 +105,13 @@ ${REPONSE[c]}
   };
 }
 
+// Essais de la 4D.3 : accrochée à « Pour savoir si… : », la phrase « je n'ai pas trouvé » remplaçait la réponse. Jamais essayé avec la vraie IA.
+const PHRASE_ENTIERE = `
+
+RÉPONSE DIRECTE
+- La phrase qui dit qu'aucune référence n'a été trouvée s'écrit seule, comme une phrase entière, jamais après « … : ».
+- Si les textes ne donnent pas la règle générale demandée, dis-le en une phrase simple, puis dis aussitôt ce qu'ils montrent sur des cas précis, avec leurs preuves.
+- N'écris pas « donc », ni une règle générale, à partir de ces seuls cas.`;
 export async function consignes(mode, lang, { rubrique = '', hadiths = '', livres = '', sensible = '', dossier = '' } = {}) {
   const { G, nom, texte } = await langueDe(lang);
   if (mode === 'chat') {
@@ -116,7 +123,7 @@ RUBRIQUE CHOISIE PAR LE LECTEUR : ${fr.cats[rubrique]}
 - Livres nommés dans cette rubrique du catalogue : ${commun.sources[rubrique].map(s => s[0]).join(' ; ')}. Tu ne les as pas tous sous les yeux : n'en cite que les textes fournis ci-dessus ; les autres se conseillent seulement comme lecture.
 - ${rubrique === 'anbiya' ? 'Réponds UNIQUEMENT à partir du Coran, des hadiths contrôlés et des passages fournis, sans légende ni Israiliyyat. Si le récit ne s\'y trouve pas, dis-le.' : 'Le Coran, les hadiths contrôlés et les passages fournis servent de preuves.'}
 - Si la question sort de cette rubrique, dis-le en une phrase et indique la rubrique qui convient.`;
-    return N.dire('fr', PROMPT, mots) + limite + sensible + (dossier && '\n\n' + dossier) + '\n\n' + texte;
+    return N.dire('fr', PROMPT, mots) + (controle4d3() ? PHRASE_ENTIERE : '') + limite + sensible + (dossier && '\n\n' + dossier) + '\n\n' + texte;
   }
   if (mode === 'translate') return `Tu es un traducteur expert en sciences islamiques. Traduis vers ${nom} le texte reçu, et rien d'autre.
 

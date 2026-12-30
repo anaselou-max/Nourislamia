@@ -1,0 +1,235 @@
+{
+ "note": "Rejeu sans IA des mêmes brouillons et des mêmes avis de seconde lecture. 4c : ancien contrôle. 4d2 : quatre niveaux, contrôle essayé avec la vraie IA. 4d3 : contrôle d'aujourd'hui, corrigé après la campagne, jamais essayé avec la vraie IA. « ajoutées » et « parties » : lignes, par rapport à la réponse sortie pendant l'essai.",
+ "reponses": {
+  "R12 A": {
+   "4c": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d2": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d3": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   }
+  },
+  "R12 B": {
+   "4c": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 2,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d2": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 2,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d3": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 2,
+    "ajoutees": [],
+    "parties": []
+   }
+  },
+  "Q15 B": {
+   "4c": {
+    "identique": false,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [
+     "D'après les textes consultés, on ne peut pas conclure que ce montage est forcément interdit : tout dépend de la manière dont le contrat est construit."
+    ],
+    "levees": 0,
+    "ajoutees": [
+     "- Votre rôle : vendeur en votre propre nom, ou mandataire du fournisseur.",
+     "- L'objet : un article précis, ou un article défini par une description.",
+     "- Le paiement : intégral à la commande, ou différé.",
+     "- La livraison : le délai, et votre assurance de pouvoir fournir l'article.",
+     "- Le fournisseur : le moment où vous lui achetez, et qui supporte la perte ou le défaut.",
+     "- Votre rémunération, ainsi que les retours, les garanties et les éventuels intérêts ou pénalités.",
+     "- La nature du produit, en particulier s'il s'agit de nourriture, d'or, d'argent ou de monnaie.",
+     "Ash-Shafi'i distingue la vente d'un bien précis que l'on ne possède pas, visée selon lui par l'interdiction, de la vente à terme dont le vendeur garantit la livraison [[p:umm:67:167]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer.",
+     "Sur la rémunération, Ibn Qudama examine le cas d'un homme à qui l'on remet un vêtement en lui disant de le vendre à tel prix et de garder le surplus : il rapporte qu'Ahmad le valide, alors qu'Abou Hanifa et ash-Shafi'i, entre autres, le désapprouvent parce que le salaire est inconnu [[p:mughni:26:101]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer."
+    ],
+    "parties": [
+     "Ash-Shafi'i distingue la vente d'un bien précis que l'on ne possède pas, visée selon lui par l'interdiction, de la vente à terme dont le vendeur garantit la livraison [[p:umm:67:167]].",
+     "Sur la rémunération, Ibn Qudama examine le cas d'un homme à qui l'on remet un vêtement en lui disant de le vendre à tel prix et de garder le surplus : il rapporte qu'Ahmad le valide, alors qu'Abou Hanifa et ash-Shafi'i, entre autres, le désapprouvent parce que le salaire est inconnu [[p:mughni:26:101]]."
+    ]
+   },
+   "4d2": {
+    "identique": false,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [
+     "D'après les textes consultés, on ne peut pas conclure que ce montage est forcément interdit : tout dépend de la manière dont le contrat est construit."
+    ],
+    "levees": 0,
+    "ajoutees": [
+     "- Votre rôle : vendeur en votre propre nom, ou mandataire du fournisseur.",
+     "- L'objet : un article précis, ou un article défini par une description.",
+     "- Le paiement : intégral à la commande, ou différé.",
+     "- La livraison : le délai, et votre assurance de pouvoir fournir l'article.",
+     "- Le fournisseur : le moment où vous lui achetez, et qui supporte la perte ou le défaut.",
+     "- Votre rémunération, ainsi que les retours, les garanties et les éventuels intérêts ou pénalités.",
+     "- La nature du produit, en particulier s'il s'agit de nourriture, d'or, d'argent ou de monnaie."
+    ],
+    "parties": []
+   },
+   "4d3": {
+    "identique": false,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 1,
+    "ajoutees": [
+     "Vous voulez vendre en ligne un article que vous n'avez pas encore, et que votre fournisseur enverra directement au client. D'après les textes consultés, on ne peut pas conclure que ce montage est forcément interdit : tout dépend de la manière dont le contrat est construit. Ces livres anciens ne nomment pas ce type de commerce, et ce qui suit n'offre que des rapprochements.",
+     "**Ce qu'un savant doit savoir**",
+     "- Votre rôle : vendeur en votre propre nom, ou mandataire du fournisseur.",
+     "- L'objet : un article précis, ou un article défini par une description.",
+     "- Le paiement : intégral à la commande, ou différé.",
+     "- La livraison : le délai, et votre assurance de pouvoir fournir l'article.",
+     "- Le fournisseur : le moment où vous lui achetez, et qui supporte la perte ou le défaut.",
+     "- Votre rémunération, ainsi que les retours, les garanties et les éventuels intérêts ou pénalités.",
+     "- La nature du produit, en particulier s'il s'agit de nourriture, d'or, d'argent ou de monnaie."
+    ],
+    "parties": [
+     "Vous voulez vendre en ligne un article que vous n'avez pas encore, et que votre fournisseur enverra directement au client.",
+     "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+    ]
+   }
+  },
+  "Q15 A": {
+   "4c": {
+    "identique": false,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [
+     "Ibn Qudama (hanbalite) juge interdit de vendre un bien précis dont on n'est pas propriétaire pour aller ensuite l'acheter et le livrer, et dit ne pas connaître d'avis contraire [[p:mughni:13:159]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer.",
+     "Ash-Shafi'i distingue l'interdiction, qui vise selon lui le bien précis non possédé ou vendu sans garantie, de la vente à terme dont le vendeur garantit la livraison [[p:umm:67:167]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer.",
+     "Pour la formule « vends à tel prix, le surplus est pour toi », Ibn Qudama la valide, d'après un avis d'Ahmad ; il rapporte qu'Abou Hanifa et ash-Shafi'i, entre autres, la réprouvent, la rémunération étant inconnue [[p:mughni:26:101]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer."
+    ],
+    "parties": [
+     "Ibn Qudama (hanbalite) juge interdit de vendre un bien précis dont on n'est pas propriétaire pour aller ensuite l'acheter et le livrer, et dit ne pas connaître d'avis contraire [[p:mughni:13:159]].",
+     "Ash-Shafi'i distingue l'interdiction, qui vise selon lui le bien précis non possédé ou vendu sans garantie, de la vente à terme dont le vendeur garantit la livraison [[p:umm:67:167]].",
+     "Pour la formule « vends à tel prix, le surplus est pour toi », Ibn Qudama la valide, d'après un avis d'Ahmad ; il rapporte qu'Abou Hanifa et ash-Shafi'i, entre autres, la réprouvent, la rémunération étant inconnue [[p:mughni:26:101]]."
+    ]
+   },
+   "4d2": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d3": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": false,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   }
+  },
+  "Q14 A": {
+   "4c": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": true,
+    "refusees": [
+     "Ibn Qudama indique que la parole du Législateur vise à exposer les règles et ne se limite donc pas au cas qui l'a occasionnée [[p:mughni:42:208]]."
+    ],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d2": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": true,
+    "refusees": [
+     "Ibn Qudama indique que la parole du Législateur vise à exposer les règles et ne se limite donc pas au cas qui l'a occasionnée [[p:mughni:42:208]]."
+    ],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d3": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": true,
+    "refusees": [
+     "Ibn Qudama indique que la parole du Législateur vise à exposer les règles et ne se limite donc pas au cas qui l'a occasionnée [[p:mughni:42:208]]."
+    ],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   }
+  },
+  "Q14 B": {
+   "4c": {
+    "identique": false,
+    "essentiel": "gardée",
+    "correction_gardee": true,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [
+     "Ash-Shafi'i s'appuie sur la suite du passage relatif à la dette (2:282-283) pour comprendre que l'ordre qui précède est une incitation, et non une obligation dont l'abandon serait un péché [[p:umm:20:254]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer."
+    ],
+    "parties": [
+     "Ash-Shafi'i s'appuie sur la suite du passage relatif à la dette (2:282-283) pour comprendre que l'ordre qui précède est une incitation, et non une obligation dont l'abandon serait un péché [[p:umm:20:254]]."
+    ]
+   },
+   "4d2": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": true,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   },
+   "4d3": {
+    "identique": true,
+    "essentiel": "gardée",
+    "correction_gardee": true,
+    "refusees": [],
+    "levees": 0,
+    "ajoutees": [],
+    "parties": []
+   }
+  }
+ }
+}

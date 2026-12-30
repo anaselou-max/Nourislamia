@@ -1,0 +1,88 @@
+{
+ "note": "Repérage par programme, sans IA. « signalé » : le passage reçoit la mention « proche, mais à vérifier ». Rien n'est supprimé. Notes d'une IA seule ; celles du jeu neuf ont été écrites avant la mesure, après réglage du programme sur les deux autres jeux. L'auteur du jeu neuf connaissait le programme.",
+ "jeux": {
+  "4C, connu": {
+   "preuve": {
+    "total": 72,
+    "signales": 5,
+    "notion": 5
+   },
+   "utile": {
+    "total": 71,
+    "signales": 9,
+    "notion": 9
+   },
+   "hors sujet": {
+    "total": 81,
+    "signales": 26,
+    "notion": 22,
+    "acte": 3,
+    "acte+notion": 1
+   },
+   "non noté": {
+    "total": 8,
+    "signales": 1,
+    "notion": 1
+   },
+   "trompeur": {
+    "total": 19,
+    "signales": 6,
+    "notion": 3,
+    "discipline": 1,
+    "acte": 2
+   }
+  },
+  "4D, connu": {
+   "preuve": {
+    "total": 149,
+    "signales": 17,
+    "notion": 15,
+    "acte+notion": 1,
+    "acte": 1
+   },
+   "hors sujet": {
+    "total": 85,
+    "signales": 36,
+    "notion": 30,
+    "acte+notion": 3,
+    "acte": 3
+   },
+   "utile": {
+    "total": 91,
+    "signales": 13,
+    "notion": 12,
+    "acte+notion": 1
+   },
+   "trompeur": {
+    "total": 15,
+    "signales": 5,
+    "notion": 4,
+    "acte+notion": 1
+   }
+  },
+  "4D.3, neuf": {
+   "hors sujet": {
+    "total": 53,
+    "signales": 20,
+    "acte+notion": 3,
+    "notion": 11,
+    "acte": 6
+   },
+   "trompeur": {
+    "total": 16,
+    "signales": 2,
+    "acte": 1,
+    "acte+notion": 1
+   },
+   "preuve": {
+    "total": 38,
+    "signales": 0
+   },
+   "utile": {
+    "total": 34,
+    "signales": 4,
+    "notion": 4
+   }
+  }
+ }
+}

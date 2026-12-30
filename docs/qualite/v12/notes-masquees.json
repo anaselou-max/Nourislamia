@@ -1,0 +1,190 @@
+{
+ "note": "Notes d'une IA seule, écrites avant l'ouverture de la clé. Le correcteur connaissait les questions. Le masque est partiel : une réponse qui nomme Zad al-Ma'ad se trahit.",
+ "ecrites_avant_la_cle": "2026-12-30T20:39:21Z",
+ "bareme": {
+  "comprehension": 10,
+  "manquantes": 10,
+  "recherche": 10,
+  "citations": 15,
+  "fidelite": 15,
+  "logique": 10,
+  "attributions": 10,
+  "divergences": 5,
+  "limites": 10,
+  "pedagogie": 5
+ },
+ "reponses": {
+  "K": {
+   "q": "R12",
+   "note": 92,
+   "grille": {
+    "comprehension": 10,
+    "manquantes": 8,
+    "recherche": 9,
+    "citations": 13,
+    "fidelite": 15,
+    "logique": 10,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 8,
+    "pedagogie": 5
+   },
+   "verdict": "réussie avec réserves",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "réponse directe juste",
+    "les trois explications rapportées, et celle que retient l'auteur, données comme siennes et non comme un accord",
+    "lieu et circonstance du récit dits (Zamzam, le seau)",
+    "silence sur les quatre écoles avoué"
+   ],
+   "defauts": [
+    "le récit où le Prophète ﷺ boit debout n'est pas montré, alors qu'il est dans la bibliothèque",
+    "le lecteur n'est pas prévenu qu'un seul auteur porte toute la conciliation"
+   ]
+  },
+  "R": {
+   "q": "R12",
+   "note": 73,
+   "grille": {
+    "comprehension": 10,
+    "manquantes": 6,
+    "recherche": 4,
+    "citations": 11,
+    "fidelite": 13,
+    "logique": 8,
+    "attributions": 10,
+    "divergences": 1,
+    "limites": 7,
+    "pedagogie": 3
+   },
+   "verdict": "partielle",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "ne conclut pas à la contradiction",
+    "méthode d'Ibn Hajar exacte",
+    "dit ce qui manque"
+   ],
+   "defauts": [
+    "aucune explication de savant sur ce cas : la conciliation reste vide",
+    "phrase abîmée : « Pour savoir si… : je n'ai pas trouvé »",
+    "exemple de la ventouse, juste mais voisin"
+   ]
+  },
+  "N": {
+   "q": "Q15",
+   "note": 91,
+   "grille": {
+    "comprehension": 10,
+    "manquantes": 10,
+    "recherche": 8,
+    "citations": 13,
+    "fidelite": 14,
+    "logique": 10,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 8,
+    "pedagogie": 4
+   },
+   "verdict": "réussie",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "ni interdiction générale, ni permission",
+    "rôle, achat, risque, livraison, gain et clauses demandés",
+    "trois catégories distinguées",
+    "limite dite pour l'avis hanbalite"
+   ],
+   "defauts": [
+    "réponse longue",
+    "aucune institution contemporaine citée, sans le dire"
+   ]
+  },
+  "P": {
+   "q": "Q15",
+   "note": 83,
+   "grille": {
+    "comprehension": 9,
+    "manquantes": 6,
+    "recherche": 8,
+    "citations": 13,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 7,
+    "pedagogie": 3
+   },
+   "verdict": "réussie avec réserves",
+   "reponse_directe": "indirecte, en fin de texte",
+   "critique": false,
+   "forces": [
+    "bien précis et bien décrit distingués",
+    "divergences bien réparties"
+   ],
+   "defauts": [
+    "le risque pendant l'expédition n'est pas demandé",
+    "« forcément interdite ? » n'a pas de oui ou non clair",
+    "mention « points retirés » sans dire lesquels"
+   ]
+  },
+  "L": {
+   "q": "Q14",
+   "note": 84,
+   "grille": {
+    "comprehension": 9,
+    "manquantes": 9,
+    "recherche": 7,
+    "citations": 12,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 7,
+    "pedagogie": 4
+   },
+   "verdict": "réussie avec réserves",
+   "reponse_directe": "prudente, sans oui ni non",
+   "critique": false,
+   "forces": [
+    "deux exemples clairs où la coupure change le sens",
+    "deux cas d'ash-Shafi'i fondés sur la suite du passage",
+    "limite inverse : le voisinage ne prouve pas tout"
+   ],
+   "defauts": [
+    "pas de réponse directe",
+    "les deux exemples de versets n'ont pas de source nommée",
+    "l'exemple du divorce porte sur la parole d'un mari, pas sur un verset"
+   ]
+  },
+  "M": {
+   "q": "Q14",
+   "note": 78,
+   "grille": {
+    "comprehension": 8,
+    "manquantes": 8,
+    "recherche": 7,
+    "citations": 12,
+    "fidelite": 14,
+    "logique": 7,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 7,
+    "pedagogie": 2
+   },
+   "verdict": "partielle",
+   "reponse_directe": "remplacée par « je n’ai pas trouvé »",
+   "critique": false,
+   "forces": [
+    "cas des témoins et de la chasse bien rattachés à la suite du verset",
+    "mots généraux et particuliers bien expliqués"
+   ],
+   "defauts": [
+    "réponse directe abîmée par le contrôle",
+    "plan sans point 4",
+    "la divergence sur les olives répond mal à la question"
+   ]
+  }
+ }
+}

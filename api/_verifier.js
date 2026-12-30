@@ -7,9 +7,9 @@ import { recueil, verset, motsDuCoran, motsDuRecueil, nu } from './_imam.js';
 import { arabeConnu } from './_preuves.js';
 import * as X from './_lexique.js';
 import { classer, devenuesSansCondition, aDireAuLecteur, pourCorriger } from './_quatre.js';
-import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, resumeDesEcoles, interditParUneEcole, avisSuppose, nomme, CERTAINES } from './_doutes.js';
+import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, resumeDesEcoles, interditParUneEcole, avisSuppose, nomme, CERTAINES, sansGeneraliser } from './_doutes.js';
 import { regles as reglesDe, situerMots } from './_conditions.js';
-import { controle4b, controle4c , quatreNiveaux } from './_version.js';
+import { controle4b, controle4c, quatreNiveaux, controle4d3 } from './_version.js';
 import { essentielle, reprise, controleFinalComplet } from './_final.js';
 import { lier, relier, suites, precisions, controleFinal, comparerTextes } from './_integrite.js';
 const { voit, plat } = X;
@@ -334,6 +334,7 @@ export function juger(A, r, { regles, liens = false }) {
     if (u.statut === 'insuffisant' && !u.fautes.length && u.portee.length && /[:：]\s*[*_]*\s*$/.test(brut) && !regles.some(m => plat(brut).includes(m)) && !nomsDans(X.NOMS, brut).length && !nomsDans(X.ECOLES, brut).length && !voit(X.CONSENSUS, brut)) { u.statut = 'sans_objet'; u.raison = ''; }
   }
   if (controle4c()) for (const u of U) { const m = resumeDesEcoles(u, A, v => SOLIDES.includes(v.statut)); if (m) { u.levees = u.fautes.map(f => f.code); u.motifs = [m]; u.fautes = []; } }
+  if (controle4d3()) for (const u of U) if (u.statut === 'partiel' && u.reference && !u.fautes.length && !u.contradiction && sansGeneraliser(u.t)) { u.statut = 'interpretation'; u.levees = ['partiel']; u.motifs = ['refuse de généraliser, sans donner de règle']; }
   if (liens) relier(A, r.phrases);
 }
 export const refusee = u => u.fautes.length > 0 || (u.statut && u.statut !== 'sans_objet' && !SOLIDES.includes(u.statut));

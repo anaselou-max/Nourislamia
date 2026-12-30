@@ -13,3 +13,7 @@ export const livresNommes = () => hors() && process.env.NOUR_NOMMES !== '0';
 export const selection4d = () => hors() && process.env.NOUR_SELECTION !== '4c';
 // Le contrôle à quatre niveaux de la phase 4D.2 (_quatre.js). NOUR_CONTROLE=4c rend, phrase pour phrase, le contrôle des essais payants de la 4D.2.
 export const quatreNiveaux = () => controle4c() && process.env.NOUR_CONTROLE !== '4c';
+// Les corrections faites après les six essais de la 4D.3. NOUR_CONTROLE=4d2 rend le contrôle qui a été essayé (commit 2ab54db).
+export const controle4d3 = () => quatreNiveaux() && process.env.NOUR_CONTROLE !== '4d2';
+// L'étiquette « proche, mais à vérifier » de la phase 4D.3 (_applicabilite.js). Éteinte partout ; NOUR_APPLICABLE=1 l'allume en version d'essai. Elle n'enlève aucun passage.
+export const applicable = () => hors() && process.env.NOUR_APPLICABLE === '1';
