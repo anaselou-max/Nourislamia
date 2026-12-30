@@ -101,9 +101,16 @@ export function pourDossier(fiches) {
   const flous = ia.filter(f => INCERTAINES.includes(f.scientific_role) && !f.conflicting_facts.length); if (flous.length) l.push(`  Applicabilité non établie, jamais une preuve à eux seuls : ${flous.map(rep).join(' ')}`);
   return l.length ? `- Lecture préalable des passages, faite ${ia.length ? 'par une autre lecture, qui peut se tromper' : 'par un programme, qui ne comprend pas le texte'}. Vérifie chaque point dans le texte lui-même :\n${l.join('\n')}` : '';
 }
+// Ce que l'IA lit : d'abord ce que chaque sous-question tient pour ses preuves, puis ce que le programme met en doute, puis le reste, dans une limite. Une fiche par passage : au-delà, sa réponse serait coupée et tout serait perdu. Les autres gardent la fiche du programme.
+export const LOT = { passages: 24, signes: 24000 };
+export function aLire(E, fiches) {
+  const preuves = new Set(E.sous_questions.flatMap(s => s.preuves || [])), rang = p => preuves.has(p.passage_id) ? 0 : fiches.get(p.passage_id)?.conflicting_facts.length ? 1 : 2, l = []; let n = 0;
+  for (const p of E.passages.map((p, i) => [rang(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2])) { if (l.length === LOT.passages) break; if (l.length && n + p.t.length > LOT.signes) continue; n += p.t.length; l.push(p); }
+  return { ...E, passages: l };
+}
 // Tout en un. appeler(corps) : l'appel à l'IA, donné par chat.js ; absent, le programme lit seul. Une panne ne coûte que la lecture de l'IA.
 export async function audit(o, { mode = 'local', sensible = '', appeler = null } = {}) {
   const E = entree(o); let fiches = auditer(E), rejets = [], lus = 0, panne = ''; const raisons = risque(E, fiches, { sensible });
-  if (mode === 'ia' && raisons.length && appeler && E.passages.length) try { ({ fiches, rejets, lus } = controler(E, fiches, await appeler({ max_tokens: 9000, system: CONSIGNE, messages: [{ role: 'user', content: message(E) }] }, SCHEMA))); } catch (e) { panne = e.message; }
+  if (mode === 'ia' && raisons.length && appeler && E.passages.length) try { const lot = aLire(E, fiches); ({ fiches, rejets, lus } = controler(lot, fiches, await appeler({ max_tokens: 9000, system: CONSIGNE, messages: [{ role: 'user', content: message(lot) }] }, SCHEMA))); } catch (e) { panne = e.message; }
   return { mode, raisons, lus, rejets, panne, fiches, texte: pourDossier(fiches) };
 }
