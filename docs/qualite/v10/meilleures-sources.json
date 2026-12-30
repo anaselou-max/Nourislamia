@@ -1,0 +1,75 @@
+{
+ "note": "Meilleurs passages connus par question. Rapprochement fait par question, pas passage par passage. Jugement d'une IA, aucune relecture humaine.",
+ "questions": {
+  "Q01": {
+   "non_relie": [
+    "fatawa 21:416",
+    "ilam 2:131"
+   ],
+   "absent_utile": "فتح الباري ; عمدة القاري (hdith.com, h/323) : explication, pas une règle nouvelle",
+   "besoin": "non"
+  },
+  "Q03": {
+   "non_relie": [
+    "muslim 1154a",
+    "nasai 2322",
+    "zadmaad 2:102",
+    "fatawa 25:151"
+   ],
+   "absent_utile": "تحفة الأحوذي ; التلخيص الحبير (hdith.com, h/97471)",
+   "besoin": "non"
+  },
+  "Q04": {
+   "non_relie": [
+    "fatawa 24:158",
+    "muhalla 1:1376"
+   ],
+   "absent_utile": "chapitres de la prière d'al-Mughni (parties 3 à 5) ; كشاف القناع",
+   "besoin": "oui, pour l'école hanbalite"
+  },
+  "Q05": {
+   "non_relie": [
+    "qurtubi 3:1201",
+    "tabari 2:185"
+   ],
+   "absent_utile": "avis d'une académie de fiqh sur les traitements modernes",
+   "besoin": "oui, pour injections et inhalateurs"
+  },
+  "Q12": {
+   "non_relie": [
+    "muwafaqat 4:124",
+    "muwafaqat 4:211",
+    "fatawa 20:9"
+   ],
+   "absent_utile": "فتح الباري 7:471 (hdith.com, h/6287) : récit de Banu Qurayza",
+   "besoin": "non"
+  },
+  "Q13": {
+   "non_relie": [
+    "fatawa 13:490",
+    "fatawa 13:449",
+    "muwafaqat 2:68"
+   ],
+   "absent_utile": "un ouvrage de sciences du Coran sur la traduction",
+   "besoin": "oui, pour les règles de traduction"
+  },
+  "Q14": {
+   "non_relie": [
+    "muwafaqat 3:413",
+    "muwafaqat 3:93",
+    "risalashafii 7:16"
+   ],
+   "absent_utile": "روضة الناظر",
+   "besoin": "non"
+  },
+  "Q15": {
+   "non_relie": [
+    "zadmaad 5:1236",
+    "ilam 2:141",
+    "fatawa 20:576"
+   ],
+   "absent_utile": "avis d'une académie de fiqh sur la vente à distance",
+   "besoin": "oui, pour la vente en ligne actuelle"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "note": "Passages comptés dans la bibliothèque. L'école d'un livre vient du registre, non relue. Jugement d'une IA, aucune relecture humaine.",
+ "ecoles": [
+  {
+   "ecole": "hanafite",
+   "passages": 6577,
+   "relies_ia": [
+    "mabsut"
+   ],
+   "fondateurs": "absents (كتب ظاهر الرواية)",
+   "detail": "المبسوط",
+   "commentaires": "aucun",
+   "abreges": "aucun (الهداية : fiche)",
+   "avis_retenu": "aucun livre",
+   "divergences_internes": "Abu Hanifa et ses deux compagnons, seulement par as-Sarakhsi",
+   "comparatifs": "بداية المجتهد",
+   "fatwas": "aucune",
+   "risque": "présenter as-Sarakhsi comme toute l'école"
+  },
+  {
+   "ecole": "malikite",
+   "passages": 4887,
+   "relies_ia": [
+    "malik",
+    "bidayamujtahid"
+   ],
+   "fondateurs": "الموطأ ; المدونة : fiche",
+   "detail": "aucun",
+   "commentaires": "aucun",
+   "abreges": "aucun (الرسالة : fiche)",
+   "avis_retenu": "aucun livre",
+   "divergences_internes": "seulement ce qu'en dit Ibn Rushd",
+   "comparatifs": "بداية المجتهد",
+   "fatwas": "aucune",
+   "risque": "**le plus élevé** : l'avis malikite vient d'un livre comparatif ; Q01 l'a reconnu honnêtement, et la phrase a été retirée"
+  },
+  {
+   "ecole": "chaféite",
+   "passages": 7507,
+   "relies_ia": [
+    "umm"
+   ],
+   "fondateurs": "الأم ; الرسالة",
+   "detail": "الأم",
+   "commentaires": "aucun (المجموع : fiche)",
+   "abreges": "aucun (منهاج الطالبين : fiche)",
+   "avis_retenu": "aucun livre",
+   "divergences_internes": "ancien et nouvel avis non distingués",
+   "comparatifs": "بداية المجتهد",
+   "fatwas": "aucune",
+   "risque": "donner l'avis de l'imam comme avis de l'école (Q11)"
+  },
+  {
+   "ecole": "hanbalite",
+   "passages": 31922,
+   "relies_ia": [
+    "mughni"
+   ],
+   "fondateurs": "المسند",
+   "detail": "المغني, 32 parties absentes sur 74",
+   "commentaires": "المغني sur al-Khiraqi",
+   "abreges": "aucun (زاد المستقنع : fiche)",
+   "avis_retenu": "aucun livre",
+   "divergences_internes": "versions d'Ahmad dans المغني",
+   "comparatifs": "المغني",
+   "fatwas": "مجموع الفتاوى, non relié",
+   "risque": "confondre Ibn Taymiyya ou Ibn al-Qayyim avec l'école ; prière absente d'al-Mughni, ainsi que toute la suite après le ẓihar"
+  }
+ ]
+}
