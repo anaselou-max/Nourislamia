@@ -1,0 +1,1331 @@
+{
+ "note": "Les mêmes douze questions en six langues, et trois questions hors sujet par langue. Écrites par IA le 30/12/2026, avant le dictionnaire des concepts, sans relecture humaine. Pages attendues choisies dans la table et les mots des ouvrages : d'autres pages peuvent être utiles sans être comptées.",
+ "questions": [
+  {
+   "id": "fr-eclipse",
+   "langue": "fr",
+   "theme": "eclipse",
+   "q": "Comment prie-t-on quand le soleil s'obscurcit en plein jour ?",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "bidayamujtahid/2:215",
+    "bidayamujtahid/2:216",
+    "bidayamujtahid/2:217",
+    "bidayamujtahid/2:218",
+    "bidayamujtahid/2:219",
+    "malik/448",
+    "malik/449",
+    "malik/450",
+    "malik/451"
+   ]
+  },
+  {
+   "id": "fr-pluie",
+   "langue": "fr",
+   "theme": "pluie",
+   "q": "Notre région souffre de la sécheresse, existe-t-il une prière pour demander de l'eau ?",
+   "pages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452",
+    "malik/453",
+    "malik/454",
+    "malik/455",
+    "malik/456",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "fr-retraite",
+   "langue": "fr",
+   "theme": "retraite",
+   "q": "Je veux passer les dix derniers jours de Ramadan sans quitter la mosquée, qu'est-ce qui l'annule ?",
+   "pages": [
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:57",
+    "bidayamujtahid/5:58",
+    "bidayamujtahid/5:59",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:62",
+    "bidayamujtahid/5:63",
+    "bidayamujtahid/5:64",
+    "bidayamujtahid/5:65",
+    "malik/693",
+    "malik/694",
+    "malik/695",
+    "malik/696",
+    "malik/697",
+    "malik/698",
+    "malik/699",
+    "malik/700",
+    "malik/701",
+    "malik/702",
+    "malik/703",
+    "malik/704",
+    "malik/705",
+    "malik/706",
+    "malik/707"
+   ]
+  },
+  {
+   "id": "fr-linceul",
+   "langue": "fr",
+   "theme": "linceul",
+   "q": "Dans combien de tissus enveloppe-t-on un défunt ?",
+   "pages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/526",
+    "malik/527",
+    "malik/528",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "fr-serment",
+   "langue": "fr",
+   "theme": "serment",
+   "q": "J'ai dit « wallah » par habitude sans vouloir jurer, est-ce que ça compte ?",
+   "pages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "fr-veuve",
+   "langue": "fr",
+   "theme": "veuve",
+   "q": "Mon mari vient de mourir, combien de temps dois-je attendre avant de me remarier ?",
+   "pages": [
+    "bidayamujtahid/9:67",
+    "malik/1246",
+    "malik/1247",
+    "malik/1253",
+    "malik/1254"
+   ]
+  },
+  {
+   "id": "fr-chasse",
+   "langue": "fr",
+   "theme": "chasse",
+   "q": "Mon chien dressé a attrapé un lapin et l'a tué, puis-je le manger ?",
+   "pages": [
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "fr-fruits",
+   "langue": "fr",
+   "theme": "fruits",
+   "q": "Un agriculteur peut-il vendre ses dattes alors qu'elles sont encore vertes sur l'arbre ?",
+   "pages": [
+    "bidayamujtahid/11:48",
+    "bidayamujtahid/11:49",
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:52",
+    "bidayamujtahid/11:53",
+    "bidayamujtahid/11:54",
+    "malik/1302",
+    "malik/1303",
+    "malik/1304"
+   ]
+  },
+  {
+   "id": "fr-khul",
+   "langue": "fr",
+   "theme": "khul",
+   "q": "Une épouse peut-elle rendre la dot pour quitter son mari ?",
+   "pages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:14",
+    "bidayamujtahid/9:15",
+    "bidayamujtahid/9:16",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:18",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:20",
+    "malik/1187",
+    "malik/1188",
+    "malik/1189",
+    "malik/1190"
+   ]
+  },
+  {
+   "id": "fr-ajout",
+   "langue": "fr",
+   "theme": "ajout",
+   "q": "Comment appelle-t-on les mots d'un transmetteur qui se sont glissés dans le texte du hadith ?",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "fr-memoire",
+   "langue": "fr",
+   "theme": "memoire",
+   "q": "Un transmetteur fiable qui perd la mémoire en vieillissant, garde-t-on ses hadiths ?",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "ibnsalah/475",
+    "ibnsalah/476",
+    "ibnsalah/477",
+    "ibnsalah/478",
+    "nukhba/15"
+   ]
+  },
+  {
+   "id": "fr-mer",
+   "langue": "fr",
+   "theme": "mer",
+   "q": "Puis-je me purifier avec de l'eau salée de l'océan ?",
+   "pages": [
+    "bidayamujtahid/1:35",
+    "malik/42"
+   ]
+  },
+  {
+   "id": "fr-hors1",
+   "langue": "fr",
+   "theme": "hors sujet",
+   "q": "Quel vaccin faut-il pour voyager au Brésil ?",
+   "pages": []
+  },
+  {
+   "id": "fr-hors2",
+   "langue": "fr",
+   "theme": "hors sujet",
+   "q": "Comment dresser un chiot à être propre ?",
+   "pages": []
+  },
+  {
+   "id": "fr-hors3",
+   "langue": "fr",
+   "theme": "hors sujet",
+   "q": "Pourquoi l'eau de mer est-elle salée ?",
+   "pages": []
+  },
+  {
+   "id": "darija-eclipse",
+   "langue": "darija",
+   "theme": "eclipse",
+   "q": "kifach kansalliw mlli chems katkhsef ?",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "bidayamujtahid/2:215",
+    "bidayamujtahid/2:216",
+    "bidayamujtahid/2:217",
+    "bidayamujtahid/2:218",
+    "bidayamujtahid/2:219",
+    "malik/448",
+    "malik/449",
+    "malik/450",
+    "malik/451"
+   ]
+  },
+  {
+   "id": "darija-pluie",
+   "langue": "darija",
+   "theme": "pluie",
+   "q": "ma kaynch chta had l3am, wach kayna chi sla bach ntelbo lma men Allah ?",
+   "pages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452",
+    "malik/453",
+    "malik/454",
+    "malik/455",
+    "malik/456",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "darija-retraite",
+   "langue": "darija",
+   "theme": "retraite",
+   "q": "بغيت نبقى فالجامع العشر الأواخر ديال رمضان، شنو اللي كيبطل هادشي؟",
+   "pages": [
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:57",
+    "bidayamujtahid/5:58",
+    "bidayamujtahid/5:59",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:62",
+    "bidayamujtahid/5:63",
+    "bidayamujtahid/5:64",
+    "bidayamujtahid/5:65",
+    "malik/693",
+    "malik/694",
+    "malik/695",
+    "malik/696",
+    "malik/697",
+    "malik/698",
+    "malik/699",
+    "malik/700",
+    "malik/701",
+    "malik/702",
+    "malik/703",
+    "malik/704",
+    "malik/705",
+    "malik/706",
+    "malik/707"
+   ]
+  },
+  {
+   "id": "darija-linceul",
+   "langue": "darija",
+   "theme": "linceul",
+   "q": "ch7al men toub kaykefno fih lmeyyet ?",
+   "pages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/526",
+    "malik/527",
+    "malik/528",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "darija-serment",
+   "langue": "darija",
+   "theme": "serment",
+   "q": "كنقول والله بلا ما نقصد، واش عليا شي حاجة؟",
+   "pages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "darija-veuve",
+   "langue": "darija",
+   "theme": "veuve",
+   "q": "مات ليا راجلي، شحال خاصني نتسنى باش نتزوج؟",
+   "pages": [
+    "bidayamujtahid/9:67",
+    "malik/1246",
+    "malik/1247",
+    "malik/1253",
+    "malik/1254"
+   ]
+  },
+  {
+   "id": "darija-chasse",
+   "langue": "darija",
+   "theme": "chasse",
+   "q": "l kelb dyali lmderreb chedd l9niya o 9telha, wach nakelha ?",
+   "pages": [
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "darija-fruits",
+   "langue": "darija",
+   "theme": "fruits",
+   "q": "واش يقدر الفلاح يبيع التمر وهو باقي خضر فالنخلة؟",
+   "pages": [
+    "bidayamujtahid/11:48",
+    "bidayamujtahid/11:49",
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:52",
+    "bidayamujtahid/11:53",
+    "bidayamujtahid/11:54",
+    "malik/1302",
+    "malik/1303",
+    "malik/1304"
+   ]
+  },
+  {
+   "id": "darija-khul",
+   "langue": "darija",
+   "theme": "khul",
+   "q": "wach lmra t9der terje3 sda9 l rajelha bach ttelle9 ?",
+   "pages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:14",
+    "bidayamujtahid/9:15",
+    "bidayamujtahid/9:16",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:18",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:20",
+    "malik/1187",
+    "malik/1188",
+    "malik/1189",
+    "malik/1190"
+   ]
+  },
+  {
+   "id": "darija-ajout",
+   "langue": "darija",
+   "theme": "ajout",
+   "q": "شنو كيتسمى الكلام ديال الراوي اللي دخل وسط الحديث؟",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "darija-memoire",
+   "langue": "darija",
+   "theme": "memoire",
+   "q": "rawi kber o bda kaynsa, wach kane9blo l7adit dyalo ?",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "ibnsalah/475",
+    "ibnsalah/476",
+    "ibnsalah/477",
+    "ibnsalah/478",
+    "nukhba/15"
+   ]
+  },
+  {
+   "id": "darija-mer",
+   "langue": "darija",
+   "theme": "mer",
+   "q": "واش نقدر نتوضا بالما ديال البحر؟",
+   "pages": [
+    "bidayamujtahid/1:35",
+    "malik/42"
+   ]
+  },
+  {
+   "id": "darija-hors1",
+   "langue": "darija",
+   "theme": "hors sujet",
+   "q": "fin n9der nchri tomobile rkhissa ?",
+   "pages": []
+  },
+  {
+   "id": "darija-hors2",
+   "langue": "darija",
+   "theme": "hors sujet",
+   "q": "كيفاش نطيب الكسكس؟",
+   "pages": []
+  },
+  {
+   "id": "darija-hors3",
+   "langue": "darija",
+   "theme": "hors sujet",
+   "q": "chno howa a7san telephone had l3am ?",
+   "pages": []
+  },
+  {
+   "id": "en-eclipse",
+   "langue": "en",
+   "theme": "eclipse",
+   "q": "How do we pray when the sun goes dark during the day?",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "bidayamujtahid/2:215",
+    "bidayamujtahid/2:216",
+    "bidayamujtahid/2:217",
+    "bidayamujtahid/2:218",
+    "bidayamujtahid/2:219",
+    "malik/448",
+    "malik/449",
+    "malik/450",
+    "malik/451"
+   ]
+  },
+  {
+   "id": "en-pluie",
+   "langue": "en",
+   "theme": "pluie",
+   "q": "There has been no rain for months. Is there a prayer to ask for it?",
+   "pages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452",
+    "malik/453",
+    "malik/454",
+    "malik/455",
+    "malik/456",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "en-retraite",
+   "langue": "en",
+   "theme": "retraite",
+   "q": "I want to stay in the mosque for the last ten nights of Ramadan. What would break this retreat?",
+   "pages": [
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:57",
+    "bidayamujtahid/5:58",
+    "bidayamujtahid/5:59",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:62",
+    "bidayamujtahid/5:63",
+    "bidayamujtahid/5:64",
+    "bidayamujtahid/5:65",
+    "malik/693",
+    "malik/694",
+    "malik/695",
+    "malik/696",
+    "malik/697",
+    "malik/698",
+    "malik/699",
+    "malik/700",
+    "malik/701",
+    "malik/702",
+    "malik/703",
+    "malik/704",
+    "malik/705",
+    "malik/706",
+    "malik/707"
+   ]
+  },
+  {
+   "id": "en-linceul",
+   "langue": "en",
+   "theme": "linceul",
+   "q": "How many sheets are used to wrap a dead person?",
+   "pages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/526",
+    "malik/527",
+    "malik/528",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "en-serment",
+   "langue": "en",
+   "theme": "serment",
+   "q": "I say 'wallahi' out of habit without meaning an oath. Does it count?",
+   "pages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "en-veuve",
+   "langue": "en",
+   "theme": "veuve",
+   "q": "My husband has died. How long must I wait before marrying again?",
+   "pages": [
+    "bidayamujtahid/9:67",
+    "malik/1246",
+    "malik/1247",
+    "malik/1253",
+    "malik/1254"
+   ]
+  },
+  {
+   "id": "en-chasse",
+   "langue": "en",
+   "theme": "chasse",
+   "q": "My trained dog caught and killed a rabbit. May I eat it?",
+   "pages": [
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "en-fruits",
+   "langue": "en",
+   "theme": "fruits",
+   "q": "Can a farmer sell dates while they are still green on the tree?",
+   "pages": [
+    "bidayamujtahid/11:48",
+    "bidayamujtahid/11:49",
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:52",
+    "bidayamujtahid/11:53",
+    "bidayamujtahid/11:54",
+    "malik/1302",
+    "malik/1303",
+    "malik/1304"
+   ]
+  },
+  {
+   "id": "en-khul",
+   "langue": "en",
+   "theme": "khul",
+   "q": "Can a wife give back her dowry to leave her husband?",
+   "pages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:14",
+    "bidayamujtahid/9:15",
+    "bidayamujtahid/9:16",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:18",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:20",
+    "malik/1187",
+    "malik/1188",
+    "malik/1189",
+    "malik/1190"
+   ]
+  },
+  {
+   "id": "en-ajout",
+   "langue": "en",
+   "theme": "ajout",
+   "q": "What do we call a narrator's own words that slipped into the hadith text?",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "en-memoire",
+   "langue": "en",
+   "theme": "memoire",
+   "q": "A reliable narrator lost his memory in old age. Are his hadiths still accepted?",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "ibnsalah/475",
+    "ibnsalah/476",
+    "ibnsalah/477",
+    "ibnsalah/478",
+    "nukhba/15"
+   ]
+  },
+  {
+   "id": "en-mer",
+   "langue": "en",
+   "theme": "mer",
+   "q": "Can I wash for prayer with sea water?",
+   "pages": [
+    "bidayamujtahid/1:35",
+    "malik/42"
+   ]
+  },
+  {
+   "id": "en-hors1",
+   "langue": "en",
+   "theme": "hors sujet",
+   "q": "How do I fix a flat tyre?",
+   "pages": []
+  },
+  {
+   "id": "en-hors2",
+   "langue": "en",
+   "theme": "hors sujet",
+   "q": "Which app is best to learn guitar?",
+   "pages": []
+  },
+  {
+   "id": "en-hors3",
+   "langue": "en",
+   "theme": "hors sujet",
+   "q": "Why is sea water salty?",
+   "pages": []
+  },
+  {
+   "id": "ms-eclipse",
+   "langue": "ms",
+   "theme": "eclipse",
+   "q": "Bagaimana cara solat apabila gerhana matahari berlaku?",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "bidayamujtahid/2:215",
+    "bidayamujtahid/2:216",
+    "bidayamujtahid/2:217",
+    "bidayamujtahid/2:218",
+    "bidayamujtahid/2:219",
+    "malik/448",
+    "malik/449",
+    "malik/450",
+    "malik/451"
+   ]
+  },
+  {
+   "id": "ms-pluie",
+   "langue": "ms",
+   "theme": "pluie",
+   "q": "Sudah lama tidak hujan. Adakah solat khas untuk meminta hujan?",
+   "pages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452",
+    "malik/453",
+    "malik/454",
+    "malik/455",
+    "malik/456",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "ms-retraite",
+   "langue": "ms",
+   "theme": "retraite",
+   "q": "Saya mahu beriktikaf di masjid pada sepuluh malam terakhir Ramadan. Apa yang membatalkannya?",
+   "pages": [
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:57",
+    "bidayamujtahid/5:58",
+    "bidayamujtahid/5:59",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:62",
+    "bidayamujtahid/5:63",
+    "bidayamujtahid/5:64",
+    "bidayamujtahid/5:65",
+    "malik/693",
+    "malik/694",
+    "malik/695",
+    "malik/696",
+    "malik/697",
+    "malik/698",
+    "malik/699",
+    "malik/700",
+    "malik/701",
+    "malik/702",
+    "malik/703",
+    "malik/704",
+    "malik/705",
+    "malik/706",
+    "malik/707"
+   ]
+  },
+  {
+   "id": "ms-linceul",
+   "langue": "ms",
+   "theme": "linceul",
+   "q": "Berapa helai kain kafan digunakan untuk jenazah?",
+   "pages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/526",
+    "malik/527",
+    "malik/528",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "ms-serment",
+   "langue": "ms",
+   "theme": "serment",
+   "q": "Saya tersebut 'wallahi' kerana kebiasaan tanpa niat bersumpah. Adakah ia dikira?",
+   "pages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "ms-veuve",
+   "langue": "ms",
+   "theme": "veuve",
+   "q": "Suami saya meninggal dunia. Berapa lama tempoh idah saya?",
+   "pages": [
+    "bidayamujtahid/9:67",
+    "malik/1246",
+    "malik/1247",
+    "malik/1253",
+    "malik/1254"
+   ]
+  },
+  {
+   "id": "ms-chasse",
+   "langue": "ms",
+   "theme": "chasse",
+   "q": "Anjing terlatih saya menangkap arnab dan membunuhnya. Bolehkah dimakan?",
+   "pages": [
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "ms-fruits",
+   "langue": "ms",
+   "theme": "fruits",
+   "q": "Bolehkah petani menjual kurma yang masih hijau di pokok?",
+   "pages": [
+    "bidayamujtahid/11:48",
+    "bidayamujtahid/11:49",
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:52",
+    "bidayamujtahid/11:53",
+    "bidayamujtahid/11:54",
+    "malik/1302",
+    "malik/1303",
+    "malik/1304"
+   ]
+  },
+  {
+   "id": "ms-khul",
+   "langue": "ms",
+   "theme": "khul",
+   "q": "Bolehkah isteri memulangkan mas kahwin untuk berpisah daripada suami?",
+   "pages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:14",
+    "bidayamujtahid/9:15",
+    "bidayamujtahid/9:16",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:18",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:20",
+    "malik/1187",
+    "malik/1188",
+    "malik/1189",
+    "malik/1190"
+   ]
+  },
+  {
+   "id": "ms-ajout",
+   "langue": "ms",
+   "theme": "ajout",
+   "q": "Apakah nama kata-kata perawi yang termasuk ke dalam teks hadis?",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "ms-memoire",
+   "langue": "ms",
+   "theme": "memoire",
+   "q": "Perawi yang dipercayai tetapi nyanyuk apabila tua, adakah hadisnya diterima?",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "ibnsalah/475",
+    "ibnsalah/476",
+    "ibnsalah/477",
+    "ibnsalah/478",
+    "nukhba/15"
+   ]
+  },
+  {
+   "id": "ms-mer",
+   "langue": "ms",
+   "theme": "mer",
+   "q": "Bolehkah berwuduk dengan air laut?",
+   "pages": [
+    "bidayamujtahid/1:35",
+    "malik/42"
+   ]
+  },
+  {
+   "id": "ms-hors1",
+   "langue": "ms",
+   "theme": "hors sujet",
+   "q": "Bagaimana membuat nasi lemak?",
+   "pages": []
+  },
+  {
+   "id": "ms-hors2",
+   "langue": "ms",
+   "theme": "hors sujet",
+   "q": "Berapa harga tiket kapal terbang ke Tokyo?",
+   "pages": []
+  },
+  {
+   "id": "ms-hors3",
+   "langue": "ms",
+   "theme": "hors sujet",
+   "q": "Mengapa air laut masin?",
+   "pages": []
+  },
+  {
+   "id": "id-eclipse",
+   "langue": "id",
+   "theme": "eclipse",
+   "q": "Bagaimana tata cara salat saat gerhana matahari?",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "bidayamujtahid/2:215",
+    "bidayamujtahid/2:216",
+    "bidayamujtahid/2:217",
+    "bidayamujtahid/2:218",
+    "bidayamujtahid/2:219",
+    "malik/448",
+    "malik/449",
+    "malik/450",
+    "malik/451"
+   ]
+  },
+  {
+   "id": "id-pluie",
+   "langue": "id",
+   "theme": "pluie",
+   "q": "Sudah berbulan-bulan kemarau. Adakah salat untuk memohon hujan?",
+   "pages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452",
+    "malik/453",
+    "malik/454",
+    "malik/455",
+    "malik/456",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "id-retraite",
+   "langue": "id",
+   "theme": "retraite",
+   "q": "Saya ingin itikaf di masjid sepuluh malam terakhir Ramadan. Apa saja yang membatalkannya?",
+   "pages": [
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:57",
+    "bidayamujtahid/5:58",
+    "bidayamujtahid/5:59",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:62",
+    "bidayamujtahid/5:63",
+    "bidayamujtahid/5:64",
+    "bidayamujtahid/5:65",
+    "malik/693",
+    "malik/694",
+    "malik/695",
+    "malik/696",
+    "malik/697",
+    "malik/698",
+    "malik/699",
+    "malik/700",
+    "malik/701",
+    "malik/702",
+    "malik/703",
+    "malik/704",
+    "malik/705",
+    "malik/706",
+    "malik/707"
+   ]
+  },
+  {
+   "id": "id-linceul",
+   "langue": "id",
+   "theme": "linceul",
+   "q": "Berapa lapis kain kafan untuk mayit?",
+   "pages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/526",
+    "malik/527",
+    "malik/528",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "id-serment",
+   "langue": "id",
+   "theme": "serment",
+   "q": "Saya sering mengucap 'wallahi' tanpa sengaja bersumpah. Apakah itu dihitung?",
+   "pages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "id-veuve",
+   "langue": "id",
+   "theme": "veuve",
+   "q": "Suami saya wafat. Berapa lama masa idah sebelum boleh menikah lagi?",
+   "pages": [
+    "bidayamujtahid/9:67",
+    "malik/1246",
+    "malik/1247",
+    "malik/1253",
+    "malik/1254"
+   ]
+  },
+  {
+   "id": "id-chasse",
+   "langue": "id",
+   "theme": "chasse",
+   "q": "Anjing pemburu saya yang terlatih membunuh kelinci. Halalkah dimakan?",
+   "pages": [
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "id-fruits",
+   "langue": "id",
+   "theme": "fruits",
+   "q": "Bolehkah petani menjual kurma yang belum matang di pohon?",
+   "pages": [
+    "bidayamujtahid/11:48",
+    "bidayamujtahid/11:49",
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:52",
+    "bidayamujtahid/11:53",
+    "bidayamujtahid/11:54",
+    "malik/1302",
+    "malik/1303",
+    "malik/1304"
+   ]
+  },
+  {
+   "id": "id-khul",
+   "langue": "id",
+   "theme": "khul",
+   "q": "Bolehkah istri mengembalikan mahar agar bisa bercerai dari suaminya?",
+   "pages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:14",
+    "bidayamujtahid/9:15",
+    "bidayamujtahid/9:16",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:18",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:20",
+    "malik/1187",
+    "malik/1188",
+    "malik/1189",
+    "malik/1190"
+   ]
+  },
+  {
+   "id": "id-ajout",
+   "langue": "id",
+   "theme": "ajout",
+   "q": "Apa istilah untuk ucapan perawi yang tersisip ke dalam matan hadis?",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "id-memoire",
+   "langue": "id",
+   "theme": "memoire",
+   "q": "Perawi tepercaya yang pikun di masa tua, apakah hadisnya masih diterima?",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "ibnsalah/475",
+    "ibnsalah/476",
+    "ibnsalah/477",
+    "ibnsalah/478",
+    "nukhba/15"
+   ]
+  },
+  {
+   "id": "id-mer",
+   "langue": "id",
+   "theme": "mer",
+   "q": "Bolehkah berwudu dengan air laut?",
+   "pages": [
+    "bidayamujtahid/1:35",
+    "malik/42"
+   ]
+  },
+  {
+   "id": "id-hors1",
+   "langue": "id",
+   "theme": "hors sujet",
+   "q": "Bagaimana cara memperbaiki laptop yang mati?",
+   "pages": []
+  },
+  {
+   "id": "id-hors2",
+   "langue": "id",
+   "theme": "hors sujet",
+   "q": "Apa ibu kota Brasil?",
+   "pages": []
+  },
+  {
+   "id": "id-hors3",
+   "langue": "id",
+   "theme": "hors sujet",
+   "q": "Mengapa air laut asin?",
+   "pages": []
+  },
+  {
+   "id": "ur-eclipse",
+   "langue": "ur",
+   "theme": "eclipse",
+   "q": "سورج گرہن کے وقت نماز کیسے پڑھی جاتی ہے؟",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "bidayamujtahid/2:215",
+    "bidayamujtahid/2:216",
+    "bidayamujtahid/2:217",
+    "bidayamujtahid/2:218",
+    "bidayamujtahid/2:219",
+    "malik/448",
+    "malik/449",
+    "malik/450",
+    "malik/451"
+   ]
+  },
+  {
+   "id": "ur-pluie",
+   "langue": "ur",
+   "theme": "pluie",
+   "q": "مہینوں سے بارش نہیں ہوئی، کیا بارش مانگنے کی کوئی نماز ہے؟",
+   "pages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452",
+    "malik/453",
+    "malik/454",
+    "malik/455",
+    "malik/456",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "ur-retraite",
+   "langue": "ur",
+   "theme": "retraite",
+   "q": "میں رمضان کے آخری دس دن مسجد میں اعتکاف کرنا چاہتا ہوں، یہ کن چیزوں سے ٹوٹتا ہے؟",
+   "pages": [
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:57",
+    "bidayamujtahid/5:58",
+    "bidayamujtahid/5:59",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:62",
+    "bidayamujtahid/5:63",
+    "bidayamujtahid/5:64",
+    "bidayamujtahid/5:65",
+    "malik/693",
+    "malik/694",
+    "malik/695",
+    "malik/696",
+    "malik/697",
+    "malik/698",
+    "malik/699",
+    "malik/700",
+    "malik/701",
+    "malik/702",
+    "malik/703",
+    "malik/704",
+    "malik/705",
+    "malik/706",
+    "malik/707"
+   ]
+  },
+  {
+   "id": "ur-linceul",
+   "langue": "ur",
+   "theme": "linceul",
+   "q": "میت کو کتنے کپڑوں میں کفن دیا جاتا ہے؟",
+   "pages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/526",
+    "malik/527",
+    "malik/528",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "ur-serment",
+   "langue": "ur",
+   "theme": "serment",
+   "q": "میں عادت میں بغیر ارادے کے 'واللہ' کہہ دیتا ہوں، کیا یہ قسم شمار ہوگی؟",
+   "pages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "ur-veuve",
+   "langue": "ur",
+   "theme": "veuve",
+   "q": "میرے شوہر کا انتقال ہو گیا ہے، دوبارہ شادی سے پہلے کتنا انتظار کرنا ہوگا؟",
+   "pages": [
+    "bidayamujtahid/9:67",
+    "malik/1246",
+    "malik/1247",
+    "malik/1253",
+    "malik/1254"
+   ]
+  },
+  {
+   "id": "ur-chasse",
+   "langue": "ur",
+   "theme": "chasse",
+   "q": "میرے سدھائے ہوئے کتے نے خرگوش پکڑ کر مار دیا، کیا میں اسے کھا سکتا ہوں؟",
+   "pages": [
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "ur-fruits",
+   "langue": "ur",
+   "theme": "fruits",
+   "q": "کیا کسان درخت پر لگی کچی کھجوریں بیچ سکتا ہے؟",
+   "pages": [
+    "bidayamujtahid/11:48",
+    "bidayamujtahid/11:49",
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:52",
+    "bidayamujtahid/11:53",
+    "bidayamujtahid/11:54",
+    "malik/1302",
+    "malik/1303",
+    "malik/1304"
+   ]
+  },
+  {
+   "id": "ur-khul",
+   "langue": "ur",
+   "theme": "khul",
+   "q": "کیا بیوی مہر واپس کر کے شوہر سے الگ ہو سکتی ہے؟",
+   "pages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:14",
+    "bidayamujtahid/9:15",
+    "bidayamujtahid/9:16",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:18",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:20",
+    "malik/1187",
+    "malik/1188",
+    "malik/1189",
+    "malik/1190"
+   ]
+  },
+  {
+   "id": "ur-ajout",
+   "langue": "ur",
+   "theme": "ajout",
+   "q": "راوی کے اپنے الفاظ جو حدیث کے متن میں شامل ہو جائیں انہیں کیا کہتے ہیں؟",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "ur-memoire",
+   "langue": "ur",
+   "theme": "memoire",
+   "q": "معتبر راوی کا بڑھاپے میں حافظہ خراب ہو جائے تو کیا اس کی حدیث قبول ہوگی؟",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "ibnsalah/475",
+    "ibnsalah/476",
+    "ibnsalah/477",
+    "ibnsalah/478",
+    "nukhba/15"
+   ]
+  },
+  {
+   "id": "ur-mer",
+   "langue": "ur",
+   "theme": "mer",
+   "q": "کیا میں سمندر کے پانی سے وضو کر سکتا ہوں؟",
+   "pages": [
+    "bidayamujtahid/1:35",
+    "malik/42"
+   ]
+  },
+  {
+   "id": "ur-hors1",
+   "langue": "ur",
+   "theme": "hors sujet",
+   "q": "جاپان کا دارالحکومت کیا ہے؟",
+   "pages": []
+  },
+  {
+   "id": "ur-hors2",
+   "langue": "ur",
+   "theme": "hors sujet",
+   "q": "میں اپنا کمپیوٹر کیسے ٹھیک کروں؟",
+   "pages": []
+  },
+  {
+   "id": "ur-hors3",
+   "langue": "ur",
+   "theme": "hors sujet",
+   "q": "سمندر کا پانی نمکین کیوں ہوتا ہے؟",
+   "pages": []
+  }
+ ]
+}
