@@ -73,7 +73,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   };
   const brut = await s.etape('ecriture', () => ecrire(messages, 'reponse'));
   dire('verification');
-  const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet, liens: large };
+  const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet, liens: large, signales: [...new Set((D?.sous || []).flatMap(x => x.signales || []).map(r => r.ref.split(':')[0]))] };
   const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels, s.appels.length + 2); } }), signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
   let filtre, fin; const montrer = async t => { filtre = poser(hadiths, lang, false, P); fin = await filtre.ajouter(sujet ? await orienter(t, lang) : t) + await filtre.finir(); }; await montrer(V.texte);
   // Dernière vérification, sur le texte tel qu'il s'affiche : une phrase que la mise en forme a coupée part, avec ce qui en dépend

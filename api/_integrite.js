@@ -39,7 +39,7 @@ const saufs = parLangue({ fr: 'sauf|excepte|conditions?|(?:l|d)?exceptions?|seul
 // « Il », « elle » : la personne nommée avant. Une suite de « Il… Il… » renvoie à la même personne.
 const personne = parLangue({ fr: 'il|elle|ils|elles', en: 'he|she|they', es: 'ella|ellos', pt: 'ele|ela|eles', 'id ms': 'dia|ia|beliau|mereka', tr: 'o|onlar', sw: 'yeye|wao', ha: 'shi|ita|su', ru: 'он|она|они', de: 'er|sie', nl: 'hij|zij|ze', it: 'egli|lui|essi', ar: '(?:و|ف)?(?:هو|هي|هم) ', ur: 'وہ |انہوں', fa: 'او |آنها', bn: 'তিনি|তারা', hi: 'वह |वे |उन्होंने', zh: '他|她' }, true);
 const SIMPLES = { malik: /(?<!\p{L})malik(?!i|\p{L})/u, chafii: /(?<!\p{L})(?:s?ch|s|sy)afi(?:i|y)?(?!\p{L}|it)/u, ahmad: /(?<!\p{L})ah?med?(?!\p{L})|(?<!\p{L})ahmad(?!\p{L})/u, hanifa: /hanif/u, masud: /mas.?o?ud/u };
-export const nomsDe = s => { const p = plat(s.replace(REPERES, ' ')) + ' ', n = [...Object.keys(X.NOMS).filter(k => k !== 'malik' && k !== 'ahmad' && k !== 'hanifa' && X.NOMS[k].test(p)), ...Object.keys(SIMPLES).filter(k => SIMPLES[k].test(p) || (X.NOMS[k] && X.NOMS[k].test(p)))]; return [...new Set(n)].sort(); };
+export const nomsDe = s => { const p = plat(X.ouvrirElision(s.replace(REPERES, ' '))) + ' ', n = [...Object.keys(X.NOMS).filter(k => k !== 'malik' && k !== 'ahmad' && k !== 'hanifa' && X.NOMS[k].test(p)), ...Object.keys(SIMPLES).filter(k => SIMPLES[k].test(p) || (X.NOMS[k] && X.NOMS[k].test(p)))]; return [...new Set(n)].sort(); };
 export const ecolesDe = s => Object.keys(X.ECOLES).filter(k => voit(X.ECOLES[k], s.replace(REPERES, ' ')) && !(k === 'shafii' && SIMPLES.chafii.test(plat(s)) && !/ecole|madh|mazh|mazhab|mezh|ites?(?!\p{L})/u.test(plat(s))));
 const nomme = s => nomsDe(s).length + ecolesDe(s).length > 0, propre = u => u.reperes?.some(r => r.k !== '?');
 const libelle = u => /^\s*(?:[-*•]\s+)?\**[^*\[]{2,80}\*\*\s*$/.test(u.t);
@@ -107,6 +107,7 @@ export function suites(A, parti, { limite = u => voit(X.LIMITE, u.t) } = {}) {
   return { change, reecrites };
 }
 const PUCE = /^\s*(?:[-*•|]|\d+[.)])\s/;
+const avisDe = t => nomsDe(t).length || ecolesDe(t).length;
 export function precisions(A, parti) {
   const notes = new Set(), par = new Map(A.U.map(u => [u.id, u]));
   for (const u of A.U) {
@@ -114,6 +115,8 @@ export function precisions(A, parti) {
     if (u.precise && !parti.has(u.precise) && (propre(u) || u.portee?.length)) notes.add(u.precise);
     // Une phrase prouvée a dû partir au milieu d'un paragraphe : ce qui la précède peut être incomplet
     if (!u.precise && propre(u)) { let j = A.U.indexOf(u) - 1; while (j >= 0 && A.U[j].seul) j--; const p = A.U[j]; if (p && p.l === u.l && !p.titre && !p.etiquette && !parti.has(p.id) && !/^\s*\|/.test(A.lignes[u.l]) && !libelle(p)) notes.add(p.id); }
+    // Une liste d'avis, un par école ou par savant : si l'un part, le lecteur croirait qu'il n'y a que les autres
+    if (PUCE.test(A.lignes[u.l]) && avisDe(u.t)) { const l = A.U.filter(v => v.section === u.section && !v.seul && PUCE.test(A.lignes[v.l]) && avisDe(v.t)), r = l.filter(v => !parti.has(v.id)); if (l.length > 2 && r.length) { const d = r.at(-1).id; [...notes].filter(i => l.some(v => v.id === i)).forEach(i => notes.delete(i)); notes.add(d); continue; } }
     if (!PUCE.test(A.lignes[u.l])) continue; const a = [...A.U].reverse().find(v => v.id < u.id && !PUCE.test(A.lignes[v.l]) && !v.seul); if (!a || parti.has(a.id) || a.titre || !/[:：]\s*[*_]*\s*$/.test(a.t)) continue;
     const s = net(a.t); if (!compte(s, A.lang) && !saufs(s, A.lang) && !si(s, A.lang)) continue; const reste = A.U.filter(v => v.id > a.id && v.section === a.section && PUCE.test(A.lignes[v.l]) && !parti.has(v.id) && !A.U.some(w => w.id > a.id && w.id < v.id && !w.seul && !PUCE.test(A.lignes[w.l]))); if (reste.length) notes.add(reste.at(-1).id);
   }

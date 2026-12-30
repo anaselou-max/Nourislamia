@@ -67,7 +67,7 @@ export function motsPresents(extrait, s) {
 const CITATION = /«\s*([^»\n]+?)\s*»|“([^”\n]+)”|"([^"\n]+)"|「([^」\n]+)」|『([^』\n]+)』|‹([^›\n]+)›|„([^“”\n]+)[“”]/g, ARABE = /[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc](?:[^\p{L}\n[\]«»"“”]|[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc])*/gu;
 const NUMERO = /(?:n[°ºo]\.?|no\.?|nr\.?|№|#|رقم|نمبر|নং|संख्या|第|\(|,|:)?\s*[\d٠-٩۰-۹০-৯०-९]{1,5}/u, LIEN = /sunnah\s*\.\s*com|(?<![\p{L}])nour:[a-z]+\//iu, REF_LIBRE = /(?<![\d:])(\d{1,3})\s?:\s?(\d{1,3})(?![\d:])/g;
 const citations = s => [...s.matchAll(CITATION)].map(m => m.slice(1).find(Boolean)).filter(x => mots(x).length >= 4 || (/\p{Script=Han}/u.test(x) && x.length >= 6));
-const nomsDans = (table, s) => Object.keys(table).filter(k => voit(table[k], s));
+const nomsDans = (table, s) => { const o = X.ouvrirElision(s); return Object.keys(table).filter(k => voit(table[k], s) || (o !== s && voit(table[k], o))); };
 export const religieux = s => [X.ALLAH, X.PROPHETE, X.CONSENSUS, X.SAVANTS, X.COMPAGNONS, X.HADITH].some(r => voit(r, s)) || [X.ECOLES, X.NOMS, X.RECUEILS].some(t => nomsDans(t, s).length);
 async function termesDeRegle(lang) { const G = await lire('langues/glossaire.json'); return ['obligatoire', 'interdit', 'deconseille', 'recommande'].flatMap(k => [G[k][lang], G[k].fr]).map(x => plat(x.split(/[（(]/)[0]).trim()).filter(x => x.length > 1).map(x => (x.length > 7 ? x.slice(0, -2) : x)); }
 // La force d'une règle ne monte ni ne descend entre la source et la phrase : jugé seulement quand l'arabe de la source n'emploie qu'un seul des deux mots
@@ -80,15 +80,21 @@ async function forceChangee(s, S, lang) {
 const FONDATEUR = { hanafi: 'hanifa', maliki: 'malik', hanbali: 'ahmad' };
 const JAMAIS = new Set(['numero', 'lien', 'repere']);         // fautes qu'aucune formule de prudence n'excuse
 
+// Un intitulé court, seul sur sa ligne (« **Hanbalite** », « ## Les paroles des anciens »), annonce et n'affirme rien : ni verbe pour dire, ni accord, ni avis retenu, ni règle, ni nom propre suivi d'une phrase
+const VERBE = /(?:^| )(?:dit|disent|said|says|est|sont|a|ont|na|interdit|autorise|permet|impose|oblige|annule|exige|is|are|has|have|forbids?|allows?|permits?|requires?|invalidates?|يجب|يحرم|يجوز|يري|يوجب|يبطل|تجب|يقول|قال|melarang|mewajibkan|membolehkan|adalah|هے|ہے)(?= |$)/u;
+const intitule = (u, s) => (u.titre > 0 || /^\s*\*\*[^*]+\*\*\s*$/.test(u.ligne || '')) && mots(s).length <= 9 && !/[.:：؛;!]\s*\S/.test(s) && !VERBE.test(plat(s.replace(/[*_#]/g, ' '))) && ![X.CONSENSUS, X.PROPHETE].some(r => voit(r, s)) && (!voit(X.RETENU, s) || mots(s).length <= 2);
+// Le programme a trouvé d'autres récits et l'a dit à l'IA : elle peut annoncer leur existence, pas leur contenu, leur numéro ni leur degré
+export function signalAdmis(t, C) { const s = t.replace(REPERES, ' '), p = plat(s).replace(/['’-]/g, ' '), r = nomsDans(X.RECUEILS, s); return !!C.signales?.length && r.length > 0 && r.every(x => C.signales.includes(x)) && X.AUTRES_RECITS.test(plat(s)) && X.A_VERIFIER.test(p) && !/\d/.test(s) && !voit(X.DEGRE, plat(s).replace(/(?:صحيح|sahih|shahih|sahih al.?) ?(?=(?:al.?)?(?:البخاري|مسلم|bukhari|boukhari|muslim|mouslim))/gu, ' ')) && !nomsDans(X.ECOLES, s).length; }
+
 // Rend les fautes d'une phrase, déduites du seul texte et des sources reçues
 async function fautesDe(u, C) {
   const { lang, question, exempte, sensible } = C, s = u.t.replace(REPERES, ' ').replace(/[\u2066-\u2069]/g, ''), f = [], dit = (code, detail = '') => f.push({ code, detail });
   for (const r of u.reperes) if (!C.sources.has(cleRepere(r))) dit('repere', r.brut);
   if (LIEN.test(s)) dit('lien');
-  if (!s.replace(/[\s*#>.,:;|-]/g, '') || exempte(s)) return f;
-  const S = u.portee.map(k => C.sources.get(k)).filter(Boolean), a = k => S.some(x => x.k === k), cite = k => [...C.sources.values()].some(x => x.k === k), etiquetteSeule = u.titre > 0 && mots(s).length <= 6 && !/[.:：]/.test(s), P = S.filter(x => x.k === 'p'), rtl = N.rtl(lang);
+  if (!s.replace(/[\s*#>.,:;|-]/g, '') || exempte(s) || signalAdmis(s, C)) return f;
+  const S = u.portee.map(k => C.sources.get(k)).filter(Boolean), a = k => S.some(x => x.k === k), cite = k => [...C.sources.values()].some(x => x.k === k), etiquetteSeule = (u.titre > 0 && mots(s).length <= 6 && !/[.:：]/.test(s)) || intitule(u, s), P = S.filter(x => x.k === 'p'), rtl = N.rtl(lang);
   const limite = u.prudent || voit(X.LIMITE, s) || (X.QUESTION.test(s) && !u.etiquette), Q = plat(question), cites = citations(s), libres = cites.filter(x => !(Q.includes(plat(x).trim()) && limite));      // reprendre la phrase du lecteur pour dire qu'elle n'est pas prouvée est permis
-  const recueils = nomsDans(X.RECUEILS, s), ecoles = nomsDans(X.ECOLES, s.replace(/(?:ibn|bin|ben|b\.|ибн)\s+[hḥхХ][aа][nн][bб][aа][lл]\b/giu, ' ')).filter(k => !(k === 'shafii' && !/ecole|madh|mazh|mezh|мазхаб|مذهب|juri|school/.test(plat(s)) && P.some(p => p.livre === 'umm'))), noms = nomsDans(X.NOMS, s), dire = voit(X.DIT, s), allah = voit(X.ALLAH, s), prophete = voit(X.PROPHETE, s), compagnon = voit(X.COMPAGNONS, s);
+  const recueils = nomsDans(X.RECUEILS, s), ecoles = nomsDans(X.ECOLES, s.replace(/(?:ibn|bin|ben|b\.|ибн)\s+[hḥхХ][aа][nн][bб][aа][lл]\b/giu, ' ')).filter(k => !(k === 'shafii' && !/ecole|madh|mazh|mezh|мазхаб|مذهب|juri|school/.test(plat(s)) && P.some(p => p.livre === 'umm'))), noms = nomsDans(X.NOMS, s), dire = voit(X.DIT, s), allah = voit(X.ALLAH, s), prophete = voit(X.PROPHETE, plat(s).replace(X.PAS_DU_PROPHETE, ' ')), compagnon = voit(X.COMPAGNONS, s);
   // Références : un numéro ne vient que de l'app
   const chiffre = s.replace(/^\s*\d+[.)]\s/, '');
   if ((recueils.length || voit(X.HADITH, s)) && new RegExp(`(?:${recueils.length ? '' : '(?:n[°ºo]|no|nr|№|#|رقم)\\.?'})\\s*[\\d٠-٩۰-۹]{1,5}`, 'iu').test(chiffre) && (recueils.length ? NUMERO.test(chiffre) && !/^\D*(?:[12]?\d{1,3})\s*(?:ans|years|siecle|h\b)/.test(plat(chiffre)) : true) && !(limite && [...chiffre.matchAll(/\d+/g)].every(m => Q.includes(m[0])))) dit('numero');
@@ -96,7 +102,8 @@ async function fautesDe(u, C) {
   if (recueils.length && !limite && !etiquetteSeule && ![...C.sources.values()].some(x => x.k === 'h' && recueils.includes(x.cle.split(':')[1])) && !(P.length && recueils.every(k => P.some(p => voit(X.RECUEILS[k], p.t))))) dit('recueil');      // « At-Tirmidhi a entendu al-Boukhari… » : le passage cité nomme les deux
   // Attributions
   const PL = [...P, ...(u.liste || []).map(k => C.sources.get(k)).filter(x => x?.k === 'p')];
-  if (noms.length && !limite && !etiquetteSeule) { const admis = new Set(PL.flatMap(p => [X.auteurDe[p.livre], ...(p.ecoles || []).map(e => FONDATEUR[e]), ...nomsDans(X.NOMS, p.t)])); if (noms.some(n => !admis.has(n))) dit('savant'); }
+  if (noms.length && !limite && !(etiquetteSeule && (u.titre > 0 && mots(s).length <= 6 || noms.every(n => [...C.sources.values()].some(x => x.k === 'p' && (X.auteurDe[x.livre] === n || voit(X.NOMS[n], x.t))))))) {      // un intitulé qui nomme un savant demande un texte de lui ou sur lui dans la réponse
+     const admis = new Set(PL.flatMap(p => [X.auteurDe[p.livre], ...(p.ecoles || []).map(e => FONDATEUR[e]), ...nomsDans(X.NOMS, p.t)])); if (noms.some(n => !admis.has(n))) dit('savant'); }
   if (ecoles.length && !limite && !etiquetteSeule && ecoles.some(e => !PL.some(p => p.ecole === e || p.ecoles.includes(e) || voit(X.ECOLES[e], p.t)))) dit('ecole');
   const desaccord = X.PAS_ACCORD.test(plat(s)) && [...C.sources.values()].some(x => x.k === 'p' && X.DIVERGE_AR.test(enArabe(x.t)));
   if (!desaccord && voit(X.CONSENSUS, s) && !P.some(p => voit(X.CONSENSUS, p.t))) { if (!limite || /(?:aucun savant|nul savant|no scholar) (?:ne |n|disput|den|disag|reject)/.test(plat(s))) dit('consensus'); }
@@ -133,7 +140,7 @@ async function fautesDe(u, C) {
 // Un passage nomme-t-il tous les savants, écoles et recueils d'une phrase ?
 const nommes = (s, p) => p?.k === 'p' && nomsDans(X.NOMS, s).every(n => n === X.auteurDe[p.livre] || (p.ecoles || []).some(e => FONDATEUR[e] === n) || voit(X.NOMS[n], p.t)) && nomsDans(X.ECOLES, s).every(e => p.ecole === e || (p.ecoles || []).includes(e) || voit(X.ECOLES[e], p.t)) && nomsDans(X.RECUEILS, s).every(k => voit(X.RECUEILS[k], p.t));
 // Le programme juge toutes les phrases d'un texte. etat : { lignes, U } avec, pour chaque unité, sa portée (les repères qui la prouvent) et ses fautes
-export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passages = new Map(), question = '', sensible = '' } = {}) {
+export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passages = new Map(), question = '', sensible = '', signales = [] } = {}) {
   const { lignes, U } = decouper(texte), sources = new Map(), G = await lire('langues/glossaire.json'), aucune = (await textes(lang)).livre.sansPreuve;
   for (const u of U) for (const r of u.reperes) { const s = await sourceDe(r, { lang, hadiths, passages }); if (s) sources.set(s.cle, s); }
   const formule = plat(aucune).trim(), exempte = s => { const p = plat(s).trim(); return p.includes(formule) || (voit(X.RITUEL, s) && p.length < 90); }, sens = [...new Set([G.sens_court[lang], G.sens_court.fr, G.sens_court.en, G.sens_court.ar].map(plat))];
@@ -155,10 +162,10 @@ export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passag
     u.liste = []; if (!u.titre && !u.seul && /[:：]\s*[*_]*\s*$/.test(u.t)) for (const v of U.slice(i + 1)) { if (!/^\s*(?:[-*•|]|\d+[.)])\s/.test(lignes[v.l]) || v.section !== u.section) break; u.liste.push(...de(v)); }
     u.appui = !!u.portee.length || U.some(v => v.section === u.section && v.id > j && de(v).length);
   });
-  const C = { lang, question, sources, exempte, sensible }; for (const u of U) u.fautes = await fautesDe(u, C);
+  const C = { lang, question, sources, exempte, sensible, signales }; for (const u of U) u.fautes = await fautesDe(u, C);
   // Le sens d'un hadith refusé part avec lui
   U.forEach((u, i) => { const p = U[i - 1]; if (u.etiquette && p && p.seul && p.fautes.length && !p.reperes.some(r => sources.has(cleRepere(r)))) for (const v of U) if (v.l === u.l && !v.fautes.length) v.fautes.push({ code: 'suite', detail: '' }); });
-  return lier({ lignes, U, sources, exempte, aucune, lang }, renvoie);
+  return lier({ lignes, U, sources, exempte, aucune, lang, signales }, renvoie);
 }
 
 // ── RETIRER ── enlève les phrases refusées, et tout ce qui n'a plus de sens sans elles
@@ -296,7 +303,7 @@ export async function lireReponse(A, { question, lang, passages = new Map(), sen
     if (SOLIDES.includes(u.statut) || u.statut === 'partiel') { const s = A.sources.get(u.source); if (!s || !motsPresents(String(p.mots || ''), s)) { u.statut = 'insuffisant'; u.raison = s ? 'mots introuvables dans la source citée' : 'source absente de la réponse'; } else u.reference = p.mots; }
     // Une phrase sans repère nomme un savant : la source que le second lecteur désigne, mots retrouvés, le nomme aussi. Elle est citée ailleurs dans la réponse.
     lever(A, u);
-    if (u.titre && u.statut === 'insuffisant' && !religieux(brut)) u.statut = 'sans_objet';
+    if (u.statut === 'insuffisant' && (u.titre && !religieux(brut) || !u.fautes.length && (intitule(u, brut) || signalAdmis(brut, A)))) { u.statut = 'sans_objet'; u.raison = ''; }
     // Une annonce (« Voici le hadith : ») n'affirme rien d'autre que ce qui la suit, et qui est contrôlé
     if (u.statut === 'insuffisant' && !u.fautes.length && u.portee.length && /[:：]\s*[*_]*\s*$/.test(brut) && !regles.some(m => plat(brut).includes(m)) && !nomsDans(X.NOMS, brut).length && !nomsDans(X.ECOLES, brut).length && !voit(X.CONSENSUS, brut)) { u.statut = 'sans_objet'; u.raison = ''; }
   }

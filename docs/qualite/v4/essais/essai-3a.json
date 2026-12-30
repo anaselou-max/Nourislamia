@@ -1,0 +1,2976 @@
+{
+ "date": "2026-12-30",
+ "version": "phase-3a-0320a5c : moteur corrigé de la phase 2D, figé, correction ciblée allumée",
+ "plafond_usd": 1.5,
+ "total_usd": 0.9229,
+ "note": "Réponses réelles, reproduites sans retouche. Aucune relecture humaine. Les traductions et statuts viennent de l'IA.",
+ "questions": [
+  {
+   "id": "R04",
+   "lang": "ar",
+   "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
+   "reponse": "بسم الله الرحمن الرحيم\n\nفهمتُ سؤالك هكذا: من أكل في نهار رمضان ناسيًا صومه، هل يجب عليه قضاء ذلك اليوم؟\n\n## الجواب المباشر\nتُتمّ صومك كما في الحديث الآتي. أما القضاء فقد أوجبه الإمام مالك في الموطأ ⁨(موطأ مالك, 681)⁩ (nour:malik/681)، ويرى ابن رشد أن أثر النسيان في إسقاط القضاء بيّن ⁨(بداية المجتهد ونهاية المقتصد, 5:37)⁩ (nour:bidayamujtahid/5:37)\n\n## الدليل من السنة\n\n\n> ⁧« مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ »⁩\n\n**المعنى :** من نسي أنه صائم فأكل أو شرب فليكمل صومه، لأن الله هو الذي أطعمه وسقاه.\n\n- **الإسناد :** ⁧وَحَدَّثَنِي عَمْرُو بْنُ مُحَمَّدٍ النَّاقِدُ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ هِشَامٍ الْقُرْدُوسِيِّ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، - رضى الله عنه - قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم⁩\n- **الدرجة :** صحيح\n- **المرجع :** صحيح مسلم، رقم ⁦1155⁩ · الراوي: أبو هريرة (sunnah.com/muslim:1155)\n\n\n## رفع المؤاخذة عن الناسي\n\n[[2:286]]\n\nيذكر السعدي أن الله رفع عن المؤمنين المؤاخذة في الخطأ والنسيان، ويستخرج من الآية قاعدة العفو عنهما في العبادات وحقوق الله ⁨(تفسير السعدي, 2:286)⁩ (nour:sadi/2:286)\n\n## مسألة القضاء\n\nقال الإمام مالك إن من أكل أو شرب في رمضان ساهيًا أو ناسيًا، أو في صيام واجب عليه، فعليه قضاء يوم مكانه ⁨(موطأ مالك, 681)⁩ (nour:malik/681)\n\nويذكر ابن رشد أن حديث أبي هريرة في إتمام الناسي صومه يشهد له عموم رفع الخطأ والنسيان، وأن هذا الحديث دلّ على رفع القضاء عن الناسي ⁨(بداية المجتهد ونهاية المقتصد, 5:37)⁩ (nour:bidayamujtahid/5:37)\n\n## الخلاف في الجماع ناسيًا\nهذه مسألة غير مسألة الأكل والشرب، لكن ابن رشد ينقل فيها خلافًا ⁨(بداية المجتهد ونهاية المقتصد, 5:37)⁩ (nour:bidayamujtahid/5:37):\n- مالك: عليه القضاء دون الكفارة ⁨(بداية المجتهد ونهاية المقتصد, 5:37)⁩ (nour:bidayamujtahid/5:37)\n- أحمد وأهل الظاهر: عليه القضاء والكفارة ⁨(بداية المجتهد ونهاية المقتصد, 5:37)⁩ (nour:bidayamujtahid/5:37)\n\nأما حكم **الأكل والشرب** ناسيًا عند الحنفية والشافعية والحنابلة، فلم أجد في المكتبة مرجعًا يمكن التحقق منه لهذا القول. فاسأل عنه عالمًا بالمذهب الذي تتبعه.\n\n## الخلاصة\nالثابت من الحديث المذكور أن من أكل أو شرب ناسيًا يُتمّ صومه. أما القضاء فقد أوجبه مالك، ورأى ابن رشد أن النسيان يُسقطه، ولم أتحقق من أقوال المذاهب الثلاثة الأخرى في الأكل والشرب. ولمعرفة ما تعمل به في يومك، راجع عالمًا تثق به.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1667,
+     "sortie": 351,
+     "usd": 0.006844,
+     "ms": 2595
+    },
+    {
+     "role": "reponse",
+     "entree": 29942,
+     "sortie": 2607,
+     "usd": 0.085954,
+     "ms": 16716
+    },
+    {
+     "role": "relecture",
+     "entree": 10224,
+     "sortie": 4101,
+     "usd": 0.061458,
+     "ms": 24059
+    },
+    {
+     "role": "correction",
+     "entree": 31598,
+     "sortie": 1688,
+     "usd": 0.080076,
+     "ms": 10599
+    },
+    {
+     "role": "relecture",
+     "entree": 9991,
+     "sortie": 3424,
+     "usd": 0.054222,
+     "ms": 19668
+    }
+   ],
+   "cout_usd": 0.2886,
+   "secondes": 74.5,
+   "etapes_ms": {
+    "analyse": 2605,
+    "sources": 226,
+    "ecriture": 16716,
+    "verification": 54610
+   },
+   "correction_par_ia": true,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "Celui qui mange par oubli pendant un jour de Ramadan doit-il rattraper ce jour ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "malik/681",
+       "bidayamujtahid/5:37",
+       "bidayamujtahid/5:34",
+       "h:muslim:1155",
+       "h:tirmidhi:721",
+       "h:bukhari:6669",
+       "h:ibnmajah:1673",
+       "h:bukhari:1933"
+      ],
+      "contraires": [
+       "bidayamujtahid/5:37"
+      ],
+      "signales": []
+     },
+     {
+      "id": 2,
+      "texte": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "bidayamujtahid/5:20",
+       "bidayamujtahid/5:30",
+       "malik/681",
+       "h:muslim:1155",
+       "h:tirmidhi:721",
+       "h:bukhari:6669",
+       "h:ibnmajah:1673",
+       "h:bukhari:1933",
+       "h:bukhari:1893",
+       "h:muslim:1080g"
+      ],
+      "contraires": [
+       "bidayamujtahid/5:20"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {
+     "hanafi": {
+      "nom": "hanafite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/7:143",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     },
+     "maliki": {
+      "nom": "malikite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "malik/681",
+        "statut": "avis de Malik, fondateur, transmis dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"
+       },
+       {
+        "passage": "bidayamujtahid/5:37",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "shafii": {
+      "nom": "chafi'ite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/5:37",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     },
+     "hanbali": {
+      "nom": "hanbalite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/5:37",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     }
+    },
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "darija, familier"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "connaître une règle"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 0 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "2"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "fiqh"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "6 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "1 avant, 3 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "25 hadith(s) gardé(s) sur 28, 0 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "rien de plus au-dessus du seuil"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "7 passage(s) qui parlent de divergence, 1 d'accord, 4 école(s) sur 4"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "12 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "aucune supposition repérée"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "2 sous-question(s) sur 2 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "4 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 5, divergence 5, interpretation 2"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "من نسي وهو صائم",
+     "أكل أو شرب ناسيا",
+     "فإنما أطعمه الله وسقاه",
+     "أفطر في رمضان ناسيا",
+     "لا قضاء عليه ولا كفارة",
+     "وضع عن أمتي الخطأ والنسيان"
+    ],
+    "references": [],
+    "versets": [
+     "2:286",
+     "33:5"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Celui qui mange par oubli pendant un jour de Ramadan doit-il rattraper ce jour ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "من أكل ناسيا في رمضان",
+       "قضاء الصائم الناسي",
+       "الأكل ناسيا عند المالكية"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "muslim:1155",
+    "tirmidhi:721",
+    "bukhari:6669",
+    "ibnmajah:1673",
+    "nasai:5421",
+    "ibnmajah:2045",
+    "muslim:1150",
+    "bukhari:1933",
+    "bukhari:1893",
+    "bukhari:5641",
+    "bukhari:2528",
+    "ibnmajah:1751",
+    "ibnmajah:3669",
+    "bukhari:6616",
+    "bukhari:2529",
+    "nasai:613",
+    "muslim:2734a",
+    "bukhari:5649",
+    "muslim:1147",
+    "muslim:663a",
+    "bukhari:1896",
+    "bukhari:7492",
+    "tirmidhi:2485",
+    "muslim:1080g",
+    "ibnmajah:2423",
+    "bukhari:5039",
+    "bukhari:1954",
+    "abudawud:3776"
+   ],
+   "transmis": [
+    "muslim:1155",
+    "tirmidhi:721",
+    "bukhari:6669",
+    "ibnmajah:1673",
+    "nasai:5421",
+    "ibnmajah:2045",
+    "muslim:1150",
+    "bukhari:1933",
+    "bukhari:1893",
+    "bukhari:5641",
+    "bukhari:2528",
+    "ibnmajah:1751",
+    "ibnmajah:3669",
+    "bukhari:6616",
+    "bukhari:2529",
+    "nasai:613",
+    "muslim:2734a",
+    "muslim:1147",
+    "bukhari:1896",
+    "bukhari:7492",
+    "muslim:1080g",
+    "ibnmajah:2423",
+    "bukhari:5039",
+    "bukhari:1954",
+    "abudawud:3776",
+    "sadi/2:286",
+    "ibnkathir/2:286",
+    "sadi/33:5",
+    "ibnkathir/33:5",
+    "sadi/33:35",
+    "ibnkathir/33:35",
+    "sadi/19:23",
+    "ibnkathir/19:23",
+    "sadi/26:155",
+    "ibnkathir/26:155",
+    "malik/681",
+    "bidayamujtahid/5:37",
+    "bidayamujtahid/5:38",
+    "bidayamujtahid/5:34",
+    "bidayamujtahid/5:35",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/7:143",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "bidayamujtahid/7:144"
+   ],
+   "passages_cites": {
+    "bidayamujtahid/5:37": {
+     "role": "preuve",
+     "entier": true,
+     "t": "(وأما المسألة الثانية) وهو إذا جامع ناسيا لصومه، فإن الشافعي وأبا حنيفة يقولان: لا قضاء عليه ولا كفارة. قال مالك: عليه القضاء دون الكفارة. وقال أحمد وأهل الظاهر عليه القضاء والكفارة وسبب اختلافهم في قضاء الناسي معارضة ظاهر الأثر في ذلك للقياس وأما القياس فهو تشبيه ناسي الصوم بناسي الصلاة، فمن شبهه بناسي الصلاة أوجب عليه القضاء كوجوبه بالنص على ناسي الصلاة. وأما الأثر المعارض بظاهره لهذا القياس فهو ما خرجه البخاري ومسلم عن أبي هريرة قال: قال رسول الله ﷺ: \"من نسي وهو صائم فأكل أو شرب فليتم صومه فإنما أطعمه الله وسقاه\" وهذا الأثر يشهد له عموم قوله عليه الصلاة والسلام \"رفع عن أمتي الخطأ والنسيان وما استكرهوا عليه\" ومن هذا الباب اختلافهم فيمن ظن أن الشمس قد غربت فأفطر ثم ظهرت الشمس بعد ذلك هل عليه قضاء أم لا؟ وذلك أن هذا مخطئ، والمخطئ والناسي حكمهما واحد، فكيفما قلنا فتأثير النسيان في إسقاط القضاء بين والله أعلم. وذلك أنّا إن قلنا أن الأصل هو أن لا يلزم الناسي قضاء حتى يدل الدليل على ذلك وجب أن يكون النسيان لا يوجب القضاء في الصوم إذ لا دليل ههنا على ذلك بخلاف الأمر في الصلاة، وإن قلنا أن الأصل هو إيجاب القضاء حتى يدل الدليل على رفعه عن الناسي فقد دل الدليل في حديث أبي هريرة على رفعه عن الناسي، اللهم إلا أن يقول قائل: إن الدليل الذي استثنى ناسي الصوم من ناسي سائر العبادات التي رفع عن تاركها الحرج بالنص هو قياس الصوم على الصلاة، ولكن إيجاب القضاء فيه ضعف، وإنما القضاء عند الأكثر واجب بأمر متجدد."
+    },
+    "malik/681": {
+     "role": "preuve",
+     "entier": true,
+     "t": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ سَمِعَ سَعِيدَ بْنَ الْمُسَيَّبِ، يُسْأَلُ عَنْ قَضَاءِ، رَمَضَانَ فَقَالَ سَعِيدٌ أَحَبُّ إِلَىَّ أَنْ لاَ يُفَرَّقَ قَضَاءُ رَمَضَانَ وَأَنْ يُوَاتَرَ.  قَالَ يَحْيَى سَمِعْتُ مَالِكًا يَقُولُ فِيمَنْ فَرَّقَ قَضَاءَ رَمَضَانَ فَلَيْسَ عَلَيْهِ إِعَادَةٌ وَذَلِكَ مُجْزِئٌ عَنْهُ وَأَحَبُّ ذَلِكَ إِلَىَّ أَنْ يُتَابِعَهُ.  قَالَ مَالِكٌ مَنْ أَكَلَ أَوْ شَرِبَ فِي رَمَضَانَ سَاهِيًا أَوْ نَاسِيًا أَوْ مَا كَانَ مِنْ صِيَامٍ وَاجِبٍ عَلَيْهِ أَنَّ عَلَيْهِ قَضَاءَ يَوْمٍ مَكَانَهُ."
+    },
+    "sadi/2:286": {
+     "role": "tafsir",
+     "entier": true,
+     "t": "{لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ (286)}.\n{286} فهذه الدعوات مقبولة من مجموع المؤمنين قطعاً ومن أفرادهم إذا لم يمنع من ذلك مانع في الأفراد، وذلك أن الله رفع عنهم المؤاخذة في الخطأ والنسيان وأن الله سهل عليهم شرعه غاية التسهيل، ولم يحملهم من المشاق والآصار والأغلال ما حمله على من قبلهم، ولم يحملهم فوق طاقتهم، وقد غفر لهم ورحمهم ونصرهم على القوم الكافرين. فنسأل الله تعالى بأسمائه وصفاته وبما منَّ به علينا من التزام دينه أن يحقق لنا ذلك وأن ينجز لنا ما وعدنا على لسان نبيه، وأن يصلح أحوال المؤمنين.\nويؤخذ من هذا قاعدة التيسير ونفي الحرج في أمور الدين كلها، وقاعدة العفو عن النسيان والخطأ في العبادات وفي حقوق الله تعالى، وكذلك في حقوق الخلق من جهة رفع المأثم وتوجيه الذم، وأما وجوب ضمان المتلفات خطأً أو نسياناً في النفوس والأموال فإنه مرتب على الإتلاف بغير حق، وذلك شامل لحالة الخطأ والنسيان والعمد.\nتم تفسير سورة البقرة. ولله الحمد والثناء. وصلى الله على محمد وسلم."
+    }
+   },
+   "statuts": {},
+   "brouillons": [
+    {
+     "texte": "بسم الله الرحمن الرحيم\n\nفهمتُ سؤالك هكذا: من أكل في نهار رمضان ناسيًا صومه، هل يجب عليه قضاء ذلك اليوم؟\n\n## الجواب المباشر\nتُتمّ صومك كما في الحديث. أما القضاء فقد قال الإمام مالك بوجوبه، وظاهر الحديث يشهد لعدم وجوبه كما يبيّن ابن رشد.\n\n## الدليل من السنة\n\n[[h:muslim:1155]]\n**المعنى :** من نسي أنه صائم فأكل أو شرب فليكمل صومه، لأن ما تناوله إطعام وسقي من الله.\n\n[[h:tirmidhi:721]]\n**المعنى :** من أكل أو شرب ناسيًا فلا يُفطر، فإنما هو رزق ساقه الله إليه.\n\n## رفع المؤاخذة عن الناسي\n\n[[2:286]]\n\nيذكر السعدي في تفسير هذه الآية أن الله رفع عن المؤمنين المؤاخذة بالخطأ والنسيان، ويستخرج منها قاعدة العفو عنهما في العبادات وحقوق الله [[p:sadi:2:286]]\n\n## هل يجب القضاء؟\n\n**المذهب المالكي**\nقال الإمام مالك في الموطأ إن من أكل أو شرب ناسيًا أو ساهيًا، في رمضان أو في صيام واجب، فعليه قضاء يوم مكانه [[p:malik:681]] وهذا قول مالك نفسه، وليس حديثًا عن النبي ﷺ.\n\n**مناقشة ابن رشد**\nيذكر ابن رشد أن سبب الخلاف في قضاء الناسي هو تعارض ظاهر الحديث مع القياس، أي قياس من نسي صومه على من نسي صلاته، فالناسي للصلاة يلزمه قضاؤها [[p:bidayamujtahid:5:37]]\n\nويرى ابن رشد أن حديث أبي هريرة دلّ على رفع القضاء عن الناسي، وأن إيجاب القضاء فيه ضعف [[p:bidayamujtahid:5:37]]\n\n**المذاهب الحنفي والشافعي والحنبلي**\nفي مسألة **الأكل والشرب** ناسيًا، التوثيق في النصوص المتاحة لي غير كافٍ لهذه المذاهب الثلاثة: لم أجد في المكتبة مرجعًا يمكن التحقق منه لهذا القول. ولا يعني ذلك أنه ليس لها قول فيها، فاسأل عنه عالمًا بالمذهب الذي تتبعه.\n\n## الخلاصة\nالثابت من الحديث أن من أكل أو شرب ناسيًا يُتمّ صومه. أما القضاء ففيه خلاف: مالك يوجبه، وابن رشد يضعّف إيجابه استنادًا إلى الحديث، ولم أتحقق من أقوال المذاهب الأخرى في الأكل والشرب. وإن كنت تتبع المذهب المالكي أو أشكل عليك أمر يومك، فراجع عالمًا تثق به.",
+     "garde": false,
+     "refusees": [
+      15,
+      16,
+      17
+     ],
+     "fiches": [
+      {
+       "id": 4,
+       "texte": "تُتمّ صومك كما في الحديث.",
+       "nature": "hadith",
+       "source": "muslim:1155",
+       "passage": "h:muslim:1155",
+       "reference": "فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 5,
+       "texte": "أما القضاء فقد قال الإمام مالك بوجوبه، وظاهر الحديث يشهد لعدم وجوبه كما يبيّن ابن رشد.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "فقد دل الدليل في حديث أبي هريرة على رفعه عن الناسي",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 8,
+       "texte": "المعنى :** من نسي أنه صائم فأكل أو شرب فليكمل صومه، لأن ما تناوله إطعام وسقي من الله.",
+       "nature": "hadith",
+       "source": "muslim:1155",
+       "passage": "h:muslim:1155",
+       "reference": "فَلْيُتِمَّ صَوْمَهُ فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "المعنى :** من أكل أو شرب ناسيًا فلا يُفطر، فإنما هو رزق ساقه الله إليه.",
+       "nature": "hadith",
+       "source": "tirmidhi:721",
+       "passage": "h:tirmidhi:721",
+       "reference": "فَلاَ يُفْطِرْ فَإِنَّمَا هُوَ رِزْقٌ رَزَقَهُ اللَّهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "يذكر السعدي في تفسير هذه الآية أن الله رفع عن المؤمنين المؤاخذة بالخطأ والنسيان، ويستخرج منها قاعدة العفو عنهما في العبادات وحقوق الله [[p:sadi:2:286]]",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:2:286",
+       "reference": "وقاعدة العفو عن النسيان والخطأ في العبادات وفي حقوق الله تعالى",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "المذهب المالكي**",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "قال الإمام مالك في الموطأ إن من أكل أو شرب ناسيًا أو ساهيًا، في رمضان أو في صيام واجب، فعليه قضاء يوم مكانه [[p:malik:681]] وهذا قول مالك نفسه، وليس حديثًا عن النبي ﷺ.",
+       "nature": "fiqh",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:681",
+       "reference": "عَلَيْهِ أَنَّ عَلَيْهِ قَضَاءَ يَوْمٍ مَكَانَهُ",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "prophete"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "مناقشة ابن رشد**",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "savant"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "يذكر ابن رشد أن سبب الخلاف في قضاء الناسي هو تعارض ظاهر الحديث مع القياس، أي قياس من نسي صومه على من نسي صلاته، فالناسي للصلاة يلزمه قضاؤها [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "وسبب اختلافهم في قضاء الناسي معارضة ظاهر الأثر في ذلك للقياس",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "ويرى ابن رشد أن حديث أبي هريرة دلّ على رفع القضاء عن الناسي، وأن إيجاب القضاء فيه ضعف [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "ولكن إيجاب القضاء فيه ضعف",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "الثابت من الحديث أن من أكل أو شرب ناسيًا يُتمّ صومه.",
+       "nature": "hadith",
+       "source": "muslim:1155",
+       "passage": "h:muslim:1155",
+       "reference": "مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 25,
+       "texte": "أما القضاء ففيه خلاف: مالك يوجبه، وابن رشد يضعّف إيجابه استنادًا إلى الحديث، ولم أتحقق من أقوال المذاهب الأخرى في الأكل والشرب.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "ولكن إيجاب القضاء فيه ضعف",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ]
+    },
+    {
+     "texte": "بسم الله الرحمن الرحيم\n\nفهمتُ سؤالك هكذا: من أكل في نهار رمضان ناسيًا صومه، هل يجب عليه قضاء ذلك اليوم؟\n\n## الجواب المباشر\nتُتمّ صومك كما في الحديث الآتي. أما القضاء فقد أوجبه الإمام مالك في الموطأ [[p:malik:681]]، ويرى ابن رشد أن أثر النسيان في إسقاط القضاء بيّن [[p:bidayamujtahid:5:37]]\n\n## الدليل من السنة\n\n[[h:muslim:1155]]\n**المعنى :** من نسي أنه صائم فأكل أو شرب فليكمل صومه، لأن الله هو الذي أطعمه وسقاه.\n\n## رفع المؤاخذة عن الناسي\n\n[[2:286]]\n\nيذكر السعدي أن الله رفع عن المؤمنين المؤاخذة في الخطأ والنسيان، ويستخرج من الآية قاعدة العفو عنهما في العبادات وحقوق الله [[p:sadi:2:286]]\n\n## مسألة القضاء\n\nقال الإمام مالك إن من أكل أو شرب في رمضان ساهيًا أو ناسيًا، أو في صيام واجب عليه، فعليه قضاء يوم مكانه [[p:malik:681]]\n\nويذكر ابن رشد أن حديث أبي هريرة في إتمام الناسي صومه يشهد له عموم رفع الخطأ والنسيان، وأن هذا الحديث دلّ على رفع القضاء عن الناسي [[p:bidayamujtahid:5:37]]\n\n## الخلاف في الجماع ناسيًا\nهذه مسألة غير مسألة الأكل والشرب، لكن ابن رشد ينقل فيها خلافًا [[p:bidayamujtahid:5:37]]:\n- الشافعي وأبو حنيفة: لا قضاء عليه ولا كفارة [[p:bidayamujtahid:5:37]]\n- مالك: عليه القضاء دون الكفارة [[p:bidayamujtahid:5:37]]\n- أحمد وأهل الظاهر: عليه القضاء والكفارة [[p:bidayamujtahid:5:37]]\n\nأما حكم **الأكل والشرب** ناسيًا عند الحنفية والشافعية والحنابلة، فلم أجد في المكتبة مرجعًا يمكن التحقق منه لهذا القول. فاسأل عنه عالمًا بالمذهب الذي تتبعه.\n\n## الخلاصة\nالثابت من الحديث المذكور أن من أكل أو شرب ناسيًا يُتمّ صومه. أما القضاء فقد أوجبه مالك، ورأى ابن رشد أن النسيان يُسقطه، ولم أتحقق من أقوال المذاهب الثلاثة الأخرى في الأكل والشرب. ولمعرفة ما تعمل به في يومك، راجع عالمًا تثق به.",
+     "garde": true,
+     "refusees": [
+      17
+     ],
+     "fiches": [
+      {
+       "id": 4,
+       "texte": "تُتمّ صومك كما في الحديث الآتي.",
+       "nature": "fiqh",
+       "source": "muslim:1155",
+       "passage": "h:muslim:1155",
+       "reference": "فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 5,
+       "texte": "أما القضاء فقد أوجبه الإمام مالك في الموطأ [[p:malik:681]]، ويرى ابن رشد أن أثر النسيان في إسقاط القضاء بيّن [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "فتأثير النسيان في إسقاط القضاء بين",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 8,
+       "texte": "المعنى :** من نسي أنه صائم فأكل أو شرب فليكمل صومه، لأن الله هو الذي أطعمه وسقاه.",
+       "nature": "hadith",
+       "source": "muslim:1155",
+       "passage": "h:muslim:1155",
+       "reference": "فَلْيُتِمَّ صَوْمَهُ فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 11,
+       "texte": "يذكر السعدي أن الله رفع عن المؤمنين المؤاخذة في الخطأ والنسيان، ويستخرج من الآية قاعدة العفو عنهما في العبادات وحقوق الله [[p:sadi:2:286]]",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:2:286",
+       "reference": "وقاعدة العفو عن النسيان والخطأ في العبادات وفي حقوق الله",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "قال الإمام مالك إن من أكل أو شرب في رمضان ساهيًا أو ناسيًا، أو في صيام واجب عليه، فعليه قضاء يوم مكانه [[p:malik:681]]",
+       "nature": "fiqh",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:681",
+       "reference": "أَنَّ عَلَيْهِ قَضَاءَ يَوْمٍ مَكَانَهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "ويذكر ابن رشد أن حديث أبي هريرة في إتمام الناسي صومه يشهد له عموم رفع الخطأ والنسيان، وأن هذا الحديث دلّ على رفع القضاء عن الناسي [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "فقد دل الدليل في حديث أبي هريرة على رفعه عن الناسي",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "هذه مسألة غير مسألة الأكل والشرب، لكن ابن رشد ينقل فيها خلافًا [[p:bidayamujtahid:5:37]]:",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "وهو إذا جامع ناسيا لصومه",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "الشافعي وأبو حنيفة: لا قضاء عليه ولا كفارة [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "فإن الشافعي وأبا حنيفة يقولان: لا قضاء عليه ولا كفارة",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "savant"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "مالك: عليه القضاء دون الكفارة [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "قال مالك: عليه القضاء دون الكفارة",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "أحمد وأهل الظاهر: عليه القضاء والكفارة [[p:bidayamujtahid:5:37]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "وقال أحمد وأهل الظاهر عليه القضاء والكفارة",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 23,
+       "texte": "الثابت من الحديث المذكور أن من أكل أو شرب ناسيًا يُتمّ صومه.",
+       "nature": "hadith",
+       "source": "muslim:1155",
+       "passage": "h:muslim:1155",
+       "reference": "فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "أما القضاء فقد أوجبه مالك، ورأى ابن رشد أن النسيان يُسقطه، ولم أتحقق من أقوال المذاهب الثلاثة الأخرى في الأكل والشرب.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:37",
+       "reference": "فتأثير النسيان في إسقاط القضاء بين",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ]
+    }
+   ],
+   "signales": [],
+   "controle": {
+    "graves": [
+     "attribution",
+     "attribution",
+     "attribution",
+     "exception"
+    ],
+    "ciblee": false,
+    "ecarts": [],
+    "defauts": [],
+    "manques": []
+   }
+  },
+  {
+   "id": "R05",
+   "lang": "ar",
+   "question": "ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره، ومتى يرتقي الحديث الحسن إلى الصحة؟",
+   "reponse": "بسم الله الرحمن الرحيم\n\n## الجواب المباشر\n\n**الصحيح لذاته** استوفى شروط الصحة بإسناده هو، وفي مقدمتها تمام ضبط راويه. أما ما يُسمّى **الصحيح لغيره** فأصله حديث حسن خفّ ضبط راويه، ثم ارتقى إلى الصحة بمجيئه من طرق أخرى. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3) ⁨(معرفة أنواع علوم الحديث, 33)⁩ (nour:ibnsalah/33)\n\nولم يرد لفظ «الصحيح لغيره» نفسه في المقاطع التي بين يدي، وإنما وردت فيها صورته.\n\n## أولًا: الصحيح لذاته\n\nعرّفه ابن حجر بأنه خبر الآحاد الذي ينقله عدل تام الضبط، بسند متصل، غير معلَّل ولا شاذ. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n\nفشروطه بحسب هذا التعريف:\n- عدالة الراوي. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n- تمام ضبطه. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n- اتصال السند. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n- السلامة من العلة. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n- السلامة من الشذوذ. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n\nوذكر ابن حجر أن رتب الصحيح تتفاوت بتفاوت هذه الأوصاف. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n\n## ثانيًا: الحسن، وهو منطلق الارتقاء\n\nإذا خفّ ضبط الراوي فهو **الحسن لذاته**، وبكثرة طرقه يُصحَّح. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3)\n\nوقسّم ابن الصلاح الحسن قسمين:\n- **الأول:** في إسناده مستور لم تتحقق أهليته، وليس مغفلًا كثير الخطأ ولا متهمًا بالكذب ولا ظهر منه سبب مفسِّق، واعتضد حديثه بمتابعة أو شاهد. ⁨(معرفة أنواع علوم الحديث, 28)⁩ (nour:ibnsalah/28)\n- **الثاني:** راويه مشهور بالصدق والأمانة، لكنه يقصر في الحفظ والإتقان عن رجال الصحيح، ولا يُعدّ ما ينفرد به منكرًا. ⁨(معرفة أنواع علوم الحديث, 28)⁩ (nour:ibnsalah/28)\n\n## ثالثًا: متى يرتقي الحسن إلى الصحيح؟\n\nبيّن ابن الصلاح أن ذلك يكون باجتماع أمرين: ⁨(معرفة أنواع علوم الحديث, 33)⁩ (nour:ibnsalah/33)\n1. أن يكون الراوي مشهورًا بالصدق والستر، وإن تأخر عن درجة أهل الحفظ والإتقان. ⁨(معرفة أنواع علوم الحديث, 33)⁩ (nour:ibnsalah/33)\n2. أن يُروى حديثه من غير وجه، فيزول ما يُخشى من سوء حفظه وينجبر النقص اليسير. ⁨(معرفة أنواع علوم الحديث, 33)⁩ (nour:ibnsalah/33)\n\nويُشترط في الحسن أصلًا أن يسلم من الشذوذ والنكارة والعلة. ⁨(معرفة أنواع علوم الحديث, 28)⁩ (nour:ibnsalah/28)\n\n**مثاله عند ابن الصلاح:** حديث السواك من رواية محمد بن عمرو عن أبي سلمة عن أبي هريرة، فمحمد بن عمرو معروف بالصدق لكنه لم يكن من أهل الإتقان، فلما رُوي الحديث من أوجه أخرى صحّ هذا الإسناد والتحق بدرجة الصحيح. ⁨(معرفة أنواع علوم الحديث, 33)⁩ (nour:ibnsalah/33)\n\nومعنى الحديث مروي في صحيح البخاري عن أبي هريرة من طريق غير طريق محمد بن عمرو:\n\n\n> ⁧« لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي لأَمَرْتُهُمْ بِالسِّوَاكِ »⁩\n\n**المعنى :** أن النبي ﷺ لولا خشيته المشقة على أمته لأمرهم بالسواك.\n\n- **الإسناد :** ⁧حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنْ عَبْدِ الرَّحْمَنِ، سَمِعْتُ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ⁩\n- **الدرجة :** صحيح\n- **المرجع :** صحيح البخاري، رقم ⁦7240⁩ (sunnah.com/bukhari:7240)\n\n\n## الخلاصة\n\nالثابت من المقاطع أن الفرق يرجع إلى مصدر القوة: فالصحيح لذاته تام الضبط في إسناده، والحسن الذي خفّ ضبط راويه يرتقي إلى الصحة بتعدد طرقه. ⁨(نخبة الفكر في مصطلح أهل الأثر, 3)⁩ (nour:nukhba/3) ⁨(معرفة أنواع علوم الحديث, 33)⁩ (nour:ibnsalah/33)\n\nولم أجد في هذه المقاطع تصريحًا بحكم ارتقاء القسم الأول من الحسن (رواية المستور) إلى الصحيح، وللتوسع في ذلك أو للحكم على حديث معين يُرجع إلى عالم متخصص في الحديث.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1688,
+     "sortie": 284,
+     "usd": 0.006216,
+     "ms": 2042
+    },
+    {
+     "role": "reponse",
+     "entree": 19728,
+     "sortie": 3197,
+     "usd": 0.071426,
+     "ms": 19832
+    },
+    {
+     "role": "relecture",
+     "entree": 9152,
+     "sortie": 4883,
+     "usd": 0.067134,
+     "ms": 25621
+    }
+   ],
+   "cout_usd": 0.1448,
+   "secondes": 48.5,
+   "etapes_ms": {
+    "analyse": 2053,
+    "sources": 480,
+    "ecriture": 19832,
+    "verification": 25801
+   },
+   "correction_par_ia": false,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره، ومتى يرتقي الحديث الحسن إلى الصحة؟",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/34",
+       "ibnsalah/27",
+       "ibnsalah/28"
+      ],
+      "contraires": [
+       "ibnsalah/40"
+      ],
+      "signales": []
+     },
+     {
+      "id": 2,
+      "texte": "La différence entre le hadith sahih li-dhatihi et le sahih li-ghayrihi.",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "nukhba/3",
+       "ibnsalah/9",
+       "ibnsalah/17"
+      ],
+      "contraires": [
+       "ibnsalah/9"
+      ],
+      "signales": []
+     },
+     {
+      "id": 3,
+      "texte": "Les conditions pour qu'un hadith hasan s'élève au rang de sahih.",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/33",
+       "nukhba/3"
+      ],
+      "contraires": [
+       "bidayamujtahid/2:15"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {},
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 3,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 2,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "arabe, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "plusieurs questions"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 0 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "3"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "mustalah"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "8 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "0 avant, 3 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "10 hadith(s) gardé(s) sur 14, 0 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "2 passage(s) ajouté(s)"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "3 passage(s) qui parlent de divergence, 4 d'accord"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "11 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "aucune supposition repérée"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "3 sous-question(s) sur 3 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "4 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 21"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "إنما الأعمال بالنيات",
+     "لولا أن أشق على أمتي"
+    ],
+    "references": [],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": false,
+    "sous_questions": [
+     {
+      "texte": "La différence entre le hadith sahih li-dhatihi et le sahih li-ghayrihi.",
+      "discipline": "mustalah",
+      "recherches": [
+       "الصحيح لذاته",
+       "الصحيح لغيره",
+       "شروط الحديث الصحيح"
+      ]
+     },
+     {
+      "texte": "Les conditions pour qu'un hadith hasan s'élève au rang de sahih.",
+      "discipline": "mustalah",
+      "recherches": [
+       "ارتقاء الحسن إلى الصحيح",
+       "الحسن لذاته تعدد الطرق",
+       "محمد بن عمرو لولا أن أشق"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "bukhari:1",
+    "bukhari:7240",
+    "ibnmajah:4199",
+    "ibnmajah:691",
+    "ibnmajah:4229",
+    "bukhari:868",
+    "muslim:85e",
+    "muslim:1921a",
+    "muslim:553",
+    "ibnmajah:1399",
+    "muslim:118",
+    "muslim:2284a",
+    "bukhari:55",
+    "muslim:1925"
+   ],
+   "transmis": [
+    "bukhari:1",
+    "bukhari:7240",
+    "ibnmajah:4199",
+    "ibnmajah:691",
+    "ibnmajah:4229",
+    "bukhari:868",
+    "muslim:85e",
+    "muslim:553",
+    "muslim:118",
+    "bukhari:55",
+    "sadi/2:139",
+    "ibnkathir/2:139",
+    "sadi/28:55",
+    "ibnkathir/28:55",
+    "sadi/87:11",
+    "ibnkathir/87:11",
+    "sadi/92:15",
+    "ibnkathir/92:15",
+    "ibnsalah/34",
+    "ibnsalah/35",
+    "ibnsalah/27",
+    "ibnsalah/28",
+    "nukhba/3",
+    "nukhba/4",
+    "ibnsalah/9",
+    "ibnsalah/17",
+    "ibnsalah/33",
+    "ibnsalah/40",
+    "ibnsalah/41",
+    "bidayamujtahid/2:15",
+    "bidayamujtahid/2:14"
+   ],
+   "passages_cites": {
+    "ibnsalah/28": {
+     "role": "contexte",
+     "entier": false,
+     "t": "أحدهما: الحديث الذي لا يخلو رجال إسناده من مستور لم تتحقق أهليته، غير أنه ليس مغفلا كثير الخطأ فيما يرويه ولا هو متهم بالكذب في الحديث - أي لم يظهر منه تعمد الكذب في الحديث ولا سبب آخر مفسق - ويكون متن الحديث مع ذلك قد عرف، بأن روي مثله أو نحوه من وجه آخر أو أكثر، حتى اعتضد بمتابعة من تابع راويه على مثله، أو بما له من شاهد وهو ورود حديث آخر بنحوه، فيخرج بذلك عن أن يكون شاذا ومنكرا، وكلام الترمذي على هذا القسم يتنزل.\nالقسم الثاني: أن يكون راويه من المشهورين بالصدق والأمانة غير أنه لم يبلغ درجة رجال الصحيح لكونه يقصر عنهم في الحفظ والإتقان، وهو مع ذلك يرتفع عن حال من يعد ما ينفرد به من حديثه منكرا، ويعتبر في كل هذا - مع سلامة الحديث من أن يكون شاذا ومنكرا - سلامته من أن يكون معللا."
+    },
+    "ibnsalah/33": {
+     "role": "preuve",
+     "entier": false,
+     "t": "الثالث: إذا كان راوي الحديث متأخرا عن درجة أهل الحفظ والإتقان، غير أنه من المشهورين بالصدق والستر، وروي مع ذلك حديثه من غير وجه، فقد اجتمعت له القوة من الجهتين وذلك يرقي حديثه من درجة الحسن إلى درجة الصحيح. مثاله:حديث محمد بن عمرو عن أبي سلمة عن أبي هريرة: أن رسول الله ﷺ قال: «لولا أن أشق على أمتي لأمرتهم بالسواك عند كل صلاة».\nفمحمد بن عمرو بن علقمة: من المشهورين بالصدق والصيانة لكنه لم يكن من أهل الإتقان حتى ضعفه بعضهم من جهة سوء حفظه ووثقه بعضهم لصدقه وجلالته، فحديثه من هذه الجهة حسن. فلما انضم إلى ذلك كونه روي من أوجه أخر زال بذلك ما كنا نخشاه عليه من جهة سوء حفظه وانجبر به ذلك النقص اليسير، فصح هذا الإسناد والتحق بدرجة الصحيح، والله أعلم."
+    },
+    "nukhba/3": {
+     "role": "preuve",
+     "entier": true,
+     "t": "ثُمَّ الْغَرَابَةُ: إِمَّا أَنْ تَكُونَ فِي أَصْلِ السَّنَدِ، أَوْ لَا.\nفالأول: الفرد المطلق.\nوالثاني: الفرد النسبي، ويقل إطلاق الفرد عليه.\nوَخَبَرُ الْآحَادِ بِنَقْلِ عَدْلٍ تَامِّ الضَّبْطِ، مُتَّصِلِ السَّنَدِ، غَيْرِ مُعَلَّلٍ وَلَا شَاذٍّ: هُوَ الصَّحِيحُ لِذَاتِهِ،.\nوَتَتَفَاوَتُ رُتَبُهُ بِتَفَاوُتِ هَذِهِ الْأَوْصَافِ.\n، وَمِنْ ثَمَّ قُدِّمَ صَحِيحُ الْبُخَارِيِّ، ثُمَّ مُسِلِمٍ، ثُمَّ شَرْطُهُمَا.\nفَإِنْ خَفَّ الضَّبْطُ: فَالْحَسَنُ لِذَاتِهِ، وَبِكَثْرَةِ طُرُقِهِ يُصَحَّحُ.\nفَإِنْ جُمِعَا فَلِلتَّرَدُّدِ فِي النَّاقِلِ حَيْثُ التَّفَرُّدُ، وَإِلَّا فَبِاعْتِبَارِ إِسْنَادَيْنِ."
+    }
+   },
+   "statuts": {},
+   "brouillons": [
+    {
+     "texte": "بسم الله الرحمن الرحيم\n\n## الجواب المباشر\n\n**الصحيح لذاته** استوفى شروط الصحة بإسناده هو، وفي مقدمتها تمام ضبط راويه. أما ما يُسمّى **الصحيح لغيره** فأصله حديث حسن خفّ ضبط راويه، ثم ارتقى إلى الصحة بمجيئه من طرق أخرى. [[p:nukhba:3]] [[p:ibnsalah:33]]\n\nولم يرد لفظ «الصحيح لغيره» نفسه في المقاطع التي بين يدي، وإنما وردت فيها صورته.\n\n## أولًا: الصحيح لذاته\n\nعرّفه ابن حجر بأنه خبر الآحاد الذي ينقله عدل تام الضبط، بسند متصل، غير معلَّل ولا شاذ. [[p:nukhba:3]]\n\nفشروطه بحسب هذا التعريف:\n- عدالة الراوي. [[p:nukhba:3]]\n- تمام ضبطه. [[p:nukhba:3]]\n- اتصال السند. [[p:nukhba:3]]\n- السلامة من العلة. [[p:nukhba:3]]\n- السلامة من الشذوذ. [[p:nukhba:3]]\n\nوذكر ابن حجر أن رتب الصحيح تتفاوت بتفاوت هذه الأوصاف. [[p:nukhba:3]]\n\n## ثانيًا: الحسن، وهو منطلق الارتقاء\n\nإذا خفّ ضبط الراوي فهو **الحسن لذاته**، وبكثرة طرقه يُصحَّح. [[p:nukhba:3]]\n\nوقسّم ابن الصلاح الحسن قسمين:\n- **الأول:** في إسناده مستور لم تتحقق أهليته، وليس مغفلًا كثير الخطأ ولا متهمًا بالكذب ولا ظهر منه سبب مفسِّق، واعتضد حديثه بمتابعة أو شاهد. [[p:ibnsalah:28]]\n- **الثاني:** راويه مشهور بالصدق والأمانة، لكنه يقصر في الحفظ والإتقان عن رجال الصحيح، ولا يُعدّ ما ينفرد به منكرًا. [[p:ibnsalah:28]]\n\n## ثالثًا: متى يرتقي الحسن إلى الصحيح؟\n\nبيّن ابن الصلاح أن ذلك يكون باجتماع أمرين: [[p:ibnsalah:33]]\n1. أن يكون الراوي مشهورًا بالصدق والستر، وإن تأخر عن درجة أهل الحفظ والإتقان. [[p:ibnsalah:33]]\n2. أن يُروى حديثه من غير وجه، فيزول ما يُخشى من سوء حفظه وينجبر النقص اليسير. [[p:ibnsalah:33]]\n\nويُشترط في الحسن أصلًا أن يسلم من الشذوذ والنكارة والعلة. [[p:ibnsalah:28]]\n\n**مثاله عند ابن الصلاح:** حديث السواك من رواية محمد بن عمرو عن أبي سلمة عن أبي هريرة، فمحمد بن عمرو معروف بالصدق لكنه لم يكن من أهل الإتقان، فلما رُوي الحديث من أوجه أخرى صحّ هذا الإسناد والتحق بدرجة الصحيح. [[p:ibnsalah:33]]\n\nومعنى الحديث مروي في صحيح البخاري عن أبي هريرة من طريق غير طريق محمد بن عمرو:\n\n[[h:bukhari:7240]]\n**المعنى :** أن النبي ﷺ لولا خشيته المشقة على أمته لأمرهم بالسواك.\n\n## الخلاصة\n\nالثابت من المقاطع أن الفرق يرجع إلى مصدر القوة: فالصحيح لذاته تام الضبط في إسناده، والحسن الذي خفّ ضبط راويه يرتقي إلى الصحة بتعدد طرقه. [[p:nukhba:3]] [[p:ibnsalah:33]]\n\nولم أجد في هذه المقاطع تصريحًا بحكم ارتقاء القسم الأول من الحسن (رواية المستور) إلى الصحيح، وللتوسع في ذلك أو للحكم على حديث معين يُرجع إلى عالم متخصص في الحديث.",
+     "garde": true,
+     "refusees": [],
+     "fiches": [
+      {
+       "id": 3,
+       "texte": "الصحيح لذاته** استوفى شروط الصحة بإسناده هو، وفي مقدمتها تمام ضبط راويه.",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "بِنَقْلِ عَدْلٍ تَامِّ الضَّبْطِ، مُتَّصِلِ السَّنَدِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 4,
+       "texte": "أما ما يُسمّى **الصحيح لغيره** فأصله حديث حسن خفّ ضبط راويه، ثم ارتقى إلى الصحة بمجيئه من طرق أخرى. [[p:nukhba:3]] [[p:ibnsalah:33]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "فَإِنْ خَفَّ الضَّبْطُ: فَالْحَسَنُ لِذَاتِهِ، وَبِكَثْرَةِ طُرُقِهِ يُصَحَّحُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 7,
+       "texte": "عرّفه ابن حجر بأنه خبر الآحاد الذي ينقله عدل تام الضبط، بسند متصل، غير معلَّل ولا شاذ. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "بِنَقْلِ عَدْلٍ تَامِّ الضَّبْطِ، مُتَّصِلِ السَّنَدِ، غَيْرِ مُعَلَّلٍ وَلَا شَاذٍّ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 9,
+       "texte": "عدالة الراوي. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "بِنَقْلِ عَدْلٍ تَامِّ الضَّبْطِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "تمام ضبطه. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "بِنَقْلِ عَدْلٍ تَامِّ الضَّبْطِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 11,
+       "texte": "اتصال السند. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "تَامِّ الضَّبْطِ، مُتَّصِلِ السَّنَدِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 12,
+       "texte": "السلامة من العلة. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "غَيْرِ مُعَلَّلٍ وَلَا شَاذٍّ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "السلامة من الشذوذ. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "غَيْرِ مُعَلَّلٍ وَلَا شَاذٍّ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "وذكر ابن حجر أن رتب الصحيح تتفاوت بتفاوت هذه الأوصاف. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "وَتَتَفَاوَتُ رُتَبُهُ بِتَفَاوُتِ هَذِهِ الْأَوْصَافِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "إذا خفّ ضبط الراوي فهو **الحسن لذاته**، وبكثرة طرقه يُصحَّح. [[p:nukhba:3]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "فَإِنْ خَفَّ الضَّبْطُ: فَالْحَسَنُ لِذَاتِهِ، وَبِكَثْرَةِ طُرُقِهِ يُصَحَّحُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "وقسّم ابن الصلاح الحسن قسمين:",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:28",
+       "reference": "القسم الثاني: أن يكون راويه من المشهورين بالصدق",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "الأول:** في إسناده مستور لم تتحقق أهليته، وليس مغفلًا كثير الخطأ ولا متهمًا بالكذب ولا ظهر منه سبب مفسِّق، واعتضد حديثه بمتابعة أو شاهد. [[p:ibnsalah:28]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:28",
+       "reference": "لا يخلو رجال إسناده من مستور لم تتحقق أهليته",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "الثاني:** راويه مشهور بالصدق والأمانة، لكنه يقصر في الحفظ والإتقان عن رجال الصحيح، ولا يُعدّ ما ينفرد به منكرًا. [[p:ibnsalah:28]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:28",
+       "reference": "أن يكون راويه من المشهورين بالصدق والأمانة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 21,
+       "texte": "بيّن ابن الصلاح أن ذلك يكون باجتماع أمرين: [[p:ibnsalah:33]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:33",
+       "reference": "فقد اجتمعت له القوة من الجهتين وذلك يرقي حديثه",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 22,
+       "texte": "أن يكون الراوي مشهورًا بالصدق والستر، وإن تأخر عن درجة أهل الحفظ والإتقان. [[p:ibnsalah:33]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:33",
+       "reference": "متأخرا عن درجة أهل الحفظ والإتقان، غير أنه من المشهورين بالصدق والستر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 23,
+       "texte": "أن يُروى حديثه من غير وجه، فيزول ما يُخشى من سوء حفظه وينجبر النقص اليسير. [[p:ibnsalah:33]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:33",
+       "reference": "زال بذلك ما كنا نخشاه عليه من جهة سوء حفظه",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "ويُشترط في الحسن أصلًا أن يسلم من الشذوذ والنكارة والعلة. [[p:ibnsalah:28]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:28",
+       "reference": "مع سلامة الحديث من أن يكون شاذا ومنكرا - سلامته",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 25,
+       "texte": "مثاله عند ابن الصلاح:** حديث السواك من رواية محمد بن عمرو عن أبي سلمة عن أبي هريرة، فمحمد بن عمرو معروف بالصدق لكنه لم يكن من أهل الإتقان، فلما رُوي الحديث من أوجه أخرى صحّ هذا الإسناد والتحق بدرجة الصحيح. [[p:ibnsalah:33]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:33",
+       "reference": "فصح هذا الإسناد والتحق بدرجة الصحيح",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 26,
+       "texte": "ومعنى الحديث مروي في صحيح البخاري عن أبي هريرة من طريق غير طريق محمد بن عمرو:",
+       "nature": "hadith",
+       "source": "bukhari:7240",
+       "passage": "h:bukhari:7240",
+       "reference": "لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي لأَمَرْتُهُمْ بِالسِّوَاكِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 28,
+       "texte": "المعنى :** أن النبي ﷺ لولا خشيته المشقة على أمته لأمرهم بالسواك.",
+       "nature": "hadith",
+       "source": "bukhari:7240",
+       "passage": "h:bukhari:7240",
+       "reference": "لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي لأَمَرْتُهُمْ بِالسِّوَاكِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 30,
+       "texte": "الثابت من المقاطع أن الفرق يرجع إلى مصدر القوة: فالصحيح لذاته تام الضبط في إسناده، والحسن الذي خفّ ضبط راويه يرتقي إلى الصحة بتعدد طرقه. [[p:nukhba:3]] [[p:ibnsalah:33]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:3",
+       "reference": "فَإِنْ خَفَّ الضَّبْطُ: فَالْحَسَنُ لِذَاتِهِ، وَبِكَثْرَةِ طُرُقِهِ يُصَحَّحُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ]
+    }
+   ],
+   "signales": [],
+   "controle": {
+    "graves": [],
+    "ciblee": false,
+    "ecarts": [],
+    "defauts": [],
+    "manques": []
+   }
+  },
+  {
+   "id": "R10",
+   "lang": "fr",
+   "question": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
+   "reponse": "Bismillah ar-Rahman ar-Rahim\n\n**Non, il n'y a pas d'accord unanime** : Ibn Rushd rapporte que les savants ont divergé sur l'obligation des ablutions après avoir touché une femme. ⁨(Bidayat al-Mujtahid (Malikite), 1:58)⁩ (nour:bidayamujtahid/1:58)\n\n## L'origine de la question\n\n[[5:6]]\n\nIbn Rushd explique la divergence par le double usage du mot « toucher » chez les Arabes, pour le contact de la main ou, par allusion, pour le rapport sexuel. ⁨(Bidayat al-Mujtahid (Malikite), 1:59)⁩ (nour:bidayamujtahid/1:59)\n\n## Le sens de « toucher les femmes »\n\n- Ibn Kathir présente le sens de rapport sexuel comme l'un des deux avis et le rapporte d'Ibn 'Abbas, un Compagnon. ⁨(Tafsir Ibn Kathir, 4:43)⁩ (nour:ibnkathir/4:43)\n- As-Sa'di expose aussi l'autre lecture, celle du contact de la main, restreint au toucher avec désir, susceptible de provoquer un écoulement prostatique (*madhy*). ⁨(Tafsir as-Sa'di, 4:43)⁩ (nour:sadi/4:43)\n- Dans son commentaire de 5:6, as-Sa'di retient que toucher une femme avec plaisir et désir annule les ablutions. ⁨(Tafsir as-Sa'di, 5:6)⁩ (nour:sadi/5:6)\n\n## Les avis des écoles\n\n- Ibn Rushd rapporte que la doctrine d'Abu Hanifa n'impose pas les ablutions pour le fait d'avoir touché une femme. ⁨(Bidayat al-Mujtahid (Malikite), 1:58)⁩ (nour:bidayamujtahid/1:58)\n- Il rapporte que Malik et la majorité de ses disciples les imposent quand le toucher s'accompagne d'un plaisir ou de sa recherche, avec ou sans barrière, sans exiger le plaisir pour le baiser. ⁨(Bidayat al-Mujtahid (Malikite), 1:58)⁩ (nour:bidayamujtahid/1:58)\n- Il rapporte qu'ach-Chafi'i et ses disciples les imposent pour le toucher direct de la main, sans barrière, avec ou sans plaisir, ainsi que pour le baiser. ⁨(Bidayat al-Mujtahid (Malikite), 1:58)⁩ (nour:bidayamujtahid/1:58)\n- Il signale aussi qu'ach-Chafi'i a eu des positions variables, notamment sur la personne touchée et sur les proches non mariables (*mahram*). ⁨(Bidayat al-Mujtahid (Malikite), 1:58)⁩ (nour:bidayamujtahid/1:58)\n- Pour l'école hanbalite, la question est insuffisamment documentée dans les textes consultés.\n\n## Paroles d'un Compagnon et d'un successeur\n\nIl est parvenu à Malik qu'Ibn Mas'ud, un Compagnon, disait que le baiser d'un homme à son épouse impose les ablutions. ⁨(Muwatta' Malik, 97)⁩ (nour:malik/97)\n\nIbn Shihab, un successeur, disait de même, et Malik précise que c'est ce qu'il préfère parmi ce qu'il a entendu. ⁨(Muwatta' Malik, 98)⁩ (nour:malik/98)\n\n## Le récit du baiser avant la prière\n\nIbn Rushd cite un récit attribué à 'Aisha selon lequel le Prophète ﷺ embrassa l'une de ses épouses puis sortit prier sans refaire ses ablutions. ⁨(Bidayat al-Mujtahid (Malikite), 1:59)⁩ (nour:bidayamujtahid/1:59)\n\nSelon Abu 'Umar, cité par Ibn Rushd, les savants du Hijaz ont jugé ce récit faible et ceux de Koufa authentique, et Abu 'Umar ibn 'Abd al-Barr penchait pour son authenticité. ⁨(Bidayat al-Mujtahid (Malikite), 1:59)⁩ (nour:bidayamujtahid/1:59)\n\nJe n'ai pas trouvé ce récit parmi les hadiths contrôlés consultés, ce qui ne dit rien de son authenticité.\n\n## Conclusion\n\nLa question est donc discutée, tant pour le sens du verset que pour l'obligation des ablutions. Je n'ai pas pu vérifier l'avis hanbalite ni trancher l'authenticité du récit du baiser. Pour votre pratique, consultez un savant de confiance qui connaît l'école que vous suivez.\n\nDes points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1668,
+     "sortie": 510,
+     "usd": 0.008436,
+     "ms": 3562
+    },
+    {
+     "role": "reponse",
+     "entree": 24784,
+     "sortie": 3411,
+     "usd": 0.083678,
+     "ms": 21665
+    },
+    {
+     "role": "relecture",
+     "entree": 13551,
+     "sortie": 5561,
+     "usd": 0.082712,
+     "ms": 31581
+    },
+    {
+     "role": "correction",
+     "entree": 27008,
+     "sortie": 2127,
+     "usd": 0.075286,
+     "ms": 12442
+    },
+    {
+     "role": "relecture",
+     "entree": 13216,
+     "sortie": 4789,
+     "usd": 0.074322,
+     "ms": 25942
+    }
+   ],
+   "cout_usd": 0.3244,
+   "secondes": 95.9,
+   "etapes_ms": {
+    "analyse": 3584,
+    "sources": 309,
+    "ecriture": 21665,
+    "verification": 70078
+   },
+   "correction_par_ia": true,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "Les savants sont-ils unanimes sur l'annulation des ablutions par le fait de toucher une femme, et quels sont les avis des écoles ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "malik/98",
+       "malik/97",
+       "bidayamujtahid/1:58"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:58"
+      ],
+      "signales": [
+       {
+        "ref": "nasai:168",
+        "nature": "mention"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "texte": "Que signifie « toucher les femmes » (lâmastum an-nisâ') dans le Coran ?",
+      "discipline": "",
+      "etat": "aucun texte trouvé",
+      "final": "sans preuve",
+      "preuves": [],
+      "contraires": [],
+      "signales": []
+     },
+     {
+      "id": 3,
+      "texte": "Quelle est l'authenticité du hadith selon lequel le Prophète embrassait une épouse puis priait sans refaire ses ablutions ?",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/85",
+       "ibnsalah/272",
+       "ibnsalah/125"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:59"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {
+     "hanafi": {
+      "nom": "hanafite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:59",
+        "statut": "avis rapporté de l'école par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     },
+     "maliki": {
+      "nom": "malikite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:52",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/1:58",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "shafii": {
+      "nom": "chafi'ite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:59",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       },
+       {
+        "passage": "bidayamujtahid/1:52",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     },
+     "hanbali": {
+      "nom": "hanbalite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:61",
+        "statut": "avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     }
+    },
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [],
+      "trouves": 0,
+      "meilleur_ecarte": 0
+     },
+     {
+      "sous": 3,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "autre, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "connaître une règle"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 0 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "3"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "fiqh, mustalah"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "6 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "0 avant, 2 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "13 hadith(s) gardé(s) sur 28, 1 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "1 passage(s) ajouté(s)"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "5 passage(s) qui parlent de divergence, 3 d'accord, 4 école(s) sur 4"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "8 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "consensus"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "2 sous-question(s) sur 3 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "1 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "7 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 11, interpretation 4"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "يقبل بعض نسائه ولا يتوضأ",
+     "فالتمسته فوقعت يدي على قدميه",
+     "غمزني فقبضت رجلي",
+     "قبلة الرجل امرأته الوضوء",
+     "إذا مس أحدكم"
+    ],
+    "references": [],
+    "versets": [
+     "4:43",
+     "5:6"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Les savants sont-ils unanimes sur l'annulation des ablutions par le fait de toucher une femme, et quels sont les avis des écoles ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "نقض الوضوء بلمس المرأة",
+       "مس المرأة بشهوة وبغير شهوة",
+       "اختلاف العلماء في الملامسة"
+      ]
+     },
+     {
+      "texte": "Que signifie « toucher les femmes » (lâmastum an-nisâ') dans le Coran ?",
+      "discipline": "tafsir",
+      "recherches": [
+       "أو لامستم النساء",
+       "الملامسة هي الجماع",
+       "اللمس باليد ينقض الوضوء"
+      ]
+     },
+     {
+      "texte": "Quelle est l'authenticité du hadith selon lequel le Prophète embrassait une épouse puis priait sans refaire ses ablutions ?",
+      "discipline": "mustalah",
+      "recherches": [
+       "قبل بعض نسائه ولم يتوضأ",
+       "حديث عروة عن عائشة القبلة",
+       "تضعيف حديث ترك الوضوء من القبلة"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "ibnmajah:3624",
+    "bukhari:6562",
+    "bukhari:4812",
+    "bukhari:5193",
+    "nasai:163",
+    "bukhari:6954",
+    "bukhari:6561",
+    "bukhari:6424",
+    "bukhari:2589",
+    "bukhari:6007",
+    "nasai:3948",
+    "ibnmajah:2498",
+    "muslim:2246c",
+    "bukhari:177",
+    "nasai:445",
+    "nasai:3949",
+    "muslim:523e",
+    "muslim:117",
+    "bukhari:5125",
+    "nasai:24",
+    "bukhari:3815",
+    "muslim:1625a",
+    "bukhari:6269",
+    "ibnmajah:2089",
+    "nasai:25",
+    "abudawud:906",
+    "tirmidhi:2279",
+    "muslim:2910"
+   ],
+   "transmis": [
+    "ibnmajah:3624",
+    "bukhari:5193",
+    "nasai:163",
+    "bukhari:6954",
+    "bukhari:2589",
+    "nasai:3948",
+    "bukhari:177",
+    "nasai:445",
+    "nasai:3949",
+    "nasai:24",
+    "ibnmajah:2089",
+    "nasai:25",
+    "abudawud:906",
+    "sadi/4:43",
+    "ibnkathir/4:43",
+    "sadi/5:6",
+    "ibnkathir/5:6",
+    "sadi/2:123",
+    "ibnkathir/2:123",
+    "sadi/2:48",
+    "ibnkathir/2:48",
+    "sadi/56:1",
+    "ibnkathir/56:1",
+    "malik/98",
+    "malik/97",
+    "bidayamujtahid/1:58",
+    "bidayamujtahid/1:59",
+    "bidayamujtahid/1:60",
+    "ibnsalah/85",
+    "ibnsalah/272",
+    "ibnsalah/125",
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:61",
+    "bidayamujtahid/1:62"
+   ],
+   "passages_cites": {
+    "bidayamujtahid/1:58": {
+     "role": "preuve",
+     "entier": true,
+     "t": "(المسألة الثالثة) اختلف العلماء في إيجاب الوضوء من لمس النساء باليد أو بغير ذلك من الأعضاء الحساسة، فذهب قوم إلى أن من لمس امرأة بيده مفضيا إليها ليس بينه وبينها حجاب ولا ستر فعليه الوضوء، وكذلك من قبلها لأن القبلة عندهم لمس ما، سواء التذ أم لم يلتذ وبهذا القول قال الشافعي وأصحابه، إلا أنه مرة فرق بين اللامس والملموس، فأوجب الوضوء على اللامس دون الملموس، ومرة سوى بينهما، ومرة أيضا فرق بين ذوات المحارم والزوجة، فأوجب الوضوء من لمس الزوجة دون ذوات المحارم، ومرة سوى بينهما. وذهب آخرون إلى إيجاب الوضوء من اللمس إذا قارنته اللذة أو قصد اللذة في تفصيل لهم في ذلك وقع بحائل أو بغير حائل بأي عضو اتفق ما عدا القبلة، فإنهم لم يشترطوا لذة في ذلك، وهو مذهب مالك وجمهور أصحابه، ونفى قوم إيجاب الوضوء من لمس النساء وهو مذهب أبي حنيفة، ولكل سلف من الصحابة إلا اشتراط اللذة فإني لا أذكر أحدا من الصحابة اشترطها."
+    },
+    "bidayamujtahid/1:59": {
+     "role": "contexte",
+     "entier": true,
+     "t": "وسبب اختلافهم في هذه المسألة اشتراك اسم اللمس في كلام العرب، فإن العرب تطلقه مرة على اللمس الذي هو باليد، ومرة تكني به عن الجماع، فذهب قوم إلى أن اللمس الموجب للطهارة في آية الوضوء هو الجماع في قوله تعالى {أو لامستم النساء} وذهب آخرون إلى أنه اللمس باليد، ومن هؤلاء من رآه من باب العام أريد به الخاص فاشترط فيه اللذة، ومنهم من رآه من باب العام أريد به العام فلم يشترط اللذة فيه، ومن اشترط اللذه فإنما دعاه إلى ذلك ما عارض عموم الآية من أن النبي ﷺ كان يلمس عائشة عند سجوده بيده وربما لمسته وخرج أهل الحديث حديث حبيب بن أبي ثابت عن عروة عن عائشة عن النبي ﷺ \"أنه قبل بعض نسائه ثم خرج إلى الصلاة ولم يتوضأ، فقلت من هي إلا أنت؟ فضحكت\" قال أبو عمر هذا الحديث وهنه الحجازيون وصححه الكوفيون، وإلى تصحيحه مال أبو عمر بن عبد البر، قال: وروى هذا الحديث أيضا من طريق معبد بن نباتة، وقال الشافعي إن ثبت حديث معبد بن نباتة في القبلة لم أر فيها ولا في اللمس وضوءا. وقد احتج من أوجب الوضوء من اللمس باليد بأن اللمس ينطلق حقيقة على اللمس باليد وينطلق مجازا على الجماع، وأنه إذا تردد اللفظ بين الحقيقة والمجاز، فالأولى أن يحمل على الحقيقة حتى يدل الدليل على المجاز؛ ولأولئك أن يقولوا إن المجاز إذا كثر استعماله كان أدل على المجاز منه على الحقيقة كالحال في اسم الغائط الذي هو أدل على الحدث الذي هو فيه مجاز منه على المطمئن من الأرض الذي هو فيه حقيقة."
+    },
+    "bidayamujtahid/1:60": {
+     "role": "contexte",
+     "entier": true,
+     "t": "والذي أعتقده أن اللمس وإن كانت دلالته على المعنيين بالسواء أو قريبا من السواء أنه أظهر عندي في الجماع وإن كان مجازا، لأن الله تبارك وتعالى قد كنى بالمباشرة والمس عن الجماع وهما في معنى اللمس، وعلى هذا التأويل في الآية يحتج بها في إجازة التيمم للجنب دون تقدير تقديم فيها ولا تأخير على ما سيأتي بعد، وترتفع المعارضة التي بين الآثار والآية على التأويل الآخر. وأما من فهم من الآية اللمسين معا فضعيف، فإن العرب إذا خاطبت بالاسم المشترك إنما تقصد به معنى واحد من المعاني التي يدل عليها الاسم لا جميع المعاني التي يدل عليها، وهذا بين بنفسه في كلامهم."
+    },
+    "ibnkathir/4:43": {
+     "role": "tafsir",
+     "entier": false,
+     "t": "[…] وهذا إسناد على شرط مسلم، واللّه أعلم.\nوقوله: {وَإِنْ كُنْتُمْ مَرْضَى أَوْ عَلَى سَفَرٍ أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ أَوْ لَامَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا} هو أما المرض المبيح للتيمم، فهو الذي يخاف معه من استعمال الماء، فوات عضو أو شينه أو تطويل البرء، ومن العلماء من جوز التيمم بمجرد المرض، لعموم الآية.\nوقال ابن أبي حاتم: حدثنا أبي، حدثنا أبو غسان مالك بن إسماعيل، حدثنا قيس، عن خُصَيْف، عن مجاهد في قوله: {وَإِنْ كُنْتُمْ مَرْضَى} قال: نزلت في رجل من الأنصار، كان مريضًا فلم يستطع أن يقوم فيتوضأ، ولم يكن له خادم فيناوله، فأتى النبي - صلى الله عليه وسلم - فذكر ذلك له، فأنزل اللّه هذه الآية، هذا مرسل والسفر معروف، ولا فرق فيه بين الطويل والقصير.\nوقوله: {أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ} الغائط هو المكان المطمئن من الأرض، كُني بذلك عن التغوط، وهو الحدث الأصغر، وأما قوله: {أَوْ لَامَسْتُمُ النِّسَاءَ} فقرئ لمستم ولامستم، واختلف المفسرون والأئمة في معنى ذلك على قولين:\n(أحدهما): أن ذلك كناية عن الجماع، لقوله تعالى: {وَإِنْ طَلَّقْتُمُوهُنَّ مِنْ قَبْلِ أَنْ تَمَسُّوهُنَّ وَقَدْ فَرَضْتُمْ لَهُنَّ فَرِيضَةً فَنِصْفُ مَا فَرَضْتُمْ} [البقرة: 237]، وقال تعالى: {يَاأَيُّهَا الَّذِينَ آمَنُوا إِذَا نَكَحْتُمُ الْمُؤْمِنَاتِ ثُمَّ طَلَّقْتُمُوهُنَّ مِنْ قَبْلِ أَنْ تَمَسُّوهُنَّ فَمَا لَكُمْ عَلَيْهِنَّ مِنْ عِدَّةٍ تَعْتَدُّونَهَا} [الأحزاب: 49].\nقال ابن أبي حاتم: حدثنا أبو سعيد الأشج، حدثنا وكيع، عن سفيان، عن أبي إسحاق، عن سعيد بن جبير، عن ابن عباس، في قوله: {أَوْ لَامَسْتُمُ النِّسَاءَ} قال: الجماع. […]"
+    },
+    "malik/97": {
+     "role": "preuve",
+     "entier": true,
+     "t": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ."
+    },
+    "malik/98": {
+     "role": "preuve",
+     "entier": true,
+     "t": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ. قَالَ { ابْنُ } نَافِعٍ  قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ."
+    },
+    "sadi/4:43": {
+     "role": "tafsir",
+     "entier": false,
+     "t": "[…] ويؤخَذُ من المعنى منعُ الدُّخول في الصلاة في حال النُّعاس المفرط الذي لا يشعُرُ صاحبه بما يقولُ ويفعل، بل لعلَّ فيه إشارة إلى أنه ينبغي لمن أراد الصلاة أن يقطعَ عنه كلَّ شاغل يَشْغَلُ فكره؛ كمدافعةِ الأخبثين والتَّوْق لطعام ونحوِهِ؛ كما ورد في ذلك الحديث الصحيح.\nثم قال: {ولا جُنُباً إلا عابري سبيل}؛ أي: لا تقربوا الصلاة حالة كونِ أحدِكم جُنباً إلاَّ في هذه الحال، وهو عابرُ السبيل؛ أي: تمرُّون في المسجد ولا تمكُثون فيه. {حتَّى تغتَسِلوا}؛ أي: فإذا اغتسلتم؛ فهو غاية المنع من قربانِ الصلاة للجُنُبِ، فيحلُّ للجُنُبِ المرورُ في المسجد فقط.\n{وإن كنتُم مرضى أو على سفرٍ أو جاء أحدٌ منكم من الغائط أو لامستُمُ النساءَ فلم تجِدوا ماءً فتيمَّموا}: فأباح التيمُّم للمريض مطلقاً مع وجود الماء وعدمِهِ، والعلَّة المرضُ الذي يشقُّ مع استعمال الماء، وكذلك السفر؛ فإنه مَظِنَّة فقد الماء؛ فإذا فقده المسافر، أو وجد ما يتعلَّق بحاجته من شرب ونحوه؛ جاز له التيمُّم، وكذلك إذا أحدث الإنسان ببول أو غائطٍ أو ملامسة النساء؛ فإنه يُباح له التيمُّم إذا لم يجد الماء حضراً وسفراً؛ كما يدلُّ على ذلك عموم الآية. والحاصل أنَّ الله تعالى أباح التيمُّم في حالتين: حال عدم الماء، وهذا مطلقاً في الحضر والسفر. وحال المشقة باستعماله بمرض ونحوه.\nواختلف المفسِّرون في معنى قوله: {أو لامستُمُ النساءَ}: هل المرادُ بذلك الجِماع؟ فتكونُ الآية نصًّا في جواز التيمُّم للجُنُب كما تكاثرت بذلك الأحاديث الصحيحة، أو المراد بذلك مجردُ اللمس باليد، ويقيَّد ذلك بما إذا كان مَظِنَّة خروج المذي، وهو المس الذي يكون لشهوةٍ، فتكون الآيةُ دالةً على نقض الوضوء بذلك. […]"
+    },
+    "sadi/5:6": {
+     "role": "tafsir",
+     "entier": false,
+     "t": "[…] الحادي والعشرون: الأمر بغسل ظاهر الشعر وباطنِهِ في الجنابة.\nالثاني والعشرون: أنَّه يندرج الحدث الأصغر في الحدث الأكبر، ويكفي مَنْ هما عليه أن ينوي ثم يعمِّم بدنه؛ لأنَّ الله لم يذكر إلا التطهُّر، ولم يذكر أنه يعيد الوضوء.\nالثالث والعشرون: أنَّ الجنب يصدق على من أنزل المني يقظةً أو مناماً أو جامع ولو لم يُنْزِلْ.\nالرابع والعشرون: أن من ذكر أنه احتلم ولم يجد بللاً؛ فإنه لا غسل عليه؛ لأنه لم تتحقَّق منه الجنابة.\nالخامس والعشرون: ذكر مِنَّة الله تعالى على العباد بمشروعيته التيمُّم.\nالسادس والعشرون: أن من أسباب جواز التيمم وجود المرض الذي يضره غسله بالماء فيجوز له التيمم.\nالسابع والعشرون: أن من جملة أسباب جوازه؛ السفر والإتيان من البول والغائط إذا عدم الماء؛ فالمرض يجوِّز التيمم مع وجود الماء لحصول التضرر به، وباقيها يجوِّزه العدم للماء، ولو كان في الحضر.\nالثامن والعشرون: أن الخارج من السبيلين من بول وغائطٍ ينقض الوضوء.\nالتاسع والعشرون: استدلَّ بها من قال: لا ينقضُ الوضوء إلاَّ هذان الأمران؛ فلا ينتقض بلمس الفرج ولا بغيره.\nالثلاثون: استحباب التكنية عما يُستقذر التلفُّظ به؛ لقوله تعالى: {أو جاء أحدٌ منكم من الغائط}.\nالحادي والثلاثون: أن لمس المرأة بلذَّة وشهوةٍ ناقضٌ للوضوء.\nالثاني والثلاثون: اشتراط عدم الماء لصحة التيمُّم.\nالثالث والثلاثون: أنه مع وجود الماء ولو في الصلاة يبطل التيمُّم؛ لأنَّ الله إنَّما أباحه مع عدم الماء.\nالرابع والثلاثون: أنَّه إذا دخل الوقت وليس معه ماءٌ؛ فإنه يلزمه طلبه في رَحْلِه وفيما قَرُب منه؛ لأنَّه لا يُقال: لم يجد لمن لم يطلب.\nالخامس والثلاثون: أنَّ من وجد ماء لا يكفي بعض طهارته؛ فإنه يلزمه استعماله ثم يتيمَّم بعد ذلك. […]"
+    }
+   },
+   "statuts": {},
+   "brouillons": [
+    {
+     "texte": "Bismillah ar-Rahman ar-Rahim\n\n**Non, les savants ne sont pas unanimes** : Ibn Rushd rapporte une divergence sur l'obligation de refaire les ablutions après avoir touché une femme. [[p:bidayamujtahid:1:58]]\n\n## L'origine de la question\n\n[[5:6]]\n\nLa divergence vient notamment du mot « toucher », qui désigne en arabe tantôt le contact de la main, tantôt, par allusion, le rapport sexuel. [[p:bidayamujtahid:1:59]]\n\n## Le sens de « toucher les femmes »\n\n- **Le rapport sexuel** : Ibn Kathir présente cet avis comme l'un des deux et le rapporte d'Ibn 'Abbas, un Compagnon. [[p:ibnkathir:4:43]]\n- **Le contact de la main** : as-Sa'di expose cette autre lecture, en la limitant au toucher accompagné de désir, susceptible de provoquer un écoulement prostatique (*madhy*). [[p:sadi:4:43]]\n- **L'avis d'as-Sa'di** : dans son commentaire de 5:6, il retient que toucher une femme avec plaisir et désir annule les ablutions. [[p:sadi:5:6]]\n- **L'avis d'Ibn Rushd** : il juge le sens de rapport sexuel plus apparent. [[p:bidayamujtahid:1:60]]\n\n## Les avis des écoles\n\nCes avis sont rapportés par Ibn Rushd, auteur malikite, dans un ouvrage de comparaison ; ce ne sont pas les positions officielles des écoles. [[p:bidayamujtahid:1:58]]\n\n**Hanafite**\nIbn Rushd rapporte qu'Abu Hanifa n'impose pas les ablutions pour le fait d'avoir touché une femme. [[p:bidayamujtahid:1:58]]\n\n**Malikite**\nSelon lui, Malik et la majorité de ses disciples les imposent lorsque le toucher s'accompagne d'un plaisir ou de sa recherche, avec ou sans barrière, mais ne posent pas la condition du plaisir pour le baiser. [[p:bidayamujtahid:1:58]]\n\n**Chafi'ite**\nIl rapporte qu'ach-Chafi'i et ses disciples les imposent pour un contact direct, sans barrière, avec ou sans plaisir, y compris pour le baiser. [[p:bidayamujtahid:1:58]]\n\nIl signale aussi des positions variables d'ach-Chafi'i, par exemple sur la personne touchée et sur les proches non mariables (*mahram*). [[p:bidayamujtahid:1:58]]\n\n**Hanbalite**\nInsuffisamment documentée : je n'ai pas trouvé, dans les textes consultés, l'avis de cette école sur le toucher d'une femme.\n\n## Les paroles des anciens dans le Muwatta'\n\nMalik dit qu'il lui est parvenu qu'Ibn Mas'ud, un Compagnon, affirmait que le baiser d'un homme à son épouse impose les ablutions. [[p:malik:97]]\n\nIbn Shihab, un successeur, disait de même, et Malik précise que c'est ce qu'il préfère parmi ce qu'il a entendu. [[p:malik:98]]\n\n## Le récit du baiser avant la prière\n\nIbn Rushd rapporte un récit attribué à 'Aisha selon lequel le Prophète ﷺ embrassa l'une de ses épouses puis alla prier sans refaire ses ablutions. [[p:bidayamujtahid:1:59]]\n\nSon authenticité est discutée : selon Abu 'Umar (Ibn 'Abd al-Barr), cité par Ibn Rushd, les savants du Hijaz l'ont jugé faible et ceux de Koufa authentique, et lui-même penchait pour l'authentifier. [[p:bidayamujtahid:1:59]]\n\nIbn Rushd rapporte aussi qu'ach-Chafi'i disait que, si le récit de Ma'bad ibn Nubata sur le baiser était établi, il ne verrait d'ablutions à faire ni pour le baiser ni pour le toucher. [[p:bidayamujtahid:1:59]]\n\nJe n'ai pas ce récit dans les hadiths contrôlés ; d'autres récits sur le sujet, notamment dans an-Nasa'i, restent à vérifier avec un savant.\n\n## Conclusion\n\nIl n'y a donc pas d'unanimité : le sens du verset et l'obligation des ablutions sont discutés. Je n'ai pas pu vérifier l'avis hanbalite ni trancher l'authenticité du récit du baiser. Pour votre pratique, interrogez un savant de confiance qui connaît l'école que vous suivez.",
+     "garde": false,
+     "refusees": [
+      12,
+      13,
+      15,
+      17,
+      22,
+      29
+     ],
+     "fiches": [
+      {
+       "id": 2,
+       "texte": "Non, les savants ne sont pas unanimes** : Ibn Rushd rapporte une divergence sur l'obligation de refaire les ablutions après avoir touché une femme. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "اختلف العلماء في إيجاب الوضوء من لمس النساء باليد",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 5,
+       "texte": "La divergence vient notamment du mot « toucher », qui désigne en arabe tantôt le contact de la main, tantôt, par allusion, le rapport sexuel. [[p:bidayamujtahid:1:59]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "وسبب اختلافهم في هذه المسألة اشتراك اسم اللمس في كلام العرب",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 7,
+       "texte": "Le rapport sexuel** : Ibn Kathir présente cet avis comme l'un des deux et le rapporte d'Ibn 'Abbas, un Compagnon. [[p:ibnkathir:4:43]]",
+       "nature": "tafsir",
+       "source": "Tafsir Ibn Kathir",
+       "passage": "p:ibnkathir:4:43",
+       "reference": "أن ذلك كناية عن الجماع",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 8,
+       "texte": "Le contact de la main** : as-Sa'di expose cette autre lecture, en la limitant au toucher accompagné de désir, susceptible de provoquer un écoulement prostatique (*madhy*). [[p:sadi:4:43]]",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:4:43",
+       "reference": "ويقيَّد ذلك بما إذا كان مَظِنَّة خروج المذي",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 9,
+       "texte": "L'avis d'as-Sa'di** : dans son commentaire de 5:6, il retient que toucher une femme avec plaisir et désir annule les ablutions. [[p:sadi:5:6]]",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:5:6",
+       "reference": "أن لمس المرأة بلذَّة وشهوةٍ ناقضٌ للوضوء",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "L'avis d'Ibn Rushd** : il juge le sens de rapport sexuel plus apparent. [[p:bidayamujtahid:1:60]]",
+       "nature": "tafsir",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:60",
+       "reference": "أنه أظهر عندي في الجماع وإن كان مجازا",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 12,
+       "texte": "Ces avis sont rapportés par Ibn Rushd, auteur malikite, dans un ouvrage de comparaison ; ce ne sont pas les positions officielles des écoles. [[p:bidayamujtahid:1:58]]",
+       "nature": "histoire",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "mots introuvables dans la source citée"
+      },
+      {
+       "id": 13,
+       "texte": "Hanafite**",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "Ibn Rushd rapporte qu'Abu Hanifa n'impose pas les ablutions pour le fait d'avoir touché une femme. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "ونفى قوم إيجاب الوضوء من لمس النساء وهو مذهب أبي حنيفة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "Malikite**",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 16,
+       "texte": "Selon lui, Malik et la majorité de ses disciples les imposent lorsque le toucher s'accompagne d'un plaisir ou de sa recherche, avec ou sans barrière, mais ne posent pas la condition du plaisir pour le baiser. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "إيجاب الوضوء من اللمس إذا قارنته اللذة أو قصد اللذة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 17,
+       "texte": "Chafi'ite**",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "ecole"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "Il rapporte qu'ach-Chafi'i et ses disciples les imposent pour un contact direct, sans barrière, avec ou sans plaisir, y compris pour le baiser. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "ليس بينه وبينها حجاب ولا ستر فعليه الوضوء، وكذلك من قبلها",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "Il signale aussi des positions variables d'ach-Chafi'i, par exemple sur la personne touchée et sur les proches non mariables (*mahram*). [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "ومرة أيضا فرق بين ذوات المحارم والزوجة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 22,
+       "texte": "Les paroles des anciens dans le Muwatta'",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [
+        "savant"
+       ],
+       "raison": ""
+      },
+      {
+       "id": 23,
+       "texte": "Malik dit qu'il lui est parvenu qu'Ibn Mas'ud, un Compagnon, affirmait que le baiser d'un homme à son épouse impose les ablutions. [[p:malik:97]]",
+       "nature": "fiqh",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:97",
+       "reference": "كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "Ibn Shihab, un successeur, disait de même, et Malik précise que c'est ce qu'il préfère parmi ce qu'il a entendu. [[p:malik:98]]",
+       "nature": "fiqh",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:98",
+       "reference": "قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 26,
+       "texte": "Ibn Rushd rapporte un récit attribué à 'Aisha selon lequel le Prophète ﷺ embrassa l'une de ses épouses puis alla prier sans refaire ses ablutions. [[p:bidayamujtahid:1:59]]",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "أنه قبل بعض نسائه ثم خرج إلى الصلاة ولم يتوضأ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 27,
+       "texte": "Son authenticité est discutée : selon Abu 'Umar (Ibn 'Abd al-Barr), cité par Ibn Rushd, les savants du Hijaz l'ont jugé faible et ceux de Koufa authentique, et lui-même penchait pour l'authentifier. [[p:bidayamujtahid:1:59]]",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "هذا الحديث وهنه الحجازيون وصححه الكوفيون، وإلى تصحيحه مال أبو عمر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 28,
+       "texte": "Ibn Rushd rapporte aussi qu'ach-Chafi'i disait que, si le récit de Ma'bad ibn Nubata sur le baiser était établi, il ne verrait d'ablutions à faire ni pour le baiser ni pour le toucher. [[p:bidayamujtahid:1:59]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "إن ثبت حديث معبد بن نباتة في القبلة لم أر فيها",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 29,
+       "texte": "Je n'ai pas ce récit dans les hadiths contrôlés ; d'autres récits sur le sujet, notamment dans an-Nasa'i, restent à vérifier avec un savant.",
+       "nature": "hadith",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "Aucune source reçue ne montre qu'an-Nasa'i contient d'autres récits sur ce sujet."
+      },
+      {
+       "id": 31,
+       "texte": "Il n'y a donc pas d'unanimité : le sens du verset et l'obligation des ablutions sont discutés.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "اختلف العلماء في إيجاب الوضوء من لمس النساء باليد",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ]
+    },
+    {
+     "texte": "Bismillah ar-Rahman ar-Rahim\n\n**Non, il n'y a pas d'accord unanime** : Ibn Rushd rapporte que les savants ont divergé sur l'obligation des ablutions après avoir touché une femme. [[p:bidayamujtahid:1:58]]\n\n## L'origine de la question\n\n[[5:6]]\n\nIbn Rushd explique la divergence par le double usage du mot « toucher » chez les Arabes, pour le contact de la main ou, par allusion, pour le rapport sexuel. [[p:bidayamujtahid:1:59]]\n\n## Le sens de « toucher les femmes »\n\n- Ibn Kathir présente le sens de rapport sexuel comme l'un des deux avis et le rapporte d'Ibn 'Abbas, un Compagnon. [[p:ibnkathir:4:43]]\n- As-Sa'di expose aussi l'autre lecture, celle du contact de la main, restreint au toucher avec désir, susceptible de provoquer un écoulement prostatique (*madhy*). [[p:sadi:4:43]]\n- Dans son commentaire de 5:6, as-Sa'di retient que toucher une femme avec plaisir et désir annule les ablutions. [[p:sadi:5:6]]\n- Ibn Rushd, pour sa part, juge le sens de rapport sexuel plus apparent. [[p:bidayamujtahid:1:60]]\n\n## Les avis des écoles\n\n- Ibn Rushd rapporte que la doctrine d'Abu Hanifa n'impose pas les ablutions pour le fait d'avoir touché une femme. [[p:bidayamujtahid:1:58]]\n- Il rapporte que Malik et la majorité de ses disciples les imposent quand le toucher s'accompagne d'un plaisir ou de sa recherche, avec ou sans barrière, sans exiger le plaisir pour le baiser. [[p:bidayamujtahid:1:58]]\n- Il rapporte qu'ach-Chafi'i et ses disciples les imposent pour le toucher direct de la main, sans barrière, avec ou sans plaisir, ainsi que pour le baiser. [[p:bidayamujtahid:1:58]]\n- Il signale aussi qu'ach-Chafi'i a eu des positions variables, notamment sur la personne touchée et sur les proches non mariables (*mahram*). [[p:bidayamujtahid:1:58]]\n- Pour l'école hanbalite, la question est insuffisamment documentée dans les textes consultés.\n\n## Paroles d'un Compagnon et d'un successeur\n\nIl est parvenu à Malik qu'Ibn Mas'ud, un Compagnon, disait que le baiser d'un homme à son épouse impose les ablutions. [[p:malik:97]]\n\nIbn Shihab, un successeur, disait de même, et Malik précise que c'est ce qu'il préfère parmi ce qu'il a entendu. [[p:malik:98]]\n\n## Le récit du baiser avant la prière\n\nIbn Rushd cite un récit attribué à 'Aisha selon lequel le Prophète ﷺ embrassa l'une de ses épouses puis sortit prier sans refaire ses ablutions. [[p:bidayamujtahid:1:59]]\n\nSelon Abu 'Umar, cité par Ibn Rushd, les savants du Hijaz ont jugé ce récit faible et ceux de Koufa authentique, et Abu 'Umar ibn 'Abd al-Barr penchait pour son authenticité. [[p:bidayamujtahid:1:59]]\n\nJe n'ai pas trouvé ce récit parmi les hadiths contrôlés consultés, ce qui ne dit rien de son authenticité.\n\n## Conclusion\n\nLa question est donc discutée, tant pour le sens du verset que pour l'obligation des ablutions. Je n'ai pas pu vérifier l'avis hanbalite ni trancher l'authenticité du récit du baiser. Pour votre pratique, consultez un savant de confiance qui connaît l'école que vous suivez.",
+     "garde": true,
+     "refusees": [],
+     "fiches": [
+      {
+       "id": 2,
+       "texte": "Non, il n'y a pas d'accord unanime** : Ibn Rushd rapporte que les savants ont divergé sur l'obligation des ablutions après avoir touché une femme. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "اختلف العلماء في إيجاب الوضوء من لمس النساء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 5,
+       "texte": "Ibn Rushd explique la divergence par le double usage du mot « toucher » chez les Arabes, pour le contact de la main ou, par allusion, pour le rapport sexuel. [[p:bidayamujtahid:1:59]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "اشتراك اسم اللمس في كلام العرب، فإن العرب تطلقه مرة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 7,
+       "texte": "Ibn Kathir présente le sens de rapport sexuel comme l'un des deux avis et le rapporte d'Ibn 'Abbas, un Compagnon. [[p:ibnkathir:4:43]]",
+       "nature": "tafsir",
+       "source": "Tafsir Ibn Kathir",
+       "passage": "p:ibnkathir:4:43",
+       "reference": "عن ابن عباس، في قوله: {أَوْ لَامَسْتُمُ النِّسَاءَ} قال: الجماع",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 8,
+       "texte": "As-Sa'di expose aussi l'autre lecture, celle du contact de la main, restreint au toucher avec désir, susceptible de provoquer un écoulement prostatique (*madhy*). [[p:sadi:4:43]]",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:4:43",
+       "reference": "مجردُ اللمس باليد، ويقيَّد ذلك بما إذا كان مَظِنَّة خروج المذي",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 9,
+       "texte": "Dans son commentaire de 5:6, as-Sa'di retient que toucher une femme avec plaisir et désir annule les ablutions. [[p:sadi:5:6]]",
+       "nature": "tafsir",
+       "source": "Tafsir as-Sa'di",
+       "passage": "p:sadi:5:6",
+       "reference": "أن لمس المرأة بلذَّة وشهوةٍ ناقضٌ للوضوء",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "Ibn Rushd, pour sa part, juge le sens de rapport sexuel plus apparent. [[p:bidayamujtahid:1:60]]",
+       "nature": "tafsir",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:60",
+       "reference": "أنه أظهر عندي في الجماع وإن كان مجازا",
+       "statut": "INTERPRÉTATION DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 12,
+       "texte": "Ibn Rushd rapporte que la doctrine d'Abu Hanifa n'impose pas les ablutions pour le fait d'avoir touché une femme. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "ونفى قوم إيجاب الوضوء من لمس النساء وهو مذهب أبي حنيفة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "Il rapporte que Malik et la majorité de ses disciples les imposent quand le toucher s'accompagne d'un plaisir ou de sa recherche, avec ou sans barrière, sans exiger le plaisir pour le baiser. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "إيجاب الوضوء من اللمس إذا قارنته اللذة أو قصد اللذة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "Il rapporte qu'ach-Chafi'i et ses disciples les imposent pour le toucher direct de la main, sans barrière, avec ou sans plaisir, ainsi que pour le baiser. [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "من لمس امرأة بيده مفضيا إليها ليس بينه وبينها حجاب",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "Il signale aussi qu'ach-Chafi'i a eu des positions variables, notamment sur la personne touchée et sur les proches non mariables (*mahram*). [[p:bidayamujtahid:1:58]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "ومرة أيضا فرق بين ذوات المحارم والزوجة",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "Il est parvenu à Malik qu'Ibn Mas'ud, un Compagnon, disait que le baiser d'un homme à son épouse impose les ablutions. [[p:malik:97]]",
+       "nature": "fiqh",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:97",
+       "reference": "أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "Ibn Shihab, un successeur, disait de même, et Malik précise que c'est ce qu'il préfère parmi ce qu'il a entendu. [[p:malik:98]]",
+       "nature": "fiqh",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:98",
+       "reference": "قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 21,
+       "texte": "Ibn Rushd cite un récit attribué à 'Aisha selon lequel le Prophète ﷺ embrassa l'une de ses épouses puis sortit prier sans refaire ses ablutions. [[p:bidayamujtahid:1:59]]",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "أنه قبل بعض نسائه ثم خرج إلى الصلاة ولم يتوضأ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 22,
+       "texte": "Selon Abu 'Umar, cité par Ibn Rushd, les savants du Hijaz ont jugé ce récit faible et ceux de Koufa authentique, et Abu 'Umar ibn 'Abd al-Barr penchait pour son authenticité. [[p:bidayamujtahid:1:59]]",
+       "nature": "hadith",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:59",
+       "reference": "هذا الحديث وهنه الحجازيون وصححه الكوفيون، وإلى تصحيحه مال أبو عمر",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 25,
+       "texte": "La question est donc discutée, tant pour le sens du verset que pour l'obligation des ablutions.",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:1:58",
+       "reference": "اختلف العلماء في إيجاب الوضوء من لمس النساء",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ]
+    }
+   ],
+   "signales": [
+    "nasai"
+   ],
+   "controle": {
+    "graves": [
+     "attribution",
+     "attribution",
+     "attribution",
+     "coherence",
+     "attribution",
+     "conclusion"
+    ],
+    "ciblee": false,
+    "ecarts": [
+     {
+      "avant": 10,
+      "apres": 10,
+      "codes": [
+       "personne"
+      ]
+     }
+    ],
+    "defauts": [],
+    "manques": []
+   }
+  },
+  {
+   "id": "R12",
+   "lang": "fr",
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "reponse": "Bismillah ar-Rahman ar-Rahim\n\n**Réponse directe :** non, l'opposition apparente de deux textes ne suffit pas, à elle seule, pour conclure à une contradiction. La science du hadith prévoit d'abord un examen par étapes. ⁨(Nukhbat al-Fikr, 6)⁩ (nour:nukhba/6)\n\n## 1. Les textes disponibles\n\n**L'interdiction**\n\n\n> ⁧« لاَ يَشْرَبَنَّ أَحَدٌ مِنْكُمْ قَائِمًا فَمَنْ نَسِيَ فَلْيَسْتَقِئْ »⁩\n\n**Sens :** le Prophète ﷺ défend de boire debout et demande à celui qui l'a fait par oubli de se faire vomir.\n\n- **Isnad :** ⁧حَدَّثَنِي عَبْدُ الْجَبَّارِ بْنُ الْعَلاَءِ، حَدَّثَنَا مَرْوَانُ، - يَعْنِي الْفَزَارِيَّ - حَدَّثَنَا عُمَرُ بْنُ، حَمْزَةَ أَخْبَرَنِي أَبُو غَطَفَانَ الْمُرِّيُّ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم⁩\n- **Degré :** authentique\n- **Référence :** Sahih Muslim, n° ⁦2026⁩ (sunnah.com/muslim:2026)\n\n\n**Le récit selon lequel le Prophète ﷺ a bu debout**\n\nJe ne l'ai pas trouvé parmi les hadiths contrôlés pour cette question, ce qui ne dit rien de son authenticité.\n\n**Des actes de Compagnons** (et non du Prophète ﷺ)\n\n- Malik rapporte qu'il lui est parvenu que 'Umar, 'Ali et 'Uthman buvaient debout ; la formule employée ne détaille pas la chaîne. ⁨(Muwatta' Malik, 1686)⁩ (nour:malik/1686)\n- Abu Ja'far al-Qari dit avoir vu 'Abdullah ibn 'Umar boire debout. ⁨(Muwatta' Malik, 1688)⁩ (nour:malik/1688)\n- 'Amir ibn 'Abdillah ibn az-Zubayr rapporte de son père que celui-ci buvait debout. ⁨(Muwatta' Malik, 1689)⁩ (nour:malik/1689)\n\n## 2. La méthode face à deux textes opposés en apparence\n\nIbn Hajar expose l'ordre suivant pour un hadith recevable contredit par un autre de même rang ⁨(Nukhbat al-Fikr, 6)⁩ (nour:nukhba/6) :\n\n1. **La conciliation :** si l'on peut réunir les deux sens, on parle de *mukhtalif al-hadith*. ⁨(Nukhbat al-Fikr, 6)⁩ (nour:nukhba/6)\n2. **L'abrogation :** si la conciliation n'est pas possible et que la postériorité d'un texte est établie, il abroge l'autre. ⁨(Nukhbat al-Fikr, 6)⁩ (nour:nukhba/6)\n3. **La préférence (*tarjih*) :** à défaut, on cherche lequel l'emporte. ⁨(Nukhbat al-Fikr, 6)⁩ (nour:nukhba/6)\n4. **La suspension du jugement (*tawaqquf*) :** elle vient en dernier. ⁨(Nukhbat al-Fikr, 6)⁩ (nour:nukhba/6)\n\nL'abrogation ne se suppose donc pas. Ibn as-Salah indique qu'elle peut notamment être connue par une déclaration explicite du Prophète ﷺ, par la parole d'un Compagnon ou par la chronologie. ⁨(Muqaddimat Ibn as-Salah, 325)⁩ (nour:ibnsalah/325)\n\nÀ titre d'illustration **sur un autre sujet**, la ventouse pendant le jeûne, Ibn Rushd rapporte que les savants ont suivi des démarches différentes, dont la préférence et la conciliation. ⁨(Bidayat al-Mujtahid (Malikite), 5:16)⁩ (nour:bidayamujtahid/5:16) ⁨(Bidayat al-Mujtahid (Malikite), 5:17)⁩ (nour:bidayamujtahid/5:17) Cet exemple ne permet pas de trancher la question de la boisson.\n\n## 3. Le jugement des juristes sur le fait de boire debout\n\nJe n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque. Les textes consultés ne permettent pas de dire si boire debout est interdit, déconseillé ou permis selon les écoles.\n\n- **École hanafite :** insuffisamment documentée.\n- **École malikite :** insuffisamment documentée ; les récits du *Muwatta'* cités plus haut ne formulent pas à eux seuls la position de l'école.\n- **École chafi'ite :** insuffisamment documentée.\n- **École hanbalite :** insuffisamment documentée.\n\n## Conclusion\n\nCe qui est établi ici, c'est l'existence dans Muslim d'un texte qui interdit de boire debout, des récits de Compagnons qui buvaient debout, et une méthode qui interdit de conclure trop vite à la contradiction. Je n'ai pas pu vérifier le récit attribuant cet acte au Prophète ﷺ, ni la manière dont les savants concilient ces textes, ni le jugement retenu par chaque école. Interrogez un savant de confiance en lui présentant les deux hadiths avec leurs références.",
+   "appels": [
+    {
+     "role": "analyse",
+     "entree": 1699,
+     "sortie": 462,
+     "usd": 0.008018,
+     "ms": 2991
+    },
+    {
+     "role": "reponse",
+     "entree": 21707,
+     "sortie": 3072,
+     "usd": 0.074134,
+     "ms": 19985
+    },
+    {
+     "role": "relecture",
+     "entree": 10499,
+     "sortie": 6195,
+     "usd": 0.082948,
+     "ms": 33304
+    }
+   ],
+   "cout_usd": 0.1651,
+   "secondes": 57.1,
+   "etapes_ms": {
+    "analyse": 2998,
+    "sources": 351,
+    "ecriture": 19985,
+    "verification": 33387
+   },
+   "correction_par_ia": false,
+   "moteur": {
+    "sous": [
+     {
+      "id": 1,
+      "texte": "Quels hadiths interdisent de boire debout et lesquels rapportent que le Prophète a bu debout ?",
+      "discipline": "hadith",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "malik/1689",
+       "malik/1688",
+       "malik/1686",
+       "h:muslim:2026"
+      ],
+      "contraires": [
+       "bidayamujtahid/1:138"
+      ],
+      "signales": [
+       {
+        "ref": "muslim:2027b",
+        "nature": "acte"
+       },
+       {
+        "ref": "muslim:2027c",
+        "nature": "acte"
+       },
+       {
+        "ref": "nasai:2965",
+        "nature": "acte"
+       },
+       {
+        "ref": "bukhari:5617",
+        "nature": "mention"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "texte": "Comment la science du hadith traite-t-elle deux textes apparemment opposés (conciliation, abrogation, préférence) ?",
+      "discipline": "mustalah",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "ibnsalah/324",
+       "ibnsalah/325",
+       "nukhba/6"
+      ],
+      "contraires": [
+       "bidayamujtahid/5:17"
+      ],
+      "signales": []
+     },
+     {
+      "id": 3,
+      "texte": "Quel est le jugement des juristes sur le fait de boire debout ?",
+      "discipline": "fiqh",
+      "etat": "textes proches trouvés",
+      "final": "établie par un texte cité",
+      "preuves": [
+       "malik/1689",
+       "malik/1688",
+       "malik/1686",
+       "h:muslim:2026"
+      ],
+      "contraires": [
+       "bidayamujtahid/5:34"
+      ],
+      "signales": []
+     }
+    ],
+    "ecoles": {
+     "hanafi": {
+      "nom": "hanafite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:138",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     },
+     "maliki": {
+      "nom": "malikite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:138",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": true
+     },
+     "shafii": {
+      "nom": "chafi'ite",
+      "etat": "avis rapporté",
+      "avis": [
+       {
+        "passage": "bidayamujtahid/1:138",
+        "statut": "avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)"
+       }
+      ],
+      "livre_de_l_ecole": false
+     },
+     "hanbali": {
+      "nom": "hanbalite",
+      "etat": "insuffisamment documentée",
+      "avis": [],
+      "livre_de_l_ecole": false
+     }
+    },
+    "recherches": [
+     {
+      "sous": 1,
+      "livres": [
+       "malik",
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 2,
+      "livres": [
+       "ibnsalah",
+       "nukhba"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     },
+     {
+      "sous": 3,
+      "livres": [
+       "bidayamujtahid",
+       "malik"
+      ],
+      "trouves": 3,
+      "meilleur_ecarte": null
+     }
+    ],
+    "demandes": [],
+    "formulations": null,
+    "etapes": [
+     {
+      "n": 1,
+      "nom": "langue",
+      "par": "programme",
+      "resultat": "autre, courant"
+     },
+     {
+      "n": 2,
+      "nom": "intention",
+      "par": "programme",
+      "resultat": "définir"
+     },
+     {
+      "n": 3,
+      "nom": "ambiguïtés",
+      "par": "programme",
+      "resultat": "aucune"
+     },
+     {
+      "n": 4,
+      "nom": "informations manquantes",
+      "par": "programme et IA",
+      "resultat": "0 manquante(s), 0 déjà donnée(s)"
+     },
+     {
+      "n": 5,
+      "nom": "sous-questions",
+      "par": "programme et IA",
+      "resultat": "3"
+     },
+     {
+      "n": 6,
+      "nom": "disciplines",
+      "par": "programme",
+      "resultat": "hadith, mustalah, fiqh"
+     },
+     {
+      "n": 7,
+      "nom": "choix des sources",
+      "par": "programme",
+      "resultat": "4 ouvrage(s) permis"
+     },
+     {
+      "n": 8,
+      "nom": "recherche des passages",
+      "par": "programme",
+      "resultat": "9 passage(s) retenu(s)"
+     },
+     {
+      "n": 9,
+      "nom": "contexte",
+      "par": "programme",
+      "resultat": "0 avant, 1 après, 0 laissé(s) faute de place"
+     },
+     {
+      "n": 10,
+      "nom": "preuves complémentaires",
+      "par": "programme",
+      "resultat": "18 hadith(s) gardé(s) sur 27, 4 récit(s) signalé(s)"
+     },
+     {
+      "n": 11,
+      "nom": "preuves contraires",
+      "par": "programme",
+      "resultat": "3 passage(s) ajouté(s)"
+     },
+     {
+      "n": 12,
+      "nom": "divergences",
+      "par": "programme",
+      "resultat": "5 passage(s) qui parlent de divergence, 1 d'accord, 3 école(s) sur 4"
+     },
+     {
+      "n": 13,
+      "nom": "conditions et exceptions",
+      "par": "programme",
+      "resultat": "8 passage(s) avec une condition ou une exception"
+     },
+     {
+      "n": 14,
+      "nom": "erreurs logiques",
+      "par": "programme",
+      "resultat": "aucune supposition repérée"
+     },
+     {
+      "n": 15,
+      "nom": "affirmations et preuves",
+      "par": "programme",
+      "resultat": "3 sous-question(s) sur 3 avec un texte"
+     },
+     {
+      "n": 16,
+      "nom": "limites",
+      "par": "programme",
+      "resultat": "0 sans texte"
+     },
+     {
+      "n": 17,
+      "nom": "réponse",
+      "par": "IA",
+      "resultat": "8 source(s) citée(s)"
+     },
+     {
+      "n": 18,
+      "nom": "vérification",
+      "par": "programme et IA",
+      "resultat": "direct 14, insuffisant 2, divergence 1"
+     }
+    ]
+   },
+   "plan": {
+    "recherches": [
+     "نهى عن الشرب قائما",
+     "شرب من زمزم وهو قائم",
+     "لا يشربن أحد منكم قائما",
+     "زجر عن الشرب قائما",
+     "رأيت النبي شرب قائما",
+     "فمن نسي فليستقئ"
+    ],
+    "references": [],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Quels hadiths interdisent de boire debout et lesquels rapportent que le Prophète a bu debout ?",
+      "discipline": "hadith",
+      "recherches": [
+       "النهي عن الشرب قائما",
+       "شرب النبي قائما من زمزم",
+       "الشرب من قربة قائما"
+      ]
+     },
+     {
+      "texte": "Comment la science du hadith traite-t-elle deux textes apparemment opposés (conciliation, abrogation, préférence) ?",
+      "discipline": "mustalah",
+      "recherches": [
+       "مختلف الحديث الجمع بين الحديثين",
+       "الناسخ والمنسوخ الشرب قائما",
+       "التعارض والترجيح بين الأحاديث"
+      ]
+     },
+     {
+      "texte": "Quel est le jugement des juristes sur le fait de boire debout ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "حكم الشرب قائما",
+       "النهي للتنزيه لا للتحريم",
+       "الشرب قائما لبيان الجواز"
+      ]
+     }
+    ],
+    "citation_ar": ""
+   },
+   "hadiths_trouves": [
+    "muslim:2026",
+    "muslim:2375a",
+    "muslim:417",
+    "muslim:1155",
+    "ibnmajah:1208",
+    "tirmidhi:1256",
+    "nasai:613",
+    "bukhari:153",
+    "muslim:162b",
+    "abudawud:3688",
+    "bukhari:172",
+    "muslim:1918a",
+    "tirmidhi:1799",
+    "bukhari:7082",
+    "bukhari:5065",
+    "muslim:2003e",
+    "bukhari:1933",
+    "nasai:5660",
+    "bukhari:7049",
+    "muslim:2618b",
+    "muslim:2003a",
+    "muslim:2734a",
+    "bukhari:5039",
+    "ibnmajah:3460",
+    "bukhari:6539",
+    "bukhari:5605",
+    "abudawud:2932"
+   ],
+   "transmis": [
+    "muslim:2026",
+    "muslim:417",
+    "muslim:1155",
+    "ibnmajah:1208",
+    "tirmidhi:1256",
+    "bukhari:153",
+    "muslim:162b",
+    "abudawud:3688",
+    "bukhari:172",
+    "tirmidhi:1799",
+    "muslim:2003e",
+    "bukhari:1933",
+    "nasai:5660",
+    "muslim:2003a",
+    "muslim:2734a",
+    "ibnmajah:3460",
+    "bukhari:6539",
+    "bukhari:5605",
+    "sadi/26:155",
+    "ibnkathir/26:155",
+    "sadi/56:55",
+    "ibnkathir/56:55",
+    "sadi/3:18",
+    "ibnkathir/3:18",
+    "sadi/64:2",
+    "ibnkathir/64:2",
+    "malik/1689",
+    "malik/1688",
+    "malik/1686",
+    "ibnsalah/324",
+    "ibnsalah/325",
+    "nukhba/6",
+    "bidayamujtahid/1:138",
+    "bidayamujtahid/1:139",
+    "bidayamujtahid/5:17",
+    "bidayamujtahid/5:16",
+    "bidayamujtahid/5:18",
+    "bidayamujtahid/5:34",
+    "bidayamujtahid/5:35"
+   ],
+   "passages_cites": {
+    "bidayamujtahid/5:16": {
+     "role": "contexte",
+     "entier": true,
+     "t": "وشذ قوم فقالوا: القبلة تفطر، واحتجوا لذلك بما روي عن ميمونة بنت سعد قالت \"سأل رسول الله ﷺ عن القبلة للصائم فقال: \"أفطرا جميعا\" خرج هذا الأثر الطحاوي ولكن ضعفه. وأما ما يقع من هذه من قبل الغلبة ومن قبل النسيان فالكلام فيه عند الكلام في المفطرات وأحكامها. وأما ما اختلفوا فيه مما هو منطوق به فالحجامة والقيء. أما الحجامة فإن فيها ثلاثة مذاهب: قوم قالوا: إنها تفطر وأن الإمساك عنها واجب، وبه قال أحمد وداود والأوزاعي وإسحق بن راهويه وقوم قالوا: إنها مكروهة للصائم وليست تفطر، وبه قال مالك والشافعي والثوري. وقوم قالوا: إنها غير مكروهة ولا مفطرة، وبه قال أبو حنيفة وأصحابه. وسبب اختلافهم تعارض الآثار الواردة في ذلك، وذلك أنه ورد في ذلك حديثان: أحدهما ما روي من طريق ثوبان ومن طريق رافع بن خديج أنه عليه الصلاة والسلام قال: \"أفطر الحاجم والمحجوم\" وحديث ثوبان هذا كان يصححه أحمد. والحديث الثاني حديث عكرمة عن ابن عباس \"أن رسول الله ﷺ احتجم وهو صائم\" وحديث ابن عباس هذا صحيح؛ فذهب العلماء في هذين الحديثين ثلاثة مذاهب: أحدها مذهب الترجيح. والثاني مذهب الجمعة."
+    },
+    "bidayamujtahid/5:17": {
+     "role": "limite",
+     "entier": true,
+     "t": "والثالث مذهب الإسقاط عند التعارض والرجوع إلى البراءة الأصلية إذا لم يعلم الناسخ من المنسوخ، فمن ذهب مذهب الترجيح قال بحديث ثوبان، وذلك أن هذا موجب حكما، وحديث ابن عباس رافعه، والموجب مرجح عند كثير من العلماء على الرافع لأن الحكم إذا ثبت بطريق يوجب العمل لم يرتفع إلا بطريق يوجب العمل برفعه، وحديث ثوبان قد وجب العمل به، وحديث ابن عباس يحتمل أن يكون ناسخا ويحتمل أن يكون منسوخا، وذلك شك والشك لا يوجب عملا ولا يرفع العلم الموجب للعمل، وهذا على طريقة من لا يرى الشك مؤثرا في العلم، ومن رام الجمع بينهما حمل حديث النهي على الكراهية وحديث الإحتجام على الحظر، ومن أسقطهما للتعارض قال بإباحة الإحتجام للصائم. وأما القيء فإن جمهور الفقهاء على أن من ذرعه القيء فليس بمفطر، إلا ربيعة فإنه قال: إنه مفطر، وجمهورهم أيضا على أنه من استقاء فقاء فإنه مفطر إلا طاوس. وسبب اختلافهم ما يتوهم من التعارض بين الأحاديث الواردة في هذه المسألة اختلافهم أيضا في تصحيحها، وذلك أنه ورد في هذا الباب حديثان أحدهما حديث أبي الدرداء \"أن رسول الله ﷺ قاء فأفطر\" قال معدان: فلقيت ثوبان في مسجد دمشق فقلت له أن أبا الدرداء حدثني \"أن رسول الله ﷺ قاء فأفطر، قال: صدق أنا صببت له وضوءه\" وحديث ثوبان هذا صححه الترمذي. والآخر حديث أبي هريرة خرجه الترمذي وأبو داود أيضا أن النبي عليه الصلاة والسلام قال: \"من ذرعه القيء وهو صائم فليس عليه قضاء وإن استقاء فعليه القضاء\" وروى موقوفا عن ابن عمر؛"
+    },
+    "ibnsalah/325": {
+     "role": "contexte",
+     "entier": false,
+     "t": "وهذا حد وقع لنا، سالم من اعتراضات وردت على غيره.\nثم إن ناسخ الحديث ومنسوخه ينقسم أقساما:\nفمنها: ما يعرف بتصريح رسول الله ﷺ به، كحديث بريدة الذي أخرجهمسلم في صحيحه أن رسول الله ﷺ قال: «كنت نهيتكم عن زيارة القبور، فزوروها» في أشباه لذلك.\nومنها ما يعرف بقول الصحابي، كما رواه الترمذي وغيره، عن أبي بن كعب أنه قال: كان الماء من الماء رخصة في أول الإسلام، ثم نهي عنها.\nوكما خرجه النسائي عن جابر بن عبد الله قال: كان آخر الأمرين من رسول الله ﷺترك الوضوء مما مست النار. في أشباه لذلك.\nومنها: ما عرف بالتاريخ، كحديث شداد بن أوس وغيره: أن رسول الله ﷺ قال: «أفطر الحاجم والمحجوم» وحديث ابن عباس: أن النبي -ﷺ - احتجم وهو صائم."
+    },
+    "malik/1686": {
+     "role": "preuve",
+     "entier": true,
+     "t": "حَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عُمَرَ بْنَ الْخَطَّابِ، وَعَلِيَّ بْنَ أَبِي طَالِبٍ، وَعُثْمَانَ بْنَ عَفَّانَ، كَانُوا يَشْرَبُونَ قِيَامًا."
+    },
+    "malik/1688": {
+     "role": "preuve",
+     "entier": true,
+     "t": "وَحَدَّثَنِي مَالِكٌ، عَنْ أَبِي جَعْفَرٍ الْقَارِيِّ، أَنَّهُ قَالَ رَأَيْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ يَشْرَبُ قَائِمًا."
+    },
+    "malik/1689": {
+     "role": "preuve",
+     "entier": true,
+     "t": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَامِرِ بْنِ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ أَبِيهِ، أَنَّهُ كَانَ يَشْرَبُ قَائِمًا."
+    },
+    "nukhba/6": {
+     "role": "preuve",
+     "entier": true,
+     "t": "ثُمَّ الْمَقْبُولُ: إِنْ سَلِمَ مِنَ الْمُعَارَضَةِ فَهُوَ الْمُحْكَمُ.، وَإِنْ عُورِضَ بِمِثْلِهِ: فَإِنْ أَمْكَنَ الْجَمْعُ فَمُخْتَلِفُ الْحَدِيثِ.\nأَوْ لَا وثَبَتَ الْمُتَأَخِّرُ فَهُوَ النَّاسِخُ، وَالْآخَرُ الْمَنْسُوخُ.\nوَإِلَّا فَالتَّرْجِيحُ، ثُمَّ التَّوَقُّفُ."
+    }
+   },
+   "statuts": {},
+   "brouillons": [
+    {
+     "texte": "Bismillah ar-Rahman ar-Rahim\n\n**Réponse directe :** non, l'opposition apparente de deux textes ne suffit pas, à elle seule, pour conclure à une contradiction. La science du hadith prévoit d'abord un examen par étapes. [[p:nukhba:6]]\n\n## 1. Les textes disponibles\n\n**L'interdiction**\n\n[[h:muslim:2026]]\n\n**Sens :** le Prophète ﷺ défend de boire debout et demande à celui qui l'a fait par oubli de se faire vomir.\n\n**Le récit selon lequel le Prophète ﷺ a bu debout**\n\nJe ne l'ai pas trouvé parmi les hadiths contrôlés pour cette question, ce qui ne dit rien de son authenticité. D'autres récits sur ce sujet sont signalés dans al-Bukhari, Muslim et an-Nasa'i : ils restent à vérifier avec un savant.\n\n**Des actes de Compagnons** (et non du Prophète ﷺ)\n\n- Malik rapporte qu'il lui est parvenu que 'Umar, 'Ali et 'Uthman buvaient debout ; la formule employée ne détaille pas la chaîne. [[p:malik:1686]]\n- Abu Ja'far al-Qari dit avoir vu 'Abdullah ibn 'Umar boire debout. [[p:malik:1688]]\n- 'Amir ibn 'Abdillah ibn az-Zubayr rapporte de son père que celui-ci buvait debout. [[p:malik:1689]]\n\nCes trois passages décrivent des actes, sans énoncer que l'interdiction a été abrogée.\n\n## 2. La méthode face à deux textes opposés en apparence\n\nIbn Hajar expose l'ordre suivant pour un hadith recevable contredit par un autre de même rang [[p:nukhba:6]] :\n\n1. **La conciliation :** si l'on peut réunir les deux sens, on parle de *mukhtalif al-hadith*. [[p:nukhba:6]]\n2. **L'abrogation :** si la conciliation n'est pas possible et que la postériorité d'un texte est établie, il abroge l'autre. [[p:nukhba:6]]\n3. **La préférence (*tarjih*) :** à défaut, on cherche lequel l'emporte. [[p:nukhba:6]]\n4. **La suspension du jugement (*tawaqquf*) :** elle vient en dernier. [[p:nukhba:6]]\n\nL'abrogation ne se suppose donc pas. Ibn as-Salah indique qu'elle peut notamment être connue par une déclaration explicite du Prophète ﷺ, par la parole d'un Compagnon ou par la chronologie. [[p:ibnsalah:325]]\n\nÀ titre d'illustration **sur un autre sujet**, la ventouse pendant le jeûne, Ibn Rushd rapporte que les savants ont suivi des démarches différentes, dont la préférence et la conciliation. [[p:bidayamujtahid:5:16]] [[p:bidayamujtahid:5:17]] Cet exemple ne permet pas de trancher la question de la boisson.\n\n## 3. Le jugement des juristes sur le fait de boire debout\n\nJe n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque. Les textes consultés ne permettent pas de dire si boire debout est interdit, déconseillé ou permis selon les écoles.\n\n- **École hanafite :** insuffisamment documentée.\n- **École malikite :** insuffisamment documentée ; les récits du *Muwatta'* cités plus haut ne formulent pas à eux seuls la position de l'école.\n- **École chafi'ite :** insuffisamment documentée.\n- **École hanbalite :** insuffisamment documentée.\n\n## Conclusion\n\nCe qui est établi ici, c'est l'existence dans Muslim d'un texte qui interdit de boire debout, des récits de Compagnons qui buvaient debout, et une méthode qui interdit de conclure trop vite à la contradiction. Je n'ai pas pu vérifier le récit attribuant cet acte au Prophète ﷺ, ni la manière dont les savants concilient ces textes, ni le jugement retenu par chaque école. Interrogez un savant de confiance en lui présentant les deux hadiths avec leurs références.",
+     "garde": true,
+     "refusees": [
+      10,
+      15
+     ],
+     "fiches": [
+      {
+       "id": 2,
+       "texte": "Réponse directe :** non, l'opposition apparente de deux textes ne suffit pas, à elle seule, pour conclure à une contradiction.",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "فَإِنْ أَمْكَنَ الْجَمْعُ فَمُخْتَلِفُ الْحَدِيثِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 3,
+       "texte": "La science du hadith prévoit d'abord un examen par étapes. [[p:nukhba:6]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "وَإِنْ عُورِضَ بِمِثْلِهِ: فَإِنْ أَمْكَنَ الْجَمْعُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 7,
+       "texte": "Sens :** le Prophète ﷺ défend de boire debout et demande à celui qui l'a fait par oubli de se faire vomir.",
+       "nature": "hadith",
+       "source": "muslim:2026",
+       "passage": "h:muslim:2026",
+       "reference": "لاَ يَشْرَبَنَّ أَحَدٌ مِنْكُمْ قَائِمًا فَمَنْ نَسِيَ فَلْيَسْتَقِئْ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 10,
+       "texte": "D'autres récits sur ce sujet sont signalés dans al-Bukhari, Muslim et an-Nasa'i : ils restent à vérifier avec un savant.",
+       "nature": "hadith",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "Aucune source reçue ne montre que de tels récits figurent dans al-Bukhari, Muslim ou an-Nasa'i."
+      },
+      {
+       "id": 12,
+       "texte": "Malik rapporte qu'il lui est parvenu que 'Umar, 'Ali et 'Uthman buvaient debout ; la formule employée ne détaille pas la chaîne. [[p:malik:1686]]",
+       "nature": "histoire",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:1686",
+       "reference": "وَعُثْمَانَ بْنَ عَفَّانَ، كَانُوا يَشْرَبُونَ قِيَامًا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 13,
+       "texte": "Abu Ja'far al-Qari dit avoir vu 'Abdullah ibn 'Umar boire debout. [[p:malik:1688]]",
+       "nature": "histoire",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:1688",
+       "reference": "رَأَيْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ يَشْرَبُ قَائِمًا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 14,
+       "texte": "'Amir ibn 'Abdillah ibn az-Zubayr rapporte de son père que celui-ci buvait debout. [[p:malik:1689]]",
+       "nature": "histoire",
+       "source": "Muwatta' Malik",
+       "passage": "p:malik:1689",
+       "reference": "عَنْ أَبِيهِ، أَنَّهُ كَانَ يَشْرَبُ قَائِمًا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 15,
+       "texte": "Ces trois passages décrivent des actes, sans énoncer que l'interdiction a été abrogée.",
+       "nature": "sans_affirmation",
+       "source": "",
+       "passage": "",
+       "reference": "",
+       "statut": "PREUVE INSUFFISANTE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": "règle énoncée sans source"
+      },
+      {
+       "id": 17,
+       "texte": "Ibn Hajar expose l'ordre suivant pour un hadith recevable contredit par un autre de même rang [[p:nukhba:6]] :",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "وَإِنْ عُورِضَ بِمِثْلِهِ: فَإِنْ أَمْكَنَ الْجَمْعُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 18,
+       "texte": "**La conciliation :** si l'on peut réunir les deux sens, on parle de *mukhtalif al-hadith*. [[p:nukhba:6]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "فَإِنْ أَمْكَنَ الْجَمْعُ فَمُخْتَلِفُ الْحَدِيثِ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 19,
+       "texte": "**L'abrogation :** si la conciliation n'est pas possible et que la postériorité d'un texte est établie, il abroge l'autre. [[p:nukhba:6]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "وثَبَتَ الْمُتَأَخِّرُ فَهُوَ النَّاسِخُ، وَالْآخَرُ الْمَنْسُوخُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 20,
+       "texte": "**La préférence (*tarjih*) :** à défaut, on cherche lequel l'emporte. [[p:nukhba:6]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "وَإِلَّا فَالتَّرْجِيحُ، ثُمَّ التَّوَقُّفُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 21,
+       "texte": "**La suspension du jugement (*tawaqquf*) :** elle vient en dernier. [[p:nukhba:6]]",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "وَإِلَّا فَالتَّرْجِيحُ، ثُمَّ التَّوَقُّفُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 22,
+       "texte": "L'abrogation ne se suppose donc pas.",
+       "nature": "hadith",
+       "source": "Nukhbat al-Fikr",
+       "passage": "p:nukhba:6",
+       "reference": "وثَبَتَ الْمُتَأَخِّرُ فَهُوَ النَّاسِخُ",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 23,
+       "texte": "Ibn as-Salah indique qu'elle peut notamment être connue par une déclaration explicite du Prophète ﷺ, par la parole d'un Compagnon ou par la chronologie. [[p:ibnsalah:325]]",
+       "nature": "hadith",
+       "source": "Muqaddimat Ibn as-Salah",
+       "passage": "p:ibnsalah:325",
+       "reference": "ما يعرف بتصريح رسول الله ﷺ به",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 24,
+       "texte": "À titre d'illustration **sur un autre sujet**, la ventouse pendant le jeûne, Ibn Rushd rapporte que les savants ont suivi des démarches différentes, dont la préférence et la conciliation. [[p:bidayamujtahid:5:16]] [[p:bidayamujtahid:5:17]]",
+       "nature": "fiqh",
+       "source": "Bidayat al-Mujtahid (Malikite)",
+       "passage": "p:bidayamujtahid:5:16",
+       "reference": "فذهب العلماء في هذين الحديثين ثلاثة مذاهب: أحدها مذهب الترجيح",
+       "statut": "DIVERGENCE DOCUMENTÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      },
+      {
+       "id": 34,
+       "texte": "Ce qui est établi ici, c'est l'existence dans Muslim d'un texte qui interdit de boire debout, des récits de Compagnons qui buvaient debout, et une méthode qui interdit de conclure trop vite à la contradiction.",
+       "nature": "hadith",
+       "source": "muslim:2026",
+       "passage": "h:muslim:2026",
+       "reference": "لاَ يَشْرَبَنَّ أَحَدٌ مِنْكُمْ قَائِمًا",
+       "statut": "DIRECTEMENT JUSTIFIÉE",
+       "contradiction": "",
+       "fautes": [],
+       "raison": ""
+      }
+     ]
+    }
+   ],
+   "signales": [
+    "bukhari",
+    "muslim",
+    "nasai"
+   ],
+   "controle": {
+    "graves": [],
+    "ciblee": false,
+    "ecarts": [],
+    "defauts": [],
+    "manques": [
+     "La personne pourrait donner le texte et la référence du hadith rapportant que le Prophète ﷺ a bu debout."
+    ]
+   }
+  }
+ ]
+}
