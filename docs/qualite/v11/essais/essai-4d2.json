@@ -1812,8 +1812,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-002",
@@ -1845,8 +1844,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -1873,8 +1871,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-006",
@@ -1903,8 +1900,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-008",
@@ -1933,8 +1929,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -1968,8 +1963,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -1996,8 +1990,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "refusée : ecart",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-011",
@@ -2027,8 +2020,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-012",
@@ -2060,8 +2052,7 @@
      ],
      "contradictions": "",
      "verification_status": "refusée : ecart",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -2090,8 +2081,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -2118,8 +2108,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -2146,8 +2135,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -2174,8 +2162,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -2209,8 +2196,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-019",
@@ -2242,8 +2228,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-020",
@@ -2275,8 +2260,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -2302,8 +2286,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-023",
@@ -2329,8 +2312,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-024",
@@ -2356,8 +2338,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-026",
@@ -2388,8 +2369,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -2424,8 +2404,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-028",
@@ -2452,8 +2431,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-029",
@@ -2474,8 +2452,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 83311,
@@ -2483,7 +2460,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 53693,
      "cache": 0,
      "ecriture": 0,
@@ -2495,7 +2471,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 12647,
      "cache": 0,
      "ecriture": 0,
@@ -2507,7 +2482,6 @@
     },
     {
      "role": "correction",
-     "modele": "claude-sonnet-5-6",
      "entree": 55707,
      "cache": 0,
      "ecriture": 0,
@@ -2519,7 +2493,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 12763,
      "cache": 0,
      "ecriture": 0,
@@ -4366,8 +4339,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-002",
@@ -4397,8 +4369,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -4430,8 +4401,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-004",
@@ -4452,8 +4422,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-007",
@@ -4482,8 +4451,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -4508,8 +4476,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -4539,8 +4506,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-011",
@@ -4570,8 +4536,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-012",
@@ -4594,8 +4559,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -4625,8 +4589,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -4656,8 +4619,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-015",
@@ -4691,8 +4653,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -4719,8 +4680,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -4745,8 +4705,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -4776,8 +4735,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-019",
@@ -4807,8 +4765,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-020",
@@ -4834,8 +4791,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -4858,8 +4814,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -4885,8 +4840,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-024",
@@ -4922,8 +4876,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -4953,8 +4906,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-026",
@@ -4986,8 +4938,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -5013,8 +4964,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-029",
@@ -5038,8 +4988,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-030",
@@ -5063,8 +5012,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-031",
@@ -5085,8 +5033,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 78082,
@@ -5094,7 +5041,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 50338,
      "cache": 0,
      "ecriture": 0,
@@ -5106,7 +5052,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 12731,
      "cache": 0,
      "ecriture": 0,
@@ -5118,7 +5063,6 @@
     },
     {
      "role": "correction",
-     "modele": "claude-sonnet-5-6",
      "entree": 52445,
      "cache": 0,
      "ecriture": 0,
@@ -5130,7 +5074,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 12784,
      "cache": 0,
      "ecriture": 0,
@@ -6739,8 +6682,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -6765,8 +6707,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-004",
@@ -6794,8 +6735,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-007",
@@ -6822,8 +6762,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -6848,8 +6787,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -6879,8 +6817,7 @@
      ],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-012",
@@ -6907,8 +6844,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -6940,8 +6876,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -6968,8 +6903,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-015",
@@ -6996,8 +6930,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -7024,8 +6957,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -7059,8 +6991,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -7096,8 +7027,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-019",
@@ -7124,8 +7054,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-020",
@@ -7155,8 +7084,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -7188,8 +7116,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -7214,8 +7141,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-023",
@@ -7242,8 +7168,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -7268,8 +7193,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-026",
@@ -7298,8 +7222,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -7324,8 +7247,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-028",
@@ -7352,8 +7274,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-030",
@@ -7378,8 +7299,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-031",
@@ -7409,8 +7329,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-032",
@@ -7433,8 +7352,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 65151,
@@ -7442,7 +7360,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 43241,
      "cache": 0,
      "ecriture": 0,
@@ -7454,7 +7371,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 10828,
      "cache": 0,
      "ecriture": 0,
@@ -9115,8 +9031,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-002",
@@ -9143,8 +9058,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -9176,8 +9090,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-005",
@@ -9206,8 +9119,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-006",
@@ -9241,8 +9153,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-007",
@@ -9280,8 +9191,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -9311,8 +9221,7 @@
      ],
      "contradictions": "",
      "verification_status": "partiel",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -9344,8 +9253,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-011",
@@ -9375,8 +9283,7 @@
      ],
      "contradictions": "",
      "verification_status": "partiel",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -9405,8 +9312,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -9433,8 +9339,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-015",
@@ -9468,8 +9373,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -9497,8 +9401,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -9534,8 +9437,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -9572,8 +9474,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-020",
@@ -9598,8 +9499,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "partiel",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -9628,8 +9528,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -9659,8 +9558,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-024",
@@ -9704,8 +9602,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -9735,8 +9632,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 74839,
@@ -9744,7 +9640,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 49887,
      "cache": 0,
      "ecriture": 0,
@@ -9756,7 +9651,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 12663,
      "cache": 0,
      "ecriture": 0,
@@ -11882,8 +11776,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-002",
@@ -11904,8 +11797,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "partiel",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -11926,8 +11818,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-005",
@@ -11953,8 +11844,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-007",
@@ -11980,8 +11870,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-008",
@@ -12007,8 +11896,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -12034,8 +11922,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -12061,8 +11948,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-011",
@@ -12088,8 +11974,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-012",
@@ -12115,8 +12000,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -12142,8 +12026,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -12164,8 +12047,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -12190,8 +12072,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -12218,8 +12099,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-020",
@@ -12244,8 +12124,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -12274,8 +12153,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -12300,8 +12178,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-024",
@@ -12326,8 +12203,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -12354,8 +12230,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-026",
@@ -12387,8 +12262,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -12421,8 +12295,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-030",
@@ -12447,8 +12320,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-031",
@@ -12478,8 +12350,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-032",
@@ -12508,8 +12379,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-033",
@@ -12538,8 +12408,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-034",
@@ -12569,8 +12438,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-036",
@@ -12595,8 +12463,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-037",
@@ -12624,8 +12491,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-038",
@@ -12659,8 +12525,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-040",
@@ -12681,8 +12546,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-041",
@@ -12703,8 +12567,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-042",
@@ -12742,8 +12605,7 @@
      ],
      "contradictions": "",
      "verification_status": "partiel",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-043",
@@ -12764,8 +12626,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 97649,
@@ -12773,7 +12634,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 63530,
      "cache": 0,
      "ecriture": 0,
@@ -12785,7 +12645,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 15496,
      "cache": 0,
      "ecriture": 0,
@@ -15276,8 +15135,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-002",
@@ -15302,8 +15160,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -15330,8 +15187,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-004",
@@ -15365,8 +15221,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-006",
@@ -15387,8 +15242,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-008",
@@ -15409,8 +15263,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -15431,8 +15284,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -15458,8 +15310,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-011",
@@ -15480,8 +15331,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-012",
@@ -15507,8 +15357,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -15529,8 +15378,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -15551,8 +15399,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-015",
@@ -15573,8 +15420,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -15595,8 +15441,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -15617,8 +15462,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-019",
@@ -15643,8 +15487,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -15669,8 +15512,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -15699,8 +15541,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-023",
@@ -15725,8 +15566,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -15751,8 +15591,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-026",
@@ -15779,8 +15618,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -15813,8 +15651,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-028",
@@ -15851,8 +15688,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-029",
@@ -15879,8 +15715,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-030",
@@ -15907,8 +15742,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-031",
@@ -15940,8 +15774,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-032",
@@ -15966,8 +15799,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-034",
@@ -15992,8 +15824,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-035",
@@ -16019,8 +15850,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-036",
@@ -16054,8 +15884,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-037",
@@ -16090,8 +15919,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-038",
@@ -16125,8 +15953,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-039",
@@ -16162,8 +15989,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-040",
@@ -16184,8 +16010,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-041",
@@ -16213,8 +16038,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-042",
@@ -16249,8 +16073,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-043",
@@ -16278,8 +16101,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-044",
@@ -16313,8 +16135,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-046",
@@ -16335,8 +16156,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-047",
@@ -16357,8 +16177,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-049",
@@ -16379,8 +16198,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-050",
@@ -16406,8 +16224,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-051",
@@ -16428,8 +16245,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-052",
@@ -16450,8 +16266,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 84155,
@@ -16459,7 +16274,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 53885,
      "cache": 0,
      "ecriture": 0,
@@ -16471,7 +16285,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 17243,
      "cache": 0,
      "ecriture": 0,
@@ -16483,7 +16296,6 @@
     },
     {
      "role": "correction",
-     "modele": "claude-sonnet-5-6",
      "entree": 56581,
      "cache": 0,
      "ecriture": 0,
@@ -16495,7 +16307,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 18448,
      "cache": 0,
      "ecriture": 0,
@@ -18466,8 +18277,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -18488,8 +18298,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-004",
@@ -18516,8 +18325,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-007",
@@ -18548,8 +18356,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-009",
@@ -18574,8 +18381,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-011",
@@ -18600,8 +18406,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-013",
@@ -18630,8 +18435,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -18656,8 +18460,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-016",
@@ -18691,8 +18494,7 @@
      ],
      "contradictions": "",
      "verification_status": "partiel",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -18726,8 +18528,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -18748,8 +18549,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-019",
@@ -18778,8 +18578,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -18811,8 +18610,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -18842,8 +18640,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-023",
@@ -18864,8 +18661,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "insuffisant",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-024",
@@ -18892,8 +18688,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -18925,8 +18720,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-026",
@@ -18947,8 +18741,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -18975,8 +18768,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-028",
@@ -19012,8 +18804,7 @@
      ],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-031",
@@ -19044,8 +18835,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-032",
@@ -19075,8 +18865,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-033",
@@ -19106,8 +18895,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-034",
@@ -19145,8 +18933,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-036",
@@ -19167,8 +18954,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-037",
@@ -19191,8 +18977,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 61639,
@@ -19200,7 +18985,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 39941,
      "cache": 0,
      "ecriture": 0,
@@ -19212,7 +18996,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 19533,
      "cache": 0,
      "ecriture": 0,
@@ -19224,7 +19007,6 @@
     },
     {
      "role": "correction",
-     "modele": "claude-sonnet-5-6",
      "entree": 42874,
      "cache": 0,
      "ecriture": 0,
@@ -19236,7 +19018,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 19626,
      "cache": 0,
      "ecriture": 0,
@@ -21008,8 +20789,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-003",
@@ -21030,8 +20810,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-004",
@@ -21052,8 +20831,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-007",
@@ -21082,8 +20860,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-008",
@@ -21112,8 +20889,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-010",
@@ -21138,8 +20914,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "direct",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-012",
@@ -21164,8 +20939,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-014",
@@ -21194,8 +20968,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "refusée : ecart",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-015",
@@ -21227,8 +21000,7 @@
      ],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-017",
@@ -21259,8 +21031,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-018",
@@ -21292,8 +21063,7 @@
      ],
      "contradictions": "",
      "verification_status": "divergence",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-019",
@@ -21318,8 +21088,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-021",
@@ -21348,8 +21117,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-022",
@@ -21370,8 +21138,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-023",
@@ -21398,8 +21165,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-024",
@@ -21431,8 +21197,7 @@
      ],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-025",
@@ -21457,8 +21222,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-027",
@@ -21492,8 +21256,7 @@
      ],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-028",
@@ -21523,8 +21286,7 @@
      ],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-030",
@@ -21553,8 +21315,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-031",
@@ -21582,8 +21343,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-032",
@@ -21614,8 +21374,7 @@
      ],
      "contradictions": "",
      "verification_status": "interpretation",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-034",
@@ -21636,8 +21395,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     },
     {
      "claim_id": "q-035",
@@ -21658,8 +21416,7 @@
      "dependencies": [],
      "contradictions": "",
      "verification_status": "sans_objet",
-     "corpus_version": "phase-4d2",
-     "model_version": "claude-sonnet-5-6"
+     "corpus_version": "phase-4d2"
     }
    ],
    "consignes": 67469,
@@ -21667,7 +21424,6 @@
    "appels": [
     {
      "role": "reponse",
-     "modele": "claude-sonnet-5-6",
      "entree": 43736,
      "cache": 0,
      "ecriture": 0,
@@ -21679,7 +21435,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 24331,
      "cache": 0,
      "ecriture": 0,
@@ -21691,7 +21446,6 @@
     },
     {
      "role": "correction",
-     "modele": "claude-sonnet-5-6",
      "entree": 46716,
      "cache": 0,
      "ecriture": 0,
@@ -21703,7 +21457,6 @@
     },
     {
      "role": "relecture",
-     "modele": "claude-sonnet-5-6",
      "entree": 22299,
      "cache": 0,
      "ecriture": 0,

@@ -15,7 +15,6 @@
   "selection_4d": true,
   "livres_nommes": true,
   "plan": true,
-  "modele": "claude-sonnet-5-6",
   "limites": {
    "appels": 5,
    "jetons": 150000,
