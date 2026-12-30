@@ -2,6 +2,7 @@
 // Éteint en production (api/_niveaux.js). Il réunit des preuves et dit ce qui manque ; il ne tranche rien et ne donne aucun avis.
 import { comprendre, dejaDit, nomDe } from './_question.js';
 import { enrichir } from './_concepts.js';
+import { situation } from './_situations.js';
 import { plat } from './_lexique.js';
 import { formulations } from './_formulations.js';
 import * as C from './_corpus.js';
@@ -66,6 +67,9 @@ async function passage(L, U, role) {
 export async function documenter({ question, plan = {}, hadiths = new Map(), compris: lu = comprendre(question), concepts = true, J = journal(), profondeur = 'essentiel' }) {
   // Le dictionnaire aide à chercher ; s'il manque, la recherche d'avant sert seule
   let compris = lu; if (concepts) try { compris = enrichir(lu, question); } catch (e) { console.error('[concepts]', e.message); }
+  // Une situation racontée : on cherche les passages des cas possibles, et l'on dit ce qui manque. Une demande de comparaison n'en dépend pas.
+  const cas = compris.compare || !concepts ? null : situation(question);
+  if (cas) { const s = compris.sous.find(x => x.d === 'fiqh') || compris.sous[0], neuf = { ...(s || { texte: question.trim().slice(0, 220), sujets: [] }), d: s?.d || 'fiqh', requetes: [...new Set([...cas.requetes, ...(s?.requetes || [])])] }; compris = { ...compris, vague: false, situation: cas, sous: [neuf, ...compris.sous.filter(x => x !== s)], faits: { ...compris.faits, demandes: cas.question ? [cas.question] : cas.faits.length ? [] : compris.faits.demandes } }; }
   const P = PROFONDEURS[profondeur], sous = reunir(compris.sous, plan.sous_questions), passages = new Map(), livres = await C.ouvrages('generation'), permis = []; for (const id of livres) if (await C.generable(id)) permis.push(id);
   J.fait(1, 'programme', `${compris.langue}, ${compris.registre}`); J.fait(2, 'programme', compris.intention); J.fait(3, 'programme', compris.vague ? 'question à préciser' : compris.corrigee ? 'un mot corrigé' : 'aucune');
   const precisions = (plan.precisions || []).filter(x => typeof x === 'string' && !dejaDit(x, compris.faits)).slice(0, 3), demandes = [...new Set([...compris.faits.demandes, ...precisions])].slice(0, 4);
@@ -137,6 +141,11 @@ export function dossier(D) {
   const l = ['DOSSIER DE LA QUESTION (préparé par un programme, à suivre)'], c = D.compris;
   if (c.vague) return l.concat("- La question renvoie à quelque chose qui n'a pas été dit. Ne suppose rien : écris une phrase d'ouverture et pose une seule question de précision, sans aucune règle religieuse.").join('\n');
   if (c.registre === 'fautes' || c.langue === 'darija' || c.corrigee) l.push(`- ${c.langue === 'darija' ? 'Le lecteur écrit en darija marocaine.' : "La question contient des fautes d'écriture."} Dis en une phrase simple comment tu l'as comprise, sans remarque sur l'écriture.`);
+  const cas = c.situation; if (cas) {
+    if (cas.faits.length) l.push(`- Situation racontée (${cas.titre}). Fait donné par le lecteur : ${cas.faits.map(f => f.dit).join(' ; ')}. Réponds d'abord pour ce cas-là.${cas.faits.some(f => f.sans) ? ` Aucun passage repéré ne traite de ce point : ${cas.faits.filter(f => f.sans).map(f => f.dit).join(' ; ')}. Dis-le.` : ''}`);
+    else l.push(`- Situation (${cas.titre}). Ce qui changerait la réponse et n'est pas dit : ${cas.manquantes.map(f => f.dit).join(' ; ')}. Ne suppose aucun de ces points : présente séparément les cas que les textes fournis traitent.`);
+    if (cas.question) l.push(`- Une seule question, courte, à la fin : ${cas.question}.`);
+  }
   l.push('- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.');
   for (const s of D.sous) {
     const p = s.preuves.map(k => `[[${k.startsWith('h:') ? k : 'p:' + k.replace('/', ':')}]]`).slice(0, 8), x = s.contraires.map(k => `[[p:${k.replace('/', ':')}]]`);
@@ -148,7 +157,7 @@ export function dossier(D) {
   if (c.pieges.includes('citation')) l.push("- Le lecteur cite une parole. Sépare trois choses : cette formulation exacte, une formulation proche, et le sens général. Un texte proche n'authentifie pas la formulation citée. N'indique un jugement que s'il est dans un texte fourni, avec le nom de celui qui l'a donné.");
   if (D.formulations) { const f = D.formulations, dans = f.proches.filter(x => D.hadiths.has(x.ref)); l.push(`- Formulation citée, cherchée en arabe (traduction faite par une IA) dans le recueil contrôlé : ${f.exactes.length ? `retrouvée dans ${f.exactes.map(x => `[[h:${x.ref}]]`).join(' ')}` : 'pas retrouvée à la lettre'}${dans.length ? `. Textes proches, différents : ${dans.map(x => `[[h:${x.ref}]]`).join(' ')}` : ''}.`); }
   if (c.pieges.includes('absolu')) l.push("- Le lecteur demande une garantie ou un vainqueur entre les écoles. Aucun texte ne permet cela : dis-le, et explique ce que l'on peut comparer.");
-  if (D.demandes.length) l.push(`- Le lecteur n'a pas dit : ${D.demandes.join(' ; ')}. Réponds d'abord à ce qui ne dépend pas de cela. Pose une seule question, la plus utile, seulement si la réponse change la règle.${c.faits.donnes.length ? ' Ne redemande pas ce qu’il a déjà écrit.' : ''}`);
+  if (D.demandes.length && !cas?.question) l.push(`- Le lecteur n'a pas dit : ${D.demandes.join(' ; ')}. Réponds d'abord à ce qui ne dépend pas de cela. Pose une seule question, la plus utile, seulement si la réponse change la règle.${c.faits.donnes.length ? ' Ne redemande pas ce qu’il a déjà écrit.' : ''}`);
   return l.join('\n');
 }
 export const REGLES = `RÈGLES DES OUVRAGES
