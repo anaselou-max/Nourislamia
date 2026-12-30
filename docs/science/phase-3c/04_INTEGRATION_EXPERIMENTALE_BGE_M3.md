@@ -10,7 +10,14 @@
 | Copie employée | [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3), version `4de13258303883538bd53b696b452bf8099f0858`, MIT, réduite en `int8`, 569 Mo |
 | Vecteur | 1 024 nombres, gardés sur un octet chacun |
 
-La copie employée est faite par un tiers à partir du modèle officiel, et réduite. @@FP@@
+La copie employée est faite par un tiers à partir du modèle officiel, et réduite. **Comparée à la version non réduite** sur les 100 questions, avec le même index réduit :
+
+| | Réduite | Non réduite |
+|---|---|---|
+| Passage attendu dans les dix premiers, sur 90 | 52 | 50 |
+| Temps par question, deux cœurs | 38 ms | 364 ms |
+
+Ressemblance moyenne des vecteurs : 0,98. En moyenne, 8,1 passages communs sur 10 ; le premier est le même 76 fois sur 100. La réduction change donc un peu l'ordre, sans perte visible ici. Les livres n'ont pas été recalculés avec la version non réduite : la comparaison ne porte que sur les questions. Ce calcul simplifié donne 52 là où l'app en trouve 54.
 
 ## Ce que fait le module (`api/_sens.js`)
 | Demandé | Fait |
@@ -26,7 +33,7 @@ La copie employée est faite par un tiers à partir du modèle officiel, et réd
 Le service du modèle n'accepte que l'adresse `127.0.0.1`.
 
 ## Indexé
-Cinq livres, 11 141 passages, **11 756 morceaux**, environ 12,8 Mo : al-Muwatta', Nukhba, Ibn as-Salah, Bidayat al-Mujtahid, at-Tafsir al-Muyassar. @@UMM4@@ Al-Mabsut et al-Mughni ne sont **pas** indexés par le sens : plus d'une heure de calcul ici, pour un gain que le document 03 ne montre pas.
+Cinq livres, 11 141 passages, **11 756 morceaux**, environ 12,8 Mo : al-Muwatta', Nukhba, Ibn as-Salah, Bidayat al-Mujtahid, at-Tafsir al-Muyassar. Al-Umm (8 345 morceaux, 34 minutes de calcul) a été ajouté pour la seconde mesure. Al-Mabsut et al-Mughni ne sont **pas** indexés par le sens : plus d'une heure de calcul ici, pour un gain que le document 03 ne montre pas.
 
 ## Limites
 - Le modèle ne sait pas se taire : il rend toujours les passages les moins éloignés.
