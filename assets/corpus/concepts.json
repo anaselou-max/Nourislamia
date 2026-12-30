@@ -990,7 +990,7 @@
     "impurete",
     "souillure",
     "impur",
-    "sale",
+    "vetement sale",
     "urine",
     "sang sur"
    ],
@@ -4253,7 +4253,7 @@
     }
    ],
    "francais": [
-    "age",
+    "personne agee",
     "vieux",
     "vieille",
     "trop vieux",
@@ -4614,7 +4614,6 @@
    ],
    "translitterations": [
     "sa'y",
-    "say",
     "safa",
     "marwa"
    ],
@@ -5384,6 +5383,10 @@
       "ibnsalah/125",
       "bidayamujtahid/8:14"
      ]
+    },
+    {
+     "mot": "بغير إذن أبيها",
+     "preuves": []
     }
    ],
    "francais": [
@@ -8480,8 +8483,10 @@
      ]
     },
     {
-     "mot": "حصر عدد معين",
-     "preuves": []
+     "mot": "المتواتر المفيد للعلم اليقيني",
+     "preuves": [
+      "nukhba/1"
+     ]
     }
    ],
    "francais": [
@@ -11007,11 +11012,6 @@
      [
       "mariage"
      ]
-    ],
-    [
-     [
-      "tuteur"
-     ]
     ]
    ],
    "requetes": [
@@ -12265,7 +12265,8 @@
    ],
    "requetes": [
     "المتواتر",
-    "الآحاد"
+    "الآحاد",
+    "المتواتر المفيد للعلم اليقيني بشروطه"
    ],
    "preuves": {
     "المتواتر": [
@@ -12275,6 +12276,9 @@
     "الآحاد": [
      "ibnsalah/382",
      "ibnsalah/383"
+    ],
+    "المتواتر المفيد للعلم اليقيني بشروطه": [
+     "nukhba/1"
     ]
    }
   },

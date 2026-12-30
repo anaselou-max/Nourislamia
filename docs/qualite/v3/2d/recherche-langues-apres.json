@@ -1,0 +1,1159 @@
+{
+ "concepts": true,
+ "bilan": {
+  "fr": {
+   "questions": 12,
+   "page attendue": 11,
+   "avec passages": 11
+  },
+  "hors sujet": {
+   "questions": 18,
+   "page attendue": 0,
+   "avec passages": 1
+  },
+  "darija": {
+   "questions": 12,
+   "page attendue": 12,
+   "avec passages": 12
+  },
+  "en": {
+   "questions": 12,
+   "page attendue": 12,
+   "avec passages": 12
+  },
+  "ms": {
+   "questions": 12,
+   "page attendue": 12,
+   "avec passages": 12
+  },
+  "id": {
+   "questions": 12,
+   "page attendue": 12,
+   "avec passages": 12
+  },
+  "ur": {
+   "questions": 12,
+   "page attendue": 12,
+   "avec passages": 12
+  }
+ },
+ "questions": [
+  {
+   "id": "fr-eclipse",
+   "trouve": true,
+   "themes": [
+    "eclipse"
+   ],
+   "passages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:217"
+   ]
+  },
+  {
+   "id": "fr-pluie",
+   "trouve": true,
+   "themes": [
+    "pluie"
+   ],
+   "passages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452"
+   ]
+  },
+  {
+   "id": "fr-retraite",
+   "trouve": true,
+   "themes": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "fr-linceul",
+   "trouve": true,
+   "themes": [
+    "linceul"
+   ],
+   "passages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/527",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "fr-serment",
+   "trouve": true,
+   "themes": [
+    "serment_vain"
+   ],
+   "passages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "fr-veuve",
+   "trouve": true,
+   "themes": [
+    "veuve"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44"
+   ]
+  },
+  {
+   "id": "fr-chasse",
+   "trouve": true,
+   "themes": [
+    "chasse"
+   ],
+   "passages": [
+    "malik/1058",
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:138",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "fr-fruits",
+   "trouve": true,
+   "themes": [
+    "fruits_verts"
+   ],
+   "passages": [
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:120",
+    "malik/1392"
+   ]
+  },
+  {
+   "id": "fr-khul",
+   "trouve": true,
+   "themes": [
+    "khul"
+   ],
+   "passages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:20"
+   ]
+  },
+  {
+   "id": "fr-ajout",
+   "trouve": true,
+   "themes": [
+    "mots_ajoutes"
+   ],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "fr-memoire",
+   "trouve": true,
+   "themes": [
+    "memoire",
+    "fiable"
+   ],
+   "passages": [
+    "ibnsalah/472",
+    "ibnsalah/8",
+    "ibnsalah/474",
+    "ibnsalah/473",
+    "ibnsalah/111",
+    "ibnsalah/4",
+    "ibnsalah/112",
+    "ibnsalah/128"
+   ]
+  },
+  {
+   "id": "fr-mer",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "fr-hors1",
+   "trouve": false,
+   "themes": [],
+   "passages": [
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:132",
+    "bidayamujtahid/2:131"
+   ]
+  },
+  {
+   "id": "fr-hors2",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "fr-hors3",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "darija-eclipse",
+   "trouve": true,
+   "themes": [
+    "eclipse"
+   ],
+   "passages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:217"
+   ]
+  },
+  {
+   "id": "darija-pluie",
+   "trouve": true,
+   "themes": [
+    "pluie"
+   ],
+   "passages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452"
+   ]
+  },
+  {
+   "id": "darija-retraite",
+   "trouve": true,
+   "themes": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "darija-linceul",
+   "trouve": true,
+   "themes": [
+    "linceul"
+   ],
+   "passages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/527",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "darija-serment",
+   "trouve": true,
+   "themes": [
+    "serment_vain"
+   ],
+   "passages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "darija-veuve",
+   "trouve": true,
+   "themes": [
+    "veuve",
+    "idda"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44",
+    "malik/1190",
+    "malik/1222",
+    "malik/1189"
+   ]
+  },
+  {
+   "id": "darija-chasse",
+   "trouve": true,
+   "themes": [
+    "chasse"
+   ],
+   "passages": [
+    "malik/1058",
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:138",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "darija-fruits",
+   "trouve": true,
+   "themes": [
+    "fruits_verts"
+   ],
+   "passages": [
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:120",
+    "malik/1392"
+   ]
+  },
+  {
+   "id": "darija-khul",
+   "trouve": true,
+   "themes": [
+    "khul"
+   ],
+   "passages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:20"
+   ]
+  },
+  {
+   "id": "darija-ajout",
+   "trouve": true,
+   "themes": [
+    "mots_ajoutes"
+   ],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "darija-memoire",
+   "trouve": true,
+   "themes": [
+    "memoire"
+   ],
+   "passages": [
+    "ibnsalah/472",
+    "ibnsalah/8",
+    "ibnsalah/474",
+    "ibnsalah/473"
+   ]
+  },
+  {
+   "id": "darija-mer",
+   "trouve": true,
+   "themes": [
+    "eau_mer"
+   ],
+   "passages": [
+    "bidayamujtahid/1:35",
+    "malik/42",
+    "bidayamujtahid/1:132",
+    "bidayamujtahid/1:133"
+   ]
+  },
+  {
+   "id": "darija-hors1",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "darija-hors2",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "darija-hors3",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "en-eclipse",
+   "trouve": true,
+   "themes": [
+    "eclipse"
+   ],
+   "passages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:217"
+   ]
+  },
+  {
+   "id": "en-pluie",
+   "trouve": true,
+   "themes": [
+    "pluie"
+   ],
+   "passages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452"
+   ]
+  },
+  {
+   "id": "en-retraite",
+   "trouve": true,
+   "themes": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "en-linceul",
+   "trouve": true,
+   "themes": [
+    "linceul"
+   ],
+   "passages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/527",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "en-serment",
+   "trouve": true,
+   "themes": [
+    "serment_vain"
+   ],
+   "passages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "en-veuve",
+   "trouve": true,
+   "themes": [
+    "veuve"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44"
+   ]
+  },
+  {
+   "id": "en-chasse",
+   "trouve": true,
+   "themes": [
+    "chasse"
+   ],
+   "passages": [
+    "malik/1058",
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:138",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "en-fruits",
+   "trouve": true,
+   "themes": [
+    "fruits_verts"
+   ],
+   "passages": [
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:120",
+    "malik/1392"
+   ]
+  },
+  {
+   "id": "en-khul",
+   "trouve": true,
+   "themes": [
+    "khul"
+   ],
+   "passages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:20"
+   ]
+  },
+  {
+   "id": "en-ajout",
+   "trouve": true,
+   "themes": [
+    "mots_ajoutes"
+   ],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "en-memoire",
+   "trouve": true,
+   "themes": [
+    "memoire",
+    "fiable"
+   ],
+   "passages": [
+    "ibnsalah/472",
+    "ibnsalah/8",
+    "ibnsalah/474",
+    "ibnsalah/473",
+    "ibnsalah/111",
+    "ibnsalah/4",
+    "ibnsalah/112",
+    "ibnsalah/128"
+   ]
+  },
+  {
+   "id": "en-mer",
+   "trouve": true,
+   "themes": [
+    "eau_mer"
+   ],
+   "passages": [
+    "bidayamujtahid/1:35",
+    "malik/42",
+    "bidayamujtahid/1:132",
+    "bidayamujtahid/1:133"
+   ]
+  },
+  {
+   "id": "en-hors1",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "en-hors2",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "en-hors3",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "ms-eclipse",
+   "trouve": true,
+   "themes": [
+    "eclipse"
+   ],
+   "passages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:217"
+   ]
+  },
+  {
+   "id": "ms-pluie",
+   "trouve": true,
+   "themes": [
+    "pluie"
+   ],
+   "passages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452"
+   ]
+  },
+  {
+   "id": "ms-retraite",
+   "trouve": true,
+   "themes": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "ms-linceul",
+   "trouve": true,
+   "themes": [
+    "linceul"
+   ],
+   "passages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/527",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "ms-serment",
+   "trouve": true,
+   "themes": [
+    "serment_vain"
+   ],
+   "passages": [
+    "bidayamujtahid/7:52",
+    "malik/1021"
+   ]
+  },
+  {
+   "id": "ms-veuve",
+   "trouve": true,
+   "themes": [
+    "veuve"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44"
+   ]
+  },
+  {
+   "id": "ms-chasse",
+   "trouve": true,
+   "themes": [
+    "chasse"
+   ],
+   "passages": [
+    "malik/1058",
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:138",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "ms-fruits",
+   "trouve": true,
+   "themes": [
+    "fruits_verts"
+   ],
+   "passages": [
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:120",
+    "malik/1392"
+   ]
+  },
+  {
+   "id": "ms-khul",
+   "trouve": true,
+   "themes": [
+    "dot",
+    "khul"
+   ],
+   "passages": [
+    "bidayamujtahid/8:30",
+    "bidayamujtahid/8:42",
+    "malik/1104",
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:20"
+   ]
+  },
+  {
+   "id": "ms-ajout",
+   "trouve": true,
+   "themes": [
+    "mots_ajoutes"
+   ],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "ms-memoire",
+   "trouve": true,
+   "themes": [
+    "memoire",
+    "fiable"
+   ],
+   "passages": [
+    "ibnsalah/472",
+    "ibnsalah/8",
+    "ibnsalah/474",
+    "ibnsalah/473",
+    "ibnsalah/111",
+    "ibnsalah/4",
+    "ibnsalah/112",
+    "ibnsalah/128"
+   ]
+  },
+  {
+   "id": "ms-mer",
+   "trouve": true,
+   "themes": [
+    "eau_mer"
+   ],
+   "passages": [
+    "bidayamujtahid/1:35",
+    "malik/42",
+    "bidayamujtahid/1:132",
+    "bidayamujtahid/1:133"
+   ]
+  },
+  {
+   "id": "ms-hors1",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "ms-hors2",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "ms-hors3",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "id-eclipse",
+   "trouve": true,
+   "themes": [
+    "eclipse"
+   ],
+   "passages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:217"
+   ]
+  },
+  {
+   "id": "id-pluie",
+   "trouve": true,
+   "themes": [
+    "pluie"
+   ],
+   "passages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452"
+   ]
+  },
+  {
+   "id": "id-retraite",
+   "trouve": true,
+   "themes": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "id-linceul",
+   "trouve": true,
+   "themes": [
+    "linceul"
+   ],
+   "passages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/527",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "id-serment",
+   "trouve": true,
+   "themes": [
+    "serment_vain",
+    "serment"
+   ],
+   "passages": [
+    "bidayamujtahid/7:52",
+    "malik/1021",
+    "bidayamujtahid/7:53",
+    "bidayamujtahid/7:54"
+   ]
+  },
+  {
+   "id": "id-veuve",
+   "trouve": true,
+   "themes": [
+    "veuve",
+    "idda"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44",
+    "malik/1190",
+    "malik/1222",
+    "malik/1189"
+   ]
+  },
+  {
+   "id": "id-chasse",
+   "trouve": true,
+   "themes": [
+    "chasse"
+   ],
+   "passages": [
+    "malik/1058",
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:138",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "id-fruits",
+   "trouve": true,
+   "themes": [
+    "fruits_verts"
+   ],
+   "passages": [
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:120",
+    "malik/1392"
+   ]
+  },
+  {
+   "id": "id-khul",
+   "trouve": true,
+   "themes": [
+    "khul"
+   ],
+   "passages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:20"
+   ]
+  },
+  {
+   "id": "id-ajout",
+   "trouve": true,
+   "themes": [
+    "mots_ajoutes"
+   ],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "id-memoire",
+   "trouve": true,
+   "themes": [
+    "memoire",
+    "fiable"
+   ],
+   "passages": [
+    "ibnsalah/472",
+    "ibnsalah/8",
+    "ibnsalah/474",
+    "ibnsalah/473",
+    "ibnsalah/111",
+    "ibnsalah/4",
+    "ibnsalah/112",
+    "ibnsalah/128"
+   ]
+  },
+  {
+   "id": "id-mer",
+   "trouve": true,
+   "themes": [
+    "eau_mer"
+   ],
+   "passages": [
+    "bidayamujtahid/1:35",
+    "malik/42",
+    "bidayamujtahid/1:132",
+    "bidayamujtahid/1:133"
+   ]
+  },
+  {
+   "id": "id-hors1",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "id-hors2",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "id-hors3",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "ur-eclipse",
+   "trouve": true,
+   "themes": [
+    "eclipse"
+   ],
+   "passages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:217"
+   ]
+  },
+  {
+   "id": "ur-pluie",
+   "trouve": true,
+   "themes": [
+    "pluie"
+   ],
+   "passages": [
+    "bidayamujtahid/2:220",
+    "bidayamujtahid/2:221",
+    "bidayamujtahid/2:222",
+    "malik/452"
+   ]
+  },
+  {
+   "id": "ur-retraite",
+   "trouve": true,
+   "themes": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "ur-linceul",
+   "trouve": true,
+   "themes": [
+    "linceul"
+   ],
+   "passages": [
+    "bidayamujtahid/3:14",
+    "bidayamujtahid/3:15",
+    "malik/527",
+    "malik/529"
+   ]
+  },
+  {
+   "id": "ur-serment",
+   "trouve": true,
+   "themes": [
+    "serment_vain",
+    "blessure"
+   ],
+   "passages": [
+    "bidayamujtahid/7:52",
+    "malik/1021",
+    "bidayamujtahid/18:28",
+    "bidayamujtahid/18:27",
+    "bidayamujtahid/18:38",
+    "bidayamujtahid/18:39",
+    "bidayamujtahid/18:30",
+    "bidayamujtahid/18:31",
+    "bidayamujtahid/18:32"
+   ]
+  },
+  {
+   "id": "ur-veuve",
+   "trouve": true,
+   "themes": [
+    "veuve",
+    "idda"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44",
+    "malik/1190",
+    "malik/1222",
+    "malik/1189"
+   ]
+  },
+  {
+   "id": "ur-chasse",
+   "trouve": true,
+   "themes": [
+    "chasse"
+   ],
+   "passages": [
+    "malik/1058",
+    "bidayamujtahid/7:137",
+    "bidayamujtahid/7:138",
+    "malik/1060"
+   ]
+  },
+  {
+   "id": "ur-fruits",
+   "trouve": true,
+   "themes": [
+    "fruits_verts"
+   ],
+   "passages": [
+    "bidayamujtahid/11:50",
+    "bidayamujtahid/11:51",
+    "bidayamujtahid/11:120",
+    "malik/1392"
+   ]
+  },
+  {
+   "id": "ur-khul",
+   "trouve": true,
+   "themes": [
+    "khul"
+   ],
+   "passages": [
+    "bidayamujtahid/9:13",
+    "bidayamujtahid/9:17",
+    "bidayamujtahid/9:20"
+   ]
+  },
+  {
+   "id": "ur-ajout",
+   "trouve": true,
+   "themes": [
+    "mots_ajoutes"
+   ],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "nukhba/12"
+   ]
+  },
+  {
+   "id": "ur-memoire",
+   "trouve": true,
+   "themes": [
+    "memoire",
+    "fiable"
+   ],
+   "passages": [
+    "ibnsalah/472",
+    "ibnsalah/8",
+    "ibnsalah/474",
+    "ibnsalah/473",
+    "ibnsalah/111",
+    "ibnsalah/4",
+    "ibnsalah/112",
+    "ibnsalah/128"
+   ]
+  },
+  {
+   "id": "ur-mer",
+   "trouve": true,
+   "themes": [
+    "eau_mer"
+   ],
+   "passages": [
+    "bidayamujtahid/1:35",
+    "malik/42",
+    "bidayamujtahid/1:132",
+    "bidayamujtahid/1:133"
+   ]
+  },
+  {
+   "id": "ur-hors1",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "ur-hors2",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "ur-hors3",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  }
+ ]
+}

@@ -103,10 +103,11 @@ export async function noter(L, q, options = {}) {
 export const classement = x => x.pertinence * (.5 + .5 * x.note / (x.note + 8));
 // requetes : plusieurs formulations d'une même question. Un passage garde sa meilleure pertinence ; être trouvé par plusieurs formulations le fait monter.
 // filtre(u, livre) : par nature, par école, par chapitre… Rien au-dessus du seuil : la liste est vide, et c'est un résultat.
-export async function chercher(requetes, { livres, seuil = REGLAGES.seuil, max = 8, parLivre = REGLAGES.parLivre, filtre = null, niveau = 'generation', synonymes = true } = {}) {
+export async function chercher(requetes, { livres, seuil = REGLAGES.seuil, max = 8, parLivre = REGLAGES.parLivre, filtre = null, niveau = 'generation', synonymes = true, memo = null } = {}) {
+  // memo : une même recherche n'est faite qu'une fois pour une question. Elle vit le temps de cette question : rien n'est gardé ni partagé entre lecteurs.
   const ids = livres || await ouvrages(niveau), T = new Map(), Q = [...new Set(requetes.map(q => q.trim()).filter(Boolean))].slice(0, 12), ecartes = [];
   for (const L of await Promise.all(ids.map(livre))) for (const q of Q) {
-    const l = await noter(L, q, { synonymes });
+    const c = `${L.id}|${synonymes}|${q}`, l = memo?.get(c) || await noter(L, q, { synonymes }); memo?.set(c, l);
     l.forEach((x, rang) => { if (filtre && !filtre(x.u, L)) return; const k = `${L.id}/${x.u.i}`, v = T.get(k); const n = classement(x) + .02 * Math.max(0, 5 - rang); if (!v) T.set(k, { ...x, rangement: n, par: [q] }); else { v.par.push(q); if (x.pertinence > v.pertinence) v.pertinence = x.pertinence; v.exact ||= x.exact; v.rangement = Math.max(v.rangement, n) + (x.pertinence >= seuil ? .04 : 0); } });
   }
   const tous = [...T.values()].sort((a, b) => b.rangement - a.rangement), n = {}, pris = [], refs = new Set();

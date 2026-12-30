@@ -48,6 +48,8 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   s.version = VERSION; s.absents = []; const question = messages.at(-1).content, avant = messages.slice(0, -1), large = phase2(); let sujet = sujetSensible(question);
   const simple = large && !avant.length ? await planSimple(question, sujet) : null; if (large) s.limites.appels = NIVEAUX[s.niveau = simple ? 1 : 3].appels;
   if (!simple) dire('analyse');
+  // Les livres s'ouvrent pendant que l'IA lit la question : au premier appel d'un serveur, cette lecture ne s'ajoute plus à l'attente
+  if (large && !simple) import('./_corpus.js').then(C => Promise.all([C.chauffer(), C.lesRecits()])).catch(e => console.error('[corpus] ouverture', e.message));
   // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
   const trouves = await s.etape('analyse', () => (simple ? rassembler(simple) : chercher(messages, signal, large))).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [], plan: {} }; });
   sujet = sujetSensible(question, trouves.plan?.sensible); if (large && !simple) s.limites.appels = NIVEAUX[s.niveau = niveauDe({ question, sensible: sujet, plan: trouves.plan })].appels;

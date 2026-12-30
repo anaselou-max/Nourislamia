@@ -1,6 +1,7 @@
 // api/_moteur.js — Le moteur de réponse V3 : dix-huit étapes, dans un ordre fixe. Le programme décide du déroulement ; l'IA prépare, écrit et relit, jamais plus de cinq appels.
 // Éteint en production (api/_niveaux.js). Il réunit des preuves et dit ce qui manque ; il ne tranche rien et ne donne aucun avis.
 import { comprendre, dejaDit, nomDe } from './_question.js';
+import { enrichir } from './_concepts.js';
 import { plat } from './_lexique.js';
 import { formulations } from './_formulations.js';
 import * as C from './_corpus.js';
@@ -52,7 +53,9 @@ async function passage(L, U, role) {
 }
 
 // ── RÉUNIR LES PREUVES ── sans IA. plan : ce que l'IA a préparé ; hadiths : la liste contrôlée ; rend le dossier de la question
-export async function documenter({ question, plan = {}, hadiths = new Map(), compris = comprendre(question), J = journal(), profondeur = 'essentiel' }) {
+export async function documenter({ question, plan = {}, hadiths = new Map(), compris: lu = comprendre(question), concepts = true, J = journal(), profondeur = 'essentiel' }) {
+  // Le dictionnaire aide à chercher ; s'il manque, la recherche d'avant sert seule
+  let compris = lu; if (concepts) try { compris = enrichir(lu, question); } catch (e) { console.error('[concepts]', e.message); }
   const P = PROFONDEURS[profondeur], sous = reunir(compris.sous, plan.sous_questions), passages = new Map(), livres = await C.ouvrages('generation'), permis = []; for (const id of livres) if (await C.generable(id)) permis.push(id);
   J.fait(1, 'programme', `${compris.langue}, ${compris.registre}`); J.fait(2, 'programme', compris.intention); J.fait(3, 'programme', compris.vague ? 'question à préciser' : compris.corrigee ? 'un mot corrigé' : 'aucune');
   const precisions = (plan.precisions || []).filter(x => typeof x === 'string' && !dejaDit(x, compris.faits)).slice(0, 3), demandes = [...new Set([...compris.faits.demandes, ...precisions])].slice(0, 4);
@@ -60,7 +63,7 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   const disciplines = [...new Set([...compris.disciplines, ...sous.map(s => s.d).filter(Boolean)])]; J.fait(6, 'programme', disciplines.join(', ') || 'non reconnue');
   const nommes = compris.ouvrages.filter(o => permis.includes(o)); J.fait(7, 'programme', `${permis.length} ouvrage(s) permis${nommes.length ? `, ${nommes.length} nommé(s) par le lecteur` : ''}`);
 
-  const pris = new Set(), recherches = [], etendus = { avant: 0, apres: 0, coupes: 0 };
+  const memo = new Map(), pris = new Set(), recherches = [], etendus = { avant: 0, apres: 0, coupes: 0 };
   // Un passage entre avec son contexte : chaque unité garde son propre repère
   const ajouter = async (x, role, s) => {
     const L = await C.livre(x.livre), { unites, avant, apres } = C.contexte(L, x.u, { longueur: P.contexte }), par = new Map(); for (const u of unites) (par.get(u.ref) || par.set(u.ref, []).get(u.ref)).push(u); let total = [...passages.values()].reduce((n, p) => n + p.t.length, 0);
@@ -74,15 +77,15 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   for (const s of sous) {
     s.preuves = []; s.contraires = []; s.signales = []; if (!s.requetes.length) { s.requetes = (plan.recherches || []).slice(0, 4); if (!s.requetes.length) continue; }
     const premiers = [...new Set([...nommes, ...(PAR_DISCIPLINE[s.d] || permis)])].filter(i => permis.includes(i)); // Discipline inconnue : aucun de ces ouvrages n'est attendu, sauf s'il est nommé. Une ressemblance de mots y serait un hasard.
-    const ailleurs = !s.d && !nommes.length; let r = ailleurs ? { pris: [], ecartes: [], livres: [] } : await C.chercher(s.requetes, { livres: premiers, max: P.preuves });
-    if (!ailleurs && !r.pris.length && premiers.length < permis.length) { r = await C.chercher(s.requetes, { livres: permis.filter(i => !premiers.includes(i)), max: 2 }); r.livres = permis; }
+    const ailleurs = !s.d && !nommes.length; let r = ailleurs ? { pris: [], ecartes: [], livres: [] } : await C.chercher(s.requetes, { memo, livres: premiers, max: P.preuves });
+    if (!ailleurs && !r.pris.length && premiers.length < permis.length) { r = await C.chercher(s.requetes, { memo, livres: permis.filter(i => !premiers.includes(i)), max: 2 }); r.livres = permis; }
     recherches.push({ sous: s.id, livres: r.livres, trouves: r.pris.length, meilleur_ecarte: r.pris.length ? null : Math.round((r.ecartes[0]?.pertinence || 0) * 100) / 100 }); trouves += r.pris.length;
     for (const x of r.pris) s.preuves.push(await ajouter(x, 'preuve', s));
   }
   J.fait(8, 'programme', `${trouves} passage(s) retenu(s)`);
   // Le livre nommé par le lecteur est cherché en entier avant de dire qu'on n'y a rien trouvé
   const proche = x => !!plan.citation_ar && x.par.includes(plan.citation_ar) && x.pertinence >= CITATION_PROCHE;
-  for (const id of nommes) { const L = await C.livre(id), q = [...new Set([...(plan.citation_ar ? [plan.citation_ar] : []), ...sous.flatMap(s => s.requetes)])].slice(0, 8), r = await C.chercher(q, { livres: [id], max: 2 }); for (const x of r.pris) if (!pris.has(`${id}/${x.u.i}`) && proche(x)) sous[0].preuves.push(await ajouter(x, 'preuve', sous[0])); recherches.push({ nomme: id, titre: L.fiche.titres_autres[0], unites: L.U.length, complet: L.fiche.completude.startsWith('complet'), citation: !!plan.citation_ar, trouves: plan.citation_ar ? r.pris.filter(proche).length : r.pris.length }); }
+  for (const id of nommes) { const L = await C.livre(id), q = [...new Set([...(plan.citation_ar ? [plan.citation_ar] : []), ...sous.flatMap(s => s.requetes)])].slice(0, 8), r = await C.chercher(q, { memo, livres: [id], max: 2 }); for (const x of r.pris) if (!pris.has(`${id}/${x.u.i}`) && proche(x)) sous[0].preuves.push(await ajouter(x, 'preuve', sous[0])); recherches.push({ nomme: id, titre: L.fiche.titres_autres[0], unites: L.U.length, complet: L.fiche.completude.startsWith('complet'), citation: !!plan.citation_ar, trouves: plan.citation_ar ? r.pris.filter(proche).length : r.pris.length }); }
   J.fait(9, 'programme', `${etendus.avant} avant, ${etendus.apres} après, ${etendus.coupes} laissé(s) faute de place`);
 
   // Hadiths contrôlés : ceux qui ne parlent d'aucune recherche sont écartés ; les autres sont rattachés à leur sous-question
@@ -95,13 +98,13 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   J.fait(10, 'programme', `${complementaires} hadith(s) gardé(s) sur ${hadiths.size}, ${sous.reduce((n, s) => n + s.signales.length, 0)} récit(s) signalé(s)`);
   const F = plan.citation_ar && !/verset|sourate|verse|surah|ايه|سوره/.test(plat(question)) ? await formulations(plan.citation_ar) : null; if (F?.exactes.length) { const { par } = await recueil(); for (const x of F.exactes.slice(0, 3)) { H.set(x.ref, par.get(x.ref)); sous[0].preuves.push('h:' + x.ref); } }
   // Ce qui limite, contredit ou exclut : cherché pour chaque sous-question, jamais fabriqué
-  for (const s of sous) if (s.preuves.length && s.requetes.length && (s.d || nommes.length)) { const r = await C.chercher(s.requetes, { livres: permis, max: 6, parLivre: 6, filtre: u => u.marques.some(m => EXPOSE_CONTRE.includes(m)) }); for (const x of r.pris) { if (s.contraires.length >= P.contraires) break; if (pris.has(`${x.livre}/${x.u.i}`)) { s.contraires.push(cleDe(x.livre, x.u)); continue; } s.contraires.push(await ajouter(x, 'limite', s)); contraires++; } }
+  for (const s of sous) if (s.preuves.length && s.requetes.length && (s.d || nommes.length)) { const r = await C.chercher(s.requetes, { memo, livres: permis, max: 6, parLivre: 6, filtre: u => u.marques.some(m => EXPOSE_CONTRE.includes(m)) }); for (const x of r.pris) { if (s.contraires.length >= P.contraires) break; if (pris.has(`${x.livre}/${x.u.i}`)) { s.contraires.push(cleDe(x.livre, x.u)); continue; } s.contraires.push(await ajouter(x, 'limite', s)); contraires++; } }
   J.fait(11, 'programme', contraires ? `${contraires} passage(s) ajouté(s)` : 'rien de plus au-dessus du seuil');
 
   // Les écoles : une recherche par école, séparée des autres. Une école sans passage est dite « insuffisamment documentée », jamais devinée.
   const ecoles = {}, avis = sous.some(s => s.d === 'fiqh' && !s.sujets.includes('meilleure_ecole')) && (compris.compare || compris.ecoles.length || compris.pieges.includes('consensus') || plan.difficile);
   if (avis) for (const e of Object.keys(NOMS_ECOLES)) {
-    const q = [...new Set(sous.filter(s => s.d !== 'mustalah').flatMap(s => s.requetes))].slice(0, 6), r = await C.chercher(q, { livres: permis, max: 4, parLivre: 2, filtre: u => u.imams.includes(e) }), l = [];
+    const q = [...new Set(sous.filter(s => s.d !== 'mustalah').flatMap(s => s.requetes))].slice(0, 6), r = await C.chercher(q, { memo, livres: permis, max: 4, parLivre: 2, filtre: u => u.imams.includes(e) }), l = [];
     for (const x of r.pris) { const k = pris.has(`${x.livre}/${x.u.i}`) || passages.has(cleDe(x.livre, x.u)) ? cleDe(x.livre, x.u) : l.length < P.ecoles ? await ajouter(x, 'école', sous.find(s => s.d !== 'mustalah') || sous[0]) : null; if (k && passages.has(k) && !l.some(y => y.passage === k)) l.push({ passage: k, statut: statutAvis(e, x.livre, x.u.t) }); }
     ecoles[e] = { nom: NOMS_ECOLES[e], etat: l.length ? 'avis rapporté' : 'insuffisamment documentée', avis: l.slice(0, 3), livre_de_l_ecole: e === 'maliki' };
   }
