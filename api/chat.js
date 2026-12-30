@@ -99,6 +99,8 @@ export default async function handler(req, res) {
   if (body && admise(body.lang)) lang = body.lang;
   // Version d'essai seulement, sans IA et sans dépense : dit si tous les textes que Nour doit lire sont bien là
   if (process.env.VERCEL_ENV === 'preview' && body?.mode === 'prealable') return res.status(200).json(await (await import('./_prealable.js')).prealable());
+  // Version d'essai seulement : le plan de recherche, un appel, rien de rédigé. Le plafond vient avec la demande ; sans lui, refus.
+  if (process.env.VERCEL_ENV === 'preview' && body?.mode === 'plan' && body.essai > 0 && process.env.ANTHROPIC_API_KEY) { const x = controler({ ...body, mode: 'chat' }); if (!x.erreur) return mesurer({ mode: 'plan', langue: lang }, async s => { s.plafond = Math.min(1.5, +body.essai); const rendu = o => res.status(200).json({ ...o, engage: s.engage(), appels: s.appels }); try { const { planifierSeul } = await import('./_planificateur.js'), plan = await planifierSeul(x.messages.at(-1).content, AbortSignal.timeout(60000)); await s.finir('plan'); return rendu({ plan }); } catch (e) { await s.finir('panne'); return rendu({ faute: e.message }); } }); }
   const { messages, erreur } = controler(body);
   if (erreur) return refuser(erreur === 'long' ? 413 : 400, erreur);
 

@@ -49,3 +49,22 @@ test('définition : le chapitre que l’auteur consacre au terme passe avant une
   for (const t of ['المرفوع', 'المرسل', 'المنقطع']) { const [r] = await definir(nettoyer({ concepts: [{ nom: 'terme', arabe: t, role: 'principal' }] })); assert.match(r.passage || '', /^(?:ibnsalah|nukhba)\//, t); assert.match(r.u.titre, new RegExp(t), t); }
 });
 test('définition : seuls les livres désignés par le plan sont lus', async () => { const { definir, nettoyer } = await import('../api/_planificateur.js'); const [r] = await definir(nettoyer({ concepts: [{ nom: 'narrateur', arabe: 'الراوي', role: 'principal' }], ouvrages: ['ibnsalah', 'nukhba'] })); assert.ok(!r.passage?.startsWith('bidaya')); });
+
+// ── PLAN COMPLET ── phase 3C : un appel dédié, en version d'essai seulement
+const complet = { ...brut, langue: 'fr', discipline: 'mustalah', situation: '', premisse: '', recent: false, sous_questions: [{ texte: 'nom de cette transmission', recherches: ['رواية القرين عن القرين', 'nom en français'] }], expressions: ['رواية الأقران'], conditions: ['شرط المدبج'], exceptions: ['غير المدبج'] };
+test('plan complet : les dix-huit rubriques demandées, et la consigne les explique toutes', async () => {
+  const { COMPLET, CONSIGNE_COMPLETE } = await import('../api/_planificateur.js'), k = Object.keys(COMPLET.properties);
+  for (const x of ['langue', 'intention', 'discipline', 'sous_discipline', 'concepts', 'situation', 'faits', 'manquants', 'hypotheses', 'premisse', 'recent', 'sous_questions', 'expressions', 'variantes', 'ouvrages', 'conditions', 'exceptions', 'contraires', 'clarifier']) { assert.ok(k.includes(x), x); assert.ok(CONSIGNE_COMPLETE.includes(x), x); } assert.deepEqual(COMPLET.required, k);
+});
+test('plan complet : une recherche qui n’est pas en arabe, une règle ou une référence est retirée', async () => {
+  const { nettoyerComplet } = await import('../api/_planificateur.js'), p = nettoyerComplet({ ...complet, expressions: ['رواية الأقران', 'رواه البخاري 1423'], situation: 'il est obligatoire de refaire' });
+  assert.deepEqual(p.sous_questions[0].recherches, ['رواية القرين عن القرين']); assert.deepEqual(p.expressions, ['رواية الأقران']); assert.equal(p.situation, ''); assert.equal(p.concepts[0].statut, 'hypothèse'); assert.equal(p.retires.length, 4);
+});
+test('plan complet : ce que le lecteur tient pour vrai est gardé à part, comme une chose à vérifier', async () => {
+  const { nettoyerComplet } = await import('../api/_planificateur.js'); assert.equal(nettoyerComplet({ ...complet, premisse: 'tous les savants disent que c’est interdit' }).premisse, 'tous les savants disent que c’est interdit');
+});
+test('plan complet : une réponse illisible donne un plan vide', async () => { const { nettoyerComplet } = await import('../api/_planificateur.js'); for (const x of [null, 'texte', { sous_questions: 'x' }]) assert.deepEqual(nettoyerComplet(x).sous_questions, []); });
+test('les recherches du plan : le sujet pèse 1, ses voisins la moitié, sans répétition', async () => {
+  const { nettoyerComplet, demandes } = await import('../api/_planificateur.js'), d = demandes(nettoyerComplet(complet)), poids = Object.fromEntries(d.map(x => [x.q, x.poids]));
+  assert.deepEqual(poids, { 'رواية القرين عن القرين': 1, 'رواية الأقران': 1, 'المدبج': 1, 'شرط المدبج': .5, 'غير المدبج': .5 });
+});

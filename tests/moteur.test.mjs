@@ -153,3 +153,10 @@ test('un intitulé, un avertissement ou « il mentionne aussi » ne sont plus re
   assert.deepEqual(await codes('Ces avis viennent d\'Ibn Rushd, auteur malikite : ce qu\'il rapporte des imams ne constitue pas forcément la position officielle de leurs écoles.', C), []); assert.deepEqual(await codes('Elle ne permet cependant pas de l\'attribuer à l\'imam Malik.', C), []);
   assert.ok((await codes('L\'imam Malik interdit le café.', C)).includes('savant')); assert.ok((await codes('Les malikites interdisent le café.', C)).includes('ecole'));
 });
+test('plan seul : un appel, borné, en version d\'essai ; rien n\'est rédigé', scene(async () => {
+  process.env.VERCEL_ENV = 'preview'; const PLAN = { langue: 'fr', intention: 'comprendre', discipline: 'fiqh', sous_discipline: '', concepts: [], situation: '', faits: [], manquants: [], hypotheses: [], premisse: '', recent: false, sous_questions: [], expressions: ['صلاة الكسوف'], variantes: [], ouvrages: [], conditions: [], exceptions: [], contraires: [], clarifier: '' }; role.autre = () => flux(JSON.stringify(PLAN));
+  const r = await demander('Que faire quand le soleil se voile ?', { mode: 'plan', essai: 1 }); assert.equal(r.res.code, 200); assert.deepEqual(r.res.data.plan.expressions, ['صلاة الكسوف']); assert.equal(r.res.data.appels.length, 1); assert.equal(r.res.data.appels[0].role, 'plan'); assert.ok(r.res.data.engage < .05); assert.equal(appels.length, 1); assert.ok(appels[0].c.max_tokens <= 1800);
+}));
+test('plan seul : refusé sans plafond d\'essai, avec un reste trop petit, et en production', scene(async () => {
+  process.env.VERCEL_ENV = 'preview'; assert.equal((await demander('x', { mode: 'plan' })).res.code, 400); const p = await demander('x', { mode: 'plan', essai: .001 }); assert.equal(p.res.data.engage, 0); assert.match(p.res.data.faute, /plafond/); process.env.VERCEL_ENV = 'production'; assert.equal((await demander('x', { mode: 'plan', essai: 1 })).res.code, 400); assert.equal(appels.length, 0);
+}));
