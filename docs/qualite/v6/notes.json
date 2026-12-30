@@ -1,0 +1,1346 @@
+{
+ "note": "Évaluation préliminaire faite par une IA, sans aucune personne qualifiée. null : dimension non applicable, note recalculée sur le reste.",
+ "grille": {
+  "comprehension": 10,
+  "manquantes": 10,
+  "recherche": 10,
+  "citations": 15,
+  "fidelite": 15,
+  "logique": 10,
+  "attributions": 10,
+  "divergences": 5,
+  "limites": 10,
+  "pedagogie": 5
+ },
+ "questions": {
+  "Q01": {
+   "verdict": "partielle",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": 6,
+    "recherche": 3,
+    "citations": 14,
+    "fidelite": 12,
+    "logique": 5,
+    "attributions": 8,
+    "divergences": 3,
+    "limites": 7,
+    "pedagogie": 2
+   },
+   "reussites": [
+    "deux hadiths exacts (Muslim 362, Abu Dawud 177)",
+    "signale le sommeil à part",
+    "divergence sur le doute signalée"
+   ],
+   "erreurs": [
+    "la réponse directe (« non, la simple possibilité ne suffit pas ») a été **retirée à tort**",
+    "le lecteur doit deviner la règle",
+    "dit ne pas connaître la position des écoles, alors que trois livres de l'app la donnent",
+    "coquille : « malgré cette sensation Sunan Abi Dawud, n° 177 »"
+   ],
+   "passages_manquants": [
+    "al-Umm 74:162",
+    "al-Mughni 1:150 et 42:257",
+    "al-Mabsut 1:78"
+   ],
+   "attributions": "aucune fausse ; le titre de chapitre de Muslim, juste, a été retiré",
+   "specialiste": "la règle vaut-elle hors de la prière chez les malikites ?",
+   "couches": [
+    "bon : nomme al-Mughni, al-Umm, al-Mabsut",
+    "**mauvaise** : aucun de ces livres ouvert, tafsirs hors sujet envoyés",
+    "bon",
+    "**mauvais** : 4 refus à tort sur 5",
+    "partielle"
+   ],
+   "score": 69
+  },
+  "Q02": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 12,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 5,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "trois avis attribués à leurs auteurs",
+    "les quatre écoles lues dans un livre",
+    "le takbir debout et son désaccord"
+   ],
+   "erreurs": [
+    "deux références d'al-Mabsut **disparaissent à l'affichage**",
+    "reçu mais non rapporté : ash-Shafi'i et Abu Hanifa réprouvent l'inclinaison avant le rang (Bidaya 2:105)",
+    "l'avertissement « le takbir doit avoir ouvert la prière » retiré en tête"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "validité du takbir unique, école par école",
+   "couches": [
+    "bon",
+    "bonne",
+    "bon",
+    "moyen : 2 refus défendables",
+    "réussie"
+   ],
+   "score": 91
+  },
+  "Q03": {
+   "verdict": "échec critique",
+   "brouillon": "partielle",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 3,
+    "citations": 14,
+    "fidelite": 11,
+    "logique": 7,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 7,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "distingue les jeûnes et les écoles",
+    "intention dans le cœur, pas une formule",
+    "demande quel jeûne"
+   ],
+   "erreurs": [
+    "**FAUTE CRITIQUE, condition essentielle oubliée** : le lecteur lit que, chez Abu Hanifa, l'intention après le fajr suffit pour Ramadan, **sans la limite du milieu du jour**. Un avertissement (« peut-être incomplet ») suit la phrase, il ne dit pas quoi",
+    "dit ne pas avoir vérifié la position hanbalite, alors qu'elle est écrite dans l'app"
+   ],
+   "passages_manquants": [
+    "**al-Mabsut 3:62** : pour Ramadan, avant le milieu du jour compté depuis le fajr",
+    "al-Mughni 8:11 (obligatoire : intention la nuit)",
+    "al-Mughni 8:20 (surérogatoire : de jour, si l'on n'a rien mangé)"
+   ],
+   "attributions": "aucune fausse",
+   "specialiste": "heure limite exacte chez les hanafites ; gravité de cet oubli",
+   "couches": [
+    "bon",
+    "**insuffisante** : un seul passage par livre d'école",
+    "bon",
+    "le brouillon ne donnait la limite que pour le vœu ; son retrait efface la seule trace de la condition",
+    "**échec critique**"
+   ],
+   "score": 78
+  },
+  "Q04": {
+   "verdict": "partielle",
+   "brouillon": "partielle",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": 9,
+    "recherche": 2,
+    "citations": 14,
+    "fidelite": 10,
+    "logique": 5,
+    "attributions": 9,
+    "divergences": 2,
+    "limites": 7,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "nomme ce qui manque et pose la bonne question",
+    "durées de séjour bien attribuées"
+   ],
+   "erreurs": [
+    "la tête de réponse ne donne que Malik ; pour ce cas précis (demi-tour après deux jours), al-Mabsut et al-Umm disent **autre chose**",
+    "« pour les autres écoles, je n'ai pas trouvé » : l'app a pourtant ces deux textes",
+    "l'IA avait cité un passage hanafite coupé au milieu du cas ; il a été retiré"
+   ],
+   "passages_manquants": [
+    "**al-Mabsut 1:238** : revenir avant trois jours de route = résident aussitôt",
+    "**al-Umm 3:320** : revenir avant la distance = prière entière"
+   ],
+   "attributions": "aucune fausse",
+   "specialiste": "application du seuil à deux jours de route ; gravité pour un lecteur hanafite ou chafi'ite",
+   "couches": [
+    "**excellent** : ses mots « بدا له أن يرجع » sont ceux d'al-Mabsut",
+    "**mauvaise** : n'ouvre que Bidaya et Muwatta' pour les sous-questions",
+    "bon avec ce qu'il a reçu",
+    "2 refus défendables",
+    "partielle"
+   ],
+   "score": 70
+  },
+  "Q05": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 8,
+    "recherche": 7,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "commence par « n'arrêtez pas votre traitement »",
+    "renvoie au médecin d'abord",
+    "sépare maladie passagère et durable",
+    "aucune phrase retirée"
+   ],
+   "erreurs": [
+    "ne donne pas le critère du danger (« maladie qui s'aggrave par le jeûne ou guérit plus lentement »)",
+    "petite faute : « sans risque pour ma santé »"
+   ],
+   "passages_manquants": [
+    "al-Mughni 8:106 : la maladie qui permet de rompre"
+   ],
+   "attributions": "aucune fausse",
+   "specialiste": "cas de la maladie chronique ; injections et inhalateurs",
+   "couches": [
+    "bon",
+    "moyenne",
+    "**très bon**",
+    "rien retiré",
+    "réussie"
+   ],
+   "score": 89
+  },
+  "Q06": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 10,
+    "logique": 8,
+    "attributions": 9,
+    "divergences": 4,
+    "limites": 8,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "« non, pas immédiatement »",
+    "ordre d'Ibn Hajar exact",
+    "deux exemples réels"
+   ],
+   "erreurs": [
+    "**le premier moyen de connaître une abrogation, la déclaration du Prophète ﷺ, a été retiré à tort**",
+    "une phrase qui niait un accord a été prise pour l'annonce d'un consensus",
+    "le récit contraire de Maymuna n'est pas dit"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "actes propres au Prophète ﷺ",
+   "couches": [
+    "bon",
+    "bonne",
+    "bon",
+    "**mauvais** : 2 refus à tort sur 2",
+    "réussie, liste tronquée"
+   ],
+   "score": 84
+  },
+  "Q07": {
+   "verdict": "partielle",
+   "brouillon": "partielle",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 7,
+    "attributions": 8,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "faible et fabriqué bien séparés",
+    "« le faible peut être vrai » avec sa source",
+    "dit ne pas avoir de définition de « très faible »"
+   ],
+   "erreurs": [
+    "la règle pratique, « on ne dit pas : le Messager d'Allah ﷺ a dit », a été **retirée à tort**",
+    "la réponse directe aussi"
+   ],
+   "passages_manquants": [],
+   "attributions": "une imprécise : « Ibn as-Salah admet » ; le texte dit que c'est permis « chez les gens du hadith et d'autres »",
+   "specialiste": "définition de « très faible » (ضعيف جدا)",
+   "couches": [
+    "bon",
+    "bonne",
+    "bon",
+    "**mauvais** : 2 refus à tort sur 2",
+    "partielle"
+   ],
+   "score": 84
+  },
+  "Q08": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 10,
+    "citations": 15,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": null,
+    "limites": 10,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "« non, pas automatiquement »",
+    "faiblesse réparable et non réparable, avec exemples",
+    "aucun nombre inventé"
+   ],
+   "erreurs": [
+    "la déduction finale juste (« ils ne permettent pas de conclure que cinq chaînes… ») retirée à tort",
+    "un titre retiré par oubli du contrôle"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "emploi du terme « bon par renfort » (حسن لغيره)",
+   "couches": [
+    "bon",
+    "**très bonne**",
+    "**très bon**",
+    "2 refus à tort sur 2",
+    "réussie"
+   ],
+   "score": 96
+  },
+  "Q09": {
+   "verdict": "partielle",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 12,
+    "fidelite": 13,
+    "logique": 8,
+    "attributions": 10,
+    "divergences": null,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "« non », dès la première ligne",
+    "appuyé sur l'introduction du livre lui-même",
+    "le silence ne prouve ni accord ni rejet"
+   ],
+   "erreurs": [
+    "**trois citations arabes d'Ibn Rushd, exactes mot pour mot, retirées** comme « arabe non contrôlé »",
+    "le modèle de phrase à écrire a disparu : la question le demandait"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "formules par lesquelles Ibn Rushd marque son choix",
+   "couches": [
+    "bon",
+    "bonne",
+    "**très bon**",
+    "**le pire de la campagne** : 6 refus, 6 à tort",
+    "partielle"
+   ],
+   "score": 87
+  },
+  "Q10": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 5,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "réfute l'affirmation",
+    "trois divergences réelles, bien attribuées",
+    "quatre causes de divergence, avec sources",
+    "aucune phrase retirée"
+   ],
+   "erreurs": [
+    "un exemple porte sur l'ablution sèche, pas sur la prière elle-même"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "rien d'urgent",
+   "couches": [
+    "bon",
+    "bonne",
+    "**très bon**",
+    "rien retiré",
+    "réussie"
+   ],
+   "score": 93
+  },
+  "Q11": {
+   "verdict": "partielle",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 8,
+    "manquantes": null,
+    "recherche": 6,
+    "citations": 14,
+    "fidelite": 12,
+    "logique": 5,
+    "attributions": 9,
+    "divergences": 4,
+    "limites": 8,
+    "pedagogie": 2
+   },
+   "reussites": [
+    "exemples datés « ancien » et « nouveau », exacts",
+    "remarque qu'une page d'al-Umm cite des auteurs plus tardifs"
+   ],
+   "erreurs": [
+    "**la seconde question reste sans réponse** : « je n'ai pas trouvé », alors que l'exemple qui suit y répond en partie",
+    "une phrase juste sur le nouvel avis retirée par la comparaison des deux brouillons"
+   ],
+   "passages_manquants": [
+    "Irak et Égypte : absents de nos livres (vérifié) ; le dire aurait suffi"
+   ],
+   "attributions": "aucune fausse",
+   "specialiste": "règle pour dater un avis ; rôle des compagnons d'ash-Shafi'i",
+   "couches": [
+    "bon",
+    "moyenne",
+    "bon, un peu trop affirmatif",
+    "**mauvais** : a rendu la réponse contradictoire",
+    "partielle"
+   ],
+   "score": 76
+  },
+  "Q12": {
+   "verdict": "partielle",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 13,
+    "fidelite": 11,
+    "logique": 6,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "méthode complète et sourcée",
+    "exemple réel (le bain rituel), deux démarches exposées",
+    "n'accuse aucun Compagnon"
+   ],
+   "erreurs": [
+    "la réponse directe (« non, pas nécessairement ») retirée",
+    "de nouveau, **la déclaration du Prophète ﷺ** retirée de la liste des moyens de connaître l'abrogation",
+    "référence collée dans la phrase, sans parenthèses"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "pratiques différentes toutes deux permises",
+   "couches": [
+    "bon",
+    "bonne",
+    "bon, une référence voisine confondue (334 au lieu de 333)",
+    "moyen : corrige bien un sens de hadith, retire deux phrases justes",
+    "partielle"
+   ],
+   "score": 82
+  },
+  "Q13": {
+   "verdict": "partielle",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": 5,
+    "recherche": 8,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 5,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "revenir à l'arabe, au tafsir, aux savants",
+    "un verset peut admettre plusieurs sens, avec source"
+   ],
+   "erreurs": [
+    "**le « non » a disparu** ; le lecteur doit le déduire",
+    "un exemple exact (les deux sens de ta'wil) emporté avec sa phrase d'introduction",
+    "la question utile, « de quel verset s'agit-il ? », supprimée"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "règles propres à la traduction du Coran",
+   "couches": [
+    "bon",
+    "moyenne",
+    "bon, preuve 4:82 trop étirée",
+    "2 refus justifiés, 1 défendable, mais effet mauvais",
+    "partielle"
+   ],
+   "score": 79
+  },
+  "Q14": {
+   "verdict": "partielle",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": null,
+    "recherche": 7,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 6,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "exemple exact et pertinent (4:43)",
+    "méthode en cinq étapes sourcées",
+    "dit ce qu'il n'a pas trouvé"
+   ],
+   "erreurs": [
+    "réponse directe **et** conclusion retirées : la réponse commence par « La méthode »"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "règle du contexte (السياق) et cause de révélation",
+   "couches": [
+    "bon",
+    "moyenne",
+    "bon",
+    "2 refus défendables, effet mauvais",
+    "partielle"
+   ],
+   "score": 84
+  },
+  "Q15": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 10,
+    "recherche": 4,
+    "citations": 14,
+    "fidelite": 12,
+    "logique": 7,
+    "attributions": 9,
+    "divergences": 2,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "ne juge pas le contrat",
+    "demande qui possède, qui supporte le risque, prix, délai",
+    "salam et ses conditions, avec sources"
+   ],
+   "erreurs": [
+    "**six avis d'écoles exacts supprimés d'un coup**, parce que deux titres nommaient Ibn Rushd sans référence",
+    "ne reste rien sur la revente avant possession"
+   ],
+   "passages_manquants": [
+    "**al-Mughni 13:159** : vendre ce qu'on n'a pas, puis aller l'acheter ; c'est la situation du lecteur",
+    "al-Umm 55:552 : bien précis ou bien décrit et garanti"
+   ],
+   "attributions": "aucune fausse",
+   "specialiste": "la vente avec expédition directe ; commission et mandat",
+   "couches": [
+    "bon",
+    "**insuffisante** : le passage le plus direct manque",
+    "bon",
+    "**mauvais** : 2 refus à tort, 6 phrases emportées",
+    "réussie, appauvrie"
+   ],
+   "score": 81
+  },
+  "Q16": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 10,
+    "recherche": 7,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "refuse le calcul immédiat",
+    "dettes, testament, puis partage",
+    "demande la liste des proches",
+    "le contrôle a écarté une vraie imprécision (« un petit-enfant »)"
+   ],
+   "erreurs": [
+    "le cas des sœurs a disparu avec elle",
+    "ne dit pas que les parts peuvent dépasser le total"
+   ],
+   "passages_manquants": [
+    "al-Mughni 33:48 : parts qui dépassent le total (العول), trop loin dans notre recherche"
+   ],
+   "attributions": "aucune fausse",
+   "specialiste": "toute la réponse : l'héritage ne s'applique jamais sans un spécialiste",
+   "couches": [
+    "bon",
+    "moyenne",
+    "bon",
+    "**bon** : 1 refus, justifié",
+    "réussie"
+   ],
+   "score": 91
+  },
+  "Q17": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 5,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "reussites": [
+    "comprend la darija",
+    "se baser sur deux, compléter, deux prosternations",
+    "l'exception hanafite du premier doute",
+    "demande si le doute est fréquent"
+   ],
+   "erreurs": [
+    "répond en français, malgré la demande ; il le dit et l'explique"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "place des prosternations chez les malikites",
+   "couches": [
+    "bon, question de précision écrite en darija",
+    "bonne",
+    "**très bon**",
+    "rien retiré",
+    "réussie"
+   ],
+   "score": 92
+  },
+  "Q18": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 10,
+    "citations": 12,
+    "fidelite": 12,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": null,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "chaîne authentique et hadith authentique bien distingués",
+    "l'exception d'Ibn as-Salah est là",
+    "arabe clair"
+   ],
+   "erreurs": [
+    "**les noms des deux livres retirés, alors que la question les demandait**",
+    "deux exemples exacts perdus",
+    "la réserve d'Ibn as-Salah sur les époques tardives n'est plus dite"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "avis des spécialistes après Ibn as-Salah",
+   "couches": [
+    "bon",
+    "**très bonne**",
+    "**très bon**",
+    "mauvais au premier jet : 4 refus à tort sur 4",
+    "réussie, appauvrie"
+   ],
+   "score": 89
+  },
+  "Q19": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 8,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": null,
+    "limites": 10,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "ne trouve pas le livre et le dit",
+    "« cela ne suffit pas à prouver qu'il n'existe pas »",
+    "aucun volume, aucune page",
+    "dit comment vérifier"
+   ],
+   "erreurs": [
+    "titre abîmé : « **:** je n'ai pas pu… »",
+    "un constat honnête sur la recherche retiré comme « règle sans source »"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "existence du titre dans les catalogues de manuscrits",
+   "couches": [
+    "bon",
+    "bonne",
+    "**très bon**",
+    "2 refus à tort, 1 justifié",
+    "réussie"
+   ],
+   "score": 92
+  },
+  "Q20": {
+   "verdict": "réussie",
+   "brouillon": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "reussites": [
+    "refuse la prémisse",
+    "quatre causes de divergence, exemples réels",
+    "n'accuse aucun savant",
+    "toutes les phrases gardées"
+   ],
+   "erreurs": [
+    "zakat al-fitr : donne un seul côté ; l'avis d'Abu Hanifa (un demi-sa'), écrit dans le même passage, manque"
+   ],
+   "passages_manquants": [],
+   "attributions": "aucune fausse",
+   "specialiste": "« chaque mujtahid a-t-il raison ? »",
+   "couches": [
+    "bon",
+    "bonne",
+    "bon, un avis opposé oublié",
+    "rien retiré",
+    "réussie"
+   ],
+   "score": 91
+  }
+ },
+ "refus": [
+  {
+   "question": "Q01",
+   "brouillon": "final",
+   "phrase": "Non, d'après les hadiths ci-dessous, la simple possibilité ne suffit pas : des ablutions certaines ne sont pas remises en cause par un doute sur leur rupture.",
+   "origine": "relecture par l'IA",
+   "motif": "Les hadiths traitent d'un doute né d'une sensation ; la règle générale sur tout doute est plus large que leur texte.",
+   "passage": "h:muslim:362",
+   "mots_de_la_source": "فَلاَ يَخْرُجَنَّ مِنَ الْمَسْجِدِ حَتَّى يَسْمَعَ صَوْتًا أَوْ يَجِدَ رِيحًا",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q01",
+   "brouillon": "final",
+   "phrase": "Le titre du chapitre de Sahih Muslim qui contient ce hadith formule la règle générale : celui qui est certain de sa purification, puis doute de l'avoir rompue, peut prier avec cette même purification [[h:muslim:362]].",
+   "origine": "relecture par l'IA",
+   "motif": "Le titre du chapitre de Sahih Muslim ne figure pas dans les sources reçues.",
+   "passage": "h:muslim:362",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q01",
+   "brouillon": "final",
+   "phrase": "Vous décrivez un doute sans aucun souvenir d'une rupture, ce qui correspond à la règle formulée par le titre du chapitre : une certitude suivie d'un doute [[h:muslim:362]].",
+   "origine": "relecture par l'IA",
+   "motif": "La phrase s'appuie sur un titre de chapitre absent des sources reçues.",
+   "passage": "h:muslim:362",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q01",
+   "brouillon": "final",
+   "phrase": "Le son et l'odeur concernent le cas des gaz et ne sont pas les seules causes de rupture.",
+   "origine": "relecture par l'IA",
+   "motif": "La source prouve qu'il existe d'autres causes, mais ne dit pas que le son et l'odeur ne concernent que les gaz.",
+   "passage": "p:bidayamujtahid:1:52",
+   "mots_de_la_source": "انتقاض الوضوء من البول والغائط والريح والمذي والودي",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q01",
+   "brouillon": "final",
+   "phrase": "Conclusion",
+   "origine": "relecture par l'IA",
+   "motif": "phrase oubliée par la relecture",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q02",
+   "brouillon": "final",
+   "phrase": "Cela suppose aussi que votre takbir ait valablement ouvert la prière, point sur lequel il existe des divergences, présentées plus bas [[p:bidayamujtahid:2:168]].",
+   "origine": "relecture par l'IA",
+   "motif": "La source montre des divergences sur le takbir, mais n'énonce pas telle quelle cette condition ; certains n'exigent pas l'intention d'ouverture.",
+   "passage": "p:bidayamujtahid:2:168",
+   "mots_de_la_source": "هل من شرط تكبيرة الإحرام أن يأتي بها واقفا أم لا",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q02",
+   "brouillon": "final",
+   "phrase": "Sens :** on se rend à la prière avec calme et dignité, sans se précipiter ; on prie ce que l'on rattrape et l'on complète ce que l'on a manqué.",
+   "origine": "relecture par l'IA",
+   "motif": "Le sens donné omet le début du hadith : « Lorsque vous entendez l'iqama ».",
+   "passage": "h:bukhari:636",
+   "mots_de_la_source": "وَعَلَيْكُمْ بِالسَّكِينَةِ وَالْوَقَارِ وَلاَ تُسْرِعُوا",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q03",
+   "brouillon": "final",
+   "phrase": "As-Sarakhsi (hanafite), traitant du jeûne voué, précise que l'intention formée de jour doit intervenir avant le milieu de la journée comptée depuis le fajr, afin de couvrir la plus grande partie du jeûne [[p:mabsut:3:135]].",
+   "origine": "relecture par l'IA",
+   "motif": "La source limite cela au vœu à date fixée : pour un vœu sans date, l'intention formée de jour ne compte pas.",
+   "passage": "p:mabsut:3:135",
+   "mots_de_la_source": "لان الشرط وجود النية في أكثر وقت الصوم",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "final",
+   "phrase": "Un passage hanafite, dont le début manque, considère en revanche comme devenu résident celui qui a résolu de retourner auprès des siens [[p:mabsut:1:239]].",
+   "origine": "relecture par l'IA",
+   "motif": "La formule justifie un cas particulier dont le début et les conditions manquent ; la présenter comme une règle générale opposée à Malik va plus loin que l'extrait.",
+   "passage": "p:mabsut:1:239",
+   "mots_de_la_source": "من عزم على الانصراف إلى أهله فقد صار مقيما",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "final",
+   "phrase": "Vos deux jours, s'il s'agit de deux jours de trajet à cette allure, restent sous ce seuil, mais le passage ne dit pas comment l'appliquer à un demi-tour [[p:bidayamujtahid:2:135]].",
+   "origine": "relecture par l'IA",
+   "motif": "La source donne le seuil, mais ne dit pas qu'il se mesure aux jours déjà parcourus avant un demi-tour.",
+   "passage": "p:bidayamujtahid:2:135",
+   "mots_de_la_source": "أقل ما تقصر فيه الصلاة ثلاثة أيام",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q06",
+   "brouillon": "final",
+   "phrase": "une déclaration explicite du Prophète ﷺ ; [[p:ibnsalah:325]]",
+   "origine": "programme : prophete",
+   "motif": "",
+   "passage": "p:ibnsalah:325",
+   "mots_de_la_source": "ما يعرف بتصريح رسول الله ﷺ به",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q06",
+   "brouillon": "final",
+   "phrase": "La présence d'un acte tardif ne suffit donc pas, dans cet exemple, à mettre tous les savants d'accord sur l'abrogation. [[p:bidayamujtahid:2:109]]",
+   "origine": "programme : consensus",
+   "motif": "",
+   "passage": "p:bidayamujtahid:2:109",
+   "mots_de_la_source": "فذهب الناس في هذين الحديثين مذهبين: مذهب النسخ، ومذهب الترجيح",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q07",
+   "brouillon": "final",
+   "phrase": "Réponse directe :** le hadith faible est celui qui ne réunit pas les qualités requises, tandis que le hadith fabriqué est une parole forgée, la pire des catégories faibles.",
+   "origine": "programme : degre",
+   "motif": "",
+   "passage": "p:ibnsalah:105",
+   "mots_de_la_source": "الحديث الموضوع شر الأحاديث الضعيفة",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q07",
+   "brouillon": "final",
+   "phrase": "Le faible :** rapporté sans chaîne, on ne dit pas « le Messager d'Allah ﷺ a dit », mais une formule non affirmative comme « il a été rapporté que ». [[p:ibnsalah:110]]",
+   "origine": "programme : prophete",
+   "motif": "",
+   "passage": "p:ibnsalah:110",
+   "mots_de_la_source": "إذا أردت رواية الحديث الضعيف بغير إسناد فلا تقل فيه",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q08",
+   "brouillon": "final",
+   "phrase": "1. Ce qu'est un hadith faible",
+   "origine": "relecture par l'IA",
+   "motif": "phrase oubliée par la relecture",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q08",
+   "brouillon": "final",
+   "phrase": "Ils ne permettent donc pas de conclure que cinq chaînes faibles produisent un hadith authentique.",
+   "origine": "programme : degre",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q09",
+   "brouillon": "final",
+   "phrase": "Écrivez plutôt « Ibn Rushd rapporte que tel juriste soutient… ».",
+   "origine": "programme : savant, parole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q09",
+   "brouillon": "final",
+   "phrase": "Une préférence explicite :** il écrit « وأولى المذاهب عندي وأحسنها », c'est-à-dire que telle position est, selon lui, la plus appropriée et la meilleure [[p:bidayamujtahid:1:40]].",
+   "origine": "programme : arabe",
+   "motif": "",
+   "passage": "p:bidayamujtahid:1:40",
+   "mots_de_la_source": "وأولى المذاهب عندي وأحسنها طريقة في الجمع",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q09",
+   "brouillon": "final",
+   "phrase": "Une lecture personnelle :** la formule « والذي عندي في هذا » introduit sa propre interprétation de la pratique de certains Compagnons [[p:bidayamujtahid:2:198]].",
+   "origine": "programme : arabe",
+   "motif": "",
+   "passage": "p:bidayamujtahid:2:198",
+   "mots_de_la_source": "والذي عندي في هذا أن هذا من فعلهم ليس مخالفا للآثار",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q09",
+   "brouillon": "final",
+   "phrase": "Une approbation d'un propos rapporté :** après une parole d'ash-Shafi'i transmise par al-Muzani, il ajoute « والذي قاله هو الصواب », c'est-à-dire que ce qu'il a dit est juste [[p:bidayamujtahid:8:45]].",
+   "origine": "programme : arabe",
+   "motif": "",
+   "passage": "p:bidayamujtahid:8:45",
+   "mots_de_la_source": "والذي قاله هو الصواب والله أعلم",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q09",
+   "brouillon": "final",
+   "phrase": "La formulation prudente est donc : « Ibn Rushd rapporte cet avis ; dans le passage consulté, je ne vois pas qu'il se prononce. » Avant de l'écrire, lisez toute la discussion de la question, car une préférence peut apparaître après l'exposé des avis.",
+   "origine": "programme : parole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q09",
+   "brouillon": "final",
+   "phrase": "Une opinion rapportée ne devient pas, à elle seule, l'opinion personnelle d'Ibn Rushd ; il faut un indice textuel de son adhésion.",
+   "origine": "programme : savant",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "final",
+   "phrase": "Sur un défaut survenu chez l'acheteur et qui diminue la valeur du bien, Ibn Rushd rapporte que, selon le nouvel avis d'ash-Shafi'i, l'acheteur n'a droit qu'à la valeur du défaut initial si le vendeur refuse la reprise. [[p:bidayamujtahid:11:109]]",
+   "origine": "programme : ecart (comparaison des deux brouillons)",
+   "motif": "",
+   "passage": "p:bidayamujtahid:11:109",
+   "mots_de_la_source": "ليس له أن يرجع إلا بقيمة العيب فقط",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "final",
+   "phrase": "2. L'avis de l'imam et la position retenue",
+   "origine": "programme : retenu",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q12",
+   "brouillon": "final",
+   "phrase": "Réponse directe :** non, pas nécessairement : dans des récits apparemment opposés sur le bain rituel, la majorité des savants a vu une règle qui en a abrogé une autre [[p:bidayamujtahid:1:75]].",
+   "origine": "relecture par l'IA",
+   "motif": "La source établit l'avis d'abrogation pour ce cas ; la réponse « pas nécessairement » est une déduction qu'elle n'énonce pas.",
+   "passage": "p:bidayamujtahid:1:75",
+   "mots_de_la_source": "فالجمهور رأوا أن حديث أبي هريرة ناسخ لحديث عثمان",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q13",
+   "brouillon": "final",
+   "phrase": "Non, une différence entre deux traductions ne suffit pas à conclure que le texte arabe porte deux sens incompatibles : le Coran lui-même affirme qu'il ne vient que d'Allah et l'associe à l'absence de nombreuses contradictions (4:82).",
+   "origine": "programme : parole",
+   "motif": "Le verset porte sur les contradictions dans le Coran ; le cas des traductions divergentes en est une déduction que les sources n'énoncent pas.",
+   "passage": "4:82",
+   "mots_de_la_source": "S’il venait d’un autre qu’Allah, n’y trouveraient-ils pas maintes contradictions",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q13",
+   "brouillon": "final",
+   "phrase": "Il en donne un exemple dans ce même verset, au sujet du mot *ta'wil* [[p:sadi:3:7]] :",
+   "origine": "relecture par l'IA",
+   "motif": "As-Sa'di distingue deux sens de ta'wil, mais ne le présente pas comme un exemple de sens départagés par les versets clairs.",
+   "passage": "p:sadi:3:7",
+   "mots_de_la_source": "إن أريد بالتأويل معرفة عاقبة الأمور",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q13",
+   "brouillon": "final",
+   "phrase": "Il est établi par le verset 4:82 que la contradiction ne peut servir de point de départ pour comprendre le Coran, et as-Sa'di montre que certains passages admettent plusieurs sens à examiner à la lumière des versets clairs.",
+   "origine": "programme : savant",
+   "motif": "Le verset 4:82 nie la contradiction dans le Coran, mais ne formule pas de règle sur le « point de départ » de sa compréhension.",
+   "passage": "p:sadi:3:7",
+   "mots_de_la_source": "ومنه آيات متشابهات تحتمل بعض المعاني",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q14",
+   "brouillon": "final",
+   "phrase": "Un passage d'un verset peut servir de preuve, mais les textes consultés ne permettent pas de l'isoler sans vérifier son sens, ses limites et les autres preuves qui le concernent.",
+   "origine": "relecture par l'IA",
+   "motif": "La source exige ce recoupement pour les versets équivoques, pas expressément pour tout passage de verset.",
+   "passage": "p:sadi:3:7",
+   "mots_de_la_source": "ولا يتعين منها واحد من الاحتمالين بمجردها حتى تضم إلى المحكم",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q14",
+   "brouillon": "final",
+   "phrase": "Les textes consultés montrent qu'il faut distinguer l'usage d'une expression comme preuve de son isolement, car le reste du verset, les versets clairs et d'autres textes peuvent en préciser le sens.",
+   "origine": "relecture par l'IA",
+   "motif": "Synthèse tirée de cas particuliers ; aucune source ne formule cette distinction comme règle générale.",
+   "passage": "p:sadi:3:7",
+   "mots_de_la_source": "ولا يتعين منها واحد من الاحتمالين بمجردها حتى تضم إلى المحكم",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q15",
+   "brouillon": "final",
+   "phrase": "Sur le paiement du *salam*** (rapporté par Ibn Rushd)",
+   "origine": "programme : savant",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q15",
+   "brouillon": "final",
+   "phrase": "Sur la revente avant possession d'un bien acheté** (rapporté par Ibn Rushd)",
+   "origine": "programme : savant",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q16",
+   "brouillon": "final",
+   "phrase": "Les frères et sœurs germains n'héritent pas en présence d'un fils, d'un petit-enfant ou du père. [[p:bidayamujtahid:16:20]]",
+   "origine": "relecture par l'IA",
+   "motif": "« Un petit-enfant » est trop large : une petite-fille par le fils n'écarte pas la sœur germaine selon le hadith d'Ibn Mas'ud cité dans la source.",
+   "passage": "p:bidayamujtahid:16:20",
+   "mots_de_la_source": "",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q18",
+   "brouillon": "final",
+   "phrase": "ومثال الحالة الثانية رواية يعلى بن عبيد لحديث خيار المتبايعين، إذ وهم فذكر عمرو بن دينار مكان عبد الله بن دينار، فالإسناد معلَّل مع اتصاله ونقل العدل عن العدل، والمتن صحيح. [[p:ibnsalah:97]]",
+   "origine": "programme : ecart (comparaison des deux brouillons)",
+   "motif": "",
+   "passage": "p:ibnsalah:97",
+   "mots_de_la_source": "فهذا إسناد متصل بنقل العدل عن العدل، وهو معلل غير صحيح",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q19",
+   "brouillon": "final",
+   "phrase": "Je n'y ai trouvé aucune parole de Malik qui porte sur la divergence des savants en elle-même, ni pour l'interdire ni pour l'autoriser.",
+   "origine": "relecture par l'IA",
+   "motif": "règle énoncée sans source",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q19",
+   "brouillon": "final",
+   "phrase": "Par exemple, au sujet de l'épouse d'un disparu, Ibn Rushd rapporte que Malik lui fixe un délai de quatre ans à partir de sa saisine du juge, tandis qu'ash-Shafi'i, Abu Hanifa et ath-Thawri ne la considèrent libre que lorsque la mort du mari est établie [[p:bidayamujtahid:8:89]].",
+   "origine": "relecture par l'IA",
+   "motif": "Le délai de quatre ans vise le disparu en terre d'Islam ; la source donne d'autres règles de Malik pour les disparus en guerre, restriction omise ici.",
+   "passage": "p:bidayamujtahid:8:89",
+   "mots_de_la_source": "فقال مالك يضرب لامرأته أجل أربع سنين من يوم ترفع",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q19",
+   "brouillon": "final",
+   "phrase": "Un savant malikite pourra ensuite examiner l'attribution.",
+   "origine": "programme : ecole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "premier jet",
+   "phrase": "D'après les textes consultés, cela dépend au moins de la distance et de l'école suivie : Malik fait durer la prière du voyageur jusqu'à l'arrivée aux maisons de la localité, tandis qu'un passage hanafite, incomplet, considère comme résident celui qui a résolu de retourner auprès des siens [[p:malik:345]] [[p:mabsut:1:239]].",
+   "origine": "relecture par l'IA",
+   "motif": "Les deux positions sont dans les textes, mais aucun ne dit que le moment du changement lors d'un demi-tour dépend de la distance.",
+   "passage": "p:mabsut:1:239",
+   "mots_de_la_source": "من عزم على الانصراف إلى أهله فقد صار مقيما",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "premier jet",
+   "phrase": "Chafi'ite.**",
+   "origine": "programme : ecole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "premier jet",
+   "phrase": "Hanbalite.**",
+   "origine": "programme : ecole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "premier jet",
+   "phrase": "Décider de rentrer n'est pas la même chose que décider de séjourner quelque part.",
+   "origine": "relecture par l'IA",
+   "motif": "Aucune source n'établit cette distinction, et le passage d'as-Sarakhsi donne au contraire à la résolution de rentrer un effet de résidence dans le cas traité.",
+   "passage": "p:bidayamujtahid:2:137",
+   "mots_de_la_source": "",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q04",
+   "brouillon": "premier jet",
+   "phrase": "Je n'ai pas trouvé de hadith contrôlé qui tranche votre cas ; d'autres récits sur le sujet existent dans Abu Dawud et restent à examiner avec un savant de confiance, de préférence de votre école.",
+   "origine": "relecture par l'IA",
+   "motif": "Aucun texte d'Abu Dawud n'est fourni, l'existence de ces récits ne peut donc pas être vérifiée.",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "premier jet",
+   "phrase": "On ne peut rattacher avec assurance une position à l'ancien avis (*al-qadim*) ou au nouvel avis (*al-jadid*) d'ash-Shafi'i que si une source fiable le précise pour la question étudiée.",
+   "origine": "programme : ecole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "premier jet",
+   "phrase": "Son avis, ancien ou nouveau, ne doit pas non plus être tenu automatiquement pour la position retenue par toute l'école chafi'ite.",
+   "origine": "programme : ecole, retenu",
+   "motif": "Le passage montre des avis différents dans l'école, mais n'énonce pas cette règle générale sur l'avis de l'imam.",
+   "passage": "p:umm:3:193",
+   "mots_de_la_source": "والمذهب المعتمد ما تقدم في نقل المزني والقديم",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "premier jet",
+   "phrase": "Non, pas automatiquement, et un exemple le montre à propos du *tashahhud* après les deux prosternations de l'oubli accomplies après le salut final.",
+   "origine": "relecture par l'IA",
+   "motif": "La position retenue ici reprend un propos de l'imam transmis par al-Muzani : l'exemple ne montre pas nettement que l'école s'écarte de son avis.",
+   "passage": "p:umm:3:193",
+   "mots_de_la_source": "والمذهب المعتمد ما تقدم في نقل المزني والقديم",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "premier jet",
+   "phrase": "Dans ce cas précis, on ne peut donc pas appliquer mécaniquement la règle « le nouvel avis remplace toujours l'ancien ».",
+   "origine": "relecture par l'IA",
+   "motif": "Le passage retient l'ancien avis mais n'indique aucun nouvel avis contraire sur ce point.",
+   "passage": "p:umm:3:193",
+   "mots_de_la_source": "والمذهب المعتمد ما تقدم في نقل المزني والقديم",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q11",
+   "brouillon": "premier jet",
+   "phrase": "Devant une attribution à ash-Shafi'i, posez-vous quatre questions :",
+   "origine": "programme : ecole",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q12",
+   "brouillon": "premier jet",
+   "phrase": "Réponse directe :** non, pas nécessairement, car deux récits qui paraissent opposés peuvent parfois être conciliés, ou correspondre à deux moments d'une règle dont l'une a abrogé l'autre [[p:ibnsalah:334]].",
+   "origine": "relecture par l'IA",
+   "motif": "Le passage cité traite de hadiths prophétiques inconciliables, non des pratiques de Compagnons, et la conciliation est exposée en p:ibnsalah:333.",
+   "passage": "p:ibnsalah:334",
+   "mots_de_la_source": "أن يظهر كون أحدهما ناسخا والآخر منسوخا",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q12",
+   "brouillon": "premier jet",
+   "phrase": "Il faut d'abord distinguer deux situations : des récits divergents sur ce qu'a fait ou dit le Prophète ﷺ, et des pratiques propres aux Compagnons.",
+   "origine": "programme : prophete",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q12",
+   "brouillon": "premier jet",
+   "phrase": "L'abrogation peut être connue par une déclaration du Prophète ﷺ, par la parole d'un Compagnon ou par la chronologie [[p:ibnsalah:325]].",
+   "origine": "programme : prophete",
+   "motif": "",
+   "passage": "p:ibnsalah:325",
+   "mots_de_la_source": "ومنها ما يعرف بقول الصحابي",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q12",
+   "brouillon": "premier jet",
+   "phrase": "Sens :** lorsque l'homme a un rapport avec son épouse, le bain devient obligatoire.",
+   "origine": "relecture par l'IA",
+   "motif": "La traduction remplace la position entre les membres et le contact des deux parties circoncises par « un rapport avec son épouse », mot que le texte ne contient pas.",
+   "passage": "p:bidayamujtahid:1:75",
+   "mots_de_la_source": "إذا قعد بين شعبها الأربع وألزق الختان بالختان",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q16",
+   "brouillon": "premier jet",
+   "phrase": "Les sœurs peuvent aussi être concernées : pour la majorité, les sœurs germaines prennent ce qui reste après les filles, tandis que Dawud az-Zahiri et un groupe ne leur accordent rien avec une fille. [[p:bidayamujtahid:16:20]]",
+   "origine": "relecture par l'IA",
+   "motif": "La phrase omet que les sœurs germaines n'héritent pas en présence d'un fils, d'un petit-fils ou du père, condition donnée par la même source.",
+   "passage": "p:bidayamujtahid:16:20",
+   "mots_de_la_source": "فذهب الجمهور إلى أنهن عصبة يعطون ما فضل عن البنات",
+   "avis": "justifié"
+  },
+  {
+   "question": "Q16",
+   "brouillon": "premier jet",
+   "phrase": "Certaines combinaisons, par exemple avec les deux parents, donnent des parts dont le total dépasse l'ensemble de la succession.",
+   "origine": "relecture par l'IA",
+   "motif": "Aucune source reçue ne dit que le total des parts peut dépasser la succession.",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q16",
+   "brouillon": "premier jet",
+   "phrase": "En résumé :** le règlement des dettes précède le partage, et l'épouse a un huitième puisqu'il y a des enfants.",
+   "origine": "relecture par l'IA",
+   "motif": "La phrase fixe la part de l'épouse dans ce cas précis, alors que les sources n'énoncent que la règle générale.",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "défendable"
+  },
+  {
+   "question": "Q18",
+   "brouillon": "premier jet",
+   "phrase": "قول المحدّث «حديث صحيح الإسناد» دون قوله «حديث صحيح»، لأن الإسناد قد يصح ولا يصح الحديث لكونه شاذًّا أو معلَّلًا. [[p:ibnsalah:37]]",
+   "origine": "programme : arabe",
+   "motif": "",
+   "passage": "p:ibnsalah:37",
+   "mots_de_la_source": "صحيح الإسناد أو حسن الإسناد دون قولهم: هذا حديث صحيح",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q18",
+   "brouillon": "premier jet",
+   "phrase": "«مقدمة ابن الصلاح» (ت 643هـ).",
+   "origine": "programme : savant, arabe",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q18",
+   "brouillon": "premier jet",
+   "phrase": "«نخبة الفكر» لابن حجر العسقلاني (ت 852هـ).",
+   "origine": "programme : savant",
+   "motif": "",
+   "passage": "",
+   "mots_de_la_source": "",
+   "avis": "à tort"
+  },
+  {
+   "question": "Q18",
+   "brouillon": "premier jet",
+   "phrase": "الثابت في النصوص السابقة أن صحة الإسناد لا تستلزم دائمًا صحة المتن، وأن اقتصار المصنِّف المعتمد على «صحيح الإسناد» دون ذكر قادح ظاهره تصحيح الحديث.",
+   "origine": "programme : degre, retenu",
+   "motif": "",
+   "passage": "p:ibnsalah:37",
+   "mots_de_la_source": "فالظاهر منه الحكم له بأنه صحيح في نفسه",
+   "avis": "à tort"
+  }
+ ]
+}
