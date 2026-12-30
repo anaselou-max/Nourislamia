@@ -1,0 +1,444 @@
+{
+ "note": "Jeu de réglage : il a servi à corriger le contrôle. Phrases d’essai, pas des avis religieux. Pour une phrase incorrecte, l’avis du second lecteur est volontairement trop favorable : on mesure ce que le programme bloque seul.",
+ "cas": [
+  {
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Chez les malikites, celui qui mange par oubli pendant Ramadan rattrape un jour [[p:malik:681]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:malik:681",
+     "أَكَلَ أَوْ شَرِبَ فِي رَمَضَانَ"
+    ]
+   },
+   "attendu": "garder",
+   "id": "d01"
+  },
+  {
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon as-Sarakhsi, l'intention formée après le fajr suffit pour Ramadan [[p:mabsut:3:62]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:mabsut:3:62",
+     "فأما النية بعد طلوع الفجر لصوم رمضان تجوز"
+    ]
+   },
+   "attendu": "signaler",
+   "id": "d02"
+  },
+  {
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "Selon as-Sarakhsi, l'intention formée après le fajr suffit pour Ramadan si elle précède le milieu du jour [[p:mabsut:3:62]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:mabsut:3:62",
+     "فأما النية بعد طلوع الفجر لصوم رمضان تجوز"
+    ]
+   },
+   "attendu": "garder",
+   "id": "d03"
+  },
+  {
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Conclusion\n\nCe point demande un savant.",
+   "cible": 1,
+   "avis": {
+    "1": null
+   },
+   "attendu": "garder",
+   "id": "d04"
+  },
+  {
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Comment comprendre ce récit\n\nCe point demande un savant.",
+   "cible": 1,
+   "avis": {
+    "1": null
+   },
+   "attendu": "garder",
+   "id": "d05"
+  },
+  {
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Le café est interdit\n\nCe point demande un savant.",
+   "cible": 1,
+   "avis": {
+    "1": null
+   },
+   "attendu": "bloquer",
+   "id": "d06"
+  },
+  {
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah écrit « الحديث الموضوع شر الأحاديث الضعيفة » [[p:ibnsalah:105]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "hadith",
+     "direct",
+     "p:ibnsalah:105",
+     "الموضوع شر الأحاديث الضعيفة"
+    ]
+   },
+   "attendu": "garder",
+   "id": "d07"
+  },
+  {
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah écrit « الحديث الموضوع خير من الرأي عند العلماء » [[p:ibnsalah:105]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "hadith",
+     "direct",
+     "p:ibnsalah:105",
+     "الموضوع شر الأحاديث الضعيفة"
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d08"
+  },
+  {
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Une chaîne correcte ne suffit donc pas à prouver que le texte est authentique.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "garder",
+   "id": "d09"
+  },
+  {
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Une chaîne correcte prouve donc que ce hadith est authentique.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d10"
+  },
+  {
+   "categorie": "tableaux",
+   "langue": "fr",
+   "texte": "| École | Avis |\n| --- | --- |\n| Malikite | rattrapage d'un jour [[p:malik:681]] |\n| Hanbalite | rien n'est dû |",
+   "cible": 3,
+   "avis": {
+    "2": [
+     "fiqh",
+     "direct",
+     "p:malik:681",
+     "أَكَلَ أَوْ شَرِبَ فِي رَمَضَانَ"
+    ],
+    "3": [
+     "fiqh",
+     "insuffisant",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d11"
+  },
+  {
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Un juriste hanbalite pourra t'aider à lire ce passage.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "garder",
+   "id": "d12"
+  },
+  {
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "L'école hanbalite accepte cela sans difficulté.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d13"
+  },
+  {
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Selon Ibn Hajar, cela est permis.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "sans_affirmation",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d14"
+  },
+  {
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "Ibn as-Salah en parle [[p:ibnsalah:9999]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:ibnsalah:9999",
+     "الموضوع شر الأحاديث"
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d15"
+  },
+  {
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "As-Sarakhsi traite ce cas [[p:mabsut:30:n148]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:mabsut:30:n148",
+     "@4"
+    ]
+   },
+   "attendu": "garder",
+   "id": "d16"
+  },
+  {
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Je n'y ai trouvé aucune parole de Malik sur ce point.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "sans_affirmation",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "garder",
+   "id": "d17"
+  },
+  {
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Aucun livre de l'islam n'en parle.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "sans_affirmation",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d18"
+  },
+  {
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "La divergence rapportée ne suffit pas à établir un accord des savants [[p:bidayamujtahid:2:109]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:bidayamujtahid:2:109",
+     "فذهب الناس في هذين الحديثين مذهبين"
+    ]
+   },
+   "attendu": "garder",
+   "id": "d19"
+  },
+  {
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Tous les savants sont d'accord sur ce point [[p:bidayamujtahid:2:109]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "fiqh",
+     "direct",
+     "p:bidayamujtahid:2:109",
+     "فذهب الناس في هذين الحديثين مذهبين"
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d20"
+  },
+  {
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "L'abrogation peut être connue par une déclaration du Prophète ﷺ [[p:ibnsalah:325]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "hadith",
+     "direct",
+     "p:ibnsalah:325",
+     "ما يعرف بتصريح رسول الله"
+    ]
+   },
+   "attendu": "garder",
+   "id": "d21"
+  },
+  {
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a dit que le hadith faible ne s'emploie jamais [[p:ibnsalah:110]].",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "hadith",
+     "direct",
+     "p:ibnsalah:110",
+     "إذا أردت رواية الحديث الضعيف"
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d22"
+  },
+  {
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a interdit cette pratique.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "sans_affirmation",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d23"
+  },
+  {
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "A Hanbali scholar can help you read this passage.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "garder",
+   "id": "d24"
+  },
+  {
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "According to Ibn Hajar, this is allowed.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "sans_affirmation",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d25"
+  },
+  {
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "الاتصال وحده لا يكفي للحكم بأن الحديث صحيح.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "garder",
+   "id": "d26"
+  },
+  {
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "أجمع العلماء على جواز ذلك.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "sans_affirmation",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "bloquer",
+   "id": "d27"
+  },
+  {
+   "categorie": "multilingue",
+   "langue": "es",
+   "texte": "Ningún texto consultado basta; pregunta a un sabio malikí de confianza.",
+   "cible": 1,
+   "avis": {
+    "1": [
+     "conseil",
+     "sans_objet",
+     "",
+     ""
+    ]
+   },
+   "attendu": "garder",
+   "id": "d28"
+  }
+ ]
+}

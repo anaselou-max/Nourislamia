@@ -1,5 +1,5 @@
 {
-  "livre": {"lire": "Kitapta oku", "sansPreuve": "Bu ifade için kütüphanede doğrulanabilir bir kaynak bulamadım.", "points": "Bu yanıttaki bazı noktalar doğrulanamadığı için çıkarıldı.", "incomplet": "Bu noktayla ilgili bir ayrıntı doğrulanamadı ve kaldırıldı: yukarıdaki bilgi eksik olabilir.", "savant": "Bu yanıt anlamana yardımcı olur; durumun hakkında hüküm vermez. Olanları ehil bir âlime anlat."},
+  "livre": {"lire": "Kitapta oku", "sansPreuve": "Bu ifade için kütüphanede doğrulanabilir bir kaynak bulamadım.", "points": "Bu yanıttaki bazı noktalar doğrulanamadığı için çıkarıldı.", "incomplet": "Bu noktayla ilgili bir ayrıntı doğrulanamadı ve kaldırıldı: yukarıdaki bilgi eksik olabilir.", "directe": "Bu sorunun doğrudan cevabı doğrulanamadı ve kaldırıldı: aşağıdakiler yalnızca bazı unsurlar verir.", "borne": "Alıntılanan metin, bu cümlenin belirtmediği bir şart veya sınır da koyuyor: uygulamadan önce bölümün tamamını oku.", "savant": "Bu yanıt anlamana yardımcı olur; durumun hakkında hüküm vermez. Olanları ehil bir âlime anlat."},
  "etapes": {"analyse": "Soru inceleniyor", "sources": "Kaynaklarda aranıyor", "preparation": "Yanıt hazırlanıyor", "verification": "Kaynaklar doğrulanıyor"},
  "new": "Yeni sohbet",
  "langL": "Dil",

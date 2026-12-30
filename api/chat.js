@@ -9,7 +9,7 @@ import { laisserPasser, passages, fichesLivres, connusLivres, versetExiste } fro
 import { chercher, rassembler, connus, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
 import { mesurer } from './_mesures.js';
 import { plafondAtteint } from './_couts.js';
-import { analyser, decouper, retirer, publier, verifier } from './_verifier.js';
+import { analyser, decouper, retirer, publier, reporter, verifier } from './_verifier.js';
 import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
 import { phase2, planifie, planComplet, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
@@ -80,11 +80,11 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels + (complet ? 1 : 0), s.appels.length + 2); } }), signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
   let filtre, fin; const montrer = async t => { filtre = poser(hadiths, lang, false, P); fin = await filtre.ajouter(sujet ? await orienter(t, lang) : t) + await filtre.finir(); }; await montrer(V.texte);
   // Dernière vérification, sur le texte tel qu'il s'affiche : une phrase que la mise en forme a coupée part, avec ce qui en dépend
-  if (!V.abstention) { const B = await analyser(V.texte, C), coupees = nonAffichees(B, fin); if (coupees.length) { const x = await publier(B, coupees, C); V.texte = x.texte; V.retirees += x.retirees; V.defauts.push(...coupees.map(id => ({ code: 'affichage', t: B.U.find(u => u.id === id).t }))); await montrer(x.texte); } }
+  if (!V.abstention) { const B = reporter(V.analyse, await analyser(V.texte, C)), coupees = nonAffichees(B, fin); if (coupees.length) { const x = await publier(B, coupees, C); V.texte = x.texte; V.retirees += x.retirees; V.defauts.push(...coupees.map(id => ({ code: 'affichage', t: B.U.find(u => u.id === id).t }))); await montrer(x.texte); } }
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
-  const suivi = D ? D.bilan(D, filtre.pose, V.statuts) : null;
-  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, manques: V.manques, defauts: V.defauts, graves: V.graves, ciblee: V.ciblee, ecarts: V.ecarts, registre: V.analyse ? registre(V.analyse, { question_id: 'q', corpus: process.env.NOUR_ESSAI || '', modele: s.appels.at(-1)?.modele || '', sous: (D?.sous || []).map(x => ({ id: String(x.id), refs: x.preuves.map(k => (k.startsWith('h:') ? k : 'p:' + k.replace('/', ':'))) })) }) : [], consignes: system.length };
+  const suivi = D ? D.bilan(D, filtre.pose, V.statuts, { ...V, sensible: sujet }) : null;
+  if (s.plafond) s.trace = { moteur: suivi, dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, manques: V.manques, defauts: V.defauts, graves: V.graves, ciblee: V.ciblee, ecarts: V.ecarts, essentiel: V.essentiel, regles: V.regles, coherence: V.coherence, registre: V.analyse ? registre(V.analyse, { question_id: 'q', corpus: process.env.NOUR_ESSAI || '', modele: s.appels.at(-1)?.modele || '', sous: (D?.sous || []).map(x => ({ id: String(x.id), refs: x.preuves.map(k => (k.startsWith('h:') ? k : 'p:' + k.replace('/', ':'))) })) }) : [], consignes: system.length };
   return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, ...(suivi && { points: suivi.sous.map(({ id, final }) => ({ id, final })) }) }, controle: V };
 }
 

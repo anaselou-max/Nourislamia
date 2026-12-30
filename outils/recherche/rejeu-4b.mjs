@@ -1,0 +1,7 @@
+// outils/recherche/rejeu-4b.mjs — Que recevrait l'IA aujourd'hui pour les 20 questions de la phase 4A, avec les plans enregistrés ? Sans IA : node outils/recherche/rejeu-4b.mjs <part> <parts>
+// Les passages trouvés ici n'ont jamais été lus par la vraie IA : aucune réponse n'en découle.
+import { readFileSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; process.chdir(fileURLToPath(new URL('../../', import.meta.url)));
+const M = await import('../../api/_moteur.js'), I = await import('../../api/_imam.js'), E = JSON.parse(readFileSync('docs/qualite/v6/essais/essai-4a.json')), H = new Map((await I.recueil()).l.map(h => [h.i, h])), [i, n] = process.argv.slice(2).map(Number), r = [];
+for (const [j, x] of E.entries()) { if (j % n !== i) continue; const e = x.essai, t = performance.now(), D = await M.documenter({ question: x.q, plan: e.plan, hadiths: new Map(e.hadiths_trouves.map(k => [k, H.get(k)]).filter(y => y[1])), planifie: true, fondue: false }), d = M.dossier(D), c = [...D.passages.values()].reduce((n, p) => n + p.t.length, 0), avant = Object.entries(e.passages).filter(([, p]) => p.role !== 'tafsir');
+  r.push({ id: x.id, ms: Math.round(performance.now() - t), avant: avant.length, maintenant: D.passages.size, caracteres_avant: avant.reduce((n, [, p]) => n + p.t.length, 0), caracteres_maintenant: c, dossier_avant: e.dossier.length, dossier_maintenant: d.length, nouveaux: [...D.passages.keys()].filter(k => !e.passages[k]), disparus: avant.map(a => a[0]).filter(k => !D.passages.has(k)), trace: D.nommes }); }
+console.log(JSON.stringify(r));

@@ -44,14 +44,18 @@ export const ecolesDe = s => Object.keys(X.ECOLES).filter(k => voit(X.ECOLES[k],
 const nomme = s => nomsDe(s).length + ecolesDe(s).length > 0, propre = u => u.reperes?.some(r => r.k !== '?');
 const libelle = u => /^\s*(?:[-*•]\s+)?\**[^*\[]{2,80}\*\*\s*$/.test(u.t);
 
+// Pourquoi une phrase dépend d'une autre. « présentation » : un simple libellé (« Conclusion ») ; son départ n'emporte pas le bloc qu'il coiffait.
+export const FAMILLES = { sujet: 'sémantique', comparaison: 'sémantique', rang: 'sémantique', personne: 'grammaticale', renvoi: 'grammaticale', exception: 'logique', conclusion: 'logique', contraste: 'logique', lecture: 'documentaire', presentation: 'présentation' };
+const GENERIQUE = /^(?:reponse(?: directe| courte)?|en bref|en resume|resume|conclusion|explication|preuves?|sources?|precisions?|nuances?|limites?|a retenir|en pratique|conseil(?: pratique)?|answer|direct answer|in short|summary|explanation|evidence|limits?|notes?|respuesta|resumen|conclusao|resposta|resumo|risposta|in breve|conclusione|antwort|zusammenfassung|fazit|antwoord|samenvatting|conclusie|jawaban|ringkasan|kesimpulan|cevap|ozet|sonuc|ответ|вывод|итог|الجواب|الخلاصه|الخلاصة|تنبيه|الدليل|فايده)\s*[.:：]?\s*$/u;
+
 // ── LIER ── pour chaque phrase, les numéros de celles dont elle dépend, et pourquoi
 export function lier(A, renvoie) {
   const U = A.U, avant = i => { let j = i - 1; while (j >= 0 && U[j].seul) j--; const p = U[j]; return p && !p.titre && p.section === U[i].section ? p : null; };
   U.forEach((u, i) => {
     u.depend = []; u.precise = 0; u.liaison = ''; if (u.seul || u.titre || u.etiquette || soi(net(u.t), A.lang)) return;
-    const p = avant(i), s = net(u.t), g = A.lang || 'fr', m = milieu(s, g), lie = (x, type) => { if (x && x !== u && !u.depend.some(d => d.id === x.id && d.type === type)) u.depend.push({ id: x.id, type }); };
+    const p = avant(i), s = net(u.t), g = A.lang || 'fr', m = milieu(s, g), lie = (x, type) => { if (x && x !== u && !u.depend.some(d => d.id === x.id && d.type === type)) u.depend.push({ id: x.id, type, famille: FAMILLES[type] }); };
     const h = u.reperes.some(r => r.k === 'h'), enTete = U.find(v => v.l === u.l && !v.seul), sujet = enTete && enTete !== u && libelle(enTete) ? enTete : null;
-    if (sujet && !nomme(u.t)) lie(sujet, 'sujet');
+    if (sujet && GENERIQUE.test(net(sujet.t).replace(/^\s*\d+[.)]\s*/, ''))) lie(sujet, 'presentation'); else if (sujet && !nomme(u.t)) lie(sujet, 'sujet');
     if (!p) return; const bon = p.etiquette ? null : p;
     if (bon) {
       if (deux(s, g) && nomsDe(u.t).length < 2) { lie(bon, 'comparaison'); let j = U.indexOf(bon), q = null; while (--j >= 0) if (!U[j].seul) { q = U[j]; break; } if (q && !q.titre && !q.etiquette && q.section === u.section) lie(q, 'comparaison'); }
@@ -74,7 +78,7 @@ export function lier(A, renvoie) {
 }
 // Les liens que la seconde lecture a elle-même donnés, phrase par phrase : ils s'ajoutent à ceux du programme, sans en retirer
 export function relier(A, liens) {
-  A.relie = true; for (const { n, depend = [], precise = 0 } of liens) { const u = A.U.find(x => x.id === n); if (!u || u.seul || u.titre) continue; for (const id of depend) if (Number.isInteger(id) && id < n && A.U.some(x => x.id === id && !x.seul) && !u.depend.some(d => d.id === id)) u.depend.push({ id, type: 'lecture' }); if (!u.precise && Number.isInteger(precise) && precise > 0 && precise < n && A.U.some(x => x.id === precise && !x.seul && !x.titre)) u.precise = precise; }
+  A.relie = true; for (const { n, depend = [], precise = 0 } of liens) { const u = A.U.find(x => x.id === n); if (!u || u.seul || u.titre) continue; for (const id of depend) if (Number.isInteger(id) && id < n && A.U.some(x => x.id === id && !x.seul) && !u.depend.some(d => d.id === id)) u.depend.push({ id, type: 'lecture', famille: FAMILLES.lecture }); if (!u.precise && Number.isInteger(precise) && precise > 0 && precise < n && A.U.some(x => x.id === precise && !x.seul && !x.titre)) u.precise = precise; }
   return A;
 }
 const motsForts = s => { const p = net(s); return new Set(/\p{Script=Han}/u.test(p) ? [...p.replace(/[^\p{Script=Han}]/gu, '')].map((c, i, l) => c + (l[i + 1] || '')) : p.split(/[^\p{L}\p{M}\p{N}]+/u).filter(w => w.length > 3)); };
@@ -92,7 +96,7 @@ export function suites(A, parti, { limite = u => voit(X.LIMITE, u.t) } = {}) {
   const par = new Map(A.U.map(u => [u.id, u])), reecrites = new Map(); let change = false;
   const refus = [...parti].map(i => par.get(i)).filter(u => u && !u.seul && !u.titre).map(u => ({ u, m: motsForts(u.t) }));
   for (const u of A.U) {
-    if (parti.has(u.id) || u.seul || u.titre) continue; const perdus = (u.depend || []).filter(d => parti.has(d.id));
+    if (parti.has(u.id) || u.seul || u.titre) continue; const perdus = (u.depend || []).filter(d => parti.has(d.id) && d.type !== 'presentation');
     if (perdus.length) {
       const durs = perdus.filter(d => !['contraste', 'conclusion'].includes(d.type)); const t = durs.length || !u.liaison ? null : propre(u) || limite(u) ? sansLiaison(u) : null;
       if (t) reecrites.set(u.id, t); else { parti.add(u.id); change = true; continue; }
@@ -134,7 +138,10 @@ const part = parLangue({ fr: 'certaine?s?|peut|peuvent|il arrive que|il peut arr
 const tout = parLangue({ fr: 'tous|toutes|tout|toute|toujours|chaque|nimporte', en: 'all|every|always|any', es: 'todos|todas|todo|toda|siempre|cada', pt: 'todos|todas|todo|toda|sempre|cada', 'id ms': 'semua|seluruh|setiap|selalu|sentiasa', tr: 'butun|her|daima|tum', sw: 'wote|zote|kila|daima', ha: 'dukkan\\p{L}*|kowane|kullum', ru: 'все|всегда|кажд\\p{L}+', de: 'alle|immer|jede\\p{L}?', nl: 'alle|altijd|elke?|iedere?', it: 'tutti|tutte|ogni|sempre', ar: 'كل |جميع|دائما', ur: 'تمام|ہمیشہ|ہر ', fa: 'همه|همیشه|هر ', bn: 'সব|সকল|সর্বদা', hi: 'सब|सभी|हमेशा', zh: '所有|总是|總是|每' });
 const R = l => new RegExp(l.map(px).join('|'), 'u');
 const MODES = { obligatoire: R(['il faut |obligat|doit |doivent |mandatory|must |wajib|farz|fard|zorunlu|lazima|обязат|pflicht|verplicht|obbligat', 'واجب|فرض|يجب', 'ফরজ|ওয়াজিব', 'फ़र्ज़|वाजिब', '主命|必须|必須']), recommande: R(['vaut mieux|preferable|recommand|recommend|recomend|sunnah|sunna |mustahab|raccomand|empfohlen|aanbevolen|dianjurkan|digalakkan|рекоменд', 'مستحب|سنه|سنة', 'মুস্তাহাব|সুন্নত', 'मुस्तहब|सुन्नत', '嘉行|圣行|聖行']), interdit: R(['interdit|forbidden|prohibited|haram|prohibid|proibid|verboten|verboden|vietat|запре', 'حرام|محرم', 'হারাম', 'हराम', '非法|禁止']), permis: R(['permis|autorise|allowed|permitted|permitid|boleh|harus |caiz|halal|erlaubt|toegestaan|permess|разреш', 'جائز|مباح|يجوز', 'জায়েজ', 'जायज़', '允许|允許|许可|許可']) };
-const modes = s => Object.keys(MODES).filter(k => MODES[k].test(net(s))).join('+'), CHIFFRE = s => (s.replace(REPERES, ' ').replace(/[٠-٩۰-۹]/g, c => c.charCodeAt(0) & 15).replace(/[০-৯]/g, c => c.charCodeAt(0) - 0x9e6).replace(/[०-९]/g, c => c.charCodeAt(0) - 0x966).match(/\d+/g) || []).sort();
+// Une phrase parle d'un temps : avant, jusqu'à, un moment du jour, une durée
+const temps = parLangue({ fr: 'avant|apres|jusqu\\p{L}*|pendant|tant que|des que|au plus tard|jours?|journee|mois|annees?|ans|heures?|aube|fajr|midi|zenith|zawal|coucher|lever|nuit|soir|matin|delai|duree', en: 'before|after|until|till|during|while|as long as|days?|daytime|months?|years?|hours?|dawn|fajr|noon|midday|zenith|zawal|sunset|sunrise|night|evening|morning|period', es: 'antes|despues|hasta|durante|mientras|dias?|mes(?:es)?|anos?|horas?|alba|fayr|mediodia|cenit|puesta|noche|manana|plazo', pt: 'antes|depois|apos|ate|durante|enquanto|dias?|mes(?:es)?|anos?|horas?|alvorada|aurora|fajr|meio-dia|zenite|noite|manha|prazo', 'id ms': 'sebelum|sesudah|setelah|selepas|sampai|sehingga|hingga|selama|hari|bulan|tahun|jam|fajar|subuh|zawal|terbenam|terbit|malam|pagi|petang|siang', tr: 'once|sonra|kadar|sure\\p{L}*|boyunca|gun\\p{L}*|ay|yil\\p{L}*|saat\\p{L}*|fecir|imsak|zeval|ogle\\p{L}*|gunes\\p{L}*|gece\\p{L}*|sabah\\p{L}*', sw: 'kabla|baada|mpaka|hadi|wakati|siku|mwezi|miezi|mwaka|miaka|saa|alfajiri|adhuhuri|jua|usiku|asubuhi', ha: 'kafin|bayan|har|lokacin|kwana|kwanaki|rana|wata|watanni|shekara|alfijir|zawali|dare|safe', ru: 'до|после|пока|в течение|дн\\p{L}*|день|месяц\\p{L}*|год\\p{L}*|лет|час\\p{L}*|рассвет\\p{L}*|фаджр\\p{L}*|полд\\p{L}*|зенит\\p{L}*|закат\\p{L}*|ноч\\p{L}*|утр\\p{L}*', de: 'vor|nach|bis|wahrend|solange|tag\\p{L}*|monat\\p{L}*|jahr\\p{L}*|stunden?|morgendammerung|fadschr|mittag\\p{L}*|zenit|sonnen\\p{L}*|nacht\\p{L}*|morgen', nl: 'voor|na|tot|tijdens|zolang|dag\\p{L}*|maand\\p{L}*|jaar|jaren|uur|uren|dageraad|fajr|middag\\p{L}*|zenit|zons\\p{L}*|nacht\\p{L}*|ochtend', it: 'prima|dopo|fino|durante|finche|giorn[oi]|mes[ei]|ann[oi]|or[ae]|alba|fajr|mezzogiorno|zenit|tramonto|notte|mattin[ao]|termine', ar: '(?:.*(?<!\\p{L})(?:و|ف)?(?:قبل|بعد|حتي|الي|مده|يوم|ايام|شهر|اشهر|سنه|ليل|الليل|نهار|النهار|الفجر|الزوال|الغروب|وقت))', ur: '.*(?:پہلے|بعد|تک|دوران|دن|مہین|سال|فجر|زوال|غروب|رات|صبح)', fa: '.*(?:پیش از|قبل|بعد|پس از|تا |روز|ماه|سال|فجر|زوال|غروب|شب|صبح)', bn: '.*(?:আগে|পরে|পর্যন্ত|দিন|মাস|বছর|ফজর|সূর্য|রাত|সকাল)', hi: '.*(?:पहले|बाद|तक|दौरान|दिन|महीन|साल|फ़ज्र|फज्र|ज़वाल|सूर्य|रात|सुबह)', zh: '.*(?:之前|以前|之后|之後|直到|期间|期間|天|日|月|年|黎明|晨|正午|日落|日出|夜)' });
+export const bornes = (s, lang = 'fr') => { const x = net(s); return { condition: !!si(x, lang) || !!saufs(x, lang), exception: !!ferme(x, lang) || !!saufs(x, lang), temps: !!temps(x, lang), general: !!tout(x, lang) }; };
+export const modes = s => Object.keys(MODES).filter(k => MODES[k].test(net(s))).join('+'), CHIFFRE = s => (s.replace(REPERES, ' ').replace(/[٠-٩۰-۹]/g, c => c.charCodeAt(0) & 15).replace(/[০-৯]/g, c => c.charCodeAt(0) - 0x9e6).replace(/[०-९]/g, c => c.charCodeAt(0) - 0x966).match(/\d+/g) || []).sort();
 const cles = s => [...s.matchAll(REPERES)].map(m => m[1].replace(/\s/g, '').toLowerCase()), egal = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 const etendue = (s, g) => (tout(net(s), g) ? 'général' : part(net(s), g) ? 'partiel' : 'non précisée');
 const CERTAIN = R(['il est (?:etabli|certain|prouve|evident)|sans (?:aucun )?doute|incontestabl|it is (?:certain|established|proven)|undoubtedly|sin duda|sem duvida|sudah pasti|ohne zweifel|zonder twijfel|senza dubbio|без сомнения', 'لا شك|من الثابت|بلا شبه']);
@@ -172,7 +179,7 @@ export function controleFinal(A, B, admises = []) {
   for (const v of B.U) { const m = memes(v.t); let i = k; while (i < reste.length && !(reste[i].m === m && (!v.seul || v.reperes.map(r => r.ref).join() === reste[i].u.reperes.map(r => r.ref).join()))) i++; if (i < reste.length) { de.set(v, reste[i].u); k = i + 1; } else if (!connues.some(c => c === m || c.includes(m))) defauts.push({ id: v.id, code: 'texte', t: v.t }); }
   const present = new Set([...de.values()].map(u => u.id));
   for (const [i, v] of B.U.entries()) {
-    const u = de.get(v); if (!u) continue; for (const d of u.depend || []) if (!present.has(d.id)) defauts.push({ id: v.id, code: 'renvoi', t: v.t });
+    const u = de.get(v); if (!u) continue; for (const d of u.depend || []) if (d.type !== 'presentation' && !present.has(d.id)) defauts.push({ id: v.id, code: 'renvoi', t: v.t });
     // Ce qui précède doit être ce qui précédait, quand la phrase y renvoie
     const p = u.depend?.find(d => d.type === 'renvoi' || d.type === 'rang'); if (p && present.has(p.id)) { let j = i - 1; while (j >= 0 && (B.U[j].seul || !de.has(B.U[j]))) j--; if (j < 0 || de.get(B.U[j]).id !== p.id) defauts.push({ id: v.id, code: 'antecedent', t: v.t }); }
   }

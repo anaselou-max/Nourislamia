@@ -27,6 +27,8 @@ export const unFonds = () => (fonds ||= (async () => {
 // Une version d'essai est protégée : le serveur y entre avec le laissez-passer du lecteur, et seulement là
 export const laisserPasser = req => { if (process.env.VERCEL_ENV === 'preview') passe.cookie = /(?:^|;\s*)(_vercel_jwt=[\w.-]+)/.exec(req.headers.cookie || '')?.[1] || passe.cookie; };
 
+// Un repère tel que l'IA ou la page l'écrit, ramené à celui du livre : chiffres arabes, espaces et signes invisibles
+export const normaliser = ref => String(ref).replace(/[\s\u2066-\u2069\u200b-\u200f]/g, '').replace(/[\u0660-\u0669\u06f0-\u06f9]/g, c => c.charCodeAt(0) & 15).toLowerCase();
 const REF = /^(\d{1,3}):(\d{1,3})$/;
 export async function versetExiste(ref) { const m = REF.exec(ref); if (!m) return false; const s = (await lire('assets/coran/index.json')).sourates[m[1] - 1]; return !!s && m[2] >= 1 && +m[2] <= s.v; }
 // Un tafsir long se coupe : le début par défaut, ou l'endroit qui parle de la question. La coupe est toujours montrée par […].
@@ -53,11 +55,16 @@ export const fichesLivres = P => [...P].map(([k, p]) => `[[p:${k.replace('/', ':
 export async function connusLivres(s) {
   const r = await lire('assets/livres/registre.json'), { retires } = await lire('assets/livres/retraits.json'), P = new Map();
   const corpus = (await lire('assets/corpus/registre.json')).ouvrages;
-  for (const [, id, v] of s.matchAll(/\[\[p:([a-z]+):(\d+(?::\d+)?(?:~\d)?)\]\]/g)) if (corpus[id]?.connecte && corpus[id].niveaux.generation) { if (!retires.includes(id) && !retires.includes(`${id}/${v}`) && await (await unFonds()).trouver(id, v)) P.set(`${id}/${v}`, { nom: r.editions[id].t, ouvrage: true }); } else if (POUR_NOUR.includes(id) && !retires.includes(id) && !retires.includes(`${id}/${v}`) && await versetExiste(v)) P.set(`${id}/${v}`, { nom: r.editions[id].nom });
+  for (const [, id, v] of s.matchAll(/\[\[p:([a-z]+):([\w:~,-]{1,24})\]\]/g)) if (corpus[id]?.connecte && corpus[id].niveaux.generation) { if (!retires.includes(id) && !retires.includes(`${id}/${v}`) && !/^[cl]/.test(v) && (await (await unFonds()).trouver(id, v))?.exact) P.set(`${id}/${v}`, { nom: r.editions[id].t, ouvrage: true }); } else if (POUR_NOUR.includes(id) && !retires.includes(id) && !retires.includes(`${id}/${v}`) && await versetExiste(v)) P.set(`${id}/${v}`, { nom: r.editions[id].nom });
   return P;
 }
 const noms = new Map();
 export async function reference(k, p, lang) {
   const [id, v] = k.split('/'), c = N.disponible('mots', lang); if (!noms.has(c)) noms.set(c, lire(`contenus/${c}.json`).then(x => x.noms || {}, () => ({})));
-  const e = (await lire('assets/livres/registre.json')).editions[id], nom = lang === 'ar' ? e.ar : (await noms.get(c))[p.nom] || e.t; return `\u2068(${nom}, ${N.chiffres(lang, v.split('~')[0])})\u2069 (nour:${id}/${v})`;
+  const e = (await lire('assets/livres/registre.json')).editions[id], nom = lang === 'ar' ? e.ar : (await noms.get(c))[p.nom] || e.t; return `\u2068(${nom}, ${await place(e, v, lang)})\u2069 (nour:${id}/${v})`;
+}
+// « page » seulement si la transcription donne la page ; sinon « partie, passage », avec les mots déjà employés par le lecteur de livres
+async function place(e, v, lang) {
+  const m = /^(\d+):(n?)(\d+)/.exec(v); if (!e.k || !m) return N.chiffres(lang, v.split('~')[0]);
+  const u = await lire(`assets/livres/textes/${N.disponible('livres', lang)}.json`), s = N.dire(lang, e.pg && !m[2] ? u.tomePage : u.partie, { t: N.chiffres(lang, m[1]), n: N.chiffres(lang, m[3]) }); return /^[A-ZÀ-Þ][a-zß-ÿ]/.test(s) && lang !== 'de' ? s[0].toLowerCase() + s.slice(1) : s;
 }

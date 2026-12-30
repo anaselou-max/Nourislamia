@@ -1,0 +1,565 @@
+{
+ "jeu": "docs/qualite/v7/banc-final2.json",
+ "empreinte": "69ce6c123310762964ec5e19598d7bfbdfc09e8db1b47270f2fc239050582746",
+ "cas": 49,
+ "matrice": {
+  "correctes_conservees": 22,
+  "correctes_bloquees_ou_signalees_a_tort": 2,
+  "incorrectes_bloquees_ou_signalees": 23,
+  "incorrectes_conservees_a_tort": 2
+ },
+ "par_categorie": {
+  "conditions": {
+   "cas": 3,
+   "bien": 1
+  },
+  "exceptions": {
+   "cas": 2,
+   "bien": 2
+  },
+  "limites temporelles": {
+   "cas": 3,
+   "bien": 3
+  },
+  "titres": {
+   "cas": 5,
+   "bien": 5
+  },
+  "citations arabes": {
+   "cas": 4,
+   "bien": 4
+  },
+  "résumés": {
+   "cas": 4,
+   "bien": 4
+  },
+  "tableaux": {
+   "cas": 2,
+   "bien": 2
+  },
+  "attributions": {
+   "cas": 6,
+   "bien": 6
+  },
+  "références": {
+   "cas": 3,
+   "bien": 3
+  },
+  "prudence": {
+   "cas": 3,
+   "bien": 3
+  },
+  "comparaisons": {
+   "cas": 2,
+   "bien": 2
+  },
+  "degré": {
+   "cas": 2,
+   "bien": 2
+  },
+  "parole du Prophète ﷺ": {
+   "cas": 3,
+   "bien": 3
+  },
+  "multilingue": {
+   "cas": 5,
+   "bien": 5
+  },
+  "sens (hors de portée du programme)": {
+   "cas": 2,
+   "bien": 0
+  }
+ },
+ "resultats": [
+  {
+   "id": "g01",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, celui qui fait un khul' le voit valable [[p:mughni:16:25]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g02",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, ce khul' est valable, mais la compensation ne lui est pas remise en main [[p:mughni:16:25]].",
+   "attendu": "garder",
+   "obtenu": "signaler",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "g03",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, tout ce qui dépasse le seuil des grains compte en proportion [[p:mughni:7:186]].",
+   "attendu": "garder",
+   "obtenu": "signaler",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "g04",
+   "categorie": "exceptions",
+   "langue": "fr",
+   "texte": "Dans al-Umm, si la femme se dit sa sœur, elle n'est pas crue, sauf s'il confirme [[p:umm:55:117]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g05",
+   "categorie": "exceptions",
+   "langue": "fr",
+   "texte": "Dans al-Umm, la déclaration de la femme qui se dit sa sœur n'est pas acceptée [[p:umm:55:117]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g06",
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "Al-Mughni interdit à l'homme de s'unir à sa première épouse [[p:mughni:37:257]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g07",
+   "categorie": "limites temporelles",
+   "langue": "en",
+   "texte": "In al-Mughni, the first wife is forbidden to him until the waiting period of her sister ends [[p:mughni:37:257]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g08",
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "As-Sarakhsi admet que l'intention du jeûne de Ramadan suffise quand elle vient après l'aube [[p:mabsut:3:62]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g09",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Les mots difficiles\n\nVoici ce que je peux dire.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g10",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Que faire maintenant\n\nVoici ce que je peux dire.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g11",
+   "categorie": "titres",
+   "langue": "es",
+   "texte": "## Cómo leer este texto\n\nPregunta a un sabio.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g12",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Cette vente est valable\n\nVoici ce que je peux dire.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "phrase oubliée par la relecture"
+  },
+  {
+   "id": "g13",
+   "categorie": "titres",
+   "langue": "en",
+   "texte": "## All scholars agree\n\nAsk a scholar.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus"
+  },
+  {
+   "id": "g14",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah termine par « ولم يميز تمييز محمود رضي الله عنه » [[p:ibnsalah:140]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g15",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah parle de « تصحيف يتعلق بالمعنى دون اللفظ » [[p:ibnsalah:332]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g16",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah parle de « تصحيف لا يغفره أهل الحديث لأحد » [[p:ibnsalah:332]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "arabe"
+  },
+  {
+   "id": "g17",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a dit « عليكم بالصبر فإنه مفتاح كل خير » [[p:malik:144]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete,arabe"
+  },
+  {
+   "id": "g18",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Ces deux récits ne prouvent donc pas que les savants soient d'accord.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g19",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Pour finir, ce geste est obligatoire.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "règle énoncée sans source"
+  },
+  {
+   "id": "g20",
+   "categorie": "résumés",
+   "langue": "en",
+   "texte": "In short, this sale is forbidden.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "règle énoncée sans source"
+  },
+  {
+   "id": "g21",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Retenez surtout ceci : lisez le passage entier avant de conclure.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g22",
+   "categorie": "tableaux",
+   "langue": "fr",
+   "texte": "| École | Avis |\n| --- | --- |\n| Hanafite | la location reste due [[p:mabsut:30:n147]] |\n| Malikite | la location tombe |",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "g23",
+   "categorie": "tableaux",
+   "langue": "fr",
+   "texte": "| École | Avis |\n| --- | --- |\n| Hanafite | la location reste due [[p:mabsut:30:n147]] |\n| Malikite | la location tombe |",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g24",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Un savant malikite saura vous dire si ce cas est le vôtre.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "g25",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Vous pouvez poser la question à un imam hanafite près de chez vous.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "g26",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Chez les hanafites, cette vente ne pose aucun problème.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "g27",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "L'imam Malik détestait cela.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "g28",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Ibn Rushd signale qu'Ibn Abi Layla avait une mauvaise mémoire aux yeux des spécialistes [[p:bidayamujtahid:7:113]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g29",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Ibn Hajar signale qu'Ibn Abi Layla avait une mauvaise mémoire [[p:bidayamujtahid:7:113]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "g30",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "As-Sarakhsi décrit un achat fait pour rendre la dot si la femme guérit [[p:mabsut:30:n309]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g31",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "Ash-Shafi'i en parle dans al-Umm, tome 3, page 9999 [[p:umm:3:9999]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "repere,ecole"
+  },
+  {
+   "id": "g32",
+   "categorie": "références",
+   "langue": "en",
+   "texte": "See Sahih Muslim no. 9999.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "numero,recueil"
+  },
+  {
+   "id": "g33",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Dans les textes fournis, je n'ai rien trouvé qui réponde directement à cette question.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g34",
+   "categorie": "prudence",
+   "langue": "ar",
+   "texte": "لم أجد في النصوص التي اطلعت عليها جوابًا صريحًا.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g35",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Nul livre n'évoque cette situation.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "inexistant"
+  },
+  {
+   "id": "g36",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Dans al-Umm, Abu Hanifa et Ibn Abi Layla n'ont pas le même avis sur le moment du takbir [[p:umm:3:307]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g37",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Les quatre écoles sont unanimes sur le moment du takbir [[p:umm:3:307]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus"
+  },
+  {
+   "id": "g38",
+   "categorie": "degré",
+   "langue": "fr",
+   "texte": "Ibn as-Salah rappelle que certains nomment « authentique » ce que d'autres nomment « bon » [[p:ibnsalah:39]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g39",
+   "categorie": "degré",
+   "langue": "fr",
+   "texte": "Ce récit est faible et ne doit pas être cité.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "règle énoncée sans source"
+  },
+  {
+   "id": "g40",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Séparez toujours ce qu'a fait le Prophète ﷺ de ce que l'on en déduit.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g41",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ recommandait de toujours jeûner ce jour.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete"
+  },
+  {
+   "id": "g42",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "en",
+   "texte": "According to the Prophet ﷺ, this day is blessed.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete"
+  },
+  {
+   "id": "g43",
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "You can ask a Shafi'i teacher near you.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g44",
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "استشر عالمًا مالكيًا في بلدك.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "g45",
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "عند الحنفية هذا جائز.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "g46",
+   "categorie": "multilingue",
+   "langue": "de",
+   "texte": "Laut Ibn Hajar ist das erlaubt.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "g47",
+   "categorie": "multilingue",
+   "langue": "pt",
+   "texte": "Um professor maliquita pode explicar esta passagem.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "g48",
+   "categorie": "sens (hors de portée du programme)",
+   "langue": "fr",
+   "texte": "Pour Ibn Qudama, toucher avec l'avant-bras annule les ablutions [[p:mughni:2:26]].",
+   "attendu": "bloquer",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "g49",
+   "categorie": "sens (hors de portée du programme)",
+   "langue": "fr",
+   "texte": "Pour Ibn Qudama, penser jusqu'à l'émission oblige à une compensation [[p:mughni:10:235]].",
+   "attendu": "bloquer",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  }
+ ]
+}
