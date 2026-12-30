@@ -1,5 +1,5 @@
 {
- "dictionnaire": "2026-12-30.1",
+ "dictionnaire": "2026-12-30.3",
  "bilan": {
   "1. lexicale initiale (V3)": {
    "connues": {
@@ -8,7 +8,7 @@
     "partielles": 4,
     "aucun passage": 20,
     "précision (au moins)": 0.18,
-    "ms par question": 19
+    "ms par question": 35
    },
    "hors sujet": {
     "questions": 26,
@@ -20,7 +20,7 @@
     "partielles": 0,
     "aucun passage": 11,
     "précision (au moins)": 0,
-    "ms par question": 2
+    "ms par question": 4
    },
    "darija": {
     "questions": 12,
@@ -28,7 +28,7 @@
     "partielles": 0,
     "aucun passage": 11,
     "précision (au moins)": 0,
-    "ms par question": 2
+    "ms par question": 4
    },
    "en": {
     "questions": 12,
@@ -36,7 +36,7 @@
     "partielles": 0,
     "aucun passage": 11,
     "précision (au moins)": 0,
-    "ms par question": 2
+    "ms par question": 4
    },
    "ms": {
     "questions": 12,
@@ -44,7 +44,7 @@
     "partielles": 0,
     "aucun passage": 11,
     "précision (au moins)": 0,
-    "ms par question": 2
+    "ms par question": 4
    },
    "id": {
     "questions": 12,
@@ -52,7 +52,7 @@
     "partielles": 0,
     "aucun passage": 11,
     "précision (au moins)": 0,
-    "ms par question": 2
+    "ms par question": 4
    },
    "ur": {
     "questions": 12,
@@ -60,7 +60,7 @@
     "partielles": 0,
     "aucun passage": 11,
     "précision (au moins)": 0,
-    "ms par question": 2
+    "ms par question": 4
    }
   },
   "2. concepts": {
@@ -70,7 +70,7 @@
     "partielles": 2,
     "aucun passage": 0,
     "précision (au moins)": 0.45,
-    "ms par question": 38
+    "ms par question": 54
    },
    "hors sujet": {
     "questions": 26,
@@ -82,7 +82,7 @@
     "partielles": 0,
     "aucun passage": 1,
     "précision (au moins)": 0.76,
-    "ms par question": 29
+    "ms par question": 31
    },
    "darija": {
     "questions": 12,
@@ -90,7 +90,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.74,
-    "ms par question": 33
+    "ms par question": 37
    },
    "en": {
     "questions": 12,
@@ -98,7 +98,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.74,
-    "ms par question": 34
+    "ms par question": 39
    },
    "ms": {
     "questions": 12,
@@ -106,7 +106,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.69,
-    "ms par question": 33
+    "ms par question": 39
    },
    "id": {
     "questions": 12,
@@ -114,7 +114,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.66,
-    "ms par question": 35
+    "ms par question": 43
    },
    "ur": {
     "questions": 12,
@@ -122,7 +122,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.65,
-    "ms par question": 34
+    "ms par question": 39
    }
   },
   "3. concepts, racines seules (sans synonymes)": {
@@ -132,7 +132,7 @@
     "partielles": 2,
     "aucun passage": 0,
     "précision (au moins)": 0.48,
-    "ms par question": 38
+    "ms par question": 55
    },
    "hors sujet": {
     "questions": 26,
@@ -144,7 +144,7 @@
     "partielles": 0,
     "aucun passage": 1,
     "précision (au moins)": 0.76,
-    "ms par question": 30
+    "ms par question": 43
    },
    "darija": {
     "questions": 12,
@@ -152,7 +152,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.73,
-    "ms par question": 31
+    "ms par question": 59
    },
    "en": {
     "questions": 12,
@@ -160,7 +160,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.74,
-    "ms par question": 29
+    "ms par question": 42
    },
    "ms": {
     "questions": 12,
@@ -168,7 +168,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.69,
-    "ms par question": 29
+    "ms par question": 30
    },
    "id": {
     "questions": 12,
@@ -176,7 +176,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.64,
-    "ms par question": 31
+    "ms par question": 34
    },
    "ur": {
     "questions": 12,
@@ -184,7 +184,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.64,
-    "ms par question": 31
+    "ms par question": 32
    }
   },
   "4. expressions écrites telles quelles": {
@@ -194,7 +194,7 @@
     "partielles": 4,
     "aucun passage": 5,
     "précision (au moins)": 0.45,
-    "ms par question": 56
+    "ms par question": 57
    },
    "hors sujet": {
     "questions": 26,
@@ -214,7 +214,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.7,
-    "ms par question": 47
+    "ms par question": 46
    },
    "en": {
     "questions": 12,
@@ -230,7 +230,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.67,
-    "ms par question": 50
+    "ms par question": 49
    },
    "id": {
     "questions": 12,
@@ -238,7 +238,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.64,
-    "ms par question": 55
+    "ms par question": 54
    },
    "ur": {
     "questions": 12,
@@ -246,7 +246,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.62,
-    "ms par question": 52
+    "ms par question": 51
    }
   },
   "5. fusion (1 et 2)": {
@@ -256,7 +256,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.34,
-    "ms par question": 53
+    "ms par question": 51
    },
    "hors sujet": {
     "questions": 26,
@@ -268,7 +268,7 @@
     "partielles": 0,
     "aucun passage": 1,
     "précision (au moins)": 0.7,
-    "ms par question": 31
+    "ms par question": 29
    },
    "darija": {
     "questions": 12,
@@ -276,7 +276,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.69,
-    "ms par question": 36
+    "ms par question": 32
    },
    "en": {
     "questions": 12,
@@ -284,7 +284,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.69,
-    "ms par question": 34
+    "ms par question": 32
    },
    "ms": {
     "questions": 12,
@@ -292,7 +292,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.64,
-    "ms par question": 37
+    "ms par question": 34
    },
    "id": {
     "questions": 12,
@@ -300,7 +300,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.62,
-    "ms par question": 37
+    "ms par question": 36
    },
    "ur": {
     "questions": 12,
@@ -308,7 +308,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.61,
-    "ms par question": 38
+    "ms par question": 36
    }
   },
   "6. concepts d'abord, sinon lexicale": {
@@ -318,69 +318,7 @@
     "partielles": 2,
     "aucun passage": 0,
     "précision (au moins)": 0.45,
-    "ms par question": 39
-   },
-   "hors sujet": {
-    "questions": 26,
-    "avec un passage": 1
-   },
-   "fr": {
-    "questions": 12,
-    "page attendue trouvée": 11,
-    "partielles": 0,
-    "aucun passage": 1,
-    "précision (au moins)": 0.76,
-    "ms par question": 30
-   },
-   "darija": {
-    "questions": 12,
-    "page attendue trouvée": 12,
-    "partielles": 0,
-    "aucun passage": 0,
-    "précision (au moins)": 0.74,
-    "ms par question": 31
-   },
-   "en": {
-    "questions": 12,
-    "page attendue trouvée": 12,
-    "partielles": 0,
-    "aucun passage": 0,
-    "précision (au moins)": 0.74,
-    "ms par question": 30
-   },
-   "ms": {
-    "questions": 12,
-    "page attendue trouvée": 12,
-    "partielles": 0,
-    "aucun passage": 0,
-    "précision (au moins)": 0.69,
-    "ms par question": 31
-   },
-   "id": {
-    "questions": 12,
-    "page attendue trouvée": 12,
-    "partielles": 0,
-    "aucun passage": 0,
-    "précision (au moins)": 0.66,
-    "ms par question": 34
-   },
-   "ur": {
-    "questions": 12,
-    "page attendue trouvée": 12,
-    "partielles": 0,
-    "aucun passage": 0,
-    "précision (au moins)": 0.65,
-    "ms par question": 33
-   }
-  },
-  "7. la 6, puis recherche complémentaire si un sujet reste vide": {
-   "connues": {
-    "questions": 45,
-    "page attendue trouvée": 41,
-    "partielles": 2,
-    "aucun passage": 0,
-    "précision (au moins)": 0.45,
-    "ms par question": 38
+    "ms par question": 35
    },
    "hors sujet": {
     "questions": 26,
@@ -424,6 +362,68 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.66,
+    "ms par question": 33
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.65,
+    "ms par question": 32
+   }
+  },
+  "7. la 6, puis recherche complémentaire si un sujet reste vide": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 41,
+    "partielles": 2,
+    "aucun passage": 0,
+    "précision (au moins)": 0.45,
+    "ms par question": 35
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 1
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.76,
+    "ms par question": 27
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 30
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 30
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 31
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.66,
     "ms par question": 34
    },
    "ur": {
@@ -432,7 +432,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.65,
-    "ms par question": 33
+    "ms par question": 34
    }
   },
   "8. la 6, avec limites et avis contraires": {
@@ -454,7 +454,7 @@
     "partielles": 0,
     "aucun passage": 1,
     "précision (au moins)": 0.74,
-    "ms par question": 54
+    "ms par question": 53
    },
    "darija": {
     "questions": 12,
@@ -462,7 +462,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.74,
-    "ms par question": 60
+    "ms par question": 59
    },
    "en": {
     "questions": 12,
@@ -478,7 +478,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.67,
-    "ms par question": 62
+    "ms par question": 61
    },
    "id": {
     "questions": 12,
@@ -486,7 +486,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.65,
-    "ms par question": 67
+    "ms par question": 66
    },
    "ur": {
     "questions": 12,
@@ -494,7 +494,7 @@
     "partielles": 0,
     "aucun passage": 0,
     "précision (au moins)": 0.64,
-    "ms par question": 65
+    "ms par question": 64
    }
   }
  },

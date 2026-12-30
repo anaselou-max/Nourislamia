@@ -29,3 +29,7 @@ test('R02 : le voyageur de six jours garde la page sur la durée du séjour, ave
   for (const plan of [{}, de('R02').plan]) { const D = await M.documenter({ question: de('R02').question, plan }); for (const k of ['2:116', '2:137', '5:25']) assert.ok(D.passages.has('bidayamujtahid/' + k), k); }
   assert.ok((await M.documenter({ question: de('R04').question, plan: de('R04').plan })).passages.has('bidayamujtahid/5:37'));
 });
+test('R12 : la question garde ses deux sujets, boire debout et la méthode face à deux hadiths opposés', async () => {
+  const { questions } = JSON.parse(readFileSync('docs/qualite/v3/2d/essai-2d.json')), q = questions.find(q => q.id === 'R12');
+  for (const plan of [{}, q.plan]) { const P = [...(await M.documenter({ question: q.question, plan })).passages.keys()]; assert.ok(P.includes('malik/1686'), 'Compagnons'); assert.ok(P.some(k => k === 'nukhba/6' || /^ibnsalah\/33[34]$/.test(k)), 'méthode : ' + P); }
+});

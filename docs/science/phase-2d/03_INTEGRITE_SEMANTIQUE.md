@@ -37,3 +37,14 @@ Une traduction qui perd un repère, une personne, une école ou une négation n'
 ## Limite principale
 
 Le programme ne comprend pas le texte : il suit des liens et des signes. Le chiffre à retenir est celui des phrases qu'il n'avait jamais vues, dans `05_TESTS_DES_CONTRESENS.md`.
+
+## Ajouté après les six essais
+
+- Un savant, une école ou un recueil nommé dans le passage cité n'est plus refusé.
+- Une phrase sans repère est acceptée si le second lecteur montre, mot pour mot, une source de la réponse qui nomme la même personne.
+- « Insuffisamment documentée » n'est plus lue comme un avis de l'école.
+- « Il n'y a pas accord » peut se prouver par une divergence. « Aucun savant ne conteste » reste refusé.
+- Un tableau dont toutes les lignes partent disparaît avec son titre.
+- Une réponse dont le cœur est retiré est signalée comme défaut important.
+
+Chaque règle a son test, avec la vraie phrase et une phrase fausse voisine. **Aucune n'a été essayée avec la vraie IA.**

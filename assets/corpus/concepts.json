@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.2",
+ "version": "2026-12-30.3",
  "statut": "écrit par IA, à relire par une personne qualifiée",
  "note": "Sert seulement à trouver un passage. Deux mots réunis ici ne sont pas déclarés équivalents en droit ni en science du hadith. « preuves » : pages où le programme a trouvé la forme écrite ; vide : forme non retrouvée.",
  "concepts": [
@@ -8849,11 +8849,15 @@
    "francais": [
     "se contredisent",
     "contradictoires",
-    "deux hadiths opposes"
+    "deux hadiths opposes",
+    "contradiction",
+    "contradictions",
+    "s opposent"
    ],
    "anglais": [
     "contradict",
-    "contradictory"
+    "contradictory",
+    "contradiction"
    ],
    "darija": [
     "متناقض"

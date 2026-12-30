@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1",
+ "version": "2026-12-30.2",
  "statut": "Prototype local. Relations écrites par IA d'après les passages cités, à relire par une personne qualifiée. Le programme contrôle que les mots cités sont bien dans le passage ; il ne contrôle pas que la relation est bien comprise.",
  "noeuds": [
   {"id": "ouvrage:bidaya", "type": "ouvrage", "nom": "Bidayat al-Mujtahid", "edition": "bidayamujtahid"},
@@ -19,7 +19,7 @@
   {"id": "personne:ibnumar", "type": "compagnon", "nom": "Ibn 'Umar", "autres": ["'Abd Allah ibn 'Umar", "Ibn Omar"]},
   {"id": "personne:aisha", "type": "compagnon", "nom": "'A'isha", "autres": ["Aïcha", "Aisha"]},
   {"id": "personne:abuhurayra", "type": "compagnon", "nom": "Abu Hurayra", "autres": ["Abou Hourayra"]},
-  {"id": "recit:prosternation", "type": "hadith", "nom": "le Prophète ﷺ touchait 'A'isha pendant la prosternation", "signes": ["prosternation", "prosternait", "sujud"], "nature": "acte du Prophète ﷺ"},
+  {"id": "recit:prosternation", "type": "hadith", "nom": "le Prophète ﷺ touchait 'A'isha pendant la prosternation", "signes": ["prosternation", "prosternait", "se prosterner", "sujud"], "nature": "acte du Prophète ﷺ"},
   {"id": "recit:baiser", "type": "hadith", "nom": "le Prophète ﷺ embrassa une de ses épouses puis pria sans refaire ses ablutions", "signes": ["baiser", "embrass"], "nature": "acte du Prophète ﷺ"},
   {"id": "recit:jeuneur-oubli", "type": "hadith", "nom": "celui qui oublie, mange ou boit en jeûnant, qu'il termine son jeûne", "signes": ["termine son jeûne", "Allah qui l'a nourri", "achève son jeûne"], "nature": "parole du Prophète ﷺ"},
   {"id": "recit:interdit-debout", "type": "hadith", "nom": "que personne ne boive debout", "signes": ["que personne ne boive debout", "interdit de boire debout", "interdiction de boire debout"], "nature": "parole du Prophète ﷺ"},

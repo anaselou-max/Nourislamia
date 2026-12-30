@@ -1,6 +1,6 @@
 {
  "note": "Réponses réelles des phases 2C et 2D. Une alerte n’est pas une faute prouvée.",
- "reponses": [
+ "premier_passage": [
   {
    "phase": "2C",
    "id": "R04",
@@ -78,6 +78,64 @@
      "sujet": "recit:baiser"
     }
    ]
+  },
+  {
+   "phase": "2D",
+   "id": "R12",
+   "phrases_reconnues": 1,
+   "conformes": 3,
+   "alertes": []
+  }
+ ],
+ "apres_retouches": [
+  {
+   "phase": "2C",
+   "id": "R04",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2C",
+   "id": "R07",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2C",
+   "id": "R10",
+   "phrases_reconnues": 3,
+   "conformes": 2,
+   "alertes": [
+    {
+     "phrase": "Ce récit a été jugé faible par les savants du Hedjaz et authentique par ceux de Koufa, et Ibn 'Abd al-Barr penchait pour son authenticité.",
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « le Prophète ﷺ touchait 'A'isha pendant la prosternation » dans le graphe",
+     "sujet": "recit:prosternation"
+    }
+   ]
+  },
+  {
+   "phase": "2C",
+   "id": "R12",
+   "phrases_reconnues": 1,
+   "conformes": 3,
+   "alertes": []
+  },
+  {
+   "phase": "2D",
+   "id": "R04",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2D",
+   "id": "R10",
+   "phrases_reconnues": 1,
+   "conformes": 1,
+   "alertes": []
   },
   {
    "phase": "2D",
