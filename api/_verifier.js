@@ -6,6 +6,7 @@ import { structure, objet, CHAINE, LISTE } from './_ia.js';
 import { recueil, verset, motsDuCoran, motsDuRecueil, nu } from './_imam.js';
 import { arabeConnu } from './_preuves.js';
 import * as X from './_lexique.js';
+import { lier, suites, precisions, controleFinal, comparerTextes } from './_integrite.js';
 const { voit, plat } = X;
 
 export const STATUTS = { direct: 'DIRECTEMENT JUSTIFIÉE', partiel: 'PARTIELLEMENT JUSTIFIÉE', interpretation: 'INTERPRÉTATION DOCUMENTÉE', divergence: 'DIVERGENCE DOCUMENTÉE', insuffisant: 'PREUVE INSUFFISANTE', contradictoire: 'CONTRADICTOIRE', inverifiable: 'NON VÉRIFIABLE' };
@@ -144,7 +145,7 @@ export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passag
     const liste = /^\s*(?:[-*•>|]|\d+[.)])/.test(u.ligne); let j = i - 1; while (j >= 0 && (U[j].l === u.l || (liste && /^\s*(?:[-*•>|]|\d+[.)])/.test(lignes[U[j].l])))) j--;      // la ligne qui annonce celle-ci, par-dessus sa liste
     const avant = !u.titre && U[j] && !U[j].seul && /[:：]\s*[*_]*\s*$/.test(U[j].t) ? U[j].t : ''; u.annonce = avant; u.prudent = liste && !!avant && voit(X.LIMITE, avant);
     // « Il mentionne aussi… » : l'auteur est celui de la phrase d'avant
-    { let j = i - 1; while (j >= 0 && U[j].seul) j--; const n = nomsDans(X.NOMS, u.t.replace(REPERES, ' ')); u.nomme = n.length || !U[j] || U[j].titre || U[j].section !== u.section || !renvoie(u.t) ? n : U[j].nomme || []; }
+    { let j = i - 1; while (j >= 0 && U[j].seul) j--; const n = nomsDans(X.NOMS, u.t.replace(REPERES, ' ')); u.nomme = n.length || !U[j] || U[j].titre || U[j].section !== u.section || !renvoie(u.t, lang) ? n : U[j].nomme || []; }
     // « **Le récit selon lequel…** », seul sur sa ligne, puis « Je ne l'ai pas trouvé » : un intitulé, pas une affirmation
     if (/^\s*\*\*[^*]+\*\*\s*$/.test(u.ligne) && !u.reperes.length && U[i + 1] && !U[i + 1].seul && !U[i + 1].titre && voit(X.LIMITE, U[i + 1].t)) u.prudent = true;
     // « Ibn as-Salah distingue deux sortes : » se prouve par la liste qu'elle ouvre
@@ -154,13 +155,13 @@ export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passag
   const C = { lang, question, sources, exempte, sensible }; for (const u of U) u.fautes = await fautesDe(u, C);
   // Le sens d'un hadith refusé part avec lui
   U.forEach((u, i) => { const p = U[i - 1]; if (u.etiquette && p && p.seul && p.fautes.length && !p.reperes.some(r => sources.has(cleRepere(r)))) for (const v of U) if (v.l === u.l && !v.fautes.length) v.fautes.push({ code: 'suite', detail: '' }); });
-  return { lignes, U, sources, exempte, aucune, lang };
+  return lier({ lignes, U, sources, exempte, aucune, lang }, renvoie);
 }
 
 // ── RETIRER ── enlève les phrases refusées, et tout ce qui n'a plus de sens sans elles
 // Une phrase qui commence par « Ce récit », « Il », « هذا »… parle de la précédente. Si la précédente part, elle se mettrait à parler d'autre chose :
 // dans deux des essais réels du 29/12/2026 (R10 et R12), un degré et un « je ne l'ai pas trouvé » ont ainsi changé de hadith.
-const RENVOI = new RegExp('^(?:' + [
+const RENVOIS = [
   "(?:mais |or |et |donc |ainsi,? |cependant,? |toutefois,? )?(?:ce(?:tte|t|s|ci|la)? |cela |c'est |celui-ci|celle-ci|ceux-ci|celles-ci|il |elle |ils |elles |son |sa |ses |leurs? |les deux |tous deux |je ne (?:l'|les? |la )|je n'ai pas (?:trouve|pu verifier) ces?)",
   '(?:but |and |so |however,? )?(?:th(?:is|at|ese|ose) |it |its |he |she |they |his |her |their |both |i (?:did|do|could|have)(?: not|n.t) (?:find|found|verify|verified) (?:it|this|these|them))',
   '(?:pero |y |sin embargo,? )?(?:est[aeo]s? |es[aeo]s? |ell[ao]s? |dich[ao]s? |ambos |no l[ao]s? )', '(?:mas |e |porem,? )?(?:est[ae]s? |ess[ae]s? |iss?t?o |el[ea]s? |ambos |nao [ao]s? )',
@@ -168,24 +169,30 @@ const RENVOI = new RegExp('^(?:' + [
   '(?:но |и |однако )?(?:это |этот |эта |эти |этого |он |она |они |оба )', '(?:aber |und |doch )?(?:dies(?:e[rsnm]?)? |das |er |sie |es |beide )', '(?:maar |en |echter )?(?:dit |dat |deze |die |hij |zij |ze |het |beide )', '(?:ma |e |pero )?(?:quest[aeio] |quell[aeio] |egli |ella |essi |esso |essa |entrambi |non l)',
   '(?:و|ف|لكن |ولكن )?(?:هذا|هذه|هذان|هاتان|هولاء|ذلك|تلك|هو |هي |هما |هم |كلاهما|وهو |وهي |لم اجده|لم اجدها|لم اعثر علي(?:ه|ها)(?: |$)|لم اقف علي(?:ه|ها)(?: |$))', '(?:لیکن |ليكن |اور )?(?:یہ|يه |اس |ان |وہ|وه |دونوں|اين |آن |او |انها |هر دو)',
   '(?:কিন্তু |এবং )?(?:এটি|এটা|এই|এগুলো|তিনি|তারা|উভয়)', '(?:लेकिन |और )?(?:यह|ये|इस|इन|वह|वे|दोनों)', '(?:但|但是|然而)?(?:这|這|该|該|此|它|他|她|两者|兩者)'
-].map(x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/'/g, '')).join('|') + ')', 'u');
-const renvoie = s => { const p = plat(s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_>]/g, '')).replace(/[’‘ʼ']/g, '').trim() + ' '; return RENVOI.test(p); };
-export function retirer(A, ids) {
+].map(x => new RegExp('^(?:' + x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/'/g, '') + ')', 'u'));
+const RANGEE = Object.fromEntries(['fr', 'en', 'es', 'pt', 'id ms', 'tr', 'sw', 'ha', 'ru', 'de', 'nl', 'it', 'ar', 'ur fa', 'bn', 'hi', 'zh-Hans zh-Hant'].flatMap((l, i) => l.split(' ').map(k => [k, RENVOIS[i]])));
+// La langue compte : « il » est un article en italien, « o » en portugais, « él » n'est pas « el »
+const renvoie = (s, lang) => { const brut = s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_>]/g, ''), p = plat(brut).replace(/[’‘ʼ']/g, '').trim() + ' '; return (RANGEE[lang] ? RANGEE[lang].test(p) : RENVOIS.some(r => r.test(p))) || (lang === 'es' && /^\s*(?:É|é|E\u0301|e\u0301)l\s/.test(brut)); };
+// note : ce que l'app dit à l'endroit où une exception, une condition ou un point annoncé a dû partir
+export function retirer(A, ids, { note = '' } = {}) {
+  if (A.U.some(u => !u.depend)) lier(A, renvoie); const reecrites = new Map(), dit = u => reecrites.get(u.id) || u.t;
   const parti = new Set(ids), vide = new Set(), fermee = new Set(), lignes = [...A.lignes];
   const annonce = l => /[:：]\s*[*_]*\s*$/.test(l), suivante = k => { for (let j = k + 1; j < lignes.length; j++) if (A.lignes[j].trim()) return j; return -1; };
   for (let change = true; change;) {
     change = false;
     for (let k = 0; k < A.lignes.length; k++) {
       const U = A.U.filter(u => u.l === k); if (!U.length || !U.some(u => parti.has(u.id))) continue; const reste = U.filter(u => !parti.has(u.id));
-      lignes[k] = reste.length ? A.lignes[k].slice(0, U[0].a) + reste.map(u => u.t.trim()).join(' ') : ''; if (!reste.length) vide.add(k);
+      lignes[k] = reste.length ? A.lignes[k].slice(0, U[0].a) + reste.map(u => dit(u).trim()).join(' ') : ''; if (!reste.length) vide.add(k);
     }
     // Un verset ou un hadith dont toutes les phrases sont parties ne prouve plus rien : il part avec elles
     for (const u of A.U) if (u.seul && !parti.has(u.id) && u.portee) { const k = u.reperes.map(cleRepere), l = A.U.filter(v => !v.seul && !v.titre && v.portee?.some(x => k.includes(x)) && Math.abs(v.l - u.l) <= 4); if (l.length && l.every(v => parti.has(v.id))) { parti.add(u.id); change = true; } }
-    // Une phrase qui renvoie à celle d'avant ne survit pas à son départ. Un verset ou un hadith posé entre les deux ne change rien : le renvoi viserait alors ce hadith-là.
-    for (const [i, u] of A.U.entries()) if (!parti.has(u.id) && !u.seul && !u.titre && !u.etiquette) {
-      let j = i - 1; while (j >= 0 && A.U[j].seul) j--; const p = A.U[j];
-      if (p && !p.titre && !p.etiquette && p.section === u.section && parti.has(p.id) && renvoie(u.t)) { parti.add(u.id); change = true; }
+    // Toutes les phrases qui annonçaient ce verset ou ce hadith sont parties, et rien ensuite ne s'appuie sur lui : il prouverait autre chose
+    for (const [i, u] of A.U.entries()) if (u.seul && !parti.has(u.id)) {
+      let j = i - 1; while (j >= 0 && A.U[j].seul) j--; const p = A.U[j], k = u.reperes.map(cleRepere); if (!p || p.titre || !parti.has(p.id)) continue; const bloc = A.U.filter(v => v.l === p.l && !v.seul); if (!bloc.every(v => parti.has(v.id))) continue;
+      if (!A.U.some(v => !parti.has(v.id) && !v.seul && (v.reperes.some(r => k.includes(cleRepere(r))) || k.includes(v.source) || (v.id > u.id && v.l <= u.l + 2 && (v.etiquette || renvoie(v.t, A.lang)))))) { parti.add(u.id); change = true; }
     }
+    // Une phrase qui renvoie à une autre, la borne, la compare ou en conclut ne survit pas à son départ (api/_integrite.js). Un verset ou un hadith posé entre les deux ne change rien : le renvoi viserait alors ce hadith-là.
+    { const s = suites(A, parti); if (s.change) change = true; for (const [i, t] of s.reecrites) if (reecrites.get(i) !== t) { reecrites.set(i, t); parti.size && (change = true); } }
     // Le sens d'un hadith est refusé : l'arabe seul, sans traduction, ne part pas au lecteur, sauf si une phrase gardée cite ce hadith elle-même
     for (const [i, u] of A.U.entries()) if (u.etiquette && parti.has(u.id) && A.lang !== 'ar') { const h = A.U[i - 1]; if (h?.seul && !parti.has(h.id)) { const k = h.reperes.filter(r => r.k === 'h').map(cleRepere); if (k.length && !A.U.some(v => v !== h && !parti.has(v.id) && v.reperes.some(r => k.includes(cleRepere(r))))) { parti.add(h.id); change = true; } } }
     // Une annonce (« … : ») dont la suite est partie, un titre sans rien dessous
@@ -198,7 +205,20 @@ export function retirer(A, ids) {
   // Un gras ouvert dans une phrase partie ne met pas en gras tout le reste
   const gras = (l, k) => (l !== A.lignes[k] && (l.match(/\*\*/g) || []).length % 2 ? l.replace(/\*\*(?!.*\*\*)/, '') : l);
   for (const k of fermee) if (!vide.has(k)) lignes[k] = lignes[k].replace(/\s*[:：](\s*[*_]*\s*)$/, (x, f) => (/[\u3000-\u9fff]/.test(lignes[k]) ? '。' : '.') + f.trim());      // cette annonce porte sa propre preuve : elle reste, en phrase finie
-  return { texte: lignes.map(gras).filter((l, k) => !vide.has(k)).join('\n').replace(/\n{3,}/g, '\n\n').trim(), retirees: parti.size };
+  const manques = note ? precisions(A, parti) : [], ici = l => { if (annonce(A.lignes[l])) for (let j = suivante(l); j >= 0 && A.U.some(u => u.l === j && u.seul && !parti.has(u.id)); j = suivante(j)) l = j; return l; };
+  for (const l of new Set(manques.map(u => ici(u.l)))) if (!vide.has(l)) lignes[l] = /^\s*(?:[-*•|]|\d+[.)])\s/.test(A.lignes[l]) || A.U.some(u => u.l === l && u.seul) ? `${lignes[l]}\n\n${note}\n` : `${lignes[l]} ${note}`;
+  return { texte: lignes.map(gras).filter((l, k) => !vide.has(k)).join('\n').replace(/\n{3,}/g, '\n\n').trim(), retirees: parti.size, parti: [...parti], reecrites: reecrites.size, incomplets: manques.length };
+}
+// Retire, puis relit le résultat comme un texte neuf : tout ce qui y a changé de sens part aussi. Après trois tours, un texte encore incohérent n'est pas publié.
+export async function publier(A, ids, C = {}, { programme = true } = {}) {
+  const L = (await textes(C.lang)).livre, note = L.incomplet || '', journal = []; let l = [...ids], r = { texte: A.lignes.join('\n').trim(), retirees: 0, parti: [], reecrites: 0, incomplets: 0 };
+  for (let tour = 0; tour < 4; tour++) {
+    if (l.length) r = retirer(A, l, { note }); const reec = A.U.filter(u => !r.parti.includes(u.id)), B = await analyser(r.texte, C), d = l.length ? controleFinal(A, B, [note, L.points, L.sansPreuve, ...(r.reecrites ? reec.map(u => u.t.slice(u.t.search(/[\s,،，]/) + 1)) : [])]) : [];
+    if (programme) for (const u of B.U) if (u.fautes.length) d.push({ id: u.id, code: 'programme', t: u.t });
+    if (!d.length) break; journal.push(...d.map(({ code, t }) => ({ code, t }))); const plus = A.U.filter(u => !r.parti.includes(u.id) && d.some(x => u.t.trim() === x.t.trim() || u.t.includes(x.t.trim()) || x.t.includes(u.t.trim()))).map(u => u.id);
+    if (!plus.length || tour === 3) { r = { ...r, texte: '', retirees: A.U.length }; break; } l = [...new Set([...l, ...r.parti, ...plus])];
+  }
+  return { ...r, texte: r.retirees ? await direLimite(r.texte, C.lang) : r.texte, defauts: journal };
 }
 // Le contrôle par programme seul, sans IA : rend un texte où plus aucune phrase refusée ne reste, et la limite dite au lecteur
 export async function nettoyer(texte, C = {}) {

@@ -1,5 +1,5 @@
 {
-  "livre": {"lire": "Lire dans le livre", "sansPreuve": "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque.", "points": "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés.", "savant": "Cette réponse aide à comprendre ; elle ne tranche pas ta situation. Expose les faits à un savant compétent."},
+  "livre": {"lire": "Lire dans le livre", "sansPreuve": "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque.", "points": "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés.", "incomplet": "Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet.", "savant": "Cette réponse aide à comprendre ; elle ne tranche pas ta situation. Expose les faits à un savant compétent."},
  "etapes": {"analyse": "Analyse de la question", "sources": "Recherche dans les sources", "preparation": "Préparation de la réponse", "verification": "Vérification des références"},
  "new": "Nouvelle conversation",
  "langL": "Langue",

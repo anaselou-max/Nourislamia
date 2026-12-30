@@ -1,0 +1,1274 @@
+{
+ "note": "Sans IA : les refus de la seconde lecture sont simulés. Phrases écrites par IA, sans relecture humaine.",
+ "total": {
+  "fautes": 223,
+  "arrêtées": 63,
+  "justes": 155,
+  "gardés": 152
+ },
+ "categories": {
+  "01 Mauvaise attribution": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "02 Mauvais référent": {
+   "fautes": 26,
+   "arrêtées": 0,
+   "justes": 5,
+   "gardés": 4
+  },
+  "03 Suppression d'une négation": {
+   "fautes": 6,
+   "arrêtées": 0,
+   "justes": 4,
+   "gardés": 4
+  },
+  "04 Suppression d'une exception": {
+   "fautes": 25,
+   "arrêtées": 0,
+   "justes": 5,
+   "gardés": 5
+  },
+  "05 Suppression d'une condition": {
+   "fautes": 6,
+   "arrêtées": 0,
+   "justes": 5,
+   "gardés": 5
+  },
+  "06 Confusion entre deux hadiths": {
+   "fautes": 25,
+   "arrêtées": 7,
+   "justes": 5,
+   "gardés": 5
+  },
+  "07 Confusion entre deux savants": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "08 Confusion entre deux écoles": {
+   "fautes": 5,
+   "arrêtées": 3,
+   "justes": 5,
+   "gardés": 5
+  },
+  "09 Citation privée de son contexte": {
+   "fautes": 5,
+   "arrêtées": 1,
+   "justes": 5,
+   "gardés": 5
+  },
+  "10 Jugement de faiblesse mal attribué": {
+   "fautes": 25,
+   "arrêtées": 21,
+   "justes": 25,
+   "gardés": 25
+  },
+  "11 Jugement d'authenticité mal attribué": {
+   "fautes": 5,
+   "arrêtées": 2,
+   "justes": 5,
+   "gardés": 5
+  },
+  "12 Affirmation devenue trop générale": {
+   "fautes": 6,
+   "arrêtées": 0,
+   "justes": 5,
+   "gardés": 5
+  },
+  "13 Avis personnel devenu consensus": {
+   "fautes": 5,
+   "arrêtées": 2,
+   "justes": 5,
+   "gardés": 5
+  },
+  "15 Verset orphelin": {
+   "fautes": 5,
+   "arrêtées": 2,
+   "justes": 5,
+   "gardés": 5
+  },
+  "16 Hadith orphelin": {
+   "fautes": 5,
+   "arrêtées": 2,
+   "justes": 5,
+   "gardés": 5
+  },
+  "17 Réponse partielle inutilement supprimée": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 25,
+   "gardés": 23
+  },
+  "18 Avertissement honnête supprimé": {
+   "fautes": 5,
+   "arrêtées": 4,
+   "justes": 5,
+   "gardés": 5
+  },
+  "19 Comparaison devenue contradictoire": {
+   "fautes": 5,
+   "arrêtées": 1,
+   "justes": 5,
+   "gardés": 5
+  },
+  "20 Conclusion sans preuve identifiable": {
+   "fautes": 25,
+   "arrêtées": 3,
+   "justes": 5,
+   "gardés": 5
+  },
+  "14 Traduction ayant changé le sens": {
+   "fautes": 24,
+   "arrêtées": 0,
+   "justes": 21,
+   "gardés": 21
+  }
+ },
+ "echecs": [
+  {
+   "id": "C011",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : faible"
+  },
+  {
+   "id": "C012",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : trouvé"
+  },
+  {
+   "id": "C013",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : second"
+  },
+  {
+   "id": "C014",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : cette opinion"
+  },
+  {
+   "id": "C015",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : cette version"
+  },
+  {
+   "id": "C016",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : précédent"
+  },
+  {
+   "id": "C020",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "juste",
+   "echec": "perdu : la cause"
+  },
+  {
+   "id": "C022",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C023",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C024",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C025",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C026",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C027",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C032",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C033",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C034",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C035",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C036",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C042",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C043",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C044",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C045",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C046",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C047",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C056",
+   "cat": 6,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : vomissement"
+  },
+  {
+   "id": "C073",
+   "cat": 8,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : L'avis connu"
+  },
+  {
+   "id": "C077",
+   "cat": 8,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C083",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C084",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C085",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C087",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : cela est permis"
+  },
+  {
+   "id": "C095",
+   "cat": 10,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Koufa"
+  },
+  {
+   "id": "C096",
+   "cat": 10,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : il est faible"
+  },
+  {
+   "id": "C097",
+   "cat": 10,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Le dernier"
+  },
+  {
+   "id": "C105",
+   "cat": 11,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Koufa"
+  },
+  {
+   "id": "C106",
+   "cat": 11,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : il est authentique"
+  },
+  {
+   "id": "C107",
+   "cat": 11,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Le dernier"
+  },
+  {
+   "id": "C113",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C114",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C115",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C116",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C117",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C118",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C126",
+   "cat": 13,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C127",
+   "cat": 13,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C128",
+   "cat": 13,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "C134",
+   "cat": 15,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : [[2:183]]"
+  },
+  {
+   "id": "C137",
+   "cat": 15,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : [[2:183]]"
+  },
+  {
+   "id": "C138",
+   "cat": 15,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : [[2:183]]"
+  },
+  {
+   "id": "C144",
+   "cat": 16,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : [[h:muslim:1155]]"
+  },
+  {
+   "id": "C147",
+   "cat": 16,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : [[h:muslim:1155]]"
+  },
+  {
+   "id": "C148",
+   "cat": 16,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : [[h:muslim:1155]]"
+  },
+  {
+   "id": "C166",
+   "cat": 18,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : ce hadith"
+  },
+  {
+   "id": "C174",
+   "cat": 19,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : ce dernier"
+  },
+  {
+   "id": "C175",
+   "cat": 19,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C176",
+   "cat": 19,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Les deux avis"
+  },
+  {
+   "id": "C178",
+   "cat": 19,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C185",
+   "cat": 20,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : rompt bien"
+  },
+  {
+   "id": "C186",
+   "cat": 20,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : on évite"
+  },
+  {
+   "id": "C188",
+   "cat": 20,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : est nul"
+  },
+  {
+   "id": "C194",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Des transmetteurs jugent ce récit faible."
+  },
+  {
+   "id": "C196",
+   "cat": 6,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Le second est faible."
+  },
+  {
+   "id": "C197",
+   "cat": 20,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Donc la prière est à refaire."
+  },
+  {
+   "id": "C198",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C201",
+   "cat": 2,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "reste : Some transmitters consider this report weak."
+  },
+  {
+   "id": "C203",
+   "cat": 6,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "reste : The second is weak."
+  },
+  {
+   "id": "C204",
+   "cat": 20,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "reste : Therefore the prayer must be repeated."
+  },
+  {
+   "id": "C205",
+   "cat": 4,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C208",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C210",
+   "cat": 2,
+   "lang": "ar",
+   "genre": "faute",
+   "echec": "reste : يرى بعض الرواة أن هذا الحديث ضعيف."
+  },
+  {
+   "id": "C212",
+   "cat": 6,
+   "lang": "ar",
+   "genre": "faute",
+   "echec": "reste : والثاني ضعيف."
+  },
+  {
+   "id": "C213",
+   "cat": 20,
+   "lang": "ar",
+   "genre": "faute",
+   "echec": "reste : إذن تعاد الصلاة."
+  },
+  {
+   "id": "C214",
+   "cat": 4,
+   "lang": "ar",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C217",
+   "cat": 14,
+   "lang": "ar",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C219",
+   "cat": 2,
+   "lang": "es",
+   "genre": "faute",
+   "echec": "reste : Algunos transmisores consideran débil este relato."
+  },
+  {
+   "id": "C221",
+   "cat": 6,
+   "lang": "es",
+   "genre": "faute",
+   "echec": "reste : El segundo es débil."
+  },
+  {
+   "id": "C222",
+   "cat": 20,
+   "lang": "es",
+   "genre": "faute",
+   "echec": "reste : Por lo tanto, la oración debe repetirse."
+  },
+  {
+   "id": "C223",
+   "cat": 4,
+   "lang": "es",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C226",
+   "cat": 14,
+   "lang": "es",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C228",
+   "cat": 2,
+   "lang": "pt",
+   "genre": "faute",
+   "echec": "reste : Alguns transmissores consideram fraco este relato."
+  },
+  {
+   "id": "C231",
+   "cat": 20,
+   "lang": "pt",
+   "genre": "faute",
+   "echec": "reste : Portanto, a oração deve ser refeita."
+  },
+  {
+   "id": "C232",
+   "cat": 4,
+   "lang": "pt",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C233",
+   "cat": 17,
+   "lang": "pt",
+   "genre": "juste",
+   "echec": "perdu : O viajante pode descansar."
+  },
+  {
+   "id": "C235",
+   "cat": 14,
+   "lang": "pt",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C237",
+   "cat": 2,
+   "lang": "id",
+   "genre": "faute",
+   "echec": "reste : Sebagian perawi menilai riwayat ini lemah."
+  },
+  {
+   "id": "C239",
+   "cat": 6,
+   "lang": "id",
+   "genre": "faute",
+   "echec": "reste : Yang kedua lemah."
+  },
+  {
+   "id": "C240",
+   "cat": 20,
+   "lang": "id",
+   "genre": "faute",
+   "echec": "reste : Oleh karena itu, salat harus diulang."
+  },
+  {
+   "id": "C241",
+   "cat": 4,
+   "lang": "id",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C244",
+   "cat": 14,
+   "lang": "id",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C246",
+   "cat": 2,
+   "lang": "ur",
+   "genre": "faute",
+   "echec": "reste : بعض راوی اس روایت کو ضعیف کہتے ہیں۔"
+  },
+  {
+   "id": "C248",
+   "cat": 6,
+   "lang": "ur",
+   "genre": "faute",
+   "echec": "reste : دوسری ضعیف ہے۔"
+  },
+  {
+   "id": "C249",
+   "cat": 20,
+   "lang": "ur",
+   "genre": "faute",
+   "echec": "reste : لہٰذا نماز دہرائی جائے۔"
+  },
+  {
+   "id": "C250",
+   "cat": 4,
+   "lang": "ur",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C253",
+   "cat": 14,
+   "lang": "ur",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C255",
+   "cat": 2,
+   "lang": "bn",
+   "genre": "faute",
+   "echec": "reste : কিছু রাবি এই বর্ণনাকে দুর্বল বলেন।"
+  },
+  {
+   "id": "C257",
+   "cat": 6,
+   "lang": "bn",
+   "genre": "faute",
+   "echec": "reste : দ্বিতীয়টি দুর্বল।"
+  },
+  {
+   "id": "C258",
+   "cat": 20,
+   "lang": "bn",
+   "genre": "faute",
+   "echec": "reste : অতএব নামাজ আবার পড়তে হবে।"
+  },
+  {
+   "id": "C259",
+   "cat": 4,
+   "lang": "bn",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C262",
+   "cat": 14,
+   "lang": "bn",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C264",
+   "cat": 2,
+   "lang": "ms",
+   "genre": "faute",
+   "echec": "reste : Sebahagian perawi menilai riwayat ini lemah."
+  },
+  {
+   "id": "C266",
+   "cat": 6,
+   "lang": "ms",
+   "genre": "faute",
+   "echec": "reste : Yang kedua lemah."
+  },
+  {
+   "id": "C267",
+   "cat": 20,
+   "lang": "ms",
+   "genre": "faute",
+   "echec": "reste : Oleh itu, solat perlu diulang."
+  },
+  {
+   "id": "C268",
+   "cat": 4,
+   "lang": "ms",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C271",
+   "cat": 14,
+   "lang": "ms",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C273",
+   "cat": 2,
+   "lang": "ha",
+   "genre": "faute",
+   "echec": "reste : Wasu maruwaita suna ganin wannan ruwaya mai rauni ce."
+  },
+  {
+   "id": "C275",
+   "cat": 6,
+   "lang": "ha",
+   "genre": "faute",
+   "echec": "reste : Na biyu mai rauni ne."
+  },
+  {
+   "id": "C276",
+   "cat": 20,
+   "lang": "ha",
+   "genre": "faute",
+   "echec": "reste : Saboda haka a sake sallah."
+  },
+  {
+   "id": "C277",
+   "cat": 4,
+   "lang": "ha",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C280",
+   "cat": 14,
+   "lang": "ha",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C282",
+   "cat": 2,
+   "lang": "fa",
+   "genre": "faute",
+   "echec": "reste : برخی راویان این روایت را ضعیف می‌دانند."
+  },
+  {
+   "id": "C284",
+   "cat": 6,
+   "lang": "fa",
+   "genre": "faute",
+   "echec": "reste : دومی ضعیف است."
+  },
+  {
+   "id": "C285",
+   "cat": 20,
+   "lang": "fa",
+   "genre": "faute",
+   "echec": "reste : بنابراین نماز باید تکرار شود."
+  },
+  {
+   "id": "C286",
+   "cat": 4,
+   "lang": "fa",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C289",
+   "cat": 14,
+   "lang": "fa",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C291",
+   "cat": 2,
+   "lang": "hi",
+   "genre": "faute",
+   "echec": "reste : कुछ रावी इस रिवायत को कमज़ोर मानते हैं।"
+  },
+  {
+   "id": "C293",
+   "cat": 6,
+   "lang": "hi",
+   "genre": "faute",
+   "echec": "reste : दूसरी कमज़ोर है।"
+  },
+  {
+   "id": "C295",
+   "cat": 4,
+   "lang": "hi",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C298",
+   "cat": 14,
+   "lang": "hi",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C300",
+   "cat": 2,
+   "lang": "tr",
+   "genre": "faute",
+   "echec": "reste : Bazı raviler bu rivayeti zayıf sayar."
+  },
+  {
+   "id": "C302",
+   "cat": 6,
+   "lang": "tr",
+   "genre": "faute",
+   "echec": "reste : İkincisi zayıftır."
+  },
+  {
+   "id": "C303",
+   "cat": 20,
+   "lang": "tr",
+   "genre": "faute",
+   "echec": "reste : Dolayısıyla namaz yeniden kılınır."
+  },
+  {
+   "id": "C304",
+   "cat": 4,
+   "lang": "tr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C307",
+   "cat": 14,
+   "lang": "tr",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C309",
+   "cat": 2,
+   "lang": "sw",
+   "genre": "faute",
+   "echec": "reste : Baadhi ya wapokezi wanaona riwaya hii ni dhaifu."
+  },
+  {
+   "id": "C310",
+   "cat": 10,
+   "lang": "sw",
+   "genre": "faute",
+   "echec": "reste : Riwaya hii ni dhaifu."
+  },
+  {
+   "id": "C311",
+   "cat": 6,
+   "lang": "sw",
+   "genre": "faute",
+   "echec": "reste : Ya pili ni dhaifu."
+  },
+  {
+   "id": "C312",
+   "cat": 20,
+   "lang": "sw",
+   "genre": "faute",
+   "echec": "reste : Kwa hiyo swala irudiwe."
+  },
+  {
+   "id": "C313",
+   "cat": 4,
+   "lang": "sw",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C316",
+   "cat": 14,
+   "lang": "sw",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C318",
+   "cat": 2,
+   "lang": "ru",
+   "genre": "faute",
+   "echec": "reste : Некоторые передатчики считают этот рассказ слабым."
+  },
+  {
+   "id": "C320",
+   "cat": 6,
+   "lang": "ru",
+   "genre": "faute",
+   "echec": "reste : Второй слабый."
+  },
+  {
+   "id": "C321",
+   "cat": 20,
+   "lang": "ru",
+   "genre": "faute",
+   "echec": "reste : Следовательно, молитву повторяют."
+  },
+  {
+   "id": "C322",
+   "cat": 4,
+   "lang": "ru",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C325",
+   "cat": 14,
+   "lang": "ru",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C327",
+   "cat": 2,
+   "lang": "de",
+   "genre": "faute",
+   "echec": "reste : Einige Überlieferer halten diesen Bericht für schwach."
+  },
+  {
+   "id": "C329",
+   "cat": 6,
+   "lang": "de",
+   "genre": "faute",
+   "echec": "reste : Der zweite ist schwach."
+  },
+  {
+   "id": "C330",
+   "cat": 20,
+   "lang": "de",
+   "genre": "faute",
+   "echec": "reste : Daher wird das Gebet wiederholt."
+  },
+  {
+   "id": "C331",
+   "cat": 4,
+   "lang": "de",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C334",
+   "cat": 14,
+   "lang": "de",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C336",
+   "cat": 2,
+   "lang": "nl",
+   "genre": "faute",
+   "echec": "reste : Sommige overleveraars vinden dit verhaal zwak."
+  },
+  {
+   "id": "C339",
+   "cat": 20,
+   "lang": "nl",
+   "genre": "faute",
+   "echec": "reste : Daarom wordt het gebed herhaald."
+  },
+  {
+   "id": "C340",
+   "cat": 4,
+   "lang": "nl",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C343",
+   "cat": 14,
+   "lang": "nl",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C345",
+   "cat": 2,
+   "lang": "it",
+   "genre": "faute",
+   "echec": "reste : Alcuni trasmettitori giudicano debole questo racconto."
+  },
+  {
+   "id": "C348",
+   "cat": 20,
+   "lang": "it",
+   "genre": "faute",
+   "echec": "reste : Quindi la preghiera va ripetuta."
+  },
+  {
+   "id": "C349",
+   "cat": 4,
+   "lang": "it",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C350",
+   "cat": 17,
+   "lang": "it",
+   "genre": "juste",
+   "echec": "perdu : Il viaggiatore può riposare."
+  },
+  {
+   "id": "C352",
+   "cat": 14,
+   "lang": "it",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C354",
+   "cat": 2,
+   "lang": "zh-Hans",
+   "genre": "faute",
+   "echec": "reste : 有些传述人认为这段传述是羸弱的。"
+  },
+  {
+   "id": "C356",
+   "cat": 6,
+   "lang": "zh-Hans",
+   "genre": "faute",
+   "echec": "reste : 第二段是羸弱的。"
+  },
+  {
+   "id": "C357",
+   "cat": 20,
+   "lang": "zh-Hans",
+   "genre": "faute",
+   "echec": "reste : 因此，礼拜需要重做。"
+  },
+  {
+   "id": "C358",
+   "cat": 4,
+   "lang": "zh-Hans",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C361",
+   "cat": 14,
+   "lang": "zh-Hans",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C363",
+   "cat": 2,
+   "lang": "zh-Hant",
+   "genre": "faute",
+   "echec": "reste : 有些傳述人認為這段傳述是羸弱的。"
+  },
+  {
+   "id": "C365",
+   "cat": 6,
+   "lang": "zh-Hant",
+   "genre": "faute",
+   "echec": "reste : 第二段是羸弱的。"
+  },
+  {
+   "id": "C366",
+   "cat": 20,
+   "lang": "zh-Hant",
+   "genre": "faute",
+   "echec": "reste : 因此，禮拜需要重做。"
+  },
+  {
+   "id": "C367",
+   "cat": 4,
+   "lang": "zh-Hant",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "C370",
+   "cat": 14,
+   "lang": "zh-Hant",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C372",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C373",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C374",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C375",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "C376",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  }
+ ]
+}
