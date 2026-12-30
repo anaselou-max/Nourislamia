@@ -33,6 +33,7 @@ const EXPOSE_CONTRE = ['divergence', 'exception', 'refute', 'cause'], NOMS_ECOLE
 const CITATION_PROCHE = .75;
 const HADITH_PROCHE = .35;
 const PAR_PLAN = 6;           // passages du plan remis à l'IA, les mieux placés d'abord : en phase 3C, 88 questions sur 90 avaient le leur dans les cinq premiers
+const PAR_PRIVE = 3, PLACE_PRIVE = 9000;      // par livre ouvert en privé ; pour tous ensemble, en caractères
 const cleDe = (L, u) => `${L}/${u.ref}`;
 
 // Les sous-questions de l'IA et celles du programme : réunies quand elles cherchent la même chose
@@ -126,6 +127,9 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     const donner = async (x, place) => { const s = sous.find(s => s.requetes.includes(x.q)) || sous[0], k = await ajouter(x, entier.recent ? 'analogie' : 'livre nommé', s, { place, page: true }); if (!passages.has(k)) return false; x.trace.transmis.push(k); (s.nommes ||= []).push(k); s.preuves.push(k); trouves++; return true; }, dehors = [];
     for (const x of choix) if (!await donner(x, PLACE)) dehors.push(x);
     const pris4b = [...aPart].reduce((n, k) => n + passages.get(k).t.length, 0); for (const x of dehors) if (!x.exacte || !await donner(x, pris4b + RESERVE)) x.trace.rejets.push({ passage: x.cle, cause: 'faute de place' }); }
+  // Livres possédés ouverts en privé (_corpus.js, ETUDIES) : d'après la discipline du plan, peu de passages, dans une place à part. Ils ne chassent rien et ne comptent comme l'avis d'aucune école.
+  const caches = entier ? (await C.prives(entier.discipline)).filter(id => !(entier.ouvrages || []).includes(id)) : []; if (caches.length) { const { choix, trace } = await ouvrirLesNommes({ ...entier, ouvrages: caches }, { parLivre: PAR_PRIVE }), base = [...aPart].reduce((n, k) => n + passages.get(k).t.length, 0); nommesPar.push(...trace);
+    for (const x of choix) { const s = sous.find(s => s.requetes.includes(x.q)) || sous[0], k = await ajouter(x, entier.recent ? 'analogie' : 'livre ouvert en privé', s, { place: base + PLACE_PRIVE, page: true }); if (!passages.has(k)) { x.trace.rejets.push({ passage: x.cle, cause: 'faute de place' }); continue; } x.trace.transmis.push(k); s.preuves.push(k); trouves++; } }
   J.fait(8, 'programme', `${trouves} passage(s) retenu(s)`);
   // Le livre nommé par le lecteur est cherché en entier avant de dire qu'on n'y a rien trouvé
   const proche = x => !!plan.citation_ar && x.par.includes(plan.citation_ar) && x.pertinence >= CITATION_PROCHE;

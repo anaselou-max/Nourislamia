@@ -16,7 +16,15 @@ export const REGLAGES = { seuil: .42, large: .34, parLivre: 3, longueur: 2600 };
 
 // ── REGISTRE ── cinq niveaux séparés ; aucun ne découle d'un autre
 export const registre = () => lire('assets/corpus/registre.json');
-export async function fiche(id) { const r = await registre(); return Object.hasOwn(r.ouvrages, id) ? r.ouvrages[id] : null; }
+// Livres possédés, ouverts un par un pour une version d'essai : NOUR_LIVRES=zadmaad,ilam (phase 4D.2). Ignoré en production. Chacun a été étudié (docs/science/phase-4d2/08) : texte complet, droits « oui », disciplines dites ici.
+// Le registre n'est pas changé : un tel livre n'entre ni dans la recherche générale, ni dans la rareté des mots, ni dans l'avis d'une école.
+export const ETUDIES = { zadmaad: ['fiqh', 'hadith'], ilam: ['fiqh'], muwafaqat: ['tafsir'], risalashafii: ['tafsir'], fatawa: ['fiqh', 'hadith'] };
+const demandesEnPrive = () => (process.env.VERCEL_ENV === 'production' ? [] : (process.env.NOUR_LIVRES || '').split(',').map(s => s.trim().toLowerCase()).filter(id => Object.hasOwn(ETUDIES, id)));
+export async function fiche(id) {
+  const r = await registre(), o = Object.hasOwn(r.ouvrages, id) ? r.ouvrages[id] : null; if (!o || o.connecte || !demandesEnPrive().includes(id)) return o;
+  if (!o.completude.startsWith('complet') || !Object.values(o.droits).every(d => d === 'oui')) return o; return { ...o, connecte: true, renfort: true, prive: true, forme: 'expose', niveaux: { ...o.niveaux, generation: true } };
+}
+export async function prives(discipline) { const l = []; for (const id of demandesEnPrive()) if (ETUDIES[id].includes(discipline) && (await fiche(id))?.prive && await generable(id)) l.push(id); return l; }
 export async function ouvrages(niveau = 'generation') { const r = await registre(); return Object.values(r.ouvrages).filter(o => o.connecte && !o.renfort && o.niveaux[niveau]).map(o => o.id); }
 // Les livres d'école : cherchés seulement quand une question demande l'avis des écoles. Ils ne changent ni la recherche générale, ni la rareté des mots.
 export async function renforts() { const r = await registre(); return Object.values(r.ouvrages).filter(o => o.connecte && o.renfort && o.niveaux.generation).map(o => o.id); }

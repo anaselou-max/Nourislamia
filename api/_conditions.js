@@ -4,6 +4,7 @@
 import * as A from './_arabe.js';
 import { plat, voit } from './_lexique.js';
 import { bornes, modes, nomsDe, ecolesDe } from './_integrite.js';
+import { quatreNiveaux } from './_version.js';
 
 const simple = s => { const { r, p } = A.situee(s); return { r: r.replace(/ة/g, 'ه'), p }; }, M = '(?<![\\u0621-\\u064a])', FIN = '(?![\\u0621-\\u064a])';
 const TEMPS = '(?:فجر|زوال|غروب|طلوع|ليل|ليله|ليالي|ليال|نهار|شمس|شفق|وقت|يوم|يومين|ايام|شهر|شهرين|اشهر|شهور|سنه|سنتين|سنين|حول|حولين|انتصاف|نصف (?:ال)?(?:نهار|ليل)|ظهر|عصر|مغرب|عشا|صبح|ضحي|ضحوه|سحر|عده|رمضان|اسبوع|ساعه)', NOMBRE = '(?:ثلاث|ثلاثه|اربع|اربعه|خمس|خمسه|ست|سته|سبع|سبعه|ثمانيه|تسعه|عشر|عشره|عشرين|ثلاثين|اربعين|ستين|تسعين|مايه)';
@@ -28,9 +29,11 @@ const phraseDe = (t, a, b) => t.slice(...borneDe(t, a, b)).trim();
 export function situerMots(extrait, t) { const e = simple(extrait).r.trim(), { r, p } = simple(t), i = e ? r.indexOf(e) : -1; return i < 0 ? null : [p[i], p[Math.min(p.length - 1, i + e.length - 1)] + 1]; }
 
 const REGLE = /(?:permet|interdi|autoris|exig|requi|admet|valable|valide|suffi|compte|accept|admet|annul|romp|rompt|dispens|rattrap|raccourci|jeun|valid|suffic|count|invalidat|break|make up|يصح|تصح|يجزي|تجزي|يبطل|تبطل|يجوز|تجوز)/iu;
-export const estRegle = u => !u.titre && !/^[^*]{2,90}\*\*\s*$/.test(u.t) && !u.seul && !DISCUTE.test(plat(u.t)) && (!!modes(u.t) || REGLE.test(u.t));
+export const estRegle = u => !u.titre && !/^[^*]{2,90}\*\*\s*$/.test(u.t) && !u.seul && !DISCUTE.test(plat(u.t)) && !(quatreNiveaux() && DESACCORD.test(plat(u.t))) && (!!modes(u.t) || REGLE.test(u.t));
 // « Ibn Rushd évoque une discussion sur… », « il définit… » : décrire un débat ou un mot n'est pas énoncer une règle
 const DISCUTE = /(?<!\p{L})(?:evoque|discussion|discut|definit|designe|explique la divergence|sexplique|discusses?|debate|defines|explains the|يعرف|تعريف|سبب الخلاف|سبب اختلاف)/u;
+// « Ibn Rushd signale un désaccord : un ordre indique-t-il… » : la phrase dit qu'on diverge, elle ne pose pas de règle à borner (phase 4D.2)
+const DESACCORD = /(?<!\p{L})(?:signale|rapporte|mentionne|evoque|note|expose|reports?|mentions?|notes?)(?: aussi| egalement| also)? (?:un|une|ce|cette|des|le|la|a|this|that)? ?(?:desaccord|divergence|disagreement)/u;
 // Ce qu'un livre rapporte d'un imam se compare au livre de son école, sans que l'un devienne l'avis de l'autre
 const FONDATEURS = { hanafi: /ab[ou]{1,2} hanif|ابو حنيف|ابي حنيف|абу ханиф/u, shafii: /(?:ash|al|ach)-?ch?s?(?:h)?afi.?i(?!t)|الشافعي/u, hanbali: /ahmad (?:ibn|b\.|bin) hanbal|ibn hanbal|احمد بن حنبل/u };
 const voisines = (A, u) => A.U.filter(v => v !== u && !v.seul && v.section === u.section && !(v.fautes?.length) && (v.l === u.l || v.precise === u.id || v.depend?.some(d => d.id === u.id) || (Math.abs(v.l - u.l) <= 4 && v.portee?.some(k => u.portee?.includes(k)))));

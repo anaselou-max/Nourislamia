@@ -6,9 +6,10 @@ import { structure, objet, CHAINE, LISTE } from './_ia.js';
 import { recueil, verset, motsDuCoran, motsDuRecueil, nu } from './_imam.js';
 import { arabeConnu } from './_preuves.js';
 import * as X from './_lexique.js';
-import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, resumeDesEcoles, interditParUneEcole, nomme, CERTAINES } from './_doutes.js';
+import { classer, devenuesSansCondition, aDireAuLecteur, pourCorriger } from './_quatre.js';
+import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, resumeDesEcoles, interditParUneEcole, avisSuppose, nomme, CERTAINES } from './_doutes.js';
 import { regles as reglesDe, situerMots } from './_conditions.js';
-import { controle4b, controle4c } from './_version.js';
+import { controle4b, controle4c , quatreNiveaux } from './_version.js';
 import { essentielle, reprise, controleFinalComplet } from './_final.js';
 import { lier, relier, suites, precisions, controleFinal, comparerTextes } from './_integrite.js';
 const { voit, plat } = X;
@@ -99,7 +100,7 @@ async function fautesDe(u, C) {
   if (LIEN.test(s)) dit('lien');
   if (!s.replace(/[\s*#>.,:;|-]/g, '') || exempte(s) || signalAdmis(s, C)) return f;
   const S = u.portee.map(k => C.sources.get(k)).filter(Boolean), a = k => S.some(x => x.k === k), cite = k => [...C.sources.values()].some(x => x.k === k), etiquetteSeule = (u.titre > 0 && mots(s).length <= 6 && !/[.:：]/.test(s)) || intitule(u, s), P = S.filter(x => x.k === 'p'), rtl = N.rtl(lang);
-  const limite = u.prudent || voit(X.LIMITE, s) && !(controle4c() && interditParUneEcole(s)) || (X.QUESTION.test(s) && !u.etiquette), Q = plat(question), cites = citations(s), libres = cites.filter(x => !(Q.includes(plat(x).trim()) && limite));      // reprendre la phrase du lecteur pour dire qu'elle n'est pas prouvée est permis
+  const limite = u.prudent || voit(X.LIMITE, s) && !(controle4c() && (interditParUneEcole(s) || avisSuppose(s))) || (X.QUESTION.test(s) && !u.etiquette), Q = plat(question), cites = citations(s), libres = cites.filter(x => !(Q.includes(plat(x).trim()) && limite));      // reprendre la phrase du lecteur pour dire qu'elle n'est pas prouvée est permis
   const recueils = nomsDans(X.RECUEILS, s), ecoles = nomsDans(X.ECOLES, s.replace(/(?:ibn|bin|ben|b\.|ибн)\s+[hḥхХ][aа][nн][bб][aа][lл]\b/giu, ' ')).filter(k => !(k === 'shafii' && !/ecole|madh|mazh|mezh|мазхаб|مذهب|juri|school/.test(plat(s)) && P.some(p => p.livre === 'umm'))), noms = nomsDans(X.NOMS, s), dire = voit(X.DIT, s), allah = voit(X.ALLAH, s), prophete = voit(X.PROPHETE, plat(s).replace(X.PAS_DU_PROPHETE, ' ')), compagnon = voit(X.COMPAGNONS, s);
   // Références : un numéro ne vient que de l'app
   const chiffre = s.replace(/^\s*\d+[.)]\s/, '');
@@ -386,15 +387,15 @@ export async function verifier(texte, C, { corriger, reste = () => 0, relisible 
   let { A, L } = await lireTout(texte), corrections = 0; const premieres = fiches(A), mal = A.U.filter(refusee), jugees = A.U.filter(u => u.statut && u.statut !== 'sans_objet' || u.fautes.length).length;
   // Chaque texte jugé, tel qu'il a été écrit, avec ses refus : pour la trace d'un essai seulement
   const trace = (x, a, garde) => ({ texte: x, garde, fiches: fiches(a), refusees: a.U.filter(refusee).map(u => u.id) }), brouillons = [trace(texte, A, true)];
-  const limites = (A, L) => (C.liens && controle4b() ? reglesDe(A, { passages: C.passages || new Map(), lang: C.lang }).filter(r => r.missing_information.length && !refusee(A.U.find(u => u.id === r.unite))) : []); let bornees = limites(A, L), autre = null;
+  const limites = (A, L) => (C.liens && controle4b() ? reglesDe(A, { passages: C.passages || new Map(), lang: C.lang }).filter(r => r.missing_information.length && !refusee(A.U.find(u => u.id === r.unite))) : []); let bornees = limites(A, L), autre = null; const aDire = l => (quatreNiveaux() ? l.filter(aDireAuLecteur) : l), degres = A => (quatreNiveaux() ? classer(A, { passages: C.passages || new Map(), regles: bornees }) : null);
   const sansReponse = A => { const e = C.liens && controle4b() && L.repond ? essentielle(A) : null; return e && refusee(e) ? e : null; };
   // Une phrase ou deux de trop se retirent sans payer une correction ; au-delà, ou si la réponse est à côté, l'IA se corrige une fois, si la correction peut être relue
   // ouvrir() : accorde les deux appels d'une correction au niveau 2, seulement s'il y a un défaut important
   const graves = defautsImportants(A, L), ciblee = !!(ouvrir && graves.length && reste() < 2); if (ciblee) ouvrir(); let ecartees = [];
-  if (corriger && (ciblee || mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond || sansReponse(A) || bornees.length) && reste() >= 2 && relisible()) try {
-    const t = await corriger((ciblee ? demandeCiblee(A, L, graves) : aCorriger(A, L)) + demandeDeFond(A, sansReponse(A), bornees)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; brouillons.push(trace(t, B.A, false)); 
+  if (corriger && (ciblee || mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond || sansReponse(A) || aDire(bornees).length) && reste() >= 2 && relisible()) try {
+    const t = await corriger((ciblee ? demandeCiblee(A, L, graves) : aCorriger(A, L)) + demandeDeFond(A, sansReponse(A), aDire(bornees)) + (quatreNiveaux() ? pourCorriger(degres(A)) : '')); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; brouillons.push(trace(t, B.A, false)); 
     // La correction ne perd ni une négation, ni une condition, ni une personne dans une phrase que la première lecture avait acceptée
-    ecartees = comparerTextes(A, B.A, C.lang, u => !refusee(u) && u.statut !== 'sans_objet'); const leve = e => { const u = B.A.U.find(u => u.id === e.apres); return controle4b() && ecartLeve(e, u, SOLIDES.includes(u.statut)); }; if (controle4c()) for (const e of ecartees) e.leve = leve(e); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length + ecartsQuiComptent(ecartees) <= Math.max(mal.length, bornees.length ? 1 : 0)) { for (const e of ecartees) { const u = B.A.U.find(u => u.id === e.apres); if (!controle4c()) e.leve = leve(e); if (!e.leve) u.fautes.push({ code: 'ecart', detail: e.codes.join(', ') }); } texte = t; autre = A; ({ A, L } = B); bornees = limites(A, L); brouillons[0].garde = false; brouillons[1].garde = true; } else autre = B.A; }
+    ecartees = comparerTextes(A, B.A, C.lang, u => !refusee(u) && u.statut !== 'sans_objet'); const leve = e => { const u = B.A.U.find(u => u.id === e.apres); return controle4b() && ecartLeve(e, u, SOLIDES.includes(u.statut)); }; if (controle4c()) for (const e of ecartees) e.leve = leve(e); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length + ecartsQuiComptent(ecartees) <= Math.max(mal.length, aDire(bornees).length ? 1 : 0)) { for (const e of ecartees) { const u = B.A.U.find(u => u.id === e.apres); if (!controle4c()) e.leve = leve(e); if (!e.leve) u.fautes.push({ code: 'ecart', detail: e.codes.join(', ') }); } texte = t; autre = A; ({ A, L } = B); bornees = limites(A, L); brouillons[0].garde = false; brouillons[1].garde = true; } else autre = B.A; }
   } catch (e) { if (signal?.aborted) throw e; note('correction abandonnée : ' + e.message); }                 // la première version, déjà jugée, reste : ses phrases refusées partent
   const f = fiches(A), l = A.U.filter(refusee).map(u => u.id), r = await publier(A, l, C);
   let fin = r.texte; const statuts = {}; for (const u of A.U) if (u.statut && u.statut !== 'sans_objet') statuts[u.statut] = (statuts[u.statut] || 0) + 1;
@@ -403,7 +404,9 @@ export async function verifier(texte, C, { corriger, reste = () => 0, relisible 
   let essentiel = 'non cherchée'; if (C.liens && controle4b() && !abstention) { const L20 = (await textes(C.lang)).livre, e = sansReponse(A); essentiel = e ? 'retirée, et dite au lecteur' : 'gardée';
     if (e) { const x = reprise(autre, renvoie), t = x && `${x.texte}\n\n${fin}`, B = t && reporter(A, await analyser(t, C)), suite = B?.U.find((u, i) => i && !u.seul && !u.titre); if (x && !B.U[0].fautes.length && B.U.every(u => !u.fautes.length) && !(suite && B.U.indexOf(suite) === 1 && renvoie(suite.t, C.lang))) { fin = t; essentiel = 'reprise de l’autre brouillon'; } else if (L20.directe) fin = `${L20.directe}\n\n${fin}`; }
     // Une règle dont le livre pose une limite que la réponse tait : elle reste, mais elle n'est plus présentée comme complète
-    for (const b of bornees.slice(0, 3)) { const t = A.U.find(u => u.id === b.unite).t.trim(), l = fin.split('\n'), k = l.findIndex(x => x.includes(t)); if (k >= 0 && L20.borne && !l[k].includes(L20.borne)) { l[k] = /^\s*\|/.test(l[k]) ? l[k] : `${l[k]} ${L20.borne}`; fin = l.join('\n'); } } }
+    for (const b of aDire(bornees).slice(0, 3)) { const t = A.U.find(u => u.id === b.unite).t.trim(), l = fin.split('\n'), k = l.findIndex(x => x.includes(t)); if (k >= 0 && L20.borne && !l[k].includes(L20.borne)) { l[k] = /^\s*\|/.test(l[k]) ? l[k] : `${l[k]} ${L20.borne}`; fin = l.join('\n'); } } }
+  // Une règle gardée dont la condition est partie sans que la réponse le dise : l'avertissement est ajouté
+  if (quatreNiveaux() && fin && !abstention) { const note = (await textes(C.lang)).livre.incomplet; for (const u of note ? devenuesSansCondition(A, fin, note) : []) { const l = fin.split('\n'), k = l.findIndex(x => x.includes(u.t.trim())); if (!/^\s*\|/.test(l[k])) { l[k] = `${l[k]} ${note}`; fin = l.join('\n'); } } }
   const coherence = C.liens && controle4b() ? controleFinalComplet(A, reporter(A, await analyser(fin, C)), { regles: bornees, ecarts: ecartees, manques: L.manques, essentiel, defauts: r.defauts || [] }) : null;
-  return { coherence, essentiel, regles: bornees, texte: fin, statuts, corrections, retirees: r.retirees, abstention, defauts: r.defauts, incomplets: r.incomplets, graves: graves.map(d => d.code), ciblee, ecarts: ecartees, analyse: A, avant: premieres, fiches: f, manques: L.manques, brouillons };
+  return { ...(quatreNiveaux() && { degres: degres(A) }), coherence, essentiel, regles: bornees, texte: fin, statuts, corrections, retirees: r.retirees, abstention, defauts: r.defauts, incomplets: r.incomplets, graves: graves.map(d => d.code), ciblee, ecarts: ecartees, analyse: A, avant: premieres, fiches: f, manques: L.manques, brouillons };
 }

@@ -183,7 +183,8 @@
    "3A": 4,
    "3B": 4,
    "4A": 20,
-   "4C": 8
+   "4C": 8,
+   "4D.2": 8
   }
  },
  "livres": [
@@ -204,8 +205,8 @@
    "selectionnable": true,
    "voie": "choix contrôlé de 1106 hadiths",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 66,
-   "reponses_cite": 19,
+   "reponses_transmis": 74,
+   "reponses_cite": 21,
    "campagnes": {
     "V2": {
      "transmis": 16,
@@ -234,6 +235,10 @@
     "4C": {
      "transmis": 8,
      "cite": 2
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 2
     }
    },
    "desactive_par_reglage": "non",
@@ -257,8 +262,8 @@
    "selectionnable": true,
    "voie": "choix contrôlé de 1226 hadiths",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 64,
-   "reponses_cite": 30,
+   "reponses_transmis": 72,
+   "reponses_cite": 33,
    "campagnes": {
     "V2": {
      "transmis": 16,
@@ -287,6 +292,10 @@
     "4C": {
      "transmis": 8,
      "cite": 4
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 3
     }
    },
    "desactive_par_reglage": "non",
@@ -310,8 +319,8 @@
    "selectionnable": true,
    "voie": "choix contrôlé de 602 hadiths",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 45,
-   "reponses_cite": 7,
+   "reponses_transmis": 49,
+   "reponses_cite": 10,
    "campagnes": {
     "V2": {
      "transmis": 11,
@@ -340,6 +349,10 @@
     "4C": {
      "transmis": 4,
      "cite": 1
+    },
+    "4D.2": {
+     "transmis": 4,
+     "cite": 3
     }
    },
    "desactive_par_reglage": "non",
@@ -363,7 +376,7 @@
    "selectionnable": true,
    "voie": "choix contrôlé de 642 hadiths",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 46,
+   "reponses_transmis": 54,
    "reponses_cite": 8,
    "campagnes": {
     "V2": {
@@ -393,6 +406,10 @@
     "4C": {
      "transmis": 7,
      "cite": 0
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 0
     }
    },
    "desactive_par_reglage": "non",
@@ -416,7 +433,7 @@
    "selectionnable": true,
    "voie": "choix contrôlé de 991 hadiths",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 54,
+   "reponses_transmis": 60,
    "reponses_cite": 7,
    "campagnes": {
     "V2": {
@@ -446,6 +463,10 @@
     "4C": {
      "transmis": 6,
      "cite": 1
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 0
     }
    },
    "desactive_par_reglage": "non",
@@ -469,8 +490,8 @@
    "selectionnable": true,
    "voie": "choix contrôlé de 854 hadiths",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 54,
-   "reponses_cite": 4,
+   "reponses_transmis": 60,
+   "reponses_cite": 6,
    "campagnes": {
     "V2": {
      "transmis": 16,
@@ -499,6 +520,10 @@
     "4C": {
      "transmis": 6,
      "cite": 1
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 2
     }
    },
    "desactive_par_reglage": "non",
@@ -522,8 +547,8 @@
    "selectionnable": true,
    "voie": "recherche, à chaque question",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 35,
-   "reponses_cite": 14,
+   "reponses_transmis": 41,
+   "reponses_cite": 16,
    "campagnes": {
     "2C": {
      "transmis": 9,
@@ -548,6 +573,10 @@
     "4C": {
      "transmis": 6,
      "cite": 1
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 2
     }
    },
    "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
@@ -744,8 +773,8 @@
    "selectionnable": true,
    "voie": "commentaire d'un verset choisi par l'analyse",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 53,
-   "reponses_cite": 27,
+   "reponses_transmis": 59,
+   "reponses_cite": 29,
    "campagnes": {
     "V2": {
      "transmis": 3,
@@ -774,6 +803,10 @@
     "4C": {
      "transmis": 8,
      "cite": 5
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 2
     }
    },
    "desactive_par_reglage": "non",
@@ -797,8 +830,8 @@
    "selectionnable": true,
    "voie": "commentaire d'un verset choisi par l'analyse",
    "effectivement_recherche": "oui, dans le choix ou par verset",
-   "reponses_transmis": 53,
-   "reponses_cite": 14,
+   "reponses_transmis": 58,
+   "reponses_cite": 16,
    "campagnes": {
     "V2": {
      "transmis": 3,
@@ -826,6 +859,10 @@
     },
     "4C": {
      "transmis": 8,
+     "cite": 2
+    },
+    "4D.2": {
+     "transmis": 5,
      "cite": 2
     }
    },
@@ -898,7 +935,7 @@
    "selectionnable": true,
    "voie": "recherche, à chaque question",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 16,
+   "reponses_transmis": 18,
    "reponses_cite": 11,
    "campagnes": {
     "2C": {
@@ -920,6 +957,10 @@
     "4C": {
      "transmis": 3,
      "cite": 1
+    },
+    "4D.2": {
+     "transmis": 2,
+     "cite": 0
     }
    },
    "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
@@ -943,7 +984,7 @@
    "selectionnable": true,
    "voie": "recherche, à chaque question",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 30,
+   "reponses_transmis": 32,
    "reponses_cite": 16,
    "campagnes": {
     "2C": {
@@ -969,6 +1010,10 @@
     "4C": {
      "transmis": 4,
      "cite": 1
+    },
+    "4D.2": {
+     "transmis": 2,
+     "cite": 0
     }
    },
    "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
@@ -1064,8 +1109,8 @@
    "selectionnable": true,
    "voie": "recherche, si la question compare des écoles ou si le plan le nomme",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 17,
-   "reponses_cite": 11,
+   "reponses_transmis": 25,
+   "reponses_cite": 17,
    "campagnes": {
     "3B": {
      "transmis": 3,
@@ -1077,6 +1122,10 @@
     },
     "4C": {
      "transmis": 7,
+     "cite": 6
+    },
+    "4D.2": {
+     "transmis": 8,
      "cite": 6
     }
    },
@@ -1101,8 +1150,8 @@
    "selectionnable": true,
    "voie": "recherche, si la question compare des écoles ou si le plan le nomme",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 17,
-   "reponses_cite": 8,
+   "reponses_transmis": 23,
+   "reponses_cite": 14,
    "campagnes": {
     "3B": {
      "transmis": 3,
@@ -1113,6 +1162,10 @@
      "cite": 1
     },
     "4C": {
+     "transmis": 6,
+     "cite": 6
+    },
+    "4D.2": {
      "transmis": 6,
      "cite": 6
     }
@@ -1138,8 +1191,8 @@
    "selectionnable": true,
    "voie": "recherche, si la question compare des écoles ou si le plan le nomme",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 17,
-   "reponses_cite": 11,
+   "reponses_transmis": 25,
+   "reponses_cite": 19,
    "campagnes": {
     "3B": {
      "transmis": 3,
@@ -1152,6 +1205,10 @@
     "4C": {
      "transmis": 7,
      "cite": 6
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 8
     }
    },
    "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
@@ -1175,8 +1232,8 @@
    "selectionnable": true,
    "voie": "recherche, à chaque question",
    "effectivement_recherche": "oui",
-   "reponses_transmis": 49,
-   "reponses_cite": 40,
+   "reponses_transmis": 57,
+   "reponses_cite": 47,
    "campagnes": {
     "2C": {
      "transmis": 11,
@@ -1199,6 +1256,10 @@
      "cite": 16
     },
     "4C": {
+     "transmis": 8,
+     "cite": 7
+    },
+    "4D.2": {
      "transmis": 8,
      "cite": 7
     }

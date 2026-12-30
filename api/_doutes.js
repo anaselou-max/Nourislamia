@@ -4,7 +4,7 @@
 // Sans second lecteur (Espace Imam, panne), rien n'est levé. Dans une langue dont les verbes ne sont pas connus ici, une phrase « sans affirmation » n'est pas levée non plus.
 import * as X from './_lexique.js';
 import { nomsDe, ecolesDe, motsForts, modes } from './_integrite.js';
-import { controle4c } from './_version.js';
+import { controle4c, quatreNiveaux } from './_version.js';
 const { voit, plat } = X, REPERES = /\[\[[^\]\n]*\]\]/g, propre = s => s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_#]/g, ' ').replace(/\s+/g, ' ').trim();
 const CITATION = /«\s*([^»\n]+?)\s*»|“([^”\n]+)”|"([^"\n]+)"|„([^“”\n]+)[“”]/g, citees = s => [...s.matchAll(CITATION)].map(m => m.slice(1).find(Boolean));
 const arabe = s => plat(s).replace(/ة/g, 'ه');
@@ -46,8 +46,12 @@ export const nomme = (s, p) => p?.k === 'p' && nomsDans(X.NOMS, s).every(n => n 
 
 // « Ce passage ne suffit pas à établir la position retenue dans l'école… » : une prudence, pas un avis (phase 4C). Rien d'affirmatif avant, entre les deux, ni après.
 const AVIS = /(?<!\p{L})(?:avis|position|opinion|view|posicion|posicao|posizione|meinung|standpunkt|standpunt|mening|pendapat|قول|راي|مذهب)/u;
+// « … ne permet pas d'ignorer l'avis majoritaire » suppose cet avis connu ; seul un verbe de savoir (« connaître », « établir ») avoue une limite. Trou trouvé en 4D.2.
+const AGIR = /^ (?:de |d |a |à |pour |para |di |to )?(?!(?:connai|savoir|etabl|determin|dire |affirm|conclu|prouv|fixer|trouv|identifi|deduir|demontr|verifi|confirm|conoc|saber|establec|estabelec|conhec|decir|dizer|prob|conosc|sapere|stabil|provar|know|establish|say |conclude|prove|find|identify|confirm|verify))\p{L}+(?:er|ir|re|ar)(?= )/u;
+export const avisSuppose = t => { const p = plat(X.ouvrirElision(propre(t))), n = NIE_PREUVE.exec(p); return quatreNiveaux() && !!n && AGIR.test(p.slice(n.index + n[0].length)) && AVIS.test(p.slice(n.index + n[0].length)); };
 function limiteAvouee(t, lang) {
   const p = plat(t).replace(/[.\s]+$/, ''), n = NIE_PREUVE.exec(p), m = n && AVIS.exec(p.slice(n.index + n[0].length)); if (!m || attribue(t, lang)) return false;
+  if (avisSuppose(t)) return false;
   const entre = p.slice(n.index + n[0].length).slice(0, m.index), apres = p.slice(n.index + n[0].length + m.index + m[0].length); return !/[,;:.]|(?<!\p{L})(?:mais|but|car|et|and|pero|y|mas|ma|aber|maar|tetapi|لكن)(?!\p{L})/u.test(entre) && !/[;:.]/.test(apres) && !attribueRetenu(apres);
 }
 // « L'avis retenu chez les hanafites ne permet pas cette pratique » : ici, c'est l'école qui interdit ; « ce passage ne permet pas de connaître… » avoue une limite. Trou trouvé en piégeant les corrections de la 4C.
