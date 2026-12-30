@@ -33,3 +33,21 @@ test('R12 : la question garde ses deux sujets, boire debout et la méthode face 
   const { questions } = JSON.parse(readFileSync('docs/qualite/v3/2d/essai-2d.json')), q = questions.find(q => q.id === 'R12');
   for (const plan of [{}, q.plan]) { const P = [...(await M.documenter({ question: q.question, plan })).passages.keys()]; assert.ok(P.includes('malik/1686'), 'Compagnons'); assert.ok(P.some(k => k === 'nukhba/6' || /^ibnsalah\/33[34]$/.test(k)), 'méthode : ' + P); }
 });
+test('phase 3A : les formes d’un mot sont reconnues sans deviner', async () => {
+  const K = await import('../api/_concepts.js'), a = (q, id) => K.reconnaitre(q).concepts.includes(id);
+  // malais et indonésien : préfixes et suffixes réguliers ; darija écrite en arabe : je, tu, il, nous
+  for (const [q, id] of [['Bolehkah makan daging anjingnya?', 'chien'], ['kebunnya dijual', 'vendre'], ['واش كنصلي', 'priere'], ['ماتتلي جدتي', 'mort'], ['هل أبيع السلعة', 'vendre'], ['هل نبيع السلعة', 'vendre']]) assert.ok(a(q, id), q + ' ' + id);
+  // un mot déjà compris n'est jamais « corrigé » ; « salée » n'est pas « sale »
+  assert.ok(!K.reconnaitre('Quel vaccin pour voyager au Brésil ?').corrige); assert.ok(K.reconnaitre("Puis-je me purifier avec de l'eau salée ?").themes.some(t => t.id === 'eau_mer'));
+  // une seule faute dans un mot long, et seulement si rien d'autre n'a été compris
+  assert.ok(K.reconnaitre('comment faire le tayamum corectement').themes.length); assert.ok(K.reconnaitre('je veux faire mes ablutionss').concepts.includes('ablution')); assert.ok(K.reconnaitre('la prosternaton de lecture').concepts.includes('recitationsujud') || K.reconnaitre('priere mortuarie').concepts.length);
+  for (const q of ['Le salaire du garde forestier au Canada', 'Un bon film ce soir ?', 'My printer is broken again', 'Quel vaccin faut-il pour voyager au Brésil ?', 'Resep nasi goreng', 'موسم کیسا ہے', 'فين كاين المطعم']) assert.deepEqual(K.reconnaitre(q).themes.map(t => t.id).filter(t => !['salaire', 'defaut'].includes(t)), [], q);
+});
+test('phase 3A : chaque sujet vient d’un chapitre réel, et ses recherches le retrouvent', async () => {
+  const K = await import('../api/_concepts.js'), { themes, concepts } = K.dictionnaire(); assert.deepEqual(themes.filter(t => !(t.trouve > 0)).map(t => t.id), []);
+  for (const x of themes.flatMap(t => t.chemins.flat(2))) assert.ok(concepts.some(c => c.id === x), x);
+});
+test('phase 3A : une question arabe sans sujet connu est cherchée, mais ne garde qu’une ressemblance très forte', async () => {
+  const M = await import('../api/_moteur.js'), d = async q => [...(await M.documenter({ question: q, plan: { recherches: [q] } })).passages.keys()];
+  assert.ok((await d('ما حكم ضمان الصناع لما تلف في أيديهم')).length); for (const q of ['ما هي أفضل طريقة لتعلم البرمجة', 'متى تبدأ مباراة المنتخب الليلة', 'كيف أصلح غسالة الملابس في البيت', 'ما هي عاصمة أستراليا']) assert.deepEqual(await d(q), [], q);
+});

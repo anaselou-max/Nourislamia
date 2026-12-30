@@ -14,6 +14,8 @@ export const ETAPES = ['langue', 'intention', 'ambiguïtés', 'informations manq
 export function journal() { const l = ETAPES.map((nom, i) => ({ n: i + 1, nom, par: 'sans objet', resultat: '' })); return { l, fait(n, par, resultat = '') { l[n - 1].par = par; l[n - 1].resultat = String(resultat); } }; }
 
 // Quels ouvrages voir d'abord. Rien n'est exclu : sans résultat, la recherche s'étend aux autres.
+const PROPRE_LIVRE = .6;     // un livre d'école est vaste : au-dessous, la ressemblance n'est souvent qu'un mot partagé
+const SANS_SUJET = .5;       // réglé sur 18 questions écrites pour cela : la plus faible bonne réponse utile est à .52, la plus forte ressemblance de hasard à .41
 const PAR_DISCIPLINE = { mustalah: ['ibnsalah', 'nukhba'], fiqh: ['bidayamujtahid', 'malik'], hadith: ['malik', 'ibnsalah', 'nukhba'] };
 const EXPOSE_CONTRE = ['divergence', 'exception', 'refute', 'cause'], NOMS_ECOLES = { hanafi: 'hanafite', maliki: 'malikite', shafii: "chafi'ite", hanbali: 'hanbalite' };
 // Réglé sur les hadiths réellement cités dans les 17 essais du 29/12/2026 : aucun des 19 n'est perdu, un tiers de la liste hors sujet part
@@ -35,8 +37,16 @@ export function reunir(programme, ia = []) {
 
 // Ce que l'on peut dire de l'auteur d'un avis, d'après le seul passage. Rien de plus fort n'est jamais écrit.
 const IMAM_DE = { hanafi: /(?:ابو|ابي|ابا) ?حنيفه/, maliki: /(?:^| )(?:مالك|مالكا)(?= |$)/, shafii: /الشافعي/, hanbali: /(?:^| )احمد(?= |$)/ };
+// Les livres d'école : qui parle, et ce que son livre ne prouve pas
+const AUTEURS_ECOLE = {
+  mabsut: ['hanafi', "lu chez as-Sarakhsi, auteur hanafite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"],
+  umm: ['shafii', "lu chez ash-Shafi'i, fondateur, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"],
+  mughni: ['hanbali', "lu chez Ibn Qudama, auteur hanbalite, dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite"]
+};
+const LIVRE_DE = Object.fromEntries(Object.entries(AUTEURS_ECOLE).map(([l, [e]]) => [e, l]));
 export function statutAvis(e, livre, t) {
   const n = A.pliee(t).replace(/ة/g, 'ه');
+  if (AUTEURS_ECOLE[livre]) { const [ecole, dit] = AUTEURS_ECOLE[livre], autres = Object.keys(IMAM_DE).filter(x => x !== ecole && IMAM_DE[x].test(n)); return e !== ecole ? 'non vérifié' : dit + (autres.length ? ` ; ce passage rapporte aussi un avis ${autres.map(x => NOMS_ECOLES[x]).join(', ')} : ne le confonds pas avec le sien` : ''); }
   if (livre === 'malik') return e === 'maliki' ? "avis de Malik, fondateur, transmis dans son propre livre ; ce n'est pas forcément l'avis retenu par l'école ensuite" : 'non vérifié';
   if (e === 'maliki' && /(?:المشهور (?:عن|من) مالك|المشهور في المذهب)/.test(n)) return 'dit connu dans l’école par Ibn Rushd'; if (/(?:^| )(?:وعن|عن|روايتان عن|روي عن|روايه عن) (?:مالك|احمد|الشافعي|ابي حنيفه)/.test(n) && /روايتان|رواي|روي عن/.test(n)) return "avis rapporté, avec plusieurs versions, par un auteur malikite (Ibn Rushd)";
   return IMAM_DE[e].test(n) ? 'avis du fondateur, rapporté par un auteur malikite (Ibn Rushd)' : "avis rapporté de l'école par un auteur malikite (Ibn Rushd)";
@@ -46,8 +56,8 @@ const dits = u => C.NATURES[u.nature] || u.nature;
 // Un passage prêt à être donné à l'IA et relu : son texte exact, et une étiquette qui dit ce qu'il est
 async function passage(L, U, role) {
   const f = L.fiche, t = U.map(u => u.t).join(f.forme === 'transmission' ? ' ' : '\n'), ecoles = [...new Set(U.flatMap(u => u.imams))].filter(e => NOMS_ECOLES[e]), natures = [...new Set(U.map(u => u.nature))];
-  const quoi = f.compare ? 'ouvrage de comparaison : Ibn Rushd y rapporte les avis des autres, ce ne sont pas les positions officielles des écoles' : f.forme === 'transmission' ? natures.map(n => C.NATURES[n]).join(' ; ') : 'définitions de la science du hadith';
-  return { nom: f.titres_autres[0] || f.titre, livre: L.id, ouvrage: true, ecole: f.compare || f.ecole === 'inconnu' ? '' : f.ecole, ecoles, natures, compare: f.compare, role, titre: U[0].titre, t,
+  const quoi = f.renfort ? `livre d'un auteur ${NOMS_ECOLES[f.ecole]}${f.completude.startsWith('complet') ? '' : ', texte incomplet ici'} ; il cite aussi des avis d'autres écoles pour y répondre : ne les attribue pas à la sienne` : f.compare ? 'ouvrage de comparaison : Ibn Rushd y rapporte les avis des autres, ce ne sont pas les positions officielles des écoles' : f.forme === 'transmission' ? natures.map(n => C.NATURES[n]).join(' ; ') : 'définitions de la science du hadith';
+  return { nom: f.titres_autres[0] || f.titre, livre: L.id, ouvrage: true, ecole: (f.compare && !f.renfort) || f.ecole === 'inconnu' ? '' : f.ecole, ecoles, natures, compare: f.compare, role, titre: U[0].titre, t,
     etiquette: `${f.titres_autres[0] || f.titre}, ${f.auteur_affiche} (m. ${f.mort} H) [${quoi}]${U[0].titre ? `, chapitre « ${U[0].titre} »` : ''}`,
     montre: f.forme === 'transmission' && U.length > 1 ? U.map(u => `\n   (${dits(u)}) ${u.t}`).join('') : t };
 }
@@ -78,6 +88,8 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     s.preuves = []; s.contraires = []; s.signales = []; if (!s.requetes.length) { s.requetes = (plan.recherches || []).slice(0, 4); if (!s.requetes.length) continue; }
     const premiers = [...new Set([...nommes, ...(PAR_DISCIPLINE[s.d] || permis)])].filter(i => permis.includes(i)); // Discipline inconnue : aucun de ces ouvrages n'est attendu, sauf s'il est nommé. Une ressemblance de mots y serait un hasard.
     const ailleurs = !s.d && !nommes.length; let r = ailleurs ? { pris: [], ecartes: [], livres: [] } : await C.chercher(s.requetes, { memo, livres: premiers, max: P.preuves });
+    // Une question arabe dont le sujet n'est pas reconnu : la recherche est faite, mais seule une ressemblance très forte compte, et sur au moins deux mots pleins
+    if (ailleurs && /[\u0621-\u064a]{3}/.test(question) && s.requetes.length) { r = await C.chercher(s.requetes, { memo, livres: permis, seuil: SANS_SUJET, max: 4 }); r.pris = r.pris.filter(x => x.par.some(q => A.mots(q).length >= 2)); s.deduit = r.pris.length > 0; }
     if (!ailleurs && !r.pris.length && premiers.length < permis.length) { r = await C.chercher(s.requetes, { memo, livres: permis.filter(i => !premiers.includes(i)), max: 2 }); r.livres = permis; }
     recherches.push({ sous: s.id, livres: r.livres, trouves: r.pris.length, meilleur_ecarte: r.pris.length ? null : Math.round((r.ecartes[0]?.pertinence || 0) * 100) / 100 }); trouves += r.pris.length;
     for (const x of r.pris) s.preuves.push(await ajouter(x, 'preuve', s));
@@ -106,7 +118,9 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   if (avis) for (const e of Object.keys(NOMS_ECOLES)) {
     const q = [...new Set(sous.filter(s => s.d !== 'mustalah').flatMap(s => s.requetes))].slice(0, 6), r = await C.chercher(q, { memo, livres: permis, max: 4, parLivre: 2, filtre: u => u.imams.includes(e) }), l = [];
     for (const x of r.pris) { const k = pris.has(`${x.livre}/${x.u.i}`) || passages.has(cleDe(x.livre, x.u)) ? cleDe(x.livre, x.u) : l.length < P.ecoles ? await ajouter(x, 'école', sous.find(s => s.d !== 'mustalah') || sous[0]) : null; if (k && passages.has(k) && !l.some(y => y.passage === k)) l.push({ passage: k, statut: statutAvis(e, x.livre, x.u.t) }); }
-    ecoles[e] = { nom: NOMS_ECOLES[e], etat: l.length ? 'avis rapporté' : 'insuffisamment documentée', avis: l.slice(0, 3), livre_de_l_ecole: e === 'maliki' };
+    // Le propre livre de l'école, quand l'app en a un dont les droits sont établis : un passage au plus, avant les avis rapportés par un autre
+    const id = LIVRE_DE[e]; let propre = false; if (id && (await C.renforts()).includes(id) && await C.generable(id)) { const y = (await C.chercher(q, { memo, livres: [id], seuil: PROPRE_LIVRE, max: 1 })).pris[0]; if (y) { const k = await ajouter(y, 'école', sous.find(s => s.d !== 'mustalah') || sous[0]); if (passages.has(k)) { l.unshift({ passage: k, statut: statutAvis(e, id, y.u.t) }); propre = true; } } }
+    ecoles[e] = { nom: NOMS_ECOLES[e], etat: l.length ? 'avis rapporté' : 'insuffisamment documentée', avis: l.slice(0, 3), livre_de_l_ecole: e === 'maliki' || propre };
   }
   const T = [...passages.values()], divergent = T.filter(p => /اختلف|خلاف/.test(A.pliee(p.t))).length, accord = T.filter(p => /اتفق|اجمع|الاجماع|لا خلاف/.test(A.pliee(p.t))).length; exceptions = T.filter(p => /(?:^| )(?:الا|استثن|ما لم)/.test(A.pliee(p.t))).length;
   J.fait(12, 'programme', `${divergent} passage(s) qui parlent de divergence, ${accord} d'accord${avis ? `, ${Object.values(ecoles).filter(e => e.avis.length).length} école(s) sur 4` : ''}`); J.fait(13, 'programme', `${exceptions} passage(s) avec une condition ou une exception`);
@@ -142,6 +156,7 @@ export const REGLES = `RÈGLES DES OUVRAGES
 - Ne pas trouver une parole dans les textes reçus ne prouve pas qu'elle n'existe pas : écris « je ne l'ai pas trouvée dans les textes consultés ».
 - Chaque passage porte une étiquette entre crochets : elle dit ce qu'il est. Une parole d'un Compagnon, d'un successeur ou de Malik n'est pas une parole du Prophète ﷺ. Dis toujours de qui elle vient.
 - Bidayat al-Mujtahid : écris « Ibn Rushd rapporte que… ». Ce qu'il rapporte d'un imam n'est pas la position officielle ou finale de son école.
+- Al-Mabsut (as-Sarakhsi, hanafite), al-Umm (ash-Shafi'i), al-Mughni (Ibn Qudama, hanbalite) : écris qui parle. L'auteur y expose aussi l'avis d'une autre école avant de lui répondre : lis tout le passage, et n'attribue à l'école de l'auteur que ce qu'il dit être le sien.
 - « Avis retenu », « avis majoritaire », « avis connu » : seulement si le passage l'écrit, et en disant qui le dit.
 - Une condition ou une exception écrite dans un passage accompagne la règle que tu en tires.
 - Un hadith cité dans un de ces livres ne s'attribue pas au Prophète ﷺ s'il n'est pas dans HADITHS CONTRÔLÉS : écris que le livre le rapporte.

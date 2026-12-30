@@ -17,7 +17,9 @@ export const REGLAGES = { seuil: .42, large: .34, parLivre: 3, longueur: 2600 };
 // ── REGISTRE ── cinq niveaux séparés ; aucun ne découle d'un autre
 export const registre = () => lire('assets/corpus/registre.json');
 export async function fiche(id) { const r = await registre(); return Object.hasOwn(r.ouvrages, id) ? r.ouvrages[id] : null; }
-export async function ouvrages(niveau = 'generation') { const r = await registre(); return Object.values(r.ouvrages).filter(o => o.connecte && o.niveaux[niveau]).map(o => o.id); }
+export async function ouvrages(niveau = 'generation') { const r = await registre(); return Object.values(r.ouvrages).filter(o => o.connecte && !o.renfort && o.niveaux[niveau]).map(o => o.id); }
+// Les livres d'école : cherchés seulement quand une question demande l'avis des écoles. Ils ne changent ni la recherche générale, ni la rareté des mots.
+export async function renforts() { const r = await registre(); return Object.values(r.ouvrages).filter(o => o.connecte && o.renfort && o.niveaux.generation).map(o => o.id); }
 // Peut-il partir chez le fournisseur d'IA ? Tout doit être dit « oui » ; un droit incertain, un livre retiré ou exclu par le réglage du propriétaire suffit à refuser
 export async function generable(id) {
   const o = await fiche(id), hors = (process.env.NOUR_EXCLURE_IA || '').split(',').map(s => s.trim().toLowerCase());
@@ -68,7 +70,7 @@ export function decouper(id, passages, x, f) {
     if (s[1] === 'h') { const t = textesDe(s).join(' '), corps = s[3] || '', g = corps.trim() && s[2]?.trim() ? [{ a: 0, b: (s[2] + ' ' + corps).length, nature: 'parole' }, ...segments(t.slice((s[2] + ' ' + corps).length)).map(y => ({ ...y, a: y.a + (s[2] + ' ' + corps).length, b: y.b + (s[2] + ' ' + corps).length }))] : segments(t); q++;
       for (const y of g) { const z = t.slice(y.a, y.b); if (A.mots(z).length < 2) continue; U.push({ i: U.length, ref: s[0], place: i, titre, chapitre, question: q, t: z, a: y.a, nature: y.nature, marques: marquesDe(z), imams: y.nature === 'avis' || y.nature === 'pratique' ? ['maliki'] : [] }); } return; }
     const t = textesDe(s).join('\n'), n = simple(t.slice(0, 120)); if (!t.trim()) return; if (QUESTION.test(n.trim())) q++;
-    U.push({ i: U.length, ref: s[0], place: i, titre, chapitre, question: q, t, a: 0, nature: 'commentaire', marques: marquesDe(t), imams: f?.compare ? imamsDe(t) : [], suite: SUITE.test(n.trim()), ouverte: !finie(t) });
+    U.push({ i: U.length, ref: s[0], place: i, titre, chapitre, question: q, t, a: 0, nature: 'commentaire', marques: marquesDe(t), imams: f?.renfort ? [...new Set([f.ecole, ...imamsDe(t)])] : f?.compare ? imamsDe(t) : [], suite: SUITE.test(n.trim()), ouverte: !finie(t) });
   });
   // La place dans le chapitre : un auteur définit d'abord, puis détaille
   let c = -1, n = 0; for (const u of U) { if (u.chapitre !== c) { c = u.chapitre; n = 0; } u.rang = n++; } return U;
@@ -96,7 +98,7 @@ const reference = async () => Promise.all((await ouvrages('generation')).map(liv
 // pertinence, de 0 à 1 : la part des mots de la demande présents, corrigée par leur proximité. note : le classement entre passages pertinents.
 const debut = (u, G) => { if (u.rang > 1 || !u.titre) return 1; const t = new Set(A.pliee(u.titre).split(' ').map(A.radical)); return G.some(g => g.poids === 1 && t.has(g.radical)) ? (u.rang ? 1.3 : 1.6) : 1; };
 export async function noter(L, q, options = {}) {
-  const G = await preparer(q, options), tous = L.fiche?.niveaux.generation ? (await reference()).map(x => x.index) : [L.index]; if (!G.length) return []; const l = [...A.interroger(L.index, G, { tous })].sort((a, b) => b[1].note * b[1].couverture - a[1].note * a[1].couverture).slice(0, 60);
+  const G = await preparer(q, options), tous = L.fiche?.niveaux.generation && !L.fiche.renfort ? (await reference()).map(x => x.index) : [L.index]; if (!G.length) return []; const l = [...A.interroger(L.index, G, { tous })].sort((a, b) => b[1].note * b[1].couverture - a[1].note * a[1].couverture).slice(0, 60);
   return l.map(([i, s]) => { const u = L.U[i], p = A.proximite(u.titre + ' ' + u.t, G), exact = A.contient(u.t, q); const pertinence = Math.min(1, s.couverture * (.72 + .28 * p) + (exact ? .15 : 0)); return { livre: L.id, u, pertinence, note: s.note * s.couverture * (1 + .5 * p) * (exact ? 1.4 : 1) * debut(u, G), exact }; }).sort((a, b) => b.note - a.note);
 }
 // La pertinence d'abord ; à pertinence proche, la note

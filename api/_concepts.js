@@ -8,14 +8,22 @@ import { plat } from './_lexique.js';
 export const net = s => ' ' + plat(s.replace(/['’ʼ`´-]/g, ' ')).replace(/ة/g, 'ه').replace(/ے/g, 'ي').replace(/ں/g, 'ن').replace(/ٹ/g, 'ت').replace(/ڈ/g, 'د').replace(/ڑ/g, 'ر').replace(/گ/g, 'ك').replace(/چ/g, 'ج').replace(/پ/g, 'ب').replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + ' ';
 const ARABE = /[\u0600-\u06ff]/, sur = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // Un mot arabe garde ses particules collées (و ب ل ف ك ال) ; un mot latin de plus de trois lettres accepte le pluriel (« sai » n'est pas « sais »). Rien n'est deviné au-delà.
-const motif = m => { const n = net(m).trim(); return ARABE.test(n) ? `(?:[وفبلك]{0,2}(?:ال)?|لل)${sur(n)}(?:ه|ها|هم|ي|ك|ا)?` : sur(n) + (n.length > 3 ? '(?:s|e|es)?' : ''); };
+const motif = m => { const n = net(m).trim(); return ARABE.test(n) ? `(?:[وفبلك]{0,2}(?:ال)?|لل)${n.length > 3 && n[0] === 'ي' ? '[اينت]' + sur(n.slice(1)) : sur(n)}(?:ه|ها|هم|ي|ك|ا)?` : sur(n) + (n.length > 3 ? '(?:s|e|es)?' : ''); };
+// Malais et indonésien : préfixes et suffixes réguliers. Darija en lettres arabes : « نصلي », « كنصلي », « غيصلي » sont le même verbe. Réservé aux mots de ces listes.
+const MALAIS = m => { const n = net(m).trim(); return n.includes(' ') || n.length < 4 ? motif(m) : `(?:di|ber|ter|me|mem|men|meng|ke|pe|pen)?${sur(n)}(?:nya|kan|lah|kah|an|i)?`; };
+const DARIJA = m => { const n = net(m).trim(); if (!ARABE.test(n) || n.includes(' ') || n.length < 3) return motif(m); return n.length > 3 && /^[نيت]/.test(n) ? `(?:ك|غ)?[نيت]${sur(n.slice(1))}(?:و|ها|ه|هم)?` : `${motif(m)}(?:ت|و|نا)?(?:لي|ليا|ليه|ليها|لينا)?`; };
 let D = null;
 export function dictionnaire() {
-  if (D) return D; const j = JSON.parse(readFileSync(join(process.cwd(), 'assets/corpus/concepts.json'), 'utf8')), C = j.concepts.map(c => { const mots = [...c.formes.map(f => f.mot), ...c.francais, ...c.anglais, ...c.darija, ...c.malais_indonesien, ...c.ourdou, ...c.translitterations]; return { ...c, r: new RegExp(` (?:${[...new Set(mots.map(motif))].sort((a, b) => b.length - a.length).join('|')})(?= )`, 'u') }; });
-  return (D = { version: j.version, concepts: C, themes: j.themes });
+  if (D) return D; const j = JSON.parse(readFileSync(join(process.cwd(), 'assets/corpus/concepts.json'), 'utf8')), C = j.concepts.map(c => { const mots = [...c.formes.map(f => f.mot), ...c.francais, ...c.anglais, ...c.ourdou, ...c.translitterations].map(motif).concat(c.darija.map(DARIJA), c.malais_indonesien.map(MALAIS)); return { ...c, r: new RegExp(` (?:${[...new Set(mots)].sort((a, b) => b.length - a.length).join('|')})(?= )`, 'u') }; });
+  const longs = [...new Set(j.concepts.flatMap(c => [...c.francais, ...c.anglais, ...c.malais_indonesien, ...c.translitterations]).map(m => net(m).trim()).filter(m => m.length >= 8 && !m.includes(' ') && !ARABE.test(m)))];
+  return (D = { version: j.version, concepts: C, themes: j.themes, longs });
 }
 // Les concepts d'une question, puis les sujets précis qu'ils forment ensemble. Un sujet demande tous les concepts d'un de ses chemins ; le plus précis passe d'abord.
-export function reconnaitre(question) {
+// Une lettre de trop, de moins ou changée, dans un mot long : corrigée seulement si un seul mot du dictionnaire convient et si la question n'a rien donné sans cela
+const proche = (a, b) => { if (Math.abs(a.length - b.length) > 1 || a[0] !== b[0]) return false; let i = 0; while (a[i] === b[i] && i < a.length) i++; let x = a.length - 1, y = b.length - 1; while (x >= i && y >= i && a[x] === b[y]) x--, y--; return x - i < 1 && y - i < 1 || (x - i === 1 && y - i === 1 && a[i] === b[x] && a[x] === b[i]); };
+const corriger = q => net(q).trim().split(' ').map(m => { if (m.length < 7 || ARABE.test(m)) return m; const { longs, concepts } = dictionnaire(); if (concepts.some(c => c.r.test(` ${m} `))) return m; const l = longs.filter(x => proche(m, x)); return l.length === 1 ? l[0] : m; }).join(' ');
+export function reconnaitre(question) { const r = lire(question); if (r.themes.length) return r; const c = corriger(question); return c === net(question).trim() ? r : { ...lire(c), corrige: true }; }
+function lire(question) {
   const { concepts, themes, version } = dictionnaire(), q = net(question), ids = new Set(concepts.filter(c => c.r.test(q)).map(c => c.id)), l = [];
   for (const t of themes) { const poids = Math.max(0, ...t.chemins.map(c => (c.every(g => g.some(x => ids.has(x))) ? c.length : 0))); if (poids) l.push({ ...t, poids, par: new Set(t.chemins.filter(c => c.every(g => g.some(x => ids.has(x)))).flat(2).filter(x => ids.has(x))) }); }
   // Un sujet général s'efface devant un sujet plus précis qui contient tous ses concepts

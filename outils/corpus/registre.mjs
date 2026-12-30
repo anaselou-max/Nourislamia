@@ -11,7 +11,11 @@ const CONNECTES = {
   nukhba: { forme: 'expose', generation: true, sous: ['definitions', 'terminologie'] },
   ibnsalah: { forme: 'expose', generation: true, sous: ['definitions', 'methode'] },
   malik: { forme: 'transmission', generation: true, sous: ['recits', 'avis de Malik'] },
-  bidayamujtahid: { forme: 'expose', generation: true, compare: true, sous: ['droit comparé'] }
+  bidayamujtahid: { forme: 'expose', generation: true, compare: true, sous: ['droit comparé'] },
+  // renfort : ouvert seulement quand la question porte sur les écoles
+  mabsut: { forme: 'expose', generation: true, renfort: true, sous: ['droit hanafite'] },
+  umm: { forme: 'expose', generation: true, renfort: true, sous: ["droit chafi'ite"] },
+  mughni: { forme: 'expose', generation: true, renfort: true, sous: ['droit hanbalite'] }
 };
 // Les six recueils : l'IA n'en lit que l'extrait contrôlé (api/_preuves.js). Les autres récits sont seulement signalés par leur référence (outils/corpus/recits.mjs).
 const EXTRAIT = ['bukhari', 'muslim', 'abudawud', 'tirmidhi', 'nasai', 'ibnmajah'];
@@ -33,7 +37,7 @@ for (const o of O) {
     droits: { utilisation: s?.d.lecture || 'inconnu', indexation: o.droit_indexation, transmission_ia: ia },
     // Cinq niveaux séparés. « controle » et « valide » demandent une personne : aucun programme ne les met à vrai.
     niveaux: { lecture: !!e, recherche: !!c || v || EXTRAIT.includes(id), generation: !!(c?.generation) || (v && permis), controle: false, valide: null },
-    connecte: !!c, acces: c ? 'mots' : v ? 'verset' : EXTRAIT.includes(id) ? 'extrait contrôlé' : 'aucun', forme: c?.forme || '', compare: !!c?.compare, usages: c?.sous || [], reserve_conseil: SENSIBLES.has(id),
+    connecte: !!c, acces: c ? 'mots' : v ? 'verset' : EXTRAIT.includes(id) ? 'extrait contrôlé' : 'aucun', forme: c?.forme || '', compare: !!c?.compare, ...(c?.renfort && { renfort: true }), usages: c?.sous || [], reserve_conseil: SENSIBLES.has(id),
     passages: e?.u || 0, empreinte: e?.h || '', modifie: e ? date(id) : 'inconnu'
   };
 }

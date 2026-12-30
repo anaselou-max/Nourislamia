@@ -3,7 +3,7 @@ toucher|fiqh|contact/baiser+epouse+ablution/annuler; contact/baiser+ablution|
 sommeil_wudu|fiqh|sommeil+ablution/annuler|
 tayammum|fiqh|tayammum|
 gusl|fiqh|gusl; jnaba+priere/ablution/jeune|
-eau_mer|fiqh|mer+ablution/gusl|هو الطهور ماؤه، ماء البحر الطهور
+eau_mer|fiqh|mer+ablution/gusl; mer+eaupure|هو الطهور ماؤه، ماء البحر الطهور
 chat_eau|fiqh|chat+ablution/recipient/lecher/impurete|الهرة إناء ليست بنجس، سؤر الهرة
 chien_vase|fiqh|chien+recipient/lecher/impurete|إذا شرب الكلب في إناء أحدكم فليغسله سبع مرات، ولغ الكلب في الإناء
 impurete|fiqh|impurete+priere/ablution|إزالة النجاسة، أنواع النجاسات
@@ -87,7 +87,7 @@ entretien|fiqh|entretien+epouse/divorce|النفقة على الزوجة
 garde|fiqh|garde+divorce; garde|الحضانة، من أحق بالولد
 fruits_verts|fiqh|fruits+vert+vendre; fruits+vert|بيع الثمار قبل أن يبدو صلاحها، نهى عن بيع الثمار حتى يبدو صلاحها
 riba|fiqh|riba|
-change|fiqh|argent; or+vendre|الذهب بالذهب مثلا بمثل، الصرف
+change|fiqh|argent; or+vendre; or+echanger|الذهب بالذهب مثلا بمثل، الصرف
 defaut_achat|fiqh|defaut+vendre|العيب في المبيع الرد بالعيب
 salaire|fiqh|salaire+vendre/priere; salaire|الإجارة
 associe|fiqh|associe|القراض، الشركة
