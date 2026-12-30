@@ -6,7 +6,7 @@
 
 ## Les dix réponses
 1. **Le planificateur améliore-t-il réellement la recherche ?** Oui, nettement : avec la même recherche par mots, 89 questions sur 90 retrouvées, contre 14.
-2. **BGE-M3 aide-t-il encore quand l'IA écrit déjà les recherches en arabe ?** @@R2@@
+2. **BGE-M3 aide-t-il encore quand l'IA écrit déjà les recherches en arabe ?** Aucun gain prouvé. Dans les dix premiers : une question gagnée, une perdue. Avec al-Umm en plus : une gagnée, deux perdues. Il reste utile **sans** plan : 60 % contre 16 % par les mots.
 3. **Meilleure architecture sur ces questions ?** La fusion (F) met le bon passage en tête 80 fois sur 90, contre 75 pour le plan et les mots (D). Dans les dix premiers, elles sont à égalité. D est plus simple et suffit.
 4. **Laquelle produit le moins de hors-sujet ?** La fusion contrôlée (G), 12 % ; mais elle perd neuf bons résultats. Sans cette perte : D, 18 %.
 5. **Laquelle reconnaît les questions sans réponse ?** Aucune recherche. Le plan, lui, reconnaît les dix sujets modernes sans une erreur. Pour un sujet ancien absent de nos livres : **pas mesuré**.

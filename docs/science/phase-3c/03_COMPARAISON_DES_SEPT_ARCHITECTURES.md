@@ -32,7 +32,11 @@ A rend peu de passages : deux en moyenne, et rien pour 55 questions. A ne cherch
 | G contre F : le contrôle | 0 | 9 | 0,004, **il dégrade** |
 
 ## Temps, mémoire, coût
-@@TEMPS@@
+| Recherche seule, par question | A | B | C | D | E | F | G |
+|---|---|---|---|---|---|---|---|
+| Temps, cinq livres | 0,08 s | 0,04 s | 0,11 s | 0,9 s | 1,1 s | 2,0 s | 2,0 s |
+
+Mesuré pendant que d'autres calculs tournaient, puis refait au calme sur 14 questions : 0,9 s pour D, 1,9 s pour F. L'ordre de grandeur tient. D a pris 2,3 s avec huit livres, machine chargée.
 
 | | Sans plan | Avec plan |
 |---|---|---|
@@ -51,7 +55,17 @@ Les livres ajoutés parlent des mêmes sujets, mais leurs bons passages **ne son
 
 Dans les huit livres, 62 % des passages montrés viennent des trois nouveaux.
 
-@@UMM@@
+### BGE-M3 devient-il utile quand la bibliothèque grossit ?
+Mesuré avec al-Umm en plus : six livres, 20 101 morceaux.
+
+| | R@1 | R@5 | R@10 |
+|---|---|---|---|
+| C, BGE-M3 sans plan | 17 sur 90 | 34 | 42 |
+| D, plan et mots | 58 | **85** | **88** |
+| E, plan et BGE-M3 | 44 | 71 | 83 |
+| F, fusion | **61** | 84 | 87 |
+
+**Non.** F contre D : 12 gagnées et 9 perdues en première place (p = 0,66) ; 1 gagnée et 2 perdues dans les dix premiers. Aucun écart prouvé. BGE-M3 seul baisse plus que les mots.
 
 ## Limite principale
 **Le jeu est devenu trop facile pour départager D et F** : à 89 sur 90, il ne reste plus de place pour un gain. La même IA écrit la question et le plan. L'avantage de la fusion, s'il existe, demande un jeu plus difficile, écrit par quelqu'un d'autre.

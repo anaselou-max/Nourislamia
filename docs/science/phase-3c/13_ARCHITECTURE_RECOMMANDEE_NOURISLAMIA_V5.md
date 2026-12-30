@@ -17,7 +17,7 @@ question
 |---|---|---|
 | Planificateur | **à intégrer**, après un essai sur des réponses entières | de 16 % à 99 % sur ce jeu |
 | Recherche par mots | **garder** ; elle suffit une fois le plan fait | simple, gratuite, aucun modèle à héberger |
-| BGE-M3 | **garder éteint** | @@BGE@@ |
+| BGE-M3 | **garder éteint** | aucun gain prouvé après le plan, avec cinq livres ni avec six ; double le temps de recherche |
 | Contrôle G | **abandonner comme filtre**, garder comme annotation | perd 9 bons passages sur 90 |
 | Silence par seuil de ressemblance | **abandonner** | aucun seuil ne sépare les questions sans réponse |
 | « Sujet récent » du plan | **garder** | 10 sur 10 ; ne couvre pas les sujets anciens |
