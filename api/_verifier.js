@@ -9,7 +9,9 @@ import * as X from './_lexique.js';
 import { classer, devenuesSansCondition, aDireAuLecteur, pourCorriger } from './_quatre.js';
 import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, resumeDesEcoles, interditParUneEcole, avisSuppose, nomme, CERTAINES, sansGeneraliser } from './_doutes.js';
 import { regles as reglesDe, situerMots } from './_conditions.js';
-import { controle4b, controle4c, quatreNiveaux, controle4d3 } from './_version.js';
+import { controle4b, controle4c, quatreNiveaux, controle4d3, controle4d4 } from './_version.js';
+import { presentation } from './_presentation.js';
+import { imamsNommes } from './_positions.js';
 import { essentielle, reprise, controleFinalComplet } from './_final.js';
 import { lier, relier, suites, precisions, controleFinal, comparerTextes } from './_integrite.js';
 const { voit, plat } = X;
@@ -58,7 +60,7 @@ const cleRepere = r => (r.k === 'v' ? r.ref : r.k === 'h' ? 'h:' + r.ref : r.k =
 async function sourceDe(r, { lang, hadiths, passages }) {
   if (r.k === 'v') { const v = await verset(r.ref, lang); return v && { cle: r.ref, k: 'v', ar: v.versets.map(x => x.ar).join(' '), t: v.versets.map(x => x.sens).join(' '), nom: v.nom }; }
   if (r.k === 'h') { const h = hadiths.get(r.ref); return h && { cle: 'h:' + r.ref, k: 'h', ar: h.t, t: '', contexte: h.c.split(' ').slice(-32).join(' '), chapitre: controle4b() ? h.k || '' : '', nom: r.ref }; }
-  if (r.k === 'p') { const p = passages.get(r.ref); return p && { cle: 'p:' + r.ref.replace('/', ':'), k: 'p', livre: r.ref.split('/')[0], ar: p.t, t: p.t, nom: p.nom, etiquette: p.etiquette || '', montre: p.montre || '', ecole: p.ecole || '', ecoles: p.ecoles || [], natures: p.natures || [], ouvrage: !!p.ouvrage && !!p.natures }; }
+  if (r.k === 'p') { const p = passages.get(r.ref); return p && { cle: 'p:' + r.ref.replace('/', ':'), k: 'p', livre: r.ref.split('/')[0], ar: p.t, t: p.t, nom: p.nom, etiquette: p.etiquette || '', montre: p.montre || '', ecole: p.ecole || '', ecoles: controle4d4() && p.compare && p.ouvrage ? [...new Set([...(p.ecoles || []), ...imamsNommes(p.t)])] : p.ecoles || [], natures: p.natures || [], ouvrage: !!p.ouvrage && !!p.natures }; }
   return null;
 }
 const mots = s => plat(s).split(/[^\p{L}\p{M}\p{N}]+/u).filter(Boolean);
@@ -169,7 +171,7 @@ export async function analyser(texte, { lang = 'fr', hadiths = new Map(), passag
     u.liste = []; if (!u.titre && !u.seul && /[:：]\s*[*_]*\s*$/.test(u.t)) for (const v of U.slice(i + 1)) { if (!/^\s*(?:[-*•|]|\d+[.)])\s/.test(lignes[v.l]) || v.section !== u.section) break; u.liste.push(...de(v)); }
     u.appui = !!u.portee.length || U.some(v => v.section === u.section && v.id > j && de(v).length);
   });
-  const C = { lang, question, sources, exempte, sensible, signales }; for (const u of U) u.fautes = await fautesDe(u, C);
+  const C = { lang, question, sources, exempte, sensible, signales }; for (const u of U) { u.fautes = await fautesDe(u, C); if (controle4d4()) u.presente = await presentation(u.t); }
   // Le sens d'un hadith refusé part avec lui
   U.forEach((u, i) => { const p = U[i - 1]; if (u.etiquette && p && p.seul && p.fautes.length && !p.reperes.some(r => sources.has(cleRepere(r)))) for (const v of U) if (v.l === u.l && !v.fautes.length) v.fautes.push({ code: 'suite', detail: '' }); });
   return lier({ lignes, U, sources, exempte, aucune, lang, signales }, renvoie);
@@ -295,6 +297,8 @@ const ficheSource = s => `[[${s.cle}]] ${s.k === 'v' ? `${s.nom}, texte : ${s.ar
 const leverAvant = (A, u) => { if (SOLIDES.includes(u.statut) && u.reference && !u.reperes.length && u.fautes.length && u.fautes.every(f => ['savant', 'ecole', 'recueil'].includes(f.code)) && nomme(u.t, A.sources.get(u.source))) { u.levees = u.fautes.map(f => f.code); u.motifs = []; u.fautes = []; } };      // la seule levée d'avant la 4B
 export const lever = (A, u, regles = []) => {
   if (!controle4b()) return leverAvant(A, u);
+  // Phase 4D.4 : la présentation d'un livre ou de son auteur se contrôle au registre (api/_presentation.js). Une phrase qui rapporte un avis n'est jamais concernée.
+  if (controle4d4() && u.presente && !u.titre && !u.contradiction && u.statut !== 'contradictoire' && refusee(u) && u.fautes.every(f => ['savant', 'ecole', 'arabe'].includes(f.code))) { u.levees = [...u.fautes.map(f => f.code), ...(u.fautes.length ? [] : [u.statut])]; u.motifs = ['présente un livre ou son auteur, conforme au registre']; u.fautes = []; u.statut = 'sans_objet'; u.raison = ''; return; }
   if (!u.fautes.length || u.fautes.some(f => CERTAINES.includes(f.code))) return; const preuve = SOLIDES.includes(u.statut) && !!u.reference, neutre = u.statut === 'sans_objet'; if (!preuve && !neutre) return;
   const m = u.fautes.map(f => motifDeLevee(f.code, u, A, { preuve, neutre, regles })); if (m.every(Boolean)) { u.levees = u.fautes.map(f => f.code); u.motifs = m; u.fautes = []; }
 };

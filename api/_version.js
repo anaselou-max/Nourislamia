@@ -17,3 +17,9 @@ export const quatreNiveaux = () => controle4c() && process.env.NOUR_CONTROLE !==
 export const controle4d3 = () => quatreNiveaux() && process.env.NOUR_CONTROLE !== '4d2';
 // L'étiquette « proche, mais à vérifier » de la phase 4D.3 (_applicabilite.js). Éteinte partout ; NOUR_APPLICABLE=1 l'allume en version d'essai. Elle n'enlève aucun passage.
 export const applicable = () => hors() && process.env.NOUR_APPLICABLE === '1';
+// Les corrections du vérificateur faites en 4D.4 : présentation d'un livre ou d'un auteur contrôlée au registre, rappel de condition mal placé, nom d'imam précédé de « و ». NOUR_CONTROLE=4d3 rend le contrôle d'avant (commit 380301f).
+export const controle4d4 = () => controle4d3() && process.env.NOUR_CONTROLE !== '4d3';
+// Phase 4D.4, éteint partout. NOUR_PREUVES=1 : page sautée entre deux pages transmises, page de début d'un propos coupé, expression du plan presque à égalité dans un livre ouvert en privé (_suites.js).
+export const preuves4d4 = () => hors() && process.env.NOUR_PREUVES === '1';
+// L'auditeur des preuves (_auditeur.js), avant l'écriture. NOUR_AUDIT=local : programme seul, gratuit. NOUR_AUDIT=ia : un appel de plus, seulement pour une question à risque. Éteint partout sans ce réglage.
+export const audit4d4 = () => (hors() && ['local', 'ia'].includes(process.env.NOUR_AUDIT) ? process.env.NOUR_AUDIT : '');

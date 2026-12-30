@@ -4,7 +4,8 @@
 import * as A from './_arabe.js';
 import { plat, voit } from './_lexique.js';
 import { bornes, modes, nomsDe, ecolesDe } from './_integrite.js';
-import { quatreNiveaux } from './_version.js';
+import { refuseDeGeneraliser } from './_presentation.js';
+import { quatreNiveaux, controle4d4 } from './_version.js';
 
 const simple = s => { const { r, p } = A.situee(s); return { r: r.replace(/ة/g, 'ه'), p }; }, M = '(?<![\\u0621-\\u064a])', FIN = '(?![\\u0621-\\u064a])';
 const TEMPS = '(?:فجر|زوال|غروب|طلوع|ليل|ليله|ليالي|ليال|نهار|شمس|شفق|وقت|يوم|يومين|ايام|شهر|شهرين|اشهر|شهور|سنه|سنتين|سنين|حول|حولين|انتصاف|نصف (?:ال)?(?:نهار|ليل)|ظهر|عصر|مغرب|عشا|صبح|ضحي|ضحوه|سحر|عده|رمضان|اسبوع|ساعه)', NOMBRE = '(?:ثلاث|ثلاثه|اربع|اربعه|خمس|خمسه|ست|سته|سبع|سبعه|ثمانيه|تسعه|عشر|عشره|عشرين|ثلاثين|اربعين|ستين|تسعين|مايه)';
@@ -29,7 +30,7 @@ const phraseDe = (t, a, b) => t.slice(...borneDe(t, a, b)).trim();
 export function situerMots(extrait, t) { const e = simple(extrait).r.trim(), { r, p } = simple(t), i = e ? r.indexOf(e) : -1; return i < 0 ? null : [p[i], p[Math.min(p.length - 1, i + e.length - 1)] + 1]; }
 
 const REGLE = /(?:permet|interdi|autoris|exig|requi|admet|valable|valide|suffi|compte|accept|admet|annul|romp|rompt|dispens|rattrap|raccourci|jeun|valid|suffic|count|invalidat|break|make up|يصح|تصح|يجزي|تجزي|يبطل|تبطل|يجوز|تجوز)/iu;
-export const estRegle = u => !u.titre && !/^[^*]{2,90}\*\*\s*$/.test(u.t) && !u.seul && !DISCUTE.test(plat(u.t)) && !(quatreNiveaux() && DESACCORD.test(plat(u.t))) && (!!modes(u.t) || REGLE.test(u.t));
+export const estRegle = u => !u.titre && !/^[^*]{2,90}\*\*\s*$/.test(u.t) && !u.seul && !DISCUTE.test(plat(u.t)) && !(quatreNiveaux() && DESACCORD.test(plat(u.t))) && !(controle4d4() && refuseDeGeneraliser(u.t, modes)) && (!!modes(u.t) || REGLE.test(u.t));
 // « Ibn Rushd évoque une discussion sur… », « il définit… » : décrire un débat ou un mot n'est pas énoncer une règle
 const DISCUTE = /(?<!\p{L})(?:evoque|discussion|discut|definit|designe|explique la divergence|sexplique|discusses?|debate|defines|explains the|يعرف|تعريف|سبب الخلاف|سبب اختلاف)/u;
 // « Ibn Rushd signale un désaccord : un ordre indique-t-il… » : la phrase dit qu'on diverge, elle ne pose pas de règle à borner (phase 4D.2)

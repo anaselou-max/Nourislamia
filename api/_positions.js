@@ -8,6 +8,8 @@ export const CAS = {
   'divergence juridique': 'un passage dit que des savants ne sont pas du même avis', 'information insuffisante': 'les textes trouvés ne permettent pas de le dire', exception: 'un cas est mis à part de la règle', 'différence de classification': 'les auteurs n’emploient pas le même terme'
 };
 const IMAMS = { hanafi: /(?:^| )(?:و|ف|ل)?(?:ابو|ابي|ابا) حنيفه(?= |$)|(?:^| )(?:الحنفيه|الاحناف)(?= |$)/, maliki: /(?:^| )(?:و|ف|ل)?مالك(?:ا)?(?= |$)|(?:^| )المالكيه(?= |$)/, shafii: /(?:^| )(?:و|ف|ل)?الشافعي(?:ه)?(?= |$)/, hanbali: /(?:^| )(?:و|ف|ل)?احمد(?= |$)(?! بن (?:محمد|يوسف|يونس))|(?:^| )الحنابله(?= |$)/, zahiri: /(?:^| )(?<!(?:ابو|ابي|ابا) )(?:و)?(?:داود|اهل الظاهر|الظاهريه)(?= |$)/ };
+// Les imams qu'un texte nomme, même collés à « و » (« وأحمد »)
+export const imamsNommes = t => Object.keys(IMAMS).filter(e => IMAMS[e].test(plie(t)));
 const AUTEUR = { bidayamujtahid: 'Ibn Rushd', mughni: 'Ibn Qudama', mabsut: 'as-Sarakhsi', umm: 'ash-Shafi’i', ibnsalah: 'Ibn as-Salah', nukhba: 'Ibn Hajar', malik: 'Malik' }, plie = s => A.pliee(s).replace(/ة/g, 'ه').replace(/\s+/g, ' ');
 const DIVERGE = /(?:اختلف|اختلفوا|خلاف|مذهبان|ثلاثه مذاهب|ثلاثه اقوال|قولان)/, SANS_DIVERGE = /(?:لا خلاف|بلا خلاف|من غير خلاف|لا اعلم .{0,12}خلاف)/, CONCILIE = /(?:مذهب الجمع|الجمع بين|جمع بين|حمل حديث|وجه الجمع|يجمع بين)/, HEURTE = /(?:تعارض|متعارض|معارض|تضاد)/, EXCEPTE = /(?:يستثني|استثناء|استثني|ما لم |الا اذا|الا ان )/, CLASSE = /(?:اصطلاح|يسميه|يسمونه|سماه|عدوه من|يطلق علي)/, SITUATION = /(?:هذا في |محمول علي|يعني اذا كان|في حق )/;
 // « رواية مالك عن … » et « حدثني … عن مالك عن … » : un maillon de transmission, pas un avis
