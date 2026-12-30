@@ -14,6 +14,8 @@ export function creerSuivi({ mode, langue = '', plafond = {} } = {}) {
     mode, langue, version: '', niveau: 0, sources_trouvees: 0, sources_citees: 0, statuts: {}, corrections: 0, retirees: 0, abstention: false, appels, etapes, limites: L,
     total: () => appels.reduce((t, a) => ({ entree: t.entree + a.entree, cache: t.cache + a.cache, ecriture: t.ecriture + a.ecriture, sortie: t.sortie + a.sortie, usd: t.usd + a.usd }), { entree: 0, cache: 0, ecriture: 0, sortie: 0, usd: 0 }),
     reste: () => Math.max(0, L.appels - appels.length),
+    // Une correction n'aide que si elle peut être relue : elle renvoie tout le dossier, plus la première réponse. Au-delà de la limite, elle serait payée puis jetée (essai du 30/12/2026, Q12).
+    relisible() { const r = appels.findLast(a => a.role === 'reponse'); if (!r) return true; const t = s.total(); return t.entree + t.cache + t.ecriture + t.sortie + (r.entree + r.cache + r.ecriture) * 1.05 + r.sortie < L.jetons && t.usd + r.usd * 1.1 < L.question; },
     // Demandé avant chaque appel payant : au-delà d'une limite, l'appel ne part pas
     // Essai payant (version d'essai seulement) : un appel ne part que si son coût le plus élevé possible tient encore dans le plafond ; un appel sans facture lisible compte pour ce maximum
     plafond: 0, engage: () => appels.reduce((t, a) => t + (['end_turn', 'max_tokens', 'refusal', 'stop_sequence'].includes(a.motif) ? a.usd : a.pire || 0), 0),

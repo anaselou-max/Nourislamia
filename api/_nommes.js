@@ -6,9 +6,12 @@ import * as A from './_arabe.js';
 import { demandes } from './_planificateur.js';
 import { unFonds } from './_livres.js';
 import { identite } from './_references.js';
+import { contexteCible } from './_version.js';
 
 // Réglés sur les plans de la phase 3C (113 recherches dans un livre nommé, docs/qualite/v7/recherche-3c.json), pas sur les passages manqués de la 4A
 export const TETE = 3, MIN_LIVRE = 5, MAX_LIVRE = 7, PLACE = 26000;        // passages de tête ; au moins, au plus par livre ; place à part, en caractères, pour que ces livres ne chassent pas ce qui est déjà trouvé
+// Le passage qui porte mot pour mot l'expression attendue, trouvé puis écarté faute de place : en 4C, l'un d'eux répondait à la question. Il a une petite place à part, la taille moyenne des commentaires inutiles retirés (2 836 caractères), et ne chasse rien.
+export const RESERVE = 3000;
 const ASSEZ = C.REGLAGES.seuil, ENTIERE = .95, K = 60;
 
 // Deux classements qui ne se trompent pas aux mêmes endroits : la somme des ressemblances (un passage très proche d'une seule demande monte), et la fusion des rangs (un passage souvent bien placé monte)
@@ -23,10 +26,10 @@ export async function classer(id, plan, { synonymes = false } = {}) {
   const D = demandes(plan), tout = []; for (const d of D) tout.push([await lire(d.q), d.poids]); const parSous = []; for (const s of plan.sous_questions || []) { const l = []; for (const q of s.recherches) l.push([await lire(q), 1]); if (l.length) parSous.push(parForce(l)); }
   const bornes = []; for (const q of [...(plan.conditions || []), ...(plan.exceptions || []), ...(plan.contraires || [])]) bornes.push([await lire(q), 1]);
   const a = tresser([parForce(tout), parRang(tout)]), tete = a.slice(0, TETE), neuf = l => { const x = l.find(k => !tete.includes(k)); if (x && !l.slice(0, 1).some(k => tete.includes(k))) tete.push(x); }; parSous.forEach(neuf); if (bornes.length) neuf(parForce(bornes));
-  for (const q of plan.expressions || []) { const x = [...await lire(q)].sort((a, b) => b.c - a.c)[0]; if (x?.p >= ENTIERE && !tete.includes(x.cle)) tete.push(x.cle); }      // la suite de mots attendue par le plan est là, presque entière
+  const exactes = new Set(); for (const q of plan.expressions || []) { const x = [...await lire(q)].sort((a, b) => b.c - a.c)[0]; if (x?.p >= ENTIERE && A.mots(q).length >= 2) exactes.add(x.cle); if (x?.p >= ENTIERE && !tete.includes(x.cle)) tete.push(x.cle); }      // la suite de mots attendue par le plan est là, presque entière
   const nombre = Math.max(MIN_LIVRE, Math.min(MAX_LIVRE, tete.length)), ordre = [...new Set([...tete, ...a])], meilleur = new Map();
   for (const [q, r] of M) for (const x of r) if (!(meilleur.get(x.cle)?.p >= x.p)) meilleur.set(x.cle, { ...x, q });
-  return { nombre, ordre: ordre.map(k => meilleur.get(k)), vus: meilleur.size, requetes: D.map(d => d.q) };
+  return { nombre, exactes, ordre: ordre.map(k => meilleur.get(k)), vus: meilleur.size, requetes: D.map(d => d.q) };
 }
 
 // L'état d'un livre nommé, lu au registre avant toute recherche
@@ -48,7 +51,7 @@ export async function ouvrirLesNommes(plan, { parLivre = MAX_LIVRE } = {}) {
     const de = x => { const i = sous.findIndex(s => s.recherches.includes(x.q)); return i < 0 ? 0 : i; };
     sous.forEach((s, i) => { const miens = bons.filter(x => de(x) === i), t = ligne(i, { requetes: i ? s.recherches : r.requetes.filter(q => !sous.slice(1).some(y => y.recherches.includes(q))), resultats: r.vus, relance, selectionnes: miens.map(x => x.cle) });
       if (!i) t.rejets = r.ordre.slice(0, 15).filter(x => !bons.includes(x)).map(x => ({ passage: x.cle, cause: x.p < ASSEZ ? 'ressemblance trop faible' : 'moins bien classé' }));
-      if (!bons.length) t.absence = 'rien d’assez proche avec ces mots ; cela ne dit pas que le livre n’en parle pas'; else if (!miens.length) t.absence = 'aucun passage propre à cette sous-question ; voir les autres'; choix.push(...miens.map(x => ({ livre: id, u: x.u, cle: x.cle, q: x.q, pertinence: Math.round(x.p * 100) / 100, sous: i, rang: bons.indexOf(x), trace: t }))); });
+      if (!bons.length) t.absence = 'rien d’assez proche avec ces mots ; cela ne dit pas que le livre n’en parle pas'; else if (!miens.length) t.absence = 'aucun passage propre à cette sous-question ; voir les autres'; choix.push(...miens.map(x => ({ livre: id, u: x.u, cle: x.cle, q: x.q, pertinence: Math.round(x.p * 100) / 100, sous: i, rang: bons.indexOf(x), ...(contexteCible() && r.exactes.has(x.cle) && { exacte: true }), trace: t }))); });
   }
   return { choix: choix.sort((a, b) => a.rang - b.rang), trace };      // si la place manque, chaque livre garde d'abord ses meilleurs passages
 }

@@ -4,4 +4,8 @@ const hors = () => process.env.VERCEL_ENV !== 'production';
 // Le contrôle corrigé en 4B (faux refus levés, titres de chapitre montrés, conditions, réponse essentielle). NOUR_CONTROLE=4a rend, phrase pour phrase, le contrôle d'avant (commit b82e329).
 export const controle4b = () => hors() && process.env.NOUR_CONTROLE !== '4a';
 // L'ouverture des livres que le plan nomme : deux fois plus de texte. NOUR_NOMMES=0 la coupe.
+// Les corrections faites après les huit essais de la 4C. NOUR_CONTROLE=4b rend, phrase pour phrase, le contrôle qui a été essayé (commit 6b091dd).
+export const controle4c = () => controle4b() && process.env.NOUR_CONTROLE !== '4b';
+// Le contexte trié après ces essais : plus de commentaire de verset hors sujet, et l'expression exacte d'abord. NOUR_CONTEXTE=4b rend la sélection essayée.
+export const contexteCible = () => hors() && process.env.NOUR_CONTEXTE !== '4b';
 export const livresNommes = () => hors() && process.env.NOUR_NOMMES !== '0';

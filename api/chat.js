@@ -13,6 +13,7 @@ import { analyser, decouper, retirer, publier, reporter, verifier } from './_ver
 import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
 import { phase2, planifie, planComplet, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
+import { controle4c, contexteCible } from './_version.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000, DELAI = 240000;
 
@@ -43,6 +44,12 @@ async function sansPreuve(t, pose, lang) {
   const p = (await textes(lang)).livre.sansPreuve; return t.includes(p) ? '' : p;
 }
 
+// Les versets dont le commentaire est donné à l'IA. Ceux qu'une recherche de mots ajoutait pour compléter n'ont servi à aucune des 28 réponses réelles de la 4A et de la 4C (62 versets, tous inutiles) : ils ne sont plus ouverts.
+export async function versetsAOuvrir(proposes = [], recherches = []) {
+  const l = [...proposes]; if (contexteCible()) return l; const { chercherVersets } = await import('./_imam.js');
+  for (const r of await Promise.all((recherches || []).slice(0, 3).map(q => chercherVersets(q, 2)))) for (const v of r) if (!l.includes(v)) l.push(v); return l;
+}
+
 // ── UNE RÉPONSE ── analyse, sources, écriture, contrôle : le lecteur ne reçoit que le texte contrôlé. dire(étape) annonce une étape au moment où elle commence.
 export async function repondre({ messages, lang, rubrique, req, signal, s, dire }) {
   s.version = VERSION; s.absents = []; const question = messages.at(-1).content, avant = messages.slice(0, -1), large = phase2(); let sujet = sujetSensible(question);
@@ -59,8 +66,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   dire('sources');
   let D = null, hadiths = trouves.hadiths; const plan = trouves.plan || {};
   const P = await s.etape('sources', async () => {
-    laisserPasser(req); const versets = [...trouves.versets], M = large && await import('./_moteur.js'), requetes = [...(plan.recherches || []), ...(plan.sous_questions || []).flatMap(q => q.recherches || [])];
-    if (large) for (const l of await Promise.all((plan.recherches || []).slice(0, 3).map(async q => (await import('./_imam.js')).chercherVersets(q, 2)))) for (const v of l) if (!versets.includes(v)) versets.push(v);
+    laisserPasser(req); const versets = large ? await versetsAOuvrir(trouves.versets, plan.recherches) : [...trouves.versets], M = large && await import('./_moteur.js'), requetes = [...(plan.recherches || []), ...(plan.sous_questions || []).flatMap(q => q.recherches || [])];
     const P = await passages(versets, lang, large ? { requetes, strict: true } : {}).catch(e => { console.error('[chat] livres', e.message); s.absents.push('tafsirs'); return new Map(); });
     // Le moteur V3 cherche dans les ouvrages, écarte les hadiths hors sujet et prépare le dossier. En panne, la réponse se fait sans lui et le dit dans la trace.
     if (large) { D = await M.documenter({ question, plan, hadiths, planifie: planifie() || complet, fondue: fondue() }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
@@ -77,7 +83,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
   const brut = await s.etape('ecriture', () => ecrire(messages, 'reponse'));
   dire('verification');
   const C = { lang, question: messages.filter(m => m.role === 'user').map(m => m.content).join('\n'), hadiths, passages: P, sensible: sujet, liens: large, signales: [...new Set((D?.sous || []).flatMap(x => x.signales || []).map(r => r.ref.split(':')[0]))] };
-  const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels + (complet ? 1 : 0), s.appels.length + 2); } }), signal, reste: s.reste, note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
+  const V = await s.etape('verification', () => verifier(brut, C, { ...(large && s.niveau === 2 && process.env.NOUR_CORRECTION === '1' && { ouvrir: () => { s.limites.appels = Math.min(NIVEAUX[3].appels + (complet ? 1 : 0), s.appels.length + 2); } }), signal, reste: s.reste, ...(controle4c() && { relisible: s.relisible }), note: m => console.error('[chat]', m), corriger: demande => ecrire([...messages, { role: 'assistant', content: brut || '…' }, { role: 'user', content: demande }], 'correction') }));
   let filtre, fin; const montrer = async t => { filtre = poser(hadiths, lang, false, P); fin = await filtre.ajouter(sujet ? await orienter(t, lang) : t) + await filtre.finir(); }; await montrer(V.texte);
   // Dernière vérification, sur le texte tel qu'il s'affiche : une phrase que la mise en forme a coupée part, avec ce qui en dépend
   if (!V.abstention) { const B = reporter(V.analyse, await analyser(V.texte, C)), coupees = nonAffichees(B, fin); if (coupees.length) { const x = await publier(B, coupees, C); V.texte = x.texte; V.retirees += x.retirees; V.defauts.push(...coupees.map(id => ({ code: 'affichage', t: B.U.find(u => u.id === id).t }))); await montrer(x.texte); } }

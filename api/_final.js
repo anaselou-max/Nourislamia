@@ -2,14 +2,19 @@
 // Ce contrôle retrouve des mots, des repères et des liens entre phrases. Il ne garantit pas la justesse religieuse : ce qu'il ne sait pas juger est écrit dans « a_relire ».
 import * as X from './_lexique.js';
 import { bornes } from './_integrite.js';
+import { controle4c } from './_version.js';
 const { voit, plat } = X, REPERES = /\[\[[^\]\n]*\]\]/g, SOLIDES = ['direct', 'interpretation', 'divergence'];
 const DIRECTE = /^[\s*_>-]*(?:reponse (?:directe|courte|breve)|en bref|en resume|en un mot|(?:direct|short|brief) answer|in short|respuesta (?:directa|breve)|en resumen|resposta (?:direta|curta)|em resumo|risposta (?:diretta|breve)|in breve|kurze antwort|direkte antwort|kurz gesagt|kort antwoord|direct antwoord|kortom|jawaban (?:langsung|singkat|ringkas)|kisa cevap|dogrudan cevap|jibu (?:fupi|la moja kwa moja)|amsa (?:a takaice|kai tsaye)|краткий ответ|прямой ответ|الجواب|الجواب المباشر|الخلاصه|مختصر جواب|خلاصہ|پاسخ کوتاه|সংক্ষিপ্ত উত্তর|संक्षिप्त उत्तर|简短回答|簡短回答|直接回答)/u;
+// « J'ai compris que vous parlez de… » redit la question : ce n'est pas la réponse (phase 4C)
+const REDITE = /(?:j.?ai (?:bien )?compris (?:que|votre)|je comprends que vous|vous (?:me )?demandez|votre question (?:porte|concerne)|i understand (?:that )?you|you are asking|your question (?:is|concerns)|(?:he entendido|entiendo) que|entendi que|ho capito che|ich verstehe,? dass|ik begrijp dat|saya (?:faham|paham|memahami)|فهمت|سوالك عن)/u;
 const refusee = u => u.fautes?.length > 0 || (u.statut && u.statut !== 'sans_objet' && !SOLIDES.includes(u.statut));
 
 // La phrase qui répond : celle que le texte annonce lui-même, sinon la première qui affirme quelque chose ou avoue une limite
 export function essentielle(A) {
-  const l = A.U.filter(u => !u.titre && !u.seul && !u.etiquette && !A.exempte?.(u.t.replace(REPERES, ' ')) && /\p{L}{3}/u.test(u.t.replace(REPERES, ' '))), dite = l.find(u => DIRECTE.test(plat(u.t)) && u.t.replace(REPERES, ' ').split(/\s+/).length > 5); if (dite) return dite;
-  return l.slice(0, 6).find(u => u.fautes?.length || u.statut && u.statut !== 'sans_objet' || voit(X.LIMITE, u.t)) || null;
+  const l = A.U.filter(u => !u.titre && !u.seul && !u.etiquette && !A.exempte?.(u.t.replace(REPERES, ' ')) && /\p{L}{3}/u.test(u.t.replace(REPERES, ' '))), dite = l.find(u => DIRECTE.test(plat(u.t)) && u.t.replace(REPERES, ' ').split(/\s+/).length > 5); const compte = u => u.fautes?.length || u.statut && u.statut !== 'sans_objet' || voit(X.LIMITE, u.t);
+  if (dite && controle4c() && !compte(dite) && REDITE.test(plat(dite.t))) return l.slice(l.indexOf(dite) + 1).slice(0, 3).find(compte) || dite;
+  if (dite) return dite;
+  return l.slice(0, 6).find(compte) || null;
 }
 // La réponse essentielle refusée peut être reprise de l'autre brouillon si, là-bas, elle a été acceptée, avec sa preuve, et si elle se comprend seule
 export function reprise(autre, renvoie) {

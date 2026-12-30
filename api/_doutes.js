@@ -3,7 +3,8 @@
 // Une faute probable n'est levée que si deux conditions tiennent ensemble : le second lecteur l'a jugée (preuve montrée, ou phrase qui n'affirme rien), et le programme retrouve lui-même ce qui manquait.
 // Sans second lecteur (Espace Imam, panne), rien n'est levé. Dans une langue dont les verbes ne sont pas connus ici, une phrase « sans affirmation » n'est pas levée non plus.
 import * as X from './_lexique.js';
-import { nomsDe, ecolesDe } from './_integrite.js';
+import { nomsDe, ecolesDe, motsForts, modes } from './_integrite.js';
+import { controle4c } from './_version.js';
 const { voit, plat } = X, REPERES = /\[\[[^\]\n]*\]\]/g, propre = s => s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_#]/g, ' ').replace(/\s+/g, ' ').trim();
 const CITATION = /«\s*([^»\n]+?)\s*»|“([^”\n]+)”|"([^"\n]+)"|„([^“”\n]+)[“”]/g, citees = s => [...s.matchAll(CITATION)].map(m => m.slice(1).find(Boolean));
 const arabe = s => plat(s).replace(/ة/g, 'ه');
@@ -43,6 +44,23 @@ const D_AR = /صحيح|حسن|ضعيف|موضوع|معلل|شاذ|مرسل|من�
 const nomsDans = (table, s) => { const o = X.ouvrirElision(s); return Object.keys(table).filter(k => voit(table[k], s) || voit(table[k], o)); }, FONDATEUR = { hanafi: 'hanifa', maliki: 'malik', hanbali: 'ahmad' };
 export const nomme = (s, p) => p?.k === 'p' && nomsDans(X.NOMS, s).every(n => n === X.auteurDe[p.livre] || (p.ecoles || []).some(e => FONDATEUR[e] === n) || voit(X.NOMS[n], p.t)) && nomsDans(X.ECOLES, s).every(e => p.ecole === e || (p.ecoles || []).includes(e) || voit(X.ECOLES[e], p.t)) && nomsDans(X.RECUEILS, s).every(k => voit(X.RECUEILS[k], p.t));
 
+// « Ce passage ne suffit pas à établir la position retenue dans l'école… » : une prudence, pas un avis (phase 4C). Rien d'affirmatif avant, entre les deux, ni après.
+const AVIS = /(?<!\p{L})(?:avis|position|opinion|view|posicion|posicao|posizione|meinung|standpunkt|standpunt|mening|pendapat|قول|راي|مذهب)/u;
+function limiteAvouee(t, lang) {
+  const p = plat(t).replace(/[.\s]+$/, ''), n = NIE_PREUVE.exec(p), m = n && AVIS.exec(p.slice(n.index + n[0].length)); if (!m || attribue(t, lang)) return false;
+  const entre = p.slice(n.index + n[0].length).slice(0, m.index), apres = p.slice(n.index + n[0].length + m.index + m[0].length); return !/[,;:.]|(?<!\p{L})(?:mais|but|car|et|and|pero|y|mas|ma|aber|maar|tetapi|لكن)(?!\p{L})/u.test(entre) && !/[;:.]/.test(apres) && !attribueRetenu(apres);
+}
+// « L'avis retenu chez les hanafites ne permet pas cette pratique » : ici, c'est l'école qui interdit ; « ce passage ne permet pas de connaître… » avoue une limite. Trou trouvé en piégeant les corrections de la 4C.
+let ecoleInterdit; export function interditParUneEcole(t) { ecoleInterdit ||= new RegExp(`(?<!\\p{L})(?:[ld]|qu)?(?:ecole|avis|position|opinion)(?: \\p{L}+){0,4}? (?:chez les |des |d)?(?:${Object.values(X.ECOLES).map(r => r.source).join('|')})\\p{L}*(?: [\\p{L}]+){0,2}? ne (?:le |la |les )?permet`, 'u'); const p = plat(propre(t)).replace(/[’'ʼ]/g, ''); return ecoleInterdit.test(p) && !/(?<!\p{L})(?:textes?|passages?|livres?|extraits?|sources?)(?!\p{L})[^.]*ne (?:le |la |les )?permet/u.test(p); }
+// Un résumé de plusieurs écoles, qui renvoie aux passages cités : chaque école nommée doit avoir, dans la réponse, sa propre phrase prouvée sur le même sujet, sans force contraire (phase 4C).
+// Le programme ne vérifie pas que toutes disent exactement la même chose : c'est le second lecteur qui l'a jugé, et la phrase va dans la liste « à relire ».
+const RENVOI = /(?<!\p{L})(?:ci-dessous|ci-dessus|cites?|citees?|consultes?|suivants?|below|above|cited|consulted|following|citados?|consultados?|siguientes|seguintes|citati|seguenti|genannten|folgenden|genoemde|berikut|dikutip|المذكوره|التاليه|ادناه|المنقوله)(?!\p{L})/u;
+export function resumeDesEcoles(u, A, solide) {
+  if (!u.reference || !solide(u) || !u.fautes.length || !u.fautes.every(f => f.code === 'ecole') || !RENVOI.test(plat(propre(u.t))) || voit(X.CONSENSUS, u.t)) return ''; const S = A.sources.get(u.source), m = motsForts(u.t), f = modes(u.t).split('+').filter(Boolean);
+  const dite = e => A.U.some(v => { const s = A.sources.get(v.source); if (v === u || v.titre || v.seul || v.fautes.length || !solide(v) || !v.reference || s?.k !== 'p' || !(s.ecole === e || (s.ecoles || []).includes(e))) return false; const g = modes(v.t).split('+').filter(Boolean); return [...motsForts(v.t)].filter(x => m.has(x)).length >= 2 && (!f.length || !g.length || f.some(x => g.includes(x))); });
+  return nomsDans(X.NOMS, u.t).every(n => voit(X.NOMS[n], S?.t || '')) && nomsDans(X.ECOLES, u.t).every(e => S?.ecole === e || dite(e)) ? 'chaque école nommée a sa phrase prouvée dans la réponse' : '';
+}
+
 // La raison de lever une faute, ou '' si elle reste. u.preuve : le second lecteur a montré des mots retrouvés dans la source ; u.neutre : il a dit que la phrase n'affirme rien.
 export function motifDeLevee(code, u, A, { preuve, neutre, regles = [] }) {
   if (CERTAINES.includes(code)) return ''; const t = propre(u.t), S = preuve ? A.sources.get(u.source) : null, a = S ? arabe(S.ar || '') : '', regle = regles.some(m => plat(t).includes(m)) || DUR.test(plat(t));
@@ -55,6 +73,7 @@ export function motifDeLevee(code, u, A, { preuve, neutre, regles = [] }) {
     if (code === 'retenu') return X.RETENU_AR.test(a) ? 'la source montrée emploie elle-même ce mot' : '';
     return '';
   }
+  if (neutre && !regle && ['ecole', 'retenu'].includes(code) && controle4c() && limiteAvouee(t, A.lang)) return 'la phrase dit que le passage ne suffit pas à établir cet avis';
   // Une ligne de tableau, ou « École : … », donne un avis à celui qu'elle nomme
   if (/^\s*\|/.test(u.ligne || '') || /^[^:：|]{2,40}[:：|]\s*\S/.test(t) && (nomsDe(t.split(/[:：|]/)[0]).length || ecolesDe(t.split(/[:：|]/)[0]).length)) return '';
   if (!neutre || regle || voit(X.ALLAH, t) && code !== 'savant' && code !== 'ecole') return '';

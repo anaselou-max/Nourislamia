@@ -1,7 +1,7 @@
 // api/_integrite.js — Le sens tient-il encore quand une phrase part, est réécrite ou traduite ? Programme seul, sans IA et sans dépense.
 // Chaque phrase connaît celles dont elle dépend, par leur numéro. Après chaque changement, on vérifie que ce qui reste parle toujours de la même chose.
 // Les mots des 20 langues servent à reconnaître un lien ; la décision, elle, se prend sur les numéros. Listes écrites par IA, sans relecture humaine.
-import { controle4b } from './_version.js';
+import { controle4b, controle4c } from './_version.js';
 import * as X from './_lexique.js';
 const { plat, voit } = X, REPERES = /\[\[\s*([^\]\n]*?)\s*\]\]/g;
 const net = s => (plat(s.replace(REPERES, ' ').replace(/[\u2066-\u2069*_>#]/g, '')).replace(/[’‘ʼ']/g, '').replace(/\s+/g, ' ').trim() + ' ');
@@ -82,7 +82,7 @@ export function relier(A, liens) {
   A.relie = true; for (const { n, depend = [], precise = 0 } of liens) { const u = A.U.find(x => x.id === n); if (!u || u.seul || u.titre) continue; for (const id of depend) if (Number.isInteger(id) && id < n && A.U.some(x => x.id === id && !x.seul) && !u.depend.some(d => d.id === id)) u.depend.push({ id, type: 'lecture', famille: FAMILLES.lecture }); if (!u.precise && Number.isInteger(precise) && precise > 0 && precise < n && A.U.some(x => x.id === precise && !x.seul && !x.titre)) u.precise = precise; }
   return A;
 }
-const motsForts = s => { const p = net(s); return new Set(/\p{Script=Han}/u.test(p) ? [...p.replace(/[^\p{Script=Han}]/gu, '')].map((c, i, l) => c + (l[i + 1] || '')) : p.split(/[^\p{L}\p{M}\p{N}]+/u).filter(w => w.length > 3)); };
+export const motsForts = s => { const p = net(s); return new Set(/\p{Script=Han}/u.test(p) ? [...p.replace(/[^\p{Script=Han}]/gu, '')].map((c, i, l) => c + (l[i + 1] || '')) : p.split(/[^\p{L}\p{M}\p{N}]+/u).filter(w => w.length > 3)); };
 const partage = (a, b) => [...a].filter(x => b.has(x)).length;
 
 // Une liaison retirée : « Toutefois, le voyageur… » devient « Le voyageur… ». Rend null si la phrase ne peut pas être rendue autonome sans doute.
@@ -146,10 +146,12 @@ export const modes = s => Object.keys(MODES).filter(k => MODES[k].test(net(s))).
 const cles = s => [...s.matchAll(REPERES)].map(m => m[1].replace(/\s/g, '').toLowerCase()), egal = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 const etendue = (s, g) => (tout(net(s), g) ? 'général' : part(net(s), g) ? 'partiel' : 'non précisée');
 const CERTAIN = R(['il est (?:etabli|certain|prouve|evident)|sans (?:aucun )?doute|incontestabl|it is (?:certain|established|proven)|undoubtedly|sin duda|sem duvida|sudah pasti|ohne zweifel|zonder twijfel|senza dubbio|без сомнения', 'لا شك|من الثابت|بلا شبه']);
+// « Si quelqu'un renonce… » et « celui qui renonce… » posent la même condition (phase 4C). Une seule des deux phrases l'écrit ainsi, sinon une condition a pu se perdre.
+const RELATIF = /(?<!\p{L})(?:celui qui|celle qui|ceux qui|quiconque|whoever|anyone who|(?:he|one|the person) who|quien|aquel que|quem|aquele que|chi|colui che|wer|derjenige|degene die|wie|barang ?siapa|orang yang)(?!\p{L})/u;
 // Compare une phrase et sa nouvelle écriture, dans la même langue. Rend les différences de sens visibles par programme.
 export function ecarts(a, b, lang = 'fr') {
   const d = [], dit = (code, detail = '') => d.push({ code, detail }), x = net(a), y = net(b);
-  if ((negations(a, lang) + negations(b, lang)) % 2) dit('negation'); if (!si(x, lang) !== !si(y, lang)) dit('condition');
+  if ((negations(a, lang) + negations(b, lang)) % 2) dit('negation'); if (!si(x, lang) !== !si(y, lang) && !(controle4c() && (si(x, lang) ? RELATIF.test(y) && !RELATIF.test(x) : RELATIF.test(x) && !RELATIF.test(y)))) dit('condition');
   if (part(x, lang) && !part(y, lang) || tout(y, lang) && !tout(x, lang)) dit('etendue'); if (modes(a) !== modes(b)) dit('force');
   if (nomsDe(a).some(n => !nomsDe(b).includes(n)) || nomsDe(b).some(n => !nomsDe(a).includes(n))) dit('personne'); if (voit(X.SAVANTS, a) !== voit(X.SAVANTS, b) && !d.some(z => z.code === 'personne')) dit('personne'); if (!egal(ecolesDe(a), ecolesDe(b))) dit('ecole');
   if (voit(X.CONSENSUS, b) && !voit(X.CONSENSUS, a) || CERTAIN.test(y) && !CERTAIN.test(x)) dit('accord'); if (!egal(CHIFFRE(a), CHIFFRE(b))) dit('nombre'); if (!saufs(x, lang) !== !saufs(y, lang) && !si(x, lang) !== !si(y, lang)) dit('exception');

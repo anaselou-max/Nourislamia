@@ -6,9 +6,9 @@ import { structure, objet, CHAINE, LISTE } from './_ia.js';
 import { recueil, verset, motsDuCoran, motsDuRecueil, nu } from './_imam.js';
 import { arabeConnu } from './_preuves.js';
 import * as X from './_lexique.js';
-import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, nomme, CERTAINES } from './_doutes.js';
+import { conclusionRefusee, regleNue, motifDeLevee, intituleSeul, ecartLeve, resumeDesEcoles, interditParUneEcole, nomme, CERTAINES } from './_doutes.js';
 import { regles as reglesDe, situerMots } from './_conditions.js';
-import { controle4b } from './_version.js';
+import { controle4b, controle4c } from './_version.js';
 import { essentielle, reprise, controleFinalComplet } from './_final.js';
 import { lier, relier, suites, precisions, controleFinal, comparerTextes } from './_integrite.js';
 const { voit, plat } = X;
@@ -99,7 +99,7 @@ async function fautesDe(u, C) {
   if (LIEN.test(s)) dit('lien');
   if (!s.replace(/[\s*#>.,:;|-]/g, '') || exempte(s) || signalAdmis(s, C)) return f;
   const S = u.portee.map(k => C.sources.get(k)).filter(Boolean), a = k => S.some(x => x.k === k), cite = k => [...C.sources.values()].some(x => x.k === k), etiquetteSeule = (u.titre > 0 && mots(s).length <= 6 && !/[.:：]/.test(s)) || intitule(u, s), P = S.filter(x => x.k === 'p'), rtl = N.rtl(lang);
-  const limite = u.prudent || voit(X.LIMITE, s) || (X.QUESTION.test(s) && !u.etiquette), Q = plat(question), cites = citations(s), libres = cites.filter(x => !(Q.includes(plat(x).trim()) && limite));      // reprendre la phrase du lecteur pour dire qu'elle n'est pas prouvée est permis
+  const limite = u.prudent || voit(X.LIMITE, s) && !(controle4c() && interditParUneEcole(s)) || (X.QUESTION.test(s) && !u.etiquette), Q = plat(question), cites = citations(s), libres = cites.filter(x => !(Q.includes(plat(x).trim()) && limite));      // reprendre la phrase du lecteur pour dire qu'elle n'est pas prouvée est permis
   const recueils = nomsDans(X.RECUEILS, s), ecoles = nomsDans(X.ECOLES, s.replace(/(?:ibn|bin|ben|b\.|ибн)\s+[hḥхХ][aа][nн][bб][aа][lл]\b/giu, ' ')).filter(k => !(k === 'shafii' && !/ecole|madh|mazh|mezh|мазхаб|مذهب|juri|school/.test(plat(s)) && P.some(p => p.livre === 'umm'))), noms = nomsDans(X.NOMS, s), dire = voit(X.DIT, s), allah = voit(X.ALLAH, s), prophete = voit(X.PROPHETE, plat(s).replace(X.PAS_DU_PROPHETE, ' ')), compagnon = voit(X.COMPAGNONS, s);
   // Références : un numéro ne vient que de l'app
   const chiffre = s.replace(/^\s*\d+[.)]\s/, '');
@@ -332,6 +332,7 @@ export function juger(A, r, { regles, liens = false }) {
     // Une annonce (« Voici le hadith : ») n'affirme rien d'autre que ce qui la suit, et qui est contrôlé
     if (u.statut === 'insuffisant' && !u.fautes.length && u.portee.length && /[:：]\s*[*_]*\s*$/.test(brut) && !regles.some(m => plat(brut).includes(m)) && !nomsDans(X.NOMS, brut).length && !nomsDans(X.ECOLES, brut).length && !voit(X.CONSENSUS, brut)) { u.statut = 'sans_objet'; u.raison = ''; }
   }
+  if (controle4c()) for (const u of U) { const m = resumeDesEcoles(u, A, v => SOLIDES.includes(v.statut)); if (m) { u.levees = u.fautes.map(f => f.code); u.motifs = [m]; u.fautes = []; } }
   if (liens) relier(A, r.phrases);
 }
 export const refusee = u => u.fautes.length > 0 || (u.statut && u.statut !== 'sans_objet' && !SOLIDES.includes(u.statut));
@@ -377,7 +378,8 @@ const demandeDeFond = (A, e, bornees) => (e ? `\n\nLA PHRASE QUI RÉPOND À LA Q
 
 // ── ENSEMBLE ── texte proposé → contrôle → une correction au plus, recontrôlée → texte publiable. Une panne du contrôle est une erreur : rien n'est publié.
 // corriger(message) rend le nouveau texte ; reste() dit combien d'appels sont encore permis
-export async function verifier(texte, C, { corriger, reste = () => 0, signal, note = () => {}, ouvrir = null } = {}) {
+export const ecartsQuiComptent = l => (controle4c() ? l.filter(e => !e.leve) : l).length;
+export async function verifier(texte, C, { corriger, reste = () => 0, relisible = () => true, signal, note = () => {}, ouvrir = null } = {}) {
   // Une lecture illisible ou coupée est redemandée une fois, s'il reste un appel ; ensuite c'est une panne du contrôle
   const lireTout = async (t, essais = 1) => { const A = await analyser(t, C); try { return { A, L: await lireReponse(A, C, signal) }; } catch (e) { if (essais && !signal?.aborted && !e.statut && !e.budget && reste() > 0) { note('relecture refaite : ' + e.message); return lireTout(t, 0); } throw Object.assign(new Error('contrôle impossible : ' + e.message), { verification: true, statut: e.statut, gratuit: e.gratuit }); } };
   if (!texte.trim()) return { texte: (await textes(C.lang)).livre.sansPreuve, statuts: {}, corrections: 0, retirees: 0, abstention: true, avant: [], fiches: [], manques: [], brouillons: [], defauts: [] };      // l'IA a refusé d'écrire
@@ -389,10 +391,10 @@ export async function verifier(texte, C, { corriger, reste = () => 0, signal, no
   // Une phrase ou deux de trop se retirent sans payer une correction ; au-delà, ou si la réponse est à côté, l'IA se corrige une fois, si la correction peut être relue
   // ouvrir() : accorde les deux appels d'une correction au niveau 2, seulement s'il y a un défaut important
   const graves = defautsImportants(A, L), ciblee = !!(ouvrir && graves.length && reste() < 2); if (ciblee) ouvrir(); let ecartees = [];
-  if (corriger && (ciblee || mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond || sansReponse(A) || bornees.length) && reste() >= 2) try {
+  if (corriger && (ciblee || mal.length > 2 || (mal.length && mal.length / Math.max(1, jugees) > .25) || !L.repond || sansReponse(A) || bornees.length) && reste() >= 2 && relisible()) try {
     const t = await corriger((ciblee ? demandeCiblee(A, L, graves) : aCorriger(A, L)) + demandeDeFond(A, sansReponse(A), bornees)); if (t && t.trim()) { const B = await lireTout(t); corrections = 1; brouillons.push(trace(t, B.A, false)); 
     // La correction ne perd ni une négation, ni une condition, ni une personne dans une phrase que la première lecture avait acceptée
-    ecartees = comparerTextes(A, B.A, C.lang, u => !refusee(u) && u.statut !== 'sans_objet'); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length + ecartees.length <= Math.max(mal.length, bornees.length ? 1 : 0)) { for (const e of ecartees) { const u = B.A.U.find(u => u.id === e.apres); e.leve = controle4b() && ecartLeve(e, u, SOLIDES.includes(u.statut)); if (!e.leve) u.fautes.push({ code: 'ecart', detail: e.codes.join(', ') }); } texte = t; autre = A; ({ A, L } = B); bornees = limites(A, L); brouillons[0].garde = false; brouillons[1].garde = true; } else autre = B.A; }
+    ecartees = comparerTextes(A, B.A, C.lang, u => !refusee(u) && u.statut !== 'sans_objet'); const leve = e => { const u = B.A.U.find(u => u.id === e.apres); return controle4b() && ecartLeve(e, u, SOLIDES.includes(u.statut)); }; if (controle4c()) for (const e of ecartees) e.leve = leve(e); if ((B.L.repond || !L.repond) && B.A.U.filter(refusee).length + ecartsQuiComptent(ecartees) <= Math.max(mal.length, bornees.length ? 1 : 0)) { for (const e of ecartees) { const u = B.A.U.find(u => u.id === e.apres); if (!controle4c()) e.leve = leve(e); if (!e.leve) u.fautes.push({ code: 'ecart', detail: e.codes.join(', ') }); } texte = t; autre = A; ({ A, L } = B); bornees = limites(A, L); brouillons[0].garde = false; brouillons[1].garde = true; } else autre = B.A; }
   } catch (e) { if (signal?.aborted) throw e; note('correction abandonnée : ' + e.message); }                 // la première version, déjà jugée, reste : ses phrases refusées partent
   const f = fiches(A), l = A.U.filter(refusee).map(u => u.id), r = await publier(A, l, C);
   let fin = r.texte; const statuts = {}; for (const u of A.U) if (u.statut && u.statut !== 'sans_objet') statuts[u.statut] = (statuts[u.statut] || 0) + 1;

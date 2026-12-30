@@ -14,7 +14,7 @@ import * as A from './_arabe.js';
 import { recueil } from './_imam.js';
 import { PROFONDEURS } from './_niveaux.js';
 import { livresNommes } from './_version.js';
-import { ouvrirLesNommes, avantCoupe, PLACE } from './_nommes.js';
+import { ouvrirLesNommes, avantCoupe, PLACE, RESERVE } from './_nommes.js';
 import { limitesDesPassages } from './_conditions.js';
 import { statutSous } from './_final.js';
 
@@ -117,7 +117,9 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     const limites = [...etude.contraires, ...(entier?.conditions || []), ...(entier?.exceptions || [])]; if (limites.length) for (const x of (await C.chercher(limites, { memo, livres: permis, max: 2 })).pris) sous[0].contraires.push(await ajouter(x, 'limite', sous[0])); }
   // Les livres que le plan nomme sont ouverts pour de bon, avec leur propre place. Un livre fermé ou muet est écrit dans la trace, avec la raison.
   let nommesPar = []; if (entier && livresNommes()) { const { choix, trace } = await ouvrirLesNommes(entier); nommesPar = trace;
-    for (const x of choix) { const s = sous.find(s => s.requetes.includes(x.q)) || sous[0], k = await ajouter(x, entier.recent ? 'analogie' : 'livre nommé', s, { place: PLACE, page: true }); if (passages.has(k)) { x.trace.transmis.push(k); (s.nommes ||= []).push(k); s.preuves.push(k); trouves++; } else x.trace.rejets.push({ passage: k, cause: 'faute de place' }); } }
+    const donner = async (x, place) => { const s = sous.find(s => s.requetes.includes(x.q)) || sous[0], k = await ajouter(x, entier.recent ? 'analogie' : 'livre nommé', s, { place, page: true }); if (!passages.has(k)) return false; x.trace.transmis.push(k); (s.nommes ||= []).push(k); s.preuves.push(k); trouves++; return true; }, dehors = [];
+    for (const x of choix) if (!await donner(x, PLACE)) dehors.push(x);
+    const pris4b = [...aPart].reduce((n, k) => n + passages.get(k).t.length, 0); for (const x of dehors) if (!x.exacte || !await donner(x, pris4b + RESERVE)) x.trace.rejets.push({ passage: x.cle, cause: 'faute de place' }); }
   J.fait(8, 'programme', `${trouves} passage(s) retenu(s)`);
   // Le livre nommé par le lecteur est cherché en entier avant de dire qu'on n'y a rien trouvé
   const proche = x => !!plan.citation_ar && x.par.includes(plan.citation_ar) && x.pertinence >= CITATION_PROCHE;
