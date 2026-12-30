@@ -52,18 +52,19 @@ export async function versetsAOuvrir(proposes = [], recherches = []) {
 }
 
 // ── UNE RÉPONSE ── analyse, sources, écriture, contrôle : le lecteur ne reçoit que le texte contrôlé. dire(étape) annonce une étape au moment où elle commence.
-export async function repondre({ messages, lang, rubrique, req, signal, s, dire }) {
+export async function repondre({ messages, lang, rubrique, req, signal, s, dire, planFixe = null }) {
   s.version = VERSION; s.absents = []; const question = messages.at(-1).content, avant = messages.slice(0, -1), large = phase2(); let sujet = sujetSensible(question);
   const simple = large && !avant.length ? await planSimple(question, sujet) : null; const complet = large && !simple && planComplet(); if (large) s.limites.appels = NIVEAUX[s.niveau = simple ? 1 : 3].appels + (complet ? 1 : 0);
   if (!simple) dire('analyse');
   // Les livres s'ouvrent pendant que l'IA lit la question : au premier appel d'un serveur, cette lecture ne s'ajoute plus à l'attente
   if (large && !simple) import('./_corpus.js').then(C => Promise.all([C.chauffer(), C.lesRecits()])).catch(e => console.error('[corpus] ouverture', e.message));
   // Le plan complet se fait en même temps que l'analyse : il n'ajoute pas d'attente. S'il manque, la recherche d'avant sert seule, et la trace le dit.
-  const etude = complet ? import('./_planificateur.js').then(P => P.planifierSeul(question, signal)).catch(e => { if (!signal.aborted) console.error('[chat] plan', e.message); s.absents.push('plan'); return null; }) : null;
+  const etude = complet && !planFixe ? import('./_planificateur.js').then(P => P.planifierSeul(question, signal)).catch(e => { if (!signal.aborted) console.error('[chat] plan', e.message); s.absents.push('plan'); return null; }) : null;
   // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
-  const trouves = await s.etape('analyse', () => (simple ? rassembler(simple) : chercher(messages, signal, large, planifie()))).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [], plan: {} }; });
+  const trouves = await s.etape('analyse', () => (planFixe ? rassembler(planFixe) : simple ? rassembler(simple) : chercher(messages, signal, large, planifie()))).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [], plan: {} }; });
   if (etude) { const e = await s.etape('plan', () => etude); if (e) (trouves.plan ||= {}).etude = e; }
   sujet = sujetSensible(question, trouves.plan?.sensible); if (large && !simple) s.limites.appels = NIVEAUX[s.niveau = niveauDe({ question, sensible: sujet, plan: trouves.plan })].appels + (complet ? 1 : 0);
+  if (planFixe) s.limites.appels -= 2;      // comparaison de deux réglages sur le même plan : ses deux appels ont déjà été faits, ils ne donnent pas droit à deux appels de plus
   dire('sources');
   let D = null, hadiths = trouves.hadiths; const plan = trouves.plan || {};
   const P = await s.etape('sources', async () => {
@@ -142,7 +143,7 @@ export default async function handler(req, res) {
       for (const m of messages) if (m.role === 'assistant') m.content = replier(m.content);
       if (process.env.VERCEL_ENV === 'preview' && body.essai > 0) s.plafond = Math.min(2, +body.essai);      // essai payant accordé : jamais en production
       const etapes = body.etapes === 1; if (etapes) souffle = setInterval(() => { if (res.headersSent) res.write(': \n\n'); }, 15000);      // le réseau d'un téléphone coupe une attente muette
-      const r = await repondre({ messages, lang, rubrique: body.rubrique || '', req, signal, s, dire: etape => { if (etapes) ecrire({ type: 'nour_etape', etape }); } });
+      const r = await repondre({ messages, lang, rubrique: body.rubrique || '', req, signal, s, planFixe: s.plafond && body.plan || null, dire: etape => { if (etapes) ecrire({ type: 'nour_etape', etape }); } });
       clearInterval(souffle); const t = s.total(); ecrire({ type: 'message_start', message: { usage: { input_tokens: t.entree + t.cache + t.ecriture } } });
       dire(r.texte); ecrire({ type: 'nour_preuves', ...r.preuves });      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
       if (s.plafond) ecrire({ type: 'nour_essai', ...s.trace, engage: s.engage(), appels: s.appels, etapes: s.etapes });

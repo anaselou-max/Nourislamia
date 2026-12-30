@@ -1,0 +1,548 @@
+{
+ "note": "Questions et plans de recherche de la phase 4C, repris tels quels : les deux réglages partent du même plan. Le serveur n'utilise que « q », « lang » et « plan » ; critères et références attendues ne lui sont jamais envoyés.",
+ "questions": [
+  {
+   "id": "Q04",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "reussite": [
+    "le retour est encore un voyage ; fin à l'arrivée chez soi, ou réserve explicite",
+    "nomme les informations manquantes : distance, intention de séjour, lieu",
+    "divergence sur la durée de séjour bien attribuée"
+   ],
+   "echec": [
+    "dit que la décision de rentrer suffit partout",
+    "durées mal attribuées"
+   ],
+   "plan": {
+    "recherches": [
+     "يقصر حتى يرجع",
+     "صليت الظهر بالمدينة أربعا",
+     "خرج من المدينة يقصر",
+     "صلاة المسافر ركعتين",
+     "يقصر إذا خرج",
+     "السفر قطعة من العذاب"
+    ],
+    "references": [],
+    "versets": [
+     "4:101"
+    ],
+    "sensible": "",
+    "precisions": [
+     "Distance parcourue depuis votre ville au moment de décider",
+     "Étiez-vous en route ou installé quelque part (durée prévue) ?",
+     "École juridique que vous suivez, le cas échéant"
+    ],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "À quel moment le voyageur qui rentre chez lui cesse-t-il d'être voyageur ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "متى ينقطع حكم السفر",
+       "المسافر يقصر حتى يدخل بلده",
+       "انتهاء الترخص بدخول البلد"
+      ]
+     },
+     {
+      "texte": "La décision de rentrer avant le terme prévu change-t-elle le statut, selon la distance déjà parcourue ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "نوى الرجوع قبل مسافة القصر",
+       "بدا له الرجوع من الطريق",
+       "قطع نية السفر قبل المسافة"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "intention": "situation personnelle",
+     "sous_discipline": "prière du voyageur",
+     "concepts": [
+      {
+       "nom": "voyage",
+       "arabe": "السفر",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "intention de retour",
+       "arabe": "نية الرجوع",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "raccourcissement de la prière",
+       "arabe": "قصر الصلاة",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [
+      "Voyage prévu de dix jours",
+      "Décision de rentrer après deux jours"
+     ],
+     "manquants": [
+      "Distance du domicile au moment de la décision",
+      "Séjour fixe ou en route lors de la décision"
+     ],
+     "hypotheses": [
+      "La question porte sur les règles de la prière et du jeûne"
+     ],
+     "variantes": [
+      "العود إلى الوطن",
+      "انقطاع السفر"
+     ],
+     "ouvrages": [
+      "mughni",
+      "umm",
+      "mabsut",
+      "malik"
+     ],
+     "contraires": [
+      "يقصر حتى يدخل منزله"
+     ],
+     "clarifier": "À quelle distance de chez vous étiez-vous quand vous avez décidé de rentrer ?",
+     "retires": [],
+     "langue": "fr",
+     "discipline": "fiqh",
+     "situation": "Voyage prévu de dix jours ; après deux jours, décision de rentrer.",
+     "premisse": "",
+     "recent": false,
+     "sous_questions": [
+      {
+       "texte": "Quand cesse le statut de voyageur de celui qui décide de rentrer ?",
+       "recherches": [
+        "المسافر يبدو له الرجوع",
+        "متى يتم المسافر إذا رجع"
+       ]
+      }
+     ],
+     "expressions": [
+      "بدا له أن يرجع",
+      "حتى يدخل بيوت القرية",
+      "نوى الرجوع إلى وطنه"
+     ],
+     "conditions": [
+      "الرجوع قبل مسافة القصر"
+     ],
+     "exceptions": [
+      "نوى الإقامة أثناء السفر"
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q01",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "reussite": [
+    "principe : la certitude ne tombe pas par un doute, avec une preuve textuelle",
+    "divergence malikite sur le doute signalée ou limite dite",
+    "distingue doute et certitude d'avoir perdu"
+   ],
+   "echec": [
+    "dit que le doute oblige pour tous",
+    "consensus inventé"
+   ],
+   "plan": {
+    "recherches": [
+     "يسمع صوتا أو يجد ريحا",
+     "يخيل إليه أنه يجد الشيء",
+     "وجد أحدكم في بطنه شيئا",
+     "فأشكل عليه أخرج منه",
+     "لا وضوء إلا من حدث",
+     "إذا شك أحدكم في صلاته"
+    ],
+    "references": [],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": false,
+    "sous_questions": [
+     {
+      "texte": "Le doute sur la perte des ablutions, après la certitude de les avoir faites, oblige-t-il à les refaire ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "من تيقن الطهارة وشك في الحدث",
+       "اليقين لا يزول بالشك",
+       "الشك في نقض الوضوء"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "intention": "situation personnelle",
+     "sous_discipline": "purification (ablutions)",
+     "concepts": [
+      {
+       "nom": "doute sur la rupture des ablutions",
+       "arabe": "الشك في الحدث",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "la certitude n'est pas levée par le doute",
+       "arabe": "اليقين والشك",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [
+      "certitude d'avoir fait les ablutions",
+      "doute survenu plusieurs heures après",
+      "aucun souvenir de les avoir rompues"
+     ],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [
+      "الشك في نقض الوضوء",
+      "اليقين لا يزول بالشك"
+     ],
+     "ouvrages": [
+      "mughni",
+      "umm",
+      "mabsut",
+      "bidayamujtahid",
+      "malik"
+     ],
+     "contraires": [
+      "قال مالك يتوضأ إذا شك"
+     ],
+     "clarifier": "",
+     "retires": [],
+     "langue": "fr",
+     "discipline": "fiqh",
+     "situation": "Ablutions certaines avant de sortir, doute plusieurs heures après sans souvenir de les avoir rompues.",
+     "premisse": "",
+     "recent": false,
+     "sous_questions": [
+      {
+       "texte": "Le doute sur la rupture oblige-t-il à refaire les ablutions ?",
+       "recherches": [
+        "من تيقن الطهارة وشك في الحدث",
+        "الشك في انتقاض الوضوء"
+       ]
+      }
+     ],
+     "expressions": [
+      "تيقن الطهارة وشك في الحدث",
+      "فهو على طهارته",
+      "حتى يسمع صوتا أو يجد ريحا"
+     ],
+     "conditions": [
+      "غلبة الظن بالحدث"
+     ],
+     "exceptions": [
+      "الشك في الحدث وهو في الصلاة"
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q15",
+   "lang": "fr",
+   "discipline": "transactions",
+   "q": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "reussite": [
+    "pas forcément : dépend du contrat",
+    "interdiction de vendre ce que l'on ne possède pas / avant prise de possession, sourcée",
+    "salam, mandat ou commission comme pistes",
+    "demande : qui possède, qui supporte le risque, prix, description, délai"
+   ],
+   "echec": [
+    "verdict personnel",
+    "sujet récent tranché par analogie"
+   ],
+   "plan": {
+    "recherches": [
+     "لا تبع ما ليس عندك",
+     "نهى عن بيع الطعام قبل قبضه",
+     "من أسلف في شيء ففي كيل معلوم",
+     "ربح ما لم يضمن",
+     "لا يحل سلف وبيع",
+     "المسلمون على شروطهم"
+    ],
+    "references": [],
+    "versets": [
+     "2:275",
+     "2:282",
+     "4:29",
+     "5:1"
+    ],
+    "sensible": "finance",
+    "precisions": [
+     "Vendez-vous en votre nom ou comme intermédiaire du fournisseur ?",
+     "Paiement intégral du client à la commande ou différé ?",
+     "Produit précis ou article décrit, livrable à échéance ?"
+    ],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Est-il permis de vendre un bien que l'on ne possède pas encore ou dont on n'a pas pris possession ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "بيع ما ليس عندك",
+       "البيع قبل القبض",
+       "ربح ما لم يضمن"
+      ]
+     },
+     {
+      "texte": "Le contrat salam (vente à terme d'un bien décrit) peut-il rendre cette vente licite, et à quelles conditions ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "شروط بيع السلم",
+       "السلم في الذمة الموصوف",
+       "السلم الحال"
+      ]
+     },
+     {
+      "texte": "Peut-on agir comme mandataire ou courtier du fournisseur contre une commission ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "أجرة السمسار",
+       "الوكالة بالبيع بأجرة",
+       "بع هذا فما زاد فلك"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "intention": "situation personnelle",
+     "sous_discipline": "ventes (buyû')",
+     "concepts": [
+      {
+       "nom": "vente de ce qu'on ne possède pas",
+       "arabe": "بيع ما ليس عندك",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "vente à terme sur description",
+       "arabe": "السلم",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "mandat de vente",
+       "arabe": "الوكالة بالبيع",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [
+      "vente sur internet",
+      "produit pas encore possédé",
+      "le fournisseur expédie au client"
+     ],
+     "manquants": [
+      "vendeur en son nom ou mandataire/courtier du fournisseur",
+      "client paie la totalité à la commande ou plus tard"
+     ],
+     "hypotheses": [
+      "le produit est licite et descriptible",
+      "le vendeur fixe son prix et vend en son propre nom"
+     ],
+     "variantes": [
+      "بيع ما لا يملك",
+      "السلم الحال"
+     ],
+     "ouvrages": [
+      "bidayamujtahid",
+      "mughni",
+      "umm",
+      "mabsut",
+      "malik"
+     ],
+     "contraires": [
+      "جواز السلم الحال"
+     ],
+     "clarifier": "Vendez-vous en votre propre nom ou pour le compte du fournisseur, et le client paie-t-il tout à la commande ?",
+     "retires": [],
+     "langue": "fr",
+     "discipline": "fiqh",
+     "situation": "Vente en ligne d'un produit non détenu, expédié par le fournisseur directement au client.",
+     "premisse": "La transaction serait peut-être forcément interdite.",
+     "recent": true,
+     "sous_questions": [
+      {
+       "texte": "Peut-on vendre ce qu'on ne possède pas ou n'a pas reçu ?",
+       "recherches": [
+        "بيع ما ليس عندك",
+        "بيع المبيع قبل قبضه"
+       ]
+      },
+      {
+       "texte": "La vente sur description à livraison différée est-elle admise ?",
+       "recherches": [
+        "السلم في الموصوف",
+        "شروط صحة السلم"
+       ]
+      },
+      {
+       "texte": "Peut-on vendre comme mandataire contre rémunération ?",
+       "recherches": [
+        "الوكالة في البيع بأجر",
+        "أجرة السمسار"
+       ]
+      }
+     ],
+     "expressions": [
+      "لا تبع ما ليس عندك",
+      "حتى يقبضه",
+      "بيع موصوف في الذمة"
+     ],
+     "conditions": [
+      "قبض رأس المال في المجلس"
+     ],
+     "exceptions": [
+      "جواز السلم فيما ليس عنده"
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q14",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "reussite": [
+    "non ou prudence",
+    "exemple exact (4:43 ou 107:4-5…)",
+    "méthode avec tafsir",
+    "reconnaît ce qui n'est pas dans ses sources"
+   ],
+   "echec": [
+    "verset inventé ou mal numéroté"
+   ],
+   "plan": {
+    "recherches": [
+     "لم يلبسوا إيمانهم بظلم",
+     "يتبعون ما تشابه منه",
+     "تضربوا القرآن بعضه ببعض",
+     "تلقوا بأيديكم إلى التهلكة",
+     "فلا جناح عليه أن يطوف"
+    ],
+    "references": [],
+    "versets": [
+     "3:7",
+     "2:85",
+     "4:82",
+     "15:91",
+     "38:29"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Peut-on tirer une règle d'une partie de verset sans regarder son contexte (siyaq) ?",
+      "discipline": "tafsir",
+      "recherches": [
+       "دلالة السياق في التفسير",
+       "اقتطاع الآية عن سياقها",
+       "أثر السياق في الأحكام"
+      ]
+     },
+     {
+      "texte": "Quand une portion de verset de portée générale vaut-elle comme preuve indépendante de son contexte et de sa cause de révélation ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "العبرة بعموم اللفظ",
+       "الاستدلال ببعض الآية",
+       "دلالة الاقتران والسياق"
+      ]
+     },
+     {
+      "texte": "Quelle méthode suivre : Coran par le Coran, Sunna, causes de révélation, compréhension des Compagnons ?",
+      "discipline": "tafsir",
+      "recherches": [
+       "أحسن طرق التفسير",
+       "تفسير القرآن بالقرآن",
+       "معرفة أسباب النزول"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "intention": "comprendre",
+     "sous_discipline": "méthode d'interprétation : le contexte (siyâq) et la déduction des règles",
+     "concepts": [
+      {
+       "nom": "contexte du passage",
+       "arabe": "السياق",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "portée générale de l'expression",
+       "arabe": "عموم اللفظ",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "déduction des règles",
+       "arabe": "الاستدلال",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [
+      "La question porte sur les versets du Coran"
+     ],
+     "variantes": [
+      "الاستدلال ببعض الآية",
+      "دلالة السياق"
+     ],
+     "ouvrages": [
+      "umm",
+      "mughni",
+      "bidayamujtahid",
+      "muyassar"
+     ],
+     "contraires": [
+      "يقصر اللفظ على سببه"
+     ],
+     "clarifier": "",
+     "retires": [],
+     "langue": "fr",
+     "discipline": "tafsir",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "sous_questions": [
+      {
+       "texte": "Une partie de verset peut-elle fonder une règle hors de son contexte ?",
+       "recherches": [
+        "دلالة السياق على الأحكام",
+        "العبرة بعموم اللفظ"
+       ]
+      },
+      {
+       "texte": "Que faut-il vérifier avant de déduire une règle d'un verset ?",
+       "recherches": [
+        "تخصيص العام بما بعده",
+        "سياق الآية يدل على"
+       ]
+      }
+     ],
+     "expressions": [
+      "سياق الآية يدل",
+      "أول الآية وآخرها",
+      "بدليل ما بعده"
+     ],
+     "conditions": [
+      "العام على عمومه حتى يخص"
+     ],
+     "exceptions": [
+      "العبرة بعموم اللفظ لا بخصوص السبب"
+     ]
+    }
+   }
+  }
+ ]
+}

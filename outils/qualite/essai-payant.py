@@ -8,7 +8,7 @@ def api(methode, chemin, corps=None):
     return json.load(urllib.request.urlopen(r, timeout=60))
 def acces(): return set((api('GET', '/v9/projects/nimax').get('protectionBypass') or {}).keys())
 def poser(base, cle, q, reste, c):
-    r = urllib.request.Request(base + '/api/chat', method='POST', data=json.dumps({'mode': 'chat', 'lang': q['lang'], 'versets': 1, 'essai': reste, 'messages': [{'role': 'user', 'content': q['q']}]}).encode(), headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle, 'Cookie': c})
+    r = urllib.request.Request(base + '/api/chat', method='POST', data=json.dumps({'mode': 'chat', 'lang': q['lang'], 'versets': 1, 'essai': reste, **({'plan': q['plan']} if q.get('plan') else {}), 'messages': [{'role': 'user', 'content': q['q']}]}).encode(), headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle, 'Cookie': c})
     debut, d = time.time(), {'reponse': '', 'essai': None, 'preuves': None, 'faute': ''}
     for l in urllib.request.urlopen(r, timeout=290).read().decode().split('\n'):
         if not l.startswith('data:'): continue
@@ -36,6 +36,19 @@ def prealable(base, cle, c, sortie):
     r = urllib.request.Request(base + '/api/chat', method='POST', data=b'{"mode":"prealable"}', headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle, 'Cookie': c})
     e = json.load(urllib.request.urlopen(r, timeout=120)); [print(x['etat'], x['nom'], x.get('raison') or x.get('douteux') or '') for x in e['composants']]; json.dump(e, open(sortie + '.prealable.json', 'w'), ensure_ascii=False, indent=1); v = e['version']; print({k: v[k] for k in v if k != 'empreintes'}); assert e['pret'], 'arrêt avant tout appel payant : un texte manque'
 def coupe(*_): raise KeyboardInterrupt      # une coupure passe quand même par la révocation
+def revoquer(base, cle, anciens):
+    for k in range(5):
+        try: api('PATCH', '/v1/projects/nimax/protection-bypass', {'revoke': {'secret': cle, 'regenerate': False}})
+        except Exception as e: print('révocation, essai', k + 1, type(e).__name__)
+        if cle not in acces(): break
+        time.sleep(3)
+    for k in range(12):      # la clé révoquée reste acceptée quelques secondes, le temps que tous les serveurs l'apprennent
+        try: code = 'ENCORE ACCEPTÉE' if b'nour-apercu' in urllib.request.urlopen(urllib.request.Request(base + f'/?{time.time()}', headers={'x-vercel-protection-bypass': cle, 'User-Agent': 'curl/8'}), timeout=30).read() else 'refusée'
+        except urllib.error.HTTPError as e: code = f'refusée ({e.code})'
+        except Exception as e: code = type(e).__name__
+        if code != 'ENCORE ACCEPTÉE': break
+        time.sleep(10)
+    print('accès révoqué :', cle not in acces(), '· accès restants :', len(acces()), '(avant :', str(len(anciens)) + ')', '· ancienne clé :', code)
 def main():
     signal.signal(signal.SIGTERM, coupe); signal.signal(signal.SIGHUP, coupe)
     base, sortie, plafond = sys.argv[1].rstrip('/'), sys.argv[2], float(sys.argv[3]); assert plafond <= 4      # phase 4C : 4 $ accordés pour toute la mission
@@ -59,17 +72,5 @@ def main():
             print(q['id'], len(r['essai']['appels']), 'appels', f"{r['essai']['engage']:.4f} $, total {depense:.4f} $", r['secondes'], 's', r['faute'], r['essai'].get('faute', ''), flush=True)
             if 'invalid_request_error' in r['essai'].get('faute', ''): print('arrêt : le fournisseur refuse les appels (crédit ou limite du compte à vérifier)'); break
     finally:
-        if cle:
-            for k in range(5):
-                try: api('PATCH', '/v1/projects/nimax/protection-bypass', {'revoke': {'secret': cle, 'regenerate': False}})
-                except Exception as e: print('révocation, essai', k + 1, type(e).__name__)
-                if cle not in acces(): break
-                time.sleep(3)
-            for k in range(12):      # la clé révoquée reste acceptée quelques secondes, le temps que tous les serveurs l'apprennent
-                try: code = 'ENCORE ACCEPTÉE' if b'nour-apercu' in urllib.request.urlopen(urllib.request.Request(base + f'/?{time.time()}', headers={'x-vercel-protection-bypass': cle, 'User-Agent': 'curl/8'}), timeout=30).read() else 'refusée'
-                except urllib.error.HTTPError as e: code = f'refusée ({e.code})'
-                except Exception as e: code = type(e).__name__
-                if code != 'ENCORE ACCEPTÉE': break
-                time.sleep(10)
-            print('accès révoqué :', cle not in acces(), '· accès restants :', len(acces()), '(avant :', str(len(anciens)) + ')', '· ancienne clé :', code)
-main()
+        if cle: revoquer(base, cle, anciens)
+if __name__ == '__main__': main()
