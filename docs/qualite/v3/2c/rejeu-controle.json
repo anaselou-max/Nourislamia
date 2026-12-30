@@ -1,0 +1,64 @@
+{
+ "note": "Programme seul, sans IA. Refus de l’essai réel du 30/12/2026.",
+ "questions": [
+  {
+   "id": "R01",
+   "refusees": 1,
+   "parties_avec_elles": []
+  },
+  {
+   "id": "R02",
+   "refusees": 1,
+   "parties_avec_elles": [
+    "[[h:nasai:2274]]"
+   ]
+  },
+  {
+   "id": "R03",
+   "refusees": 1,
+   "parties_avec_elles": []
+  },
+  {
+   "id": "R04",
+   "refusees": 3,
+   "parties_avec_elles": []
+  },
+  {
+   "id": "R05",
+   "refusees": 3,
+   "parties_avec_elles": []
+  },
+  {
+   "id": "R09",
+   "refusees": 2,
+   "parties_avec_elles": []
+  },
+  {
+   "id": "R10",
+   "refusees": 2,
+   "parties_avec_elles": [
+    "Ce récit a été jugé faible par les savants du Hedjaz et authentique par ceux de Koufa, et Ibn 'Abd al-Barr penchait pour son authenticité. [[p:bidayamujtahid:1:59]]",
+    "Je n'ai pas trouvé ces deux récits dans les hadiths contrôlés qui m'ont été fournis, ce qui ne préjuge pas de leur authenticité."
+   ]
+  },
+  {
+   "id": "R11",
+   "refusees": 2,
+   "parties_avec_elles": [
+    "[[h:nasai:1454]]"
+   ]
+  },
+  {
+   "id": "R12",
+   "refusees": 1,
+   "parties_avec_elles": [
+    "Je ne l'ai pas trouvé dans les textes consultés, ce qui ne dit rien de son authenticité."
+   ]
+  },
+  {
+   "id": "R13",
+   "refusees": 1,
+   "parties_avec_elles": []
+  }
+ ]
+}
