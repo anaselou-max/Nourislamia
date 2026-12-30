@@ -44,3 +44,8 @@ test('allumé : un terme sans définition est dit tel quel dans le dossier', asy
 test('le réglage reste éteint en production', async () => {
   const { planifie } = await import('../api/_niveaux.js'), e = { ...process.env }; Object.assign(process.env, { NOUR_PHASE2: '1', NOUR_PLAN: '1', VERCEL_ENV: 'production' }); assert.equal(planifie(), false); process.env.VERCEL_ENV = 'preview'; assert.equal(planifie(), true); delete process.env.NOUR_PLAN; assert.equal(planifie(), false); process.env = e;
 });
+test('définition : le chapitre que l’auteur consacre au terme passe avant une phrase au hasard', async () => {
+  const { definir, nettoyer } = await import('../api/_planificateur.js'), C = await import('../api/_corpus.js'), L = await C.livre('ibnsalah');
+  for (const t of ['المرفوع', 'المرسل', 'المنقطع']) { const [r] = await definir(nettoyer({ concepts: [{ nom: 'terme', arabe: t, role: 'principal' }] })); assert.match(r.passage || '', /^(?:ibnsalah|nukhba)\//, t); assert.match(r.u.titre, new RegExp(t), t); }
+});
+test('définition : seuls les livres désignés par le plan sont lus', async () => { const { definir, nettoyer } = await import('../api/_planificateur.js'); const [r] = await definir(nettoyer({ concepts: [{ nom: 'narrateur', arabe: 'الراوي', role: 'principal' }], ouvrages: ['ibnsalah', 'nukhba'] })); assert.ok(!r.passage?.startsWith('bidaya')); });

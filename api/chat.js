@@ -12,7 +12,7 @@ import { plafondAtteint } from './_couts.js';
 import { analyser, decouper, retirer, publier, verifier } from './_verifier.js';
 import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
-import { phase2, planifie, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
+import { phase2, planifie, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000, DELAI = 240000;
 
@@ -60,7 +60,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire 
     if (large) for (const l of await Promise.all((plan.recherches || []).slice(0, 3).map(async q => (await import('./_imam.js')).chercherVersets(q, 2)))) for (const v of l) if (!versets.includes(v)) versets.push(v);
     const P = await passages(versets, lang, large ? { requetes, strict: true } : {}).catch(e => { console.error('[chat] livres', e.message); s.absents.push('tafsirs'); return new Map(); });
     // Le moteur V3 cherche dans les ouvrages, écarte les hadiths hors sujet et prépare le dossier. En panne, la réponse se fait sans lui et le dit dans la trace.
-    if (large) { D = await M.documenter({ question, plan, hadiths, planifie: planifie() }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
+    if (large) { D = await M.documenter({ question, plan, hadiths, planifie: planifie(), fondue: fondue() }).catch(e => { console.error('[chat] ouvrages', e.message); s.absents.push('ouvrages'); return null; }); if (D) { hadiths = D.hadiths; for (const [k, p] of D.passages) P.set(k, p); D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
     return P;
   });
   const transmis = [...hadiths.keys(), ...P.keys()]; s.sources_trouvees = transmis.length;

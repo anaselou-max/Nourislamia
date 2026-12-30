@@ -4,6 +4,8 @@ import { ECOLES, CONSENSUS, voit } from './_lexique.js';
 import { versetExiste } from './_livres.js';
 export const phase2 = () => process.env.NOUR_PHASE2 === '1' && process.env.VERCEL_ENV !== 'production';
 // Le plan de recherche (_planificateur.js), dans le même appel que l'analyse : version d'essai seulement, et jamais essayé avec la vraie IA
+// Recherche fondue (_hybride.js) : jusqu'à deux passages de plus par sous-question. Version d'essai seulement ; jamais essayée avec la vraie IA.
+export const fondue = () => phase2() && process.env.NOUR_HYBRIDE === '1';
 export const planifie = () => phase2() && process.env.NOUR_PLAN === '1';
 // Appels à l'IA au plus, seconde lecture et correction comprises
 export const NIVEAUX = { 1: { appels: 2, effort: 'low' }, 2: { appels: 3, effort: 'medium' }, 3: { appels: 5, effort: 'high' } };

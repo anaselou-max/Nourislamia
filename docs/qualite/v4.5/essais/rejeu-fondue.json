@@ -1,0 +1,138 @@
+[
+ {
+  "id": "B1",
+  "attendus": 2,
+  "avant": {
+   "passages": 3,
+   "signes": 1311,
+   "attendus": [
+    "ibnsalah/364"
+   ],
+   "ms": 1620
+  },
+  "après": {
+   "passages": 9,
+   "signes": 4713,
+   "attendus": [
+    "ibnsalah/364",
+    "nukhba/18"
+   ],
+   "ms": 460
+  },
+  "ajoutes": [
+   "nukhba/18",
+   "nukhba/19",
+   "ibnsalah/119",
+   "ibnsalah/120",
+   "ibnsalah/121",
+   "ibnsalah/122"
+  ]
+ },
+ {
+  "id": "B2",
+  "attendus": 4,
+  "avant": {
+   "passages": 22,
+   "signes": 25561,
+   "attendus": [
+    "bidayamujtahid/15:8"
+   ],
+   "ms": 5668
+  },
+  "après": {
+   "passages": 23,
+   "signes": 25976,
+   "attendus": [
+    "bidayamujtahid/15:5",
+    "bidayamujtahid/15:6",
+    "bidayamujtahid/15:7",
+    "bidayamujtahid/15:8"
+   ],
+   "ms": 2340
+  },
+  "ajoutes": [
+   "bidayamujtahid/16:54",
+   "bidayamujtahid/16:55",
+   "bidayamujtahid/16:33",
+   "bidayamujtahid/16:34",
+   "bidayamujtahid/15:7",
+   "bidayamujtahid/15:6",
+   "bidayamujtahid/15:5",
+   "bidayamujtahid/8:79",
+   "bidayamujtahid/16:38"
+  ]
+ },
+ {
+  "id": "B3",
+  "attendus": 4,
+  "avant": {
+   "passages": 13,
+   "signes": 10906,
+   "attendus": [
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:54"
+   ],
+   "ms": 556
+  },
+  "après": {
+   "passages": 25,
+   "signes": 20414,
+   "attendus": [
+    "bidayamujtahid/1:52",
+    "bidayamujtahid/1:53",
+    "bidayamujtahid/1:54"
+   ],
+   "ms": 1406
+  },
+  "ajoutes": [
+   "bidayamujtahid/1:64",
+   "bidayamujtahid/1:55",
+   "bidayamujtahid/1:56",
+   "bidayamujtahid/1:58",
+   "bidayamujtahid/1:59",
+   "bidayamujtahid/1:60",
+   "bidayamujtahid/1:125",
+   "bidayamujtahid/1:123",
+   "ibnsalah/268",
+   "ibnsalah/269",
+   "ibnsalah/270",
+   "ibnsalah/272"
+  ]
+ },
+ {
+  "id": "B4",
+  "attendus": 4,
+  "avant": {
+   "passages": 21,
+   "signes": 18015,
+   "attendus": [
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150"
+   ],
+   "ms": 626
+  },
+  "après": {
+   "passages": 31,
+   "signes": 23470,
+   "attendus": [
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150",
+    "malik/460"
+   ],
+   "ms": 1499
+  },
+  "ajoutes": [
+   "ibnsalah/107",
+   "ibnsalah/21",
+   "ibnsalah/20",
+   "ibnsalah/22",
+   "malik/458",
+   "malik/460",
+   "nukhba/6",
+   "ibnsalah/326",
+   "malik/472",
+   "bidayamujtahid/18:21"
+  ]
+ }
+]

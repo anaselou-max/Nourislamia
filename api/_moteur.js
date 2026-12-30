@@ -8,6 +8,7 @@ import { plat } from './_lexique.js';
 import { definir } from './_planificateur.js';
 import { formulations } from './_formulations.js';
 import * as C from './_corpus.js';
+import { chercherHybride } from './_hybride.js';
 import * as A from './_arabe.js';
 import { recueil } from './_imam.js';
 import { PROFONDEURS } from './_niveaux.js';
@@ -66,7 +67,7 @@ async function passage(L, U, role) {
 }
 
 // ── RÉUNIR LES PREUVES ── sans IA. plan : ce que l'IA a préparé ; hadiths : la liste contrôlée ; rend le dossier de la question
-export async function documenter({ question, plan = {}, hadiths = new Map(), compris: lu = comprendre(question), concepts = true, J = journal(), profondeur = 'essentiel', planifie = false }) {
+export async function documenter({ question, plan = {}, hadiths = new Map(), compris: lu = comprendre(question), concepts = true, J = journal(), profondeur = 'essentiel', planifie = false, fondue = false }) {
   // Le dictionnaire aide à chercher ; s'il manque, la recherche d'avant sert seule
   let compris = lu; if (concepts) try { compris = enrichir(lu, question); } catch (e) { console.error('[concepts]', e.message); }
   // Une situation racontée : on cherche les passages des cas possibles, et l'on dit ce qui manque. Une demande de comparaison n'en dépend pas.
@@ -101,6 +102,8 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
     if (!ailleurs && !r.pris.length && premiers.length < permis.length) { r = await C.chercher(s.requetes, { memo, livres: permis.filter(i => !premiers.includes(i)), max: 2 }); r.livres = permis; }
     recherches.push({ sous: s.id, livres: r.livres, trouves: r.pris.length, meilleur_ecarte: r.pris.length ? null : Math.round((r.ecartes[0]?.pertinence || 0) * 100) / 100 }); trouves += r.pris.length;
     for (const x of r.pris) s.preuves.push(await ajouter(x, 'preuve', s));
+    // Mots et racines fondus, sans seuil : ce que le seuil avait jeté. Seulement si le sujet est reconnu, sinon plus rien ne saurait se taire.
+    if (fondue && s.d) { const h = await chercherHybride(s.requetes, { livres: premiers, max: 8 }); let n = 0; for (const { cle, livre } of h.pris) { if (n >= 2) break; if (passages.has(cle)) continue; const u = (await C.livre(livre)).U.find(u => `${livre}/${u.ref}` === cle); s.preuves.push(await ajouter({ livre, u, pertinence: null }, 'proche', s)); n++; } trouves += n; }
   }
   let definitions; if (etude && sous[0]) { definitions = []; for (const d of await definir(etude)) { if (d.passage) sous[0].preuves.push(await ajouter({ livre: d.livre, u: d.u, pertinence: 1 }, 'définition', sous[0])); definitions.push({ terme: d.terme, etat: d.etat, passage: d.passage && passages.has(d.passage) ? d.passage : null }); }
     if (etude.contraires.length) for (const x of (await C.chercher(etude.contraires, { memo, livres: permis, max: 2 })).pris) sous[0].contraires.push(await ajouter(x, 'limite', sous[0])); }

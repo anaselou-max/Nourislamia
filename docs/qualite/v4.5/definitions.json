@@ -1,0 +1,401 @@
+{
+ "bilan": {
+  "termes": 49,
+  "trouves": 22,
+  "passage déjà lié au terme dans le dictionnaire": 7
+ },
+ "termes": [
+  {
+   "terme": "الحديث",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/27",
+   "note": 13,
+   "phrase": "قال: وعليه مدار أكثر الحديث، وهو الذي يقبله أكثر العلماء ويستعمله عامة الفقهاء.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الراوي",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الإسناد",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/76",
+   "note": 3,
+   "phrase": "أحدهما: تدليس الإسناد، وهو أن يروي عمن لقيه ما لم يسمع منه موهما أنه سمعه منه.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المتن",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المدرج في الحديث",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/102",
+   "note": 10,
+   "phrase": "ومن أقسام المدرج: أن يكون متن الحديث عند الراوي له بإسناد، إلا طرفا منه، فإنه عنده بإسناد ثان، فيدرجه من رواه عنه على الإسناد الأول، ويحذف الإسناد الثاني، ويروي جميعه بالإسناد الأول.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "من خلط في آخر عمره من الثقات",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الثقة",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/118",
+   "note": 3,
+   "phrase": "وذكر الخطيب الحافظ: أن العالم إذا قال: كل من رويت عنه فهو ثقة وإن لم أُسمه.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الحديث الصحيح",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/85",
+   "note": 3,
+   "phrase": "وذكر مسلم صاحب الصحيح في كتاب التمييز أن كل من رواه من أصحاب الزهري قال فيه: عمرو بن عثمان يعني، بفتح العين، وذكر أن مالكا كان يشير بيده إلى دار عمر بن عثمان، كأنه علم أنهم يخالفونه، وعمرو وعمر جميعا ولد عثمان، غير أن هذ",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الحديث الحسن",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/27",
+   "note": 10,
+   "phrase": "روينا عن أبي سليمان الخطابي - رحمه الله - أنه قال بعد حكايته أن الحديث عند أهله ينقسم إلى الأقسام الثلاثة التي قدمنا ذكرها: الحسن: ما عرف مخرجه واشتهر رجاله.",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "الحديث الضعيف",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/40",
+   "note": 10,
+   "phrase": "كل حديث لم يجتمع فيه صفات الحديث الصحيح ولا صفات الحديث الحسن المذكورات فيما تقدم، فهو حديث ضعيف.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الحديث الموضوع",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "فضائل الأعمال",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المرسل",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/52",
+   "note": 10,
+   "phrase": "وله صور اختلف فيها: أهي من المرسل أم لا؟",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "المنقطع",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/57",
+   "note": 10,
+   "phrase": "وأن المنقطع: منه: الإسناد فيه قبل الوصول إلى التابعي راوٍ لم يسمع من الذي فوقه، والساقط بينهما غير مذكور، لا معينّا ولا مبهما.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "التدليس",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الشاذ",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/80",
+   "note": 13,
+   "phrase": "وذكرالحاكم أبو عبد الله الحافظ: أن الشاذ هو الحديث الذي يتَّفرد به ثقة من الثقات، وليس له أصل بمتابع لذلك الثقة.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المنكر من الحديث",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الحديث المعلل",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/95",
+   "note": 13,
+   "phrase": "فالحديث المعلل هو: الحديث الذي اطلع فيه على علة تقدح في صحته، مع أن ظاهرة السلامة منها.",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "المضطرب",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المقلوب",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المتواتر",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الغريب والعزيز من الحديث",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "زيادة الثقة",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "معرفة الصحابة",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "معرفة التابعين",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الإجازة",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/173",
+   "note": 3,
+   "phrase": "ثم بين بطلان هذه الإجازة، وهو الذي استقر عليه رأي شيخه القاضي أبي الطيب الطبري الإمام، وذلك هو الصحيح الذي لا ينبغي غيره، لأن الإجازة في حكم الإخبار جملة بالمجاز، على ما قدمناه في بيان صحة أصل الإجازة، فكما لا يصح الإخبا",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "ناسخ الحديث ومنسوخه",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/325",
+   "note": 10,
+   "phrase": "ثم إن ناسخ الحديث ومنسوخه ينقسم أقساما:",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "مختلف الحديث",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/333",
+   "note": 10,
+   "phrase": "وكتاب مختلف الحديث لابن قتيبة في هذا المعنى: إن يكن قد أحسن فيه من وجه فقد أساء في أشياء منه، قصر باعه فيها، وأتى بما غيره أولى وأقوى.",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "المسند",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/42",
+   "note": 10,
+   "phrase": "ذكر أبو بكر الخطيب الحافظ رحمه الله: أن المسند عند أهل الحديث هو الذي اتصل إسناده من راويه إلى منتهاه، وأكثر ما يستعمل ذلك فيما جاء عن رسول الله ﷺ دون ما جاء عن الصحابة وغيرهم.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المرفوع",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/45",
+   "note": 10,
+   "phrase": "ويدخل في المرفوع المتصل والمنقطع والمرسل ونحوها، فهو والمسند عند قوم سواء، والانقطاع والاتصال يدخلان عليهما جميعا.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الموقوف",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/46",
+   "note": 10,
+   "phrase": "ثم إلى منه ما يتصل الإسناد فيه إلى الصحابي فيكون من الموقوف الموصول.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المقطوع",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/47",
+   "note": 10,
+   "phrase": "قال الخطيب أبو بكر الحافظ في جامعه: من الحديث المقطوع.",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "الاعتبار والمتابعات والشواهد",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "كيفية سماع الحديث وتحمله",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الوجادة",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "كتابة الحديث",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الرواية بالمعنى",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "آداب المحدث",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الإسناد العالي والنازل",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المشهور من الحديث",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/312",
+   "note": 10,
+   "phrase": "ما هو مشهور بين أهل الحديث وغيرهم، كقوله ﷺ: «المسلم من سلم المسلمون من لسانه ويده».",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "غريب الحديث",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/319",
+   "note": 10,
+   "phrase": "روينا عنالميموني قال: سئل أحمد بن حنبل عن حرف من غريب الحديث، فقال: سلوا أصحاب الغريب، فإني أكره أن أتكلم في قول رسول الله ﷺ بالظن فأخطئ.",
+   "dans les passages du dictionnaire": true
+  },
+  {
+   "terme": "المسلسل",
+   "etat": "définition lue dans un livre",
+   "passage": "nukhba/19",
+   "note": 3,
+   "phrase": "وَإِنِ اتَّفَقَ الرُّوَاةُ فِي صِيَغِ الْأَدَاءِ َوْ غَيْرَهَا مِنَ الْحَالَاتِ، فَهُوَ الْمُسَلْسَلُ.",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المزيد في متصل الأسانيد",
+   "etat": "définition lue dans un livre",
+   "passage": "ibnsalah/336",
+   "note": 10,
+   "phrase": "قلت: قد ألف الخطيب الحافظ في هذا النوع كتابا سماه كتاب تمييز المزيد في متصل الأسانيد وفي كثير مما ذكره نظر، لأن الإسناد الخالي عن الراوي الزائد:",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الأكابر الرواة عن الأصاغر",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "المبهمات",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "تواريخ الرواة",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "الثقات والضعفاء من رواة الحديث",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "طبقات الرواة والعلماء",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  },
+  {
+   "terme": "رواية المبتدع",
+   "etat": "aucune définition trouvée",
+   "passage": null,
+   "note": 0,
+   "phrase": "",
+   "dans les passages du dictionnaire": false
+  }
+ ]
+}

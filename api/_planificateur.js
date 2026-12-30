@@ -35,17 +35,17 @@ export function nettoyer(brut) {
 }
 
 // ── DÉFINITION ── un terme que le dictionnaire ignore est cherché là où les livres définissent. On rend la phrase du livre, jamais celle de l'IA.
-// Trois signes, du plus sûr au moins sûr : le titre du chapitre annonce le terme ; « terme : وهو … » ; « … فهو terme »
+// Trois signes, du plus sûr au moins sûr : l'auteur consacre un chapitre au terme (« معرفة المرفوع »), et on prend sa première phrase qui le nomme ; « terme : وهو … » ; « … فهو terme »
 export async function definir(plan, { livres = ['ibnsalah', 'nukhba', 'bidayamujtahid'] } = {}) {
-  const r = [];
+  const r = [], choisis = livres.filter(l => plan.ouvrages?.includes(l)); if (choisis.length) livres = choisis;      // les livres que le plan désigne d'abord : « mursal » n'a pas le même sens en hadith et en droit
   for (const c of plan.concepts) {
-    const M = A.mots(c.arabe).map(A.radical); let meilleur = null; if (!M.length) continue;
+    const nu = w => w.replace(/^[وف]?(?:بال|كال|ال|لل)/, ''), N = A.mots(c.arabe).map(nu), M = A.mots(c.arabe).map(A.radical); let meilleur = null; if (!M.length) continue;
     for (const id of livres) { if (!await C.generable(id)) continue; const L = await C.livre(id);
       for (const u of L.U) for (const s of u.t.split(/(?<=[.؟!\n])\s*/)) {
-        const m = A.pliee(s).split(' '), R = m.map(A.radical), i = R.indexOf(M[0]); if (i < 0 || !M.every(x => R.includes(x))) continue;
+        const m = A.pliee(s).split(' '), tel = m.map(nu), i = tel.indexOf(N[0]); if (i < 0 || !N.every(x => tel.includes(x))) continue;      // le mot lui-même, pas un autre de la même racine
         const apres = m.slice(i + M.length, i + M.length + 3), avant = m.slice(Math.max(0, i - 2), i), titre = A.mots(u.titre).map(A.radical);
-        const note = (/^(?:وهو|وهي|هو|هي)$/.test(apres[0] || '') || /^(?:عباره|معناه|هو|حد)$/.test(apres[1] || '') ? 3 : 0) + (/^(?:فهو|فهي|هو|يسمي|سمي|وهو)$/.test(avant.at(-1) || '') || m[i].startsWith('فال') ? 2 : 0) + (M.every(x => titre.includes(x)) && /معرفه|معرفة|تعريف|حد/.test(A.pliee(u.titre)) ? 2 : 0);
-        if (note >= 2 && (!meilleur || note > meilleur.note)) meilleur = { note, passage: `${id}/${u.ref}`, livre: id, u, mots: s.trim() };
+        const note = (/^(?:وهو|وهي|هو|هي|عباره)$/.test(apres[0] || '') ? 3 : 0) + (/^(?:فهو|فهي|يسمي|ويسمي|سمي)$/.test(avant.at(-1) || '') ? 3 : 0) + (M.every(x => titre.includes(x)) && /معرف[هة]|تعريف|(?:^| )حد /.test(A.pliee(u.titre)) && titre.length <= M.length + 4 ? (u.rang < 2 ? 10 : 2) : 0);
+        if (note >= 3 && (!meilleur || note > meilleur.note)) meilleur = { note, passage: `${id}/${u.ref}`, livre: id, u, mots: s.trim() };
       } }
     r.push(meilleur ? { terme: c.arabe, etat: 'définition lue dans un livre', ...meilleur } : { terme: c.arabe, etat: 'aucune définition trouvée', passage: null, mots: '' });
   }
