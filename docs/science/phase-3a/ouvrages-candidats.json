@@ -1,0 +1,117 @@
+{
+ "note": "Candidats seulement : aucun de ces livres n'est dans l'app, ni donné à l'IA. Présence vérifiée dans le registre des 75 ouvrages.",
+ "ouvrages": [
+  {
+   "id": "tahhan-mustalah",
+   "titre": "تيسير مصطلح الحديث",
+   "translitteration": "Taysir Mustalah al-Hadith",
+   "auteur": "محمود الطحان",
+   "discipline": "mustalah",
+   "ecole": "inconnu",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "hébergé sur un serveur universitaire (drive.uqu.edu.sa) : ni obligatoire ni approuvé pour autant",
+   "droit_reprise": "non",
+   "motif_droits": "Auteur contemporain ; aucune licence dans le fichier ; « طبعة غير تجارية تباع بسعر خاص » ne donne aucun droit de reprise",
+   "edition": "مركز الهدى للدراسات, Alexandrie, daté غرة ذي الحجة 1415 (relevé sur l’image du fichier)",
+   "adresse": "https://drive.uqu.edu.sa/_/hysameeh/files/0037.pdf#page=43",
+   "controle": "183 pages PDF, images sans texte ; page 43 = page imprimée ٤٣ ; chapitre الصحيح لغيره ; auteur et titre lus sur la page de titre",
+   "a_retenir": "La notion « صحيح لغيره » y est définie ; l’exemple du siwak y est repris d’Ibn as-Salah, déjà dans la bibliothèque : citer Ibn as-Salah."
+  },
+  {
+   "id": "badai",
+   "titre": "بدائع الصنائع في ترتيب الشرائع",
+   "translitteration": "Bada’i as-Sana’i",
+   "auteur": "al-Kasani",
+   "discipline": "fiqh",
+   "ecole": "hanafi",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "raddmuhtar",
+   "titre": "رد المحتار على الدر المختار",
+   "translitteration": "Radd al-Muhtar",
+   "auteur": "Ibn Abidin",
+   "discipline": "fiqh",
+   "ecole": "hanafi",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "khalil",
+   "titre": "مختصر خليل",
+   "translitteration": "Mukhtasar Khalil",
+   "auteur": "Khalil ibn Ishaq",
+   "discipline": "fiqh",
+   "ecole": "maliki",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "tajiklil",
+   "titre": "التاج والإكليل لمختصر خليل",
+   "translitteration": "at-Taj wa-l-Iklil",
+   "auteur": "al-Mawwaq",
+   "discipline": "fiqh",
+   "ecole": "maliki",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "rawdatalibin",
+   "titre": "روضة الطالبين وعمدة المفتين",
+   "translitteration": "Rawdat at-Talibin",
+   "auteur": "an-Nawawi",
+   "discipline": "fiqh",
+   "ecole": "shafii",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "insaf",
+   "titre": "الإنصاف في معرفة الراجح من الخلاف",
+   "translitteration": "al-Insaf",
+   "auteur": "al-Mardawi",
+   "discipline": "fiqh",
+   "ecole": "hanbali",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "kashshaf",
+   "titre": "كشاف القناع عن متن الإقناع",
+   "translitteration": "Kashshaf al-Qina",
+   "auteur": "al-Buhuti",
+   "discipline": "fiqh",
+   "ecole": "hanbali",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  },
+  {
+   "id": "rawdmurbi",
+   "titre": "الروض المربع شرح زاد المستقنع",
+   "translitteration": "ar-Rawd al-Murbi",
+   "auteur": "al-Buhuti",
+   "discipline": "fiqh",
+   "ecole": "hanbali",
+   "present_dans_nourislamia": "non",
+   "statut_universitaire": "à compléter",
+   "droit_reprise": "inconnu",
+   "motif_droits": "Œuvre ancienne, mais aucune numérisation dont la licence soit établie n’a été retenue"
+  }
+ ]
+}

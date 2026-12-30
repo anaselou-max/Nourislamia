@@ -3,6 +3,7 @@
 import { comprendre, dejaDit, nomDe } from './_question.js';
 import { enrichir } from './_concepts.js';
 import { situation } from './_situations.js';
+import { affirmations } from './_logique.js';
 import { plat } from './_lexique.js';
 import { formulations } from './_formulations.js';
 import * as C from './_corpus.js';
@@ -132,7 +133,7 @@ export async function documenter({ question, plan = {}, hadiths = new Map(), com
   for (const s of sous) { s.preuves = [...new Set(s.preuves)].filter(k => k.startsWith('h:') || passages.has(k)); s.etat = s.preuves.length ? 'textes proches trouvés' : s.signales.length ? 'récits signalés seulement' : 'aucun texte trouvé'; }
   J.fait(15, 'programme', `${sous.filter(s => s.preuves.length).length} sous-question(s) sur ${sous.length} avec un texte`);
   J.fait(16, 'programme', `${sous.filter(s => !s.preuves.length).length} sans texte`);
-  return { compris, sous, passages, hadiths: H, ecartes: Math.max(0, hadiths.size - H.size), ecoles, recherches, demandes, formulations: F, J, profondeur };
+  return { question, compris, sous, passages, hadiths: H, ecartes: Math.max(0, hadiths.size - H.size), ecoles, recherches, demandes, formulations: F, J, profondeur };
 }
 
 const RECUEILS = { bukhari: 'al-Bukhari', muslim: 'Muslim', abudawud: 'Abu Dawud', tirmidhi: 'at-Tirmidhi', nasai: "an-Nasa'i", ibnmajah: 'Ibn Majah' }, r0 = l => 'dans ' + [...new Set(l.map(r => RECUEILS[r.ref.split(':')[0]]))].join(', ');
@@ -146,6 +147,7 @@ export function dossier(D) {
     else l.push(`- Situation (${cas.titre}). Ce qui changerait la réponse et n'est pas dit : ${cas.manquantes.map(f => f.dit).join(' ; ')}. Ne suppose aucun de ces points : présente séparément les cas que les textes fournis traitent.`);
     if (cas.question) l.push(`- Une seule question, courte, à la fin : ${cas.question}.`);
   }
+  for (const a of affirmations(D.question || '')) l.push(`- Le lecteur affirme, sans preuve : « ${a} ». Ne reprends pas cette affirmation comme un fait. Dis d'abord ce que les textes fournis permettent d'en dire ; s'ils n'en parlent pas, dis-le.`);
   l.push('- Traite chaque sous-question à part, avec ses propres preuves. Une preuve de l’une ne prouve pas l’autre.');
   for (const s of D.sous) {
     const p = s.preuves.map(k => `[[${k.startsWith('h:') ? k : 'p:' + k.replace('/', ':')}]]`).slice(0, 8), x = s.contraires.map(k => `[[p:${k.replace('/', ':')}]]`);
@@ -167,6 +169,7 @@ export const REGLES = `RÈGLES DES OUVRAGES
 - Bidayat al-Mujtahid : écris « Ibn Rushd rapporte que… ». Ce qu'il rapporte d'un imam n'est pas la position officielle ou finale de son école.
 - Al-Mabsut (as-Sarakhsi, hanafite), al-Umm (ash-Shafi'i), al-Mughni (Ibn Qudama, hanbalite) : écris qui parle. L'auteur y expose aussi l'avis d'une autre école avant de lui répondre : lis tout le passage, et n'attribue à l'école de l'auteur que ce qu'il dit être le sien.
 - « Avis retenu », « avis majoritaire », « avis connu » : seulement si le passage l'écrit, et en disant qui le dit.
+- Une affirmation du lecteur n'est pas une preuve, même dite avec assurance.
 - Une condition ou une exception écrite dans un passage accompagne la règle que tu en tires.
 - Un hadith cité dans un de ces livres ne s'attribue pas au Prophète ﷺ s'il n'est pas dans HADITHS CONTRÔLÉS : écris que le livre le rapporte.
 - Des avis différents se présentent sans les mettre à égalité et sans en choisir un.`;
