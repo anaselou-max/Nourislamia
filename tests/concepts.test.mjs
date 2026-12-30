@@ -21,3 +21,11 @@ test('le graphe : chaque relation retrouve ses mots dans son passage, et R10 gar
   const G = await import('../outils/graphe/graphe.mjs'), r = await G.verifierGraphe(); assert.deepEqual(r.filter(x => x.defaut), []); assert.ok(r.every(x => x.statut));
   assert.ok(G.controler('Le récit de la prosternation a été jugé faible par les savants du Hedjaz.').bloquer); assert.ok(!G.controler('Le hadith du baiser a été jugé faible par les savants du Hedjaz.').bloquer); assert.ok(G.controler('Ce récit a été jugé faible par les savants du Hedjaz.', 'recit:prosternation').bloquer);
 });
+test('deux questions en une : la seconde n\'efface pas la première', async () => {
+  const D = await M.documenter({ question: 'Le sacrifice de l\'Aïd est-il obligatoire et que se passe-t-il si on oublie de dire bismillah ?' }), P = [...D.passages.keys()]; assert.ok(P.includes('bidayamujtahid/7:91'), 'obligation'); assert.ok(P.includes('bidayamujtahid/7:123'), 'bismillah');
+});
+test('R02 : le voyageur de six jours garde la page sur la durée du séjour, avec et sans le plan de l\'IA ; R04 trouve la page des écoles', async () => {
+  const { questions } = JSON.parse(readFileSync('docs/qualite/v3/2d/essai-2d.json')), de = id => questions.find(q => q.id === id);
+  for (const plan of [{}, de('R02').plan]) { const D = await M.documenter({ question: de('R02').question, plan }); for (const k of ['2:116', '2:137', '5:25']) assert.ok(D.passages.has('bidayamujtahid/' + k), k); }
+  assert.ok((await M.documenter({ question: de('R04').question, plan: de('R04').plan })).passages.has('bidayamujtahid/5:37'));
+});

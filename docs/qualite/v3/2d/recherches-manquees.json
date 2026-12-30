@@ -1,0 +1,682 @@
+[
+ {
+  "id": "t01",
+  "type": "synonyme",
+  "q": "Est-ce que le contact physique avec mon épouse invalide mes ablutions ?",
+  "sujets_avant": [
+   "ablutions"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/1:58",
+    "rang": 7,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "toucher"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t02",
+  "type": "synonyme",
+  "q": "À partir de combien de kilomètres ai-je le droit de diminuer mes prières ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "distance_qasr"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t03",
+  "type": "synonyme",
+  "q": "Une femme peut-elle se marier sans l'accord de son père ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "mariage_tuteur"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t04",
+  "type": "synonyme",
+  "q": "Les invocations debout pendant la prière de l'aube, qu'en disent les savants ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "qunut"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t05",
+  "type": "synonyme",
+  "q": "Qu'est-ce qu'un hadith qui a un défaut dissimulé ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "illa"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t06",
+  "type": "synonyme",
+  "q": "Jouer au backgammon, est-ce permis ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "backgammon"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t07",
+  "type": "faute",
+  "q": "jai manger sans faire exprè pendant le ramadan dois je refer mon jeune",
+  "sujets_avant": [
+   "jeune",
+   "manger"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "malik/681",
+    "rang": 8,
+    "score": 0.78
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "jeune_oubli"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t08",
+  "type": "faute",
+  "q": "le massh sur les chossettes sa dure combien de tps",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "duree_chaussons",
+   "chaussons"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t10",
+  "type": "faute",
+  "q": "la prosternassion de l'oubli cest avant ou apres le salame",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "oubli_priere"
+  ],
+  "trouvees_apres": "0/1"
+ },
+ {
+  "id": "t11",
+  "type": "faute",
+  "q": "fo il croisé les main dans la priere",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "mains"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t12",
+  "type": "faute",
+  "q": "divorse pendant les regle de la femme cest valable ?",
+  "sujets_avant": [
+   "divorce"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/9:10",
+    "rang": 28,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "divorce_regles"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t13",
+  "type": "indirecte",
+  "q": "Je suis dans un train toute l'après-midi et je n'aurai pas de place pour prier, comment m'organiser ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "regrouper"
+  ],
+  "trouvees_apres": "0/1"
+ },
+ {
+  "id": "t14",
+  "type": "indirecte",
+  "q": "Mon fils de 15 ans a bu un verre d'eau ce matin puis s'est rappelé qu'on était en Ramadan.",
+  "sujets_avant": [
+   "jeune",
+   "manger"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "malik/681",
+    "rang": 8,
+    "score": 0.78
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "jeune_oubli",
+   "priere_manquee"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t16",
+  "type": "indirecte",
+  "q": "Ma mère a des bracelets en or qu'elle porte tous les jours, doit-elle payer quelque chose dessus ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "bijoux"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t17",
+  "type": "indirecte",
+  "q": "Mon chat a bu dans le seau que je réserve à mes ablutions.",
+  "sujets_avant": [
+   "ablutions"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "chat_eau"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t18",
+  "type": "indirecte",
+  "q": "On m'envoie un hadith sur WhatsApp, on me dit qu'il est inventé mais que le message est beau. Je peux le partager ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "forge_partager"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t19",
+  "type": "longue",
+  "q": "Bonjour, je voudrais savoir une chose qui me préoccupe depuis longtemps. Je travaille dans le bâtiment et mon patron m'envoie souvent sur des chantiers loin de chez moi, à environ 400 km. Cette fois-ci je pars pour neuf jours, je dors à l'hôtel, et mes collègues ne prient pas tous. Certains me disent que je dois raccourcir mes prières tout le séjour, d'autres que non. Qu'en est-il ?",
+  "sujets_avant": [
+   "raccourcir",
+   "sejour"
+  ],
+  "recherches_avant": 3,
+  "page_attendue": [
+   {
+    "page": "malik/348",
+    "rang": 12,
+    "score": 0.93
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "distance_qasr",
+   "sejour_qasr"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t20",
+  "type": "longue",
+  "q": "Salam, je m'assois souvent dans la mosquée avant la prière et comme je travaille de nuit il m'arrive de m'assoupir quelques minutes assis contre le mur, la tête qui tombe, sans m'allonger. Quand la prière commence je ne sais jamais si je dois sortir refaire mes ablutions ou si je peux prier directement avec les autres.",
+  "sujets_avant": [
+   "ablutions"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/1:55",
+    "rang": 8,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "priere_manquee",
+   "sommeil_wudu",
+   "imam_assis"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t21",
+  "type": "longue",
+  "q": "Dans ma mosquée l'imam récite à voix haute la nuit et à voix basse à midi. Un frère m'a repris parce que je récitais la Fatiha pendant que l'imam récitait, un autre m'a dit que sans la Fatiha ma prière ne vaut rien. Je suis perdu, que disent les textes ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "fatiha"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t22",
+  "type": "longue",
+  "q": "Ma tante m'a allaité quand j'étais bébé, d'après ma mère deux ou trois fois seulement, et aujourd'hui la famille parle de me marier avec sa fille. Combien d'allaitements faut-il pour que ce soit interdit ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "allaitement"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t24",
+  "type": "tres courte",
+  "q": "dormir ablutions",
+  "sujets_avant": [
+   "ablutions"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/1:55",
+    "rang": 8,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "sommeil_wudu"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t26",
+  "type": "tres courte",
+  "q": "divorce règles",
+  "sujets_avant": [
+   "divorce"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/9:10",
+    "rang": 28,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "divorce_regles"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t27",
+  "type": "tres courte",
+  "q": "mutawatir",
+  "sujets_avant": [
+   "mutawatir"
+  ],
+  "recherches_avant": 2,
+  "page_attendue": [
+   {
+    "page": "nukhba/1",
+    "rang": 1,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "mutawatir"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t28",
+  "type": "tres courte",
+  "q": "chien vaisselle",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "chien_vase"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t30",
+  "type": "translitteration",
+  "q": "ziyadat ath-thiqa, elle est acceptée ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "ajout"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t31",
+  "type": "translitteration",
+  "q": "Que veut dire hadith mudtarib ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "mudtarib"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t33",
+  "type": "translitteration",
+  "q": "al mash 3ala lkhoffayn ch7al dyal liyam",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "duree_chaussons",
+   "chaussons"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t34",
+  "type": "translitteration",
+  "q": "nikah al mut'a, halal ou haram ?",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "mutaa"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t35",
+  "type": "plusieurs",
+  "q": "Je pars à 200 km ce vendredi : est-ce que je raccourcis mes prières, et suis-je obligé d'aller à la jumu'a ?",
+  "sujets_avant": [
+   "raccourcir",
+   "vendredi"
+  ],
+  "recherches_avant": 5,
+  "page_attendue": [
+   {
+    "page": "malik/345",
+    "rang": 3,
+    "score": 0.93
+   },
+   {
+    "page": "bidayamujtahid/2:116",
+    "rang": 1,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "1/2",
+  "concepts": [
+   "distance_qasr"
+  ],
+  "trouvees_apres": "2/2"
+ },
+ {
+  "id": "t36",
+  "type": "plusieurs",
+  "q": "J'ai embrassé ma femme puis je me suis endormi, mes ablutions sont-elles encore valables ?",
+  "sujets_avant": [
+   "priere_manquee",
+   "ablutions",
+   "toucher"
+  ],
+  "recherches_avant": 4,
+  "page_attendue": [
+   {
+    "page": "malik/96",
+    "rang": 3,
+    "score": 0.8
+   },
+   {
+    "page": "bidayamujtahid/1:56",
+    "rang": 8,
+    "score": 0.47
+   }
+  ],
+  "trouvees_avant": "1/2",
+  "concepts": [
+   "toucher",
+   "sommeil_wudu"
+  ],
+  "trouvees_apres": "2/2"
+ },
+ {
+  "id": "t37",
+  "type": "plusieurs",
+  "q": "Le sacrifice de l'Aïd est-il obligatoire et que se passe-t-il si on oublie de dire bismillah ?",
+  "sujets_avant": [
+   "sacrifice"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/7:91",
+    "rang": 1,
+    "score": 1
+   },
+   null
+  ],
+  "trouvees_avant": "1/2",
+  "concepts": [
+   "egorger"
+  ],
+  "trouvees_apres": "2/2"
+ },
+ {
+  "id": "t39",
+  "type": "plusieurs",
+  "q": "À partir de combien d'or je dois la zakat, et combien donner pour la zakat al-fitr ?",
+  "sujets_avant": [
+   "zakat",
+   "zakat_fitr"
+  ],
+  "recherches_avant": 3,
+  "page_attendue": [
+   {
+    "page": "bidayamujtahid/4:21",
+    "rang": 12,
+    "score": 0.79
+   },
+   {
+    "page": "malik/630",
+    "rang": 1,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "1/2",
+  "concepts": [
+   "or_nisab",
+   "zakat_fitr"
+  ],
+  "trouvees_apres": "2/2"
+ },
+ {
+  "id": "t40",
+  "type": "arabe reformule",
+  "q": "هل مصافحة الزوجة أو مسها يبطل الطهارة",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "toucher"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t41",
+  "type": "arabe reformule",
+  "q": "كم كيلومترا حتى يجوز لي قصر الصلاة",
+  "sujets_avant": [
+   "raccourcir"
+  ],
+  "recherches_avant": 3,
+  "page_attendue": [
+   {
+    "page": "malik/345",
+    "rang": 3,
+    "score": 0.93
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "distance_qasr"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t42",
+  "type": "arabe reformule",
+  "q": "تزوجت بغير إذن أبيها فهل يصح الزواج",
+  "sujets_avant": [],
+  "recherches_avant": 0,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "mariage_tuteur"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t43",
+  "type": "arabe reformule",
+  "q": "إذا كان السند صحيحا فهل يلزم أن يكون المتن صحيحا",
+  "sujets_avant": [
+   "isnad"
+  ],
+  "recherches_avant": 2,
+  "page_attendue": [
+   {
+    "page": "ibnsalah/37",
+    "rang": 4,
+    "score": 1
+   }
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "chaine_texte"
+  ],
+  "trouvees_apres": "1/1"
+ },
+ {
+  "id": "t45",
+  "type": "arabe reformule",
+  "q": "شربت القطة من إناء الوضوء",
+  "sujets_avant": [
+   "ablutions"
+  ],
+  "recherches_avant": 1,
+  "page_attendue": [
+   null
+  ],
+  "trouvees_avant": "0/1",
+  "concepts": [
+   "chat_eau"
+  ],
+  "trouvees_apres": "1/1"
+ }
+]

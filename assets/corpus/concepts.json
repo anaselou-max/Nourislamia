@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1",
+ "version": "2026-12-30.2",
  "statut": "écrit par IA, à relire par une personne qualifiée",
  "note": "Sert seulement à trouver un passage. Deux mots réunis ici ne sont pas déclarés équivalents en droit ni en science du hadith. « preuves » : pages où le programme a trouvé la forme écrite ; vide : forme non retrouvée.",
  "concepts": [
@@ -1718,14 +1718,32 @@
     "je dors a l hotel",
     "jours a l hotel",
     "combien de jours",
+    "trois jours",
+    "quatre jours",
+    "cinq jours",
+    "six jours",
+    "sept jours",
+    "huit jours",
     "neuf jours",
-    "rester"
+    "dix jours",
+    "quinze jours",
+    "une semaine",
+    "deux semaines",
+    "rester",
+    "restera",
+    "resterai",
+    "sejourne"
    ],
    "anglais": [
     "stay",
     "staying",
     "hotel",
-    "how many days"
+    "how many days",
+    "four days",
+    "five days",
+    "six days",
+    "ten days",
+    "a week"
    ],
    "darija": [
     "غادي نبقى",

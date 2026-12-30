@@ -44,8 +44,8 @@
   },
   "plusieurs": {
    "questions": 5,
-   "completes": 4,
-   "partielles": 1,
+   "completes": 5,
+   "partielles": 0,
    "sujet non reconnu": 0,
    "avec passages": 5
   },
@@ -382,10 +382,7 @@
     "bidayamujtahid/2:154",
     "bidayamujtahid/2:108",
     "bidayamujtahid/2:109",
-    "bidayamujtahid/2:52",
-    "bidayamujtahid/6:47",
-    "malik/756",
-    "malik/834"
+    "bidayamujtahid/2:52"
    ],
    "trouves": 1,
    "attendus": 1
@@ -663,9 +660,13 @@
     "bidayamujtahid/7:123",
     "bidayamujtahid/7:129",
     "bidayamujtahid/7:130",
-    "bidayamujtahid/7:147"
+    "bidayamujtahid/7:147",
+    "bidayamujtahid/7:91",
+    "bidayamujtahid/7:90",
+    "bidayamujtahid/7:92",
+    "bidayamujtahid/7:93"
    ],
-   "trouves": 1,
+   "trouves": 2,
    "attendus": 2
   },
   {

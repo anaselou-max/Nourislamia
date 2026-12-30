@@ -83,3 +83,41 @@ test('le PDF dit exactement ce que dit l\'écran, après un retrait', async () =
 test('une traduction qui perd une preuve, une personne ou une négation est vue ; une nuance est seulement signalée', () => {
   const s = `Malik ne demande pas d'expiation ${M681}.`, c = (a, b, l) => I.controleTraduction(a, b, 'fr', l).filter(x => !x.regarder).map(x => x.code); assert.deepEqual(c(s, `Malik does not require expiation ${M681}.`, 'en'), []); assert.deepEqual(c(s, `Malik requires expiation ${M681}.`, 'en'), ['negation']); assert.deepEqual(c(s, 'Malik does not require expiation.', 'en'), ['reperes']); assert.ok(I.controleTraduction('Certains savants jeûnent.', 'All scholars fast.', 'fr', 'en').every(x => x.regarder));
 });
+
+// ── LES ESSAIS RÉELS DU 30/12/2026 (phase 2D) ── phrases exactes de l'IA, refusées à tort ce jour-là, et les fautes voisines qui doivent rester refusées
+const fautesDans = async (t, lang = 'fr') => { const A = await V.analyser(t, await contexteDe(t, lang)); return A.U.filter(u => !u.seul).flatMap(u => u.fautes.map(f => f.code)); };
+test('un recueil ou un savant nommé dans le passage cité n\'est plus refusé (R10, R03)', async () => {
+  const T = { nom: 'Tafsir Ibn Kathir', t: 'وقال الترمذي: سمعت البخاري يضعف هذا الحديث، وقال: حبيب بن أبي ثابت لم يسمع من عروة', ecoles: [], natures: [] }, K = { lang: 'fr', question: '', hadiths: new Map(), passages: new Map([['ibnkathir/4:43', T]]) }, f = async t => (await V.analyser(t, K)).U.flatMap(u => u.fautes.map(x => x.code));
+  assert.deepEqual(await f("Ibn Kathir rapporte qu'at-Tirmidhi a entendu al-Boukhari affaiblir la version transmise par Habib ibn Abi Thabit [[p:ibnkathir:4:43]]."), []);
+  assert.deepEqual(await f("Ibn Kathir rapporte qu'an-Nasa'i a affaibli la version transmise par Habib [[p:ibnkathir:4:43]]."), ['recueil']);
+  assert.deepEqual(await fautesDans("Ibn Rushd rapporte que la majorité le considère comme pécheur et tenu de rattraper, tandis que certains zahirites, dont Ibn Hazm, le considèrent comme pécheur sans rattrapage [[p:bidayamujtahid:2:160]]."), []);
+  assert.deepEqual(await fautesDans("Ibn Taymiyya le considère comme pécheur sans rattrapage [[p:bidayamujtahid:2:160]]."), ['savant']);
+});
+test('dire qu\'une école est insuffisamment documentée n\'affirme rien d\'elle (R12)', async () => {
+  assert.deepEqual(await fautesDans('- **Hanafite :** insuffisamment documentée.\n- **Hanbalite :** insuffisamment documentée.'), []); assert.deepEqual(await fautesDans("- **Hanafite :** c'est interdit."), ['ecole']);
+});
+test('« il n\'y a pas accord » se prouve par une divergence ; « aucun savant ne conteste » non (R10)', async () => {
+  assert.deepEqual(await fautesDans(`Les savants ont divergé ${B58}.\n\nIl n'y a donc pas, d'après ces textes, d'accord de tous les savants : la divergence porte à la fois sur le sens du verset et sur la règle.`), []);
+  for (const t of [`Les savants ont divergé ${B58}.\n\nTous les savants sont d'accord sur ce point.`, `Les savants ont divergé ${B58}.\n\nAucun savant ne conteste cet accord unanime.`, "Il n'y a pas d'accord de tous les savants."]) assert.ok((await fautesDans(t)).includes('consensus'), t);
+});
+test('une attribution sans repère est levée si le second lecteur la prouve dans une source citée ailleurs (R04)', async () => {
+  const t = `**الجواب:** أتمم صومك. أما القضاء ففيه قول للإمام مالك بوجوبه.\n\n- من أكل ناسيا فعليه قضاء يوم مكانه ${M681}.`, K = await contexteDe(t, 'ar'), lire = async mots => { const A = await V.analyser(t, K); assert.ok(A.U.some(u => u.fautes.some(f => f.code === 'savant'))); role.relecture = () => flux(JSON.stringify({ repond: true, manques: [], phrases: A.U.filter(u => !u.seul).map(u => ({ n: u.id, nature: 'fiqh', statut: 'direct', source: 'p:malik:681', mots, raison: '', contradiction: '' })) })); await V.lireReponse(A, K); return A.U.flatMap(u => u.fautes.map(f => f.code)); };
+  assert.deepEqual(await lire('أَنَّ عَلَيْهِ قَضَاءَ يَوْمٍ مَكَانَهُ'), []); assert.deepEqual(await lire('كلام ليس في الموطأ أبدا هنا'), ['savant']);
+  const t2 = t.replace('للإمام مالك', 'للإمام أحمد'), A = await V.analyser(t2, K); role.relecture = () => flux(JSON.stringify({ repond: true, manques: [], phrases: A.U.filter(u => !u.seul).map(u => ({ n: u.id, nature: 'fiqh', statut: 'direct', source: 'p:malik:681', mots: 'أَنَّ عَلَيْهِ قَضَاءَ يَوْمٍ مَكَانَهُ', raison: '', contradiction: '' })) })); await V.lireReponse(A, K); assert.ok(A.U.some(u => u.fautes.length), 'Ahmad n\'est pas dans ce passage');
+});
+test('un tableau dont toutes les lignes partent disparaît avec son en-tête et son titre (R05)', async () => {
+  const t = `## Définition\n\nMalik impose un jour à la place ${M681}.\n\n## Comparaison\n\n| Point | Un | Deux |\n|---|---|---|\n| Mémoire | complète ${M681} | plus légère ${M681} |\n| Cause | la chaîne ${M681} | d'autres voies ${M681} |\n\n## Fin\n\nMalik le dit dans le Muwatta' ${M681}.`;
+  const r = await publier(t, ['Mémoire', 'Cause']); assert.doesNotMatch(r.texte, /Point|---|Comparaison/); assert.match(r.texte, /Définition/); assert.match(r.texte, /## Fin/);
+  const s = await publier(t, ['Cause']); assert.match(s.texte, /\| Point \| Un \| Deux \|\n\|---\|---\|---\|\n\| Mémoire/);
+});
+test('le cœur de la réponse retiré est un défaut important : il ouvre la correction, si elle est allumée (R04, R05)', async () => {
+  const cas = async (t, refus) => { const A = await V.analyser(t, await contexteDe(t, 'fr')); for (const u of A.U) { u.fautes = []; u.statut = refus.some(r => u.t.includes(r)) ? 'partiel' : 'direct'; } return V.defautsImportants(A, { repond: true, manques: [] }).map(d => d.code); };
+  const t = `Bismillah ar-Rahman ar-Rahim\n\n## Réponse directe\n\nTermine ton jeûne ${M681}. Pour le jour à refaire, Malik l'impose ${M681}.\n\n## Détails\n\nLe premier détail est là ${M681}.\n\nLe détail final est là ${M681}.`;
+  assert.deepEqual(await cas(t, ['Malik l\'impose']), ['coeur']); assert.deepEqual(await cas(t, ['détail final']), []);
+  assert.ok((await cas(`Phrase une ${M681}. Phrase deux ${M681}.\n\n| Point | Un |\n|---|---|\n| Mémoire | complète ${M681} |\n| Cause | chaîne ${M681} |`, ['Mémoire', 'Cause'])).includes('comparaison'));
+});
+test('les réponses réelles repassées dans le contrôle : une phrase levée reste jusqu\'au bout, une phrase refusée ne revient pas', async () => {
+  const { rejouer } = await import('../outils/qualite/rejeu-2d.mjs'), { questions } = JSON.parse(readFileSync('docs/qualite/v3/2d/essai-2d.json')), R = Object.fromEntries(await Promise.all(questions.map(async q => [q.id, await rejouer(q)])));
+  for (const r of Object.values(R)) { for (const l of r.levees) assert.ok(r.texte.includes(l.texte.replace(/\*\*/g, '').slice(0, 40)) || r.texte.replace(/\*\*/g, '').includes(l.texte.replace(/\*\*/g, '').slice(0, 40)), `${r.id} perd : ${l.texte}`); for (const x of r.refusees_aujourdhui) assert.ok(!r.texte.includes(x.texte), r.id); }
+  assert.match(R.R04.texte, /أما القضاء ففيه قول للإمام مالك/); assert.match(R.R02.texte, /Ach-Chafi'i \| quatre jours/); assert.equal(R.R02.refusees_aujourdhui.length, 0); assert.doesNotMatch(R.R05.texte, /وجه المقارنة/); assert.match(R.R10.texte, /at-Tirmidhi a entendu al-Boukhari/);
+});

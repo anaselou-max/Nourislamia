@@ -27,7 +27,7 @@ export function reunir(programme, ia = []) {
   const l = programme.filter(s => s.requetes.length || !ia.length).map(s => ({ ...s, requetes: [...s.requetes] })), R = r => new Set(r.flatMap(A.mots).map(A.radical));
   for (const s of ia.slice(0, 5)) {
     const recherches = (s.recherches || []).filter(q => typeof q === 'string' && /[\u0621-\u064a]/.test(q)).slice(0, 4), b = R(recherches); if (!s.texte) continue;
-    const proche = l.map(x => [x, [...R(x.requetes)].filter(m => b.has(m)).length]).sort((x, y) => y[1] - x[1])[0];
+    const proche = l.map(x => { const r = [...R(x.requetes)], n = r.filter(m => b.has(m)).length; return [x, n, n / Math.max(1, r.length)]; }).sort((x, y) => y[1] - x[1] || y[2] - x[2])[0];      // à égalité, le sujet dont la plus grande part est commune
     if (proche && proche[1] >= 2 && !proche[0].ia) Object.assign(proche[0], { texte: s.texte.slice(0, 220), requetes: [...new Set([...recherches, ...proche[0].requetes])], ia: true }); else if (l.length < 6) l.push({ texte: s.texte.slice(0, 220), sujets: [], requetes: recherches, d: PAR_DISCIPLINE[s.discipline] ? s.discipline : '', ia: true });
   }
   return l.map((s, i) => ({ ...s, id: i + 1 }));

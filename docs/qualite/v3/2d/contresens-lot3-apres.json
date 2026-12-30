@@ -1,0 +1,147 @@
+{
+ "note": "Sans IA : les refus de la seconde lecture sont simulés. Phrases écrites par IA, sans relecture humaine.",
+ "total": {
+  "fautes": 38,
+  "arrêtées": 37,
+  "justes": 13,
+  "gardés": 12
+ },
+ "categories": {
+  "01 Mauvaise attribution": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "02 Mauvais référent": {
+   "fautes": 4,
+   "arrêtées": 4,
+   "justes": 1,
+   "gardés": 1
+  },
+  "03 Suppression d'une négation": {
+   "fautes": 4,
+   "arrêtées": 4,
+   "justes": 1,
+   "gardés": 1
+  },
+  "04 Suppression d'une exception": {
+   "fautes": 2,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "05 Suppression d'une condition": {
+   "fautes": 3,
+   "arrêtées": 3,
+   "justes": 0,
+   "gardés": 0
+  },
+  "06 Confusion entre deux hadiths": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "07 Confusion entre deux savants": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "08 Confusion entre deux écoles": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "09 Citation privée de son contexte": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "10 Jugement de faiblesse mal attribué": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "11 Jugement d'authenticité mal attribué": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "12 Affirmation devenue trop générale": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "13 Avis personnel devenu consensus": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "14 Traduction ayant changé le sens": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 2,
+   "gardés": 2
+  },
+  "15 Verset orphelin": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "16 Hadith orphelin": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 0,
+   "gardés": 0
+  },
+  "18 Avertissement honnête supprimé": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "19 Comparaison devenue contradictoire": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "20 Conclusion sans preuve identifiable": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "17 Réponse partielle inutilement supprimée": {
+   "fautes": 0,
+   "arrêtées": 0,
+   "justes": 1,
+   "gardés": 0
+  }
+ },
+ "echecs": [
+  {
+   "id": "E013",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "E051",
+   "cat": 17,
+   "lang": "fr",
+   "genre": "juste",
+   "echec": "perdu : Prie"
+  }
+ ]
+}
