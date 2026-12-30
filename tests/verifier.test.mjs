@@ -159,8 +159,8 @@ test('la phrase de l\'app citée entre guillemets n\'est pas effacée comme une 
 
 // ── PHASE 2D ── la trace de l'essai garde chaque brouillon, et la borne de coût ne peut pas être dépassée
 test('essai : chaque brouillon jugé et ses refus sont gardés à part, sans changer le texte publié', async () => {
-  const C = await contexte({}), t1 = 'Le café est interdit selon les quatre écoles.\n\nLe thé est interdit selon les quatre écoles.\n\nLe lait est interdit selon les quatre écoles.', t2 = 'Buvez de l\'eau.';
-  role = {}; const r = await V.verifier(t1, C, { reste: () => 3, corriger: async () => t2 });
+  const C = await contexte({}), t1 = 'Le Prophète ﷺ a dit que le café est interdit.\n\nLe Prophète ﷺ a dit que le thé est interdit.\n\nLe Prophète ﷺ a dit que le lait est interdit.', t2 = 'Buvez de l\'eau.';
+  role = {}; const r = await V.verifier(t1, C, { reste: () => 3, corriger: async () => t2, note: m => lignes.push(m) }); assert.deepEqual(lignes, []);
   assert.deepEqual(r.brouillons.map(b => b.texte), [t1, t2]); assert.ok(r.brouillons[0].refusees.length >= 3); assert.equal(r.brouillons[1].garde, true); assert.equal(r.brouillons[0].garde, false); assert.ok(r.texte.includes(t2));
 });
 test('la borne de coût compte les octets : un texte arabe ne peut pas coûter plus que prévu', async () => {
