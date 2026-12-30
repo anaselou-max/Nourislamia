@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { ROLES, roles, controler, relier } from '../api/_attributions.js';
+const P = (o = {}) => ({ cle: 'bidayamujtahid/1:58', livre: 'bidayamujtahid', t: 'وذهب مالك إلى أن من لمس بلذة فعليه الوضوء', natures: ['commentaire'], ...o });
+const A = (o = {}) => ({ avis_de: 'maliki', dit: 'imam', genre: 'avis', preuve: 'bidayamujtahid/1:58', ...o });
+const codes = (a, p = P()) => controler(a, p).map(x => x.code);
+
+test('neuf rôles, jamais confondus', () => assert.deepEqual(Object.keys(ROLES), ['auteur_avis', 'rapporteur', 'auteur_livre', 'auteur_commentaire', 'classe_par', 'imam', 'ecole', 'langue', 'genre']));
+test('Ibn Rushd rapporte, Malik a l’avis', () => { const r = roles(P()); assert.equal(r.auteur_livre, 'Ibn Rushd'); assert.equal(r.avis[0].auteur_avis, 'maliki'); assert.equal(r.avis[0].rapporteur, 'Ibn Rushd'); assert.equal(r.avis[0].niveau, 'imam'); assert.ok(P().t.includes(r.avis[0].mots)); });
+test('« al-malikiyya » est l’école, « Malik » est l’imam', () => { const r = roles(P({ t: 'وقالت المالكية بوجوب الوضوء' })); assert.equal(r.avis[0].niveau, 'école'); });
+test('l’avis exact est accepté', () => assert.deepEqual(codes(A()), []));
+test('l’avis d’un imam donné comme celui de son école est refusé', () => assert.deepEqual(codes(A({ dit: 'école' })), ['imam devenu école']));
+test('l’avis donné à l’auteur du livre est refusé', () => assert.deepEqual(codes(A({ avis_de: 'Ibn Rushd' })), ['rapporteur devenu auteur']));
+test('l’avis donné à quelqu’un que le passage ne nomme pas est refusé', () => assert.deepEqual(codes(A({ avis_de: 'hanbali' })), ['auteur absent du passage']));
+test('citer n’est pas approuver', () => assert.ok(codes(A({ approuve_par: 'Ibn Rushd' })).includes('citation devenue approbation')));
+test('un acte ne devient pas une parole du Prophète ﷺ, ni l’avis d’un Compagnon', () => { assert.ok(codes(A({ avis_de: 'prophete', genre: 'parole' }), P({ natures: ['acte'], t: 'رأيت رسول الله يفعل' })).includes('acte devenu parole')); assert.ok(codes(A({ avis_de: 'prophete', genre: 'parole' }), P({ natures: ['compagnon'], t: 'كان عمر يفعل' })).includes('parole d’un autre')); });
+test('un degré sans le nom de celui qui l’a donné est refusé', () => { assert.ok(codes(A({ degre: 'authentique' })).includes('degré sans auteur')); assert.ok(!codes(A({ degre: 'authentique', classe_par: 'al-Albani' })).includes('degré sans auteur')); });
+test('une traduction n’est pas citée comme le texte d’origine', () => assert.ok(codes(A({ cite: 'texte traduit', langue_cite: 'fr', donne_comme: 'original' })).includes('traduction donnée comme original')));
+test('sans passage, aucune attribution', () => assert.deepEqual(controler(A(), null).map(x => x.code), ['aucun passage']));
+test('deux passages proches par le sens ne sont jamais reliés comme une preuve', () => { const r = relier({ de: 'malik/1', vers: 'malik/2', proximite: .97 }); assert.equal(r.statut, 'rapprochement de machine, à lire'); assert.equal(r.valide, false); assert.ok(Object.isFrozen(r)); assert.throws(() => relier({ de: 'malik/1', vers: 'malik/2', proximite: .97, valide: true })); });
+test('un transmetteur, un homonyme ou un compagnon n’est pas l’imam qui donne un avis', () => { const n = (t, livre = 'bidayamujtahid') => roles(P({ livre, t })).avis.map(x => x.auteur_avis); assert.deepEqual(n('وهو مروي عن أنس بن مالك وسعيد بن المسيب'), []); assert.deepEqual(n('لحديث عمر بن الخطاب الذي رواه مالك أنه قال وهو يطوف بالبيت'), []); assert.deepEqual(n('وحدثني عن مالك، أنه سمع ابن شهاب يقول', 'malik'), []); assert.deepEqual(n('وحدثني عن مالك، عمن سمع نافعا يقول', 'malik'), []); assert.deepEqual(n('قال مالك في المرأة ينكحها أبوها', 'malik'), ['maliki']); });
+test('« son école » vaut pour l’imam nommé avec elle, pas pour ses voisins', () => { const r = roles(P({ t: 'وقال أحمد لا شيء عليه وعمدة مذهب مالك حديث ابن عمر' })); assert.equal(r.avis.find(x => x.auteur_avis === 'hanbali').niveau, 'imam'); assert.equal(r.avis.find(x => x.auteur_avis === 'maliki').niveau, 'école'); });
+test('les mots rendus sont exactement ceux du livre, même quand un transmetteur est écarté', () => { const t = 'وقال قوم: هذه رخصة، رواه مالك في الموطأ، وبه قال الشافعي', r = roles(P({ t })); assert.deepEqual(r.avis.map(x => x.auteur_avis), ['shafii']); for (const x of r.avis) assert.ok(t.includes(x.mots)); });
