@@ -7,7 +7,8 @@ import * as A from './_arabe.js';
 import { ACTES, actes, sujetDe } from './_applicabilite.js';
 import { objet, CHAINE, LISTE } from './_ia.js';
 
-const simple = s => A.pliee(s || '').replace(/ة/g, 'ه'), net = t => simple(t).replace(/[^\u0621-\u064a ]/g, ' ').replace(/ +/g, ' ').trim();
+const simple = s => A.pliee(s || '').replace(/ة/g, 'ه');
+export const net = t => simple(t).replace(/[^\u0621-\u064a ]/g, ' ').replace(/ +/g, ' ').trim();
 export const CLASSES = {
   A: 'directement applicable', B: 'applicable sous conditions', C: 'condition indispensable', D: 'exception indispensable', E: 'commentaire pertinent', F: 'divergence documentée', G: 'contre-argument pertinent', H: 'contexte complémentaire',
   I: 'similarité superficielle', J: 'situation juridiquement différente', K: 'potentiellement trompeur', L: 'applicabilité incertaine', M: 'expertise humaine nécessaire'
