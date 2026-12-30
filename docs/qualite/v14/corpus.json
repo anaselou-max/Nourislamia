@@ -1,0 +1,174 @@
+{
+ "questions": {
+  "R12": {
+   "passages": 15,
+   "attendus": [
+    {
+     "passage": "zadmaad/4:362",
+     "classe": "A",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "المجلد الرابع ← فصل في هديه صلى الله عليه وسلم في هيئة الجلوس للأكل",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": []
+    },
+    {
+     "passage": "zadmaad/1:158",
+     "classe": "A",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "المجلد الأول ← فصل في ملابسه صلى الله عليه وسلم",
+     "transmis": true,
+     "coupe": false,
+     "part_transmise": 100,
+     "avec": []
+    },
+    {
+     "passage": "zadmaad/2:392",
+     "classe": "F",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "المجلد الثاني ← فصل في أعذار الذين وهموا في صفة حجته",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": []
+    }
+   ]
+  },
+  "Q14": {
+   "passages": 41,
+   "attendus": [
+    {
+     "passage": "muwafaqat/3:413",
+     "classe": "A",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "الجزء الثالث",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": [
+      "muwafaqat/3:414",
+      "muwafaqat/3:415"
+     ]
+    },
+    {
+     "passage": "muwafaqat/3:414",
+     "classe": "C",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "الجزء الثالث",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": [
+      "muwafaqat/3:413",
+      "muwafaqat/3:415"
+     ]
+    },
+    {
+     "passage": "muwafaqat/3:415",
+     "classe": "A",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "الجزء الثالث",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": [
+      "muwafaqat/3:413",
+      "muwafaqat/3:414"
+     ]
+    }
+   ]
+  },
+  "Q15": {
+   "passages": 49,
+   "attendus": [
+    {
+     "passage": "umm/67:167",
+     "classe": "A",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "الدعوى والبينات ← المدعي والمدعى عليه",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": []
+    },
+    {
+     "passage": "zadmaad/5:1238",
+     "classe": "A",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "المجلد الخامس ← ذكر حكم رسول الله صلى الله عليه وسلم في منع الرجل من بيع ما ليس عنده",
+     "transmis": true,
+     "coupe": true,
+     "part_transmise": 100,
+     "avec": [
+      "zadmaad/5:1236",
+      "zadmaad/5:1237",
+      "zadmaad/5:1239",
+      "zadmaad/5:1240",
+      "zadmaad/5:1241"
+     ]
+    },
+    {
+     "passage": "zadmaad/5:1239",
+     "classe": "E",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "المجلد الخامس ← ذكر حكم رسول الله صلى الله عليه وسلم في منع الرجل من بيع ما ليس عنده",
+     "transmis": true,
+     "coupe": false,
+     "part_transmise": 100,
+     "avec": [
+      "zadmaad/5:1236",
+      "zadmaad/5:1237",
+      "zadmaad/5:1238",
+      "zadmaad/5:1240",
+      "zadmaad/5:1241"
+     ]
+    },
+    {
+     "passage": "ilam/2:142",
+     "classe": "C",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "الجزء الثاني ← فصل السلم يوافق القياس",
+     "transmis": true,
+     "coupe": false,
+     "part_transmise": 100,
+     "avec": [
+      "ilam/2:141",
+      "ilam/2:143"
+     ]
+    },
+    {
+     "passage": "zadmaad/5:1240",
+     "classe": "F",
+     "resolu": true,
+     "transmissible": true,
+     "chapitre": "المجلد الخامس ← ذكر حكم رسول الله صلى الله عليه وسلم في منع الرجل من بيع ما ليس عنده",
+     "transmis": true,
+     "coupe": false,
+     "part_transmise": 100,
+     "avec": [
+      "zadmaad/5:1236",
+      "zadmaad/5:1237",
+      "zadmaad/5:1238",
+      "zadmaad/5:1239",
+      "zadmaad/5:1241"
+     ]
+    }
+   ]
+  }
+ },
+ "mabsut": {
+  "reperes": 478,
+  "ouverts": 478
+ }
+}

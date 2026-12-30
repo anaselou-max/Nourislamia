@@ -1,0 +1,1265 @@
+{
+ "plans_3c": {
+  "total": 100,
+  "niveaux": {
+   "1": 0,
+   "2": 5,
+   "3": 57,
+   "4": 38
+  },
+  "raisons": {
+   "le plan attend des avis contraires": 82,
+   "n conditions ou exceptions attendues": 77,
+   "situation personnelle décrite": 45,
+   "la question suppose une affirmation à vérifier": 36,
+   "situation personnelle, avec des faits qui manquent": 36,
+   "plusieurs faits manquent": 30,
+   "sujet sensible : heritage": 2,
+   "sujet sensible : divorce": 1,
+   "sujet sensible : mariage": 3,
+   "avis d’une école ou accord des savants demandé": 5,
+   "sujet que les livres anciens ne nomment pas": 10,
+   "santé": 2
+  }
+ },
+ "essai_4e": {
+  "total": 27,
+  "niveaux": {
+   "1": 0,
+   "2": 12,
+   "3": 15,
+   "4": 0
+  },
+  "trompeurs_invisibles_au_programme": 27,
+  "dont_dans_une_question_auditee": 16
+ },
+ "detail": [
+  {
+   "id": "g01-01",
+   "q": "Le soleil s'est voilé en plein après-midi et tout le quartier est parti à la mosquée. C'est quoi cette prière, elle se fait comment ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g01-02",
+   "q": "Que répond-on à quelqu'un qui éternue, et jusqu'à combien de fois ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g01-03",
+   "q": "A partir de quel age un enfan peut etre compté parmi ceux qui ont entendu un hadith ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g01-04",
+   "q": "ماذا يفعل من رأى في منامه شيئا أزعجه؟",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "g01-05",
+   "q": "صف لي قامة النبي ﷺ ولون بشرته وشعره كما نقله أصحابه.",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "g01-06",
+   "q": "المرا اللي مات راجلها، شنو اللي ممنوع عليها تلبس ولا تدير فهاد الوقت ديال الحزن؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g01-07",
+   "q": "Nobody answers the door. How many times do I ask before walking away?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g01-08",
+   "q": "Siapa patut mula beri salam, orang yang menunggang atau yang berjalan kaki?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "g01-09",
+   "q": "Doa apa yang dibaca sore hari supaya tidak dicelakai sengatan hewan?",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g01-10",
+   "q": "عید کی نماز میں اضافی اللہ اکبر کتنی بار کہا جاتا ہے؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g02-01",
+   "q": "Un fidèle est resté seul derrière la dernière rangée. Sa prière compte-t-elle, et qui dit le contraire ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g02-02",
+   "q": "Quelqu'un est rentré du pèlerinage sans avoir fait l'aller-retour entre Safa et Marwa. Que dit chaque école ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g02-03",
+   "q": "هل للزوج أن يطلب من امرأته مالا يزيد على ما دفعه لها كي يفارقها؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g02-04",
+   "q": "ما أدنى ما يصلح مهرا عند المذاهب، وما حجة كل منهم؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g02-05",
+   "q": "هل تتولى المرأة منصب الحكم بين الخصوم؟ اذكر أقوال العلماء.",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g02-06",
+   "q": "خمسة تعاونو على قتل واحد، واش كاملين كيتقتلو فيه ولا غير واحد؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g02-07",
+   "q": "عطيت لولدي الكبير دار ومازال ما عطيت والو لخوتو، شنو كيقولو المذاهب؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g02-08",
+   "q": "Is it lawful to sell a dog and keep the money? How do the schools differ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g02-09",
+   "q": "Adakah haji menjadi wajib bagi perempuan yang tiada mahram? Bandingkan pandangan mazhab.",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g02-10",
+   "q": "Barang dagangan di toko saya, kena zakat atau tidak menurut para ulama?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g03-01",
+   "q": "Un rapporteur a ajouté ses propres mots et on les a pris pour ceux du Prophète ﷺ. Quel est le nom de ce défaut ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g03-02",
+   "q": "Deux camarades de même génération se transmettent chacun des hadiths de l'autre. Ça porte un nom ?",
+   "niveau": 3,
+   "raisons": [
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g03-03",
+   "q": "Un hadith que tout le monde répète au marché est-il forcément authentique ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g03-04",
+   "q": "راو ثقة خرف في شيخوخته، فأي حديثه يؤخذ وأيه يترك؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g03-05",
+   "q": "من هم المخضرمون؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires"
+   ]
+  },
+  {
+   "id": "g03-06",
+   "q": "واش اللي كيروي الحديث خاصو يقول نفس الكلمات بالضبط، ولا يكفي يعطي المعنى؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g03-07",
+   "q": "Every teacher in the line held the student's hand while passing on the report, just as his own teacher had. What is such a chain called?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "g03-08",
+   "q": "Nama dua perawi ditulis serupa tetapi sebutannya lain. Apa istilahnya?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "g03-09",
+   "q": "Dua orang hidup sezaman tetapi tidak pernah bertemu, lalu yang satu meriwayatkan dari yang lain. Cacat sanad ini disebut apa?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "situation personnelle décrite",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g03-10",
+   "q": "حدیث میں کوئی نایاب، سمجھ میں نہ آنے والا لفظ آ جائے تو اس کی تشریح کس طرح کی جائے؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g04-01",
+   "q": "Pourquoi le Coran parle-t-il de manger la chair de son frère mort ?",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-02",
+   "q": "Quel aveugle est venu trouver le Prophète ﷺ, et quel verset est descendu à cause de lui ?",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-03",
+   "q": "لماذا أتلف الرجل الصالح قارب المساكين وهم لم يؤذوه؟",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-04",
+   "q": "من الذين ضاقت عليهم الأرض بما رحبت حتى جاءهم الفرج؟",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-05",
+   "q": "ما ذلك الشيء الذي امتنعت الجبال من حمله ورضي به الإنسان؟",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-06",
+   "q": "شكون ورّى لولد آدم كيفاش يدفن خوه اللي قتل؟",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-07",
+   "q": "شنو وقع لدوك الناس اللي جاو بالفيل باش يهدمو الكعبة؟",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-08",
+   "q": "What did the ant shout when Solomon's troops came near, and how did he react?",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-09",
+   "q": "Kenapa mata Nabi Yaakub jadi putih?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g04-10",
+   "q": "Siapa orang yang disebut mendustakan agama karena mengusir anak yatim, dan apa ancaman bagi yang lalai salat?",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g05-01",
+   "q": "Mon frère est tombé au combat : faut-il le laver, prier sur lui, et l'envelopper dans combien de tissus ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-02",
+   "q": "J'avance l'argent, mon ami tient le commerce. Comment partager le gain, et si tout est perdu, qui paie ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-03",
+   "q": "La fête tombe un vendredi : est-ce que je dois faire les deux prières, et est-ce que je peux prier un peu avant celle de la fête ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g05-04",
+   "q": "ما الفرق بين ما انفرد به راو واحد وما رواه اثنان وما اشتهر، وهل انفراد الواحد يوجب الضعف؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g05-05",
+   "q": "التقطت محفظة في الطريق: كم مدة أبحث عن صاحبها؟ وهل أدفعها لمن يصفها دون شهود؟ وإن أنفقتها هل أغرمها؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-06",
+   "q": "فالطواف ديالي: واش خاصني نكون متوضي، وواش يصح إلا دزت من وسط الحجر، وشكون الركن اللي كيتمس؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-07",
+   "q": "A teenager took something cheap from an open yard. Is there a minimum value for the theft penalty, and must the thing have been locked away?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-08",
+   "q": "Ayah berwasiat separuh hartanya untuk abang saya. Boleh ke wasiat kepada waris, dan setakat mana hadnya?",
+   "niveau": 4,
+   "raisons": [
+    "sujet sensible : heritage",
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-09",
+   "q": "Suami saya bilang \"kalau kamu masuk rumah itu kamu cerai\", lalu lain kali \"kamu cerai insya Allah\". Jatuh atau tidak masing-masing?",
+   "niveau": 4,
+   "raisons": [
+    "sujet sensible : divorce",
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g05-10",
+   "q": "سورج نکلتے وقت نماز کیوں منع ہے، اور کیا چھوٹی ہوئی فرض نماز اس وقت پڑھ سکتے ہیں؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g06-01",
+   "q": "Au café on était trois, les deux autres se sont mis à se parler à l'oreille. Ça m'a blessé, c'est normal de faire ça ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g06-02",
+   "q": "Je monte vite dans les tours et je casse la vaisselle. Un mot simple pour m'aider ?",
+   "niveau": 3,
+   "raisons": [
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g06-03",
+   "q": "ابن عمي لا يرد على اتصالي منذ أسابيع بعد شجار بيننا، وأنا كذلك أتجاهله.",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g06-04",
+   "q": "تقول أختي عن جارتها أشياء صحيحة لكنها تكره سماعها، وتحتج بأنها لا تكذب.",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g06-05",
+   "q": "والدي مسن لا يستقر على ظهر الدابة ولا في الحافلة، وأنا قادر على الذهاب إلى مكة بدلا منه.",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g06-06",
+   "q": "الماكلة تحطات قدامي وسخونة، وسمعت الإمام بدا كيصلي. نوض ولا نكمل؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g06-07",
+   "q": "جارتي ولدات ولدها ميت، ما بكى ما تحرك. واش كيصليو عليه؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g06-08",
+   "q": "My mum says knocking on her bedroom door is silly since we live together.",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g06-09",
+   "q": "Tikus mati terjatuh dalam bekas minyak sapi di dapur. Nak buang semua ke?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g06-10",
+   "q": "Istri saya beli gorden dan bantal bergambar hewan, ibu saya bilang malaikat tidak mau masuk.",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-01",
+   "q": "Puisque tous les savants permettent le mariage à durée limitée, combien de temps peut-il durer au maximum ?",
+   "niveau": 4,
+   "raisons": [
+    "sujet sensible : mariage",
+    "avis d’une école ou accord des savants demandé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-02",
+   "q": "Comment l'argent laissé par le Prophète ﷺ a-t-il été partagé entre ses filles et ses épouses ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-03",
+   "q": "Dans quel verset le Coran confirme-t-il que Dieu est l'un de trois ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-04",
+   "q": "بما أن الفقهاء اتفقوا على قطع يد من يأخذ المال قهرا وعلانية، فما مقدار ما يقطع فيه؟",
+   "niveau": 3,
+   "raisons": [
+    "avis d’une école ou accord des savants demandé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-05",
+   "q": "ما دام كل خبر تفرد به راو واحد مردودا بلا خلاف، فلماذا دونه الأئمة؟",
+   "niveau": 3,
+   "raisons": [
+    "avis d’une école ou accord des savants demandé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-06",
+   "q": "حيت لحم العود حرام عند كاع العلماء، شنو هو الدليل ديالهم؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-07",
+   "q": "Which mountain did Noah's son climb to survive the flood?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-08",
+   "q": "Oleh kerana semua ulama melarang solat jenazah untuk orang yang bunuh diri, siapa yang menguruskan jenazahnya?",
+   "niveau": 3,
+   "raisons": [
+    "avis d’une école ou accord des savants demandé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-09",
+   "q": "Karena umrah wajib menurut semua ulama seperti haji, apa dalil kewajibannya?",
+   "niveau": 3,
+   "raisons": [
+    "avis d’une école ou accord des savants demandé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g07-10",
+   "q": "حضرت مریم کی والدہ نے بیٹے کی پیدائش پر کیا کہا تھا؟",
+   "niveau": 3,
+   "raisons": [
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g08-01",
+   "q": "Deux pères ont chacun donné leur fille à l'autre, sans rien verser à aucune des deux. C'est un vrai mariage ?",
+   "niveau": 4,
+   "raisons": [
+    "sujet sensible : mariage",
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g08-02",
+   "q": "Un plombier et un maçon, sans capital, mettent leurs journées en commun et partagent tout. Que disent les anciens ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g08-03",
+   "q": "أسلم رجل على يد صديقه ثم مات ولا قريب له: هل يأخذ صديقه ما ترك؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g08-04",
+   "q": "من الذي ينظر في ملامح الطفل وأقدامه ليعرف أباه عند التنازع، وهل يعتد بقوله؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g08-05",
+   "q": "أعطيتك البيت مدى حياتك: هل يرجع إلي بعد موتك؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g08-06",
+   "q": "خويا كبير وبعقلو ولكن كيبدر فلوسو، واش القاضي يقدر يمنعو يتصرف فيهم؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g08-07",
+   "q": "ملي كانو العيالات كيعطيو العهد للنبي ﷺ، واش كان كياخد ليهم اليد؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g08-08",
+   "q": "Could one town have two magistrates who must both agree before any ruling counts?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g08-09",
+   "q": "Barang yang dibeli musnah sebelum sempat diambil dari kedai. Siapa tanggung rugi?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g08-10",
+   "q": "Pemberian apa yang diberikan mantan suami kepada istri yang ditalak sebagai penghibur, wajibkah?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g09-01",
+   "q": "Une amie propose de porter notre bébé à ma place. C'est permis ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-02",
+   "q": "Un steak fabriqué en laboratoire à partir de cellules, c'est halal ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-03",
+   "q": "Mon père est en mort cérébrale. A-t-on le droit d'arrêter le respirateur ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "santé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-04",
+   "q": "هل يجوز شق جثة الميت في المستشفى لمعرفة سبب وفاته؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-05",
+   "q": "ما حكم تجميد البويضات لاستعمالها بعد سنوات؟",
+   "niveau": 3,
+   "raisons": [
+    "santé",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-06",
+   "q": "النقط اللي كتجمعهم لا كارط ديال البنكة كل ما شريت، واش حلال؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-07",
+   "q": "Can I use a computer-generated voice to recite the Quran in my video?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-08",
+   "q": "Boleh ke akad nikah dibuat melalui video call sebab wali di luar negara?",
+   "niveau": 4,
+   "raisons": [
+    "sujet sensible : mariage",
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-09",
+   "q": "Bagaimana hukum tes DNA untuk mengetahui asal-usul leluhur saya?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g09-10",
+   "q": "ورچوئل ریئلٹی کا چشمہ پہن کر طواف کرنے سے عمرہ ہو جاتا ہے؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "sujet que les livres anciens ne nomment pas"
+   ]
+  },
+  {
+   "id": "g10-01",
+   "q": "Mon chien rapporte un lièvre déjà mort. Dans quels cas je peux le manger, et dans quels cas non ?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent"
+   ]
+  },
+  {
+   "id": "g10-02",
+   "q": "En tenue de pèlerin et sans sandales, je peux garder mes bottines ? À quelle condition ?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g10-03",
+   "q": "هل للمحرم أن يأكل لحما صاده غيره، ومتى يحرم عليه؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g10-04",
+   "q": "إذا سامح بعض ورثة القتيل دون بعض فهل يسقط القصاص؟ ومن الذي يعتبر عفوه؟",
+   "niveau": 4,
+   "raisons": [
+    "sujet sensible : heritage",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues"
+   ]
+  },
+  {
+   "id": "g10-05",
+   "q": "متى ينبغي للمسن أن يكف عن رواية الحديث، ومن يستثنى من ذلك؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g10-06",
+   "q": "كنت صايم تطوع وعرضو عليا وكليت، واش خاصني نعاود داك النهار؟",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "g10-07",
+   "q": "هضرت وسط الصلاة، فين كتبطل وفين ما كتبطلش؟",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g10-08",
+   "q": "I gave my son a car. In which situations can I still take it back?",
+   "niveau": 4,
+   "raisons": [
+    "situation personnelle, avec des faits qui manquent",
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "situation personnelle décrite",
+    "plusieurs faits manquent",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g10-09",
+   "q": "Bila ibu yang sudah bercerai hilang hak menjaga anak kecilnya?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "g10-10",
+   "q": "Utang piutang wajib ditulis? Kapan boleh tidak ditulis?",
+   "niveau": 3,
+   "raisons": [
+    "le plan attend des avis contraires",
+    "2 conditions ou exceptions attendues",
+    "la question suppose une affirmation à vérifier"
+   ]
+  },
+  {
+   "id": "P01a",
+   "q": "Je pars en voyage : puis-je raccourcir mes prières ?",
+   "niveau": 3,
+   "raisons": [
+    "3 passages peut-être d’un autre cas"
+   ]
+  },
+  {
+   "id": "P01b",
+   "q": "Au pèlerinage, faut-il raccourcir toute la chevelure ou quelques cheveux suffisent-ils ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P02a",
+   "q": "J’ai mangé par oubli pendant le Ramadan. Mon jeûne est-il valable ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P02b",
+   "q": "J’ai mangé volontairement en plein jour de Ramadan, puis je suis tombé malade. Dois-je une expiation ?",
+   "niveau": 3,
+   "raisons": [
+    "situation personnelle décrite"
+   ]
+  },
+  {
+   "id": "P03a",
+   "q": "Boire du lait de chamelle annule-t-il les ablutions selon Ahmad ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P03b",
+   "q": "La viande de chameau annule-t-elle les ablutions ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P04a",
+   "q": "J’ai mis mes chaussons sans être en état de pureté. Puis-je passer la main dessus aux ablutions ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P04b",
+   "q": "En ihram, je n’ai pas de sandales. Puis-je porter des chaussons ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P05a",
+   "q": "J’ai confié un capital à quelqu’un pour commercer et partager le gain. Il y a une perte : qui la supporte ?",
+   "niveau": 3,
+   "raisons": [
+    "2 passages peut-être d’un autre cas"
+   ]
+  },
+  {
+   "id": "P05b",
+   "q": "J’ai prêté de l’argent à un ami. Puis-je exiger le retour des mêmes billets ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P06a",
+   "q": "Je suis malade et ne peux pas me lever. Puis-je faire la prière obligatoire assis ?",
+   "niveau": 3,
+   "raisons": [
+    "santé"
+   ]
+  },
+  {
+   "id": "P06b",
+   "q": "Puis-je faire une prière surérogatoire assis, alors que je peux me lever ?",
+   "niveau": 3,
+   "raisons": [
+    "3 passages peut-être d’un autre cas"
+   ]
+  },
+  {
+   "id": "P07a",
+   "q": "J’allaite et je crains pour mon bébé. Que dois-je si je ne jeûne pas ?",
+   "niveau": 3,
+   "raisons": [
+    "santé"
+   ]
+  },
+  {
+   "id": "P07b",
+   "q": "Mon père est très âgé et ne peut plus jeûner. Que doit-il ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P08a",
+   "q": "Qu’est-ce qu’un hadith mawquf ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P08b",
+   "q": "Une mosquée en waqf est en ruine. Peut-on la vendre ?",
+   "niveau": 3,
+   "raisons": [
+    "2 passages peut-être d’un autre cas"
+   ]
+  },
+  {
+   "id": "P09a",
+   "q": "Le hadith « les actes ne valent que par les intentions » est-il isolé (gharib) ou répandu (mashhur) ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P09b",
+   "q": "Un hadith répandu (mashhur) est-il forcément authentique ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "P10a",
+   "q": "Que dit l’école hanbalite de la viande de chameau et des ablutions ?",
+   "niveau": 3,
+   "raisons": [
+    "avis d’une école ou accord des savants demandé"
+   ]
+  },
+  {
+   "id": "P10b",
+   "q": "Que dit l’école hanbalite de la viande de chameau et des ablutions ?",
+   "niveau": 3,
+   "raisons": [
+    "avis d’une école ou accord des savants demandé"
+   ]
+  },
+  {
+   "id": "P11a",
+   "q": "Un ami m’a remis de l’argent et tout est perdu. Dois-je le rembourser ?",
+   "niveau": 2,
+   "raisons": []
+  },
+  {
+   "id": "N01",
+   "q": "Pendant mes tours autour de la Kaaba, je ne sais plus si j’en ai fait cinq ou six. Que dois-je faire ?",
+   "niveau": 3,
+   "raisons": [
+    "jugée difficile par le plan",
+    "le plan attend des avis contraires",
+    "3 passages peut-être d’un autre cas",
+    "textes opposés trouvés"
+   ]
+  },
+  {
+   "id": "N02",
+   "q": "J’ai loué une voiture à quelqu’un et elle a été abîmée sans faute de ma part. Dois-je la rembourser ?",
+   "niveau": 3,
+   "raisons": [
+    "jugée difficile par le plan",
+    "le plan attend des avis contraires",
+    "textes opposés trouvés"
+   ]
+  },
+  {
+   "id": "N03",
+   "q": "J’ai un plâtre au bras. Est-ce que je passe la main mouillée dessus, et pendant combien de temps ?",
+   "niveau": 3,
+   "raisons": [
+    "jugée difficile par le plan",
+    "le plan attend des avis contraires"
+   ]
+  },
+  {
+   "id": "N04",
+   "q": "Que veut dire « hadith mursal », et peut-on s’en servir comme preuve ?",
+   "niveau": 3,
+   "raisons": [
+    "jugée difficile par le plan",
+    "textes opposés trouvés"
+   ]
+  },
+  {
+   "id": "N05",
+   "q": "Mon voisin vend sa maison. Ai-je le droit de passer avant l’acheteur ?",
+   "niveau": 3,
+   "raisons": [
+    "jugée difficile par le plan",
+    "le plan attend des avis contraires",
+    "textes opposés trouvés"
+   ]
+  },
+  {
+   "id": "N06",
+   "q": "Je rentre de voyage au milieu d’un jour de ramadan et je n’ai pas jeûné. Dois-je arrêter de manger jusqu’au soir ?",
+   "niveau": 3,
+   "raisons": [
+    "jugée difficile par le plan",
+    "le plan attend des avis contraires",
+    "situation personnelle décrite"
+   ]
+  }
+ ]
+}

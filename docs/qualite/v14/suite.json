@@ -1,0 +1,247 @@
+{
+ "variantes_apres_coup": {
+  "D sans la règle du texte opposé": {
+   "paires": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 23,
+     "a_examiner": 2,
+     "eclaire": 1,
+     "pris_pour_preuve": 2,
+     "invisibles": 5
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 27,
+     "rangees_en_contexte": 0,
+     "a_examiner": 1,
+     "refusees_a_tort": 0
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 1
+    }
+   },
+   "historiques": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 12,
+     "a_examiner": 4,
+     "eclaire": 0,
+     "pris_pour_preuve": 0,
+     "invisibles": 4
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 36,
+     "rangees_en_contexte": 1,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    }
+   }
+  },
+  "IA, et un doute du programme envoie à examiner": {
+   "paires": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 24,
+     "a_examiner": 2,
+     "eclaire": 1,
+     "pris_pour_preuve": 1,
+     "invisibles": 4
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 26,
+     "rangees_en_contexte": 0,
+     "a_examiner": 1,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 3
+    }
+   },
+   "historiques": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 15,
+     "a_examiner": 1,
+     "eclaire": 0,
+     "pris_pour_preuve": 0,
+     "invisibles": 1
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 36,
+     "rangees_en_contexte": 1,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    }
+   }
+  },
+  "un seul des deux suffit": {
+   "paires": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 26,
+     "a_examiner": 0,
+     "eclaire": 1,
+     "pris_pour_preuve": 1,
+     "invisibles": 2
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 26,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 2
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 3
+    }
+   },
+   "historiques": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 16,
+     "a_examiner": 0,
+     "eclaire": 0,
+     "pris_pour_preuve": 0,
+     "invisibles": 0
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 36,
+     "rangees_en_contexte": 1,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    }
+   }
+  }
+ },
+ "droites": {
+  "jetons_recus": {
+   "base": 2009,
+   "par_signe": 0.801
+  },
+  "jetons_ecrits": {
+   "base": 355,
+   "par_passage": 384
+  },
+  "part_max_de_la_sortie_permise": 0.77
+ },
+ "dossiers": [
+  {
+   "id": "R12",
+   "passages": 15,
+   "signes": 12224,
+   "appels": 1,
+   "usd": 0.085
+  },
+  {
+   "id": "Q15",
+   "passages": 49,
+   "signes": 53185,
+   "appels": 3,
+   "usd": 0.296
+  },
+  {
+   "id": "Q14",
+   "passages": 41,
+   "signes": 39326,
+   "appels": 2,
+   "usd": 0.236
+  },
+  {
+   "id": "Q03",
+   "passages": 42,
+   "signes": 50670,
+   "appels": 2,
+   "usd": 0.258
+  },
+  {
+   "id": "Q04",
+   "passages": 46,
+   "signes": 49159,
+   "appels": 2,
+   "usd": 0.271
+  },
+  {
+   "id": "Q01",
+   "passages": 33,
+   "signes": 40440,
+   "appels": 2,
+   "usd": 0.207
+  },
+  {
+   "id": "Q05",
+   "passages": 38,
+   "signes": 46219,
+   "appels": 2,
+   "usd": 0.235
+  },
+  {
+   "id": "Q12",
+   "passages": 56,
+   "signes": 53595,
+   "appels": 3,
+   "usd": 0.324
+  },
+  {
+   "id": "Q13",
+   "passages": 15,
+   "signes": 15224,
+   "appels": 1,
+   "usd": 0.09
+  }
+ ],
+ "moyenne_par_question_auditee": 0.222,
+ "projections_pour_1000_questions": {
+  "toutes": {
+   "part": 1,
+   "usd": 222
+  },
+  "10 %": {
+   "part": 0.1,
+   "usd": 22
+  },
+  "20 %": {
+   "part": 0.2,
+   "usd": 44
+  },
+  "30 %": {
+   "part": 0.3,
+   "usd": 67
+  },
+  "sujets sensibles seulement": {
+   "part": 0.06,
+   "usd": 13
+  },
+  "plusieurs conditions ou divergences": {
+   "part": 0.83,
+   "usd": 185
+  },
+  "niveaux 3 et 4 de _risque.js": {
+   "part": 0.95,
+   "usd": 211
+  },
+  "niveau 4 seulement": {
+   "part": 0.38,
+   "usd": 85
+  }
+ }
+}

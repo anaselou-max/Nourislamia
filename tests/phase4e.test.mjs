@@ -29,3 +29,24 @@ test('4E : le mode audit n’existe qu’en version d’essai, avec un plafond',
   const { default: h } = await import('../api/chat.js'), vu = {}, res = { setHeader() {}, status(c) { vu.c = c; return res; }, json(o) { vu.o = o; return res; }, on() {}, end() {} }, v = process.env.VERCEL_ENV, fe = globalThis.fetch; let appels = 0; globalThis.fetch = async () => { appels++; throw new Error('réseau'); };
   try { for (const env of ['production', undefined]) { if (env) process.env.VERCEL_ENV = env; else delete process.env.VERCEL_ENV; await h({ method: 'POST', headers: { 'content-type': 'application/json', host: 'x.app', origin: 'https://x.app' }, body: { mode: 'audit', lang: 'fr', essai: 1, entree: E }, socket: {} }, res); assert.ok(vu.c >= 400, String(vu.c)); } assert.equal(appels, 0); } finally { globalThis.fetch = fe; if (v === undefined) delete process.env.VERCEL_ENV; else process.env.VERCEL_ENV = v; }
 });
+
+const K = await import('../api/_risque.js');
+test('4E : le niveau de contrôle ne peut que monter, et chaque niveau a sa raison', () => {
+  const n = (question, etude = {}, o = {}) => K.niveau({ question, plan: { etude }, ...o });
+  assert.equal(n('Sourate 2, verset 255', {}, { reference: true }).niveau, 1); assert.equal(n('Que veut dire ce mot ?').niveau, 2);
+  const c = n('Q', { contraires: ['a'] }); assert.equal(c.niveau, 3); assert.equal(c.audit, true); assert.equal(c.humain, false); assert.ok(c.raisons.length);
+  const p = n('Q', { situation: 'une personne', manquants: ['x'] }); assert.equal(p.niveau, 4); assert.equal(p.humain, true);
+  assert.equal(n('Q', { concepts: [{ arabe: 'صلاة المريض' }] }).niveau, 3); assert.equal(n('Q', {}, { passages: { total: 0 } }).niveau, 3); assert.equal(n('Q', {}, { reference: true, passages: { contraires: 1 } }).niveau, 3, 'une référence ne baisse pas un risque');
+});
+test('4E : aucun passage ne disparaît, et le doute est écrit', () => {
+  const o = K.repartir([{ passage: 'a', classe: 'A' }, { passage: 'b', classe: 'L' }, { passage: 'c', classe: 'J' }, { passage: 'd', classe: 'E' }], R.sort);
+  assert.deepEqual([o.preuves, o.examiner, o.autre, o.eclairage], [['a'], ['b'], ['c'], ['d']]); assert.ok(o.avertissement); assert.equal(K.repartir([{ passage: 'a', classe: 'F' }], R.sort).avertissement, '');
+});
+test('4E : l’auditeur et les niveaux ne sont reliés à aucun moteur', () => {
+  for (const f of ['_moteur.js', '_question.js', '_verifier.js', '_selection.js']) assert.doesNotMatch(readFileSync(new URL('../api/' + f, import.meta.url), 'utf8'), /_risque|_auditeur4e/);
+});
+test('4E : l’essai tient sous 1 $, sans secret ni nom de modèle, et ses mesures se recalculent', () => {
+  const s = lire('essai-4e.json'), m = lire('mesures.json'); assert.ok(s.reduce((n, x) => n + x.engage, 0) <= 1); assert.equal(s.length, 31);
+  assert.doesNotMatch(JSON.stringify(s), /claude-|bypass/); const env = new Map(lire('envois.json').map(x => [x.id, x])), ref = new Map(lire('reference.json').map(x => [x.id, x]));
+  const l = s.filter(x => x.passe === 'B' && x.jeu === 'paires').flatMap(x => N.classer(ref.get(x.id), env.get(x.id), x.fiches)); assert.deepEqual(N.mesurer(l.map(x => ({ ...x, sort: R.sort(x.lue) }))), m.configurations.paires.B); assert.equal(m.configurations.paires.B.trompeurs.vus, 24);
+});
