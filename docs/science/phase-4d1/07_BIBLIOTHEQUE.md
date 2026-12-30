@@ -5,7 +5,7 @@
 **32 sans manque connu, 15 incomplets, 28 sans texte : 75. Aucun doublon.** Le compte 32 / 15 / 28 est confirmé.
 
 - « Sans manque connu » ne veut pas dire « intégral » : **aucun texte n'a été comparé à une édition imprimée**.
-- **9 livres sont lus par l'IA, 38 sont possédés sans être lus.** Un seul recueil de hadiths, le Muwatta', est cherché en entier ; les six autres passent par un choix contrôlé de 5 798 hadiths.
+- **Corrigé le 30/12/2026 (phase 4D.2)** : **15 livres peuvent être donnés à l'IA en version d'essai, 32 ne le sont pas** (la première version disait 9 et 38, en oubliant les six recueils de hadiths). Un seul recueil de hadiths, le Muwatta', est cherché en entier ; les six autres passent par un choix contrôlé de 5 798 hadiths.
 
 ## Les 15 incomplets
 | Ouvrage | Manque |

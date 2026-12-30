@@ -26,7 +26,7 @@ Les livres deviennent plus importants **après** la réparation du moteur : 15 %
 | 5 | Évitables par des commentaires de hadiths ? | **8 au plus** (8,6 %). Dans les 8, un livre possédé donnait déjà l'élément. Évitables **seulement** par un commentaire : aucune démontrée | Hypothèse, puis mesure |
 | 6 | Disciplines réellement manquantes ? | Démontrées : terminologie du hadith, takhrij. Probables : conciliation des hadiths, sciences du Coran. À côté : fiqh contemporain, avis retenu des quatre écoles | Cause démontrée ou probable |
 | 7 | Les dix ouvrages à intégrer ? | Liste ci-dessous. « Maintenant » veut dire **demander les droits**, pas importer | Recommandation |
-| 8 | Possédés, mal exploités ? | 38 livres sur 47 ne sont pas lus par l'IA. D'abord : زاد المعاد, إعلام الموقعين, الموافقات, الرسالة d'ash-Shafi'i, مجموع الفتاوى, et les recueils hors du choix contrôlé | Fait vérifié |
+| 8 | Possédés, mal exploités ? | 32 livres sur 47 ne sont pas donnés à l'IA (corrigé en 4D.2 : la première version disait 38). D'abord : زاد المعاد, إعلام الموقعين, الموافقات, الرسالة d'ash-Shafi'i, مجموع الفتاوى, et les recueils hors du choix contrôlé | Fait vérifié |
 | 9 | Incomplets ? | 15. Le plus gênant : **al-Mughni**, sans la prière (32 parties absentes sur 74). Puis al-Qurtubi et Ibn Hibban | Fait vérifié ; éditions imprimées non comparées |
 | 10 | Accessibles, droits compatibles ? | Les 47 livres déjà lisibles. Dehors, un seul candidat : **معالم السنن**, sur Wikisource, à contrôler | Fait vérifié ; complétude inconnue |
 | 11 | Avec autorisation ? | Presque tout le reste, à cause de l'édition ; accord obligatoire pour les contemporains (فتح المنعم, décisions de l'Académie du fiqh, al-Albani) | Information souvent inconnue |

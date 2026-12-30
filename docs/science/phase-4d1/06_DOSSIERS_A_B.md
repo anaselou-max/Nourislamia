@@ -359,7 +359,7 @@
 - E082, cause K : six avis d'écoles supprimés d'un coup (résolu en 4C)
 - E083, cause D : revente avant possession non remontée
 - E084, cause E : passage le plus proche du cas trouvé mais laissé dehors
-- E085, cause K : distinction d'ash-Shafi'i retirée (corrigé en 4C, non réessayé)
+- E085, cause K : distinction d'ash-Shafi'i retirée (refus maintenu au rejeu 4D.2 ; dit corrigé à tort en 4D.1)
 - E086, cause A+M : vente en ligne avec expédition directe : aucun texte contemporain (toujours vrai)
 
 **Dossier B, consultable**
