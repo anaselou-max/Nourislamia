@@ -57,6 +57,7 @@ def main():
                 r['essai'] = {'engage': min(UNE, plafond - depense), 'appels': [], 'faute': 'coût inconnu, maximum compté'}; faits.append(r); json.dump(faits, open(sortie, 'w'), ensure_ascii=False, indent=1); print(q['id'], 'coût inconnu : arrêt', r['faute']); break
             depense += r['essai']['engage']; faits.append(r); json.dump(faits, open(sortie, 'w'), ensure_ascii=False, indent=1)
             print(q['id'], len(r['essai']['appels']), 'appels', f"{r['essai']['engage']:.4f} $, total {depense:.4f} $", r['secondes'], 's', r['faute'], r['essai'].get('faute', ''), flush=True)
+            if 'invalid_request_error' in r['essai'].get('faute', ''): print('arrêt : le fournisseur refuse les appels (crédit ou limite du compte à vérifier)'); break
     finally:
         if cle:
             for k in range(5):
