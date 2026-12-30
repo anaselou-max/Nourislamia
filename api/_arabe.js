@@ -46,7 +46,9 @@ const QUESTION = new Set('تعريف معني حكم شروط شرط انواع 
 // synonymes : radical → [radicaux] ; racines : radical → [radicaux de la même racine]
 export function demande(q, { synonymes = null, racines = null } = {}) {
   const vus = new Set(), G = [];
-  for (const m of mots(q)) { const r = radical(m); if (vus.has(r)) continue; vus.add(r); const a = new Map([[m, 1], ['~' + r, .85]]); for (const s of synonymes?.get(r) || []) if (!a.has('~' + s)) a.set('~' + s, .7); for (const s of racines?.get(r) || []) if (!a.has('~' + s)) a.set('~' + s, .4); G.push({ mot: m, radical: r, poids: QUESTION.has(r) ? .2 : 1, a: [...a] }); }
+  for (const m of mots(q)) { const r = radical(m); if (vus.has(r)) continue; vus.add(r); const a = new Map([[m, 1], ['~' + r, .85]]); 
+    if (m.length >= 4 && /^[بلكفو]/.test(m) && !garde(m)) { const x = '~' + radical(m.slice(1)); if (x.length > 3 && !a.has(x)) a.set(x, .7); }      // « بلمس » cherche aussi « لمس » : seulement dans la demande, l'index ne change pas
+    for (const s of synonymes?.get(r) || []) if (!a.has('~' + s)) a.set('~' + s, .7); for (const s of racines?.get(r) || []) if (!a.has('~' + s)) a.set('~' + s, .4); G.push({ mot: m, radical: r, poids: QUESTION.has(r) ? .2 : 1, a: [...a] }); }
   if (G.length && G.every(g => g.poids < 1)) for (const g of G) g.poids = 1;
   return G;
 }

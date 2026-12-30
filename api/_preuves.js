@@ -1,7 +1,7 @@
 // api/_preuves.js — Les hadiths de la conversation : jamais écrits par l'IA.
 // Elle reçoit une liste tirée du recueil contrôlé et pose un repère [[h:bukhari:13]] ; ce fichier met à sa place, pendant l'écriture,
 // le texte, la chaîne, le degré et la référence. Un repère absent de la liste est retiré. Rien à changer dans la page, la copie ou le PDF.
-import { lire, N } from './_langues.js';
+import { lire, N, textes } from './_langues.js';
 import { structure, objet, CHAINE, LISTE } from './_ia.js';
 import { THEMES } from './_lexique.js';
 import { recueil, chercherHadiths, formules, nu } from './_imam.js';
@@ -80,7 +80,8 @@ const VOYELLES = /[\u064b-\u0652]/g;
 async function sansArabeLibre(s, lang) {
   // En arabe, en ourdou et en persan, seules les citations sont contrôlées ; en ourdou et en persan, seulement si elles portent les voyelles de l'arabe
   const l = [...s.matchAll(ECRITURE_ARABE.includes(lang) ? CITE : PASSAGE)].map(m => m[0]).filter(x => lang === 'ar' || !ECRITURE_ARABE.includes(lang) || (x.match(VOYELLES) || []).length > x.length / 8);
-  for (const x of l) if (!await verifie(x)) s = s.replace(x.trim(), '…');
+  const siennes = nu((await textes(lang)).livre.sansPreuve);      // la phrase de l'app elle-même, entre guillemets, n'est pas une citation (essai réel R05)
+  for (const x of l) if (!siennes.includes(nu(x)) && !await verifie(x)) s = s.replace(x.trim(), '…');
   return s;
 }
 

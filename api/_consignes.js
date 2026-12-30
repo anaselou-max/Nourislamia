@@ -3,7 +3,7 @@
 import { N, lire, textes } from './_langues.js';
 
 // À changer à chaque modification d'une consigne : les mesures disent avec quelle version une réponse a été écrite
-export const VERSION = 'v3-2026-12-29';
+export const VERSION = 'v3-2026-12-30';
 
 export const RUBRIQUES = ['coran', 'sira', 'anbiya', 'hadith', 'fiqh', 'aqida', 'akhlaq', 'tibb', 'isnad'];
 

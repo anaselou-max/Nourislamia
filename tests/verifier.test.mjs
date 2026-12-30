@@ -133,3 +133,26 @@ test('phase 2, hors production : deux, trois ou cinq appels au plus selon la que
   await demander({ messages: [{ role: 'user', content: 'Explique-moi 2:183' }] }); assert.deepEqual(demandes.map(d => d.t), ['reponse', 'relecture']); demandes = []; await demander(); assert.deepEqual(demandes.map(d => d.t), ['analyse', 'reponse', 'relecture']);
   assert.equal(niveauDe({ question: 'Que disent les hanafites ?' }), 3); assert.equal(await planSimple('Explique 2:999', ''), null);
 });
+
+// ── PHRASES ORPHELINES ── phrases relevées dans les essais réels du 29/12/2026 (R10, R12, R02, R11, R05) ; les refus sont ceux du contrôle de ce jour-là
+const oter = async (t, C, refus) => { const A = await V.analyser(t, C); return V.retirer(A, A.U.filter(u => refus.test(u.t)).map(u => u.id)).texte; };
+test('une phrase qui renvoie à une phrase retirée part avec elle, et son jugement ne change pas de hadith', async () => {
+  const C = await contexte({ hadiths: ['muslim:2026'] });
+  const r10 = await oter('## Les récits discutés\n\nLe récit du toucher pendant la prosternation est rapporté.\n\nIl mentionne aussi un récit sur le baiser. Ce récit a été jugé faible par les savants du Hedjaz et authentique par ceux de Koufa.\n\nJe n\'ai pas trouvé ces deux récits dans les textes consultés.', C, /baiser/); assert.equal(r10, '## Les récits discutés\n\nLe récit du toucher pendant la prosternation est rapporté.');
+  const r12 = await oter('**L\'interdiction**\n\n[[h:muslim:2026]]\n**Sens :** que personne ne boive debout.\n\n**Le récit selon lequel le Prophète ﷺ a bu debout**\n\nJe ne l\'ai pas trouvé dans les textes consultés.\n\n**Des pratiques de Compagnons**', C, /récit selon lequel/); assert.ok(!/trouvé/.test(r12) && r12.includes('[[h:muslim:2026]]') && r12.includes('pratiques de Compagnons'), r12);
+});
+test('le renvoi est reconnu dans les vingt langues, et une phrase qui tient seule reste', async () => {
+  const L = { fr: ['Ce récit est faible.', 'Malik exige un jour.'], en: ['This report is weak.', 'Malik requires a day.'], ar: ['هذا الحديث ضعيف.', 'يرى مالك قضاء يوم.'], es: ['Este relato es débil.', 'Malik exige un día.'], pt: ['Este relato é fraco.', 'Malik exige um dia.'], id: ['Riwayat ini lemah.', 'Malik mewajibkan satu hari.'], ms: ['Hadis itu lemah.', 'Malik mewajibkan satu hari.'], ur: ['یہ روایت ضعیف ہے۔', 'مالک ایک دن کہتے ہیں۔'], fa: ['این روایت ضعیف است.', 'مالک یک روز می‌گوید.'], bn: ['এটি দুর্বল।', 'মালিক একদিন বলেন।'], ha: ['Wannan hadisi mai rauni ne.', 'Malik ya ce rana ɗaya.'], hi: ['यह हदीस कमज़ोर है।', 'मालिक एक दिन कहते हैं।'], tr: ['Bu rivayet zayıftır.', 'Malik bir gün der.'], sw: ['Hii ni dhaifu.', 'Malik anasema siku moja.'], ru: ['Этот рассказ слабый.', 'Малик требует один день.'], de: ['Dieser Bericht ist schwach.', 'Malik verlangt einen Tag.'], nl: ['Deze overlevering is zwak.', 'Malik eist een dag.'], it: ['Questo racconto è debole.', 'Malik richiede un giorno.'], 'zh-Hans': ['这段传述是羸弱的。', '马立克要求补一天。'], 'zh-Hant': ['這段傳述是羸弱的。', '馬立克要求補一天。'] };
+  assert.deepEqual(Object.keys(L).sort(), LANGUES.slice().sort()); for (const [k, [lie, seul]] of Object.entries(L)) { const A = V.decouper(`X 0 X.\n\n${lie}\n\nX 1 X.\n\n${seul}`); for (const u of A.U) u.portee = []; const t = V.retirer(A, A.U.filter(u => /^X/.test(u.t)).map(u => u.id)).texte; assert.equal(t, seul, k); }
+});
+test('un hadith dont la traduction est refusée ne reste pas en arabe seul ; l\'annonce qui a sa propre preuve reste', async () => {
+  const C = { ...await contexte({ hadiths: ['muslim:2026'] }), passages: new Map([['malik/681', { nom: 'Muwatta’', t: 'من أكل ناسيا فعليه قضاء يوم' }]]) };
+  assert.equal(await oter('Une phrase.\n\n[[h:muslim:2026]]\n**Sens :** traduction trop large.\n\nUne autre.', C, /trop large/), 'Une phrase.\n\nUne autre.');
+  assert.equal(await oter('Le jour se rattrape [[p:malik:681]] :\n\n[[h:muslim:2026]]\n**Sens :** traduction trop large.\n\nUne autre.', C, /trop large/), 'Le jour se rattrape [[p:malik:681]].\n\nUne autre.');
+  assert.ok((await oter('[[h:muslim:2026]]\n**Sens :** traduction trop large.\n\nBoire debout est réprouvé [[h:muslim:2026]].', C, /trop large/)).startsWith('[[h:muslim:2026]]'));
+});
+test('« Ibn as-Salah distingue deux sortes : » est prouvé par sa liste, pas par celle d\'un autre', async () => {
+  const p = new Map([['ibnsalah/28', { nom: 'Ibn as-Salah', t: 'الحديث الحسن قسمان' }], ['malik/681', { nom: 'Muwatta’', t: 'من أكل ناسيا فعليه قضاء يوم' }]]), C = { ...await contexte({}), passages: p }, f = async t => (await V.analyser(t, C)).U[0].fautes.map(x => x.code);
+  assert.deepEqual(await f('Ibn as-Salah distingue deux sortes :\n- la première [[p:ibnsalah:28]]\n- la seconde [[p:ibnsalah:28]]'), []); assert.deepEqual(await f('Ibn as-Salah distingue deux sortes :\n- la première [[p:malik:681]]'), ['savant']);
+});
+test('la phrase de l\'app citée entre guillemets n\'est pas effacée comme une fausse citation', async () => { const s = (await textes('ar')).livre.sansPreuve, t = `فجوابي فيها: «${s}»`; assert.ok((await montrer(t, { ...await contexte({}), lang: 'ar' })).includes(s)); });
