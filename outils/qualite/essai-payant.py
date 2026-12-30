@@ -44,7 +44,7 @@ def main():
     try:
         cle = next(iter(set(api('PATCH', '/v1/projects/nimax/protection-bypass', {'generate': {}})['protectionBypass']) - anciens)); time.sleep(5); c = temoin(base, cle); prealable(base, cle, c, sortie)
         if '--controle' in sys.argv: return print('contrôle seul : aucun appel payant')
-        Q = json.load(open('docs/qualite/v2/essai-14.json'))['questions']; Q = [x for i in refaire for x in Q if x['id'] == i] or Q      # l'ordre demandé : les questions critiques d'abord
+        Q = json.load(open(next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--questions=')), 'docs/qualite/v2/essai-14.json')))['questions']; Q = [x for i in refaire for x in Q if x['id'] == i] or Q      # l'ordre demandé : les questions critiques d'abord
         for q in Q:
             if refaire and q['id'] not in refaire or not refaire and q['id'] in vus: continue
             if refaire and q['id'] in vus: continue
