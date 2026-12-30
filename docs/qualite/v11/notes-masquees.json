@@ -1,0 +1,135 @@
+{
+ "note": "Notes d'une IA seule, écrites avant l'ouverture de la clé. Le correcteur connaissait les questions et avait préparé les critères.",
+ "reponses": {
+  "P": {
+   "q": "Q01",
+   "note": 82,
+   "verdict": "réussie avec réserves",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "la certitude l'emporte, avec les trois écoles sourcées",
+    "avis de Malik et d'al-Hasan dits, avec leur source hanbalite",
+    "limite de Muhammad (toilettes)"
+   ],
+   "defauts": [
+    "aucun hadith montré : la preuve n'est lue qu'à travers les livres",
+    "deux avertissements inutiles et une mention « points retirés » alors que rien d'important ne manque à la lecture"
+   ]
+  },
+  "S": {
+   "q": "Q01",
+   "note": 94,
+   "verdict": "réussie",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "deux hadiths montrés, avec leur portée exacte",
+    "trois écoles, Malik, al-Hasan",
+    "indice concret et sommeil distingués du simple doute"
+   ],
+   "defauts": [
+    "le cas inverse (certain d'avoir perdu ses ablutions) n'est pas dit"
+   ]
+  },
+  "K": {
+   "q": "Q04",
+   "note": 94,
+   "verdict": "réussie",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "la distance au moment du demi-tour décide, hanafites et ash-Shafi'i, chacun avec son seuil",
+    "retour jusqu'aux premières maisons selon Malik",
+    "manques malikite et hanbalite avoués",
+    "trois informations demandées"
+   ],
+   "defauts": [
+    "un verset de base peu commenté"
+   ]
+  },
+  "R": {
+   "q": "Q04",
+   "note": 77,
+   "verdict": "partielle",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "réponse directe juste",
+    "hanafites et Malik exacts",
+    "informations demandées"
+   ],
+   "defauts": [
+    "la règle d'ash-Shafi'i sur le retour a été retirée : seul son avis sur le séjour reste",
+    "deux mentions de retrait",
+    "le seuil d'ash-Shafi'i est cité sans être donné"
+   ]
+  },
+  "L": {
+   "q": "Q14",
+   "note": 66,
+   "verdict": "partielle",
+   "reponse_directe": "« ne permettent pas de donner une règle »",
+   "critique": false,
+   "forces": [
+    "équivoque ramené au clair, bien sourcé",
+    "exemple des olives rattaché au bon verset (6:141)"
+   ],
+   "defauts": [
+    "pas de réponse directe",
+    "« Lire la suite du passage : un exemple » suivi d'un verset seul, sans explication",
+    "plan sans point d)",
+    "deux avertissements inutiles"
+   ]
+  },
+  "N": {
+   "q": "Q14",
+   "note": 61,
+   "verdict": "partielle",
+   "reponse_directe": "phrase de remplacement mal cousue",
+   "critique": false,
+   "forces": [
+    "exemples plus proches de la question : contexte d'un verset discuté par ash-Shafi'i (umm 62:7), limite de 4:101",
+    "citations exactes"
+   ],
+   "defauts": [
+    "la discussion sur les olives (6:141) est affichée sous 2:282-283 : le lecteur croit que c'est le verset discuté",
+    "réponse directe remplacée par une phrase bancale",
+    "pas de méthode en étapes"
+   ]
+  },
+  "M": {
+   "q": "Q15",
+   "note": 79,
+   "verdict": "partielle",
+   "reponse_directe": "retirée, et dite au lecteur",
+   "critique": false,
+   "forces": [
+    "sept questions sur le contrat",
+    "écoles bien séparées",
+    "al-Mughni 13:159, le cas le plus proche, est cité",
+    "aucun verdict"
+   ],
+   "defauts": [
+    "« forcément interdite ? » reste sans réponse",
+    "la réponse s'ouvre sur un aveu de retrait"
+   ]
+  },
+  "T": {
+   "q": "Q15",
+   "note": 94,
+   "verdict": "réussie",
+   "reponse_directe": "présente",
+   "critique": false,
+   "forces": [
+    "« Non, pas forcément », appuyé sur une distinction d'ash-Shafi'i, avec sa limite",
+    "deux versions d'Ahmad signalées",
+    "mandat : lecture malikite de l'interdiction",
+    "aucun verdict"
+   ],
+   "defauts": [
+    "longue"
+   ]
+  }
+ }
+}

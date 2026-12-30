@@ -1,0 +1,193 @@
+{
+ "pret": true,
+ "lectures": {
+  "disque": 46,
+  "site": 0
+ },
+ "version": {
+  "consignes": "v4a-2026-12-30",
+  "essai": "phase-4d2",
+  "phase2": true,
+  "correction": false,
+  "controle_4b": true,
+  "controle_4c": true,
+  "contexte_4c": true,
+  "selection_4d": false,
+  "livres_nommes": true,
+  "plan": true,
+  "modele": "claude-sonnet-5-6",
+  "limites": {
+   "appels": 5,
+   "jetons": 150000,
+   "question": 0.6,
+   "jour": 60,
+   "mois": 600
+  },
+  "hadiths": {
+   "controles": 5798,
+   "donnes_a_l_ia": 5421
+  },
+  "lisibles": 47,
+  "recherchables": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah",
+   "malik",
+   "mukhtasar",
+   "sadi",
+   "ibnkathir",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "transmissibles": [
+   "malik",
+   "sadi",
+   "ibnkathir",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "empreintes": {
+   "bukhari": "e052275813a7",
+   "muslim": "1db553d8f5fd",
+   "abudawud": "928a362466d8",
+   "tirmidhi": "2a8db97ac128",
+   "nasai": "c9d86418fa61",
+   "ibnmajah": "133dc347b666",
+   "malik": "c6bfba9b5955",
+   "mukhtasar": "b58efb84dae0",
+   "sadi": "5e0a73855318",
+   "ibnkathir": "ce02e735db0b",
+   "nukhba": "9690520f5377",
+   "ibnsalah": "e92e7d75e250",
+   "mughni": "0f2444ce6f70",
+   "mabsut": "15ff5b434c94",
+   "umm": "f3f4671dac34",
+   "bidayamujtahid": "c4d5965e49b3"
+  }
+ },
+ "composants": [
+  {
+   "nom": "Coran",
+   "etat": "présent",
+   "controles": 8
+  },
+  {
+   "nom": "hadiths contrôlés",
+   "etat": "présent",
+   "controles": 7
+  },
+  {
+   "nom": "tafsir sadi",
+   "etat": "présent",
+   "titre": "Tafsir as-Sa'di",
+   "auteur": "'Abd ar-Rahman as-Sa'di",
+   "provenance": "Centre Tafsir pour les études coraniques, données de tafsir-mcp",
+   "licence": "CC BY 4.0",
+   "transmissible": true,
+   "controles": 8,
+   "vides": [],
+   "coupes": []
+  },
+  {
+   "nom": "tafsir ibnkathir",
+   "etat": "présent",
+   "titre": "Tafsir Ibn Kathir",
+   "auteur": "Isma'il ibn 'Umar Ibn Kathir",
+   "provenance": "Centre Tafsir pour les études coraniques, données de tafsir-mcp",
+   "licence": "CC BY 4.0",
+   "transmissible": true,
+   "controles": 8,
+   "vides": [],
+   "coupes": []
+  },
+  {
+   "nom": "tafsirs reçus par Nour",
+   "etat": "présent",
+   "controles": 4
+  },
+  {
+   "nom": "ouvrage malik",
+   "etat": "présent",
+   "titre": "موطأ مالك",
+   "auteur": "Malik ibn Anas",
+   "provenance": "Paquet npm « hadith » 1.3.0 (faressoft)",
+   "licence": "MIT, déclarée par le dépôt",
+   "controles": 2676
+  },
+  {
+   "nom": "ouvrage nukhba",
+   "etat": "présent",
+   "titre": "نخبة الفكر في مصطلح أهل الأثر",
+   "auteur": "Ibn Hajar al-Asqalani",
+   "provenance": "Wikisource en arabe",
+   "licence": "CC BY-SA 4.0",
+   "controles": 28
+  },
+  {
+   "nom": "ouvrage ibnsalah",
+   "etat": "présent",
+   "titre": "معرفة أنواع علوم الحديث",
+   "auteur": "Ibn as-Salah",
+   "provenance": "Wikisource en arabe",
+   "licence": "CC BY-SA 4.0",
+   "controles": 488
+  },
+  {
+   "nom": "ouvrage bidayamujtahid",
+   "etat": "présent",
+   "titre": "بداية المجتهد ونهاية المقتصد",
+   "auteur": "Ibn Rushd / Averroès",
+   "provenance": "Wikisource en arabe",
+   "licence": "CC BY-SA 4.0",
+   "controles": 1713
+  },
+  {
+   "nom": "recueil : pertinence",
+   "etat": "présent",
+   "controles": 1
+  },
+  {
+   "nom": "récits signalés",
+   "etat": "présent",
+   "controles": 4
+  },
+  {
+   "nom": "textes de l’app",
+   "etat": "présent",
+   "controles": 1
+  },
+  {
+   "nom": "moteur V3",
+   "etat": "présent",
+   "controles": 9,
+   "etapes": 18
+  },
+  {
+   "nom": "dictionnaire des concepts",
+   "etat": "présent",
+   "controles": 1,
+   "version": "2026-12-30.4"
+  },
+  {
+   "nom": "découpage d’un tafsir long",
+   "etat": "présent",
+   "controles": 1388
+  },
+  {
+   "nom": "vérificateur",
+   "etat": "présent",
+   "controles": 1
+  }
+ ]
+}

@@ -1,0 +1,779 @@
+{
+ "note": "Programme seul, sans IA. Une phrase revenue n'est pas une réponse meilleure : cela dit seulement ce que le contrôle ferait du même texte.",
+ "phrases": [
+  {
+   "campagne": "2D",
+   "question": "R02",
+   "brouillon": 0,
+   "phrase": "| Ach-Chafi'i | quatre jours | en entier |",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R02",
+   "brouillon": 0,
+   "phrase": "Abou Hanifa :** il est obligatoire.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "savant"
+  },
+  {
+   "campagne": "2D",
+   "question": "R02",
+   "brouillon": 0,
+   "phrase": "Ach-Chafi'i** (selon la version la plus connue) : c'est une facilité, et prier en entier est meilleur.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R03",
+   "brouillon": 0,
+   "phrase": "Le cas de celui qui laisse volontairement passer l'heure est différent : Ibn Rushd rapporte que la majorité le considère comme pécheur et tenu de rattraper, tandis que certains zahirites, dont Ibn Hazm, le considèrent comme pécheur sans rattrapage [[p:bidayamujtahid:2:160]].",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "savant"
+  },
+  {
+   "campagne": "2D",
+   "question": "R03",
+   "brouillon": 0,
+   "phrase": "Un hadith met en garde contre le fait de prier à ce moment précis :",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Le hadith vise le fait de rechercher ce moment pour prier, non toute prière accomplie alors, comme un rattrapage au réveil."
+  },
+  {
+   "campagne": "2D",
+   "question": "R04",
+   "brouillon": 0,
+   "phrase": "أما القضاء ففيه قول للإمام مالك بوجوبه، مع أن ألفاظ الحديث التالية لا تذكر قضاءً.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "savant"
+  },
+  {
+   "campagne": "2D",
+   "question": "R04",
+   "brouillon": 0,
+   "phrase": "ورفع الإثم مسألة، ووجوب القضاء مسألة أخرى.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "La source distingue la levée du péché de la garantie des dommages, sans parler du rattrapage du jeûne."
+  },
+  {
+   "campagne": "2D",
+   "question": "R05",
+   "brouillon": 0,
+   "phrase": "أما ما يُسمى «الصحيح لغيره» فأصله حديث حسن ارتقى إلى الصحة بانضمام طرق أخرى إليه [[p:ibnsalah:33]].",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "La source établit l'élévation du hasan au sahih, mais n'emploie pas le terme « الصحيح لغيره »."
+  },
+  {
+   "campagne": "2D",
+   "question": "R05",
+   "brouillon": 0,
+   "phrase": "| ضبط الراوي | تام [[p:nukhba:3]] | أخفّ في أصله [[p:nukhba:3]] |",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Le contenu est prouvé, mais la source ne nomme pas ce résultat « الصحيح لغيره »."
+  },
+  {
+   "campagne": "2D",
+   "question": "R05",
+   "brouillon": 0,
+   "phrase": "| سبب الصحة | أوصاف الإسناد نفسه [[p:nukhba:3]] | انضمام طرق أخرى إليه [[p:ibnsalah:33]] |",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "L'élévation par d'autres voies est prouvée, mais le terme « الصحيح لغيره » ne figure pas dans les sources."
+  },
+  {
+   "campagne": "2D",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Ibn Kathir rapporte qu'at-Tirmidhi a entendu al-Boukhari affaiblir la version transmise par Habib ibn Abi Thabit [[p:ibnkathir:4:43]].",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "recueil"
+  },
+  {
+   "campagne": "2D",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Pour une autre version, passant par Ibrahim at-Taymi, il rapporte la remarque d'Abou Dawoud et d'an-Nasa'i selon laquelle ce transmetteur n'a pas entendu Aïcha [[p:ibnkathir:4:43]].",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "recueil"
+  },
+  {
+   "campagne": "2D",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Il n'y a donc pas, d'après ces textes, d'accord de tous les savants : la divergence porte à la fois sur le sens du verset et sur la règle.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "consensus, savants"
+  },
+  {
+   "campagne": "2D",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Ibn Rushd, auteur malikite, rapporte les avis suivants.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "savant, ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "D'autres récits sur ce sujet existent, notamment chez an-Nasa'i, et restent à vérifier avec un savant.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Aucun passage reçu ne montre d'autres récits chez an-Nasa'i que la version d'Ibrahim at-Taymi déjà mentionnée."
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Hanafite :** insuffisamment documentée.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Malikite :** insuffisamment documentée ; les récits du *Muwatta'* cités plus haut ne formulent pas à eux seuls la position de l'école.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "savant, ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Chafi'ite :** insuffisamment documentée.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Hanbalite :** insuffisamment documentée.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Réponse directe :** non, la seule opposition apparente entre une interdiction et un acte ne suffit pas à conclure à une contradiction.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "La source traite l'opposition entre acte et parole à propos du mariage en état de sacralisation, pas de la boisson debout."
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Dans le recueil, ce hadith est classé sous un titre qui parle de « karâhiya » (réprobation) ; ce titre n'est pas une parole du Prophète ﷺ et ne suffit pas à fixer le statut juridique. [[h:muslim:2026]]",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Le texte reçu du hadith ne montre aucun titre de chapitre parlant de « karâhiya »."
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Vous pouvez le vérifier dans le *Sahih* d'al-Bukhari et le *Sahih* de Muslim, au livre des boissons.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Aucune source reçue ne montre que ce récit figure chez al-Bukhari ou Muslim, au livre des boissons."
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "D'autres récits sur ce sujet existent dans ces recueils et restent à examiner avec un savant.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Aucune source reçue n'atteste l'existence d'autres récits sur ce sujet dans ces recueils."
+  },
+  {
+   "campagne": "2D",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Pour affirmer que les savants ont concilié ces deux hadiths d'une manière précise :",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "savants"
+  },
+  {
+   "campagne": "3A",
+   "question": "R04",
+   "brouillon": 0,
+   "phrase": "المذهب المالكي**",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3A",
+   "question": "R04",
+   "brouillon": 0,
+   "phrase": "قال الإمام مالك في الموطأ إن من أكل أو شرب ناسيًا أو ساهيًا، في رمضان أو في صيام واجب، فعليه قضاء يوم مكانه [[p:malik:681]] وهذا قول مالك نفسه، وليس حديثًا عن النبي ﷺ.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "prophete"
+  },
+  {
+   "campagne": "3A",
+   "question": "R04",
+   "brouillon": 0,
+   "phrase": "مناقشة ابن رشد**",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "savant"
+  },
+  {
+   "campagne": "3A",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Hanafite**",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3A",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Malikite**",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3A",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Chafi'ite**",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3A",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Les paroles des anciens dans le Muwatta'",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "savant"
+  },
+  {
+   "campagne": "3A",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Je n'ai pas ce récit dans les hadiths contrôlés ; d'autres récits sur le sujet, notamment dans an-Nasa'i, restent à vérifier avec un savant.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": ""
+  },
+  {
+   "campagne": "3A",
+   "question": "R10",
+   "brouillon": 0,
+   "phrase": "Ces avis sont rapportés par Ibn Rushd, auteur malikite, dans un ouvrage de comparaison ; ce ne sont pas les positions officielles des écoles. [[p:bidayamujtahid:1:58]]",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "mots introuvables dans la source citée"
+  },
+  {
+   "campagne": "3A",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "D'autres récits sur ce sujet sont signalés dans al-Bukhari, Muslim et an-Nasa'i : ils restent à vérifier avec un savant.",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": ""
+  },
+  {
+   "campagne": "3A",
+   "question": "R12",
+   "brouillon": 0,
+   "phrase": "Ces trois passages décrivent des actes, sans énoncer que l'interdiction a été abrogée.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "règle énoncée sans source"
+  },
+  {
+   "campagne": "3B",
+   "question": "B3",
+   "brouillon": 0,
+   "phrase": "أولًا: وجه قول الحنفي",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3B",
+   "question": "B3",
+   "brouillon": 0,
+   "phrase": "ثانيًا: وجه قول الشافعي",
+   "avant": "refusée",
+   "maintenant": "gardée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3B",
+   "question": "B3",
+   "brouillon": 0,
+   "phrase": "الروايات:** يستدل برواية عن زيد بن علي في الوضوء من الدم السائل، وبرواية عن سلمان رضي الله عنه في سيلان الدم من أنفه وأمره بإحداث وضوء. [[p:mabsut:1:76]]",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Les deux récits sont rapportés comme paroles du Prophète ﷺ ; la phrase l'omet et laisse croire que l'ordre vient de Salman ou qu'il s'agit d'avis de Compagnons."
+  },
+  {
+   "campagne": "3B",
+   "question": "B3",
+   "brouillon": 0,
+   "phrase": "المعنى :** لا يجب الوضوء إلا من صوت أو ريح، وليس المقصود حصر النواقض فيهما حرفيًا، إذ البول والغائط ناقضان بالإجماع كما تقدم.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "consensus"
+  },
+  {
+   "campagne": "3B",
+   "question": "B3",
+   "brouillon": 0,
+   "phrase": "الحنابلة:** ينقل ابن رشد أن أحمد مع القائلين بالنقض بالنجاسة السائلة. [[p:bidayamujtahid:1:52]]",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "ecole"
+  },
+  {
+   "campagne": "3B",
+   "question": "B3",
+   "brouillon": 0,
+   "phrase": "الثابت من النصوص أن المسألة خلافية، وأن مدار الخلاف على اعتبار الخارج النجس أو المخرج.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "Le désaccord ne se limite pas à la matière ou à l'orifice : l'avis malikite tient aussi compte de la manière dont la chose sort."
+  },
+  {
+   "campagne": "3B",
+   "question": "B4",
+   "brouillon": 0,
+   "phrase": "4. Les avis sur la question",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "phrase oubliée par la relecture"
+  },
+  {
+   "campagne": "3B",
+   "question": "B4",
+   "brouillon": 0,
+   "phrase": "L'interdiction figure dans les recueils contrôlés, et le récit d'Ibn Omar, lu ici à travers Ibn Rushd et Ibn Qudama, ne doit pas être déclaré inventé à cause de cette opposition.",
+   "avant": "refusée",
+   "maintenant": "refusée",
+   "motif": "savant"
+  }
+ ],
+ "reponses": {
+  "4A Q01": {
+   "identique": false,
+   "reponse_directe": "retirée, et dite au lecteur",
+   "phrases_encore_refusees": [
+    "Non, d'après les hadiths ci-dessous, la simple possibilité ne suffit pas : des ablutions certaines ne sont pas remises en cause par un doute sur leur rupture.",
+    "Le titre du chapitre de Sahih Muslim qui contient ce hadith formule la règle générale : celui qui est certain de sa purification, puis doute de l'avoir rompue, peut prier avec cette même purification [[h:muslim:362]].",
+    "Vous décrivez un doute sans aucun souvenir d'une rupture, ce qui correspond à la règle formulée par le titre du chapitre : une certitude suivie d'un doute [[h:muslim:362]].",
+    "Le son et l'odeur concernent le cas des gaz et ne sont pas les seules causes de rupture."
+   ],
+   "lignes_revenues_ou_changees": [
+    "La réponse directe à cette question n'a pas pu être vérifiée et a été retirée : ce qui suit ne donne que des éléments.",
+    "## Réponse directe",
+    "Un passage d'Ibn Rushd montre toutefois qu'il existe aussi une approche qui tient compte du doute (voir plus bas).",
+    "**Sens :** celui qui ressent quelque chose dans son ventre et ne sait pas s'il en est sorti quelque chose ne quitte pas la mosquée tant qu'il n'a pas entendu un son ou senti une odeur.",
+    "## Conclusion"
+   ],
+   "lignes_disparues": [
+    "**Sens :** celui qui ressent quelque chose dans son ventre et ne sait pas s'il en est sorti quelque chose ne quitte pas la mosquée tant qu'il n'a pas entendu un son ou senti une odeur. Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet."
+   ]
+  },
+  "4A Q02": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Cela suppose aussi que votre takbir ait valablement ouvert la prière, point sur lequel il existe des divergences, présentées plus bas [[p:bidayamujtahid:2:168]].",
+    "Sens :** on se rend à la prière avec calme et dignité, sans se précipiter ; on prie ce que l'on rattrape et l'on complète ce que l'on a manqué."
+   ],
+   "lignes_revenues_ou_changees": [
+    "Selon l'avis que Ibn Rushd attribue à la majorité, celui qui rejoint l'imam et s'incline avec lui avant qu'il relève la tête a obtenu la rak'a et n'a pas à la refaire [[p:bidayamujtahid:2:166]]."
+   ],
+   "lignes_disparues": [
+    "Selon l'avis que Ibn Rushd attribue à la majorité, celui qui rejoint l'imam et s'incline avec lui avant qu'il relève la tête a obtenu la rak'a et n'a pas à la refaire [[p:bidayamujtahid:2:166]]. Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet."
+   ]
+  },
+  "4A Q03": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "As-Sarakhsi (hanafite), traitant du jeûne voué, précise que l'intention formée de jour doit intervenir avant le milieu de la journée comptée depuis le fajr, afin de couvrir la plus grande partie du jeûne [[p:mabsut:3:135]]."
+   ],
+   "lignes_revenues_ou_changees": [
+    "Ash-Shafi'i écrit, à propos du jeûne d'expiation, qu'un jeûne obligatoire exige une intention avant le fajr, renouvelée pour chaque jour [[p:umm:55:971]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer.",
+    "Ibn Rushd rapporte que, pour Abu Hanifa, l'intention après le fajr suffit pour le jeûne surérogatoire et pour le jeûne obligatoire lié à un temps déterminé, comme Ramadan ou le vœu de jours précis [[p:bidayamujtahid:5:21]]."
+   ],
+   "lignes_disparues": [
+    "Ash-Shafi'i écrit, à propos du jeûne d'expiation, qu'un jeûne obligatoire exige une intention avant le fajr, renouvelée pour chaque jour [[p:umm:55:971]].",
+    "Ibn Rushd rapporte que, pour Abu Hanifa, l'intention après le fajr suffit pour le jeûne surérogatoire et pour le jeûne obligatoire lié à un temps déterminé, comme Ramadan ou le vœu de jours précis [[p:bidayamujtahid:5:21]]. Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet."
+   ]
+  },
+  "4A Q04": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Un passage hanafite, dont le début manque, considère en revanche comme devenu résident celui qui a résolu de retourner auprès des siens [[p:mabsut:1:239]].",
+    "Vos deux jours, s'il s'agit de deux jours de trajet à cette allure, restent sous ce seuil, mais le passage ne dit pas comment l'appliquer à un demi-tour [[p:bidayamujtahid:2:135]]."
+   ],
+   "lignes_revenues_ou_changees": [
+    "**Chez as-Sarakhsi, auteur hanafite.** Il applique sa règle à un cas où la résolution de rentrer intervient pendant la prière [[p:mabsut:1:239]]. L'extrait ne permet pas de connaître le début du cas ni toutes ses conditions [[p:mabsut:1:239]].",
+    "Les textes consultés donnent la règle de Malik sur le retour et un passage d'as-Sarakhsi qui attribue un effet à la résolution de rentrer. Ils ne suffisent pas à trancher votre cas personnel, et je n'ai pas trouvé de hadith contrôlé qui le règle : consultez un savant de confiance."
+   ],
+   "lignes_disparues": []
+  },
+  "4A Q05": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4A Q06": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "- une déclaration explicite du Prophète ﷺ ; [[p:ibnsalah:325]]",
+    "La présence d'un acte tardif ne suffit donc pas, dans cet exemple, à mettre tous les savants d'accord sur l'abrogation. [[p:bidayamujtahid:2:109]]"
+   ],
+   "lignes_disparues": [
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4A Q07": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "**Réponse directe :** le hadith faible est celui qui ne réunit pas les qualités requises, tandis que le hadith fabriqué est une parole forgée, la pire des catégories faibles. Aucun des deux ne s'attribue au Prophète ﷺ avec certitude, et pour le « très faible » je n'ai pas trouvé de définition propre dans les textes consultés.",
+    "**Le faible :** rapporté sans chaîne, on ne dit pas « le Messager d'Allah ﷺ a dit », mais une formule non affirmative comme « il a été rapporté que ». [[p:ibnsalah:110]]",
+    "La même précaution vaut pour un hadith dont on doute s'il est authentique ou faible. [[p:ibnsalah:110]]"
+   ],
+   "lignes_disparues": [
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4A Q08": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "## 1. Ce qu'est un hadith faible",
+    "Ces deux derniers textes partent d'un hadith déjà bon. Ils ne permettent donc pas de conclure que cinq chaînes faibles produisent un hadith authentique."
+   ],
+   "lignes_disparues": [
+    "Ces deux derniers textes partent d'un hadith déjà bon.",
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4A Q09": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "**Non : le seul fait qu'Ibn Rushd rapporte une opinion, sans dire qu'il l'approuve, ne permet pas de la présenter comme la sienne.** Écrivez plutôt « Ibn Rushd rapporte que tel juriste soutient… ».",
+    "**Son but annoncé**",
+    "- **Une préférence explicite :** il écrit « وأولى المذاهب عندي وأحسنها », c'est-à-dire que telle position est, selon lui, la plus appropriée et la meilleure [[p:bidayamujtahid:1:40]].",
+    "- **Une lecture personnelle :** la formule « والذي عندي في هذا » introduit sa propre interprétation de la pratique de certains Compagnons [[p:bidayamujtahid:2:198]].",
+    "- **Une préférence nuancée :** avec « ولعل الأرجح », il présente un avis comme *peut-être* le plus fort, et il faut conserver cette réserve en le citant [[p:bidayamujtahid:1:47]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer.",
+    "- **Une approbation d'un propos rapporté :** après une parole d'ash-Shafi'i transmise par al-Muzani, il ajoute « والذي قاله هو الصواب », c'est-à-dire que ce qu'il a dit est juste [[p:bidayamujtahid:8:45]].",
+    "Ces formules sont des exemples et non une liste complète. Il faut aussi vérifier sur quoi exactement porte l'approbation : dans le dernier exemple, ash-Shafi'i dit que, *si* le hadith en question est établi, aucun avis ne fait argument face à la Sunna [[p:bidayamujtahid:8:45]].",
+    "L'absence d'approbation ne prouve pas non plus qu'il rejette l'opinion. Je n'ai pas trouvé, dans les textes consultés, de passage où Ibn Rushd explique ce que signifie son silence. La formulation prudente est donc : « Ibn Rushd rapporte cet avis ; dans le passage consulté, je ne vois pas qu'il se prononce. » Avant de l'écrire, lisez toute la discussion de la question, car une préférence peut apparaître après l'exposé des avis.",
+    "**En résumé**",
+    "Une opinion rapportée ne devient pas, à elle seule, l'opinion personnelle d'Ibn Rushd ; il faut un indice textuel de son adhésion. Je n'ai consulté que des extraits : pour une opinion précise, indiquez-moi la question et le chapitre afin que la vérification porte sur le bon passage."
+   ],
+   "lignes_disparues": [
+    "**Non : le seul fait qu'Ibn Rushd rapporte une opinion, sans dire qu'il l'approuve, ne permet pas de la présenter comme la sienne.**",
+    "- **Une préférence nuancée :** avec « ولعل الأرجح », il présente un avis comme *peut-être* le plus fort, et il faut conserver cette réserve en le citant [[p:bidayamujtahid:1:47]].",
+    "L'absence d'approbation ne prouve pas non plus qu'il rejette l'opinion. Je n'ai pas trouvé, dans les textes consultés, de passage où Ibn Rushd explique ce que signifie son silence.",
+    "Je n'ai consulté que des extraits : pour une opinion précise, indiquez-moi la question et le chapitre afin que la vérification porte sur le bon passage.",
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4A Q10": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4A Q11": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "- Sur un défaut survenu chez l'acheteur et qui diminue la valeur du bien, Ibn Rushd rapporte que, selon le nouvel avis d'ash-Shafi'i, l'acheteur n'a droit qu'à la valeur du défaut initial si le vendeur refuse la reprise. [[p:bidayamujtahid:11:109]]",
+    "- Sur ce même cas, il rapporte comme premier avis d'ash-Shafi'i que l'acheteur ne peut que rendre le bien, en compensant le défaut survenu chez lui. [[p:bidayamujtahid:11:109]]",
+    "## 2. L'avis de l'imam et la position retenue"
+   ],
+   "lignes_disparues": [
+    "Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet.",
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4A Q12": {
+   "identique": false,
+   "reponse_directe": "retirée, et dite au lecteur",
+   "phrases_encore_refusees": [
+    "Réponse directe :** non, pas nécessairement : dans des récits apparemment opposés sur le bain rituel, la majorité des savants a vu une règle qui en a abrogé une autre [[p:bidayamujtahid:1:75]]."
+   ],
+   "lignes_revenues_ou_changees": [
+    "La réponse directe à cette question n'a pas pu être vérifiée et a été retirée : ce qui suit ne donne que des éléments."
+   ],
+   "lignes_disparues": []
+  },
+  "4A Q13": {
+   "identique": false,
+   "reponse_directe": "retirée, et dite au lecteur",
+   "phrases_encore_refusees": [
+    "Non, une différence entre deux traductions ne suffit pas à conclure que le texte arabe porte deux sens incompatibles : le Coran lui-même affirme qu'il ne vient que d'Allah et l'associe à l'absence de nombreuses contradictions (4:82).",
+    "Il en donne un exemple dans ce même verset, au sujet du mot *ta'wil* [[p:sadi:3:7]] :",
+    "Il est établi par le verset 4:82 que la contradiction ne peut servir de point de départ pour comprendre le Coran, et as-Sa'di montre que certains passages admettent plusieurs sens à examiner à la lumière des versets clairs."
+   ],
+   "lignes_revenues_ou_changees": [
+    "La réponse directe à cette question n'a pas pu être vérifiée et a été retirée : ce qui suit ne donne que des éléments.",
+    "- si ce mot désigne l'aboutissement final des choses, on marque l'arrêt après la mention d'Allah, qui seul le connaît [[p:sadi:3:7]] ;",
+    "- s'il désigne l'explication du sens, on poursuit la phrase, et ceux qui sont enracinés dans la science sont alors inclus dans cette connaissance [[p:sadi:3:7]].",
+    "Deux lectures d'un passage peuvent ainsi répondre à deux sens d'un mot, chacune avec sa cohérence [[p:sadi:3:7]]."
+   ],
+   "lignes_disparues": []
+  },
+  "4A Q14": {
+   "identique": false,
+   "reponse_directe": "retirée, et dite au lecteur",
+   "phrases_encore_refusees": [
+    "Un passage d'un verset peut servir de preuve, mais les textes consultés ne permettent pas de l'isoler sans vérifier son sens, ses limites et les autres preuves qui le concernent.",
+    "Les textes consultés montrent qu'il faut distinguer l'usage d'une expression comme preuve de son isolement, car le reste du verset, les versets clairs et d'autres textes peuvent en préciser le sens."
+   ],
+   "lignes_revenues_ou_changees": [
+    "La réponse directe à cette question n'a pas pu être vérifiée et a été retirée : ce qui suit ne donne que des éléments.",
+    "## Réponse directe",
+    "Je n'y ai toutefois pas trouvé de règle formulée expressément sur l'obligation de lire les versets qui précèdent et qui suivent.",
+    "## Conclusion",
+    "Les savants divergent sur certaines façons d'articuler ces preuves, et je n'ai pu vérifier ni une règle explicite sur les versets voisins ni la place de la cause de révélation ; pour une règle précise, consultez un savant de confiance."
+   ],
+   "lignes_disparues": []
+  },
+  "4A Q15": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "**Sur le paiement du *salam*** (rapporté par Ibn Rushd)",
+    "- Abou Hanifa exige que le prix soit remis pendant la séance du contrat [[p:bidayamujtahid:11:150]].",
+    "- Malik admet un report de deux ou trois jours [[p:bidayamujtahid:11:150]].",
+    "**Sur la revente avant possession d'un bien acheté** (rapporté par Ibn Rushd)",
+    "- Abou Hanifa exige la possession pour tous les biens, sauf les biens immeubles [[p:bidayamujtahid:11:40]].",
+    "- Chez les malikites, la revente est permise pour ce qui n'est pas de la nourriture, et des règles particulières s'appliquent aux aliments [[p:bidayamujtahid:11:40]].",
+    "- Ash-Shafi'i exige la possession pour toute marchandise [[p:bidayamujtahid:11:40]].",
+    "- Ahmad l'exige pour la nourriture qui se mesure ou se pèse, d'après ce passage [[p:bidayamujtahid:11:40]]."
+   ],
+   "lignes_disparues": [
+    "Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet.",
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4A Q16": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Les frères et sœurs germains n'héritent pas en présence d'un fils, d'un petit-enfant ou du père. [[p:bidayamujtahid:16:20]]"
+   ],
+   "lignes_revenues_ou_changees": [
+    "En l'absence de ceux qui les écartent, la majorité accorde aux sœurs germaines ce qui reste après les filles, tandis que Dawud az-Zahiri et un groupe ne leur accordent rien avec une fille. [[p:bidayamujtahid:16:20]]"
+   ],
+   "lignes_disparues": []
+  },
+  "4A Q17": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4A Q18": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "«مقدمة ابن الصلاح» (ت 643هـ)."
+   ],
+   "lignes_revenues_ou_changees": [
+    "قول المحدّث «حديث صحيح الإسناد» دون قوله «حديث صحيح»، لأن الإسناد قد يصح ولا يصح الحديث لكونه شاذًّا أو معلَّلًا. [[p:ibnsalah:37]] فلا يلزم من صحة الإسناد صحة المتن في جميع الأحوال. [[p:ibnsalah:37]]",
+    "## أولًا: معنى «الحديث الصحيح»",
+    "عرّفه ابن الصلاح بأنه المسند المتصل الإسناد بنقل العدل الضابط عن مثله إلى منتهاه، ولا يكون شاذًّا ولا معلَّلًا. [[p:ibnsalah:9]]",
+    "فالحكم بصحة الحديث يشمل إذن اتصال السند وحال الرواة، ويشمل أيضًا السلامة من الشذوذ والعلة. [[p:ibnsalah:9]]",
+    "والشاذ عند ابن حجر ما رواه المقبول مخالفًا من هو أرجح منه. [[p:nukhba:4]]",
+    "## ثانيًا: معنى «صحيح الإسناد»، ومتى يُحمل على صحة الحديث",
+    "هذه العبارة وحدها لا تضمن انتفاء الشذوذ والعلة. [[p:ibnsalah:37]]",
+    "لكن ابن الصلاح استثنى حالة مهمة: إذا اقتصر **مصنِّف معتمد** من أهل الحديث على قوله «صحيح الإسناد»، ولم يذكر له علة ولا قادحًا، فالظاهر أنه يحكم بصحة الحديث في نفسه، لأن الأصل عدم العلة والقادح. [[p:ibnsalah:37]]",
+    "## ثالثًا: أثر العلة في السند والمتن",
+    "وعلة الإسناد قد تقدح في صحة الإسناد والمتن معًا، كالتعليل بالإرسال والوقف، وقد تقدح في الإسناد وحده دون المتن. [[p:ibnsalah:96]]",
+    "- **علة في الإسناد والمتن صحيح:** مثّل ابن الصلاح برواية يعلى بن عبيد لحديث خيار المتبايعين، إذ وهم الراوي فذكر «عمرو بن دينار» مكان «عبد الله بن دينار»، فالإسناد معلَّل مع اتصاله ونقل العدل عن العدل، والمتن صحيح. [[p:ibnsalah:97]]",
+    "- **علة في المتن:** مثّل لها بلفظ انفرد به مسلم من حديث أنس يصرّح بنفي قراءة البسملة، فقد أعلّه قوم ورأوا أن راويه رواه بالمعنى الذي فهمه فأخطأ. [[p:ibnsalah:97]]",
+    "**كيف تُكتشف العلة؟** نقل ابن الصلاح عن الخطيب أن سبيل ذلك جمع طرق الحديث، والنظر في اختلاف رواته، ومراعاة منزلتهم في الحفظ والإتقان. [[p:ibnsalah:96]]",
+    "## رابعًا: والعكس كذلك",
+    "ضعف إسناد معيّن لا يعني بالضرورة ضعف المتن، فقد يُروى بإسناد آخر صحيح. [[p:ibnsalah:109]]",
+    "## فائدة متصلة بالمسألة",
+    "رأى ابن الصلاح أنه إذا وُجد في الأجزاء الحديثية ونحوها حديث صحيح الإسناد، ليس في أحد الصحيحين ولا نصّ على صحته إمام في مصنفاته المعتمدة المشهورة، فلا يُجزم بصحته، لتعذّر الاستقلال بذلك في الأعصار المتأخرة بمجرد النظر في الأسانيد. [[p:ibnsalah:13]] وهذا رأيه، ولم أجد في النصوص المتاحة لي ما يبيّن موقف غيره منه.",
+    "- «نخبة الفكر» لابن حجر العسقلاني (ت 852هـ).",
+    "الثابت في النصوص السابقة أن صحة الإسناد لا تستلزم دائمًا صحة المتن، وأن اقتصار المصنِّف المعتمد على «صحيح الإسناد» دون ذكر قادح ظاهره تصحيح الحديث. ولم أطّلع هنا إلا على هذين الكتابين، فلم أتحقق من أقوال سائر المحدّثين ولا من اصطلاح كل مصنِّف بعينه، وللحكم على حديث معيّن يُرجع إلى أهل الاختصاص في الحديث."
+   ],
+   "lignes_disparues": [
+    "ذكر ابن الصلاح أن قول المحدّثين في حديث إنه صحيح الإسناد هو دون قولهم إنه حديث صحيح، لأن الإسناد قد يصح ولا يصح الحديث لكونه شاذًّا أو معلَّلًا. [[p:ibnsalah:37]]",
+    "فلا يلزم من صحة الإسناد صحة المتن في جميع الأحوال. [[p:ibnsalah:37]]",
+    "## أولًا: معنى الحديث الصحيح",
+    "هو المسند الذي يتصل إسناده بنقل العدل الضابط عن العدل الضابط إلى منتهاه، ولا يكون شاذًّا ولا معلَّلًا. [[p:ibnsalah:9]]",
+    "وبيّن ابن حجر أن الراوي المقبول إذا خولف بمن هو أرجح منه، فرواية الأرجح هي المحفوظ، ومقابلها هو الشاذ. [[p:nukhba:4]]",
+    "## ثانيًا: متى يدل قولهم صحيح الإسناد على صحة الحديث؟",
+    "إذا اقتصر المصنِّف المعتمد من أهل الحديث على هذه العبارة، ولم يذكر للحديث علة ولم يقدح فيه، فالظاهر عند ابن الصلاح أنه يحكم بصحته في نفسه، لأن عدم العلة والقادح هو الأصل. [[p:ibnsalah:37]]",
+    "## ثالثًا: أثر العلة في الإسناد والمتن",
+    "وعلة الإسناد قد تقدح في صحة الإسناد والمتن معًا، كالتعليل بالإرسال والوقف، وقد تقدح في صحة الإسناد خاصة دون المتن. [[p:ibnsalah:96]]",
+    "## رابعًا: ضعف الإسناد لا يكفي للحكم بضعف المتن",
+    "من رأى حديثًا بإسناد ضعيف فله أن يضعّفه بذلك الإسناد، وليس له أن يضعّف المتن لمجرد ذلك، فقد يُروى بإسناد آخر صحيح. [[p:ibnsalah:109]]",
+    "بل يتوقف الحكم بضعف المتن على قول إمام من أئمة الحديث إنه لم يُروَ بإسناد يثبت به، أو إنه حديث ضعيف مع تفسير وجه القدح، أو نحو ذلك. [[p:ibnsalah:109]]",
+    "اعتمدت على المواضع المشار إليها بعد كل مسألة، وتظهر لك أسماء كتبها عند الإشارات.",
+    "خلاصة ما سبق أن صحة الإسناد وحدها لا تكفي دائمًا للحكم بصحة الحديث. [[p:ibnsalah:37]] ولم أتحقق من اصطلاح كل محدّث بعينه، فإن كان سؤالك عن حكم على حديث معيّن فارجع فيه إلى عالم متخصص في الحديث."
+   ]
+  },
+  "4A Q19": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Par exemple, au sujet de l'épouse d'un disparu, Ibn Rushd rapporte que Malik lui fixe un délai de quatre ans à partir de sa saisine du juge, tandis qu'ash-Shafi'i, Abu Hanifa et ath-Thawri ne la considèrent libre que lorsque la mort du mari est établie [[p:bidayamujtahid:8:89]]."
+   ],
+   "lignes_revenues_ou_changees": [
+    "Je n'y ai trouvé aucune parole de Malik qui porte sur la divergence des savants en elle-même, ni pour l'interdire ni pour l'autoriser.",
+    "On y voit en revanche des avis de Malik exposés à côté d'avis différents. Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet.",
+    "Vous pouvez demander à cette personne l'édition exacte (éditeur, lieu, année), le volume, la page et une photo de la page de titre et du chapitre. Si elle parle d'un manuscrit, demandez la bibliothèque qui le conserve et sa cote. Un savant malikite pourra ensuite examiner l'attribution.",
+    "**Cette personne vous a-t-elle indiqué une édition ou une source précise ?**",
+    "**En résumé :** je n'ai pas pu vérifier l'existence de ce livre, son attribution à Malik ni le chapitre annoncé. Tant qu'une référence contrôlable n'est pas produite, ne tenez pas cette affirmation pour établie."
+   ],
+   "lignes_disparues": [
+    "Vous pouvez demander à cette personne l'édition exacte (éditeur, lieu, année), le volume, la page et une photo de la page de titre et du chapitre. Si elle parle d'un manuscrit, demandez la bibliothèque qui le conserve et sa cote.",
+    "**:** je n'ai pas pu vérifier l'existence de ce livre, son attribution à Malik ni le chapitre annoncé."
+   ]
+  },
+  "4A Q20": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "**Ordre ou recommandation.** Il rapporte un hadith demandant de se laver la main au réveil avant de la plonger dans le récipient des ablutions, compris par certains comme une obligation et par d'autres comme une recommandation [[p:bidayamujtahid:1:13]]. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer."
+   ],
+   "lignes_disparues": [
+    "**Ordre ou recommandation.** Il rapporte un hadith demandant de se laver la main au réveil avant de la plonger dans le récipient des ablutions, compris par certains comme une obligation et par d'autres comme une recommandation [[p:bidayamujtahid:1:13]]."
+   ]
+  },
+  "4C Q03": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "D'autres récits sur ce sujet existent, notamment chez an-Nasa'i, et restent à vérifier avec un savant."
+   ],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4C Q15": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Ash-Shafi'i distingue par exemple la vente d'un bien déterminé que l'on ne possède pas, sans garantie, qu'il considère comme visée par l'interdiction, et la vente à terme dont le vendeur reste garant [[p:umm:67:167]]."
+   ],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4C Q04": {
+   "identique": false,
+   "reponse_directe": "reprise de l’autre brouillon",
+   "phrases_encore_refusees": [
+    "D'après les textes hanafite et chafi'ite consultés, le point décisif est la distance déjà atteinte quand vous décidez de rentrer : si elle est inférieure au seuil du voyage, vous priez au complet dès le retour, sinon vous pouvez encore raccourcir sur le chemin, chaque école ayant son propre seuil.",
+    "La durée totale prévue est à distinguer de la durée du séjour prévu **en un même lieu**."
+   ],
+   "lignes_revenues_ou_changees": [
+    "Chez ash-Shafi'i, la réponse dépend de la distance entre votre domicile et l'endroit atteint lorsque vous avez renoncé [[p:umm:3:326]]."
+   ],
+   "lignes_disparues": []
+  },
+  "4C Q01": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [
+    "## Réponse directe",
+    "Selon la règle que rapportent les passages hanafite, chafi'ite et hanbalite ci-dessous, non : la simple possibilité ne suffit pas, et la certitude de vos ablutions demeure. Un avis contraire est toutefois rapporté de l'imam Malik, avec une distinction importante.",
+    "Ce passage vient d'un livre hanbalite : il ne suffit pas à établir la position retenue aujourd'hui dans l'école malikite. Si vous suivez cette école, interrogez un savant malikite, en lui précisant si ce genre de doute vous arrive souvent."
+   ],
+   "lignes_disparues": [
+    "La réponse directe à cette question n'a pas pu être vérifiée et a été retirée : ce qui suit ne donne que des éléments.",
+    "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés."
+   ]
+  },
+  "4C Q05": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4C Q12": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Chafi'ite :** ash-Shafi'i, dans le cas de la location des terres et des palmeraies, refuse d'écarter une sunna du Prophète ﷺ au moyen d'une autre. [[p:umm:72:63]]"
+   ],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  },
+  "4C Q14": {
+   "identique": false,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [
+    "Il cite en sens contraire un hadith transmis par 'Umar, présentant ce raccourcissement comme une aumône d'Allah à accepter, et précise qu'il figure dans le Sahih. [[p:bidayamujtahid:2:133]]"
+   ],
+   "lignes_revenues_ou_changees": [
+    "Ibn Rushd rapporte que certains, à cause de la crainte mentionnée dans ce verset, réservent le raccourcissement de la prière à celui qui a peur. [[p:bidayamujtahid:2:135]] Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer."
+   ],
+   "lignes_disparues": [
+    "Ibn Rushd rapporte que certains, à cause de la crainte mentionnée dans ce verset, réservent le raccourcissement de la prière à celui qui a peur. [[p:bidayamujtahid:2:135]] Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet. Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer."
+   ]
+  },
+  "4C Q13": {
+   "identique": true,
+   "reponse_directe": "gardée",
+   "phrases_encore_refusees": [],
+   "lignes_revenues_ou_changees": [],
+   "lignes_disparues": []
+  }
+ }
+}
