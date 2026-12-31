@@ -176,6 +176,7 @@ export function creerGarde({ textes, comptes }) {
       const ferme = OUVRE[t[i]], cite = ferme && t[i] !== '('; let b; if (cite) { const f = t.slice(i + 1, i + LOIN).search(new RegExp(`[${ferme.replace(/[\]\\]/g, '\\$&')}]`)); b = f < 0 ? Math.min(t.length, i + LOIN) : i + f + 2; } else { const f = t.slice(i, i + LOIN).search(/[.!?。؟۔](?:\s|$)|\n/); b = f < 0 ? Math.min(t.length, i + LOIN) : i + f; for (const x of libre) if (x[0] > i && x[0] < b) b = x[0]; }
       if (!cite || !sur) fait[+sur] = b;
       const x = t.slice(i, b), n = [...x.matchAll(MOT)].length;
+      if (!sur && !fort) { const [s] = suites(t, i, b); if (s && s[0] <= i + 1 && s[1] - s[0] < 160 && [...t.slice(s[0], s[1]).matchAll(MOT)].length >= 2 && /^[\s»”"،,]*\p{L}/u.test(t.slice(s[1]))) { retirer(s[0], s[1], 'annoncee'); continue; } }      // « قال الله … » en arabe, au milieu d'une phrase d'une autre langue
       if (!sur) { if (n >= 3) { const l = decoupe(x, i); for (const [a, z] of ressemblances(l, '', true)) retirer(l[a].i, l[z - 1].f, 'annoncee'); } continue; }
       if (cite) { if (n || x.split(/\s+/).length >= 4 || (x.match(/[\p{Script=Han}]/gu) || []).length >= 5) retirer(i, b, n ? 'annoncee' : 'sens'); }      // une « traduction » du verset écrite par l'IA n'est pas une édition publiée
       else if (fort) { if (n && !(fort !== 'ar' && !(x.match(/[\u064b-\u0652]/g) || []).length && !enArabe(x) && !ressemblances(decoupe(x, i), '', true).length)) retirer(i, b, 'annoncee'); }
