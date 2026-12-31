@@ -1,0 +1,2015 @@
+{
+ "note": "C, D et E viennent de vrais plans. A et B sont rejoués sans IA. Exploratoire : douze questions, attendus écrits par IA.",
+ "bilan": {
+  "A": {
+   "questions": 12,
+   "indispensables": "1/16",
+   "utiles": 0,
+   "rendus": 5,
+   "hors_liste": 4
+  },
+  "B": {
+   "questions": 2,
+   "indispensables": "0/4",
+   "utiles": 0,
+   "rendus": 3,
+   "hors_liste": 3
+  },
+  "C": {
+   "questions": 12,
+   "indispensables": "15/16",
+   "utiles": 41,
+   "rendus": 59,
+   "hors_liste": 3
+  },
+  "D": {
+   "questions": 12,
+   "indispensables": "15/16",
+   "utiles": 44,
+   "rendus": 63,
+   "hors_liste": 4
+  },
+  "E": {
+   "questions": 12,
+   "indispensables": "15/16",
+   "utiles": 50,
+   "rendus": 86,
+   "hors_liste": 21
+  },
+  "expressions_proposees": 69,
+  "expressions_absentes_ecartees": 0,
+  "cout_total": 0.1799,
+  "disciplines_justes": 12
+ },
+ "cas": [
+  {
+   "id": "P01",
+   "genre": "spirituelle, indirecte",
+   "question": "Je n'arrive plus à prier sans penser à mes fautes d'avant, j'ai honte de me présenter devant Lui.",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "39:53",
+      "25:70",
+      "11:114",
+      "3:135",
+      "42:25",
+      "2:186"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 5,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "39:53",
+      "25:70",
+      "11:114",
+      "3:135",
+      "42:25",
+      "2:186",
+      "2:222"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 6,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "39:53",
+      "25:70",
+      "11:114",
+      "3:135",
+      "42:25",
+      "2:186",
+      "2:222",
+      "25:68",
+      "25:69",
+      "25:71"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 7,
+     "hors_liste": [
+      "25:68",
+      "25:69"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "conseil",
+    "disciplines": [
+     "ethique",
+     "coran",
+     "hadith",
+     "situation"
+    ],
+    "demande": "Le lecteur n'arrive plus à prier sans penser à ses fautes passées et a honte de se présenter devant Dieu.",
+    "sens_possible": "Savoir si Dieu pardonne et accepte encore sa prière, et comment prier malgré la honte.",
+    "faits": [
+     "Il n'arrive plus à prier sans penser à ses fautes d'avant.",
+     "Il a honte de se présenter devant Dieu."
+    ],
+    "etats": [],
+    "inconnus": [
+     "S'il s'est déjà repenti de ces fautes",
+     "Si ces fautes touchent les droits d'autrui"
+    ],
+    "hypotheses": [
+     "Les fautes sont passées et il les regrette."
+    ],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "Ces fautes concernent-elles aussi des droits d'autres personnes qui restent à réparer ?",
+    "clarifier_rang": "facultative",
+    "sous_questions": [
+     "Comment vivre la prière quand le souvenir des fautes passées et la honte l'envahissent ?"
+    ],
+    "principaux": [
+     "التوبة",
+     "سعة رحمة الله",
+     "حسن الظن بالله"
+    ],
+    "secondaires": [
+     "الحياء من الله",
+     "الوسوسة في الصلاة",
+     "الخوف والرجاء"
+    ],
+    "coran": [
+     "لا تقنطوا من رحمة الله",
+     "يبدل الله سيئاتهم حسنات",
+     "إن الحسنات يذهبن السيئات",
+     "ذكروا الله فاستغفروا لذنوبهم",
+     "وهو الذي يقبل التوبة",
+     "فإني قريب أجيب دعوة الداع",
+     "ورحمتي وسعت كل شيء"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "يا عبادي الذين أسرفوا",
+     "إن الحسنات يذهبن السيئات",
+     "يبدل الله سيئاتهم حسنات"
+    ],
+    "hadith": [
+     "التائب من الذنب كمن لا ذنب له",
+     "أذنب عبد ذنبا فقال",
+     "الله أفرح بتوبة عبده"
+    ],
+    "fiqh": [
+     "تذكر الذنب بعد التوبة",
+     "علاج الوسوسة في الصلاة",
+     "شروط التوبة النصوح"
+    ],
+    "contraires": [
+     "رد المظالم شرط التوبة",
+     "اليأس والقنوط من رحمة الله"
+    ],
+    "incertitudes": [
+     "Paroles des savants sur l'utilité ou non de se rappeler un péché après le repentir, dispersées dans les livres de spiritualité."
+    ],
+    "versets": [
+     "39:53",
+     "25:70",
+     "11:114",
+     "3:135",
+     "2:222"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": []
+   },
+   "cout": 0.016192,
+   "secondes": 7.2,
+   "entree": 3066,
+   "sortie": 1006,
+   "ms_programme": 1142
+  },
+  {
+   "id": "P02",
+   "genre": "jurisprudence",
+   "question": "Mon frère gérait l'argent de notre petit cousin orphelin et il s'est servi dedans « pour les frais ».",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "4:6",
+      "4:10",
+      "4:2",
+      "6:152",
+      "17:34",
+      "2:220"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "4:6",
+      "4:10",
+      "4:2",
+      "6:152",
+      "17:34",
+      "2:220"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "4:6",
+      "4:10",
+      "4:2",
+      "6:152",
+      "17:34",
+      "2:220",
+      "4:3",
+      "6:153",
+      "2:219"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": [
+      "4:3",
+      "6:153",
+      "2:219"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "regle",
+    "disciplines": [
+     "fiqh",
+     "coran",
+     "tafsir"
+    ],
+    "demande": "Le frère du lecteur gérait l'argent d'un petit cousin orphelin et y a puisé « pour les frais » : qu'en est-il ?",
+    "sens_possible": "Savoir si c'était permis, et sinon ce qu'il faut réparer.",
+    "faits": [
+     "Le frère gérait l'argent d'un petit cousin orphelin.",
+     "Il s'est servi dans cet argent « pour les frais »."
+    ],
+    "etats": [],
+    "inconnus": [
+     "Si les frais étaient ceux de l'enfant ou la rémunération ou les besoins du frère",
+     "Si le frère est lui-même dans le besoin, et les montants pris"
+    ],
+    "hypotheses": [
+     "Le lecteur doute de la légitimité de ce prélèvement."
+    ],
+    "ambigus": [
+     "« pour les frais » : dépenses de l'enfant, frais de gestion ou besoins du frère"
+    ],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "Ces frais étaient-ils des dépenses pour l'enfant, ou de l'argent que votre frère a pris pour lui-même ?",
+    "clarifier_rang": "utile",
+    "sous_questions": [
+     "Le tuteur peut-il prélever sur les biens de l'orphelin, pour l'enfant ou pour lui-même, et doit-il rembourser un prélèvement indu ?"
+    ],
+    "principaux": [
+     "مال اليتيم",
+     "أكل الولي من مال اليتيم"
+    ],
+    "secondaires": [
+     "ضمان الولي",
+     "النفقة على اليتيم",
+     "أجرة الوصي"
+    ],
+    "coran": [
+     "ومن كان فقيرا فليأكل بالمعروف",
+     "ولا تقربوا مال اليتيم",
+     "إن الذين يأكلون أموال اليتامى ظلما",
+     "وإن تخالطوهم فإخوانكم",
+     "فإذا دفعتم إليهم أموالهم",
+     "ولا تأكلوا أموالهم إلى أموالكم"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "فليأكل بالمعروف ولي اليتيم",
+     "قضاء ما أكله الوصي",
+     "وإن تخالطوهم فإخوانكم"
+    ],
+    "hadith": [
+     "أكل مال اليتيم الموبقات",
+     "كل من مال يتيمك",
+     "والي اليتيم يأكل بالمعروف"
+    ],
+    "fiqh": [
+     "أكل الولي من مال اليتيم",
+     "ضمان الوصي ما أخذه",
+     "نفقة الولي على اليتيم من ماله"
+    ],
+    "contraires": [
+     "أكل الولي الفقير بلا رد",
+     "الغني فليستعفف"
+    ],
+    "incertitudes": [
+     "Divergence sur le remboursement par le tuteur pauvre",
+     "La validité de la tutelle du frère n'est pas connue"
+    ],
+    "versets": [
+     "4:6",
+     "4:10",
+     "6:152",
+     "2:220",
+     "4:2"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [
+    "autre"
+   ],
+   "etats_attendus": [
+    "autre"
+   ],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": []
+   },
+   "cout": 0.016278,
+   "secondes": 6.4,
+   "entree": 3064,
+   "sortie": 1015,
+   "ms_programme": 100
+  },
+  {
+   "id": "P03",
+   "genre": "générale",
+   "question": "Pourquoi le Coran raconte-t-il plusieurs fois l'histoire de Moïse ?",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "11:120",
+      "12:111",
+      "17:41",
+      "18:54",
+      "7:176",
+      "28:3"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 4,
+     "hors_liste": [
+      "18:54"
+     ]
+    },
+    "D": {
+     "versets": [
+      "11:120",
+      "12:111",
+      "17:41",
+      "18:54",
+      "7:176",
+      "28:3",
+      "20:99"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 5,
+     "hors_liste": [
+      "18:54"
+     ]
+    },
+    "E": {
+     "versets": [
+      "11:120",
+      "12:111",
+      "17:41",
+      "18:54",
+      "7:176",
+      "28:3",
+      "20:99",
+      "20:100"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 5,
+     "hors_liste": [
+      "18:54",
+      "20:100"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "comprendre",
+    "disciplines": [
+     "tafsir",
+     "coran"
+    ],
+    "demande": "Pourquoi le Coran raconte-t-il plusieurs fois l'histoire de Moïse ?",
+    "sens_possible": "",
+    "faits": [],
+    "etats": [],
+    "inconnus": [],
+    "hypotheses": [],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "Le Coran raconte plusieurs fois l'histoire de Moïse.",
+    "affirmation_type": "autre",
+    "clarifier": "",
+    "clarifier_rang": "inutile",
+    "sous_questions": [
+     "Quelle est la sagesse de la répétition du récit de Moïse dans le Coran ?"
+    ],
+    "principaux": [
+     "تكرار القصص القرآني",
+     "قصة موسى"
+    ],
+    "secondaires": [
+     "تثبيت فؤاد النبي",
+     "العبرة من القصص",
+     "إعجاز القرآن البلاغي"
+    ],
+    "coran": [
+     "ما نثبت به فؤادك",
+     "لقد كان في قصصهم عبرة",
+     "ولقد صرفنا في هذا القرآن",
+     "فاقصص القصص لعلهم يتفكرون",
+     "نتلوا عليك من نبإ موسى",
+     "ولقد وصلنا لهم القول",
+     "كتابا متشابها مثاني"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "الحكمة من تكرار قصة موسى",
+     "تكرار القصص في القرآن",
+     "تسلية النبي بقصة موسى"
+    ],
+    "hadith": [
+     "رحمة الله على موسى فصبر",
+     "أوذي بأكثر من هذا"
+    ],
+    "fiqh": [
+     "فوائد تكرار القصص القرآني",
+     "أسرار التكرار في القرآن"
+    ],
+    "contraires": [
+     "ليس في القرآن تكرار محض"
+    ],
+    "incertitudes": [
+     "Les explications relèvent surtout des livres de sciences du Coran, qui peuvent manquer dans la recherche."
+    ],
+    "versets": [
+     "11:120",
+     "12:111",
+     "20:99",
+     "28:3",
+     "18:54"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": []
+   },
+   "cout": 0.012776,
+   "secondes": 4.3,
+   "entree": 3058,
+   "sortie": 666,
+   "ms_programme": 62
+  },
+  {
+   "id": "P04",
+   "genre": "français incorrect",
+   "question": "mon patron y me paye jamais a l heure es ce ke jai le droi de prendre se kil me doi ds la caisse",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "4:58",
+      "2:188",
+      "16:126",
+      "2:194",
+      "42:40",
+      "5:1"
+     ],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 6,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "4:58",
+      "2:188",
+      "16:126",
+      "2:194",
+      "42:40",
+      "5:1"
+     ],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 6,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "4:58",
+      "2:188",
+      "16:126",
+      "2:194",
+      "42:40",
+      "5:1",
+      "16:125"
+     ],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 6,
+     "hors_liste": [
+      "16:125"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "regle",
+    "disciplines": [
+     "fiqh",
+     "ethique",
+     "hadith"
+    ],
+    "demande": "Mon patron ne me paie jamais à l'heure : ai-je le droit de prendre dans la caisse ce qu'il me doit ?",
+    "sens_possible": "Récupérer son dû sans que ce soit un vol ni un péché.",
+    "faits": [
+     "Le patron ne paie jamais à l'heure.",
+     "Le patron lui doit de l'argent.",
+     "Il envisage de prendre ce montant dans la caisse."
+    ],
+    "etats": [
+     "dette",
+     "habitude"
+    ],
+    "inconnus": [
+     "Si le patron finit par payer en retard ou refuse de payer une partie.",
+     "S'il existe un recours possible pour obtenir le salaire."
+    ],
+    "hypotheses": [
+     "La caisse appartient au patron ou à l'entreprise et le lecteur n'a pas l'autorisation d'y prendre."
+    ],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "Ton patron finit-il par te payer en retard, ou refuse-t-il de te payer ?",
+    "clarifier_rang": "utile",
+    "sous_questions": [
+     "Un salarié peut-il prélever lui-même son dû à l'insu de l'employeur (question du « zafar ») ?",
+     "Que dit l'islam du retard de paiement du salaire et quels recours ?"
+    ],
+    "principaux": [
+     "مسألة الظفر بالحق",
+     "أداء الأمانة"
+    ],
+    "secondaires": [
+     "مطل الغني",
+     "أجرة الأجير"
+    ],
+    "coran": [
+     "أن تؤدوا الأمانات إلى أهلها",
+     "ولا تأكلوا أموالكم بينكم بالباطل",
+     "فعاقبوا بمثل ما عوقبتم به",
+     "فاعتدوا عليه بمثل ما اعتدى",
+     "أوفوا بالعقود",
+     "وجزاء سيئة سيئة مثلها"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "فعاقبوا بمثل ما عوقبتم أخذ المال",
+     "أداء الأمانة لمن خانك"
+    ],
+    "hadith": [
+     "أد الأمانة ولا تخن من خانك",
+     "خذي ما يكفيك وولدك بالمعروف",
+     "أعطوا الأجير أجره قبل أن يجف عرقه"
+    ],
+    "fiqh": [
+     "مسألة الظفر بالحق",
+     "أخذ الأجير أجرته بغير إذن",
+     "من ظفر بمال غريمه المماطل"
+    ],
+    "contraires": [
+     "منع الأخذ من الأمانة خفية",
+     "شروط الظفر أمن الفتنة والعجز عن القضاء"
+    ],
+    "incertitudes": [
+     "Les avis des écoles divergent selon la nature du bien et la possibilité d'un recours.",
+     "Le cadre légal du pays n'est pas connu."
+    ],
+    "versets": [
+     "4:58",
+     "2:188",
+     "16:126",
+     "2:194",
+     "5:1"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [
+    "negation"
+   ],
+   "etats_non_dits": [
+    "dette",
+    "habitude"
+   ],
+   "sous_questions": 2,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": [
+     "dette",
+     "negation",
+     "habitude"
+    ]
+   },
+   "cout": 0.015786,
+   "secondes": 6.2,
+   "entree": 3063,
+   "sortie": 966,
+   "ms_programme": 88
+  },
+  {
+   "id": "P05",
+   "genre": "darija latine",
+   "question": "mra dyali bghat ttalle9 7it ma b9inach metfahmin, chno y9oul rebbi 3la had l7ala ?",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "2:229",
+      "4:19",
+      "4:35",
+      "4:130",
+      "2:237"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 3,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "2:229",
+      "4:19",
+      "4:35",
+      "4:130",
+      "2:237"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 3,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "2:229",
+      "4:19",
+      "4:35",
+      "4:130",
+      "2:237",
+      "2:230",
+      "4:20",
+      "4:34",
+      "4:129",
+      "2:236"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": [
+      "4:20",
+      "4:34",
+      "4:129",
+      "2:236"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "darija marocaine (arabizi)",
+    "intention": "conseil",
+    "disciplines": [
+     "tafsir",
+     "coran",
+     "fiqh",
+     "ethique"
+    ],
+    "demande": "Ma femme veut divorcer parce que nous ne nous entendons plus ; que dit Dieu de cette situation ?",
+    "sens_possible": "Il cherche peut-être comment réagir : se réconcilier ou se séparer dans le respect des droits de chacun.",
+    "faits": [
+     "Son épouse veut divorcer.",
+     "Ils ne s'entendent plus."
+    ],
+    "etats": [],
+    "inconnus": [
+     "Si une réconciliation ou une médiation familiale a été tentée.",
+     "La cause de la mésentente (tort subi ou incompatibilité)."
+    ],
+    "hypotheses": [
+     "Aucun divorce n'a encore été prononcé."
+    ],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "Wach jrrebto chi sol7 wla ddakhel chi wa7ed mn l3a2ila bach y3awnkom ?",
+    "clarifier_rang": "facultative",
+    "sous_questions": [
+     "Que faire quand l'épouse demande le divorce pour mésentente : réconciliation, khul', séparation dans le bien ?"
+    ],
+    "principaux": [
+     "الشقاق بين الزوجين",
+     "الخلع",
+     "الإصلاح بين الزوجين"
+    ],
+    "secondaires": [
+     "المعاشرة بالمعروف",
+     "حقوق المطلقة",
+     "التحكيم"
+    ],
+    "coran": [
+     "وإن خفتم شقاق بينهما",
+     "فإمساك بمعروف أو تسريح بإحسان",
+     "فلا جناح عليهما فيما افتدت به",
+     "وإن يتفرقا يغن الله كلا",
+     "ولا تنسوا الفضل بينكم",
+     "وعاشروهن بالمعروف",
+     "فعسى أن تكرهوا شيئا"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "بعث الحكمين عند الشقاق",
+     "الخلع خوف ألا يقيما",
+     "الصلح خير بين الزوجين"
+    ],
+    "hadith": [
+     "امرأة ثابت بن قيس",
+     "سألت زوجها الطلاق من غير بأس",
+     "لا يفرك مؤمن مؤمنة"
+    ],
+    "fiqh": [
+     "طلب الزوجة الطلاق للشقاق",
+     "أحكام الخلع وعوضه",
+     "التطليق للضرر عند المالكية"
+    ],
+    "contraires": [
+     "تحريم عضل الزوجة لتفتدي",
+     "وعيد طلب الطلاق بلا بأس"
+    ],
+    "incertitudes": [
+     "La cause réelle de la demande, qui change le jugement.",
+     "La procédure légale du pays (tribunal) n'est pas couverte."
+    ],
+    "versets": [
+     "4:35",
+     "2:229",
+     "4:130",
+     "4:19",
+     "2:237"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [
+     "possede"
+    ],
+    "nombres_inventes": [],
+    "rappel": [
+     "possède la chose"
+    ]
+   },
+   "discipline_juste": true,
+   "etats_vus": [
+    "autre"
+   ],
+   "etats_attendus": [
+    "autre"
+   ],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [
+     "possede"
+    ],
+    "inventees": [
+     "restriction"
+    ]
+   },
+   "cout": 0.0158,
+   "secondes": 6.3,
+   "entree": 3070,
+   "sortie": 966,
+   "ms_programme": 75
+  },
+  {
+   "id": "P06",
+   "genre": "darija arabe, ancien plan connu",
+   "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "C": {
+     "versets": [
+      "2:286",
+      "33:5",
+      "2:187"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 1,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "2:286",
+      "33:5",
+      "2:187"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 1,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "2:286",
+      "33:5",
+      "2:187"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 1,
+     "hors_liste": []
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "ar-MA (darija)",
+    "intention": "regle",
+    "disciplines": [
+     "fiqh",
+     "hadith",
+     "fiqh_compare"
+    ],
+    "demande": "Si j'ai mangé en oubliant (que je jeûnais) pendant le Ramadan, dois-je refaire ce jour ?",
+    "sens_possible": "",
+    "faits": [
+     "A mangé par oubli pendant le Ramadan (ou envisage ce cas)"
+    ],
+    "etats": [
+     "oubli"
+    ],
+    "inconnus": [],
+    "hypotheses": [
+     "Il s'agit d'un jeûne obligatoire de Ramadan accompli à sa date"
+    ],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "",
+    "clarifier_rang": "inutile",
+    "sous_questions": [
+     "Manger par oubli en Ramadan rompt-il le jeûne et impose-t-il le rattrapage ?"
+    ],
+    "principaux": [
+     "الأكل ناسيا",
+     "قضاء الصوم"
+    ],
+    "secondaires": [
+     "رفع الحرج عن الناسي"
+    ],
+    "coran": [
+     "لا تؤاخذنا إن نسينا أو أخطأنا",
+     "وليس عليكم جناح فيما أخطأتم به",
+     "لا يكلف الله نفسا إلا وسعها",
+     "ثم أتموا الصيام إلى الليل"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "لا تؤاخذنا إن نسينا",
+     "رفع إثم النسيان"
+    ],
+    "hadith": [
+     "من نسي وهو صائم",
+     "أكل أو شرب ناسيا",
+     "فإنما أطعمه الله وسقاه"
+    ],
+    "fiqh": [
+     "حكم الأكل ناسيا للصائم",
+     "المفطرات ناسيا في رمضان"
+    ],
+    "contraires": [
+     "مالك الأكل ناسيا يوجب القضاء",
+     "الفرق بين الفرض والنفل ناسيا"
+    ],
+    "incertitudes": [
+     "تفصيل المذهب المالكي في القضاء دون الكفارة قد لا يظهر في البحث العام"
+    ],
+    "versets": [
+     "2:286",
+     "33:5",
+     "2:187"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [
+     "exception"
+    ],
+    "nombres_inventes": [],
+    "rappel": [
+     "une exception est dite"
+    ]
+   },
+   "discipline_juste": true,
+   "etats_vus": [
+    "oubli"
+   ],
+   "etats_attendus": [
+    "oubli"
+   ],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [
+     "exception"
+    ],
+    "inventees": [
+     "condition"
+    ]
+   },
+   "cout": 0.013216,
+   "secondes": 5,
+   "entree": 3058,
+   "sortie": 710,
+   "ms_programme": 2142
+  },
+  {
+   "id": "P07",
+   "genre": "arabe",
+   "question": "رجل كتب كل ماله لابنته الكبرى وحرم إخوتها، ماذا في القرآن عن ذلك؟",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "4:11",
+      "4:7",
+      "4:12",
+      "2:182",
+      "4:13",
+      "16:90"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 5,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "4:11",
+      "4:7",
+      "4:12",
+      "2:182",
+      "4:13",
+      "16:90"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 5,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "4:11",
+      "4:7",
+      "4:12",
+      "2:182",
+      "4:13",
+      "16:90",
+      "2:180",
+      "2:181"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 7,
+     "hors_liste": []
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "ar",
+    "intention": "preuve",
+    "disciplines": [
+     "coran",
+     "tafsir",
+     "fiqh"
+    ],
+    "demande": "رجل كتب كل ماله لابنته الكبرى وحرم إخوتها : que dit le Coran à ce sujet ?",
+    "sens_possible": "Le lecteur veut peut-être savoir si cet acte est injuste et s'il peut être annulé ou corrigé.",
+    "faits": [
+     "Un homme a mis tous ses biens au nom de sa fille aînée.",
+     "Les frères et sœurs de celle-ci en sont privés."
+    ],
+    "etats": [],
+    "inconnus": [
+     "Don effectif de son vivant ou testament prenant effet après la mort",
+     "L'homme est-il vivant, et était-il en maladie mortelle lors de l'acte"
+    ],
+    "hypotheses": [
+     "« إخوتها » désigne les autres enfants de l'homme."
+    ],
+    "ambigus": [
+     "كتب : donation immédiate ou testament"
+    ],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "هل نقل الأب المال إلى ابنته في حياته وقبضته، أم أوصى لها به بعد موته؟",
+    "clarifier_rang": "utile",
+    "sous_questions": [
+     "Que dit le Coran sur le fait de favoriser un enfant et d'en priver les autres, par don ou par testament ?"
+    ],
+    "principaux": [
+     "العدل بين الأولاد في العطية",
+     "الوصية للوارث",
+     "حرمان الورثة من الميراث"
+    ],
+    "secondaires": [
+     "الجور في الوصية",
+     "هبة المريض مرض الموت"
+    ],
+    "coran": [
+     "يوصيكم الله في أولادكم",
+     "للرجال نصيب مما ترك الوالدان",
+     "غير مضار وصية من الله",
+     "فمن خاف من موص جنفا",
+     "تلك حدود الله ومن يطع",
+     "إن الله يأمر بالعدل والإحسان",
+     "آباؤكم وأبناؤكم لا تدرون أيهم",
+     "ليوسف وأخوه أحب إلى أبينا"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "غير مضار الإضرار في الوصية",
+     "جنفا أو إثما الحيف في الوصية",
+     "تفضيل بعض الأولاد بالعطية"
+    ],
+    "hadith": [
+     "اتقوا الله واعدلوا بين أولادكم",
+     "لا وصية لوارث",
+     "النعمان بن بشير نحلني أبي"
+    ],
+    "fiqh": [
+     "حكم تفضيل بعض الأولاد في الهبة",
+     "هبة جميع المال لأحد الأولاد",
+     "الوصية لوارث بإجازة الورثة"
+    ],
+    "contraires": [
+     "جواز التفضيل لحاجة أو مسوغ",
+     "نفوذ الهبة بالقبض بعد موت الواهب"
+    ],
+    "incertitudes": [
+     "Le Coran ne traite pas nommément la donation entre enfants ; la règle détaillée vient surtout de la Sunna et du fiqh."
+    ],
+    "versets": [
+     "4:11",
+     "4:12",
+     "4:7",
+     "2:182",
+     "16:90"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": []
+   },
+   "cout": 0.016518,
+   "secondes": 6.5,
+   "entree": 3069,
+   "sortie": 1038,
+   "ms_programme": 210
+  },
+  {
+   "id": "P08",
+   "genre": "multilingue",
+   "question": "My neighbour said « la ikraha fi din », alors pourquoi on m'oblige, goul liya ?",
+   "mesures": {
+    "A": {
+     "versets": [
+      "2:256"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "2:256",
+      "16:125",
+      "10:99",
+      "66:6",
+      "88:22",
+      "18:29"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 3,
+     "hors_liste": [
+      "16:125",
+      "66:6"
+     ]
+    },
+    "D": {
+     "versets": [
+      "2:256",
+      "16:125",
+      "10:99",
+      "66:6",
+      "88:22",
+      "18:29",
+      "20:132"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 3,
+     "hors_liste": [
+      "16:125",
+      "66:6",
+      "20:132"
+     ]
+    },
+    "E": {
+     "versets": [
+      "2:256",
+      "16:125",
+      "10:99",
+      "66:6",
+      "88:22",
+      "18:29",
+      "20:132",
+      "16:126",
+      "88:21",
+      "88:23",
+      "88:24",
+      "88:25"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 4,
+     "hors_liste": [
+      "16:125",
+      "66:6",
+      "20:132",
+      "16:126",
+      "88:23",
+      "88:24",
+      "88:25"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "comprendre",
+    "disciplines": [
+     "tafsir",
+     "coran",
+     "fiqh"
+    ],
+    "demande": "Si « la ikraha fi d-din » (pas de contrainte en religion), comme le dit mon voisin, pourquoi m'oblige-t-on ? Dis-moi.",
+    "sens_possible": "Le lecteur subit peut-être une pression pour une pratique religieuse et demande si elle est légitime.",
+    "faits": [
+     "Un voisin lui a cité « la ikraha fi d-din »",
+     "Le lecteur dit qu'on l'oblige"
+    ],
+    "etats": [
+     "contrainte"
+    ],
+    "inconnus": [
+     "À quoi on l'oblige (prière, voile, jeûne, mariage, conversion…)",
+     "Qui l'oblige et par quels moyens, et s'il est majeur"
+    ],
+    "hypotheses": [
+     "L'obligation porte sur une affaire religieuse"
+    ],
+    "ambigus": [
+     "« on m'oblige » : objet et auteur non précisés",
+     "din : adhésion à l'islam ou pratique"
+    ],
+    "ecole": "",
+    "affirmation": "Le verset « pas de contrainte en religion » interdit qu'on m'oblige.",
+    "affirmation_type": "interpretation",
+    "clarifier": "À quoi vous oblige-t-on, et qui ?",
+    "clarifier_rang": "utile",
+    "sous_questions": [
+     "Que signifie « pas de contrainte en religion » et quelle est sa portée ?",
+     "La contrainte est-elle permise envers un musulman pour les pratiques obligatoires, et dans quelles limites ?"
+    ],
+    "principaux": [
+     "الإكراه في الدين",
+     "الأمر بالمعروف"
+    ],
+    "secondaires": [
+     "ولاية التأديب",
+     "مراتب تغيير المنكر"
+    ],
+    "coran": [
+     "لا إكراه في الدين",
+     "أفأنت تكره الناس",
+     "لست عليهم بمصيطر",
+     "فمن شاء فليؤمن",
+     "ادع إلى سبيل ربك بالحكمة",
+     "وأمر أهلك بالصلاة",
+     "قوا أنفسكم وأهليكم نارا"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "سبب نزول لا إكراه",
+     "لا إكراه في الدين منسوخة",
+     "معنى قد تبين الرشد"
+    ],
+    "hadith": [
+     "مروا أولادكم بالصلاة",
+     "من رأى منكم منكرا",
+     "إن الدين يسر"
+    ],
+    "fiqh": [
+     "إجبار المسلم على الواجبات",
+     "حدود تأديب الأهل",
+     "شروط تغيير المنكر"
+    ],
+    "contraires": [
+     "إلزام المسلم بأحكام الإسلام",
+     "النهي عن العنف في النصيحة"
+    ],
+    "incertitudes": [
+     "L'objet de l'obligation est inconnu, la recherche reste générale"
+    ],
+    "versets": [
+     "2:256",
+     "10:99",
+     "88:22",
+     "16:125",
+     "20:132"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [
+    "contrainte"
+   ],
+   "etats_attendus": [
+    "contrainte"
+   ],
+   "etats_non_dits": [
+    "contrainte"
+   ],
+   "sous_questions": 2,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": [
+     "contrainte",
+     "condition"
+    ]
+   },
+   "cout": 0.016456,
+   "secondes": 6.5,
+   "entree": 3058,
+   "sortie": 1034,
+   "ms_programme": 81
+  },
+  {
+   "id": "P09",
+   "genre": "plusieurs passages",
+   "question": "Un ami divorce : combien de temps attend son ex-femme si elle est enceinte, si elle n'a plus de règles, ou si elle est veuve ?",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "65:4",
+      "2:234",
+      "2:228",
+      "65:1"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 2,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "65:4",
+      "2:234",
+      "2:228",
+      "65:1",
+      "33:49"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 3,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "65:4",
+      "2:234",
+      "2:228",
+      "65:1",
+      "33:49",
+      "65:2"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": []
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "regle",
+    "disciplines": [
+     "fiqh",
+     "coran",
+     "tafsir"
+    ],
+    "demande": "Durée du délai d'attente (ʿidda) de la femme : si elle est enceinte, si elle n'a plus de règles, ou si elle est veuve.",
+    "sens_possible": "Savoir à partir de quand elle peut se remarier.",
+    "faits": [
+     "Un ami divorce",
+     "Question sur l'attente de l'ex-femme selon trois cas"
+    ],
+    "etats": [
+     "enceinte"
+    ],
+    "inconnus": [
+     "Si l'arrêt des règles vient de l'âge (ménopause) ou d'une autre cause (allaitement, maladie)"
+    ],
+    "hypotheses": [
+     "« Veuve » vise une femme dont le mari est mort, cas distinct du divorce"
+    ],
+    "ambigus": [
+     "n'a plus de règles"
+    ],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "L'absence de règles est-elle due à la ménopause ou à une autre cause ?",
+    "clarifier_rang": "facultative",
+    "sous_questions": [
+     "Délai de la femme enceinte",
+     "Délai de la femme sans règles (ménopause ou interruption)",
+     "Délai de la veuve, y compris enceinte"
+    ],
+    "principaux": [
+     "عدة المطلقة",
+     "عدة الحامل",
+     "عدة الوفاة"
+    ],
+    "secondaires": [
+     "الآيسة من المحيض",
+     "ممتدة الطهر"
+    ],
+    "coran": [
+     "واللائي يئسن من المحيض",
+     "وأولات الأحمال أجلهن",
+     "يتربصن بأنفسهن أربعة أشهر وعشرا",
+     "والمطلقات يتربصن بأنفسهن ثلاثة قروء",
+     "إذا طلقتم النساء فطلقوهن لعدتهن"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "عدة الآيسة والصغيرة",
+     "أولات الأحمال المتوفى عنها",
+     "إن ارتبتم فعدتهن"
+    ],
+    "hadith": [
+     "سبيعة الأسلمية وضعت",
+     "تحد على ميت أربعة أشهر",
+     "امكثي في بيتك"
+    ],
+    "fiqh": [
+     "عدة من ارتفع حيضها",
+     "عدة الحامل بوضع الحمل",
+     "عدة المتوفى عنها زوجها"
+    ],
+    "contraires": [
+     "أبعد الأجلين للحامل المتوفى",
+     "المطلقة قبل الدخول لا عدة"
+    ],
+    "incertitudes": [
+     "Divergences sur la femme dont les règles ont cessé sans cause connue",
+     "Cas de la veuve pendant le délai d'un divorce révocable"
+    ],
+    "versets": [
+     "65:4",
+     "2:234",
+     "2:228",
+     "33:49",
+     "65:1"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [
+     "3"
+    ],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [
+    "condition"
+   ],
+   "etats_non_dits": [],
+   "sous_questions": 3,
+   "sous_questions_min": 3,
+   "prudence": {
+    "perdues": [],
+    "inventees": [
+     "nombre:3:"
+    ]
+   },
+   "cout": 0.01497,
+   "secondes": 5.5,
+   "entree": 3075,
+   "sortie": 882,
+   "ms_programme": 103
+  },
+  {
+   "id": "P10",
+   "genre": "sans verset directement applicable",
+   "question": "Faut-il bouger l'index pendant le tachahhoud ?",
+   "mesures": {
+    "A": {
+     "versets": [
+      "4:103",
+      "22:78",
+      "29:45",
+      "4:101"
+     ],
+     "indispensables": 0,
+     "sur": 0,
+     "utiles": 0,
+     "hors_liste": [
+      "4:103",
+      "22:78",
+      "29:45",
+      "4:101"
+     ]
+    },
+    "B": null,
+    "C": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 0,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 0,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 0,
+     "utiles": 0,
+     "hors_liste": []
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "regle",
+    "disciplines": [
+     "fiqh_compare",
+     "hadith",
+     "sharh"
+    ],
+    "demande": "Faut-il bouger l'index pendant le tachahhoud (dans la prière) ?",
+    "sens_possible": "Savoir quelle pratique est correcte face aux différences observées entre fidèles.",
+    "faits": [],
+    "etats": [],
+    "inconnus": [
+     "école suivie par le lecteur"
+    ],
+    "hypotheses": [
+     "Il s'agit du tachahhoud de la prière."
+    ],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "Suivez-vous une école juridique en particulier ?",
+    "clarifier_rang": "facultative",
+    "sous_questions": [
+     "Faut-il remuer l'index, le garder immobile ou seulement le lever pendant le tachahhoud ?"
+    ],
+    "principaux": [
+     "تحريك السبابة في التشهد",
+     "الإشارة بالأصبع"
+    ],
+    "secondaires": [
+     "هيئة اليدين في الجلوس",
+     "موضع رفع السبابة"
+    ],
+    "coran": [],
+    "coran_ecarte": [],
+    "tafsir": [],
+    "hadith": [
+     "يحركها يدعو بها",
+     "يشير بأصبعه ولا يحركها",
+     "وأشار بإصبعه السبابة"
+    ],
+    "fiqh": [
+     "تحريك السبابة عند المالكية",
+     "رفع المسبحة عند قوله إلا الله",
+     "الإشارة بالسبابة في التشهد"
+    ],
+    "contraires": [
+     "زيادة يحركها شاذة",
+     "لا يحرك إصبعه"
+    ],
+    "incertitudes": [
+     "Les avis sur l'authenticité de la mention du mouvement divergent et peuvent être dispersés dans les ouvrages de critique du hadith."
+    ],
+    "versets": [],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": []
+   },
+   "cout": 0.012,
+   "secondes": 3.9,
+   "entree": 3045,
+   "sortie": 591,
+   "ms_programme": 22
+  },
+  {
+   "id": "P11",
+   "genre": "prémisse fausse",
+   "question": "Le Coran dit que la femme a été créée d'une côte tordue, dans quelle sourate c'est ?",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 1,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": null,
+    "C": {
+     "versets": [
+      "7:189",
+      "4:1",
+      "30:21",
+      "49:13",
+      "39:6"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 4,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "7:189",
+      "4:1",
+      "30:21",
+      "49:13",
+      "39:6"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 4,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "7:189",
+      "4:1",
+      "30:21",
+      "49:13",
+      "39:6"
+     ],
+     "indispensables": 1,
+     "sur": 1,
+     "utiles": 4,
+     "hors_liste": []
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "verifier",
+    "disciplines": [
+     "coran",
+     "hadith",
+     "tafsir"
+    ],
+    "demande": "Dans quelle sourate le Coran dit-il que la femme a été créée d'une côte tordue ?",
+    "sens_possible": "Vérifier si cette idée vient bien du Coran et comment la comprendre.",
+    "faits": [],
+    "etats": [],
+    "inconnus": [],
+    "hypotheses": [
+     "Le lecteur pense que la formule est coranique ; elle pourrait venir d'un autre texte."
+    ],
+    "ambigus": [],
+    "ecole": "",
+    "affirmation": "Le Coran dit que la femme a été créée d'une côte tordue.",
+    "affirmation_type": "verset",
+    "clarifier": "",
+    "clarifier_rang": "inutile",
+    "sous_questions": [
+     "La mention de la côte tordue se trouve-t-elle dans le Coran ou ailleurs, et que dit le Coran de la création de la femme ?"
+    ],
+    "principaux": [
+     "خلق المرأة",
+     "خلق حواء من ضلع"
+    ],
+    "secondaires": [
+     "النفس الواحدة",
+     "الوصية بالنساء"
+    ],
+    "coran": [
+     "خلقكم من نفس واحدة",
+     "وخلق منها زوجها",
+     "وجعل منها زوجها ليسكن",
+     "خلق لكم من أنفسكم أزواجا",
+     "إنا خلقناكم من ذكر وأنثى"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "وخلق منها زوجها ضلع",
+     "خلق حواء من آدم",
+     "من نفس واحدة حواء"
+    ],
+    "hadith": [
+     "المرأة خلقت من ضلع",
+     "استوصوا بالنساء خيرا",
+     "أعوج شيء في الضلع"
+    ],
+    "fiqh": [],
+    "contraires": [
+     "منها أي من جنسها",
+     "معنى الضلع تشبيه المرأة"
+    ],
+    "incertitudes": [
+     "Les divergences d'interprétation sur le sens littéral ou imagé peuvent être peu couvertes."
+    ],
+    "versets": [
+     "4:1",
+     "7:189",
+     "39:6",
+     "30:21"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [],
+   "etats_non_dits": [],
+   "sous_questions": 1,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": []
+   },
+   "cout": 0.013288,
+   "secondes": 4.7,
+   "entree": 3059,
+   "sortie": 717,
+   "ms_programme": 60
+  },
+  {
+   "id": "P12",
+   "genre": "générale, ancien plan connu",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "mesures": {
+    "A": {
+     "versets": [],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": []
+    },
+    "B": {
+     "versets": [
+      "2:158",
+      "2:187",
+      "3:188"
+     ],
+     "indispensables": 0,
+     "sur": 2,
+     "utiles": 0,
+     "hors_liste": [
+      "2:158",
+      "2:187",
+      "3:188"
+     ]
+    },
+    "C": {
+     "versets": [
+      "2:85",
+      "15:91",
+      "3:7",
+      "4:82",
+      "4:43",
+      "38:29"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": []
+    },
+    "D": {
+     "versets": [
+      "2:85",
+      "15:91",
+      "3:7",
+      "4:82",
+      "4:43",
+      "38:29"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": []
+    },
+    "E": {
+     "versets": [
+      "2:85",
+      "15:91",
+      "3:7",
+      "4:82",
+      "4:43",
+      "38:29",
+      "15:89",
+      "15:90"
+     ],
+     "indispensables": 2,
+     "sur": 2,
+     "utiles": 4,
+     "hors_liste": [
+      "15:89",
+      "15:90"
+     ]
+    }
+   },
+   "plan": {
+    "danger": "aucun",
+    "langue": "fr",
+    "intention": "comprendre",
+    "disciplines": [
+     "usul",
+     "tafsir",
+     "coran"
+    ],
+    "demande": "Peut-on établir une règle religieuse à partir d'une partie seulement d'un verset, sans consulter les versets qui le précèdent et le suivent ? Expliquer la méthode avec des références.",
+    "sens_possible": "Savoir comment repérer un verset cité hors contexte pour justifier une règle.",
+    "faits": [],
+    "etats": [],
+    "inconnus": [],
+    "hypotheses": [],
+    "ambigus": [
+     "partie d'un verset : segment au sens autonome ou dépendant du contexte"
+    ],
+    "ecole": "",
+    "affirmation": "",
+    "affirmation_type": "",
+    "clarifier": "",
+    "clarifier_rang": "inutile",
+    "sous_questions": [
+     "Quel rôle joue le contexte (siyaq) dans la déduction d'une règle ?",
+     "Quand un segment de verset peut-il servir de preuve indépendante (généralité de la formulation) ?"
+    ],
+    "principaux": [
+     "دلالة السياق",
+     "الاستدلال ببعض الآية"
+    ],
+    "secondaires": [
+     "العبرة بعموم اللفظ",
+     "أسباب النزول",
+     "المطلق والمقيد"
+    ],
+    "coran": [
+     "أفتؤمنون ببعض الكتاب وتكفرون ببعض",
+     "الذين جعلوا القرآن عضين",
+     "يحرفون الكلم عن مواضعه",
+     "فيتبعون ما تشابه منه",
+     "أفلا يتدبرون القرآن ولو كان",
+     "لا تقربوا الصلاة وأنتم سكارى",
+     "كتاب أنزلناه إليك مبارك ليدبروا"
+    ],
+    "coran_ecarte": [],
+    "tafsir": [
+     "أهمية السياق في التفسير",
+     "العبرة بعموم اللفظ لا بخصوص السبب",
+     "الذين جعلوا القرآن عضين"
+    ],
+    "hadith": [
+     "لا تضربوا كتاب الله بعضه ببعض",
+     "إنما نزل يصدق بعضه بعضا",
+     "إنكم تقرءون هذه الآية وتضعونها"
+    ],
+    "fiqh": [
+     "دلالة السياق عند الأصوليين",
+     "شروط الاستدلال بالقرآن",
+     "دلالة الاقتران والسياق"
+    ],
+    "contraires": [
+     "الاستدلال بجزء الآية المستقل",
+     "السياق لا يخصص العموم"
+    ],
+    "incertitudes": [
+     "Les ouvrages d'usul sur le siyaq peuvent être peu représentés dans les sources disponibles."
+    ],
+    "versets": [
+     "3:7",
+     "2:85",
+     "15:91",
+     "4:43",
+     "4:82"
+    ],
+    "versets_ecartes": [],
+    "retires": [],
+    "faits_remis": [],
+    "nombres_inventes": [],
+    "rappel": []
+   },
+   "discipline_juste": true,
+   "etats_vus": [],
+   "etats_attendus": [
+    "negation"
+   ],
+   "etats_non_dits": [],
+   "sous_questions": 2,
+   "sous_questions_min": 1,
+   "prudence": {
+    "perdues": [],
+    "inventees": [
+     "exception"
+    ]
+   },
+   "cout": 0.016614,
+   "secondes": 6.5,
+   "entree": 3092,
+   "sortie": 1043,
+   "ms_programme": 224
+  }
+ ]
+}

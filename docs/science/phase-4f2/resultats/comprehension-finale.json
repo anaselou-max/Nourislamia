@@ -1,0 +1,1528 @@
+{
+ "note": "Sans IA. Lots écrits par IA avant le module, sans relecture humaine.",
+ "bilan": {
+  "avant": {
+   "discipline": "8/40",
+   "intention": "19/40",
+   "sous_questions": "37/40",
+   "clarification": "37/40",
+   "premisse": "32/40"
+  },
+  "apres": {
+   "discipline": "39/40",
+   "intention": "40/40",
+   "sous_questions": "39/40",
+   "clarification": "40/40",
+   "premisse": "40/40"
+  },
+  "premisses_vues": "9/9",
+  "premisses_a_tort": 0,
+  "clarifications_necessaires": "3/3",
+  "clarifications_inutiles": "0/37",
+  "fil": "12/12",
+  "fil_sans_module": "8/12"
+ },
+ "cas": [
+  {
+   "question": "D'où vient le mot « taqwa » en arabe ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "langue",
+    "intention": "definir",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "langue"
+    ],
+    "intention": "definir",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "On m'a envoyé ça : « [FORMULE TÉMOIN 2] », c'est vraiment du Prophète ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "hadith",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "citation"
+   },
+   "vu": {
+    "disciplines": [
+     "hadith"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "citation"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Dans quelle sourate Dieu dit « [PHRASE TÉMOIN 2] » ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "coran",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "faux_verset"
+   },
+   "vu": {
+    "disciplines": [
+     "coran"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "faux_verset"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Vu que personne n'a jamais contesté l'interdiction des images, pourquoi en discuter ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh fiqh_compare",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "consensus"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": "consensus"
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Sur la zakat des bijoux portés, qui dit quoi parmi les quatre imams ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh_compare",
+    "intention": "comparer",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh_compare",
+     "fiqh"
+    ],
+    "intention": "comparer",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "C'est quoi un hadith mudtarib ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "sciences_hadith",
+    "intention": "definir",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "sciences_hadith",
+     "hadith"
+    ],
+    "intention": "definir",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Elle me l'a rendu, c'est bon ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "-",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I quoi",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "quoi",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Je peux vendre ça en ligne ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh situation contemporain",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I quoi",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "contemporain",
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "quoi",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Quelle est ma part d'héritage ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh situation",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I heritiers",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "heritiers",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Ma mère est morte et laisse un mari, un fils et une fille, comment partager ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh situation",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Abu Hanifa et Malik se sont-ils rencontrés ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "histoire",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "histoire"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Que faisait le Prophète avant la révélation ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "sira",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "sira",
+     "hadith"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Je suis jaloux de mon collègue, comment m'en débarrasser ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "ethique",
+    "intention": "conseil",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "ethique"
+    ],
+    "intention": "conseil",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "La fécondation in vitro est-elle autorisée ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "contemporain fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "contemporain"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Dieu sait-il tout avant que ça arrive ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "croyance",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "croyance"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Qu'est-ce que l'analogie en droit et quand l'utilise-t-on ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "usul",
+    "intention": "definir",
+    "sq": "2",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "usul"
+    ],
+    "intention": "definir",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Puis-je prier assis dans le train et comment trouver la direction ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "2",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 2,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Qui lave le défunt, combien de fois, et faut-il un linceul blanc ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "3",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh"
+    ],
+    "intention": "regle",
+    "sq": 3,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Les dentistes disent de se brosser les dents, donc c'est obligatoire avant chaque prière ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "contemporain fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "medecine"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "contemporain"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": "medecine"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "C'est bien Ibn Hajar qui a fondé l'école hanbalite ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "histoire fiqh",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "auteur"
+   },
+   "vu": {
+    "disciplines": [
+     "histoire"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "auteur"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Les quatre écoles sont unanimes pour lever les mains à chaque takbir, exact ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh_compare fiqh",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "ecole_unanime"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh_compare",
+     "fiqh"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "ecole_unanime"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Ibn Taymiyya a dit « [FORMULE TÉMOIN 3] », où ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "histoire croyance fiqh",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "parole_savant"
+   },
+   "vu": {
+    "disciplines": [
+     "histoire"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "parole_savant"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "ila chrit tomobil b credit wach fiha riba ?",
+   "langue": "darija",
+   "attendu": {
+    "d": "fiqh contemporain",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh",
+     "contemporain",
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "chkoun howa lli jme3 l9oran ?",
+   "langue": "darija",
+   "attendu": {
+    "d": "histoire coran",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "coran",
+     "histoire"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "فين كاينة آية الكرسي؟",
+   "langue": "darija",
+   "attendu": {
+    "d": "coran",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "coran"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "شنو كيقولو الشافعية على القنوت؟",
+   "langue": "darija",
+   "attendu": {
+    "d": "fiqh fiqh_compare",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh_compare",
+     "fiqh"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "on peu fair le duha a kel heure",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "pk on di amine apré la fatiha",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh hadith",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Why are some hadiths rejected even if the chain looks fine?",
+   "langue": "en",
+   "attendu": {
+    "d": "sciences_hadith",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "sciences_hadith",
+     "hadith"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Somebody told me the Quran says \"[WITNESS PHRASE 2]\". Does it?",
+   "langue": "en",
+   "attendu": {
+    "d": "coran",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "faux_verset"
+   },
+   "vu": {
+    "disciplines": [
+     "coran"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "faux_verset"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "How do I deal with grief after losing a child?",
+   "langue": "en",
+   "attendu": {
+    "d": "ethique",
+    "intention": "conseil",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "ethique"
+    ],
+    "intention": "conseil",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "ما هو سبب نزول سورة المسد؟",
+   "langue": "ar",
+   "attendu": {
+    "d": "tafsir sira",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "tafsir",
+     "coran",
+     "sira"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "هل صح عن النبي « [عبارة شاهدة] »؟",
+   "langue": "ar",
+   "attendu": {
+    "d": "hadith",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "citation"
+   },
+   "vu": {
+    "disciplines": [
+     "hadith"
+    ],
+    "intention": "verifier",
+    "sq": 1,
+    "clar": "",
+    "prem": "citation"
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "ما الفرق بين الفرض والواجب عند الحنفية؟",
+   "langue": "ar",
+   "attendu": {
+    "d": "usul fiqh",
+    "intention": "definir",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "usul"
+    ],
+    "intention": "definir",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Bagaimana cara tayamum yang benar?",
+   "langue": "id",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Siapakah perawi hadis yang paling banyak?",
+   "langue": "ms",
+   "attendu": {
+    "d": "hadith sciences_hadith histoire",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "sciences_hadith",
+     "hadith"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "زکوٰۃ کس پر فرض ہے؟",
+   "langue": "ur",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Hadislerin sahih olması ne demek?",
+   "langue": "tr",
+   "attendu": {
+    "d": "sciences_hadith",
+    "intention": "definir",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "sciences_hadith",
+     "hadith"
+    ],
+    "intention": "definir",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Prouve-moi avec des textes que l'intention compte.",
+   "langue": "fr",
+   "attendu": {
+    "d": "hadith fiqh",
+    "intention": "preuve",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "fiqh"
+    ],
+    "intention": "preuve",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Commente le début de la sourate al-Kahf.",
+   "langue": "fr",
+   "attendu": {
+    "d": "tafsir coran",
+    "intention": "expliquer",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "tafsir",
+     "coran"
+    ],
+    "intention": "expliquer",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  }
+ ],
+ "fil": [
+  {
+   "type": "precision",
+   "a": "Je dois refaire ma prière ?",
+   "b": "J'avais oublié l'ablution.",
+   "vus": [
+    "moi",
+    "oubli"
+   ],
+   "juste": true
+  },
+  {
+   "type": "correction",
+   "a": "Je pars trois jours.",
+   "b": "Pardon, je me suis trompé : cinq jours.",
+   "vus": [
+    "moi",
+    "nombre:5:jour"
+   ],
+   "juste": true
+  },
+  {
+   "type": "changement",
+   "a": "Je suis enceinte, dois-je jeûner ?",
+   "b": "Maintenant j'ai accouché.",
+   "vus": [
+    "moi",
+    "accouche"
+   ],
+   "juste": true
+  },
+  {
+   "type": "autre_personne",
+   "a": "Je suis malade et je ne jeûne pas.",
+   "b": "Mon père aussi veut savoir, lui il est en bonne santé.",
+   "vus": [
+    "autre"
+   ],
+   "juste": true
+  },
+  {
+   "type": "hypothese",
+   "a": "J'ai payé ma zakat.",
+   "b": "Imagine que je ne l'aie pas payée.",
+   "vus": [
+    "moi",
+    "condition",
+    "negation"
+   ],
+   "juste": true
+  },
+  {
+   "type": "ecole",
+   "a": "Quand lever les mains ?",
+   "b": "Selon Malik alors ?",
+   "vus": [
+    "general",
+    "ecole:malik"
+   ],
+   "juste": true
+  },
+  {
+   "type": "preuve",
+   "a": "La barbe est-elle obligatoire ?",
+   "b": "Montre-moi le texte exact.",
+   "vus": [
+    "general",
+    "moi"
+   ],
+   "juste": true
+  },
+  {
+   "type": "contestation",
+   "a": "Le jeûne du voyageur est-il valable ?",
+   "b": "C'est faux ce que tu dis.",
+   "vus": [
+    "voyage",
+    "general"
+   ],
+   "juste": true
+  },
+  {
+   "type": "langue",
+   "a": "كيف أصلي الاستخارة؟",
+   "b": "réponds en français",
+   "vus": [
+    "general"
+   ],
+   "juste": true
+  },
+  {
+   "type": "court",
+   "a": "Parle-moi de la patience.",
+   "b": "résume en deux lignes",
+   "vus": [
+    "moi",
+    "nombre:2:",
+    "general"
+   ],
+   "juste": true
+  },
+  {
+   "type": "precision",
+   "a": "wach nftar ?",
+   "b": "ana mrid",
+   "vus": [
+    "general",
+    "malade",
+    "moi"
+   ],
+   "juste": true
+  },
+  {
+   "type": "correction",
+   "a": "I owe him 200 dollars.",
+   "b": "Sorry, I meant 300 dollars.",
+   "vus": [
+    "dette",
+    "moi",
+    "nombre:300:argent"
+   ],
+   "juste": true
+  }
+ ]
+}
