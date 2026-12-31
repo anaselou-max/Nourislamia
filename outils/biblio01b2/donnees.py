@@ -29,12 +29,14 @@ def verdict(ref, qui, j, e, constat):
     if (h or k) and h != k: return 'C', 'autre valeur'
     if coeur(a) != coeur(e): return ('C' if not (coeur(a) & coeur(e)) else 'P'), 'autre mot'
     return ('', '') if a - {'tresfaible'} == e - {'tresfaible'} else ('P', 'mot voisin')
+# Contredits par un second témoin (Dorar, relayé par hdith.com) quand la page ne porte aucun jugement : ibnmajah 3660, « حسن » dans صحيح ابن ماجه, « Daif » dans notre base
+TEMOIN = {('ibnmajah', '3660')}
 if __name__ == '__main__':
     m = collections.Counter()
     for l in csv.DictReader(open(REL, encoding='utf-8-sig')):
         b, n, q = l['recueil'], l['numero'].split('~')[0], l['nom']
         if q not in (ALB, ARN): continue
-        v, pourquoi = verdict((b, n), q, l['jugement'], en(l['valeur']), l['constat']); D = {'C': C, 'A': A, 'R': R, 'P': P}.get(v); neuf = D is not None and n not in D[b, q]
+        v, pourquoi = verdict((b, n), q, l['jugement'], en(l['valeur']), l['constat']); v, pourquoi = ('C', 'contredit par un second témoin') if q == ALB and (b, n) in TEMOIN else (v, pourquoi); D = {'C': C, 'A': A, 'R': R, 'P': P}.get(v); neuf = D is not None and n not in D[b, q]
         if D is not None: D[b, q].add(n)
         m[q, v or 'exact', pourquoi, 'neuf' if neuf else ''] += 1
         if v: J.append({'recueil': b, 'numero': l['numero'], 'nom': q, 'valeur': l['valeur'], 'decision': {'C': 'D contradictoire', 'A': 'C non établie', 'R': 'réserve signalée', 'P': 'B probable'}[v], 'motif': pourquoi, 'nouveau': 'oui' if neuf else ''})

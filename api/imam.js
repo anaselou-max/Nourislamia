@@ -112,6 +112,8 @@ export function creerLecteur(admis, dire) {
 async function rediger({ p, seule, souhait, dire, signal }) {
   let sources;
   if (seule) {
+    // Un hadith dont le degré n'est plus établi, ou porte une réserve, ne repart pas vers l'IA avec un ancien prêche
+    const { par } = await recueil(); p = { ...p, corps: Object.fromEntries(TOUTES.map(s => [s, p.corps[s].filter(b => b.k !== 'h' || !par.get(b.ref)?.m)])) };
     const autres = TOUTES.filter(s => s !== seule), l = [...p.corps[seule], ...autres.flatMap(s => p.corps[s])].filter(b => b.k !== 'texte' && b.k !== 'd');
     const { refs } = await resoudre(l, p.lang), prises = new Set(autres.flatMap(s => p.corps[s]).filter(b => b.k !== 'texte').map(cle)), trouve = await chercherSources(p, signal);
     const gardes = Object.entries(refs).filter(([k]) => !prises.has(k)).map(([, x]) => x);

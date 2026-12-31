@@ -39,3 +39,8 @@ export function bloc(ref, degres, { u, esc, deuxPoints = ' : ', virgule = ', ', 
   const avis = J.avis.map(a => `<li><bdi>${esc(a.nom)}</bdi>${a.probable ? ` <small>(${esc(u.avisProbable)})</small>` : ''}${deuxPoints}<bdi>${esc(a.degre)}</bdi>${a.reserve ? `${virgule}${esc(u.avecReserve)}${detail(a)}` : ''}</li>`).join('');
   return `<div class="lv-degres">${avis ? `<strong>${esc(u.degres)}${J.divergence ? ` · ${esc(u.avisDifferents)}` : ''}</strong><ul>${avis}</ul>` : `<p>${esc(u.nonEtabli)}</p>`}${avis && J.ecartes ? `<p>${esc(u.avisEcartes)}${J.contraire ? ` ${esc(u.avisContraire)}` : ''}</p>` : ''}</div>`;
 }
+// Une réponse gardée sur l'appareil avant la correction : seule la ligne du degré est revue, à l'affichage ; la copie d'origine reste telle quelle. u : textes de l'Espace Imam.
+export const revoir = (texte, u) => String(texte || '').replace(/^(- \*\*[^\n]*?\*\* )([^\n]*)(\n- [^\n]*\(sunnah\.com\/([a-z]+:\w+)\))/gm, (tout, tete, degre, suite, ref) => {
+  const r = lire(ref); if (!r) return tout; const s = statut(ref, 'Al-Albani'); if (s !== 'A' && s !== 'B') return tete + u.degreInconnu + suite;
+  const notes = [s === 'B' && u.probable, reserve(ref) && u.reserve].filter(x => x && !degre.includes(x)); return tete + degre + (notes.length ? ` (${notes.join(' ; ')})` : '') + suite;
+});

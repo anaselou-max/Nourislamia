@@ -1,0 +1,5 @@
+// Lot figé avant la mesure (commit b683c83) ; le relevé du témoin (Dorar, par hdith.com) est gardé dans docs/science/biblio-01b2/donnees/temoin-du-lot.csv
+import test from 'node:test'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto'; import { readFileSync } from 'node:fs'; import { statut, reserve } from '../attributions-hadith.js';
+const brut = readFileSync(new URL('attributions/lot-01b2.json', import.meta.url), 'utf8'), L = JSON.parse(brut), T = new Map(readFileSync(new URL('../docs/science/biblio-01b2/donnees/temoin-du-lot.csv', import.meta.url), 'utf8').trim().split(/\r?\n/).slice(1).map(l => [l.split(',')[0], l]));
+test('le lot de contrôle est celui qui a été figé avant la mesure', () => assert.equal(createHash('sha256').update(brut).digest('hex').slice(0, 16), '0a2ef0a9b14f1072'));
+test('aucun jugement affiché comme certain n’est contredit par le témoin indépendant', () => { let n = 0; for (const x of L) if (statut(x.ref, 'Al-Albani') === 'A' && !reserve(x.ref)) { n++; assert.ok(!/sens contraire/.test(T.get(x.ref)), x.ref); } assert.equal(n, 100); });

@@ -1,0 +1,35 @@
+﻿reference,groupe,valeur_base,verdict_dorar,livre,numero_dans_ce_livre,ressemblance,constat,autres_livres
+abudawud:322,cas,Daif,"صحيح إلا قوله: ""إلى نصف الذراع"" فإنه شاذ",ضعيف أبي داود,322,1.0,même sens,"صحيح أبي داود : صحيح إلا قوله: ""إلى نصف الذراع"" فإنه شاذ"
+abudawud:1177,cas,Daif,"صحيح لكن قوله: ""ثلاث ركوعات"" شاذ",ضعيف أبي داود,1177,1.0,même sens,صحيح أبي داود : حسن
+abudawud:1526,cas,Daif,"صحيح دون قوله: ""إن الذي تدعونه..."" فهو منكر",ضعيف أبي داود,1526,1.0,même sens,صحيح أبي داود : صحيح ; صحيح الترغيب : صحيح لغيره
+abudawud:1794,cas,Daif,صحيح إلا النهي عن القران فهو شاذ,ضعيف أبي داود,1794,1.0,même sens,صحيح أبي داود : صحيح إلا النهي عن القران فهو شاذ
+abudawud:2851,cas,Daif,,,,,non trouvé,
+abudawud:3034,cas,Sahih Maqtu,ضعيف موقوف,ضعيف أبي داود,3034,0.83,sens contraire,
+abudawud:3274,cas,Daif,,,,,non trouvé,
+tirmidhi:887,cas,Sahih,صحيح,صحيح الترمذي,887,1.0,même sens,
+tirmidhi:1166,cas,Hasan,,,,,non trouvé,
+tirmidhi:1378,cas,Daif,,,,,non trouvé,
+tirmidhi:1881,cas,Sahih,,,,,non trouvé,
+tirmidhi:2070,cas,Daif Isnaad,إسناده ضعيف لكن صح مرفوعا دون قول قتادة: يأخذ ..,ضعيف الترمذي,2070,0.97,même sens,
+tirmidhi:2886,cas,Daif,"صحيح بلفظ: ""من حفظ عشر آيات""وهو بلفظ الكتاب شاذ:",صحيح الترمذي,2886,1.0,même sens,"ضعيف الترمذي : صحيح بلفظ: ""من حفظ عشر آيات"" ; ضعيف الجامع : ضعيف"
+tirmidhi:2952,cas,Daif,,,,,non trouvé,
+nasai:217,cas,Sahih Isnaad,,,,,non trouvé,
+nasai:879,cas,Daif,,,,,non trouvé,صحيح النسائي : صحيح ; صحيح النسائي : صحيح ; صحيح النسائي : صحيح
+nasai:1270,cas,Daif,,,,,non trouvé,صحيح النسائي : صحيح ; أصل صفة الصلاة : إسناده صحيح ; صحيح أبي داود : صحيح
+nasai:1343,cas,Daif,,,,,non trouvé,
+nasai:1457,cas,Hasan Sahih,,,,,non trouvé,صحيح النسائي : حسن صحيح [لغيره]
+nasai:1481,cas,Sahih,,,,,non trouvé,
+nasai:2265,cas,Sahih,,,,,non trouvé,صحيح النسائي : صحيح [لغيره] ; صحيح النسائي : صحيح [لغيره] ; صحيح النسائي : صحيح [لغيره]
+nasai:2715,cas,Shadh,,,,,non trouvé,
+nasai:2751,cas,Sahih,,,,,non trouvé,صحيح النسائي : صحيح ; صحيح النسائي : صحيح
+nasai:4092,cas,Sahih,,,,,non trouvé,
+nasai:4233,cas,Sahih,,,,,non trouvé,إرواء الغليل : إسناده حسن إن كان أسامة قد حفظه ففي حفظه ضعف
+nasai:4968,cas,Sahih,,,,,non trouvé,
+nasai:4970,cas,Sahih,,,,,non trouvé,
+ibnmajah:664,cas,Very Daif,ضعيف جداً,ضعيف ابن ماجه,130,1.0,même sens,هداية الرواة : إسناده ضعيف
+ibnmajah:1671,cas,Sahih,,,,,non trouvé,
+ibnmajah:2044,cas,Sahih,صحيح,صحيح ابن ماجه,1676,1.0,même sens,صحيح الجامع : صحيح
+ibnmajah:2156,cas,Sahih,صحيح,صحيح ابن ماجه,1763,1.0,même sens,صحيح الترمذي : صحيح
+ibnmajah:3340,cas,Mawdu,منكر الإسناد موضوع المتن,ضعيف ابن ماجه,664,1.0,même sens,
+ibnmajah:3660,cas,Daif,حسن,صحيح ابن ماجه,3/214,1.0,sens contraire,صحيح الجامع : صحيح ; السلسلة الصحيحة : إسناده حسن
+ibnmajah:3995,cas,Sahih,صحيح,صحيح ابن ماجه,3244,0.96,même sens,

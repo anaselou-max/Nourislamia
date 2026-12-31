@@ -9,7 +9,7 @@ const lire = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), J =
 const ALB = 'Al-Albani', ARN = 'Shuaib Al Arnaut', u = J('assets/livres/textes/fr.json'), esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 const bloc = (ref, l, R = {}) => A.bloc(ref, l, { u, esc, deuxPoints: ' : ', reserves: R });
 
-test('tirmidhi 1378 : la page dit صحيح, notre base dit Daif, rien n’est donc écrit sous le nom d’al-Albani', () => { assert.equal(A.statut('tirmidhi:1378', ALB), 'D'); assert.ok(!bloc('tirmidhi:1378', [[ALB, 'Daif']]).includes(ALB)); });
+test('tirmidhi 1378 : la page dit صحيح, notre base dit Daif, rien n’est donc écrit sous le nom d’al-Albani', () => { assert.equal(A.statut('tirmidhi:1378', ALB), 'D'); assert.ok(!bloc('tirmidhi:1378', [[ALB, 'Daif']]).includes(ALB)); assert.equal(A.statut('ibnmajah:3660', ALB), 'D', 'contredit par un second témoin'); });
 test('une page qui ne porte pas le nom d’al-Albani ne donne jamais une attribution certaine', () => { for (const n of [664, 1671, 2156, 3660]) assert.notEqual(A.statut('ibnmajah:' + n, ALB), 'A', String(n)); });
 test('une attribution probable le dit juste après le nom, avant le degré', () => { const h = bloc('ibnmajah:664', [[ALB, 'Daif']]); assert.ok(h.indexOf(u.avisProbable) > h.indexOf(ALB) && h.indexOf(u.avisProbable) < h.indexOf('Daif'), h); });
 test('un degré à réserve n’est jamais écrit seul : la réserve le touche, et le détail se déplie', () => {
@@ -45,4 +45,36 @@ test('aucune promesse excessive dans les textes communs, dans les 20 langues', (
   assert.deepEqual(Object.keys(MOTS).sort(), [...LANGUES].sort());
   for (const l of LANGUES) { const d = J(`langues/${l}.json`); for (const t of [d.status, d.catDetailDesc, d.hadithsSub, d.hadithsIntro, d.expFooter, d.catIntros.sira[1], d.catIntros.anbiya[1]]) assert.ok(!MOTS[l].test(t), l + ' ' + t); for (const k of ['status', 'hadithsSub']) assert.ok(d[k].includes('{n}'), l + k); }
   const i = lire('index.html'); assert.ok(!/réponses authentiques|82 sources authentiques/.test(i)); assert.ok(!/Sources authentiques/.test(lire('export.js'))); assert.ok(!/plus grand muhaddith/.test(lire('contenus/fr.json') + lire('contenus/fiches/fr.json')));
+});
+// Anciennes données de l'appareil
+const vieux = (ref, d) => `Texte.\n\n> \u2067«\u00a0نص\u00a0»\u2069\n\n- **Chaîne :** \u2067حدثنا\u2069\n- **Degré :** ${d}\n- **Référence :** Recueil, n° 1 (sunnah.com/${ref})\n\nSuite.`;
+test('une réponse gardée avant la correction ne montre plus l’ancien degré, et rien d’autre n’y change', () => {
+  const t = J('assets/imam/textes/fr.json'), d = 'authentique selon al-Albani', r = (ref, l = d) => A.revoir(vieux(ref, l), t);
+  assert.equal(r('nasai:3242'), vieux('nasai:3242', t.degreInconnu)); assert.equal(r('tirmidhi:356'), vieux('tirmidhi:356', `${d} (${t.reserve})`)); assert.equal(r('ibnmajah:664'), vieux('ibnmajah:664', `${d} (${t.probable})`));
+  for (const ref of ['bukhari:1', 'muslim:8a', 'abudawud:1']) assert.equal(r(ref), vieux(ref, d), ref); assert.equal(A.revoir(r('tirmidhi:356'), t), r('tirmidhi:356'), 'deux passages ne s’ajoutent pas'); assert.equal(A.revoir('Sans hadith.', t), 'Sans hadith.');
+  assert.match(lire('index.html'), /revoir\(/);
+});
+test('un prêche gardé avec l’ancien degré ne le montre plus, même hors connexion', async () => { const { lieu } = await import('../imam-document.js'), t = J('assets/imam/textes/fr.json'), l = lieu({ k: 'h', ref: 'nasai:3242', r: { i: 'nasai:3242', t: 'نص', c: '', r: ['', ''], g: [[ALB, 'Sahih']] } }, 'fr', t); assert.ok(l.includes(t.degreInconnu) && !l.includes('authentique')); });
+// Les quinze hadiths, dans les autres parcours
+test('recherche secondaire, réponse affichée, reprise d’une réponse, prêche : les quinze et les silences ne portent jamais un degré nu', async () => {
+  const Q = 'nasai:3242 ibnmajah:790 ibnmajah:1581 ibnmajah:1640 ibnmajah:3906 nasai:2626 nasai:3261 nasai:4281 tirmidhi:356 tirmidhi:765 tirmidhi:782 tirmidhi:966 tirmidhi:2326 tirmidhi:2331 tirmidhi:2849'.split(' ');
+  const { recueil, chercherHadiths, resoudre } = await import('../api/_imam.js'), { connus, poser } = await import('../api/_preuves.js'), { par, l } = await recueil(), t = J('assets/imam/textes/fr.json');
+  for (const k of Q) assert.ok(!(await chercherHadiths(par.get(k).t, 40, true)).some(h => h.i === k), k);
+  const { refs } = await resoudre(Q.map(ref => ({ k: 'h', ref })), 'fr'), { degre } = await import('../imam-document.js');
+  for (const k of Q) { const d = degre(refs['h:' + k] || par.get(k), t); assert.ok(d === t.degreInconnu || d.includes(t.reserve), k + ' ' + d); }
+  for (const lang of ['fr', 'ar', 'ur', 'en']) {
+    const p = poser(await connus(Q.map(k => `[[h:${k}]]`).join(' ')), lang), rendu = await p.ajouter(Q.map(k => `[[h:${k}]]\n\n`).join('') + 'Fin.\n') + await p.finir(), u = J(`assets/imam/textes/${lang}.json`), lignes = rendu.split('\n').filter((x, i, a) => /sunnah\.com/.test(a[i + 1] || ''));
+    assert.equal(lignes.length, 15, lang); for (const x of lignes) assert.ok(x.includes(u.degreInconnu) || x.includes(u.reserve), x);
+  }
+  for (const h of l) if (/^(abudawud|tirmidhi|nasai|ibnmajah)/.test(h.i) && !A.jugements(h.i, h.g || []).avis.some(a => a.nom === ALB)) assert.ok(h.m, h.i);
+});
+test('réécrire une partie d’un ancien prêche ne redonne pas à l’IA un des quinze hadiths, et elle ne peut pas le reposer', async () => {
+  const { default: imam } = await import('../api/imam.js'), avant = globalThis.fetch, env = { ...process.env }; for (const k of Object.keys(process.env)) if (/SUPABASE/.test(k)) delete process.env[k]; process.env.ANTHROPIC_API_KEY = 'simulee';
+  const recus = [], sorti = []; globalThis.fetch = async (u, o) => { const c = JSON.parse(o.body); recus.push(o.body); const texte = c.output_config?.format ? JSON.stringify({ titre: 'Le jeûne', angle: 'x', hadiths: ['صيام رمضان', 'الصوم جنة'], versets: ['2:183', '2:185'] }) : '@preuves\nVoici.\n[[h:nasai:3242]]\n= Sens.\nFin.\n';
+    return new Response([{ type: 'content_block_delta', delta: { type: 'text_delta', text: texte } }, { type: 'message_delta', delta: { stop_reason: 'end_turn' } }].map(e => `data: ${JSON.stringify(e)}\n\n`).join(''), { status: 200 }); };
+  const res = { statusCode: 0, headersSent: false, on() {}, setHeader() {}, status(s) { this.statusCode = s; return this; }, json(x) { sorti.push(JSON.stringify(x)); return this; }, write(x) { this.headersSent = true; sorti.push(x); }, end() {} };
+  try {
+    await imam({ method: 'POST', headers: { 'content-type': 'application/json', origin: 'https://nimax-eight.vercel.app', host: 'nimax-eight.vercel.app', 'x-real-ip': '10.9.8.7' }, socket: {}, body: { action: 'reprendre', lang: 'fr', partie: 'preuves', souhait: 'court', preche: { lang: 'fr', titre: 'Essai', sujet: 'jeûne', public: 'tous', contexte: '', duree: 15, rythme: 'normal', date: '2026-12-31', corps: { preuves: [{ k: 'h', ref: 'nasai:3242', sens: 'Sens gardé.' }], lecons: [{ k: 'h', ref: 'tirmidhi:356', sens: 'Autre sens.' }] } } } }, res);
+  } finally { globalThis.fetch = avant; process.env = env; }
+  assert.ok(recus.length >= 2, sorti.join('')); for (const k of ['nasai:3242', 'tirmidhi:356', 'Sens gardé', 'Autre sens']) assert.ok(!recus.join('').includes(k), k); assert.ok(!sorti.join('').includes('nasai:3242')); assert.ok(sorti.join('').includes('"fin":1'), sorti.join('').slice(0, 300));
 });

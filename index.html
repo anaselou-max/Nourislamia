@@ -898,8 +898,9 @@ function rouvrir(q){
   if(!enChat&&POSEES.has(q)&&msgs.childElementCount){ showMsgs(q,true); scrollBot(); return true; }      // restée ouverte derrière l'accueil, même en cours d'écriture
   const x=reponses().find(r=>r.q===q); if(!x||APP.busy||!N.connue(x.l)) return false;
   viderChat(); addUser(q);
-  const d=addAI({...x,tr:x.tr||{},ancienne:true}); ecrireBulle(d);
-  APP.hist=[{role:'user',content:q},{role:'assistant',content:x.r}];
+  const b={...x,tr:{...x.tr},ancienne:true}, d=addAI(b); APP.hist=[{role:'user',content:q},{role:'assistant',content:x.r}]; const dite=APP.hist[1];
+  // Un degré revu depuis ne revient pas avec une ancienne réponse : la ligne est corrigée à l'affichage
+  (/sunnah\.com\/(?!bukhari|muslim)/.test(x.r)?import('./attributions-hadith.js').then(async m=>{ const u=async l=>(await fetch(N.chemin(`assets/imam/textes/${N.disponible('imam',l)}.json`))).json(); b.r=dite.content=m.revoir(x.r,await u(x.l)); for(const l of Object.keys(b.tr)) b.tr[l]=m.revoir(b.tr[l],await u(l)); }).catch(()=>{}):Promise.resolve()).then(()=>ecrireBulle(d));
   requestAnimationFrame(()=>{msgsWrap.scrollTop=0});
   return true;
 }
