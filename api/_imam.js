@@ -33,10 +33,12 @@ const coran = unefois(async () => {
   return { ix, textes, debuts, plat: textes.map((t, i) => (debuts.includes(i) ? '|' : '') + os(t[0])).join('') };      // les versets d'une sourate se suivent : une citation peut passer de l'un à l'autre
 });
 // L'édition publiée de la langue ; sinon la première langue de secours qui en a une, et le document le dit
+export const mushaf = coran;
 export const editionDe = l => [N.LANGUES[l].coran, ...N.LANGUES[l].secours, 'en'].find(x => x && N.LANGUES[x]?.coran === x);
 const edition = new Map();
 // Un fichier contient des pages, une page contient ses versets : « sens » ou [« sens », « note »]
 const sens = l => { if (!edition.has(l)) edition.set(l, Promise.all(Array.from({ length: 31 }, (_, i) => lire(`assets/coran/${l}/${deux(i + 1)}.json`))).then(f => { const t = f.flat().flatMap(p => p); if (t.length !== 6236) throw new Error('édition incomplète : ' + l); return t; }).catch(e => { edition.delete(l); throw e; })); return edition.get(l); };
+export const sensDe = l => sens(l);
 const RANG = { ar: 0, fr: 2, en: 3, es: 4, pt: 5 };
 async function nomSourate(s, l) {
   const { ix } = await coran(), n = ix.sourates[s - 1].n; if (l === 'ar') return n[0]; if (l in RANG) return n[1];

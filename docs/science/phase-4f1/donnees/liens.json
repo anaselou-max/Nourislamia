@@ -1,0 +1,40 @@
+{
+ "note": "Relevé par programme. Un lien dit qu’un livre cite l’autre verset à cet endroit ; il ne dit pas pourquoi au-delà des mots du livre.",
+ "livres": {
+  "muyassar": {
+   "suites": 960,
+   "renvois": 0
+  },
+  "sadi": {
+   "suites": 0,
+   "renvois": 1257
+  },
+  "ibnkathir": {
+   "suites": 193,
+   "renvois": 6716
+  },
+  "baghawi": {
+   "suites": 3150,
+   "renvois": 648
+  },
+  "tabari": {
+   "suites": 1881,
+   "renvois": 3121
+  }
+ },
+ "versets_relies_au_precedent": 3952,
+ "renvois": 11742,
+ "types": {
+  "renvoi": 4811,
+  "comparaison": 3933,
+  "cité": 2778,
+  "abrogation": 103,
+  "condition": 8,
+  "explication": 77,
+  "restriction": 8,
+  "exception": 24
+ },
+ "paires": 10038,
+ "paires_deux_livres": 1063,
+ "versets_avec_renvoi": 3643
+}

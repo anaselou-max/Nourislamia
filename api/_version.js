@@ -23,3 +23,5 @@ export const controle4d4 = () => controle4d3() && process.env.NOUR_CONTROLE !== 
 export const preuves4d4 = () => hors() && process.env.NOUR_PREUVES === '1';
 // L'auditeur des preuves (_auditeur.js), avant l'écriture. NOUR_AUDIT=local : programme seul, gratuit. NOUR_AUDIT=ia : un appel de plus, seulement pour une question à risque. Éteint partout sans ce réglage.
 export const audit4d4 = () => (hors() && ['local', 'ia'].includes(process.env.NOUR_AUDIT) ? process.env.NOUR_AUDIT : '');
+// Phase IA 4F.1, éteint partout. NOUR_CORAN=1 : le mushaf est cherché directement, les citations du lecteur sont comparées au texte, et un dossier coranique à part est remis à l'IA (_coran.js). Sans ce réglage, rien ne change.
+export const coran4f1 = () => hors() && process.env.NOUR_CORAN === '1';

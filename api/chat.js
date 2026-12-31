@@ -13,7 +13,7 @@ import { analyser, decouper, retirer, publier, reporter, verifier } from './_ver
 import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
 import { phase2, planifie, planComplet, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
-import { controle4c, contexteCible, selection4d, audit4d4 } from './_version.js';
+import { controle4c, contexteCible, selection4d, audit4d4, coran4f1 } from './_version.js';
 import { commentaires, trieur } from './_selection.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000, DELAI = 240000;
@@ -66,7 +66,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire,
   sujet = sujetSensible(question, trouves.plan?.sensible); if (large && !simple) s.limites.appels = NIVEAUX[s.niveau = niveauDe({ question, sensible: sujet, plan: trouves.plan })].appels + (complet ? 1 : 0);
   if (planFixe) s.limites.appels -= 2;      // comparaison de deux réglages sur le même plan : ses deux appels ont déjà été faits, ils ne donnent pas droit à deux appels de plus
   dire('sources');
-  let D = null, hadiths = trouves.hadiths; const plan = trouves.plan || {};
+  let D = null, coran = null, hadiths = trouves.hadiths; const plan = trouves.plan || {};
   const P = await s.etape('sources', async () => {
     laisserPasser(req); const versets = large ? await versetsAOuvrir(trouves.versets, plan.recherches) : [...trouves.versets], M = large && await import('./_moteur.js'), requetes = [...(plan.recherches || []), ...(plan.sous_questions || []).flatMap(q => q.recherches || [])];
     const lus = await passages(versets, lang, large ? { requetes, strict: true } : {}).catch(e => { console.error('[chat] livres', e.message); s.absents.push('tafsirs'); return new Map(); });
@@ -76,10 +76,12 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire,
       // L'auditeur des preuves (4D.4), éteint sans NOUR_AUDIT. Il lit les passages, jamais une réponse. En panne, l'écriture se fait sans lui.
       if (audit4d4() && D.etude) { const mode = audit4d4(), A = await import('./_auditeur.js').then(A => A.audit({ question, etude: D.etude, sous: D.sous, passages: D.passages }, { mode, sensible: sujet, appeler: (corps, schema) => { s.limites.appels++; return structure(corps, schema, signal, 'audit'); } })).catch(e => { if (signal.aborted || e.budget) throw e; console.error('[chat] audit', e.message); s.absents.push('audit'); return null; }); if (A) { if (A.panne) s.absents.push('audit'); D.audit = A; D.fiches = A.fiches; } }
       D.texte = M.dossier(D) + (D.passages.size ? '\n\n' + M.REGLES : ''); D.bilan = M.bilan; } }
+    // Le dossier coranique (4F.1), éteint sans NOUR_CORAN. Il s'ajoute à part : aucun hadith, aucun passage n'est retiré pour lui. En panne, l'écriture se fait sans lui.
+    if (coran4f1()) await import('./_coran.js').then(async C => { coran = await C.preuvesCoran({ question, plan, versets: trouves.versets, lang }); coran.texte = await C.dossierCoran(coran, lang); }).catch(e => { coran = null; console.error('[chat] coran', e.message); s.absents.push('coran'); });
     return P;
   });
   const transmis = [...hadiths.keys(), ...P.keys()]; s.sources_trouvees = transmis.length;
-  const system = await consignes('chat', lang, { rubrique, hadiths: fiches(hadiths), livres: fichesLivres(P), sensible: blocSensible(sujet, D ? D.demandes : plan.precisions), dossier: D?.texte || '' });
+  const system = await consignes('chat', lang, { rubrique, hadiths: fiches(hadiths), livres: fichesLivres(P), sensible: blocSensible(sujet, D ? D.demandes : plan.precisions), dossier: [D?.texte, coran?.texte].filter(Boolean).join('\n\n') });
   dire('preparation');
   const ecrire = async (messages, role) => {
     const { texte, motif } = await entier(await ia({ system, messages }, signal, role)); if (motif === 'refusal') return '';
@@ -96,7 +98,7 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire,
   const manque = await sansPreuve(fin, filtre.pose, lang); if (manque) fin += '\n\n' + manque;
   Object.assign(s, { sources_citees: filtre.pose.size, statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, abstention: V.abstention });
   const suivi = D ? D.bilan(D, filtre.pose, V.statuts, { ...V, sensible: sujet }) : null;
-  if (s.plafond) s.trace = { moteur: suivi, ...(D?.audit && { audit: { ...D.audit, fiches: Object.fromEntries(D.audit.fiches) } }), dossier: D?.texte || '', absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, degres: V.degres, manques: V.manques, defauts: V.defauts, graves: V.graves, ciblee: V.ciblee, ecarts: V.ecarts, essentiel: V.essentiel, regles: V.regles, coherence: V.coherence, registre: V.analyse ? registre(V.analyse, { question_id: 'q', corpus: process.env.NOUR_ESSAI || '', modele: s.appels.at(-1)?.modele || '', sous: (D?.sous || []).map(x => ({ id: String(x.id), refs: x.preuves.map(k => (k.startsWith('h:') ? k : 'p:' + k.replace('/', ':'))) })) }) : [], consignes: system.length };
+  if (s.plafond) s.trace = { moteur: suivi, ...(D?.audit && { audit: { ...D.audit, fiches: Object.fromEntries(D.audit.fiches) } }), dossier: D?.texte || '', ...(coran && { coran: { citation: coran.citation, versets: coran.versets.map(({ ref, nature, portes }) => ({ ref, nature, portes })), contexte: coran.contexte.map(x => x.ref), complement: coran.complement.map(x => x.ref), dossier: coran.texte } }), absents: s.absents, plan: trouves.plan, transmis, hadiths_trouves: [...trouves.hadiths.keys()], passages: Object.fromEntries([...P].map(([k, p]) => [k, { role: p.role || 'tafsir', entier: p.entier ?? !p.coupe, t: p.t }])), sensible: sujet, brut, brouillons: V.brouillons, retenu: V.texte, fiches: V.fiches, degres: V.degres, manques: V.manques, defauts: V.defauts, graves: V.graves, ciblee: V.ciblee, ecarts: V.ecarts, essentiel: V.essentiel, regles: V.regles, coherence: V.coherence, registre: V.analyse ? registre(V.analyse, { question_id: 'q', corpus: process.env.NOUR_ESSAI || '', modele: s.appels.at(-1)?.modele || '', sous: (D?.sous || []).map(x => ({ id: String(x.id), refs: x.preuves.map(k => (k.startsWith('h:') ? k : 'p:' + k.replace('/', ':'))) })) }) : [], consignes: system.length };
   return { texte: fin, preuves: { transmis, cites: [...filtre.pose], statuts: V.statuts, corrections: V.corrections, retirees: V.retirees, ...(suivi && { points: suivi.sous.map(({ id, final }) => ({ id, final })) }) }, controle: V };
 }
 

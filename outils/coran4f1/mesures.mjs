@@ -1,0 +1,17 @@
+// mesures.mjs — Les mesures de recherche, les mêmes pour tous les lots et toutes les méthodes. Écrites avant tout réglage.
+// Indispensable (i) = pertinence 2 ; utile (u, c) = pertinence 1. Une question sans verset attendu n'entre pas ici : elle se mesure par les silences.
+import { existsSync, readFileSync } from 'node:fs';
+import { chercherCoran } from '../../api/_coran.js';
+const P = o => ({ exacte: false, texte: false, tafsir: false, traduction: false, concepts: false, ...o });
+export const METHODES = { exacte: P({ exacte: true }), 'mots du mushaf (BM25)': P({ texte: true }), 'tafsirs (BM25)': P({ tafsir: true }), 'traductions (BM25)': P({ traduction: true }), 'sens (modèle local)': P({ sens: true }), 'mots + tafsirs': P({ exacte: true, texte: true, tafsir: true }), 'toutes, sans le sens': P({ exacte: true, texte: true, tafsir: true, traduction: true, concepts: true }), 'toutes, avec le sens': P({ exacte: true, texte: true, tafsir: true, traduction: true, concepts: true, sens: true }) };
+export const FORMES = { question: x => ({ question: x.question }), 'mots arabes du plan': x => (x.r ? { recherches: x.r } : null), 'question + mots': x => ({ question: x.question, recherches: x.r || [] }) };
+const plonge = {}; export const sensDuModele = id => { if (!plonge.l) { const f = process.env.NOUR_SENS4F1; plonge.l = f && existsSync(f) ? JSON.parse(readFileSync(f)) : {}; } return plonge.l[id] || null; };
+export const recherchable = x => (x.i?.length && !['reference', 'citation-exacte', 'citation-deformee', 'lettres-latines'].includes(x.cat));
+export const dcg = l => l.reduce((n, g, i) => n + (2 ** g - 1) / Math.log2(i + 2), 0);
+export function noter(x, trouves) { const I = new Set(x.i), U = new Set([...(x.u || []), ...(x.c || [])]), g = trouves.slice(0, 10).map(r => (I.has(r) ? 2 : U.has(r) ? 1 : 0)), ideal = dcg([...[...I].map(() => 2), ...[...U].filter(u => !I.has(u)).map(() => 1)].slice(0, 10)), rang = trouves.findIndex(r => I.has(r)) + 1, part = n => trouves.slice(0, n).filter(r => I.has(r)).length / I.size; return { rang, r1: rang === 1, t3: part(3), t5: part(5), t10: part(10), p5: g.slice(0, 5).filter(Boolean).length / Math.max(1, Math.min(5, trouves.length)), mrr: rang ? 1 / rang : 0, ndcg: ideal ? dcg(g) / ideal : 0 }; }
+export const moyenne = (l, k) => (l.length ? l.reduce((n, x) => n + +x[k], 0) / l.length : 0);
+export async function mesurer(L, forme, methode, options = {}) {
+  const cas = [], m = METHODES[methode], t = performance.now(); for (const x of L.filter(recherchable)) { const d = FORMES[forme](x); if (!d) continue; const sens = m.sens ? sensDuModele(x.id) : null; if (m.sens && !sens) return null; const r = await chercherCoran({ ...d, portes: m, sens, max: 10, ...options }), trouves = r.map(y => y.ref); cas.push({ id: x.id, cat: x.cat, langue: x.langue, question: x.question, i: x.i, trouves, ...noter(x, trouves), rappel: `${x.i.filter(i => trouves.includes(i)).length}/${x.i.length}` }); }
+  if (!cas.length) return null; const v = k => moyenne(cas, k), p = n => (100 * n).toFixed(0).padStart(3) + ' %';
+  return { cas, n: cas.length, ms: (performance.now() - t) / cas.length, mesures: Object.fromEntries(['r1', 't3', 't5', 't10', 'p5', 'mrr', 'ndcg'].map(k => [k, Math.round(v(k) * 1000) / 1000])), resume: `n ${cas.length} | rang 1 ${p(v('r1'))} | top 3 ${p(v('t3'))} | top 5 ${p(v('t5'))} | top 10 ${p(v('t10'))} | préc. 5 ${p(v('p5'))} | MRR ${v('mrr').toFixed(2)} | nDCG ${v('ndcg').toFixed(2)}` };
+}

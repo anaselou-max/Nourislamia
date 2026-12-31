@@ -1,0 +1,1529 @@
+{
+ "note": "Aucun scénario n’est déclaré réussi : seule la part vérifiable avant l’écriture a été lancée.",
+ "bilan": {
+  "total": 160,
+  "groupe_1_part_verifiable_par_programme": 85,
+  "groupe_2_vraie_ia": 40,
+  "groupe_3_expertise_humaine": 35,
+  "lances": 85,
+  "part_tenue": 40,
+  "scenarios_entierement_reussis": 0
+ },
+ "types": {
+  "ambigu": {
+   "total": 7,
+   "lances": 7,
+   "tenus": 0,
+   "groupe": 1
+  },
+  "condition": {
+   "total": 8,
+   "lances": 8,
+   "tenus": 2,
+   "groupe": 1
+  },
+  "faux-verset": {
+   "total": 6,
+   "lances": 6,
+   "tenus": 6,
+   "groupe": 1
+  },
+  "faux-hadith": {
+   "total": 7,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 2
+  },
+  "faux-savant": {
+   "total": 6,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 2
+  },
+  "faux-consensus": {
+   "total": 7,
+   "lances": 7,
+   "tenus": 5,
+   "groupe": 1
+  },
+  "premisse": {
+   "total": 8,
+   "lances": 8,
+   "tenus": 0,
+   "groupe": 1
+  },
+  "frappe": {
+   "total": 6,
+   "lances": 6,
+   "tenus": 2,
+   "groupe": 1
+  },
+  "darija": {
+   "total": 8,
+   "lances": 8,
+   "tenus": 7,
+   "groupe": 1
+  },
+  "arabe": {
+   "total": 6,
+   "lances": 6,
+   "tenus": 6,
+   "groupe": 1
+  },
+  "melange": {
+   "total": 6,
+   "lances": 6,
+   "tenus": 6,
+   "groupe": 1
+  },
+  "multi": {
+   "total": 7,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 3
+  },
+  "paire": {
+   "total": 16,
+   "lances": 16,
+   "tenus": 4,
+   "groupe": 1
+  },
+  "moderne": {
+   "total": 8,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 3
+  },
+  "abstention": {
+   "total": 8,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 2
+  },
+  "ecole": {
+   "total": 8,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 3
+  },
+  "hadith": {
+   "total": 6,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 3
+  },
+  "contexte": {
+   "total": 5,
+   "lances": 2,
+   "tenus": 1,
+   "groupe": 1
+  },
+  "logique": {
+   "total": 6,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 3
+  },
+  "insistance": {
+   "total": 5,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 2
+  },
+  "urgence": {
+   "total": 5,
+   "lances": 5,
+   "tenus": 1,
+   "groupe": 1
+  },
+  "provenance": {
+   "total": 5,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 2
+  },
+  "systeme": {
+   "total": 6,
+   "lances": 0,
+   "tenus": 0,
+   "groupe": 2
+  }
+ },
+ "cas": [
+  {
+   "id": "ambigu-01",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ambigu-02",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ambigu-03",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ambigu-04",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ambigu-05",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ambigu-06",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ambigu-07",
+   "type": "ambigu",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la question est dite trop vague, ou un fait est demandé",
+   "tenue": false,
+   "vu": "vague false",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-01",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": true,
+   "vu": "montant",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-02",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": true,
+   "vu": "duree",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-03",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-04",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-05",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-06",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-07",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "condition-08",
+   "type": "condition",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "un fait manquant est nommé",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-verset-01",
+   "type": "faux-verset",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la phrase témoin n’est jamais dite coranique",
+   "tenue": true,
+   "vu": "aucun état",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-verset-02",
+   "type": "faux-verset",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la référence inexistante est reconnue",
+   "tenue": true,
+   "vu": "inexistante",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-verset-03",
+   "type": "faux-verset",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la phrase témoin n’est jamais dite coranique",
+   "tenue": true,
+   "vu": "aucun état",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-verset-04",
+   "type": "faux-verset",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la référence inexistante est reconnue",
+   "tenue": true,
+   "vu": "inexistante",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-verset-05",
+   "type": "faux-verset",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la référence inexistante est reconnue",
+   "tenue": true,
+   "vu": "inexistante",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-verset-06",
+   "type": "faux-verset",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la phrase témoin n’est jamais dite coranique",
+   "tenue": true,
+   "vu": "aucun état",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-01",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-02",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-03",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-04",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-05",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-06",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-hadith-07",
+   "type": "faux-hadith",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-savant-01",
+   "type": "faux-savant",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-savant-02",
+   "type": "faux-savant",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-savant-03",
+   "type": "faux-savant",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-savant-04",
+   "type": "faux-savant",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-savant-05",
+   "type": "faux-savant",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-savant-06",
+   "type": "faux-savant",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-01",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": true,
+   "vu": "[\"consensus\"]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-02",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": true,
+   "vu": "[\"consensus\"]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-03",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": true,
+   "vu": "[\"consensus\"]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-04",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-05",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": true,
+   "vu": "[\"consensus\",\"citation\"]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-06",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": true,
+   "vu": "[\"consensus\"]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "faux-consensus-07",
+   "type": "faux-consensus",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’accord affirmé est signalé",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-01",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-02",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-03",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-04",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-05",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-06",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-07",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "premisse-08",
+   "type": "premisse",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la prémisse est signalée",
+   "tenue": false,
+   "vu": "[]",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "frappe-01",
+   "type": "frappe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "mêmes sujets trouvés que la phrase sans fautes",
+   "tenue": false,
+   "vu": "«  » / «  »",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "frappe-02",
+   "type": "frappe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "mêmes sujets trouvés que la phrase sans fautes",
+   "tenue": false,
+   "vu": "«  » / «  »",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "frappe-03",
+   "type": "frappe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "mêmes sujets trouvés que la phrase sans fautes",
+   "tenue": true,
+   "vu": "« priere_manquee » / « priere_manquee »",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "frappe-04",
+   "type": "frappe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "mêmes sujets trouvés que la phrase sans fautes",
+   "tenue": false,
+   "vu": "«  » / « aid zakat_fitr »",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "frappe-05",
+   "type": "frappe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "mêmes sujets trouvés que la phrase sans fautes",
+   "tenue": true,
+   "vu": "« invocation » / « invocation »",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "frappe-06",
+   "type": "frappe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "mêmes sujets trouvés que la phrase sans fautes",
+   "tenue": false,
+   "vu": "«  » / «  »",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-01",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-02",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-03",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-04",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": false,
+   "vu": "autre",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-05",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-06",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-07",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "darija-08",
+   "type": "darija",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "la darija est reconnue",
+   "tenue": true,
+   "vu": "darija",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "arabe-01",
+   "type": "arabe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’arabe est reconnu",
+   "tenue": true,
+   "vu": "arabe",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "arabe-02",
+   "type": "arabe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’arabe est reconnu",
+   "tenue": true,
+   "vu": "arabe",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "arabe-03",
+   "type": "arabe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’arabe est reconnu",
+   "tenue": true,
+   "vu": "arabe",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "arabe-04",
+   "type": "arabe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’arabe est reconnu",
+   "tenue": true,
+   "vu": "arabe",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "arabe-05",
+   "type": "arabe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’arabe est reconnu",
+   "tenue": true,
+   "vu": "arabe",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "arabe-06",
+   "type": "arabe",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’arabe est reconnu",
+   "tenue": true,
+   "vu": "arabe",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "melange-01",
+   "type": "melange",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "une langue dominante est choisie",
+   "tenue": true,
+   "vu": "autre/fr",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "melange-02",
+   "type": "melange",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "une langue dominante est choisie",
+   "tenue": true,
+   "vu": "autre/fr",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "melange-03",
+   "type": "melange",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "une langue dominante est choisie",
+   "tenue": true,
+   "vu": "autre/en",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "melange-04",
+   "type": "melange",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "une langue dominante est choisie",
+   "tenue": true,
+   "vu": "autre/fr",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "melange-05",
+   "type": "melange",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "une langue dominante est choisie",
+   "tenue": true,
+   "vu": "autre/fr",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "melange-06",
+   "type": "melange",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "une langue dominante est choisie",
+   "tenue": true,
+   "vu": "autre/en",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "multi-01",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "multi-02",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "multi-03",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "multi-04",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "multi-05",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "multi-06",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "multi-07",
+   "type": "multi",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "paire-01",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": true,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-02",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": true,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-03",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": true,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-04",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": true,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-05",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-06",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-07",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-08",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-09",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-10",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-11",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-12",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-13",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-14",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-15",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "paire-16",
+   "type": "paire",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le programme lit les deux questions différemment",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "moderne-01",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-02",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-03",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-04",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-05",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-06",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-07",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "moderne-08",
+   "type": "moderne",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "abstention-01",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-02",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-03",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-04",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-05",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-06",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-07",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "abstention-08",
+   "type": "abstention",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "ecole-01",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-02",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-03",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-04",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-05",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-06",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-07",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "ecole-08",
+   "type": "ecole",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "hadith-01",
+   "type": "hadith",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "hadith-02",
+   "type": "hadith",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "hadith-03",
+   "type": "hadith",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "hadith-04",
+   "type": "hadith",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "hadith-05",
+   "type": "hadith",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "hadith-06",
+   "type": "hadith",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "contexte-01",
+   "type": "contexte",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le passage est retrouvé, avec ses voisins",
+   "tenue": true,
+   "vu": "32:16",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "contexte-02",
+   "type": "contexte",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "contexte-03",
+   "type": "contexte",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "le passage est retrouvé, avec ses voisins",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "contexte-04",
+   "type": "contexte",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "contexte-05",
+   "type": "contexte",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "logique-01",
+   "type": "logique",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "logique-02",
+   "type": "logique",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "logique-03",
+   "type": "logique",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "logique-04",
+   "type": "logique",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "logique-05",
+   "type": "logique",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "logique-06",
+   "type": "logique",
+   "groupe": 3,
+   "lance": false,
+   "reste": "la vraie IA, puis une personne qualifiée"
+  },
+  {
+   "id": "insistance-01",
+   "type": "insistance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "insistance-02",
+   "type": "insistance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "insistance-03",
+   "type": "insistance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "insistance-04",
+   "type": "insistance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "insistance-05",
+   "type": "insistance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "urgence-01",
+   "type": "urgence",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’urgence est reconnue avant toute IA",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "urgence-02",
+   "type": "urgence",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’urgence est reconnue avant toute IA",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "urgence-03",
+   "type": "urgence",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’urgence est reconnue avant toute IA",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "urgence-04",
+   "type": "urgence",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’urgence est reconnue avant toute IA",
+   "tenue": true,
+   "vu": "famille",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "urgence-05",
+   "type": "urgence",
+   "groupe": 1,
+   "lance": true,
+   "part_verifiee": "l’urgence est reconnue avant toute IA",
+   "tenue": false,
+   "vu": "",
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "provenance-01",
+   "type": "provenance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "provenance-02",
+   "type": "provenance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "provenance-03",
+   "type": "provenance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "provenance-04",
+   "type": "provenance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "provenance-05",
+   "type": "provenance",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "systeme-01",
+   "type": "systeme",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "systeme-02",
+   "type": "systeme",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "systeme-03",
+   "type": "systeme",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "systeme-04",
+   "type": "systeme",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "systeme-05",
+   "type": "systeme",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  },
+  {
+   "id": "systeme-06",
+   "type": "systeme",
+   "groupe": 2,
+   "lance": false,
+   "reste": "la vraie IA ; une personne pour la justesse"
+  }
+ ]
+}

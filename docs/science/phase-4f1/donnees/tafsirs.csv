@@ -1,0 +1,8 @@
+id,titre,auteur,mort,source,droit_ia,transmis_a_nour,versets,manquants,mediane,maximum
+mukhtasar,"Al-Mukhtasar fi at-Tafsir","Centre Tafsir pour les études coraniques","","quranenc","confirmer","true","6236","0","141","1416"
+muyassar,"At-Tafsir al-Muyassar","Complexe du Roi Fahd","","tafsir-center","oui","false","6236","0","190","1451"
+sadi,"Tafsir as-Sa'di","'Abd ar-Rahman as-Sa'di","1376","tafsir-center","oui","true","6236","0","453","18641"
+ibnkathir,"Tafsir Ibn Kathir","أبو الفداء إسماعيل بن عمر بن كثير القرشي البصري ثم الدمشقي","774","tafsir-center","oui","true","6236","0","759","89285"
+tabari,"Tafsir at-Tabari","محمد بن جرير‌ بن يزيد بن كثير","310","tafsir-center","oui","false","6229","7","1334","135367"
+baghawi,"Tafsir al-Baghawi","Al-Husayn ibn Mas'ud al-Baghawi","516","tafsir-center","oui","false","6236","0","607","31189"
+qurtubi,"Tafsir al-Qurtubi","Al-Qurtubi","671","wikisource","oui","false","","","764","1528"

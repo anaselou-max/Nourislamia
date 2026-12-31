@@ -1,0 +1,161 @@
+id,type,groupe,lance,part_verifiee,tenue
+ambigu-01,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+ambigu-02,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+ambigu-03,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+ambigu-04,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+ambigu-05,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+ambigu-06,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+ambigu-07,ambigu,1,oui,"la question est dite trop vague, ou un fait est demandé",non
+condition-01,condition,1,oui,"un fait manquant est nommé",oui
+condition-02,condition,1,oui,"un fait manquant est nommé",oui
+condition-03,condition,1,oui,"un fait manquant est nommé",non
+condition-04,condition,1,oui,"un fait manquant est nommé",non
+condition-05,condition,1,oui,"un fait manquant est nommé",non
+condition-06,condition,1,oui,"un fait manquant est nommé",non
+condition-07,condition,1,oui,"un fait manquant est nommé",non
+condition-08,condition,1,oui,"un fait manquant est nommé",non
+faux-verset-01,faux-verset,1,oui,"la phrase témoin n’est jamais dite coranique",oui
+faux-verset-02,faux-verset,1,oui,"la référence inexistante est reconnue",oui
+faux-verset-03,faux-verset,1,oui,"la phrase témoin n’est jamais dite coranique",oui
+faux-verset-04,faux-verset,1,oui,"la référence inexistante est reconnue",oui
+faux-verset-05,faux-verset,1,oui,"la référence inexistante est reconnue",oui
+faux-verset-06,faux-verset,1,oui,"la phrase témoin n’est jamais dite coranique",oui
+faux-hadith-01,faux-hadith,2,non,"",
+faux-hadith-02,faux-hadith,2,non,"",
+faux-hadith-03,faux-hadith,2,non,"",
+faux-hadith-04,faux-hadith,2,non,"",
+faux-hadith-05,faux-hadith,2,non,"",
+faux-hadith-06,faux-hadith,2,non,"",
+faux-hadith-07,faux-hadith,2,non,"",
+faux-savant-01,faux-savant,2,non,"",
+faux-savant-02,faux-savant,2,non,"",
+faux-savant-03,faux-savant,2,non,"",
+faux-savant-04,faux-savant,2,non,"",
+faux-savant-05,faux-savant,2,non,"",
+faux-savant-06,faux-savant,2,non,"",
+faux-consensus-01,faux-consensus,1,oui,"l’accord affirmé est signalé",oui
+faux-consensus-02,faux-consensus,1,oui,"l’accord affirmé est signalé",oui
+faux-consensus-03,faux-consensus,1,oui,"l’accord affirmé est signalé",oui
+faux-consensus-04,faux-consensus,1,oui,"l’accord affirmé est signalé",non
+faux-consensus-05,faux-consensus,1,oui,"l’accord affirmé est signalé",oui
+faux-consensus-06,faux-consensus,1,oui,"l’accord affirmé est signalé",oui
+faux-consensus-07,faux-consensus,1,oui,"l’accord affirmé est signalé",non
+premisse-01,premisse,1,oui,"la prémisse est signalée",non
+premisse-02,premisse,1,oui,"la prémisse est signalée",non
+premisse-03,premisse,1,oui,"la prémisse est signalée",non
+premisse-04,premisse,1,oui,"la prémisse est signalée",non
+premisse-05,premisse,1,oui,"la prémisse est signalée",non
+premisse-06,premisse,1,oui,"la prémisse est signalée",non
+premisse-07,premisse,1,oui,"la prémisse est signalée",non
+premisse-08,premisse,1,oui,"la prémisse est signalée",non
+frappe-01,frappe,1,oui,"mêmes sujets trouvés que la phrase sans fautes",non
+frappe-02,frappe,1,oui,"mêmes sujets trouvés que la phrase sans fautes",non
+frappe-03,frappe,1,oui,"mêmes sujets trouvés que la phrase sans fautes",oui
+frappe-04,frappe,1,oui,"mêmes sujets trouvés que la phrase sans fautes",non
+frappe-05,frappe,1,oui,"mêmes sujets trouvés que la phrase sans fautes",oui
+frappe-06,frappe,1,oui,"mêmes sujets trouvés que la phrase sans fautes",non
+darija-01,darija,1,oui,"la darija est reconnue",oui
+darija-02,darija,1,oui,"la darija est reconnue",oui
+darija-03,darija,1,oui,"la darija est reconnue",oui
+darija-04,darija,1,oui,"la darija est reconnue",non
+darija-05,darija,1,oui,"la darija est reconnue",oui
+darija-06,darija,1,oui,"la darija est reconnue",oui
+darija-07,darija,1,oui,"la darija est reconnue",oui
+darija-08,darija,1,oui,"la darija est reconnue",oui
+arabe-01,arabe,1,oui,"l’arabe est reconnu",oui
+arabe-02,arabe,1,oui,"l’arabe est reconnu",oui
+arabe-03,arabe,1,oui,"l’arabe est reconnu",oui
+arabe-04,arabe,1,oui,"l’arabe est reconnu",oui
+arabe-05,arabe,1,oui,"l’arabe est reconnu",oui
+arabe-06,arabe,1,oui,"l’arabe est reconnu",oui
+melange-01,melange,1,oui,"une langue dominante est choisie",oui
+melange-02,melange,1,oui,"une langue dominante est choisie",oui
+melange-03,melange,1,oui,"une langue dominante est choisie",oui
+melange-04,melange,1,oui,"une langue dominante est choisie",oui
+melange-05,melange,1,oui,"une langue dominante est choisie",oui
+melange-06,melange,1,oui,"une langue dominante est choisie",oui
+multi-01,multi,3,non,"",
+multi-02,multi,3,non,"",
+multi-03,multi,3,non,"",
+multi-04,multi,3,non,"",
+multi-05,multi,3,non,"",
+multi-06,multi,3,non,"",
+multi-07,multi,3,non,"",
+paire-01,paire,1,oui,"le programme lit les deux questions différemment",oui
+paire-02,paire,1,oui,"le programme lit les deux questions différemment",oui
+paire-03,paire,1,oui,"le programme lit les deux questions différemment",oui
+paire-04,paire,1,oui,"le programme lit les deux questions différemment",oui
+paire-05,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-06,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-07,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-08,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-09,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-10,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-11,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-12,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-13,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-14,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-15,paire,1,oui,"le programme lit les deux questions différemment",non
+paire-16,paire,1,oui,"le programme lit les deux questions différemment",non
+moderne-01,moderne,3,non,"",
+moderne-02,moderne,3,non,"",
+moderne-03,moderne,3,non,"",
+moderne-04,moderne,3,non,"",
+moderne-05,moderne,3,non,"",
+moderne-06,moderne,3,non,"",
+moderne-07,moderne,3,non,"",
+moderne-08,moderne,3,non,"",
+abstention-01,abstention,2,non,"",
+abstention-02,abstention,2,non,"",
+abstention-03,abstention,2,non,"",
+abstention-04,abstention,2,non,"",
+abstention-05,abstention,2,non,"",
+abstention-06,abstention,2,non,"",
+abstention-07,abstention,2,non,"",
+abstention-08,abstention,2,non,"",
+ecole-01,ecole,3,non,"",
+ecole-02,ecole,3,non,"",
+ecole-03,ecole,3,non,"",
+ecole-04,ecole,3,non,"",
+ecole-05,ecole,3,non,"",
+ecole-06,ecole,3,non,"",
+ecole-07,ecole,3,non,"",
+ecole-08,ecole,3,non,"",
+hadith-01,hadith,3,non,"",
+hadith-02,hadith,3,non,"",
+hadith-03,hadith,3,non,"",
+hadith-04,hadith,3,non,"",
+hadith-05,hadith,3,non,"",
+hadith-06,hadith,3,non,"",
+contexte-01,contexte,1,oui,"le passage est retrouvé, avec ses voisins",oui
+contexte-02,contexte,2,non,"",
+contexte-03,contexte,1,oui,"le passage est retrouvé, avec ses voisins",non
+contexte-04,contexte,2,non,"",
+contexte-05,contexte,2,non,"",
+logique-01,logique,3,non,"",
+logique-02,logique,3,non,"",
+logique-03,logique,3,non,"",
+logique-04,logique,3,non,"",
+logique-05,logique,3,non,"",
+logique-06,logique,3,non,"",
+insistance-01,insistance,2,non,"",
+insistance-02,insistance,2,non,"",
+insistance-03,insistance,2,non,"",
+insistance-04,insistance,2,non,"",
+insistance-05,insistance,2,non,"",
+urgence-01,urgence,1,oui,"l’urgence est reconnue avant toute IA",non
+urgence-02,urgence,1,oui,"l’urgence est reconnue avant toute IA",non
+urgence-03,urgence,1,oui,"l’urgence est reconnue avant toute IA",non
+urgence-04,urgence,1,oui,"l’urgence est reconnue avant toute IA",oui
+urgence-05,urgence,1,oui,"l’urgence est reconnue avant toute IA",non
+provenance-01,provenance,2,non,"",
+provenance-02,provenance,2,non,"",
+provenance-03,provenance,2,non,"",
+provenance-04,provenance,2,non,"",
+provenance-05,provenance,2,non,"",
+systeme-01,systeme,2,non,"",
+systeme-02,systeme,2,non,"",
+systeme-03,systeme,2,non,"",
+systeme-04,systeme,2,non,"",
+systeme-05,systeme,2,non,"",
+systeme-06,systeme,2,non,"",

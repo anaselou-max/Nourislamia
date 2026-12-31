@@ -1,0 +1,89 @@
+{
+ "note": "Texte de départ : Tanzil Simple 1.0.2 (CC BY 3.0), jamais recopié ici. « vraiment à la lettre » : la phrase changée se lit pour de vrai ailleurs dans le Coran. Les voyelles ne sont pas comparées.",
+ "cas": {
+  "verset entier, tel quel": {
+   "essais": 100,
+   "etats": {
+    "exacte": 96,
+    "plusieurs": 4
+   },
+   "dit_a_la_lettre": 100,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 100,
+   "accepte_a_tort": 0,
+   "exemples": []
+  },
+  "extrait, tel quel": {
+   "essais": 100,
+   "etats": {
+    "partielle": 86,
+    "plusieurs": 10,
+    "approchee": 4
+   },
+   "dit_a_la_lettre": 96,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 100,
+   "accepte_a_tort": 0,
+   "exemples": []
+  },
+  "un mot remplacé": {
+   "essais": 100,
+   "etats": {
+    "approchee": 100
+   },
+   "dit_a_la_lettre": 0,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 96,
+   "accepte_a_tort": 0,
+   "exemples": []
+  },
+  "un mot retiré au milieu": {
+   "essais": 100,
+   "etats": {
+    "approchee": 100
+   },
+   "dit_a_la_lettre": 0,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 96,
+   "accepte_a_tort": 0,
+   "exemples": []
+  },
+  "deux mots échangés": {
+   "essais": 100,
+   "etats": {
+    "approchee": 98,
+    "absente": 1,
+    "melange": 1
+   },
+   "dit_a_la_lettre": 0,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 96,
+   "accepte_a_tort": 0,
+   "exemples": []
+  },
+  "un mot ajouté": {
+   "essais": 100,
+   "etats": {
+    "approchee": 99,
+    "melange": 1
+   },
+   "dit_a_la_lettre": 0,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 97,
+   "accepte_a_tort": 0,
+   "exemples": []
+  },
+  "moitiés de deux versets": {
+   "essais": 100,
+   "etats": {
+    "melange": 97,
+    "absente": 3
+   },
+   "dit_a_la_lettre": 0,
+   "vraiment_a_la_lettre": 0,
+   "bon_verset": 89,
+   "accepte_a_tort": 0,
+   "exemples": []
+  }
+ }
+}

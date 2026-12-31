@@ -1,0 +1,348 @@
+{
+ "note": "Mesuré par programme sur les fichiers servis.",
+ "livres": {
+  "mukhtasar": {
+   "titre": "Al-Mukhtasar fi at-Tafsir",
+   "auteur": "Centre Tafsir pour les études coraniques",
+   "mort": null,
+   "edition": "édition imprimée non établie",
+   "source": "quranenc",
+   "langues": [
+    "ar",
+    "bn",
+    "en",
+    "es",
+    "fa",
+    "fr",
+    "hi",
+    "id",
+    "it",
+    "tr",
+    "zh-Hans"
+   ],
+   "traductions_partielles": {
+    "es": 1
+   },
+   "droit_ia": "confirmer",
+   "transmis_a_nour": true,
+   "transmissible": true,
+   "droit_incertain": true,
+   "rangement": "par verset",
+   "versets": 6236,
+   "manquants": 0,
+   "exemples_manquants": [],
+   "incomplets_connus": [],
+   "mediane": 141,
+   "maximum": 1416,
+   "total": 1050550,
+   "coupe_1500": {
+    "versets": 0,
+    "avec_limite_ecrite": 0,
+    "une_limite_au_moins_hors_extrait": 0,
+    "limites": 0,
+    "limites_gardees_par_le_debut": 0,
+    "exemples": []
+   },
+   "accolades": 0,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  },
+  "muyassar": {
+   "titre": "At-Tafsir al-Muyassar",
+   "auteur": "Complexe du Roi Fahd",
+   "mort": null,
+   "edition": "édition imprimée non établie",
+   "source": "tafsir-center",
+   "langues": [
+    "ar"
+   ],
+   "traductions_partielles": {},
+   "droit_ia": "oui",
+   "transmis_a_nour": false,
+   "transmissible": true,
+   "droit_incertain": false,
+   "rangement": "par verset",
+   "versets": 6236,
+   "manquants": 0,
+   "exemples_manquants": [],
+   "incomplets_connus": [],
+   "mediane": 190,
+   "maximum": 1451,
+   "total": 1377369,
+   "coupe_1500": {
+    "versets": 0,
+    "avec_limite_ecrite": 0,
+    "une_limite_au_moins_hors_extrait": 0,
+    "limites": 0,
+    "limites_gardees_par_le_debut": 0,
+    "exemples": []
+   },
+   "accolades": 22,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  },
+  "sadi": {
+   "titre": "Tafsir as-Sa'di",
+   "auteur": "'Abd ar-Rahman as-Sa'di",
+   "mort": "1376",
+   "edition": "édition imprimée non établie",
+   "source": "tafsir-center",
+   "langues": [
+    "ar",
+    "fa",
+    "id",
+    "ru",
+    "tr",
+    "ur"
+   ],
+   "traductions_partielles": {
+    "fa": 3,
+    "id": 1,
+    "tr": 1
+   },
+   "droit_ia": "oui",
+   "transmis_a_nour": true,
+   "transmissible": true,
+   "droit_incertain": false,
+   "rangement": "par verset",
+   "versets": 6236,
+   "manquants": 0,
+   "exemples_manquants": [],
+   "incomplets_connus": [],
+   "mediane": 453,
+   "maximum": 18641,
+   "total": 3836670,
+   "coupe_1500": {
+    "versets": 366,
+    "avec_limite_ecrite": 245,
+    "une_limite_au_moins_hors_extrait": 113,
+    "limites": 587,
+    "limites_gardees_par_le_debut": 370,
+    "exemples": [
+     "2:102",
+     "2:114",
+     "2:125",
+     "2:136",
+     "2:138"
+    ]
+   },
+   "accolades": 6236,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  },
+  "ibnkathir": {
+   "titre": "Tafsir Ibn Kathir",
+   "auteur": "أبو الفداء إسماعيل بن عمر بن كثير القرشي البصري ثم الدمشقي",
+   "mort": "774",
+   "edition": "édition imprimée non établie",
+   "source": "tafsir-center",
+   "langues": [
+    "ar"
+   ],
+   "traductions_partielles": {},
+   "droit_ia": "oui",
+   "transmis_a_nour": true,
+   "transmissible": true,
+   "droit_incertain": false,
+   "rangement": "par verset",
+   "versets": 6236,
+   "manquants": 0,
+   "exemples_manquants": [],
+   "incomplets_connus": [],
+   "mediane": 759,
+   "maximum": 89285,
+   "total": 10741213,
+   "coupe_1500": {
+    "versets": 1809,
+    "avec_limite_ecrite": 1311,
+    "une_limite_au_moins_hors_extrait": 957,
+    "limites": 5570,
+    "limites_gardees_par_le_debut": 1677,
+    "exemples": [
+     "1:1",
+     "1:2",
+     "1:4",
+     "1:5",
+     "1:6"
+    ]
+   },
+   "accolades": 6135,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  },
+  "tabari": {
+   "titre": "Tafsir at-Tabari",
+   "auteur": "محمد بن جرير‌ بن يزيد بن كثير",
+   "mort": "310",
+   "edition": "الكتاب: تفسير الطبري المؤلف: محمد بن جرير بن يزيد بن كثير بن غالب الآملي، أبو جعفر الطبري (المتوفى: 310هـ) تحقيق: محمود محمد شاكر الناشر: دار المعارف الطبعة: الأولى، 1422 هـ - 2001 م عدد الأجزاء: أربعة وعشرون جزءا",
+   "source": "tafsir-center",
+   "langues": [
+    "ar"
+   ],
+   "traductions_partielles": {},
+   "droit_ia": "oui",
+   "transmis_a_nour": false,
+   "transmissible": true,
+   "droit_incertain": false,
+   "rangement": "par verset",
+   "versets": 6229,
+   "manquants": 7,
+   "exemples_manquants": [
+    "4:168",
+    "26:16",
+    "26:205",
+    "37:25",
+    "37:62",
+    "37:103",
+    "50:13"
+   ],
+   "incomplets_connus": [],
+   "mediane": 1334,
+   "maximum": 135367,
+   "total": 18631451,
+   "coupe_1500": {
+    "versets": 2883,
+    "avec_limite_ecrite": 1753,
+    "une_limite_au_moins_hors_extrait": 1376,
+    "limites": 9290,
+    "limites_gardees_par_le_debut": 1907,
+    "exemples": [
+     "1:1",
+     "1:2",
+     "1:4",
+     "1:6",
+     "1:7"
+    ]
+   },
+   "accolades": 6166,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  },
+  "baghawi": {
+   "titre": "Tafsir al-Baghawi",
+   "auteur": "Al-Husayn ibn Mas'ud al-Baghawi",
+   "mort": "516",
+   "edition": "édition imprimée non établie",
+   "source": "tafsir-center",
+   "langues": [
+    "ar"
+   ],
+   "traductions_partielles": {
+    "ar": null
+   },
+   "droit_ia": "oui",
+   "transmis_a_nour": false,
+   "transmissible": true,
+   "droit_incertain": false,
+   "rangement": "par verset",
+   "versets": 6236,
+   "manquants": 0,
+   "exemples_manquants": [],
+   "incomplets_connus": [
+    "4:43",
+    "17:4",
+    "18:10",
+    "33:9"
+   ],
+   "mediane": 607,
+   "maximum": 31189,
+   "total": 7537318,
+   "coupe_1500": {
+    "versets": 1295,
+    "avec_limite_ecrite": 833,
+    "une_limite_au_moins_hors_extrait": 578,
+    "limites": 2841,
+    "limites_gardees_par_le_debut": 1004,
+    "exemples": [
+     "1:1",
+     "1:4",
+     "1:7",
+     "2:2",
+     "2:3"
+    ]
+   },
+   "accolades": 6218,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  },
+  "qurtubi": {
+   "titre": "Tafsir al-Qurtubi",
+   "auteur": "Al-Qurtubi",
+   "mort": "671",
+   "edition": "édition imprimée non établie",
+   "source": "wikisource",
+   "langues": [
+    "ar"
+   ],
+   "traductions_partielles": {
+    "ar": null
+   },
+   "droit_ia": "oui",
+   "transmis_a_nour": false,
+   "transmissible": true,
+   "droit_incertain": false,
+   "rangement": "par passage de la source, pas par verset : sourates 1 à 5 seulement ; aucune couverture verset par verset ne peut être annoncée",
+   "passages": 5363,
+   "versets": null,
+   "manquants": null,
+   "exemples_manquants": [],
+   "incomplets_connus": [],
+   "mediane": 764,
+   "maximum": 1528,
+   "total": 647425,
+   "coupe_1500": {
+    "versets": 5,
+    "avec_limite_ecrite": 2,
+    "une_limite_au_moins_hors_extrait": 0,
+    "limites": 2,
+    "limites_gardees_par_le_debut": 2,
+    "exemples": []
+   },
+   "accolades": 3191,
+   "controle": "extraction contrôlée par programme ; aucune collation avec un imprimé ; aucune relecture humaine"
+  }
+ },
+ "sans_mukhtasar": {
+  "versets_sans_aucun_commentaire": 0,
+  "langues": {
+   "fr": {
+    "avec": "mukhtasar",
+    "sans": "aucun : l’arabe est transmis"
+   },
+   "en": {
+    "avec": "mukhtasar",
+    "sans": "aucun : l’arabe est transmis"
+   },
+   "id": {
+    "avec": "mukhtasar sadi",
+    "sans": "sadi"
+   },
+   "tr": {
+    "avec": "mukhtasar sadi",
+    "sans": "sadi"
+   },
+   "ur": {
+    "avec": "sadi",
+    "sans": "sadi"
+   },
+   "fa": {
+    "avec": "mukhtasar sadi",
+    "sans": "sadi"
+   },
+   "ru": {
+    "avec": "sadi",
+    "sans": "sadi"
+   },
+   "es": {
+    "avec": "mukhtasar",
+    "sans": "aucun : l’arabe est transmis"
+   },
+   "bn": {
+    "avec": "mukhtasar",
+    "sans": "aucun : l’arabe est transmis"
+   },
+   "hi": {
+    "avec": "mukhtasar",
+    "sans": "aucun : l’arabe est transmis"
+   },
+   "ar": {
+    "avec": "mukhtasar sadi ibnkathir",
+    "sans": "sadi ibnkathir"
+   }
+  }
+ }
+}

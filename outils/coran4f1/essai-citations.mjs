@@ -1,0 +1,4 @@
+// essai-citations.mjs — Les questions à citation et à référence d'un lot : node outils/coran4f1/essai-citations.mjs <developpement|validation> [--voir]. Le lot final ne passe que par mesurer.mjs, une fois.
+import { readFileSync } from 'node:fs'; import '../../langues.js';
+const M = await import('../../api/_coran.js'), lot = process.argv[2]; if (lot === 'finale') throw new Error('lot gelé');
+for (const x of JSON.parse(readFileSync(`docs/science/phase-4f1/bancs/${lot}.json`)).questions) { const r = await M.lireCitation(x.question), juste = x.s && x.s !== 'aucun' ? r.etat === x.s : !['exacte', 'partielle', 'approchee', 'melange', 'hadith', 'absente', 'inexistante'].includes(r.etat); console.log(juste ? 'ok ' : 'NON', x.id, x.cat, '|', x.s || '-', '→', r.etat || '-', (r.refs || []).join(' '), '|', x.i?.join(' ') || '', '|', x.question.slice(0, 80), juste ? '' : JSON.stringify(r).slice(0, 300)); }

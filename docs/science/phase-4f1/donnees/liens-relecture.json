@@ -1,0 +1,205 @@
+{
+ "note": "32 étiquettes relues par IA dans le texte arabe des livres, pas par une personne. « juste » : le mot décrit vraiment le lien entre les deux versets.",
+ "juste": 14,
+ "total": 32,
+ "par_type": {
+  "abrogation": "5/8",
+  "exception": "4/8",
+  "restriction": "2/8",
+  "condition": "3/8"
+ },
+ "cas": [
+  {
+   "type": "abrogation",
+   "lien": "2:83 4:36 sadi",
+   "juste": false,
+   "remarque": "le livre écrit que l’abrogation n’y entre pas"
+  },
+  {
+   "type": "abrogation",
+   "lien": "2:115 2:150 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "abrogation",
+   "lien": "4:90 9:5 ibnkathir",
+   "juste": true,
+   "remarque": "propos rapporté"
+  },
+  {
+   "type": "abrogation",
+   "lien": "22:78 64:16 baghawi",
+   "juste": true,
+   "remarque": "propos rapporté"
+  },
+  {
+   "type": "abrogation",
+   "lien": "5:2 9:5 tabari",
+   "juste": true,
+   "remarque": "propos rapporté"
+  },
+  {
+   "type": "abrogation",
+   "lien": "2:190 9:1 tabari",
+   "juste": true,
+   "remarque": "propos rapporté"
+  },
+  {
+   "type": "abrogation",
+   "lien": "2:221 5:4 tabari",
+   "juste": false,
+   "remarque": "le passage lu vise 5:5 : extrait commun aux deux versets"
+  },
+  {
+   "type": "abrogation",
+   "lien": "2:282 58:3 tabari",
+   "juste": false,
+   "remarque": "le mot sert à un autre couple de versets"
+  },
+  {
+   "type": "exception",
+   "lien": "5:4 6:119 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "exception",
+   "lien": "6:73 27:87 ibnkathir",
+   "juste": false,
+   "remarque": "l’exception est dans le verset cité"
+  },
+  {
+   "type": "exception",
+   "lien": "37:39 103:1 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "exception",
+   "lien": "10:12 11:11 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "exception",
+   "lien": "33:55 24:31 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "exception",
+   "lien": "4:43 5:38 tabari",
+   "juste": false,
+   "remarque": "raisonnement sur une absence d’exception"
+  },
+  {
+   "type": "exception",
+   "lien": "39:68 27:87 tabari",
+   "juste": false,
+   "remarque": "l’exception est dans le verset cité"
+  },
+  {
+   "type": "exception",
+   "lien": "12:53 36:43 tabari",
+   "juste": false,
+   "remarque": "terme de grammaire"
+  },
+  {
+   "type": "restriction",
+   "lien": "2:2 41:44 ibnkathir",
+   "juste": false,
+   "remarque": ""
+  },
+  {
+   "type": "restriction",
+   "lien": "10:98 37:147 ibnkathir",
+   "juste": false,
+   "remarque": "avis opposés"
+  },
+  {
+   "type": "restriction",
+   "lien": "2:173 5:96 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "restriction",
+   "lien": "2:221 5:5 ibnkathir",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "restriction",
+   "lien": "2:154 3:169 tabari",
+   "juste": false,
+   "remarque": "mot étranger au lien"
+  },
+  {
+   "type": "restriction",
+   "lien": "7:172 33:7 tabari",
+   "juste": false,
+   "remarque": ""
+  },
+  {
+   "type": "restriction",
+   "lien": "9:36 2:238 tabari",
+   "juste": false,
+   "remarque": ""
+  },
+  {
+   "type": "restriction",
+   "lien": "111:1 26:214 tabari",
+   "juste": false,
+   "remarque": ""
+  },
+  {
+   "type": "condition",
+   "lien": "5:5 2:217 sadi",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "condition",
+   "lien": "6:88 43:81 ibnkathir",
+   "juste": false,
+   "remarque": "terme de grammaire"
+  },
+  {
+   "type": "condition",
+   "lien": "33:30 39:65 ibnkathir",
+   "juste": false,
+   "remarque": "terme de grammaire"
+  },
+  {
+   "type": "condition",
+   "lien": "70:4 14:27 ibnkathir",
+   "juste": false,
+   "remarque": "« aux conditions des recueils » : chaîne de hadith"
+  },
+  {
+   "type": "condition",
+   "lien": "21:29 43:81 ibnkathir",
+   "juste": false,
+   "remarque": "terme de grammaire"
+  },
+  {
+   "type": "condition",
+   "lien": "4:25 5:5 baghawi",
+   "juste": true,
+   "remarque": ""
+  },
+  {
+   "type": "condition",
+   "lien": "2:196 5:95 tabari",
+   "juste": false,
+   "remarque": ""
+  },
+  {
+   "type": "condition",
+   "lien": "5:5 4:25 tabari",
+   "juste": true,
+   "remarque": ""
+  }
+ ]
+}

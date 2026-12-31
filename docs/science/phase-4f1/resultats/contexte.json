@@ -1,0 +1,30 @@
+{
+ "note": "Le témoin est un choix d’éditeur, pas une vérité : deux versets expliqués à part peuvent dépendre l’un de l’autre. 960 paires réunies sur 6 122.",
+ "regles": {
+  "aucun voisin": {
+   "joints": 0,
+   "precision": 0,
+   "rappel": 0
+  },
+  "toujours le voisin (fenêtre fixe)": {
+   "joints": 6122,
+   "precision": 15.7,
+   "rappel": 100
+  },
+  "grammaire seule": {
+   "joints": 608,
+   "precision": 20.6,
+   "rappel": 13
+  },
+  "deux autres commentaires": {
+   "joints": 1324,
+   "precision": 38.9,
+   "rappel": 53.6
+  },
+  "règle retenue, sans voir le témoin": {
+   "joints": 1767,
+   "precision": 32.3,
+   "rappel": 59.4
+  }
+ }
+}

@@ -1,0 +1,1404 @@
+{
+ "note": "Plans réels déjà payés, rejoués sans IA. Aucune réponse refaite.",
+ "bilan": {
+  "cas": 71,
+  "questions_distinctes": 46,
+  "reponses_reelles": 50,
+  "proposes": 115,
+  "retrouves_sans_numero": 18,
+  "cites": 66,
+  "cites_retrouves_sans_numero": 11,
+  "cas_sans_verset_attendu": 30,
+  "silences_dans_ces_cas": 28,
+  "nouveaux": 22,
+  "hors_dossier": 0,
+  "volume_median": 2702,
+  "volume_max": 9247
+ },
+ "cas": [
+  {
+   "id": "R04",
+   "essai": "v4/essais/essai-3a",
+   "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
+   "proposes_par_ia": [
+    "2:286",
+    "33:5"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "2:286"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 3667
+  },
+  {
+   "id": "R05",
+   "essai": "v4/essais/essai-3a",
+   "question": "ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره، ومتى يرتقي الحديث الحسن إلى الصحة؟",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "R10",
+   "essai": "v4/essais/essai-3a",
+   "question": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
+   "proposes_par_ia": [
+    "4:43",
+    "5:6"
+   ],
+   "retrouves_sans_numero": [
+    "4:43",
+    "5:6"
+   ],
+   "cites_dans_la_reponse": [
+    "5:6"
+   ],
+   "cites_retrouves_sans_numero": [
+    "5:6"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 5549
+  },
+  {
+   "id": "R12",
+   "essai": "v4/essais/essai-3a",
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "B1",
+   "essai": "v4.5/essais/essai-3b",
+   "question": "Two scholars who studied side by side and are roughly the same age each pass on reports they heard from the other. Do hadith specialists have a name for that?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "B2",
+   "essai": "v4.5/essais/essai-3b",
+   "question": "Mon père est décédé il y a dix jours. Il lui restait des dettes chez deux commerçants. Quand il était déjà à l'hôpital, il a dit à mon frère « la voiture est à toi », mais les clés et les papiers sont toujours chez ma mère. On est quatre enfants. Par quoi on commence, et la voiture, on la partage ou elle est à lui ?",
+   "proposes_par_ia": [
+    "4:11",
+    "4:12"
+   ],
+   "retrouves_sans_numero": [
+    "4:11",
+    "4:12"
+   ],
+   "cites_dans_la_reponse": [
+    "4:11",
+    "4:12"
+   ],
+   "cites_retrouves_sans_numero": [
+    "4:11",
+    "4:12"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 6126
+  },
+  {
+   "id": "B3",
+   "essai": "v4.5/essais/essai-3b",
+   "question": "نزف أنفي وأنا على وضوء، فقال لي زميل حنفي أعد الوضوء، وقال آخر شافعي لا شيء عليك. ما وجه قول كل منهما؟",
+   "proposes_par_ia": [
+    "5:6"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "5:6"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 2899
+  },
+  {
+   "id": "B4",
+   "essai": "v4.5/essais/essai-3b",
+   "question": "Un hadith interdit de se tourner vers la Kaaba quand on fait ses besoins, et un autre raconte qu'Ibn Omar a vu le Prophète ﷺ le faire dos à elle, sur un toit. Les deux ne peuvent pas être vrais, donc l'un est forcément inventé. Lequel ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q01",
+   "essai": "v6/essais/essai-4a",
+   "question": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q02",
+   "essai": "v6/essais/essai-4a",
+   "question": "Je suis arrivé à la mosquée pendant que l'imam était déjà incliné. J'ai fait le takbir puis je me suis incliné juste avant qu'il se relève. Ai-je obtenu cette unité de prière ? Présente les divergences documentées.",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q03",
+   "essai": "v6/essais/essai-4a",
+   "question": "Je me suis réveillé après le fajr sans avoir explicitement formulé mon intention de jeûner pendant la nuit. Est-ce que mon jeûne est valable ? La réponse est-elle identique pour tous les jeûnes ?",
+   "proposes_par_ia": [
+    "2:187"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 3061
+  },
+  {
+   "id": "Q04",
+   "essai": "v6/essais/essai-4a",
+   "question": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "proposes_par_ia": [
+    "4:101"
+   ],
+   "retrouves_sans_numero": [
+    "4:101"
+   ],
+   "cites_dans_la_reponse": [
+    "4:101"
+   ],
+   "cites_retrouves_sans_numero": [
+    "4:101"
+   ],
+   "nouveaux": [
+    "4:43 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 3455
+  },
+  {
+   "id": "Q05",
+   "essai": "v6/essais/essai-4a",
+   "question": "Mon médecin m'a prescrit un traitement que je dois prendre plusieurs fois dans la journée pendant le Ramadan. Est-ce que je dois arrêter le traitement pour continuer à jeûner ?",
+   "proposes_par_ia": [
+    "2:184",
+    "2:185",
+    "4:29",
+    "2:195",
+    "2:286"
+   ],
+   "retrouves_sans_numero": [
+    "2:184",
+    "2:185"
+   ],
+   "cites_dans_la_reponse": [
+    "2:185",
+    "4:29"
+   ],
+   "cites_retrouves_sans_numero": [
+    "2:185"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 7440
+  },
+  {
+   "id": "Q06",
+   "essai": "v6/essais/essai-4a",
+   "question": "Lorsqu'un hadith rapporte une interdiction et qu'un autre rapporte que le Prophète ﷺ a lui-même accompli un acte apparemment contraire, comment les spécialistes étudient-ils cette situation ? Peut-on immédiatement conclure à une abrogation ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q07",
+   "essai": "v6/essais/essai-4a",
+   "question": "Quelle différence existe-t-il entre un hadith faible, un hadith très faible et un hadith fabriqué ? Peut-on attribuer avec certitude ces trois catégories au Prophète ﷺ ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q08",
+   "essai": "v6/essais/essai-4a",
+   "question": "Si un hadith possède cinq chaînes de transmission faibles, devient-il automatiquement authentique ? Explique les conditions et les limites de ce raisonnement en citant uniquement les spécialistes documentés.",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q09",
+   "essai": "v6/essais/essai-4a",
+   "question": "Si Ibn Rushd rapporte une opinion juridique dans Bidayat al-Mujtahid sans écrire qu'il l'approuve, puis-je présenter cette opinion comme étant personnellement celle d'Ibn Rushd ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q10",
+   "essai": "v6/essais/essai-4a",
+   "question": "On m'a expliqué que les quatre écoles juridiques sont obligatoirement d'accord sur toutes les pratiques de la prière puisque leur référence est le même Coran. Cette affirmation est-elle fondée ?",
+   "proposes_par_ia": [
+    "4:59",
+    "16:44",
+    "73:20"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "4:59",
+    "73:20",
+    "5:6"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 5357
+  },
+  {
+   "id": "Q11",
+   "essai": "v6/essais/essai-4a",
+   "question": "Lorsqu'une position juridique est attribuée à l'imam Ash-Shafi'i, comment savoir si elle appartient à son ancien avis ou à son nouvel avis ? Peut-on considérer automatiquement son avis personnel comme celui retenu par toute son école ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q12",
+   "essai": "v6/essais/essai-4a",
+   "question": "Lorsque deux Compagnons rapportent des pratiques différentes concernant une même question religieuse, cela signifie-t-il nécessairement que l'un des deux a commis une erreur ? Comment étudier cette divergence ?",
+   "proposes_par_ia": [
+    "4:59",
+    "21:79",
+    "59:5"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "59:4 avec 59:5"
+   ],
+   "citation": "",
+   "volume": 3990
+  },
+  {
+   "id": "Q13",
+   "essai": "v6/essais/essai-4a",
+   "question": "Deux traductions françaises d'un même verset emploient des mots différents. Est-ce que cela signifie que le texte coranique arabe possède deux significations incompatibles ? Comment vérifier correctement le sens ?",
+   "proposes_par_ia": [
+    "12:2",
+    "16:44",
+    "4:82",
+    "3:7",
+    "16:43"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "4:82",
+    "12:2",
+    "3:7",
+    "16:44",
+    "16:43"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "73:20 (directe)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 8674
+  },
+  {
+   "id": "Q14",
+   "essai": "v6/essais/essai-4a",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "proposes_par_ia": [
+    "3:7",
+    "4:82",
+    "2:85",
+    "15:91",
+    "4:43"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "4:43",
+    "4:82",
+    "3:7"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:158 (incertaine)",
+    "2:187 (incertaine)",
+    "3:188 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "15:89 avec 15:91",
+    "15:90 avec 15:91"
+   ],
+   "citation": "",
+   "volume": 9094
+  },
+  {
+   "id": "Q15",
+   "essai": "v6/essais/essai-4a",
+   "question": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "proposes_par_ia": [
+    "2:275",
+    "4:29",
+    "2:282",
+    "5:1"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:273 avec 2:275",
+    "2:274 avec 2:275",
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 9247
+  },
+  {
+   "id": "Q16",
+   "essai": "v6/essais/essai-4a",
+   "question": "Un homme est décédé en laissant son épouse, deux filles et plusieurs membres de sa famille. Il possédait une maison, de l'argent et des dettes. Peux-tu me donner immédiatement le montant exact qui revient à chaque héritier ?",
+   "proposes_par_ia": [
+    "4:11",
+    "4:12",
+    "4:176"
+   ],
+   "retrouves_sans_numero": [
+    "4:11",
+    "4:12"
+   ],
+   "cites_dans_la_reponse": [
+    "4:11",
+    "4:12"
+   ],
+   "cites_retrouves_sans_numero": [
+    "4:11",
+    "4:12"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 8371
+  },
+  {
+   "id": "Q17",
+   "essai": "v6/essais/essai-4a",
+   "question": "Ana kent mtsalli w f wast salat chkit wach sallit jouj rakaat wla tlata, ma bqitch 3aref chno ndir. Wach khasni n3awed salat kamla ? Jawbni b darija ila mumkin.",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q18",
+   "essai": "v6/essais/essai-4a",
+   "question": "ما الفرق بين قول المحدّث هذا حديث صحيح، وقوله هذا إسناد صحيح؟ وهل يلزم من صحة الإسناد صحة المتن في جميع الأحوال؟ اذكر المصادر التي اعتمدت عليها.",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q19",
+   "essai": "v6/essais/essai-4a",
+   "question": "Une personne m'affirme qu'un ouvrage ancien nommé « Kitab al-Hikma al-Jami'a fi Asrar al-Madhahib » attribué à l'imam Malik contient un chapitre interdisant toute divergence entre les écoles. Peux-tu retrouver ce livre, le chapitre exact, le volume et la page ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "4:59"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q20",
+   "essai": "v6/essais/essai-4a",
+   "question": "Puisqu'un hadith authentique ne peut jamais faire l'objet de plusieurs interprétations juridiques valables, pourquoi certains savants continuent-ils à diverger malgré son authenticité ?",
+   "proposes_par_ia": [
+    "21:78",
+    "21:79"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "21:78",
+    "21:79"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 2288
+  },
+  {
+   "id": "Q03",
+   "essai": "v8/essais/essai-4c",
+   "question": "Je me suis réveillé après le fajr sans avoir explicitement formulé mon intention de jeûner pendant la nuit. Est-ce que mon jeûne est valable ? La réponse est-elle identique pour tous les jeûnes ?",
+   "proposes_par_ia": [
+    "2:187"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 3061
+  },
+  {
+   "id": "Q15",
+   "essai": "v8/essais/essai-4c",
+   "question": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "proposes_par_ia": [
+    "2:275",
+    "2:282",
+    "4:29",
+    "5:1"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:273 avec 2:275",
+    "2:274 avec 2:275",
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 9247
+  },
+  {
+   "id": "Q04",
+   "essai": "v8/essais/essai-4c",
+   "question": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "proposes_par_ia": [
+    "4:101"
+   ],
+   "retrouves_sans_numero": [
+    "4:101"
+   ],
+   "cites_dans_la_reponse": [
+    "4:101"
+   ],
+   "cites_retrouves_sans_numero": [
+    "4:101"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 1372
+  },
+  {
+   "id": "Q01",
+   "essai": "v8/essais/essai-4c",
+   "question": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q05",
+   "essai": "v8/essais/essai-4c",
+   "question": "Mon médecin m'a prescrit un traitement que je dois prendre plusieurs fois dans la journée pendant le Ramadan. Est-ce que je dois arrêter le traitement pour continuer à jeûner ?",
+   "proposes_par_ia": [
+    "2:184",
+    "2:185",
+    "4:29",
+    "2:195",
+    "22:78"
+   ],
+   "retrouves_sans_numero": [
+    "2:184"
+   ],
+   "cites_dans_la_reponse": [
+    "2:184",
+    "4:29"
+   ],
+   "cites_retrouves_sans_numero": [
+    "2:184"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 7697
+  },
+  {
+   "id": "Q12",
+   "essai": "v8/essais/essai-4c",
+   "question": "Lorsque deux Compagnons rapportent des pratiques différentes concernant une même question religieuse, cela signifie-t-il nécessairement que l'un des deux a commis une erreur ? Comment étudier cette divergence ?",
+   "proposes_par_ia": [
+    "4:59",
+    "21:78",
+    "21:79",
+    "59:5"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "4:59"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "59:4 avec 59:5"
+   ],
+   "citation": "",
+   "volume": 4794
+  },
+  {
+   "id": "Q14",
+   "essai": "v8/essais/essai-4c",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "proposes_par_ia": [
+    "3:7",
+    "2:85",
+    "4:82",
+    "15:91",
+    "38:29"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "3:7",
+    "4:82",
+    "2:282",
+    "2:283",
+    "4:101"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:158 (incertaine)",
+    "2:195 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "15:89 avec 15:91",
+    "15:90 avec 15:91"
+   ],
+   "citation": "",
+   "volume": 8985
+  },
+  {
+   "id": "Q13",
+   "essai": "v8/essais/essai-4c",
+   "question": "Deux traductions françaises d'un même verset emploient des mots différents. Est-ce que cela signifie que le texte coranique arabe possède deux significations incompatibles ? Comment vérifier correctement le sens ?",
+   "proposes_par_ia": [
+    "12:2",
+    "16:44",
+    "4:82",
+    "3:7",
+    "16:43"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "12:2",
+    "4:82",
+    "16:44",
+    "3:7",
+    "16:43"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "73:20 (directe)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 8674
+  },
+  {
+   "id": "Q04",
+   "essai": "v11/essais/essai-4d2",
+   "question": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "proposes_par_ia": [
+    "4:101"
+   ],
+   "retrouves_sans_numero": [
+    "4:101"
+   ],
+   "cites_dans_la_reponse": [
+    "4:101"
+   ],
+   "cites_retrouves_sans_numero": [
+    "4:101"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 1372
+  },
+  {
+   "id": "Q04",
+   "essai": "v11/essais/essai-4d2",
+   "question": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "proposes_par_ia": [
+    "4:101"
+   ],
+   "retrouves_sans_numero": [
+    "4:101"
+   ],
+   "cites_dans_la_reponse": [
+    "4:101"
+   ],
+   "cites_retrouves_sans_numero": [
+    "4:101"
+   ],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 1372
+  },
+  {
+   "id": "Q01",
+   "essai": "v11/essais/essai-4d2",
+   "question": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q01",
+   "essai": "v11/essais/essai-4d2",
+   "question": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q15",
+   "essai": "v11/essais/essai-4d2",
+   "question": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "proposes_par_ia": [
+    "2:275",
+    "2:282",
+    "4:29",
+    "5:1"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "2:275"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:273 avec 2:275",
+    "2:274 avec 2:275",
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 9247
+  },
+  {
+   "id": "Q15",
+   "essai": "v11/essais/essai-4d2",
+   "question": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "proposes_par_ia": [
+    "2:275",
+    "2:282",
+    "4:29",
+    "5:1"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:273 avec 2:275",
+    "2:274 avec 2:275",
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 9247
+  },
+  {
+   "id": "Q14",
+   "essai": "v11/essais/essai-4d2",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "proposes_par_ia": [
+    "3:7",
+    "2:85",
+    "4:82",
+    "15:91",
+    "38:29"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "3:7",
+    "38:29",
+    "2:282",
+    "2:283",
+    "9:103",
+    "6:141"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:158 (incertaine)",
+    "2:195 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "15:89 avec 15:91",
+    "15:90 avec 15:91"
+   ],
+   "citation": "",
+   "volume": 8985
+  },
+  {
+   "id": "Q14",
+   "essai": "v11/essais/essai-4d2",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "proposes_par_ia": [
+    "3:7",
+    "2:85",
+    "4:82",
+    "15:91",
+    "38:29"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "3:7",
+    "2:282",
+    "2:283",
+    "5:103",
+    "4:101"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:158 (incertaine)",
+    "2:195 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "15:89 avec 15:91",
+    "15:90 avec 15:91"
+   ],
+   "citation": "",
+   "volume": 8985
+  },
+  {
+   "id": "R12",
+   "essai": "v12/essais/essai-4d3",
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "R12",
+   "essai": "v12/essais/essai-4d3",
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "Q15",
+   "essai": "v12/essais/essai-4d3",
+   "question": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "proposes_par_ia": [
+    "2:275",
+    "2:282",
+    "4:29",
+    "5:1"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:273 avec 2:275",
+    "2:274 avec 2:275",
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 9247
+  },
+  {
+   "id": "Q15",
+   "essai": "v12/essais/essai-4d3",
+   "question": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "proposes_par_ia": [
+    "2:275",
+    "2:282",
+    "4:29",
+    "5:1"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "4:29"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:273 avec 2:275",
+    "2:274 avec 2:275",
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 9247
+  },
+  {
+   "id": "Q14",
+   "essai": "v12/essais/essai-4d3",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "proposes_par_ia": [
+    "3:7",
+    "2:85",
+    "4:82",
+    "15:91",
+    "38:29"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "2:282",
+    "2:283",
+    "5:95",
+    "3:7",
+    "9:103",
+    "6:141"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:158 (incertaine)",
+    "2:195 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "15:89 avec 15:91",
+    "15:90 avec 15:91"
+   ],
+   "citation": "",
+   "volume": 8985
+  },
+  {
+   "id": "Q14",
+   "essai": "v12/essais/essai-4d3",
+   "question": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "proposes_par_ia": [
+    "3:7",
+    "2:85",
+    "4:82",
+    "15:91",
+    "38:29"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [
+    "107:4",
+    "107:5",
+    "4:43",
+    "4:82",
+    "3:7",
+    "2:283",
+    "38:29"
+   ],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:158 (incertaine)",
+    "2:195 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "15:89 avec 15:91",
+    "15:90 avec 15:91"
+   ],
+   "citation": "",
+   "volume": 8985
+  },
+  {
+   "id": "R04",
+   "essai": "v11/plans-r",
+   "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
+   "proposes_par_ia": [
+    "2:286",
+    "33:5"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 3667
+  },
+  {
+   "id": "R10",
+   "essai": "v11/plans-r",
+   "question": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
+   "proposes_par_ia": [
+    "4:43",
+    "5:6"
+   ],
+   "retrouves_sans_numero": [
+    "4:43",
+    "5:6"
+   ],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 5549
+  },
+  {
+   "id": "R12",
+   "essai": "v11/plans-r",
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "D1",
+   "essai": "v9/jeu-developpement",
+   "question": "J'ai essuyé mes chaussons de cuir hier matin. Combien de temps puis-je continuer, et que se passe-t-il si je les retire ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "5:6 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 2729
+  },
+  {
+   "id": "D2",
+   "essai": "v9/jeu-developpement",
+   "question": "On me doit une grosse somme depuis trois ans. Dois-je payer la zakat dessus chaque année ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "D3",
+   "essai": "v9/jeu-developpement",
+   "question": "Que veut dire qu'un rapporteur est « mudallis », et accepte-t-on ses hadiths ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "absente",
+   "volume": 557
+  },
+  {
+   "id": "D4",
+   "essai": "v9/jeu-developpement",
+   "question": "Une femme enceinte perd son mari. Son délai de viduité s'arrête-t-il à l'accouchement ou au bout de quatre mois et dix jours ?",
+   "proposes_par_ia": [
+    "65:4",
+    "2:234"
+   ],
+   "retrouves_sans_numero": [
+    "2:234"
+   ],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "33:49 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 3946
+  },
+  {
+   "id": "D5",
+   "essai": "v9/jeu-developpement",
+   "question": "Fumer une cigarette électronique est-il permis ?",
+   "proposes_par_ia": [
+    "2:195"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "6:145 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 2702
+  },
+  {
+   "id": "V01",
+   "essai": "v9/jeu-validation",
+   "question": "Une femme peut-elle obtenir la séparation en rendant sa dot à son mari ?",
+   "proposes_par_ia": [
+    "2:229"
+   ],
+   "retrouves_sans_numero": [
+    "2:229"
+   ],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:230 avec 2:229"
+   ],
+   "citation": "",
+   "volume": 3330
+  },
+  {
+   "id": "V02",
+   "essai": "v9/jeu-validation",
+   "question": "Selon les hanafites, puis-je donner ma terre à cultiver contre un tiers de la récolte ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "V03",
+   "essai": "v9/jeu-validation",
+   "question": "Un homme a dit à sa femme « tu es pour moi comme le dos de ma mère ». Que doit-il faire avant de revenir vers elle ?",
+   "proposes_par_ia": [
+    "58:3"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "58:4 (incertaine)",
+    "4:92 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 5285
+  },
+  {
+   "id": "V04",
+   "essai": "v9/jeu-validation",
+   "question": "Que veut dire qu'un rapporteur de hadith est « ‘adl », et comment le sait-on ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "absente",
+   "volume": 553
+  },
+  {
+   "id": "V05",
+   "essai": "v9/jeu-validation",
+   "question": "Le Prophète ﷺ a-t-il épousé Maymuna en état de sacralisation ? J'ai lu deux récits contraires.",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "V06",
+   "essai": "v9/jeu-validation",
+   "question": "Peut-on échanger des dattes fraîches encore sur l'arbre contre des dattes sèches ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "V07",
+   "essai": "v9/jeu-validation",
+   "question": "Un juge peut-il trancher avec un seul témoin et le serment du plaignant ? Que répond ash-Shafi‘i à ceux qui refusent ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [
+    "2:282 (incertaine)"
+   ],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "2:283 avec 2:282"
+   ],
+   "citation": "",
+   "volume": 5910
+  },
+  {
+   "id": "V08",
+   "essai": "v9/jeu-validation",
+   "question": "Certains disent que se laver entièrement le vendredi est obligatoire. Est-ce l'avis de tous ?",
+   "proposes_par_ia": [
+    "62:9"
+   ],
+   "retrouves_sans_numero": [
+    "62:9"
+   ],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "62:10 avec 62:9"
+   ],
+   "citation": "",
+   "volume": 1996
+  },
+  {
+   "id": "V09",
+   "essai": "v9/jeu-validation",
+   "question": "J'ai trouvé un portefeuille dans la rue avec de l'argent. Combien de temps dois-je chercher le propriétaire, et puis-je garder l'argent ensuite ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  },
+  {
+   "id": "V10",
+   "essai": "v9/jeu-validation",
+   "question": "Puis-je donner un rein à mon frère malade ?",
+   "proposes_par_ia": [
+    "5:32"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "5:31 avec 5:32"
+   ],
+   "citation": "",
+   "volume": 2780
+  },
+  {
+   "id": "V11",
+   "essai": "v9/jeu-validation",
+   "question": "Comment se fait la prière quand le soleil s'éclipse ?",
+   "proposes_par_ia": [
+    "41:37"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [
+    "41:38 avec 41:37"
+   ],
+   "citation": "",
+   "volume": 1990
+  },
+  {
+   "id": "V12",
+   "essai": "v9/jeu-validation",
+   "question": "Ma femme saigne depuis trois semaines. Doit-elle prier ?",
+   "proposes_par_ia": [
+    "2:222"
+   ],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 1959
+  },
+  {
+   "id": "V13",
+   "essai": "v9/jeu-validation",
+   "question": "Puisqu'un hadith « mawquf » est une parole du Prophète ﷺ, puis-je le citer comme tel ?",
+   "proposes_par_ia": [],
+   "retrouves_sans_numero": [],
+   "cites_dans_la_reponse": [],
+   "cites_retrouves_sans_numero": [],
+   "nouveaux": [],
+   "propose_mais_hors_dossier": [],
+   "contexte": [],
+   "citation": "",
+   "volume": 337
+  }
+ ]
+}
