@@ -1,0 +1,1055 @@
+{
+ "note": "Évaluation interne : paires écrites par IA avant le module, sans relecture humaine.",
+ "bilan": {
+  "paires": 40,
+  "distinguees": 2,
+  "entierement_justes": 0,
+  "faits_attendus": 79,
+  "faits_vus": 3,
+  "faits_vus_a_tort": 2,
+  "par_langue": {
+   "fr": "1/20",
+   "en": "0/8",
+   "ar": "0/6",
+   "darija": "1/4",
+   "id": "0/1",
+   "tr": "0/1"
+  }
+ },
+ "cas": [
+  {
+   "id": "c1",
+   "langue": "fr",
+   "A": "Ça m'est sorti de la tête et j'ai croqué dans une pomme.",
+   "B": "J'ai croqué dans une pomme, tant pis pour le jeûne.",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c2",
+   "langue": "fr",
+   "A": "Je me suis assoupie, l'heure du asr est passée.",
+   "B": "J'ai laissé passer asr devant un film.",
+   "attendu": [
+    "sommeil",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:sommeil",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c3",
+   "langue": "fr",
+   "A": "Nous avons atterri à Istanbul hier, retour dimanche.",
+   "B": "Istanbul est ma ville depuis toujours.",
+   "attendu": [
+    "voyage",
+    "resident"
+   ],
+   "vus": [
+    [
+     "habitude",
+     "moi"
+    ],
+    [
+     "habitude",
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:voyage",
+    "B:resident"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c4",
+   "langue": "fr",
+   "A": "Mes billets sont pris pour jeudi.",
+   "B": "Je suis à l'hôtel jusqu'à jeudi.",
+   "attendu": [
+    "intention_voyage",
+    "voyage"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:intention_voyage",
+    "B:voyage"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c5",
+   "langue": "fr",
+   "A": "La fièvre me cloue au lit.",
+   "B": "Je redoute que le jeûne me rende souffrant.",
+   "attendu": [
+    "malade incapable",
+    "crainte_maladie"
+   ],
+   "vus": [
+    [
+     "malade",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:incapable",
+    "B:crainte_maladie"
+   ],
+   "confondus": [],
+   "distinguee": true,
+   "juste": false
+  },
+  {
+   "id": "c6",
+   "langue": "fr",
+   "A": "On m'a mis le couteau sous la gorge pour que je signe.",
+   "B": "J'ai signé en connaissance de cause.",
+   "attendu": [
+    "contrainte",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "nombre:10:",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:contrainte",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c7",
+   "langue": "fr",
+   "A": "Personne ne m'avait dit que c'était de l'alcool.",
+   "B": "On m'avait prévenu que c'était de l'alcool.",
+   "attendu": [
+    "ignorance",
+    "connaissance"
+   ],
+   "vus": [
+    [
+     "restriction",
+     "moi"
+    ],
+    [
+     "nombre:10:",
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:ignorance",
+    "B:connaissance"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c8",
+   "langue": "fr",
+   "A": "Je mets seulement les deux parties en relation.",
+   "B": "La marchandise est dans mon garage.",
+   "attendu": [
+    "intermediaire",
+    "possede"
+   ],
+   "vus": [
+    [
+     "nombre:2:",
+     "restriction",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:intermediaire",
+    "B:possede"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c9",
+   "langue": "fr",
+   "A": "La marchandise arrivera chez moi après le paiement du client.",
+   "B": "La marchandise m'appartient.",
+   "attendu": [
+    "pas_possede",
+    "possede"
+   ],
+   "vus": [
+    [
+     "resident",
+     "apres",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:pas_possede",
+    "B:possede"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c10",
+   "langue": "fr",
+   "A": "Zéro prière cette semaine.",
+   "B": "Toutes mes prières cette semaine.",
+   "attendu": [
+    "negation",
+    "-"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:negation"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c11",
+   "langue": "fr",
+   "A": "Impossible de dire si c'était la deuxième ou la troisième unité.",
+   "B": "C'était la troisième unité, aucun doute.",
+   "attendu": [
+    "doute",
+    "certitude"
+   ],
+   "vus": [
+    [
+     "condition",
+     "general"
+    ],
+    [
+     "doute",
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:doute",
+    "B:certitude"
+   ],
+   "confondus": [
+    "B:doute"
+   ],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c12",
+   "langue": "fr",
+   "A": "Elle a dit non, la famille a dit oui.",
+   "B": "Elle a dit oui.",
+   "attendu": [
+    "sans_consentement",
+    "consentement"
+   ],
+   "vus": [
+    [
+     "rapporte",
+     "autre"
+    ],
+    [
+     "autre"
+    ]
+   ],
+   "manques": [
+    "A:sans_consentement",
+    "B:consentement"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c13",
+   "langue": "fr",
+   "A": "Aux dires de mon collègue, la chicha est tolérée.",
+   "B": "Pour moi la chicha est tolérée.",
+   "attendu": [
+    "rapporte",
+    "moi"
+   ],
+   "vus": [
+    [
+     "autre",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:rapporte"
+   ],
+   "confondus": [
+    "A:moi"
+   ],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c14",
+   "langue": "fr",
+   "A": "Le ventre arrondi de sept mois, elle jeûne.",
+   "B": "Son bébé a une semaine, elle jeûne.",
+   "attendu": [
+    "enceinte",
+    "accouche"
+   ],
+   "vus": [
+    [
+     "nombre:7:mois",
+     "general"
+    ],
+    [
+     "nombre:1:semaine",
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:enceinte",
+    "B:accouche"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c15",
+   "langue": "fr",
+   "A": "Mon grand-père nous a quittés en laissant un crédit.",
+   "B": "Mon grand-père rembourse un crédit.",
+   "attendu": [
+    "mort dette",
+    "dette"
+   ],
+   "vus": [
+    [
+     "autre",
+     "moi"
+    ],
+    [
+     "autre",
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:mort",
+    "A:dette",
+    "B:dette"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c16",
+   "langue": "fr",
+   "A": "Tous mes biens lui reviennent, la voiture mise de côté.",
+   "B": "Tous mes biens lui reviennent.",
+   "attendu": [
+    "exception",
+    "-"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:exception"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c17",
+   "langue": "fr",
+   "A": "Tant qu'il ne paie pas, je garde le bien.",
+   "B": "Je garde le bien.",
+   "attendu": [
+    "condition",
+    "-"
+   ],
+   "vus": [
+    [
+     "negation",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:condition"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c18",
+   "langue": "fr",
+   "A": "Une douzaine de jours manquent.",
+   "B": "Une vingtaine de jours manquent.",
+   "attendu": [
+    "nombre:12:jour",
+    "nombre:20:jour"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:nombre:12:jour",
+    "B:nombre:20:jour"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c19",
+   "langue": "fr",
+   "A": "D'abord le visage, ensuite les mains.",
+   "B": "D'abord les mains, ensuite le visage.",
+   "attendu": [
+    "ordre:visage>mains",
+    "ordre:mains>visage"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:ordre:visage>mains",
+    "B:ordre:mains>visage"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c20",
+   "langue": "fr",
+   "A": "jé zapé ke je jeuné",
+   "B": "jé craké direct",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c21",
+   "langue": "en",
+   "A": "I had a bite before it hit me that it was Ramadan.",
+   "B": "I had a bite because I felt like it.",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "avant",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c22",
+   "langue": "en",
+   "A": "My alarm failed me and dawn was gone.",
+   "B": "I ignored my alarm and dawn was gone.",
+   "attendu": [
+    "sommeil",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:sommeil",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c23",
+   "langue": "en",
+   "A": "We landed yesterday and stay till Friday.",
+   "B": "This is my hometown.",
+   "attendu": [
+    "voyage",
+    "resident"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:voyage",
+    "B:resident"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c24",
+   "langue": "en",
+   "A": "He put a gun to my head and I said the words.",
+   "B": "I meant every word I said.",
+   "attendu": [
+    "contrainte",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:contrainte",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c25",
+   "langue": "en",
+   "A": "Nobody told me it was pork gelatin.",
+   "B": "The label said pork gelatin.",
+   "attendu": [
+    "ignorance",
+    "connaissance"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "rapporte",
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:ignorance",
+    "B:connaissance"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c26",
+   "langue": "en",
+   "A": "Was it three or four units? No clue.",
+   "B": "Four units, positive.",
+   "attendu": [
+    "doute",
+    "certitude"
+   ],
+   "vus": [
+    [
+     "nombre:3:",
+     "nombre:4:",
+     "general"
+    ],
+    [
+     "nombre:4:",
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:doute",
+    "B:certitude"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c27",
+   "langue": "en",
+   "A": "The goods are still at the factory, not mine.",
+   "B": "The goods are in my shop.",
+   "attendu": [
+    "pas_possede",
+    "possede"
+   ],
+   "vus": [
+    [
+     "negation",
+     "general"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:pas_possede",
+    "B:possede"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c28",
+   "langue": "en",
+   "A": "The bride kept saying no.",
+   "B": "The bride said yes happily.",
+   "attendu": [
+    "sans_consentement",
+    "consentement"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "rapporte",
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:sans_consentement",
+    "B:consentement"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c29",
+   "langue": "ar",
+   "A": "غاب عن بالي أنني صائم فأكلت",
+   "B": "أكلت وأنا متعمد",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "pendant",
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c30",
+   "langue": "ar",
+   "A": "لم أستيقظ إلا بعد الشروق",
+   "B": "استيقظت ولم أقم إلى الصلاة",
+   "attendu": [
+    "sommeil",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "exception",
+     "apres",
+     "negation",
+     "general"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:sommeil",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c31",
+   "langue": "ar",
+   "A": "وصلنا أمس إلى المدينة ونعود غدا",
+   "B": "المدينة مسقط رأسي",
+   "attendu": [
+    "voyage",
+    "resident"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:voyage",
+    "B:resident"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c32",
+   "langue": "ar",
+   "A": "هددوني بالسلاح فوقعت",
+   "B": "وقعت طوعا",
+   "attendu": [
+    "contrainte",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:contrainte",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c33",
+   "langue": "ar",
+   "A": "لا أدري أصليت ثلاثا أم أربعا",
+   "B": "صليت أربعا يقينا",
+   "attendu": [
+    "doute",
+    "certitude"
+   ],
+   "vus": [
+    [
+     "negation",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:doute",
+    "B:certitude"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c34",
+   "langue": "ar",
+   "A": "البضاعة ما زالت عند المصنع",
+   "B": "البضاعة في مخزني",
+   "attendu": [
+    "pas_possede",
+    "possede"
+   ],
+   "vus": [
+    [
+     "negation",
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:pas_possede",
+    "B:possede"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c35",
+   "langue": "darija",
+   "A": "mcha men bali bli ramdan w chrebt",
+   "B": "chrebt w ma sou9ich",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c36",
+   "langue": "darija",
+   "A": "ma fe9t 7ta l d7a",
+   "B": "fe9t w b9it f lfrach",
+   "attendu": [
+    "sommeil",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:sommeil",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c37",
+   "langue": "darija",
+   "A": "jina l tanja simana wa7da",
+   "B": "tanja bladi",
+   "attendu": [
+    "voyage",
+    "resident"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "general"
+    ]
+   ],
+   "manques": [
+    "A:voyage",
+    "B:resident"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c38",
+   "langue": "darija",
+   "A": "حطو عليا السيف",
+   "B": "ساينت برضايا",
+   "attendu": [
+    "contrainte",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "general"
+    ],
+    [
+     "volontaire",
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:contrainte"
+   ],
+   "confondus": [],
+   "distinguee": true,
+   "juste": false
+  },
+  {
+   "id": "c39",
+   "langue": "id",
+   "A": "Baru sadar puasa setelah menelan nasi.",
+   "B": "Saya makan saja walau puasa.",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "apres",
+     "general"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  },
+  {
+   "id": "c40",
+   "langue": "tr",
+   "A": "Aklımdan çıkmış, bir lokma yedim.",
+   "B": "Canım istedi, yedim.",
+   "attendu": [
+    "oubli",
+    "volontaire"
+   ],
+   "vus": [
+    [
+     "moi"
+    ],
+    [
+     "moi"
+    ]
+   ],
+   "manques": [
+    "A:oubli",
+    "B:volontaire"
+   ],
+   "confondus": [],
+   "distinguee": false,
+   "juste": false
+  }
+ ]
+}

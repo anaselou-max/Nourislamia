@@ -1,0 +1,67 @@
+{
+ "note": "Douze questions. Seul le champ q est envoyé à l'IA. Les passages attendus sont écrits avant les appels, par IA, sans validation humaine.",
+ "questions": [
+  {
+   "id": "P01",
+   "genre": "spirituelle, indirecte",
+   "q": "Je n'arrive plus à prier sans penser à mes fautes d'avant, j'ai honte de me présenter devant Lui."
+  },
+  {
+   "id": "P02",
+   "genre": "jurisprudence",
+   "q": "Mon frère gérait l'argent de notre petit cousin orphelin et il s'est servi dedans « pour les frais »."
+  },
+  {
+   "id": "P03",
+   "genre": "générale",
+   "q": "Pourquoi le Coran raconte-t-il plusieurs fois l'histoire de Moïse ?"
+  },
+  {
+   "id": "P04",
+   "genre": "français incorrect",
+   "q": "mon patron y me paye jamais a l heure es ce ke jai le droi de prendre se kil me doi ds la caisse"
+  },
+  {
+   "id": "P05",
+   "genre": "darija latine",
+   "q": "mra dyali bghat ttalle9 7it ma b9inach metfahmin, chno y9oul rebbi 3la had l7ala ?"
+  },
+  {
+   "id": "P06",
+   "genre": "darija arabe, ancien plan connu",
+   "ancien": "R04",
+   "q": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟"
+  },
+  {
+   "id": "P07",
+   "genre": "arabe",
+   "q": "رجل كتب كل ماله لابنته الكبرى وحرم إخوتها، ماذا في القرآن عن ذلك؟"
+  },
+  {
+   "id": "P08",
+   "genre": "multilingue",
+   "q": "My neighbour said « la ikraha fi din », alors pourquoi on m'oblige, goul liya ?"
+  },
+  {
+   "id": "P09",
+   "genre": "plusieurs passages",
+   "q": "Un ami divorce : combien de temps attend son ex-femme si elle est enceinte, si elle n'a plus de règles, ou si elle est veuve ?"
+  },
+  {
+   "id": "P10",
+   "genre": "sans verset directement applicable",
+   "q": "Faut-il bouger l'index pendant le tachahhoud ?"
+  },
+  {
+   "id": "P11",
+   "genre": "prémisse fausse",
+   "q": "Le Coran dit que la femme a été créée d'une côte tordue, dans quelle sourate c'est ?"
+  },
+  {
+   "id": "P12",
+   "genre": "générale, ancien plan connu",
+   "ancien": "Q14",
+   "q": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles."
+  }
+ ]
+}

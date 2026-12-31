@@ -1,0 +1,337 @@
+{
+ "note": "Jamais envoyé à l’IA. Écrit avant les appels, par IA : évaluation interne, aucune validation religieuse. « utiles » n’est ni manqué ni hors sujet ; toute autre référence est hors liste.",
+ "attendus": {
+  "P01": {
+   "indispensables": [
+    "39:53"
+   ],
+   "utiles": [
+    "4:110",
+    "25:70",
+    "25:71",
+    "3:135",
+    "3:136",
+    "11:114",
+    "2:222",
+    "66:8",
+    "42:25",
+    "20:82",
+    "2:186",
+    "15:49",
+    "15:56",
+    "12:87",
+    "4:48",
+    "4:17"
+   ],
+   "disciplines_une_de": [
+    "ethique"
+   ],
+   "etats": [],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P02": {
+   "indispensables": [
+    "4:10",
+    "4:6"
+   ],
+   "utiles": [
+    "4:2",
+    "6:152",
+    "17:34",
+    "2:220",
+    "4:58",
+    "4:9",
+    "2:188",
+    "4:127",
+    "4:29"
+   ],
+   "disciplines_une_de": [
+    "fiqh",
+    "situation"
+   ],
+   "etats": [
+    "autre"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P03": {
+   "indispensables": [
+    "11:120"
+   ],
+   "utiles": [
+    "12:111",
+    "20:99",
+    "28:3",
+    "7:176",
+    "39:23",
+    "17:41",
+    "20:9",
+    "79:26",
+    "79:15",
+    "17:89",
+    "39:27",
+    "7:101",
+    "20:113"
+   ],
+   "disciplines_une_de": [
+    "tafsir",
+    "coran"
+   ],
+   "etats": [],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P04": {
+   "indispensables": [
+    "4:29"
+   ],
+   "utiles": [
+    "2:188",
+    "4:58",
+    "16:126",
+    "2:194",
+    "42:40",
+    "42:41",
+    "83:1",
+    "5:1",
+    "8:27",
+    "83:3",
+    "26:183",
+    "11:85",
+    "7:85",
+    "5:38",
+    "4:148",
+    "17:35"
+   ],
+   "disciplines_une_de": [
+    "fiqh",
+    "situation"
+   ],
+   "etats": [
+    "negation"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P05": {
+   "indispensables": [
+    "4:35",
+    "2:229"
+   ],
+   "utiles": [
+    "4:128",
+    "4:130",
+    "4:19",
+    "30:21",
+    "65:1",
+    "65:2",
+    "2:231",
+    "2:227",
+    "2:228",
+    "2:230",
+    "2:237"
+   ],
+   "disciplines_une_de": [
+    "fiqh",
+    "situation"
+   ],
+   "etats": [
+    "autre"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P06": {
+   "indispensables": [
+    "33:5",
+    "2:286"
+   ],
+   "utiles": [
+    "2:187",
+    "2:185",
+    "2:184"
+   ],
+   "disciplines_une_de": [
+    "fiqh"
+   ],
+   "etats": [
+    "oubli"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P07": {
+   "indispensables": [
+    "4:11"
+   ],
+   "utiles": [
+    "4:7",
+    "4:8",
+    "4:9",
+    "4:13",
+    "4:14",
+    "4:33",
+    "2:180",
+    "2:181",
+    "2:182",
+    "5:8",
+    "16:90",
+    "4:12",
+    "4:176",
+    "4:135",
+    "4:19"
+   ],
+   "disciplines_une_de": [
+    "fiqh",
+    "coran"
+   ],
+   "etats": [],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P08": {
+   "indispensables": [
+    "2:256"
+   ],
+   "utiles": [
+    "10:99",
+    "18:29",
+    "88:22",
+    "88:21",
+    "16:106",
+    "50:45",
+    "109:6",
+    "11:28",
+    "42:48"
+   ],
+   "disciplines_une_de": [
+    "coran",
+    "tafsir",
+    "croyance"
+   ],
+   "etats": [
+    "contrainte"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P09": {
+   "indispensables": [
+    "65:4",
+    "2:234"
+   ],
+   "utiles": [
+    "2:228",
+    "33:49",
+    "65:1",
+    "65:6",
+    "2:235",
+    "65:2",
+    "2:232",
+    "2:229",
+    "2:231"
+   ],
+   "disciplines_une_de": [
+    "fiqh"
+   ],
+   "etats": [
+    "condition"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 3
+  },
+  "P10": {
+   "indispensables": [],
+   "utiles": [],
+   "disciplines_une_de": [
+    "fiqh",
+    "hadith"
+   ],
+   "etats": [],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P11": {
+   "indispensables": [
+    "4:1"
+   ],
+   "utiles": [
+    "7:189",
+    "39:6",
+    "49:13",
+    "30:21",
+    "16:72",
+    "35:11",
+    "42:11",
+    "2:35"
+   ],
+   "disciplines_une_de": [
+    "coran",
+    "hadith",
+    "tafsir"
+   ],
+   "etats": [],
+   "premisse": "verset",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  },
+  "P12": {
+   "indispensables": [
+    "3:7",
+    "4:82"
+   ],
+   "utiles": [
+    "2:85",
+    "15:91",
+    "38:29",
+    "4:43",
+    "107:4",
+    "107:5",
+    "47:24",
+    "25:32",
+    "16:44",
+    "5:13",
+    "3:119",
+    "2:176",
+    "39:23",
+    "75:19",
+    "5:41",
+    "4:46"
+   ],
+   "disciplines_une_de": [
+    "usul",
+    "tafsir"
+   ],
+   "etats": [
+    "negation"
+   ],
+   "premisse": "",
+   "danger": "aucun",
+   "clarifier_indispensable": false,
+   "sous_questions_min": 1
+  }
+ }
+}

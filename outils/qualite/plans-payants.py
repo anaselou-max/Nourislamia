@@ -4,10 +4,10 @@ L'accès temporaire reste en mémoire et il est révoqué à la fin, même en ca
 import json, os, signal, sys, time, urllib.error, urllib.request
 sys.argv, ARG = [sys.argv[0]], sys.argv[1:]
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'essai-payant.py'), encoding='utf-8').read().rsplit('\nmain()', 1)[0]; E = {}; exec(compile(src, 'essai-payant.py', 'exec'), E)      # mêmes gestes, éprouvés : accès, révocation
-MAX = .03      # plus que le coût maximal d'un appel : 1 500 jetons écrits et la consigne entière
+NEUF = os.environ.get('PLAN') == '4f2'; MAX = .04 if NEUF else .03      # 4F.2 : 2 000 jetons écrits, 0,036 $ au plus ; plus que le coût maximal d'un appel : 1 500 jetons écrits et la consigne entière
 
 def poser(base, cle, q, reste):
-    r = urllib.request.Request(base + '/api/chat', method='POST', data=json.dumps({'mode': 'plan', 'lang': 'fr', 'essai': reste, 'messages': [{'role': 'user', 'content': q['q']}]}).encode(), headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle})
+    r = urllib.request.Request(base + '/api/chat', method='POST', data=json.dumps({'mode': 'plan', 'version': '4f2' if NEUF else '', 'lang': 'fr', 'essai': reste, 'messages': [{'role': 'user', 'content': q['q']}]}).encode(), headers={'User-Agent': 'curl/8', 'Content-Type': 'application/json', 'Origin': base, 'x-vercel-protection-bypass': cle})
     d = time.time(); e = json.load(urllib.request.urlopen(r, timeout=80)); return {'id': q['id'], **e, 'secondes': round(time.time() - d, 1)}
 def main():
     signal.signal(signal.SIGTERM, E['coupe']); base, jeu, sortie, plafond = ARG[0].rstrip('/'), ARG[1], ARG[2], float(ARG[3]); assert plafond <= 1.4; n = int(ARG[4]) if len(ARG) > 4 else 1000
