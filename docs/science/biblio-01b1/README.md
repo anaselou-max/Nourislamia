@@ -1,5 +1,7 @@
 # BIBLIO 01B.1 — attributions des jugements et version privée isolée
 
+> **Corrigé par la [01B.2](../biblio-01b2/README.md)** : « documentées » était trop favorable (23 358, pas 24 677) ; les notes d'az-Zawa'id sur quatre des 34 cas ne sont pas d'al-Albani ; la colonne des jugements recopiés de Shamela est retirée du registre, mais reste dans l'historique du dépôt.
+
 31/12/2026. **0 $**. Rien en ligne, base intacte, `reserve.json` jamais ouvert, personne contacté.
 **Aucun livre imprimé n'a été ouvert. Aucune personne n'a relu.** « Démontré » veut dire : montré par les fichiers numériques.
 
