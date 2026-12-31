@@ -4,7 +4,7 @@ import { admise, message, lire } from './_langues.js';
 import { regles, prendre, rendre, base } from './_quota.js';
 import { origineAdmise, lectureAdmise, compte } from './_acces.js';
 import { laisserPasser } from './_livres.js';
-import { morceau, connue, traduire } from './_traduire.js';
+import { morceau, connue, traduire, protegee } from './_traduire.js';
 
 const REF = /^[\w:~,-]{1,24}$/;
 export function controler(b, editions) {
@@ -19,7 +19,7 @@ async function traduction(req, res, p, refuser) {
   laisserPasser(req); let m, liste;
   const rendu = r => { res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=31536000'); return res.status(200).json(r); };      // gardée par le réseau de Vercel : le lecteur suivant ne la paie pas
   try { m = await morceau(q); } catch (e) { if (e.code === 'interdit' || e.code === 'perime') return refuser(404, 'forme'); console.error('[livres] morceau', e.message); return refuser(503, 'panne'); }
-  const deja = await connue(q); if (deja) return rendu(deja);
+  const deja = await connue(q); if (deja) return rendu(await protegee(deja, q.langue));
   if (!lectureAdmise(req)) return refuser(403, 'origine');
   if (!process.env.ANTHROPIC_API_KEY) return refuser(503, 'panne');
   liste = regles({ mode: 'livre', ip: ip(req) }); const limite = await prendre(liste); if (limite) return refuser(limite === 'total' ? 503 : 429, limite);

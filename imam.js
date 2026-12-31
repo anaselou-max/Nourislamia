@@ -2,6 +2,7 @@
 // La structure, la durée et le document viennent d'imam-document.js ; la bibliothèque, d'imam-garde.js ; l'IA et les textes contrôlés, d'api/imam.js.
 import * as D from './imam-document.js';
 import * as G from './imam-garde.js';
+import { TEXTE } from './coran-empreintes.js';
 import { coderFiche, lireFiche, blocDe, ranger, separer, lireFichier } from './imam-plus.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('.', import.meta.url), CLE = 'nour_imam';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -120,8 +121,15 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
   }
   const echec = e => { if (!e.muet && !fini && e.name !== 'AbortError') toast(e.dit || u.erreurs.panneImam); };
   const envoi = p => ({ titre: p.titre, sujet: p.sujet, public: p.public, contexte: p.contexte, date: p.date, duree: p.duree, rythme: p.rythme, lang: p.lang, corps: p.corps });
+  const surs = new Map(), sur = t => surs.get(t) ?? t, vueSure = p => ({ ...p, corps: Object.fromEntries(D.TOUTES.map(s => [s, (p.corps[s] || []).map(b => ({ ...b, ...(b.x && { x: sur(b.x) }), ...(b.sens && { sens: sur(b.sens) }) }))])) });
   async function charger(p) {
     T[p.lang] = await textes(p.lang);
+    // Un verset gardé sur l'appareil est comparé au mushaf contrôlé ; s'il s'en écarte d'un signe, il est redemandé, jamais montré
+    try { const m = await import('./coran.js'), avis = (await (await fetch(new URL(N.chemin(`langues/${N.disponible('textes', p.lang)}.json`), BASE))).json()).coran.retiree; p.refs ||= {};
+      for (const k of Object.keys(p.refs)) if (k.startsWith('v|') && !(p.refs[k]?.ref === k.slice(2) && await m.conforme(p.refs[k]))) delete p.refs[k];
+      // Les phrases écrites avant la protection : la vue, l'impression, le partage et le minbar montrent une copie contrôlée ; le texte de l'imam n'est pas modifié
+      for (const s of D.TOUTES) for (const b of p.corps[s] || []) for (const c of ['x', 'sens']) if (b[c]) { const y = await m.proteger(b[c], p.lang, avis); surs.set(b[c], y.texte); }
+    } catch (e) { for (const k of Object.keys(p.refs || {})) if (k.startsWith('v|')) delete p.refs[k]; }
     // Prêche ancien, écrit quand les versets fixes étaient autres : leurs textes contrôlés sont redemandés
     if (D.TOUTES.some(s => p.corps[s].length) && D.manquantes(p, p.refs).length) try { Object.assign(p.refs, (await (await appel({ action: 'resoudre', preche: envoi(p) })).json()).refs); } catch (e) {}
     return p;
@@ -129,7 +137,7 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
   async function garder(p) { await G.garder(p); if (G.sansMemoire) toast(u.biblio.memoire); }
   // Ce que l'impression sans connexion demande : la feuille, ses marques et les polices de la langue
   const feuille = async l => { try { const autres = { bn: /bangla/, hi: /devanagari/, ur: /nastaliq/, fa: /vazirmatn/, ru: /onest/ }, x = await (await fetch(new URL('export.css', BASE))).text(); return ['export.css', 'assets/marque/nour-islamia-entete.svg', 'assets/marque/nour-islamia-rosace.svg', ...[...x.matchAll(/url\((assets\/fonts\/[^)]+)\)/g)].map(m => m[1]).filter(f => autres[l]?.test(f) || !/anek|nastaliq|nko|vazirmatn|onest/.test(f))]; } catch (e) { return []; } };
-  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'imam-plus.js', 'assets/plus/qrcode.js', N.chemin(`assets/plus/${N.disponible('plus', langue)}.json`), 'assets/plus/plan.json', 'salle.js', 'assets/imam/formules.json', ...['', '-large'].flatMap(x => [`assets/imam/photos/mosquee${x}.webp`, `assets/imam/photos/mosquee${x}-leger.webp`, ...['salle', 'objets'].map(n => `assets/imam/relief/mosquee${x}-${n}.webp`)]), 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
+  const copier = async (l = P?.lang || langue) => { copiee = true; G.horsConnexion([langue], [...await feuille(l), 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'imam-plus.js', 'coran.js', 'coran-voix.js', 'coran-page.js', 'coran-garde.js', 'coran-empreintes.js', ...TEXTE.map((h, i) => `assets/coran/texte/${String(i + 1).padStart(2, '0')}.json?v=${h.slice(0, 12)}`), 'assets/plus/qrcode.js', N.chemin(`assets/plus/${N.disponible('plus', langue)}.json`), 'assets/plus/plan.json', 'salle.js', 'assets/imam/formules.json', ...['', '-large'].flatMap(x => [`assets/imam/photos/mosquee${x}.webp`, `assets/imam/photos/mosquee${x}-leger.webp`, ...['salle', 'objets'].map(n => `assets/imam/relief/mosquee${x}-${n}.webp`)]), 'assets/coran/UthmanicHafs-v-3.0.ttf', ...new Set([langue, l].flatMap(l => [N.chemin(`assets/imam/textes/${N.disponible('imam', l)}.json`), N.chemin(`langues/${N.disponible('textes', l)}.json`)]))]); };
 
   // ── MORCEAUX COMMUNS ──
   const haut = titre => `<header class="im-haut">${Parcours.bouton(esc(L.retour), 'data-im="retour"')}<h1>${esc(titre)}</h1><button class="im-b fin" data-im="fermer" aria-label="${esc(u.fermer)}">${I.fermer}</button></header>`;
@@ -141,10 +149,10 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
   // Une citation, telle qu'elle est lue : l'arabe, le sens, puis la référence
   function citation(b, p) {
     const tp = T[p.lang], x = b.k === 'd' ? F.formules[b.ref] : p.refs[D.cle(b)]; if (!x) return `<div class="im-c rouge"><p>${esc(u.points.inconnue)} (${esc(b.ref)})</p></div>`;
-    const c = { ...b, ...(b.k === 'd' ? { f: x } : { r: x }) }, sens = p.lang === 'ar' ? '' : b.k === 'v' ? D.sensVerset(x, x.langue) : b.k === 'h' ? b.sens : tp.formules[b.ref];
+    const c = { ...b, ...(b.k === 'd' ? { f: x } : { r: x }) }, sens = p.lang === 'ar' ? '' : b.k === 'v' ? D.sensVerset(x, x.langue) : b.k === 'h' ? sur(b.sens) : tp.formules[b.ref];
     return `<div class="im-c ${b.k}">${arabe(b.k === 'v' ? D.arabeVerset(x) : b.k === 'h' ? `« ${x.t} »` : x.t, b.k === 'v' ? 'coran' : '')}${sens ? `<p class="im-sens${b.fixe ? ' petit' : ''}"${b.k === 'v' && x.langue !== p.lang ? ` lang="${esc(x.langue)}" dir="${N.rtl(x.langue) ? 'rtl' : 'ltr'}"` : ''}>${esc(sens)}</p>` : ''}<p class="im-lieu">${esc(D.lieu(c, p.lang, tp))}</p></div>`;
   }
-  const bloc = (b, p) => (b.k === 'texte' ? `<p>${esc(b.x)}</p>` : citation(b, p));
+  const bloc = (b, p) => (b.k === 'texte' ? `<p>${esc(sur(b.x))}</p>` : citation(b, p));
 
   // ── ENTRÉE ── la salle prend sa profondeur (salle.js)
   // Deux prises de vue de la même salle, en hauteur et en largeur ; vise : ce qui reste immobile et au milieu
@@ -300,9 +308,9 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
     const [css, entete, rosace] = await Promise.all([fetch(new URL('export.css', BASE)).then(r => r.text()).catch(() => ''), donner('assets/marque/nour-islamia-entete.svg'), donner('assets/marque/nour-islamia-rosace.svg')]);
     const polices = ['assets/coran/UthmanicHafs-v-3.0.ttf', ...(await feuille(p.lang)).filter(f => f.endsWith('.woff2'))], adresses = new Map(await Promise.all(polices.map(async f => [f, await donner(f)])));
     const style = css.replace(/url\((assets\/[^)]+)\)/g, (t, f) => `url(${adresses.get(f) || new URL(f, BASE).href})`);
-    if (w.closed) return; w.document.write(D.documentPreche({ p: { ...p, valide: estValide(p) }, refs: p.refs, F, u: T[p.lang], css: `<style>${style}</style>`, entete, rosace, imprimer: true })); w.document.close();
+    if (w.closed) return; w.document.write(D.documentPreche({ p: { ...vueSure(p), valide: estValide(p) }, refs: p.refs, F, u: T[p.lang], css: `<style>${style}</style>`, entete, rosace, imprimer: true })); w.document.close();
   }
-  async function partager() { const p = P, text = D.texteSimple({ p: { ...p, valide: estValide(p) }, refs: p.refs, F, u: T[p.lang] }); if (navigator.share) { try { await navigator.share({ title: p.titre, text }); return; } catch (e) { if (e.name === 'AbortError') return; } } try { await navigator.clipboard.writeText(text); toast(u.preche.copie); } catch (e) { toast(u.panne); } }
+  async function partager() { const p = P, text = D.texteSimple({ p: { ...vueSure(p), valide: estValide(p) }, refs: p.refs, F, u: T[p.lang] }); if (navigator.share) { try { await navigator.share({ title: p.titre, text }); return; } catch (e) { if (e.name === 'AbortError') return; } } try { await navigator.clipboard.writeText(text); toast(u.preche.copie); } catch (e) { toast(u.panne); } }
 
   // ── MODIFIER UNE PARTIE ──
   let annuler = null;                                      // la dernière suppression ou réécriture peut être reprise

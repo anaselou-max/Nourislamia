@@ -5,6 +5,7 @@ import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { N, lire } from './_langues.js';
 import { TOUTES, INVOCATIONS, RYTHMES, VERSETS_FIXES, REF_VERSET, REF_HADITH, cle, citations, duree } from '../imam-document.js';
+import { corpus, gardien } from './_coran.js';
 import { jugements, reserve, statut } from '../attributions-hadith.js';
 
 // ── ÉCRITURE ARABE ── pour chercher et comparer seulement ; le texte montré reste celui de la source
@@ -27,9 +28,9 @@ export const recueil = unefois(async () => { const l = JSON.parse(gunzipSync(awa
 export const formules = () => lire('assets/imam/formules.json');
 const deux = n => String(n).padStart(2, '0');
 const coran = unefois(async () => {
-  const ix = await lire('assets/coran/index.json'), pages = (await Promise.all(Array.from({ length: 31 }, (_, i) => lire(`assets/coran/texte/${deux(i + 1)}.json`)))).flat(), textes = []; let l = [], n = 0;
-  for (const p of pages) for (const ligne of p) if (ligne[0] !== '#' && ligne !== '*') for (const m of ligne.split(' ')) if (/^[٠-٩]+$/.test(m)) { textes.push([l.join(' '), m]); l = []; } else l.push(m);
-  const debuts = ix.sourates.map(s => (n += s.v) - s.v); if (textes.length !== 6236) throw new Error('mushaf incomplet : ' + textes.length);
+  const ix = await lire('assets/coran/index.json'), { versets: textes, comptes } = await corpus(); let n = 0;      // les 31 fichiers, comparés à leurs empreintes
+  if (ix.sourates.some((x, i) => x.v !== comptes[i])) throw new Error('index du Coran différent du corpus');
+  const debuts = ix.sourates.map(s => (n += s.v) - s.v);
   return { ix, textes, debuts, plat: textes.map((t, i) => (debuts.includes(i) ? '|' : '') + os(t[0])).join('') };      // les versets d'une sourate se suivent : une citation peut passer de l'un à l'autre
 });
 // L'édition publiée de la langue ; sinon la première langue de secours qui en a une, et le document le dit
@@ -158,6 +159,9 @@ export async function controler(p, refs, u) {
     } else if (b.k !== 'd' && !refs[cle(b)]) dit('inconnue', 'bloquer', s, b.ref, { ref: b.ref });
     else if (b.k === 'h' && !b.sens && p.lang !== 'ar') dit('sansSens', 'verifier', s, b.ref, { ref: b.ref });
   }
+  // La protection commune : signes du Coran, verset annoncé, même court, mot ou voyelle changés, référence qui n'existe pas
+  const garde = (await gardien({ lang: p.lang })).suivre(), connu = b => l.some(x => x.gravite === 'bloquer' && x.extrait === b.slice(0, 240));
+  for (const s of TOUTES) for (const b of p.corps[s]) { const x = b.k === 'texte' ? b.x : b.k === 'h' ? b.sens : ''; if (b.k !== 'texte') garde.oublier(); for (const t of (x || '').split('\n')) { const m = garde.ligne(t).motifs; if (m.some(y => ['cadre', 'annoncee', 'proche', 'coupee', 'corpus'].includes(y)) && !connu(x)) dit('coranLibre', 'bloquer', s, x); else if (m.includes('reference')) dit('referenceLibre', 'verifier', s, x); } if (b.k !== 'texte') garde.oublier(); }
   // Un verset coupé en petites lignes : les paragraphes voisins sont relus ensemble, d'une partie à l'autre aussi
   let suite = []; const deja = new Set(l.filter(x => x.gravite === 'bloquer').map(x => x.partie + x.extrait));
   for (const s of TOUTES) for (const b of p.corps[s]) {

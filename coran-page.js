@@ -9,7 +9,9 @@ const NUIT = { papier: '#1B1A17', encre: '#EAE1CC', titre: '#C9AE78', medaille: 
 export let PAPIER = JOUR.papier; let ENCRE = JOUR.encre, OR_SOMBRE = JOUR.titre, teintes = JOUR;
 export function teinter(nuit) { teintes = nuit ? NUIT : JOUR; PAPIER = teintes.papier; ENCRE = teintes.encre; OR_SOMBRE = teintes.titre; }
 const OR = '#B7955A', OR_PALE = '#E6D2A4', DORURE = '#C8A96D', VERT = '#1D4F45', VERT_SOMBRE = '#103D35';
-const TAU = Math.PI * 2, BASMALA = 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ';
+const TAU = Math.PI * 2;
+// La basmala d'ouverture n'est écrite nulle part dans le code : coran.js la lit dans le premier verset du corpus contrôlé. Sans elle, la page n'est pas composée.
+let BASMALA = ''; export const poserBasmala = t => { BASMALA = t; };
 
 export const chiffres = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
 const estNumero = t => /^[٠-٩]+$/.test(t);
@@ -19,6 +21,7 @@ const estNumero = t => /^[٠-٩]+$/.test(t);
 export function composer(ctx, { page, lignes, premier, fin }, H) {
   const ouverture = page < 3, panneau = ouverture && panneauDe(H), largeur = ouverture ? panneau.l - 60 : BLOC;
   const haut = ouverture ? panneau.y + 40 : 104, bas = ouverture ? panneau.y + panneau.h - 40 : H - 104;
+  if (!BASMALA && lignes.includes('*')) throw new Error('basmala absente');
   const contenu = ouverture ? lignes.slice(1) : lignes, pas = (bas - haut) / (ouverture ? 7 : 15);
   const debut = ouverture ? haut + (7 - contenu.length) * pas / 2 : haut;
   const mots = [], bandeaux = ouverture ? [{ s: page, y: 0, ouverture: true }] : [];

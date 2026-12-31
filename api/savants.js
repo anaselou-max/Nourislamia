@@ -6,6 +6,7 @@ import { admise, message } from './_langues.js';
 import { regles, prendre, rendre, base } from './_quota.js';
 import { lectureAdmise } from './_acces.js';
 import { reunir, sourate } from './_tafsirs.js';
+import { gardien, morceaux } from './_coran.js';
 
 const VERSION = 1;                                         // à augmenter pour faire réécrire toutes les explications
 // Mots propres à cet écran, puis ceux qui sont communs à tout le serveur
@@ -27,16 +28,24 @@ async function garder(n, langue, corps, table) {
   if (table) await base('nour_savants', { corps: { sourate: n, langue, version: VERSION, corps }, headers: { Prefer: 'resolution=ignore-duplicates' } }).catch(e => console.error('[savants] écriture :', e.message));
 }
 
+export async function relue(corps, langue) {
+  const l = []; const m = morceaux(await gardien({ lang: langue, ou: 'savants gardé' }), o => l.push(o)); let fini = false;
+  for (const x of corps.split('\n').filter(Boolean)) { const o = JSON.parse(x); if (o.sources) l.push(o); else if (o.fin) { m.finir(); fini = true; l.push(o); } else m.ajouter(o); }
+  if (!fini) m.finir(); return m.retires ? reunis(l) : corps;
+}
+// Les morceaux de texte qui se suivent n'en font qu'un
+const reunis = l => { const r = []; for (const o of l) typeof o.t === 'string' && typeof r.at(-1)?.t === 'string' ? r.at(-1).t += o.t : r.push({ ...o }); return r.map(o => JSON.stringify(o) + '\n').join(''); };
+
 // ── ÉCRITURE PAR L'IA ─────────────────────────────
 const versets = b => (b.a === b.b ? b.a : b.a + '-' + b.b);
 export async function demande(n, langue, documents) {
-  const s = sourate(n);
+  const s = sourate(n), { elider } = await gardien({ lang: langue });      // une citation du Coran abîmée dans un tafsir reçu n'est pas donnée à l'IA
   return {
     model: 'claude-sonnet-5-6', max_tokens: 16000, stream: true, fallbacks: 'default', output_config: { effort: 'medium' }, system: await consignesSavants(langue, s.versets),
     messages: [{ role: 'user', content: [
       ...documents.map(d => ({
         type: 'document', title: d.nom, ...(d.extraits && { context: 'Extraits : ce tafsir est trop long pour être donné en entier.' }), citations: { enabled: true },
-        source: { type: 'content', content: d.blocs.map(b => ({ type: 'text', text: `[${versets(b)}] ${b.x}` })) }
+        source: { type: 'content', content: d.blocs.map(b => ({ type: 'text', text: `[${versets(b)}] ${elider(b.x).texte}` })) }
       })),
       { type: 'text', text: `Explique la sourate ${n}, ${s.nom}, ${s.versets} versets.` }
     ] }]
@@ -66,7 +75,8 @@ export default async function handler(req, res) {
   if (corps) {
     res.setHeader('Content-Type', 'application/x-ndjson; charset=utf-8');
     res.setHeader('Cache-Control', 'public, max-age=3600, s-maxage=604800');
-    return res.end(corps);
+    // Écrite avant la protection du Coran : contrôlée à chaque lecture. Le texte gardé dans la base n'est pas modifié.
+    return res.end(await relue(corps, langue));
   }
 
   // À écrire : la demande doit venir du site, et elle est comptée
@@ -102,22 +112,23 @@ export default async function handler(req, res) {
     payee = true;
     res.setHeader('Content-Type', 'application/x-ndjson; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
-    const sources = documents.map(({ nom, source, version, rtl, extraits, langue }) => ({ nom, source, version, rtl, extraits, langue })), blocs = []; let bloc = null, motif = '';
-    const clore = () => { if (!bloc) return; for (const c of bloc.c) dire({ c }); dire({ clos: 1 }); blocs.push(bloc); bloc = null; };
+    const sources = documents.map(({ nom, source, version, rtl, extraits, langue }) => ({ nom, source, version, rtl, extraits, langue })), ecrits = []; let bloc = null, motif = '', citees = 0;
+    const porte = morceaux(await gardien({ lang: langue, ou: 'savants' }), o => { ecrits.push(o); dire(o); });      // le Coran : dernière porte avant le lecteur
+    const clore = () => { if (!bloc) return; for (const c of bloc.c) porte.ajouter({ c }); citees += bloc.c.length; porte.ajouter({ clos: 1 }); bloc = null; };
     dire({ sources });
     for await (const e of evenements(upstream.body)) {
       if (e.type === 'error') throw new Error('flux ' + (e.error && e.error.type));
       if (e.type === 'message_delta') motif = e.delta.stop_reason || motif;
-      if (e.type === 'content_block_start') { clore(); bloc = e.content_block.type === 'text' ? { t: '', c: [] } : null; }      // la réflexion de l'IA n'est pas transmise
+      if (e.type === 'content_block_start') { clore(); bloc = e.content_block.type === 'text' ? { c: [] } : null; }      // la réflexion de l'IA n'est pas transmise
       if (!bloc) continue;
-      if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') { bloc.t += e.delta.text; dire({ t: e.delta.text }); }
+      if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') { porte.ajouter({ t: e.delta.text }); }
       if (e.type === 'content_block_delta' && e.delta.type === 'citations_delta') { const c = citation(e.delta.citation, documents); if (c) bloc.c.push(c); }
       if (e.type === 'content_block_stop') clore();
     }
     // Refusée, coupée ou sans aucune source : cette explication n'est ni validée ni gardée
-    if (motif !== 'end_turn' || !blocs.some(b => b.c.length)) throw new Error('réponse écartée (' + (motif === 'end_turn' ? 'sans citation' : motif) + ')');
-    dire({ fin: 1 });
-    if (complet) await garder(n, langue, [{ sources }, ...blocs.flatMap(b => [{ t: b.t }, ...b.c.map(c => ({ c })), { clos: 1 }]), { fin: 1 }].map(o => JSON.stringify(o) + '\n').join(''), table);
+    if (motif !== 'end_turn' || !citees) throw new Error('réponse écartée (' + (motif === 'end_turn' ? 'sans citation' : motif) + ')');
+    porte.finir(); dire({ fin: 1 });
+    if (complet) await garder(n, langue, reunis([{ sources }, ...ecrits, { fin: 1 }]), table);
     res.end();
   } catch (e) {
     if (arret.signal.aborted) return;

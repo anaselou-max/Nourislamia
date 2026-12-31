@@ -1,8 +1,10 @@
 // coran.js — Lecteur du Coran : le livre en volume, la traduction de la page et l'explication des savants.
 // Chargé seulement quand on ouvre le Coran. Le texte arabe est contrôlé (empreinte SHA-256) avant d'être affiché.
 import './langues.js';
+import { TEXTE } from './coran-empreintes.js';
+import { creerGarde, secours } from './coran-garde.js';
 import { creerLecture, creerSuiveur, piste, MODES, VITESSES } from './coran-voix.js';
-import { composer, dessiner, reliure, garde, toucher, bandes, placesDesMots, teinter, POLICE, COUV, PAPIER } from './coran-page.js';
+import { composer, poserBasmala, dessiner, reliure, garde, toucher, bandes, placesDesMots, teinter, POLICE, COUV, PAPIER } from './coran-page.js';
 
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url), CLE = 'nour_coran', PAGES = 604, PAR_BLOC = 20;
 const RANG_NOM = { fr: 2, en: 3, es: 4, pt: 5 };           // colonnes de index.json ; les autres langues ont contenus/sourates/<langue>.json
@@ -28,6 +30,37 @@ const lettres = t => t.replace(/[\uFB50-\uFD3D\uFD50-\uFDF9\uFE70-\uFEFC]/g, c =
 const souvenir = () => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; } };
 const memoire = new Map();
 let index = null, debuts = [];
+// Le texte arabe suit un chemin à part : octets comparés à l'empreinte figée dans le code (coran-empreintes.js), puis lus sans aucune transformation.
+// Une copie altérée (réseau, cache) est supprimée et demandée une seule fois de nouveau au site ; si l'écart reste, rien n'est affiché.
+const sha = async o => { if (!globalThis.crypto?.subtle) throw Object.assign(new Error('contrôle impossible sur cet appareil'), { altere: true }); return [...new Uint8Array(await crypto.subtle.digest('SHA-256', o))].map(x => x.toString(16).padStart(2, '0')).join(''); };
+export const ALERTES = 'nour_coran_alertes';               // sur cet appareil : quel fichier, quand. Rien sur la personne.
+function alerter(fichier, vu) { console.warn('[coran] copie altérée suspendue :', fichier); try { const l = JSON.parse(localStorage.getItem(ALERTES)) || []; localStorage.setItem(ALERTES, JSON.stringify([...l, { fichier, vu: vu.slice(0, 12), jour: new Date().toISOString().slice(0, 10) }].slice(-20))); } catch (e) {} }
+async function oublierCopie(url) { try { for (const n of await caches.keys()) await (await caches.open(n)).delete(url, { ignoreSearch: true }); } catch (e) {} }
+function lireTexte(i) {
+  const chemin = `texte/${nombre(i)}.json`, attendu = TEXTE[i - 1];
+  if (!memoire.has(chemin)) memoire.set(chemin, (async () => {
+    const url = new URL(`assets/coran/${chemin}?v=${attendu.slice(0, 12)}`, BASE).href;
+    for (const cache of ['default', 'reload']) {
+      const r = await fetch(url, { cache }); if (!r.ok) throw new Error('HTTP ' + r.status);
+      const o = await r.arrayBuffer(), vu = await sha(o); if (vu === attendu) return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(o));
+      alerter(chemin, vu); await oublierCopie(url);
+    }
+    throw Object.assign(new Error('empreinte ' + chemin), { altere: true });
+  })().catch(e => { memoire.delete(chemin); throw e; }));
+  return memoire.get(chemin);
+}
+// La basmala des ouvertures : le verset 1:1 du corpus, sans son numéro
+let BASMALA = '';
+const basmala = async () => { if (BASMALA) return; const l = (await lireTexte(1))[0].find(x => x[0] !== '#').split(' '); if (l.length !== 5 || l[4] !== '١') throw Object.assign(new Error('basmala'), { altere: true }); BASMALA = l.slice(0, 4).join(' '); poserBasmala(BASMALA); };
+// La même protection que le serveur, pour ce qui était déjà gardé sur l'appareil avant elle. Rend une copie : l'original n'est jamais modifié.
+let prete; const gardeCoran = () => (prete ||= (async () => {
+  const textes = [], comptes = []; let mots = [];
+  for (const p of (await Promise.all(TEXTE.map((_, i) => lireTexte(i + 1)))).flat()) for (const l of p) if (l[0] === '#') comptes.push(0); else if (l !== '*') for (const m of l.split(' ')) if (/^[٠-٩]+$/.test(m)) { textes.push(mots.join(' ')); comptes[comptes.length - 1]++; mots = []; } else mots.push(m);
+  return { ...creerGarde({ textes, comptes }), rang: (s, a) => comptes.slice(0, s - 1).reduce((x, y) => x + y, 0) + a - 1, textes };
+})().catch(e => { prete = null; throw e; }));
+export async function proteger(texte, lang, avis) { try { return (await gardeCoran()).proteger(texte, { lang, avis }); } catch (e) { const t = secours(texte, { lang, avis }); return { texte: t, retires: +(t !== texte), motifs: ['corpus'] }; } }
+// Un passage déjà reçu (prêche gardé) est-il, signe pour signe, celui du corpus ?
+export async function conforme(r) { const g = await gardeCoran(), x = g.reference(r.ref); return !!x && r.versets.length === x.b - x.a + 1 && r.versets.every((v, i) => v.ar === g.textes[g.rang(x.s, x.a) + i] && v.num === String(x.a + i).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c])); }
 function lire(chemin, empreinte) {
   if (!memoire.has(chemin)) memoire.set(chemin, (async () => {
     const r = await fetch(new URL('assets/coran/' + chemin + (empreinte ? '?v=' + empreinte.slice(0, 12) : ''), BASE)); if (!r.ok) throw new Error('HTTP ' + r.status);      // ?v= : gardé un an par le navigateur (vercel.json)
@@ -45,6 +78,7 @@ let relecture = null;
 const relire = () => relecture ||= (memoire.delete('index.json'), lire('index.json')).then(ix => { index = ix; ajouterDirectes(); }).finally(() => { relecture = null; });
 const blocs = new Map();                                   // blocs déjà arrivés, lisibles sans attendre
 async function bloc(dossier, page) {
+  if (dossier === 'texte') { const i = Math.ceil(page / PAR_BLOC), cle = 'texte/' + nombre(i); if (!blocs.has(cle)) { const [b] = await Promise.all([lireTexte(i), basmala()]); blocs.set(cle, b); } return blocs.get(cle); }
   if (index.traductions[dossier]?.ressource) return directes.has(dossier + page) || pageDirecte(dossier, page);
   const i = Math.ceil(page / PAR_BLOC), cle = dossier + '/' + nombre(i), chercher = () => lire(cle + '.json', index.empreintes[dossier]?.[i - 1]);
   if (!blocs.has(cle)) blocs.set(cle, await chercher().catch(e => { if (!e.altere) throw e; return relire().then(chercher); }));
@@ -126,7 +160,7 @@ const REPERE = /^(\d{1,3}):(\d{1,3})(?:-(\d{1,3}))?$/;
 const pageDe = rang => { let a = 0, b = PAGES - 1; while (a < b) { const m = (a + b + 1) >> 1; index.premiers[m] <= rang ? a = m : b = m - 1; } return a + 1; };
 function situerPassage(ref) {
   const m = REPERE.exec(ref) || [], s = +m[1], a = +m[2], b = +(m[3] || a);
-  if (!(s >= 1 && s <= 114 && a >= 1 && b >= a && b <= index.sourates[s - 1].v)) throw new Error('verset inconnu : ' + ref);
+  if (!(s >= 1 && s <= 114 && a >= 1 && b >= a && b <= index.sourates[s - 1].v)) throw Object.assign(new Error('verset inconnu : ' + ref), { inconnu: true });
   return { s, a, b, r: debuts[s - 1] + a - 1 };
 }
 // Les versets d'une page, sans bandeau ni basmala d'ouverture ; chaque page commence et finit avec un verset
@@ -150,7 +184,7 @@ const lieuDe = (p, langue) => (langue === 'ar' ? `سورة ${p.nom}، ${p.ref}` 
 function corpsDuSens(p, { langue, L }) {
   const attributs = `lang="${p.edition}" dir="${sensEdition(p.edition)}"`, notes = p.versets.filter(v => v.note), numero = v => (p.b > p.a ? `<b>${N.chiffres(p.edition, v.n)}</b>` : '');
   return `${p.edition === langue ? '' : `<p class="avis-langue">${esc(N.dire(langue, L.coran.remplace, { l: L.langues[langue], m: L.langues[p.edition] || NKO.traduit }))}</p>`}
-    <blockquote class="verset-sens" ${attributs}>${p.versets.map(v => `<p>${numero(v)}${lier(esc(v.sens))}</p>`).join('')}</blockquote>
+    <blockquote class="verset-sens" data-contenu="sens" ${attributs}>${p.versets.map(v => `<p>${numero(v)}${lier(esc(v.sens))}</p>`).join('')}</blockquote>
     ${notes.length ? `<details class="verset-note"><summary>${esc(L.coran.note)}</summary><div ${attributs}>${notes.map(v => `<p>${lier(esc(v.note)).replace(/\n/g, '<br>')}</p>`).join('')}</div></details>` : ''}`;
 }
 const editeur = (p, { langue, L }) => `<bdi>${esc(p.auteur)}</bdi>${N.virgule(langue)}<a href="${adresse(p.edition, langue, `/${p.s}/${p.a}`)}" target="_blank" rel="noopener">${N.dire(langue, esc(L.coran.edition), { s: 'QuranEnc.com', v: esc(p.version) })}</a>`;
@@ -158,7 +192,7 @@ export const sens = (p, o) => `<div class="verset">${corpsDuSens(p, o)}<p class=
 // Le passage à l'écran : l'arabe, le sens, puis où le lire et l'édition. En arabe, le verset se lit seul.
 export function carte(p, o) {
   const { langue, L } = o, seul = langue === 'ar';
-  return `<figure class="verset"><blockquote class="verset-ar" lang="ar" dir="rtl">﴿${p.versets.map(v => `${esc(v.arabe)} ${v.numero}`).join(' ')}﴾</blockquote>${seul ? '' : corpsDuSens(p, o)}
+  return `<figure class="verset"><blockquote class="verset-ar" data-contenu="coran" lang="ar" dir="rtl">﴿${p.versets.map(v => `${esc(v.arabe)} ${v.numero}`).join(' ')}﴾</blockquote>${seul ? '' : corpsDuSens(p, o)}
     <figcaption><button class="verset-lien" data-action="lireVerset" data-arg="${p.ref}" title="${esc(N.dire(langue, L.lireVerset, { p: p.page }))}"><bdi>${esc(p.nom)}</bdi> <bdi dir="ltr">${N.chiffres(langue, p.ref)}</bdi></button>${seul ? '' : `<span>${editeur(p, o)}</span>`}</figcaption></figure>`;
 }
 // Le même passage en texte, pour copier, partager et le PDF
@@ -385,7 +419,7 @@ export async function ouvrirCoran({ langue = 'fr', L, toast = () => {}, ou = '',
     const v = visibles(), s = sourates();
     $('.cr-ou strong').textContent = ici(s[0]).nom; $('.cr-ou span').textContent = v.length > 1 ? dire(t.pages, { a: v[0], b: v[1] }) : dire(t.page, { p: v[0] });
     $('.cr-suiv').disabled = v.includes(PAGES); $('.cr-prec').disabled = v.includes(1); centrer();
-    $('.cr-texte').textContent = v.map(n => (arrivee('texte', n) || []).map(l => (l[0] === '#' ? 'سورة ' + arabe(+l.slice(1)) : l === '*' ? 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ' : l)).join(' ')).join(' ');
+    $('.cr-texte').textContent = v.map(n => (arrivee('texte', n) || []).map(l => (l[0] === '#' ? 'سورة ' + arabe(+l.slice(1)) : l === '*' ? BASMALA : l)).join(' ')).join(' ');
   }
   // Le nom de la sourate reste au milieu ; il ne se décale que si les boutons, plus longs dans certaines langues, prennent sa place
   function centrer() {

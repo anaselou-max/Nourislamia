@@ -38,6 +38,8 @@ async function preuve(h, lang) {
 // Dans un texte renvoyé par la page, une preuve affichée redevient son repère : l'IA n'apprend pas à la recopier
 export const replier = s => s.replace(/> \u2067«[^\n\u2067]*\n{1,3}(?:(\*\*[^\n]*)\n{1,3})?- [^\n]*\n- [^\n]*\n- [^\n]*\(sunnah\.com\/([a-z]+:\w+)\)/g, (x, sens, i) => `[[h:${i}]]${sens ? '\n' + sens : ''}`)
   .replace(/\u2068[^\u2068\u2069\n]*\u2069 \(nour:([a-z]+)\/([\d:]+)\)/g, '[[p:$1:$2]]');
+// Ce texte arabe est-il, mot pour mot, dans nos hadiths, invocations et paroles rituelles ? exact : voyelles comprises. Sert à ne pas prendre un hadith pour un verset.
+let lu; export const dansNosTextes = () => (lu ||= (async () => { const brut = [...(await recueil()).l.map(h => h.t), ...Object.values((await formules()).formules).map(f => f.t)], plat = ` ${[...brut.map(nu), ...RITUELLES].join(' | ')} `, tout = brut.join('\n'); return (t, exact) => (exact ? tout.includes(t.trim()) : plat.includes(` ${nu(t)} `)); })().catch(e => { lu = null; throw e; }));
 export async function connus(s) { const { par } = await recueil(); return new Map([...s.matchAll(/\[\[h:([a-z]+:\w+)\]\]/g)].map(m => [m[1], par.get(m[1])]).filter(x => x[1])); }
 
 // Un texte arabe écrit par l'IA elle-même ne reste que si chaque suite de quatre mots existe dans nos textes contrôlés :

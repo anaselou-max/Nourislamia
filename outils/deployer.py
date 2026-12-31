@@ -2,10 +2,10 @@
 Version de prévisualisation, à une adresse à part : python3 outils/deployer.py preview [branche]
 Elle propose aussi les langues qui attendent une relecture, avec leur état ; le site en ligne ne montre que les langues publiées.
 L'accès à api.vercel.com est fourni par l'environnement ; aucune clé ici."""
-import concurrent.futures, hashlib, io, json, subprocess, sys, tarfile, tempfile, time, urllib.error, urllib.request
+import concurrent.futures, hashlib, io, json, os, subprocess, sys, tarfile, tempfile, time, urllib.error, urllib.request
 
 FICHIERS = ['index.html', 'account.js', 'bibliotheque.js', 'theme.css', 'theme.js', 'export.js', 'export.css',
-            'coran.js', 'coran-voix.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'relief.js', 'visite.js', 'arabe.js', 'arabe.css', 'memoire.js', 'memoire.css', 'memoire-calcul.js', 'memoire-garde.js', 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'imam-plus.js', 'salle.js', 'sw.js', 'manifest.webmanifest', 'priere.js', 'boussole.js', 'magnetisme.js',
+            'coran.js', 'coran-garde.js', 'coran-empreintes.js', 'coran-voix.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'relief.js', 'visite.js', 'arabe.js', 'arabe.css', 'memoire.js', 'memoire.css', 'memoire-calcul.js', 'memoire-garde.js', 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'imam-plus.js', 'salle.js', 'sw.js', 'manifest.webmanifest', 'priere.js', 'boussole.js', 'magnetisme.js',
             'livres.js', 'livres-fiche.js', 'attributions-hadith.js', 'attributions-donnees.js', 'livres.css', 'livres-donnees.js', 'livres-garde.js', 'langues.js', 'langues', 'contenus.js', 'contenus',
             'assets', 'api', 'middleware.js', 'vercel.json', 'package.json', 'package-lock.json']
 
@@ -44,13 +44,24 @@ def creer(corps):
         sys.exit(f'/v13/deployments {e.code} {texte[:500]}')
 
 
+def controler_coran(contenus, production):
+    """Rien ne part si le Coran, sa police ou ses protections diffèrent de la référence. NOUR_CORAN_REFERENCE : un dossier gardé hors du dépôt."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'coran-protection'))
+    import controle
+    ecarts = controle.verifier(controle.Source(fichiers=contenus), os.environ.get('NOUR_CORAN_REFERENCE'), production)
+    if ecarts:
+        sys.exit('PUBLICATION ARRÊTÉE, Coran : rien n\'est corrigé automatiquement.\n' + '\n'.join('✗ ' + x for x in ecarts[:40]))
+    print('Coran conforme : 31 fichiers, 6 236 versets, police et protections.')
+
+
 def main():
     cible, branche = sys.argv[1] if len(sys.argv) > 1 else '', sys.argv[2] if len(sys.argv) > 2 else 'main'
     if len(sys.argv) > 3 or cible not in ('production', 'preview', 'verifier') or (cible == 'production' and branche != 'main'):
         sys.exit(__doc__)
-    projet = appel('GET', '/v9/projects/nimax')['id']
     archive = tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', branche, *FICHIERS])))
     contenus = {m.name: archive.extractfile(m).read() for m in archive if m.isfile()}
+    controler_coran(contenus, cible == 'production')
+    projet = appel('GET', '/v9/projects/nimax')['id']
     # La branche elle-même est contrôlée, pas les fichiers en cours : un degré remis par erreur dans un fichier public arrête la publication
     with tempfile.TemporaryDirectory() as d:
         tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', branche]))).extractall(d, filter='data')
@@ -84,4 +95,5 @@ def main():
     sys.exit(d['readyState'] != 'READY')
 
 
-main()
+if __name__ == '__main__':
+    main()

@@ -6,7 +6,8 @@ import { regles, prendre, rendre } from './_quota.js';
 import { origineAdmise, compte } from './_acces.js';
 import { ia } from './_ia.js';
 import { laisserPasser, passages, fichesLivres, connusLivres, versetExiste } from './_livres.js';
-import { chercher, connus, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
+import { chercher, connus, dansNosTextes, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
+import { gardien } from './_coran.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
@@ -80,9 +81,12 @@ export default async function handler(req, res) {
       hadiths = fiches(trouves.hadiths); livres = fichesLivres(P); transmis = [...trouves.hadiths.keys(), ...P.keys()]; filtre = poser(trouves.hadiths, lang, false, P);
     } else {      // les hadiths repassent par leur repère : le texte, le degré et la référence sont posés de nouveau, dans la langue demandée
       const texte = replier(messages[0].content), c = mettreDeCote(texte), a = remettre(c.l), b = poser(await connus(texte), lang, true, await connusLivres(texte)); messages[0].content = c.texte;
-      filtre = { ajouter: async t => b.ajouter(await a.ajouter(t)), finir: async () => await b.ajouter(await a.finir()) + await b.finir() };
+      filtre = { ajouter: async t => b.ajouter(await a.ajouter(t.replace(/[\u2066-\u2069]/g, ''))),      // l'IA ne pose jamais les signes d'un hadith contrôlé
+        finir: async () => await b.ajouter(await a.finir()) + await b.finir() };
     }
     const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths, livres });
+    // Le Coran : dernière porte avant le lecteur, après toutes les autres transformations
+    const G = await gardien({ lang, ou: body.mode, connu: await dansNosTextes().catch(() => null) }), porte = G.flux();
     const flux = await ia({ system, messages }, arret.signal);
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
@@ -94,16 +98,16 @@ export default async function handler(req, res) {
       for (const x of l) {
         if (!x.startsWith('data:')) continue;
         const e = JSON.parse(x.slice(5));
-        if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') dire(await filtre.ajouter(e.delta.text)); }
+        if (e.type === 'content_block_delta') { if (typeof e.delta?.text === 'string') dire(porte.ajouter(await filtre.ajouter(e.delta.text))); }
         else if (e.type === 'message_start') ecrire({ type: e.type, message: { usage: e.message?.usage } });
         else if (e.type === 'message_delta') {
-          dire(await filtre.finir());
+          dire(porte.ajouter(await filtre.finir()) + porte.finir());
           if (question) { const manque = await sansPreuve(dit, filtre.pose, lang); if (manque) dire('\n\n' + manque); ecrire({ type: 'nour_preuves', transmis, cites: [...filtre.pose] }); }      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
           ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
         else if (e.type === 'error') throw new Error('flux ' + e.error?.type);
       }
     }
-    dire(await filtre.finir());
+    dire(porte.ajouter(await filtre.finir()) + porte.finir()); G.signaler(porte.retires);
     res.end();
   } catch (e) {
     if (arret.signal.aborted) return;

@@ -11,6 +11,8 @@ import { origineAdmise, compte } from './_acces.js';
 import { N, admise, textes, message, lire as lireJson } from './_langues.js';
 import { CERTAINS, propre, resoudre, fixes, formules, controler as controlerPreche } from './_imam.js';
 import { documentPreche, citations } from '../imam-document.js';
+import { gardien } from './_coran.js';
+import { dansNosTextes } from './_preuves.js';
 
 const MAX_QUESTION = 9000, MAX_REPONSE = 80000;
 const lire = f => readFile(join(process.cwd(), f)), ecrit = f => readFile(join(process.cwd(), f), 'utf8');
@@ -64,6 +66,8 @@ export function controler(b) {
 
 // origine : langue d'écriture, quand la réponse affichée est une traduction
 export async function fabriquer({ lang, question, reponse, jour, origine = '' }) {
+  // Un verset n'entre dans le PDF que s'il est, signe pour signe, celui du mushaf contrôlé, avec ses numéros
+  reponse = (await gardien({ lang, ou: 'pdf', cadres: true, connu: await dansNosTextes().catch(() => null) })).proteger(reponse).texte;
   const T = await textes(lang), d = /^20\d\d-\d\d-\d\d$/.test(jour) && !isNaN(new Date(jour)) ? new Date(jour + 'T12:00:00Z') : new Date();
   const gabarit = { hist: [{ role: 'user', content: question }, { role: 'assistant', content: reponse }], L: { ...T, dir: N.rtl(lang) ? 'rtl' : 'ltr' }, lang, note: nourNote(T, lang, origine), date: N.date(lang, d), iso: d.toISOString().slice(0, 10), imprime: false, css: '', entete: '', rosace: '' };
   const lettres = nourDocument(gabarit).replace(/<[^>]*>/g, '');                                       // le texte du document, libellés compris

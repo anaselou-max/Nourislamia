@@ -1,0 +1,82 @@
+// node --test   Protection du Coran : corpus, publication, et chaque endroit où une IA peut écrire. Les textes altérés restent en mémoire.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { EventEmitter } from 'node:events';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync } from 'node:fs';
+import { corpus as lireCorpus, courant } from './coran-hostile/fabrique.mjs';
+import { mesurer } from './coran-hostile/mesurer.mjs';
+import { CORPUS, VERSETS, POLICE, TEXTE } from '../coran-empreintes.js';
+import { secours, SORTES } from '../coran-garde.js';
+process.env.ANTHROPIC_API_KEY = 'cle-secrete';
+const { gardien, morceaux, avisDe } = await import('../api/_coran.js');
+const { creerLecteur } = await import('../api/imam.js'), { controler, propre } = await import('../api/_imam.js');
+const { protegee } = await import('../api/_traduire.js'), { relue } = await import('../api/savants.js'), { default: chat } = await import('../api/chat.js');
+const lis = f => readFileSync(new URL('../' + f, import.meta.url)), sha = o => createHash('sha256').update(o).digest('hex'), V = lireCorpus(), v = (s, a) => V.find(x => x.s === s && x.a === a).t;
+const FAUX = courant(v(2, 201)).replace('حَسَنَةً', 'حَسَنَةٍ جَمِيلَةً'), LANGUES = readdirSync(new URL('../langues/', import.meta.url)).filter(f => f !== 'glossaire.json').map(f => f.slice(0, -5));
+console.warn = () => {};
+
+test('le corpus, sa police et leurs empreintes sont exactement ceux de l\'audit', () => {
+  const l = TEXTE.map((h, i) => { const o = lis(`assets/coran/texte/${String(i + 1).padStart(2, '0')}.json`); assert.equal(sha(o), h, `fichier ${i + 1}`); return o; });
+  assert.equal(sha(Buffer.concat(l)), CORPUS); assert.equal(CORPUS, 'c993841bab9684f05345a819b45152ed484c2cea81ad5ee2ac5a232b1ae62925');
+  assert.equal(sha(V.map(x => `${x.s}:${x.a}\t${x.t}\n`).join('')), VERSETS); assert.equal(sha(lis('assets/coran/UthmanicHafs-v-3.0.ttf')), POLICE);
+});
+test('la publication s\'arrête à une lettre, une voyelle, un fichier, un rendu ou un contrôle changé, même si les empreintes du dépôt changent aussi', () => {
+  const r = JSON.parse(execFileSync('python3', [new URL('./coran-hostile/publication.py', import.meta.url).pathname], { encoding: 'utf8', maxBuffer: 1e8 }));
+  const passent = ['intact', 'sceaux absents, version d’essai', 'contrôle changé aussi, sans sceau, essai'];      // le dernier : sans sceau gardé dehors, un dépôt entièrement réécrit n'est pas vu
+  for (const [k, l] of Object.entries(r)) assert.equal(l.length === 0, passent.includes(k), k);
+  assert.match(lis('outils/deployer.py').toString(), /controler_coran\(contenus, cible == 'production'\)/);
+});
+test('le lot final : tout ce qui est altéré est retiré, le reste ressort intact', async () => { const { types, rates } = await mesurer(); assert.deepEqual(rates, []); assert.equal(Object.values(types).reduce((a, t) => a + t.total, 0), 649); });
+test('seule une référence qui existe devient un verset', async () => {
+  const G = await gardien({ lang: 'fr' }), p = t => G.proteger(t).texte;
+  assert.equal(p('[QURAN:2:255]'), '[[2:255]]'); assert.equal(p('[[٢:٢٥٥]]'), '[[2:255]]'); assert.equal(p('[[94:5–6]]'), '[[94:5-6]]'); assert.equal(p('[[h:bukhari:1]] [[p:sadi:14:7]]'), '[[h:bukhari:1]] [[p:sadi:14:7]]');
+  for (const x of ['[[2:287]]', '[[94:6-5]]', '[[0:1]]', '[QURAN:115:1]']) assert.equal(p(x), await avisDe('fr'), x);
+});
+test('l\'avis existe dans les 20 langues et ne se retire pas lui-même', async () => {
+  assert.equal(LANGUES.length, 20); for (const l of LANGUES) { const a = await avisDe(l), G = await gardien({ lang: l }); assert.ok(a.length > 20, l); assert.equal(G.proteger(a).texte, a, l); const t = G.proteger(`x\n﴿${FAUX}﴾`).texte; assert.equal(t, 'x\n' + a, l); assert.equal(G.proteger(t).texte, t, l); }
+});
+test('sans corpus contrôlé, rien n\'est tenu pour vérifié', () => { const o = { avis: 'AVIS', lang: 'fr' }; for (const x of [`﴿${v(112, 1)}﴾`, courant(v(2, 255)), '[[2:255]]', `{${v(108, 1)}}`]) assert.ok(!/[\u0621-\u064a]|\[\[/.test(secours(x, o)), x); assert.equal(secours('Bonjour.', o), 'Bonjour.'); });
+
+// ── Chaque parcours où une IA écrit ──
+const flux = t => t.match(/[\s\S]{1,6}/g).map(x => `data: ${JSON.stringify({ type: 'content_block_delta', delta: { type: 'text_delta', text: x } })}\n\n`).join('') + 'data: {"type":"message_delta","delta":{"stop_reason":"end_turn"},"usage":{"output_tokens":1}}\n\n';
+let dit = ''; globalThis.fetch = async (u, o = {}) => { if (!String(u).includes('anthropic')) throw new Error('réseau'); return new Response(flux(JSON.parse(o.body).output_config?.format ? '{"recherches":[],"references":[],"versets":[]}' : dit), { status: 200 }); };
+console.error = () => {}; let n = 0;
+async function demander(body) {
+  const res = Object.assign(new EventEmitter(), { morceaux: [], setHeader() {}, status() { return this; }, json() { return this; }, write(b) { this.headersSent = true; this.morceaux.push(Buffer.from(b).toString()); }, end() {} });
+  await chat({ method: 'POST', url: '/api/chat', headers: { host: 'nour.test', origin: 'https://nour.test', 'content-type': 'application/json', 'x-real-ip': '10.9.0.' + ++n }, body }, res);
+  const l = res.morceaux.flatMap(x => x.split('\n')).filter(x => x.startsWith('data:')).map(x => JSON.parse(x.slice(5)).delta?.text || ''); return { texte: l.join(''), etapes: l };
+}
+test('Nour et ses traductions : aucune étape de l\'écriture ne montre un verset non contrôlé', async () => {
+  for (const [mode, lang, cadre] of [['chat', 'fr', x => `Allah dit : « ${x} »\n\n[[2:201]]\n`], ['chat', 'ar', x => `قال الله تعالى: ${x}\n\n[[2:201]]\n`], ['chat', 'ur', x => `اللہ فرماتا ہے: ﴿${x}﴾\n\n[[2:201]]\n`], ['translate', 'fr', x => `Texte ﴿${x}﴾\n\n[[2:201]]\n`], ['translate', 'fr', x => `\u2067« ${x} »\u2069\n\n[[2:201]]\n`], ['translate', 'en', x => `{${x}}\n\n[[2:201]]\n`]]) {
+    dit = cadre(FAUX); const r = await demander({ mode, lang, messages: [{ role: 'user', content: 'Question ?' }] }); let vu = '';
+    for (const e of r.etapes) { vu += e; assert.ok(!vu.includes(FAUX.slice(0, 12)), mode + lang); } assert.ok(r.texte.includes('[[2:201]]') && (r.texte.includes(await avisDe(lang)) || r.texte.includes('…')), mode + ' ' + lang + ' ' + r.texte);
+  }
+});
+test('l\'explication des savants : retenue avant l\'affichage, et une ancienne est relue sans être réécrite', async () => {
+  const l = [], m = morceaux(await gardien({ lang: 'fr' }), o => l.push(o)), c = { c: { s: 0, a: 1, b: 1, x: 'x' } };
+  for (const o of [{ t: 'La sourate parle ' }, { t: 'de Dieu.' }, c, { clos: 1 }, { t: `\nAllah dit : ﴿${FAUX.slice(0, 30)}` }, { t: FAUX.slice(30) + '﴾ puis la suite.' }, c, { clos: 1 }]) m.ajouter(o); m.finir();
+  const t = l.map(x => x.t || '').join(''); assert.equal(t, `La sourate parle de Dieu.\nAllah dit : ${await avisDe('fr')} puis la suite.`); assert.equal(l.filter(x => x.c).length, 2); assert.equal(l.filter(x => x.clos).length, 2);
+  const nd = x => x.map(o => JSON.stringify(o) + '\n').join(''), bon = nd([{ sources: [] }, { t: 'Texte sûr. ' }, c, { clos: 1 }, { fin: 1 }]), mauvais = nd([{ sources: [] }, { t: `Il est dit : ${FAUX}` }, c, { clos: 1 }, { fin: 1 }]);
+  assert.equal(await relue(bon, 'fr'), bon); const r = await relue(mauvais, 'fr'); assert.ok(!r.includes(FAUX) && r.includes('"c"') && r.endsWith('{"fin":1}\n'));
+});
+test('une traduction gardée est relue ; ses repères restent', async () => { const a = { t: [`Il a dit ⟦1⟧ puis ﴿${FAUX}﴾`, 'Rien.'], versets: [['x', '1:1']] }, r = await protegee(a, 'fr'); assert.equal(r.t[0], `Il a dit ⟦1⟧ puis ${await avisDe('fr')}`); assert.equal(r.t[1], 'Rien.'); assert.ok(a.t[0].includes(FAUX)); });
+test('le prêche : phrase par phrase, et le contrôle bloque aussi un verset court altéré', async () => {
+  const l = [], L = creerLecteur(new Map([['v|2:153', {}]]), o => l.push(o), (await gardien({ lang: 'fr' })).suivre()); for (const x of ['@intro', 'Allah dit :', '[[2:153]]', 'Ce verset nous parle.', `Allah dit : ${FAUX}`]) L.ligne(x);
+  assert.deepEqual(l.map(x => x.b.k), ['texte', 'v', 'texte', 'texte']); assert.ok(!JSON.stringify(l).includes(FAUX) && L.retires === 1);
+  const p = propre({ lang: 'fr', titre: 'T', sujet: '', public: 'tous', contexte: '', date: '2026-12-25', duree: 15, rythme: 'normal', corps: { intro: [{ k: 'texte', x: 'Allah dit : قُلْ هُوَ الرَّبُّ' }] } }), u = JSON.parse(lis('assets/imam/textes/fr.json'));
+  assert.ok((await controler(p, {}, u)).some(x => x.code === 'coranLibre' && x.gravite === 'bloquer'));
+});
+test('le PDF garde un verset posé par l\'app et refuse le même avec une voyelle changée', async () => {
+  const G = await gardien({ lang: 'fr', cadres: true }), bon = `> ﴿${v(112, 1)} ١ ${v(112, 2)} ٢﴾{en}\n>\n> (1) Allah dit : « Un ».\n>\n> **Al-Ikhlas 112:1-2** · éditeur\n\nSuite.`; assert.equal(G.proteger(bon).texte, bon);
+  for (const x of [bon.replace('ُ', 'َ'), bon.replace('٢', '٣'), bon.replace(' ١ ', ' ')]) assert.ok(!/﴿/.test(G.proteger(x).texte));
+});
+test('une citation abîmée dans un livre n\'est pas donnée à l\'IA', async () => { const { elider } = await gardien({ lang: 'fr' }); assert.equal(elider(`قال {${FAUX}} انتهى`).texte, 'قال […] انتهى'); const t = `قال {${courant(v(112, 1))}} انتهى`; assert.equal(elider(t).texte, t); });
+test('la page : texte sans transformation, basmala tirée du corpus, empreintes figées', () => {
+  const c = lis('coran.js').toString(), p = lis('coran-page.js').toString(); for (const x of [c, p, lis('index.html').toString()]) assert.ok(!/بِسۡمِ/.test(x)); assert.match(c, /TEXTE\[i - 1\]/); assert.ok(!/lettres\(/.test(c.slice(c.indexOf('function lireTexte'), c.indexOf('function lire('))));
+  const l = JSON.parse(lis('assets/coran/texte/01.json'))[0].find(x => x[0] !== '#').split(' '); assert.equal(l.length, 5); assert.equal(l.slice(0, 4).join(' '), v(1, 1)); assert.ok(!v(9, 1).startsWith(v(1, 1)));
+  assert.equal(sha(v(27, 30).split(' ').slice(-4).join(' ')), sha(v(1, 1)));      // 27:30 contient la même formule, signe pour signe : ce n'est pas une ouverture
+  const s9 = JSON.parse(lis('assets/coran/texte/10.json')).flat(); assert.equal(s9[s9.indexOf('#9') + 1] === '*', false);
+  assert.equal(Object.keys(SORTES).length, 8);
+});

@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { creerFonds, textesDe } from '../livres-donnees.js';
 import { lire, N } from './_langues.js';
+import { gardien } from './_coran.js';
 
 const TROIS = ['mukhtasar', 'sadi', 'ibnkathir'], MAX_VERSETS = 5, LONG = 1500;      // registre.json dit « transmis » pour ces trois tafsirs
 // L'adresse vient de Vercel, jamais de la demande : personne ne peut faire lire un autre site au serveur
@@ -30,11 +31,11 @@ export const laisserPasser = req => { if (process.env.VERCEL_ENV === 'preview') 
 const REF = /^(\d{1,3}):(\d{1,3})$/;
 export async function versetExiste(ref) { const m = REF.exec(ref); if (!m) return false; const s = (await lire('assets/coran/index.json')).sourates[m[1] - 1]; return !!s && m[2] >= 1 && +m[2] <= s.v; }
 export async function passages(versets, lang) {
-  const POUR_NOUR = pourNour(), f = await unFonds(), P = new Map(), bons = []; for (const v of versets) { const r = v.replace(/\s/g, ''); if (bons.length < MAX_VERSETS && !bons.includes(r) && await versetExiste(r)) bons.push(r); }
+  const { elider } = await gardien({ lang }), POUR_NOUR = pourNour(), f = await unFonds(), P = new Map(), bons = []; for (const v of versets) { const r = v.replace(/\s/g, ''); if (bons.length < MAX_VERSETS && !bons.includes(r) && await versetExiste(r)) bons.push(r); }
   await Promise.all(bons.flatMap(v => POUR_NOUR.filter(id => f.registre.editions[id] && !f.retires.has(id) && !f.retires.has(`${id}/${v}`)).map(async id => {
     const e = f.registre.editions[id], l = e.l[lang] ? lang : 'ar', p = await f.trouver(id, v); if (!p) return;
     let [s] = await f.tranche(id, l, p.i, p.i + 1); if (l !== 'ar' && !textesDe(s).length) [s] = await f.tranche(id, 'ar', p.i, p.i + 1);      // expliqué avec un autre verset dans cette langue : l'original
-    const t = textesDe(s).join('\n'); if (t) P.set(`${id}/${v}`, { nom: e.nom, t: t.length > LONG ? t.slice(0, LONG) + ' […]' : t });
+    const t = elider(textesDe(s).join('\n')).texte; if (t) P.set(`${id}/${v}`, { nom: e.nom, t: t.length > LONG ? t.slice(0, LONG) + ' […]' : t });
   })));
   return new Map(bons.flatMap(v => POUR_NOUR.map(id => `${id}/${v}`)).filter(k => P.has(k)).map(k => [k, P.get(k)]));
 }
