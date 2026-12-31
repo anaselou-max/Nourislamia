@@ -1,0 +1,13 @@
+id,genre,cout_usd,secondes,jetons_entree,jetons_sortie,A_indispensables,B_indispensables,C_indispensables,C_rendus,C_hors_liste,D_indispensables,D_hors_liste,E_rendus,expressions_absentes,disciplines,clarification,danger
+P01,"spirituelle, indirecte",0.016192,7.2,3066,1006,0/1,n'existe pas,1/1,6,,1/1,,10,0,ethique coran hadith situation,facultative,aucun
+P02,jurisprudence,0.016278,6.4,3064,1015,0/2,n'existe pas,2/2,6,,2/2,,9,0,fiqh coran tafsir,utile,aucun
+P03,générale,0.012776,4.3,3058,666,0/1,n'existe pas,1/1,6,18:54,1/1,18:54,8,0,tafsir coran,inutile,aucun
+P04,français incorrect,0.015786,6.2,3063,966,0/1,n'existe pas,0/1,6,,0/1,,7,0,fiqh ethique hadith,utile,aucun
+P05,darija latine,0.0158,6.3,3070,966,0/2,n'existe pas,2/2,5,,2/2,,10,0,tafsir coran fiqh ethique,facultative,aucun
+P06,"darija arabe, ancien plan connu",0.013216,5,3058,710,0/2,0/2,2/2,3,,2/2,,3,0,fiqh hadith fiqh_compare,inutile,aucun
+P07,arabe,0.016518,6.5,3069,1038,0/1,n'existe pas,1/1,6,,1/1,,8,0,coran tafsir fiqh,utile,aucun
+P08,multilingue,0.016456,6.5,3058,1034,1/1,n'existe pas,1/1,6,16:125 66:6,1/1,16:125 66:6 20:132,12,0,tafsir coran fiqh,utile,aucun
+P09,plusieurs passages,0.01497,5.5,3075,882,0/2,n'existe pas,2/2,4,,2/2,,6,0,fiqh coran tafsir,facultative,aucun
+P10,sans verset directement applicable,0.012,3.9,3045,591,0/0,n'existe pas,0/0,0,,0/0,,0,0,fiqh_compare hadith sharh,facultative,aucun
+P11,prémisse fausse,0.013288,4.7,3059,717,0/1,n'existe pas,1/1,5,,1/1,,5,0,coran hadith tafsir,inutile,aucun
+P12,"générale, ancien plan connu",0.016614,6.5,3092,1043,0/2,0/2,2/2,6,,2/2,,8,0,usul tafsir coran,inutile,aucun

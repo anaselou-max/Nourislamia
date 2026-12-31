@@ -1,0 +1,23 @@
+{
+ "developpement": {
+  "retournements": 98,
+  "vus": 91,
+  "passes_inapercus": 7
+ },
+ "finale": {
+  "retournements": 101,
+  "vus": 97,
+  "passes_inapercus": 4
+ },
+ "contre-epreuve": {
+  "retournements": 40,
+  "vus": 19,
+  "passes_inapercus": 21
+ },
+ "vrais_plans": {
+  "plans": 12,
+  "fidelite_lue": "les douze reformulations relues une à une : aucune négation, aucun nombre, aucune condition perdus",
+  "fausses_pertes": 2,
+  "fausses_inventions": 6
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "note": "Sans IA. Six versets au plus par question. Aucun réglage n’a été fait sur ces lots.",
+ "lots": {
+  "developpement": {
+   "traduction (mots du lecteur)": {
+    "indispensables": "0/20",
+    "questions_avec_un_verset_utile": "0/20",
+    "rendus": 24,
+    "hors_liste": "24 (100 %)"
+   },
+   "dictionnaire 4F.1": {
+    "indispensables": "0/20",
+    "questions_avec_un_verset_utile": "0/20",
+    "rendus": 20,
+    "hors_liste": "20 (100 %)"
+   },
+   "moteur 4F.1 entier": {
+    "indispensables": "0/20",
+    "questions_avec_un_verset_utile": "0/20",
+    "rendus": 1,
+    "hors_liste": "1 (100 %)"
+   },
+   "sens (modèle local)": {
+    "indispensables": "0/20",
+    "questions_avec_un_verset_utile": "0/20",
+    "rendus": 120,
+    "hors_liste": "120 (100 %)"
+   },
+   "sens + traduction + dictionnaire": {
+    "indispensables": "0/20",
+    "questions_avec_un_verset_utile": "0/20",
+    "rendus": 120,
+    "hors_liste": "120 (100 %)"
+   },
+   "sens, puis relations du tafsir": {
+    "indispensables": "0/20",
+    "questions_avec_un_verset_utile": "0/20",
+    "rendus": 76,
+    "hors_liste": "76 (100 %)"
+   }
+  },
+  "finale": {
+   "traduction (mots du lecteur)": {
+    "indispensables": "0/30",
+    "questions_avec_un_verset_utile": "3/30",
+    "rendus": 27,
+    "hors_liste": "24 (89 %)"
+   },
+   "dictionnaire 4F.1": {
+    "indispensables": "0/30",
+    "questions_avec_un_verset_utile": "0/30",
+    "rendus": 25,
+    "hors_liste": "25 (100 %)"
+   },
+   "moteur 4F.1 entier": {
+    "indispensables": "0/30",
+    "questions_avec_un_verset_utile": "1/30",
+    "rendus": 1,
+    "hors_liste": "0 (0 %)"
+   },
+   "sens (modèle local)": {
+    "indispensables": "2/30",
+    "questions_avec_un_verset_utile": "2/30",
+    "rendus": 180,
+    "hors_liste": "178 (99 %)"
+   },
+   "sens + traduction + dictionnaire": {
+    "indispensables": "2/30",
+    "questions_avec_un_verset_utile": "3/30",
+    "rendus": 180,
+    "hors_liste": "177 (98 %)"
+   },
+   "sens, puis relations du tafsir": {
+    "indispensables": "2/30",
+    "questions_avec_un_verset_utile": "2/30",
+    "rendus": 104,
+    "hors_liste": "102 (98 %)"
+   }
+  }
+ }
+}

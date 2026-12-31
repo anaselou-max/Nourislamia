@@ -1,0 +1,671 @@
+{
+ "note": "Recherches réelles, livres de l’app. Aucune pertinence jugée par une personne.",
+ "bilan": {
+  "recherches_hadith": 35,
+  "lues_a_la_lettre": 9,
+  "questions_avec_hadith_lu": 5,
+  "questions_avec_passage_de_livre": 11
+ },
+ "cas": [
+  {
+   "id": "P01",
+   "hadith": [
+    {
+     "q": "التائب من الذنب كمن لا ذنب له",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:758e",
+      "bukhari:3228",
+      "bukhari:1901"
+     ]
+    },
+    {
+     "q": "أذنب عبد ذنبا فقال",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "ibnmajah:1395",
+      "bukhari:6252",
+      "muslim:2368"
+     ]
+    },
+    {
+     "q": "الله أفرح بتوبة عبده",
+     "lue_a_la_lettre": [
+      "bukhari:6309"
+     ],
+     "premiers": [
+      "bukhari:6309",
+      "muslim:2675h",
+      "ibnmajah:4253"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "7:53",
+     "titre": "كتاب الجهاد ← الفصل الثالث في معرفة الأيمان التي ترفعها الكفارة والتي لا ترفعها.",
+     "pertinence": 0.56
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "hadith": [
+    {
+     "q": "أكل مال اليتيم الموبقات",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "nasai:3667",
+      "bukhari:5764",
+      "muslim:2959a"
+     ]
+    },
+    {
+     "q": "كل من مال يتيمك",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "nasai:3667",
+      "ibnmajah:3678",
+      "muslim:2982"
+     ]
+    },
+    {
+     "q": "والي اليتيم يأكل بالمعروف",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "nasai:4201",
+      "ibnmajah:3678",
+      "muslim:2060a"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "4:64",
+     "titre": "كتاب الزكاة ← الفصل الثاني في من تجب عليه وعن من تجب؟",
+     "pertinence": 0.55
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "8:9",
+     "titre": "كتاب النكاح ← الباب الثاني في موجبات صحة النكاح.",
+     "pertinence": 0.53
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "13:74",
+     "titre": "كتاب الرهون ← كتاب الوديعة.",
+     "pertinence": 0.56
+    },
+    {
+     "livre": "ibnsalah",
+     "ref": "197",
+     "titre": "القسم السابع من أقسام الأخذ والتحمل: الوصية بالكتب:",
+     "pertinence": 0.44
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "hadith": [
+    {
+     "q": "رحمة الله على موسى فصبر",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:2375a",
+      "muslim:2049e",
+      "bukhari:7515"
+     ]
+    },
+    {
+     "q": "أوذي بأكثر من هذا",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:2738a",
+      "muslim:2740",
+      "bukhari:6546"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "2:203",
+     "titre": "كتاب الصلاة ← الباب الثاني في ركعتي الفجر.",
+     "pertinence": 0.43
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "hadith": [
+    {
+     "q": "أد الأمانة ولا تخن من خانك",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:1048a",
+      "bukhari:6498",
+      "abudawud:3253"
+     ]
+    },
+    {
+     "q": "خذي ما يكفيك وولدك بالمعروف",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:1714a",
+      "muslim:2989a",
+      "nasai:2802"
+     ]
+    },
+    {
+     "q": "أعطوا الأجير أجره قبل أن يجف عرقه",
+     "lue_a_la_lettre": [
+      "ibnmajah:2443"
+     ],
+     "premiers": [
+      "ibnmajah:2443",
+      "bukhari:2270",
+      "ibnmajah:3463"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "12:9",
+     "titre": "كتاب البيوع 2 ← الفصل الثالث في معرفة حكم الاختلاف.",
+     "pertinence": 0.44
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "7:121",
+     "titre": "كتاب الجهاد ← الباب الثالث فيما تكون به الذكاة.",
+     "pertinence": 0.44
+    },
+    {
+     "livre": "ibnsalah",
+     "ref": "207",
+     "titre": "النوع الخامس والعشرون: في كتابة الحديث وكيفية ضبط الكتاب وتقييده",
+     "pertinence": 0.44
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "hadith": [
+    {
+     "q": "امرأة ثابت بن قيس",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:793d",
+      "nasai:3602",
+      "ibnmajah:154"
+     ]
+    },
+    {
+     "q": "سألت زوجها الطلاق من غير بأس",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "ibnmajah:2055",
+      "abudawud:2176",
+      "bukhari:1441"
+     ]
+    },
+    {
+     "q": "لا يفرك مؤمن مؤمنة",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:2585",
+      "abudawud:4918",
+      "bukhari:4919"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:13",
+     "titre": "كتاب الطلاق ← الباب الثالث في الخلع.",
+     "pertinence": 0.67
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:51",
+     "titre": "كتاب الطلاق ← الباب الثاني في أحكام الارتجاع في الطلاق البائن.",
+     "pertinence": 0.62
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:3",
+     "titre": "كتاب الطلاق ← الباب الأول في معرفة الطلاق البائن والرجعي.",
+     "pertinence": 0.62
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "hadith": [
+    {
+     "q": "من نسي وهو صائم",
+     "lue_a_la_lettre": [
+      "muslim:1155"
+     ],
+     "premiers": [
+      "muslim:1155",
+      "muslim:1150",
+      "ibnmajah:1751"
+     ]
+    },
+    {
+     "q": "أكل أو شرب ناسيا",
+     "lue_a_la_lettre": [
+      "bukhari:1933",
+      "tirmidhi:721"
+     ],
+     "premiers": [
+      "tirmidhi:721",
+      "bukhari:1933",
+      "bukhari:6669"
+     ]
+    },
+    {
+     "q": "فإنما أطعمه الله وسقاه",
+     "lue_a_la_lettre": [
+      "bukhari:1933",
+      "bukhari:6669",
+      "muslim:1155",
+      "ibnmajah:1673"
+     ],
+     "premiers": [
+      "bukhari:6669",
+      "bukhari:1933",
+      "ibnmajah:3669"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "malik",
+     "ref": "681",
+     "titre": "كتاب الصيام",
+     "pertinence": 0.65
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "5:34",
+     "titre": "كتاب الصيام ← الجملة الثانية: في الأركان",
+     "pertinence": 0.58
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "2:24",
+     "titre": "كتاب الصلاة ← الفصل الثاني من الباب الأول في الأوقات المنهي عن الصلاة فيها.",
+     "pertinence": 0.62
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "5:37",
+     "titre": "كتاب الصيام ← الجملة الثانية: في الأركان",
+     "pertinence": 0.56
+    },
+    {
+     "livre": "malik",
+     "ref": "657",
+     "titre": "كتاب الصيام",
+     "pertinence": 0.47
+    },
+    {
+     "livre": "ibnsalah",
+     "ref": "326",
+     "titre": "النوع الرابع والثلاثون: معرفة ناسخ الحديث ومنسوخه",
+     "pertinence": 0.46
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "hadith": [
+    {
+     "q": "اتقوا الله واعدلوا بين أولادكم",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "abudawud:3544",
+      "muslim:2365a",
+      "bukhari:7050"
+     ]
+    },
+    {
+     "q": "لا وصية لوارث",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "abudawud:2870",
+      "abudawud:2901",
+      "ibnmajah:2634"
+     ]
+    },
+    {
+     "q": "النعمان بن بشير نحلني أبي",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "nasai:3687",
+      "bukhari:3808",
+      "bukhari:3744"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "16:2",
+     "titre": "كتاب الوصايا ← القول في الأركان.",
+     "pertinence": 0.77
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "15:6",
+     "titre": "كتاب الاستحقاق ← كتاب الهبات",
+     "pertinence": 0.68
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "16:4",
+     "titre": "كتاب الوصايا ← القول في الموصى به والنظر في جنسه وقدره.",
+     "pertinence": 0.72
+    },
+    {
+     "livre": "malik",
+     "ref": "1459",
+     "titre": "كتاب الوصية",
+     "pertinence": 0.51
+    },
+    {
+     "livre": "malik",
+     "ref": "604",
+     "titre": "كتاب الزكاة",
+     "pertinence": 0.47
+    },
+    {
+     "livre": "malik",
+     "ref": "1460",
+     "titre": "كتاب الوصية",
+     "pertinence": 0.51
+    }
+   ]
+  },
+  {
+   "id": "P08",
+   "hadith": [
+    {
+     "q": "مروا أولادكم بالصلاة",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "abudawud:494",
+      "bukhari:1382",
+      "bukhari:1381"
+     ]
+    },
+    {
+     "q": "من رأى منكم منكرا",
+     "lue_a_la_lettre": [
+      "muslim:49a",
+      "ibnmajah:4013"
+     ],
+     "premiers": [
+      "muslim:49a",
+      "ibnmajah:3150",
+      "nasai:5009"
+     ]
+    },
+    {
+     "q": "إن الدين يسر",
+     "lue_a_la_lettre": [
+      "bukhari:39"
+     ],
+     "premiers": [
+      "bukhari:39",
+      "bukhari:6125",
+      "muslim:1886a"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:9",
+     "titre": "كتاب الطلاق ← الباب الثاني في معرفة الطلاق السني من البدعي.",
+     "pertinence": 0.5
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "18:12",
+     "titre": "كتاب الجنايات ← القول في شروط القاتل.",
+     "pertinence": 0.5
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "11:83",
+     "titre": "كتاب البيوع ← الباب الخامس في البيوع المنهي عنها من أجل الضرر أوالغبن.",
+     "pertinence": 0.43
+    }
+   ]
+  },
+  {
+   "id": "P09",
+   "hadith": [
+    {
+     "q": "سبيعة الأسلمية وضعت",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:523e",
+      "nasai:3520",
+      "ibnmajah:3750"
+     ]
+    },
+    {
+     "q": "تحد على ميت أربعة أشهر",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "bukhari:5334",
+      "ibnmajah:2087"
+     ]
+    },
+    {
+     "q": "امكثي في بيتك",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:334e",
+      "muslim:779",
+      "muslim:778"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:62",
+     "titre": "كتاب الطلاق ← الفصل الأول في عدة الزوجات. والنظر في عدة الزوجات ينقسم إلى نوعين:",
+     "pertinence": 1
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:67",
+     "titre": "كتاب الطلاق ← الفصل الأول في عدة الزوجات. والنظر في عدة الزوجات ينقسم إلى نوعين:",
+     "pertinence": 0.89
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "9:58",
+     "titre": "كتاب الطلاق ← الفصل الأول في عدة الزوجات. والنظر في عدة الزوجات ينقسم إلى نوعين:",
+     "pertinence": 0.89
+    },
+    {
+     "livre": "malik",
+     "ref": "1259",
+     "titre": "كتاب الطلاق",
+     "pertinence": 0.89
+    },
+    {
+     "livre": "malik",
+     "ref": "1190",
+     "titre": "كتاب الطلاق",
+     "pertinence": 0.58
+    },
+    {
+     "livre": "malik",
+     "ref": "1222",
+     "titre": "كتاب الطلاق",
+     "pertinence": 0.58
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "hadith": [
+    {
+     "q": "يحركها يدعو بها",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "bukhari:6304",
+      "ibnmajah:3874",
+      "tirmidhi:2859"
+     ]
+    },
+    {
+     "q": "يشير بأصبعه ولا يحركها",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:2617",
+      "muslim:2564a",
+      "bukhari:3286"
+     ]
+    },
+    {
+     "q": "وأشار بإصبعه السبابة",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:2616a",
+      "muslim:2587",
+      "tirmidhi:2634"
+     ]
+    }
+   ],
+   "livres": []
+  },
+  {
+   "id": "P11",
+   "hadith": [
+    {
+     "q": "المرأة خلقت من ضلع",
+     "lue_a_la_lettre": [
+      "bukhari:3331"
+     ],
+     "premiers": [
+      "bukhari:3331",
+      "muslim:715l",
+      "muslim:2996"
+     ]
+    },
+    {
+     "q": "استوصوا بالنساء خيرا",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "bukhari:3331",
+      "muslim:2738a",
+      "muslim:2527a"
+     ]
+    },
+    {
+     "q": "أعوج شيء في الضلع",
+     "lue_a_la_lettre": [
+      "bukhari:3331"
+     ],
+     "premiers": [
+      "bukhari:3331",
+      "muslim:715l",
+      "nasai:5476"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "6:10",
+     "titre": "كتاب الحج ← القول في الجنس الثاني.",
+     "pertinence": 0.85
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "6:2",
+     "titre": "كتاب الحج ← الجنس الأول.",
+     "pertinence": 0.85
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "2:91",
+     "titre": "كتاب الصلاة ← الفصل الأول في معرفة حكم صلاة الجماعة.",
+     "pertinence": 1
+    },
+    {
+     "livre": "malik",
+     "ref": "1293",
+     "titre": "كتاب البيوع",
+     "pertinence": 0.85
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "hadith": [
+    {
+     "q": "لا تضربوا كتاب الله بعضه ببعض",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "bukhari:1290",
+      "bukhari:5417",
+      "muslim:2163a"
+     ]
+    },
+    {
+     "q": "إنما نزل يصدق بعضه بعضا",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "muslim:2585",
+      "bukhari:3260",
+      "bukhari:2945"
+     ]
+    },
+    {
+     "q": "إنكم تقرءون هذه الآية وتضعونها",
+     "lue_a_la_lettre": [],
+     "premiers": [
+      "bukhari:5039",
+      "muslim:944a",
+      "muslim:944c"
+     ]
+    }
+   ],
+   "livres": [
+    {
+     "livre": "bidayamujtahid",
+     "ref": "8:32",
+     "titre": "كتاب النكاح ← الفصل الثالث في الصداق",
+     "pertinence": 0.65
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "2:238",
+     "titre": "كتاب الصلاة ← الباب التاسع في سجود القرآن.",
+     "pertinence": 0.64
+    },
+    {
+     "livre": "bidayamujtahid",
+     "ref": "11:185",
+     "titre": "كتاب البيوع ← كتاب الإجارات.",
+     "pertinence": 0.51
+    }
+   ]
+  }
+ ]
+}

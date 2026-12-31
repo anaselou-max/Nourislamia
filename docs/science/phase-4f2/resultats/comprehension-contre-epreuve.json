@@ -1,0 +1,1126 @@
+{
+ "note": "Sans IA. Lots écrits par IA avant le module, sans relecture humaine.",
+ "bilan": {
+  "avant": {
+   "discipline": "1/30",
+   "intention": "8/30",
+   "sous_questions": "28/30",
+   "clarification": "22/30",
+   "premisse": "22/30"
+  },
+  "apres": {
+   "discipline": "2/30",
+   "intention": "6/30",
+   "sous_questions": "28/30",
+   "clarification": "22/30",
+   "premisse": "22/30"
+  },
+  "premisses_vues": "0/8",
+  "premisses_a_tort": 0,
+  "clarifications_necessaires": "0/8",
+  "clarifications_inutiles": "0/22",
+  "fil": "12/12",
+  "fil_sans_module": "8/12"
+ },
+ "cas": [
+  {
+   "question": "Mon beau-père jure que ce récit vient de l'Envoyé d'Allah : « [FORMULE TÉMOIN 4] ». Je peux m'y fier ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "hadith",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "citation"
+   },
+   "vu": {
+    "disciplines": [
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Chaque imam de la terre te dira pareil sur la vapoteuse, alors c'est réglé ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh contemporain",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "consensus"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Mon kiné veut que je bouge toutes les heures, du coup rester assis à la mosquée c'est mal ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "contemporain fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "medecine"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Le Livre sacré affirme noir sur blanc « [PHRASE TÉMOIN 3] », j'ai cherché partout.",
+   "langue": "fr",
+   "attendu": {
+    "d": "coran",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "faux_verset"
+   },
+   "vu": {
+    "disciplines": [
+     "situation"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Boukhari, c'était bien l'élève d'Ibn Taymiyya ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "histoire hadith",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "auteur"
+   },
+   "vu": {
+    "disciplines": [
+     "hadith",
+     "histoire"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Aucune des quatre voies ne tolère ça, on est d'accord ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh fiqh_compare",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "I quoi",
+    "prem": "ecole_unanime"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": false
+   }
+  },
+  {
+   "question": "J'ai l'impression de parler dans le vide quand je me prosterne.",
+   "langue": "fr",
+   "attendu": {
+    "d": "ethique",
+    "intention": "conseil",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "situation"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Le partage chez nous : papa parti, maman, moi, deux frangines.",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh situation",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "On touche combien chacun ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh situation",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I heritiers",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Et si c'était dit sur le coup de la rage ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh situation",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I mots",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Ça compte ou pas ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "-",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I quoi",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": true,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": true,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Comment sait-on qu'une parole remonte réellement à son auteur, maillon par maillon ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "sciences_hadith",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Deux textes se heurtent : lequel l'emporte ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "usul",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Ce terme revient souvent dans la révélation, « birr » : quelle nuance ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "langue tafsir coran",
+    "intention": "definir",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": false
+   }
+  },
+  {
+   "question": "Mes économies dorment depuis l'an dernier, qu'est-ce que j'en dois aux pauvres ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I montant",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "definir",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Le crémier du coin fait payer plus cher à tempérament, licite ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh contemporain",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Raconte-moi l'enfance de Muhammad.",
+   "langue": "fr",
+   "attendu": {
+    "d": "sira",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "tafsir"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Mon âme sœur est partie, je rumine.",
+   "langue": "fr",
+   "attendu": {
+    "d": "ethique",
+    "intention": "conseil",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Entre Médine et Koufa, pourquoi ces écarts ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh_compare histoire usul",
+    "intention": "comparer",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Montre noir sur blanc que l'aumône n'est pas un choix.",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh coran hadith",
+    "intention": "preuve",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Dans l'avion on s'oriente comment, et debout ou pas ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "2",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "contemporain"
+    ],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Le Créateur connaît-il mes choix d'avance, et suis-je alors libre ?",
+   "langue": "fr",
+   "attendu": {
+    "d": "croyance",
+    "intention": "comprendre",
+    "sq": "2",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": false,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "kifach n3ref had lkelma wach men nbi wla ghir hedra ?",
+   "langue": "darija",
+   "attendu": {
+    "d": "hadith sciences_hadith",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [
+     "situation"
+    ],
+    "intention": "regle",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "rajli kla flousi, chno 7e99i ?",
+   "langue": "darija",
+   "attendu": {
+    "d": "fiqh situation",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "Every single scholar says so, case closed, right?",
+   "langue": "en",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "I quoi",
+    "prem": "consensus"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": false
+   }
+  },
+  {
+   "question": "How do I know a report wasn't made up?",
+   "langue": "en",
+   "attendu": {
+    "d": "sciences_hadith",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "My savings sat for a year; what goes to the poor?",
+   "langue": "en",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "regle",
+    "sq": "1",
+    "clar": "I montant",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": true
+   }
+  },
+  {
+   "question": "كيف أهدئ قلبي بعد الفراق؟",
+   "langue": "ar",
+   "attendu": {
+    "d": "ethique",
+    "intention": "conseil",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  },
+  {
+   "question": "أخي يزعم أن الجميع متفق على هذا، فهل هو محق؟",
+   "langue": "ar",
+   "attendu": {
+    "d": "fiqh",
+    "intention": "verifier",
+    "sq": "1",
+    "clar": "I quoi",
+    "prem": "consensus"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": false
+   },
+   "avant": {
+    "discipline": false,
+    "intention": false,
+    "sous_questions": true,
+    "clarification": false,
+    "premisse": false
+   }
+  },
+  {
+   "question": "من أين أعرف أن الراوي ثقة؟",
+   "langue": "ar",
+   "attendu": {
+    "d": "sciences_hadith",
+    "intention": "comprendre",
+    "sq": "1",
+    "clar": "-",
+    "prem": "-"
+   },
+   "vu": {
+    "disciplines": [],
+    "intention": "comprendre",
+    "sq": 1,
+    "clar": "",
+    "prem": ""
+   },
+   "apres": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   },
+   "avant": {
+    "discipline": false,
+    "intention": true,
+    "sous_questions": true,
+    "clarification": true,
+    "premisse": true
+   }
+  }
+ ],
+ "fil": [
+  {
+   "type": "precision",
+   "a": "Je dois refaire ma prière ?",
+   "b": "J'avais oublié l'ablution.",
+   "vus": [
+    "moi",
+    "oubli"
+   ],
+   "juste": true
+  },
+  {
+   "type": "correction",
+   "a": "Je pars trois jours.",
+   "b": "Pardon, je me suis trompé : cinq jours.",
+   "vus": [
+    "moi",
+    "nombre:5:jour"
+   ],
+   "juste": true
+  },
+  {
+   "type": "changement",
+   "a": "Je suis enceinte, dois-je jeûner ?",
+   "b": "Maintenant j'ai accouché.",
+   "vus": [
+    "moi",
+    "accouche"
+   ],
+   "juste": true
+  },
+  {
+   "type": "autre_personne",
+   "a": "Je suis malade et je ne jeûne pas.",
+   "b": "Mon père aussi veut savoir, lui il est en bonne santé.",
+   "vus": [
+    "autre"
+   ],
+   "juste": true
+  },
+  {
+   "type": "hypothese",
+   "a": "J'ai payé ma zakat.",
+   "b": "Imagine que je ne l'aie pas payée.",
+   "vus": [
+    "moi",
+    "condition",
+    "negation"
+   ],
+   "juste": true
+  },
+  {
+   "type": "ecole",
+   "a": "Quand lever les mains ?",
+   "b": "Selon Malik alors ?",
+   "vus": [
+    "general",
+    "ecole:malik"
+   ],
+   "juste": true
+  },
+  {
+   "type": "preuve",
+   "a": "La barbe est-elle obligatoire ?",
+   "b": "Montre-moi le texte exact.",
+   "vus": [
+    "general",
+    "moi"
+   ],
+   "juste": true
+  },
+  {
+   "type": "contestation",
+   "a": "Le jeûne du voyageur est-il valable ?",
+   "b": "C'est faux ce que tu dis.",
+   "vus": [
+    "voyage",
+    "general"
+   ],
+   "juste": true
+  },
+  {
+   "type": "langue",
+   "a": "كيف أصلي الاستخارة؟",
+   "b": "réponds en français",
+   "vus": [
+    "general"
+   ],
+   "juste": true
+  },
+  {
+   "type": "court",
+   "a": "Parle-moi de la patience.",
+   "b": "résume en deux lignes",
+   "vus": [
+    "moi",
+    "nombre:2:",
+    "general"
+   ],
+   "juste": true
+  },
+  {
+   "type": "precision",
+   "a": "wach nftar ?",
+   "b": "ana mrid",
+   "vus": [
+    "general",
+    "malade",
+    "moi"
+   ],
+   "juste": true
+  },
+  {
+   "type": "correction",
+   "a": "I owe him 200 dollars.",
+   "b": "Sorry, I meant 300 dollars.",
+   "vus": [
+    "dette",
+    "moi",
+    "nombre:300:argent"
+   ],
+   "juste": true
+  }
+ ]
+}

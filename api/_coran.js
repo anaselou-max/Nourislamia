@@ -8,6 +8,7 @@ import { comprendre, langueDe } from './_question.js';
 import { enrichir } from './_concepts.js';
 import * as A from './_arabe.js';
 import { lemushaf, places, references, citees, reconnaitre, dansLaPhrase, latin, approcher, simple, ETATS } from './_mushaf.js';
+import { comprendre4f2 } from './_version.js';
 
 const unefois = f => { let p; return () => (p ||= f().catch(e => { p = null; throw e; })); };
 const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -161,6 +162,8 @@ const NOM = { muyassar: 'al-Muyassar', sadi: 'as-Sa‘di', ibnkathir: 'Ibn Kathi
 // Le texte remis à l'IA qui écrit. Chaque couche porte son nom : texte original, traduction (avec son édition), commentaire (avec son auteur), relevé du programme.
 export async function dossierCoran(D, lang = 'fr') {
   const { verset } = await import('./_imam.js'), f = await unFonds(), L = ['DOSSIER CORANIQUE — cherché dans le mushaf par programme. Un verset trouvé n’est pas une règle. Pose [[s:v]] pour citer ; n’écris jamais le texte toi-même.'];
+  // Trouvé sans ses voyelles n'est pas « exact » : les signes sont comparés à part, et une différence n'est jamais dite fausse (une lecture reçue peut la porter)
+  if (['exacte', 'partielle', 'plusieurs', 'mauvaise-reference'].includes(D.citation.etat) && D.citation.citee && comprendre4f2()) { const { comparerCitation, STATUTS } = await import('./_voyelles.js'), v = await comparerCitation(D.citation.citee); L.push(`VOYELLES DE LA CITATION : ${STATUTS[v.statut]}.${v.statut === 'a_verifier' ? ` Mots concernés : ${[...new Set(v.differences.map(d => `« ${d.cite} », et dans l’édition de référence « ${d.reference} »`))].slice(0, 3).join(' ; ')}. Ne dis pas que la citation est exacte, ni qu’elle est fausse : une lecture reçue peut différer, et nous n’avons pas de registre des lectures.` : ''}`); }
   if (D.citation.etat && D.citation.par !== 'reference') L.push(`CITATION DU LECTEUR : ${D.citation.traduite ? 'Cette phrase, donnée en traduction, n’a pas été retrouvée. Une traduction peut être très différente : dis seulement que tu ne l’as pas retrouvée.' : DIT[D.citation.etat]}${D.citation.refs?.length ? ' Lieu : ' + D.citation.refs.slice(0, 6).join(', ') + '.' : ''}${D.citation.citee ? ` Mots comparés, sans leurs voyelles : « ${D.citation.citee} ».` : ''}${D.citation.dite ? ` Référence donnée : ${D.citation.dite}.` : ''}`);
   let place = TRI.place - L.join('\n').length; const poser = t => { if (t.length > place) return false; L.push(t); place -= t.length; return true; }, omis = [];
   const deux = async ref => { const v = await verset(ref, lang); return `texte original : ${v.versets[0].ar}\n  traduction (${v.auteur}, ${v.langue} ${v.version || ''}) : ${v.versets[0].sens}`; };
