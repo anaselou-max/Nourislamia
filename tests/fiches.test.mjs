@@ -1,0 +1,16 @@
+// La fiche scientifique : tous les champs, rien d'inventé, 20 langues
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { fiche } from '../livres-fiche.js';
+const J = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url), 'utf8')), L = readdirSync(new URL('../assets/livres/textes/', import.meta.url)).map(f => f.slice(0, -5)), F = J('assets/livres/fiches.json').ouvrages, R = J('assets/livres/registre.json');
+const CHAMPS = 'nature appart portee verificateur maison dateEd volumes recension provNum provTrad limites corrections'.split(' ');
+test('chaque champ demandé a son nom dans les 20 langues, et paraît dans chaque fiche', () => {
+  assert.equal(L.length, 20); for (const l of L) { const u = J(`assets/livres/textes/${l}.json`); for (const k of [...CHAMPS, 'parIA', 'zahiri', 'tradAuto', 'sansCorr', 'cEtat', 'cTitre', 'cDegres']) assert.ok(u.sci[k]?.length > 1, l + ' ' + k); for (const [id, o] of Object.entries(F)) { const h = fiche(o, u, { langue: l }); for (const k of CHAMPS) assert.ok(h.includes(`<dt>${u.sci[k].replace(/'/g, "'")}</dt>`), `${l} ${id} ${k}`); assert.ok(!/undefined|null|NaN|\[object/.test(h), id); } }
+});
+test('un classement fait par IA le dit ; une recension inconnue reste inconnue', () => { const u = J('assets/livres/textes/fr.json'); for (const [id, o] of Object.entries(F)) { const h = fiche(o, u, { langue: 'fr' }); assert.ok(h.includes(u.sci.parIA), id); assert.match(h, new RegExp(`${u.sci.recension}</dt><dd><span class="lv-inconnu">`), id); } });
+test('Bidayat al-Mujtahid : auteur malikite, livre qui compare les écoles', () => { for (const l of L) { const u = J(`assets/livres/textes/${l}.json`), h = fiche(F.bidayamujtahid, u, { langue: l }); assert.ok(h.includes(`<dt>${u.sci.appart}</dt><dd>${u.ecoles.maliki}</dd>`), l); assert.ok(h.includes(`<dt>${u.sci.portee}</dt><dd>${u.sci.nCompare}</dd>`), l); } });
+test('les états montrés sont ceux du registre : aucun livre incomplet n’est dit entier', () => { for (const [id, e] of Object.entries(R.editions)) if (F[id]) { if (e.e === 'partiel') assert.equal(F[id].b, 'partielle', id); if (e.e === 'incertain') assert.equal(F[id].b, 'inconnue', id); assert.notEqual(F[id].b, 'verifiee', id); assert.equal(F[id].e, 'aucune', id); } });
+test('la page des sources présente ce que l’on y trouve, puis sa limite', () => { assert.match(J('langues/fr.json').mDesc, /^Retrouve les textes originaux, leurs références et les jugements documentés des spécialistes\. .*ne valide pas/); for (const l of L) assert.ok(J(`langues/${l}.json`).mDesc.length > 40, l); });
+test('« degré non établi » ne se lit jamais « hadith non authentique »', () => { const PIEGE = { ar: /ثابت|يثبت/, ur: /ثابت/, fa: /ثابت/, hi: /साबित|प्रमाणित/, bn: /প্রমাণিত/, sw: /thibitish/, ha: /tabbata/, de: /gesichert/ }; for (const [l, r] of Object.entries(PIEGE)) { const a = J(`assets/imam/textes/${l}.json`).degreInconnu, b = J(`assets/livres/textes/${l}.json`).nonEtabli; assert.ok(a && !r.test(a), l + ' ' + a); assert.ok(b && !r.test(b), l + ' ' + b); } });
+test('« documenté » n’est pas traduit par « certifié »', () => { assert.ok(!/विशेषज्ञों के प्रमाणित/.test(J('langues/hi.json').mDesc)); assert.ok(!/مستند/.test(J('langues/ur.json').mDesc)); });

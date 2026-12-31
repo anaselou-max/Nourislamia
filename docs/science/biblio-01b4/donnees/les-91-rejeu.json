@@ -1,0 +1,925 @@
+{
+"sets": {
+"100 plans de la 3C": {
+"total": 100,
+"touche": 13,
+"perd": 14,
+"vide": 0,
+"moins": 1,
+"det": [
+[
+"g01-03",
+[
+"abudawud:4868"
+],
+14,
+14
+],
+[
+"g01-07",
+[
+"nasai:3261"
+],
+11,
+11
+],
+[
+"g03-01",
+[
+"abudawud:4868"
+],
+7,
+7
+],
+[
+"g03-05",
+[
+"ibnmajah:1581"
+],
+11,
+11
+],
+[
+"g03-07",
+[
+"abudawud:4868"
+],
+14,
+14
+],
+[
+"g03-10",
+[
+"abudawud:4868"
+],
+14,
+14
+],
+[
+"g04-05",
+[
+"tirmidhi:1959"
+],
+11,
+12
+],
+[
+"g05-06",
+[
+"ibnmajah:480"
+],
+28,
+28
+],
+[
+"g06-05",
+[
+"nasai:2626",
+"ibnmajah:3904"
+],
+14,
+13
+],
+[
+"g07-05",
+[
+"abudawud:4868"
+],
+25,
+25
+],
+[
+"g07-09",
+[
+"tirmidhi:2331"
+],
+14,
+14
+],
+[
+"g08-02",
+[
+"tirmidhi:639"
+],
+18,
+18
+],
+[
+"g08-05",
+[
+"nasai:3730"
+],
+14,
+14
+]
+]
+},
+"17 de la V2": {
+"total": 17,
+"touche": 2,
+"perd": 2,
+"vide": 0,
+"moins": 0,
+"det": [
+[
+"R02",
+[
+"ibnmajah:1690"
+],
+28,
+28
+],
+[
+"R10",
+[
+"ibnmajah:480"
+],
+28,
+28
+]
+]
+},
+"14 de la 2C": {
+"total": 14,
+"touche": 1,
+"perd": 1,
+"vide": 0,
+"moins": 0,
+"det": [
+[
+"R02",
+[
+"ibnmajah:1690"
+],
+28,
+28
+]
+]
+}
+},
+"reponses": [
+{
+"lot": "14 questions de la V2",
+"id": "R02",
+"q": "Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du vendredi, peut-il raccourcir ses autres prières, et peut-il ne pas jeûner ? Traite les trois points séparément.",
+"transmis": [
+"ibnmajah:1690"
+],
+"cites": [],
+"hadithsCites": [
+"bukhari:877",
+"nasai:2274"
+]
+},
+{
+"lot": "14 questions de la V2",
+"id": "R10",
+"q": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
+"transmis": [
+"ibnmajah:480"
+],
+"cites": [],
+"hadithsCites": []
+},
+{
+"lot": "4A",
+"id": "Q07",
+"var": "",
+"q": "Quelle différence existe-t-il entre un hadith faible, un hadith très faible et un hadith fabriqué ? Peut-on attribuer avec certitude ces trois catégories au Prophète ﷺ ?",
+"transmis": [
+"tirmidhi:2669",
+"abudawud:4868"
+],
+"cites": [],
+"hadithsCites": [
+"bukhari:109",
+"ibnmajah:41"
+]
+},
+{
+"lot": "4A",
+"id": "Q10",
+"var": "",
+"q": "On m'a expliqué que les quatre écoles juridiques sont obligatoirement d'accord sur toutes les pratiques de la prière puisque leur référence est le même Coran. Cette affirmation est-elle fondée ?",
+"transmis": [
+"ibnmajah:398"
+],
+"cites": [],
+"hadithsCites": [
+"muslim:394c",
+"muslim:1716a"
+]
+},
+{
+"lot": "4A",
+"id": "Q20",
+"var": "",
+"q": "Puisqu'un hadith authentique ne peut jamais faire l'objet de plusieurs interprétations juridiques valables, pourquoi certains savants continuent-ils à diverger malgré son authenticité ?",
+"transmis": [
+"ibnmajah:398"
+],
+"cites": [],
+"hadithsCites": [
+"tirmidhi:2657",
+"muslim:1716a"
+]
+}
+],
+"hadiths": {
+"abudawud:1635": [
+[
+"ibnmajah:1841",
+0.5
+]
+],
+"abudawud:1984": [
+[
+"abudawud:1985",
+0.71
+]
+],
+"abudawud:4868": [],
+"abudawud:4889": [],
+"abudawud:4896": [],
+"abudawud:5264": [
+[
+"muslim:2240c",
+1
+]
+],
+"tirmidhi:356": [
+[
+"abudawud:596",
+1
+]
+],
+"tirmidhi:388": [
+[
+"tirmidhi:965",
+0.47
+],
+[
+"ibnmajah:1424",
+0.47
+]
+],
+"tirmidhi:639": [
+[
+"ibnmajah:1816",
+1
+],
+[
+"nasai:2489",
+0.73
+],
+[
+"ibnmajah:1817",
+0.62
+]
+],
+"tirmidhi:672": [],
+"tirmidhi:765": [],
+"tirmidhi:782": [
+[
+"ibnmajah:1761",
+1
+],
+[
+"bukhari:5192",
+0.45
+]
+],
+"tirmidhi:966": [
+[
+"muslim:2573",
+0.65
+]
+],
+"tirmidhi:1079": [
+[
+"tirmidhi:1078",
+1
+],
+[
+"ibnmajah:2413",
+1
+]
+],
+"tirmidhi:1195": [
+[
+"nasai:3500",
+1
+],
+[
+"bukhari:5345",
+0.83
+],
+[
+"nasai:3504",
+0.8
+]
+],
+"tirmidhi:1382": [
+[
+"muslim:1553a",
+0.86
+]
+],
+"tirmidhi:1525": [
+[
+"abudawud:3290",
+0.83
+],
+[
+"nasai:3835",
+0.83
+],
+[
+"nasai:3836",
+0.83
+]
+],
+"tirmidhi:1629": [
+[
+"muslim:1895a",
+0.8
+],
+[
+"abudawud:2509",
+0.8
+],
+[
+"nasai:3180",
+0.8
+]
+],
+"tirmidhi:1852": [
+[
+"ibnmajah:3319",
+0.5
+]
+],
+"tirmidhi:1955": [],
+"tirmidhi:1959": [],
+"tirmidhi:2068": [
+[
+"bukhari:4478",
+0.56
+],
+[
+"muslim:2049a",
+0.56
+],
+[
+"muslim:2049b",
+0.56
+]
+],
+"tirmidhi:2326": [
+[
+"abudawud:1645",
+0.45
+]
+],
+"tirmidhi:2331": [],
+"tirmidhi:2620": [
+[
+"abudawud:4678",
+1
+],
+[
+"ibnmajah:1078",
+1
+],
+[
+"nasai:464",
+0.75
+]
+],
+"tirmidhi:2631": [
+[
+"bukhari:33",
+1
+],
+[
+"bukhari:2682",
+1
+],
+[
+"bukhari:2749",
+1
+]
+],
+"tirmidhi:2632": [
+[
+"bukhari:2459",
+0.86
+],
+[
+"bukhari:3178",
+0.83
+],
+[
+"abudawud:4688",
+0.63
+]
+],
+"tirmidhi:2669": [
+[
+"bukhari:3461",
+1
+]
+],
+"tirmidhi:2755": [
+[
+"abudawud:5229",
+0.56
+]
+],
+"tirmidhi:2761": [
+[
+"nasai:13",
+1
+],
+[
+"nasai:5047",
+1
+]
+],
+"tirmidhi:2849": [
+[
+"muslim:2256a",
+1
+]
+],
+"tirmidhi:2908": [
+[
+"bukhari:5028",
+0.8
+],
+[
+"abudawud:1452",
+0.8
+],
+[
+"ibnmajah:212",
+0.8
+]
+],
+"tirmidhi:2909": [
+[
+"abudawud:1452",
+1
+],
+[
+"bukhari:5027",
+1
+],
+[
+"bukhari:5028",
+0.6
+]
+],
+"tirmidhi:2915": [],
+"tirmidhi:3534": [],
+"tirmidhi:2970": [],
+"nasai:558": [],
+"nasai:1378": [],
+"nasai:1797": [
+[
+"nasai:1796",
+0.53
+]
+],
+"nasai:2128": [
+[
+"muslim:1081a",
+0.53
+],
+[
+"nasai:2119",
+0.53
+],
+[
+"ibnmajah:1655",
+0.53
+]
+],
+"nasai:2191": [
+[
+"bukhari:37",
+1
+],
+[
+"muslim:759a",
+1
+],
+[
+"nasai:1602",
+1
+]
+],
+"nasai:2211": [
+[
+"nasai:2213",
+0.55
+],
+[
+"bukhari:7492",
+0.47
+]
+],
+"nasai:2566": [],
+"nasai:2626": [],
+"nasai:3147": [
+[
+"muslim:1876d",
+0.86
+],
+[
+"tirmidhi:1656",
+0.81
+],
+[
+"bukhari:2803",
+0.64
+]
+],
+"nasai:3164": [],
+"nasai:3242": [
+[
+"nasai:3240",
+1
+],
+[
+"abudawud:2080",
+0.67
+],
+[
+"nasai:3238",
+0.67
+]
+],
+"nasai:3261": [
+[
+"nasai:3260",
+0.55
+],
+[
+"muslim:1421b",
+0.45
+],
+[
+"nasai:3262",
+0.45
+]
+],
+"nasai:3485": [
+[
+"nasai:3487",
+0.71
+]
+],
+"nasai:3645": [],
+"nasai:3714": [],
+"nasai:3730": [],
+"nasai:3740": [
+[
+"abudawud:3551",
+1
+],
+[
+"nasai:3743",
+0.5
+]
+],
+"nasai:3840": [
+[
+"abudawud:3290",
+1
+],
+[
+"nasai:3835",
+1
+],
+[
+"nasai:3836",
+1
+]
+],
+"nasai:3995": [
+[
+"muslim:1678a",
+0.88
+],
+[
+"ibnmajah:2615",
+0.88
+],
+[
+"bukhari:6864",
+0.63
+]
+],
+"nasai:4092": [
+[
+"bukhari:2480",
+1
+],
+[
+"muslim:141a",
+1
+],
+[
+"tirmidhi:1419",
+1
+]
+],
+"nasai:4281": [
+[
+"bukhari:3322",
+0.88
+],
+[
+"muslim:2106a",
+0.88
+],
+[
+"muslim:2106b",
+0.88
+]
+],
+"nasai:4430": [
+[
+"nasai:5651",
+0.59
+]
+],
+"nasai:4795": [
+[
+"nasai:4793",
+0.5
+],
+[
+"nasai:4791",
+0.47
+]
+],
+"nasai:4970": [
+[
+"tirmidhi:1449",
+1
+],
+[
+"nasai:4960",
+1
+],
+[
+"nasai:4961",
+1
+]
+],
+"nasai:5081": [
+[
+"nasai:5078",
+1
+],
+[
+"nasai:5079",
+1
+],
+[
+"nasai:5082",
+1
+]
+],
+"nasai:5519": [],
+"ibnmajah:205": [],
+"ibnmajah:398": [
+[
+"abudawud:101",
+0.89
+],
+[
+"tirmidhi:25",
+0.75
+],
+[
+"ibnmajah:397",
+0.75
+]
+],
+"ibnmajah:399": [
+[
+"abudawud:101",
+0.89
+],
+[
+"tirmidhi:25",
+0.75
+],
+[
+"ibnmajah:397",
+0.75
+]
+],
+"ibnmajah:480": [
+[
+"nasai:163",
+0.5
+],
+[
+"ibnmajah:479",
+0.5
+]
+],
+"ibnmajah:499": [],
+"ibnmajah:527": [
+[
+"nasai:304",
+0.57
+]
+],
+"ibnmajah:790": [
+[
+"ibnmajah:788",
+0.67
+],
+[
+"ibnmajah:789",
+0.58
+],
+[
+"nasai:839",
+0.5
+]
+],
+"ibnmajah:876": [
+[
+"ibnmajah:877",
+0.92
+],
+[
+"tirmidhi:267",
+0.58
+],
+[
+"nasai:1063",
+0.58
+]
+],
+"ibnmajah:990": [],
+"ibnmajah:1012": [
+[
+"bukhari:1167",
+0.8
+],
+[
+"bukhari:444",
+0.55
+],
+[
+"muslim:714a",
+0.55
+]
+],
+"ibnmajah:1126": [
+[
+"tirmidhi:500",
+0.46
+]
+],
+"ibnmajah:1581": [],
+"ibnmajah:1640": [],
+"ibnmajah:1690": [],
+"ibnmajah:1931": [
+[
+"muslim:1408e",
+1
+],
+[
+"nasai:3292",
+1
+],
+[
+"nasai:3294",
+1
+]
+],
+"ibnmajah:2183": [],
+"ibnmajah:2337": [],
+"ibnmajah:2493": [],
+"ibnmajah:2528": [
+[
+"bukhari:2522",
+0.6
+],
+[
+"muslim:1501c",
+0.54
+],
+[
+"abudawud:3940",
+0.5
+]
+],
+"ibnmajah:2594": [
+[
+"tirmidhi:1449",
+1
+],
+[
+"nasai:4960",
+1
+],
+[
+"nasai:4961",
+1
+]
+],
+"ibnmajah:2617": [
+[
+"muslim:1678a",
+1
+],
+[
+"ibnmajah:2615",
+1
+],
+[
+"bukhari:6864",
+0.71
+]
+],
+"ibnmajah:2672": [
+[
+"nasai:4834",
+1
+],
+[
+"nasai:4835",
+1
+],
+[
+"nasai:4838",
+1
+]
+],
+"ibnmajah:2674": [
+[
+"ibnmajah:2673",
+0.8
+],
+[
+"bukhari:6912",
+0.5
+],
+[
+"muslim:1710a",
+0.5
+]
+],
+"ibnmajah:2684": [],
+"ibnmajah:3296": [
+[
+"tirmidhi:1860",
+0.54
+]
+],
+"ibnmajah:3904": [
+[
+"muslim:2266b",
+0.56
+],
+[
+"ibnmajah:3900",
+0.45
+]
+],
+"ibnmajah:3906": [],
+"ibnmajah:3987": [
+[
+"ibnmajah:3986",
+1
+],
+[
+"muslim:145",
+0.86
+],
+[
+"tirmidhi:2629",
+0.86
+]
+],
+"ibnmajah:4206": [
+[
+"ibnmajah:4207",
+1
+],
+[
+"muslim:2987a",
+0.6
+]
+]
+}
+}
