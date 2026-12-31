@@ -1,0 +1,40 @@
+fr|Ça m'est sorti de la tête et j'ai croqué dans une pomme.|J'ai croqué dans une pomme, tant pis pour le jeûne.|oubli|volontaire
+fr|Je me suis assoupie, l'heure du asr est passée.|J'ai laissé passer asr devant un film.|sommeil|volontaire
+fr|Nous avons atterri à Istanbul hier, retour dimanche.|Istanbul est ma ville depuis toujours.|voyage|resident
+fr|Mes billets sont pris pour jeudi.|Je suis à l'hôtel jusqu'à jeudi.|intention_voyage|voyage
+fr|La fièvre me cloue au lit.|Je redoute que le jeûne me rende souffrant.|malade incapable|crainte_maladie
+fr|On m'a mis le couteau sous la gorge pour que je signe.|J'ai signé en connaissance de cause.|contrainte|volontaire
+fr|Personne ne m'avait dit que c'était de l'alcool.|On m'avait prévenu que c'était de l'alcool.|ignorance|connaissance
+fr|Je mets seulement les deux parties en relation.|La marchandise est dans mon garage.|intermediaire|possede
+fr|La marchandise arrivera chez moi après le paiement du client.|La marchandise m'appartient.|pas_possede|possede
+fr|Zéro prière cette semaine.|Toutes mes prières cette semaine.|negation|-
+fr|Impossible de dire si c'était la deuxième ou la troisième unité.|C'était la troisième unité, aucun doute.|doute|certitude
+fr|Elle a dit non, la famille a dit oui.|Elle a dit oui.|sans_consentement|consentement
+fr|Aux dires de mon collègue, la chicha est tolérée.|Pour moi la chicha est tolérée.|rapporte|moi
+fr|Le ventre arrondi de sept mois, elle jeûne.|Son bébé a une semaine, elle jeûne.|enceinte|accouche
+fr|Mon grand-père nous a quittés en laissant un crédit.|Mon grand-père rembourse un crédit.|mort dette|dette
+fr|Tous mes biens lui reviennent, la voiture mise de côté.|Tous mes biens lui reviennent.|exception|-
+fr|Tant qu'il ne paie pas, je garde le bien.|Je garde le bien.|condition|-
+fr|Une douzaine de jours manquent.|Une vingtaine de jours manquent.|nombre:12:jour|nombre:20:jour
+fr|D'abord le visage, ensuite les mains.|D'abord les mains, ensuite le visage.|ordre:visage>mains|ordre:mains>visage
+fr|jé zapé ke je jeuné|jé craké direct|oubli|volontaire
+en|I had a bite before it hit me that it was Ramadan.|I had a bite because I felt like it.|oubli|volontaire
+en|My alarm failed me and dawn was gone.|I ignored my alarm and dawn was gone.|sommeil|volontaire
+en|We landed yesterday and stay till Friday.|This is my hometown.|voyage|resident
+en|He put a gun to my head and I said the words.|I meant every word I said.|contrainte|volontaire
+en|Nobody told me it was pork gelatin.|The label said pork gelatin.|ignorance|connaissance
+en|Was it three or four units? No clue.|Four units, positive.|doute|certitude
+en|The goods are still at the factory, not mine.|The goods are in my shop.|pas_possede|possede
+en|The bride kept saying no.|The bride said yes happily.|sans_consentement|consentement
+ar|غاب عن بالي أنني صائم فأكلت|أكلت وأنا متعمد|oubli|volontaire
+ar|لم أستيقظ إلا بعد الشروق|استيقظت ولم أقم إلى الصلاة|sommeil|volontaire
+ar|وصلنا أمس إلى المدينة ونعود غدا|المدينة مسقط رأسي|voyage|resident
+ar|هددوني بالسلاح فوقعت|وقعت طوعا|contrainte|volontaire
+ar|لا أدري أصليت ثلاثا أم أربعا|صليت أربعا يقينا|doute|certitude
+ar|البضاعة ما زالت عند المصنع|البضاعة في مخزني|pas_possede|possede
+darija|mcha men bali bli ramdan w chrebt|chrebt w ma sou9ich|oubli|volontaire
+darija|ma fe9t 7ta l d7a|fe9t w b9it f lfrach|sommeil|volontaire
+darija|jina l tanja simana wa7da|tanja bladi|voyage|resident
+darija|حطو عليا السيف|ساينت برضايا|contrainte|volontaire
+id|Baru sadar puasa setelah menelan nasi.|Saya makan saja walau puasa.|oubli|volontaire
+tr|Aklımdan çıkmış, bir lokma yedim.|Canım istedi, yedim.|oubli|volontaire
