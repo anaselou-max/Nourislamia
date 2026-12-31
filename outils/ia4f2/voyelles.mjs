@@ -1,0 +1,10 @@
+// node outils/ia4f2/voyelles.mjs [--ecrire] : tout le mushaf, puis des altérations d'un seul signe. Aucun texte altéré n'est gardé : seulement les comptes.
+import { writeFileSync } from 'node:fs'; import { lemushaf, places, reconnaitre } from '../../api/_mushaf.js'; import { comparerCitation, comparerMot, lettres } from '../../api/_voyelles.js';
+const M = await lemushaf(), V = '\u064e\u064f\u0650', B = {}, plus = (k, s) => { (B[k] ||= {})[s] = (B[k][s] || 0) + 1; }; let g = 7; const h = n => (g = g * 48271 % 2147483647) % n;
+const dire = v => { const l = []; for (let k = v.a; k < v.b && l.length < 7; k++) l.push(M.mots[k].o); return l; };
+let mots = 0, faux = 0; for (const m of M.mots) { mots++; if (comparerMot(m.o, m.o).d.length) faux++; }
+const pas = 13; for (let i = 0; i < M.versets.length; i += pas) { const l = dire(M.versets[i]); if (l.length < 3) continue; const t = l.join(' ');
+  plus('à la lettre', (await comparerCitation(t)).statut); plus('sans aucun signe', (await comparerCitation(t.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u08f0-\u08f2]/g, ''))).statut);
+  const signes = [...t].map((c, k) => [c, k]).filter(([c]) => V.includes(c)); if (signes.length > 3) { const [c, k] = signes[h(signes.length)], autre = V[(V.indexOf(c) + 1 + h(2)) % 3], u = t.slice(0, k) + autre + t.slice(k + 1); const s = (await comparerCitation(u)).statut; plus('une voyelle changée', s); plus('même altération, ancien contrôle 4F.1', (await reconnaitre(u)).etat); const [, k2] = signes[h(signes.length)]; plus('une voyelle effacée', (await comparerCitation(t.slice(0, k2) + t.slice(k2 + 1))).statut); }
+  const sh = t.indexOf('\u0651'); if (sh > 0) plus('un redoublement effacé', (await comparerCitation(t.slice(0, sh) + t.slice(sh + 1))).statut); }
+console.log({ mots, mots_differents_d_eux_memes: faux }, B); if (process.argv.includes('--ecrire')) writeFileSync('docs/science/phase-4f2/resultats/voyelles.json', JSON.stringify({ note: 'Un verset sur 13. Aucune phrase altérée n’est gardée.', mots, mots_differents_d_eux_memes: faux, comptes: B }, null, 1));

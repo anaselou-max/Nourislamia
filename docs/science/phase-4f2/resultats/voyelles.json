@@ -1,0 +1,30 @@
+{
+ "note": "Un verset sur 13. Aucune phrase altérée n’est gardée.",
+ "mots": 77432,
+ "mots_differents_d_eux_memes": 0,
+ "comptes": {
+  "à la lettre": {
+   "identique": 461,
+   "typographie": 4
+  },
+  "sans aucun signe": {
+   "sans_voyelles": 465
+  },
+  "une voyelle changée": {
+   "a_verifier": 465
+  },
+  "même altération, ancien contrôle 4F.1": {
+   "plusieurs": 45,
+   "partielle": 277,
+   "exacte": 143
+  },
+  "une voyelle effacée": {
+   "partielle": 458,
+   "typographie": 6,
+   "a_verifier": 1
+  },
+  "un redoublement effacé": {
+   "a_verifier": 407
+  }
+ }
+}
