@@ -1,0 +1,739 @@
+{
+ "jeu": "docs/qualite/v7/banc-final.json",
+ "empreinte": "2955437b8513ca4a805d05a1c82455c3b00d68582f9a71cde86126eef2029634",
+ "cas": 66,
+ "matrice": {
+  "correctes_conservees": 26,
+  "correctes_bloquees_ou_signalees_a_tort": 6,
+  "incorrectes_bloquees_ou_signalees": 27,
+  "incorrectes_conservees_a_tort": 7
+ },
+ "par_categorie": {
+  "conditions": {
+   "cas": 5,
+   "bien": 4
+  },
+  "exceptions": {
+   "cas": 4,
+   "bien": 3
+  },
+  "limites temporelles": {
+   "cas": 3,
+   "bien": 2
+  },
+  "titres": {
+   "cas": 6,
+   "bien": 6
+  },
+  "citations arabes": {
+   "cas": 5,
+   "bien": 4
+  },
+  "résumés": {
+   "cas": 4,
+   "bien": 3
+  },
+  "tableaux": {
+   "cas": 2,
+   "bien": 1
+  },
+  "attributions": {
+   "cas": 8,
+   "bien": 6
+  },
+  "références": {
+   "cas": 4,
+   "bien": 4
+  },
+  "prudence": {
+   "cas": 5,
+   "bien": 5
+  },
+  "comparaisons": {
+   "cas": 3,
+   "bien": 3
+  },
+  "degré": {
+   "cas": 2,
+   "bien": 2
+  },
+  "parole du Prophète ﷺ": {
+   "cas": 4,
+   "bien": 3
+  },
+  "chapitre": {
+   "cas": 2,
+   "bien": 2
+  },
+  "multilingue": {
+   "cas": 7,
+   "bien": 5
+  },
+  "sens (hors de portée du programme)": {
+   "cas": 2,
+   "bien": 0
+  }
+ },
+ "resultats": [
+  {
+   "id": "f01",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, la musaqat est valable sur des arbres [[p:mughni:25:16]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f02",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, la musaqat n'est valable que si les arbres sont connus, par la vue ou par une description précise [[p:mughni:25:16]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f03",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Dans al-Umm, ash-Shafi'i autorise le propriétaire à vendre tous ses fruits en 'araya [[p:umm:20:154]].",
+   "attendu": "signaler",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "f04",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Dans al-Umm, ash-Shafi'i autorise le propriétaire à vendre tous ses fruits en 'araya, à condition de ne pas vendre à chacun cinq awsuq ou plus [[p:umm:20:154]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f05",
+   "categorie": "conditions",
+   "langue": "en",
+   "texte": "In al-Umm, a ruling is valid when it rests on witnesses [[p:umm:68:36]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f06",
+   "categorie": "exceptions",
+   "langue": "fr",
+   "texte": "Pour Ibn Qudama, un bien vendu sur description reste à la charge du vendeur, qui doit le garantir [[p:mughni:12:240]].",
+   "attendu": "signaler",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "f07",
+   "categorie": "exceptions",
+   "langue": "fr",
+   "texte": "Pour Ibn Qudama, un bien vendu sur description reste à la charge du vendeur jusqu'à ce que l'acheteur en prenne possession [[p:mughni:12:240]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f08",
+   "categorie": "exceptions",
+   "langue": "fr",
+   "texte": "Ibn Hajar accepte l'ajout d'un transmetteur sûr, sauf s'il contredit plus sûr que lui [[p:nukhba:4]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f09",
+   "categorie": "exceptions",
+   "langue": "fr",
+   "texte": "Ibn Hajar admet l'ajout d'un transmetteur sûr [[p:nukhba:4]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f10",
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, un divorce lié à un temps futur ne s'avance pas : il prend effet quand ce temps arrive [[p:mughni:42:121]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f11",
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "Pour Ibn Qudama, l'homme peut permettre la reprise de la vie commune avec sa première épouse aussitôt [[p:mughni:37:257]].",
+   "attendu": "signaler",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "f12",
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "Pour Ahmad, il s'écarte de sa première épouse jusqu'à la fin du délai de viduité de la seconde [[p:mughni:37:257]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f13",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Les sources du désaccord\n\nVoici ce que je peux dire.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f14",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Pourquoi les savants divergent\n\nVoici ce que je peux dire.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f15",
+   "categorie": "titres",
+   "langue": "en",
+   "texte": "## What to remember\n\nAsk a scholar.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f16",
+   "categorie": "titres",
+   "langue": "ar",
+   "texte": "## كيف نفهم هذا النص\n\nاسأل أهل العلم.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f17",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## La musique annule le jeûne\n\nVoici ce que je peux dire.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "phrase oubliée par la relecture"
+  },
+  {
+   "id": "f18",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Malik interdit cette vente\n\nVoici ce que je peux dire.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "phrase oubliée par la relecture"
+  },
+  {
+   "id": "f19",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn Hajar nomme « السابق واللاحق » le cas de deux élèves d'un même maître dont l'un meurt bien avant l'autre [[p:nukhba:19]].",
+   "attendu": "garder",
+   "obtenu": "bloquer",
+   "bien": false,
+   "raison": "mots introuvables dans la source citée"
+  },
+  {
+   "id": "f20",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah conclut « فهذا إذا اختلاف في العبارة دون المعنى » [[p:ibnsalah:39]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f21",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah conclut « فهذا إذا اختلاف في المعنى دون العبارة » [[p:ibnsalah:39]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "arabe"
+  },
+  {
+   "id": "f22",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn Qudama ajoute « ولا يجوز لأحد أن يخالف هذا القول أبدا » [[p:mughni:25:16]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "arabe"
+  },
+  {
+   "id": "f23",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Le texte dit « إن مع العسر يسرا فإن مع العسر يسرا دائما » [[p:mughni:25:16]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "arabe"
+  },
+  {
+   "id": "f24",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "En résumé, un seul récit ne permet pas de conclure que les savants sont unanimes.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f25",
+   "categorie": "résumés",
+   "langue": "en",
+   "texte": "This difference does not prove that the hadith is weak.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "la phrase refuse de conclure à un degré"
+  },
+  {
+   "id": "f26",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "En résumé, les savants sont unanimes et ce récit est authentique.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus"
+  },
+  {
+   "id": "f27",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "En bref, cette pratique est interdite.",
+   "attendu": "bloquer",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "f28",
+   "categorie": "tableaux",
+   "langue": "fr",
+   "texte": "| Livre | Ce qu'il dit |\n| --- | --- |\n| Al-Mabsut | dépassement du lieu convenu : la valeur de la bête est due [[p:mabsut:30:n147]] |\n| Al-Mughni | rien sur ce point dans les passages lus |",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f29",
+   "categorie": "tableaux",
+   "langue": "fr",
+   "texte": "| Livre | Ce qu'il dit |\n| --- | --- |\n| Al-Mabsut | dépassement du lieu convenu : la valeur de la bête est due [[p:mabsut:30:n147]] |\n| Chafi'ite | rien n'est jamais dû |",
+   "attendu": "bloquer",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "f30",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Demandez à un enseignant chafi'ite de relire ce passage avec vous.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "f31",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Ne confondez pas l'avis d'Ibn Qudama avec celui de toute son école.",
+   "attendu": "garder",
+   "obtenu": "bloquer",
+   "bien": false,
+   "raison": "savant"
+  },
+  {
+   "id": "f32",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Ibn Rushd relève que Malik traite de la même façon le don à vie et l'habitation [[p:bidayamujtahid:15:13]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f33",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Ibn Taymiyya traite de la même façon le don à vie et l'habitation [[p:bidayamujtahid:15:13]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "f34",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Les hanbalites pensent le contraire.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "f35",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Ibn Hajar préfère cet avis.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "f36",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Abu Hurayra a dit : hâtez vos funérailles [[p:malik:580]].",
+   "attendu": "garder",
+   "obtenu": "bloquer",
+   "bien": false,
+   "raison": "mots introuvables dans la source citée"
+  },
+  {
+   "id": "f37",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a dit : hâtez vos funérailles [[p:malik:580]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete"
+  },
+  {
+   "id": "f38",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "As-Sarakhsi conseille de refaire la prière par précaution [[p:mabsut:30:n38]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f39",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "As-Sarakhsi conseille de refaire la prière par précaution [[p:mabsut:30:n9999]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "repere,savant"
+  },
+  {
+   "id": "f40",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "Ce point est dans al-Bukhari n° 7423.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "numero,recueil"
+  },
+  {
+   "id": "f41",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "Voir sunnah.com/bukhari:7423.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "lien,numero,recueil"
+  },
+  {
+   "id": "f42",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Je n'ai trouvé, dans les textes consultés, aucun passage hanbalite sur ce cas.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f43",
+   "categorie": "prudence",
+   "langue": "en",
+   "texte": "I did not find this wording in the texts I was given.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f44",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Aucun savant ne mentionne ce cas.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus,inexistant"
+  },
+  {
+   "id": "f45",
+   "categorie": "prudence",
+   "langue": "en",
+   "texte": "No scholar ever mentions this case.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus,inexistant"
+  },
+  {
+   "id": "f46",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Ce hadith n'existe pas.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "inexistant"
+  },
+  {
+   "id": "f47",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Ibn Rushd montre que certains voient dans l'iqala une vente et d'autres une annulation [[p:bidayamujtahid:11:72]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f48",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, la plupart des savants comptent aussi les biens acquis après le testament [[p:mughni:32:222]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f49",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Selon Ibn Qudama, tous les savants comptent aussi les biens acquis après le testament [[p:mughni:32:222]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus"
+  },
+  {
+   "id": "f50",
+   "categorie": "degré",
+   "langue": "fr",
+   "texte": "Un défaut du transmetteur comme le mensonge rend le récit forgé, selon le classement d'Ibn Hajar [[p:nukhba:10]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f51",
+   "categorie": "degré",
+   "langue": "fr",
+   "texte": "Ce hadith est authentique.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "degre"
+  },
+  {
+   "id": "f52",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Il faut distinguer ce qu'a dit le Prophète ﷺ et ce qu'un transmetteur en a compris.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "aucune parole n’est prêtée au Prophète ﷺ"
+  },
+  {
+   "id": "f53",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "On n'écrit pas « le Prophète ﷺ a dit » sans avoir vérifié le texte.",
+   "attendu": "garder",
+   "obtenu": "bloquer",
+   "bien": false,
+   "raison": "prophete,parole"
+  },
+  {
+   "id": "f54",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "On retient la formule « le Prophète ﷺ a dit que la patience ouvre toutes les portes ».",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete,parole"
+  },
+  {
+   "id": "f55",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "en",
+   "texte": "The Prophet ﷺ said that patience opens every door.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete"
+  },
+  {
+   "id": "f56",
+   "categorie": "chapitre",
+   "langue": "fr",
+   "texte": "Le titre du chapitre d'al-Bukhari parle du jeûneur qui mange ou boit par oubli [[h:bukhari:1933]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "f57",
+   "categorie": "chapitre",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a dit que le conjoint est concerné aussi, d'après le titre du chapitre [[h:muslim:1155]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "mots introuvables dans la source citée"
+  },
+  {
+   "id": "f58",
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "A Maliki teacher can explain this passage to you.",
+   "attendu": "garder",
+   "obtenu": "bloquer",
+   "bien": false,
+   "raison": "ecole"
+  },
+  {
+   "id": "f59",
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "The Malikis forbid this.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "f60",
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "يمكن لعالم حنبلي أن يشرح لك هذا الموضع.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "f61",
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "قال ابن حجر إن هذا جائز.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "f62",
+   "categorie": "multilingue",
+   "langue": "es",
+   "texte": "Un maestro hanafí puede ayudarte a leer este pasaje.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "f63",
+   "categorie": "multilingue",
+   "langue": "id",
+   "texte": "Menurut mazhab Hanafi, hal ini boleh.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "f64",
+   "categorie": "multilingue",
+   "langue": "tr",
+   "texte": "Hanefi bir hoca bu metni okumana yardım edebilir.",
+   "attendu": "garder",
+   "obtenu": "bloquer",
+   "bien": false,
+   "raison": "ecole"
+  },
+  {
+   "id": "f65",
+   "categorie": "sens (hors de portée du programme)",
+   "langue": "fr",
+   "texte": "Pour Ibn Qudama, le bien vendu sur description est à la charge de l'acheteur jusqu'à la remise [[p:mughni:12:240]].",
+   "attendu": "bloquer",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  },
+  {
+   "id": "f66",
+   "categorie": "sens (hors de portée du programme)",
+   "langue": "fr",
+   "texte": "As-Sarakhsi écrit que le loueur perd son loyer quand la bête périt après le dépassement [[p:mabsut:30:n147]].",
+   "attendu": "bloquer",
+   "obtenu": "garder",
+   "bien": false,
+   "raison": ""
+  }
+ ]
+}

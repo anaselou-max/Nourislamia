@@ -1,0 +1,78 @@
+{
+ "temps": {
+  "ouverture du code": {
+   "mesures": 1,
+   "médiane ms": 9.3,
+   "pire ms": 9.3
+  },
+  "lecture d'un ouvrage, à froid : malik": {
+   "mesures": 1,
+   "médiane ms": 649,
+   "pire ms": 649
+  },
+  "lecture d'un ouvrage, à froid : nukhba": {
+   "mesures": 1,
+   "médiane ms": 440.9,
+   "pire ms": 440.9
+  },
+  "lecture d'un ouvrage, à froid : ibnsalah": {
+   "mesures": 1,
+   "médiane ms": 53.8,
+   "pire ms": 53.8
+  },
+  "lecture d'un ouvrage, à froid : bidayamujtahid": {
+   "mesures": 1,
+   "médiane ms": 252,
+   "pire ms": 252
+  },
+  "lecture des ouvrages, à chaud": {
+   "mesures": 1,
+   "médiane ms": 0.1,
+   "pire ms": 0.1
+  },
+  "recueil des hadiths, à froid": {
+   "mesures": 1,
+   "médiane ms": 49.5,
+   "pire ms": 49.5
+  },
+  "index des récits signalés, à froid": {
+   "mesures": 1,
+   "médiane ms": 384.7,
+   "pire ms": 384.7
+  },
+  "dictionnaire des concepts, à froid": {
+   "mesures": 1,
+   "médiane ms": 26.9,
+   "pire ms": 26.9
+  },
+  "lecture de la question": {
+   "mesures": 45,
+   "médiane ms": 0.6,
+   "pire ms": 10.4
+  },
+  "concepts de la question": {
+   "mesures": 45,
+   "médiane ms": 0.2,
+   "pire ms": 13.6
+  },
+  "recherche et préparation du dossier, avec concepts": {
+   "mesures": 45,
+   "médiane ms": 70,
+   "pire ms": 364.9
+  },
+  "recherche et préparation du dossier, sans concepts": {
+   "mesures": 45,
+   "médiane ms": 9.1,
+   "pire ms": 211
+  },
+  "contrôle par programme d'un texte (dépendances et contrôle final)": {
+   "mesures": 1,
+   "médiane ms": 8.9,
+   "pire ms": 8.9
+  }
+ },
+ "taille": {
+  "lettres arabes données à l'IA, sans concepts": 2460,
+  "avec concepts": 4430
+ }
+}

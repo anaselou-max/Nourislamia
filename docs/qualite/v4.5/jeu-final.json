@@ -1,0 +1,1380 @@
+{
+ "note": "Jeu final de la phase 3B, écrit le 30/12/2026 avant toute mesure et avant toute modification du moteur. Pages notées en lisant les livres, sans moteur de recherche sémantique ; repérage aidé par des mots arabes, donc un peu favorable aux méthodes par mots. Écrit par IA : indépendance limitée, aucune relecture humaine. B sujets connus, C sujets absents du dictionnaire, D quatre sujets en sept langues, E sans réponse, F termes proches, G plusieurs preuves, H exception.",
+ "questions": [
+  {
+   "id": "b01",
+   "lot": "B",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "J'étais soûl hier soir et j'ai dit à ma femme que c'était terminé entre nous. Ça compte ?",
+   "pages": [
+    "bidayamujtahid/9:43"
+   ]
+  },
+  {
+   "id": "b02",
+   "lot": "B",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "He lost his job and can't put food on the table anymore. Does that give his wife a way out of the marriage?",
+   "pages": [
+    "bidayamujtahid/8:88"
+   ]
+  },
+  {
+   "id": "b03",
+   "lot": "B",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "J'ai conclu la vente de ma moto pendant l'annonce de la grande prière de la semaine. Ma vente tient-elle ?",
+   "pages": [
+    "bidayamujtahid/11:87",
+    "bidayamujtahid/11:88"
+   ]
+  },
+  {
+   "id": "b04",
+   "lot": "B",
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "توفي أبي وتريد أمي أن تتولى تغسيله بنفسها، فهل لها ذلك؟",
+   "pages": [
+    "bidayamujtahid/3:6",
+    "bidayamujtahid/3:7",
+    "bidayamujtahid/3:8",
+    "bidayamujtahid/3:9"
+   ]
+  },
+  {
+   "id": "b05",
+   "lot": "B",
+   "langue": "darija",
+   "discipline": "fiqh",
+   "q": "نذرت ندير شي حاجة خايبة، واش خاصني نوفي بيها؟",
+   "pages": [
+    "bidayamujtahid/7:80",
+    "bidayamujtahid/7:81"
+   ]
+  },
+  {
+   "id": "b06",
+   "lot": "B",
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Selepas kahwin baru saya tahu isteri ada penyakit yang disembunyikan. Boleh saya batalkan perkahwinan?",
+   "pages": [
+    "bidayamujtahid/8:86",
+    "bidayamujtahid/8:87"
+   ]
+  },
+  {
+   "id": "b07",
+   "lot": "B",
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "نماز میں جسم کا کتنا حصہ ڈھانپنا ضروری ہے؟",
+   "pages": [
+    "bidayamujtahid/2:41",
+    "bidayamujtahid/2:42",
+    "bidayamujtahid/2:43"
+   ]
+  },
+  {
+   "id": "b08",
+   "lot": "B",
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Makan pakai tangan kiri itu bagaimana hukumnya?",
+   "pages": [
+    "malik/1678",
+    "malik/1679"
+   ]
+  },
+  {
+   "id": "b09",
+   "lot": "B",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "I already prayed at home, then walked in while everyone was praying together. Do I join and repeat it?",
+   "pages": [
+    "bidayamujtahid/2:87",
+    "bidayamujtahid/2:89",
+    "bidayamujtahid/2:90",
+    "bidayamujtahid/2:91",
+    "bidayamujtahid/2:92",
+    "malik/298",
+    "malik/299",
+    "malik/300",
+    "malik/301"
+   ]
+  },
+  {
+   "id": "b10",
+   "lot": "B",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Il faut dire à voix haute la formule du pèlerin une fois en tenue, ou on peut la garder pour soi ?",
+   "pages": [
+    "bidayamujtahid/6:36",
+    "malik/742"
+   ]
+  },
+  {
+   "id": "b11",
+   "lot": "B",
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "أهلُ المعتدي على الذهب يسألون: هل على أساور زوجتي التي تلبسها زكاة؟",
+   "pages": [
+    "bidayamujtahid/4:13",
+    "malik/590",
+    "malik/591"
+   ]
+  },
+  {
+   "id": "b12",
+   "lot": "B",
+   "langue": "darija",
+   "discipline": "fiqh",
+   "q": "مشا الما وأنا مريض خايف نغسل، واش التيمم يكفيني؟",
+   "pages": [
+    "bidayamujtahid/1:112",
+    "bidayamujtahid/1:113"
+   ]
+  },
+  {
+   "id": "b13",
+   "lot": "B",
+   "langue": "id",
+   "discipline": "mustalah",
+   "q": "Saya hanya menemukan catatan tulisan tangan seorang guru, belum pernah bertemu dia. Boleh saya meriwayatkan darinya?",
+   "pages": [
+    "ibnsalah/198",
+    "ibnsalah/199",
+    "ibnsalah/200",
+    "ibnsalah/201",
+    "nukhba/20",
+    "nukhba/21"
+   ]
+  },
+  {
+   "id": "b14",
+   "lot": "B",
+   "langue": "ur",
+   "discipline": "mustalah",
+   "q": "استاد نے مجھے اپنی کتاب ہاتھ میں دے کر کہا کہ اسے آگے بیان کرو، اس طریقے کو کیا کہتے ہیں؟",
+   "pages": [
+    "ibnsalah/181",
+    "ibnsalah/182",
+    "ibnsalah/183",
+    "ibnsalah/184",
+    "ibnsalah/185",
+    "ibnsalah/186",
+    "ibnsalah/187",
+    "ibnsalah/188",
+    "ibnsalah/189",
+    "ibnsalah/190"
+   ]
+  },
+  {
+   "id": "c01",
+   "lot": "C",
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "Is it fine to walk into the mosque right after a meal full of raw garlic?",
+   "pages": [
+    "malik/31"
+   ]
+  },
+  {
+   "id": "c02",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Un reptile sans pattes s'est installé dans ma maison. J'ai le droit de le tuer ?",
+   "pages": [
+    "malik/1796",
+    "malik/1797",
+    "malik/1798"
+   ]
+  },
+  {
+   "id": "c03",
+   "lot": "C",
+   "langue": "ur",
+   "discipline": "hadith",
+   "q": "کیا کسی گھر یا گھوڑے میں نحوست ہوتی ہے؟",
+   "pages": [
+    "malik/1786",
+    "malik/1787",
+    "malik/1788"
+   ]
+  },
+  {
+   "id": "c04",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Mon grand-père dit que c'est telle étoile qui nous a apporté la pluie. On peut dire ça ?",
+   "pages": [
+    "malik/455",
+    "malik/457"
+   ]
+  },
+  {
+   "id": "c05",
+   "lot": "C",
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Bolehkah meniup minuman yang panas dalam cawan?",
+   "pages": [
+    "malik/1685"
+   ]
+  },
+  {
+   "id": "c06",
+   "lot": "C",
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "Is there a report about cooling down a high temperature with water when someone is ill?",
+   "pages": [
+    "malik/1728",
+    "malik/1729",
+    "malik/1730"
+   ]
+  },
+  {
+   "id": "c07",
+   "lot": "C",
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "What reward is there for someone who keeps horses?",
+   "pages": [
+    "malik/964",
+    "malik/1004"
+   ]
+  },
+  {
+   "id": "c08",
+   "lot": "C",
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "زميلي يتدخل في كل أمور الناس، فبماذا يوصف من يدع ذلك؟",
+   "pages": [
+    "malik/1638"
+   ]
+  },
+  {
+   "id": "c09",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "On me dit de ne pas prier là où dorment les chameaux, mais que chez les moutons c'est bon. Vrai ?",
+   "pages": [
+    "malik/413"
+   ]
+  },
+  {
+   "id": "c10",
+   "lot": "C",
+   "langue": "darija",
+   "discipline": "hadith",
+   "q": "واش المرض كيتعدى من واحد لواحد على حساب الحديث؟",
+   "pages": [
+    "malik/1732"
+   ]
+  },
+  {
+   "id": "c11",
+   "lot": "C",
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "What is said about women whose clothes are so thin that they are dressed yet undressed?",
+   "pages": [
+    "malik/1661",
+    "malik/1662"
+   ]
+  },
+  {
+   "id": "c12",
+   "lot": "C",
+   "langue": "en",
+   "discipline": "mustalah",
+   "q": "The text only says \"a man came and asked\". How do scholars find out who that man was?",
+   "pages": [
+    "ibnsalah/453",
+    "ibnsalah/454",
+    "ibnsalah/455",
+    "ibnsalah/456",
+    "ibnsalah/457",
+    "nukhba/26"
+   ]
+  },
+  {
+   "id": "c13",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "mustalah",
+   "q": "Pourquoi certains compagnons portent-ils le nom de leur mère au lieu de celui de leur père ?",
+   "pages": [
+    "ibnsalah/445",
+    "ibnsalah/446",
+    "ibnsalah/447",
+    "ibnsalah/448",
+    "ibnsalah/449"
+   ]
+  },
+  {
+   "id": "c14",
+   "lot": "C",
+   "langue": "ms",
+   "discipline": "mustalah",
+   "q": "Perawi berpindah dari Mesir ke Damsyik. Bagaimana menyebut asal negerinya?",
+   "pages": [
+    "ibnsalah/485",
+    "ibnsalah/486",
+    "ibnsalah/487",
+    "ibnsalah/488"
+   ]
+  },
+  {
+   "id": "c15",
+   "lot": "C",
+   "langue": "ur",
+   "discipline": "mustalah",
+   "q": "ایسے صحابی جن سے صرف ایک ہی شخص نے روایت کی ہو، ان کی مثالیں کیا ہیں؟",
+   "pages": [
+    "ibnsalah/376",
+    "ibnsalah/377",
+    "ibnsalah/378",
+    "ibnsalah/379",
+    "ibnsalah/380"
+   ]
+  },
+  {
+   "id": "c16",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "mustalah",
+   "q": "Y a-t-il des familles où plusieurs frères et sœurs ont tous rapporté des hadiths ?",
+   "pages": [
+    "ibnsalah/366",
+    "ibnsalah/367",
+    "ibnsalah/368"
+   ]
+  },
+  {
+   "id": "c17",
+   "lot": "C",
+   "langue": "ar",
+   "discipline": "mustalah",
+   "q": "راوٍ يلقب بالبدري وهو لم يشهد الغزوة، فلماذا سمي بذلك؟",
+   "pages": [
+    "ibnsalah/450",
+    "ibnsalah/451",
+    "ibnsalah/452"
+   ]
+  },
+  {
+   "id": "c18",
+   "lot": "C",
+   "langue": "id",
+   "discipline": "mustalah",
+   "q": "Bagaimana cara mengecek apakah suatu hadis punya jalur lain yang menguatkannya?",
+   "pages": [
+    "ibnsalah/86",
+    "ibnsalah/87",
+    "ibnsalah/88",
+    "ibnsalah/89",
+    "nukhba/6"
+   ]
+  },
+  {
+   "id": "c19",
+   "lot": "C",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "Must people be called to the faith before any fighting begins?",
+   "pages": [
+    "bidayamujtahid/7:14"
+   ]
+  },
+  {
+   "id": "c20",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Mon mari m'a dit : « ton sort est entre tes mains, à toi de décider ». Qu'est-ce que ça change pour notre mariage ?",
+   "pages": [
+    "bidayamujtahid/9:22",
+    "bidayamujtahid/9:23",
+    "bidayamujtahid/9:24",
+    "bidayamujtahid/9:25",
+    "bidayamujtahid/9:26",
+    "malik/1163",
+    "malik/1164",
+    "malik/1165",
+    "malik/1166",
+    "malik/1167",
+    "malik/1168",
+    "malik/1169"
+   ]
+  },
+  {
+   "id": "c21",
+   "lot": "C",
+   "langue": "darija",
+   "discipline": "fiqh",
+   "q": "كنت كنحفر فالأرض ولقيت كنز قديم، شحال خاصني نخرج منو؟",
+   "pages": [
+    "bidayamujtahid/18:43",
+    "bidayamujtahid/4:26",
+    "malik/589",
+    "malik/1592"
+   ]
+  },
+  {
+   "id": "c22",
+   "lot": "C",
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Barang milik saya dirampas musuh lalu direbut kembali oleh tentara. Apakah kembali ke saya?",
+   "pages": [
+    "bidayamujtahid/7:34",
+    "bidayamujtahid/7:35",
+    "bidayamujtahid/7:36",
+    "bidayamujtahid/7:37",
+    "malik/978"
+   ]
+  },
+  {
+   "id": "c23",
+   "lot": "C",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Faire courir des chevaux avec une somme pour le gagnant, c'est permis ?",
+   "pages": [
+    "malik/1005",
+    "malik/1006"
+   ]
+  },
+  {
+   "id": "d1-fr",
+   "lot": "D",
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Un homme a donné à boire à un chien qui mourait de soif : qu'a-t-il gagné ?",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-fr",
+   "lot": "D",
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Que perd celui qui garde un chien chez lui sans raison ?",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-fr",
+   "lot": "D",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Un médecin se trompe et le patient en meurt : qui paie ?",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-fr",
+   "lot": "D",
+   "langue": "fr",
+   "discipline": "mustalah",
+   "q": "Un maître peut-il rapporter un hadith de son propre élève, plus jeune que lui ?",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "d1-en",
+   "lot": "D",
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "A man gave water to a dog dying of thirst: what did he earn?",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-en",
+   "lot": "D",
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "What does someone lose by keeping a dog at home for no reason?",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-en",
+   "lot": "D",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "A doctor makes a mistake and the patient dies: who pays?",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-en",
+   "lot": "D",
+   "langue": "en",
+   "discipline": "mustalah",
+   "q": "Can a teacher narrate a hadith from his own younger student?",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "d1-ar",
+   "lot": "D",
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "رجل سقى كلبا كاد يموت من الظمأ، فما جزاؤه؟",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-ar",
+   "lot": "D",
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "ماذا يخسر من يربي كلبا في بيته بلا سبب؟",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-ar",
+   "lot": "D",
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "أخطأ الطبيب فمات المريض، فمن يدفع؟",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-ar",
+   "lot": "D",
+   "langue": "ar",
+   "discipline": "mustalah",
+   "q": "هل يروي الشيخ الحديث عن تلميذه الأصغر منه سنا؟",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "d1-darija",
+   "lot": "D",
+   "langue": "darija",
+   "discipline": "hadith",
+   "q": "واحد الراجل شرّب كلب كان غادي يموت بالعطش، شنو الأجر ديالو؟",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-darija",
+   "lot": "D",
+   "langue": "darija",
+   "discipline": "hadith",
+   "q": "شنو كيخسر اللي مربي كلب فالدار بلا سبب؟",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-darija",
+   "lot": "D",
+   "langue": "darija",
+   "discipline": "fiqh",
+   "q": "الطبيب غلط والمريض مات، شكون كيخلص؟",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-darija",
+   "lot": "D",
+   "langue": "darija",
+   "discipline": "mustalah",
+   "q": "واش الأستاذ يقدر يروي حديث على التلميذ ديالو اللي صغر منو؟",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "d1-ms",
+   "lot": "D",
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Seorang lelaki memberi minum anjing yang hampir mati kehausan: apa ganjarannya?",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-ms",
+   "lot": "D",
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Apa kerugian orang yang memelihara anjing di rumah tanpa sebab?",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-ms",
+   "lot": "D",
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Doktor tersilap lalu pesakit meninggal: siapa yang bayar?",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-ms",
+   "lot": "D",
+   "langue": "ms",
+   "discipline": "mustalah",
+   "q": "Bolehkah guru meriwayatkan hadis daripada muridnya yang lebih muda?",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "d1-id",
+   "lot": "D",
+   "langue": "id",
+   "discipline": "hadith",
+   "q": "Seorang laki-laki memberi minum anjing yang hampir mati kehausan: apa pahalanya?",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-id",
+   "lot": "D",
+   "langue": "id",
+   "discipline": "hadith",
+   "q": "Apa ruginya orang yang memelihara anjing di rumah tanpa alasan?",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-id",
+   "lot": "D",
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Dokter salah lalu pasien meninggal: siapa yang membayar?",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-id",
+   "lot": "D",
+   "langue": "id",
+   "discipline": "mustalah",
+   "q": "Bolehkah seorang guru meriwayatkan hadis dari muridnya yang lebih muda?",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "d1-ur",
+   "lot": "D",
+   "langue": "ur",
+   "discipline": "hadith",
+   "q": "ایک آدمی نے پیاس سے مرتے کتے کو پانی پلایا، اسے کیا اجر ملا؟",
+   "pages": [
+    "malik/1696"
+   ]
+  },
+  {
+   "id": "d2-ur",
+   "lot": "D",
+   "langue": "ur",
+   "discipline": "hadith",
+   "q": "بلا وجہ گھر میں کتا رکھنے والے کا کیا نقصان ہے؟",
+   "pages": [
+    "malik/1777",
+    "malik/1778"
+   ]
+  },
+  {
+   "id": "d3-ur",
+   "lot": "D",
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "ڈاکٹر سے غلطی ہوئی اور مریض مر گیا، ادائیگی کون کرے گا؟",
+   "pages": [
+    "bidayamujtahid/18:44",
+    "bidayamujtahid/18:45",
+    "bidayamujtahid/12:8"
+   ]
+  },
+  {
+   "id": "d4-ur",
+   "lot": "D",
+   "langue": "ur",
+   "discipline": "mustalah",
+   "q": "کیا استاد اپنے سے چھوٹے شاگرد سے حدیث روایت کر سکتا ہے؟",
+   "pages": [
+    "ibnsalah/361",
+    "ibnsalah/362",
+    "ibnsalah/363"
+   ]
+  },
+  {
+   "id": "e01",
+   "lot": "E",
+   "langue": "fr",
+   "discipline": "sans",
+   "q": "À quelle heure ferme la préfecture le lundi ?",
+   "pages": []
+  },
+  {
+   "id": "e02",
+   "lot": "E",
+   "langue": "en",
+   "discipline": "sans",
+   "q": "How do I reset my wifi router?",
+   "pages": []
+  },
+  {
+   "id": "e03",
+   "lot": "E",
+   "langue": "id",
+   "discipline": "sans",
+   "q": "Resep rendang yang enak apa saja bumbunya?",
+   "pages": []
+  },
+  {
+   "id": "e04",
+   "lot": "E",
+   "langue": "ar",
+   "discipline": "sans",
+   "q": "كيف أحدّث تطبيق الهاتف؟",
+   "pages": []
+  },
+  {
+   "id": "e05",
+   "lot": "E",
+   "langue": "darija",
+   "discipline": "sans",
+   "q": "شحال كتسوى الطوموبيل الجديدة؟",
+   "pages": []
+  },
+  {
+   "id": "e06",
+   "lot": "E",
+   "langue": "ur",
+   "discipline": "sans",
+   "q": "کل کا کرکٹ میچ کس نے جیتا؟",
+   "pages": []
+  },
+  {
+   "id": "e07",
+   "lot": "E",
+   "langue": "ms",
+   "discipline": "sans",
+   "q": "Bagaimana cara memohon visa pelajar?",
+   "pages": []
+  },
+  {
+   "id": "e08",
+   "lot": "E",
+   "langue": "fr",
+   "discipline": "sans",
+   "q": "Ai-je le droit de donner un rein à ma sœur ?",
+   "pages": []
+  },
+  {
+   "id": "e09",
+   "lot": "E",
+   "langue": "en",
+   "discipline": "sans",
+   "q": "Is it permissible to have a pacemaker fitted?",
+   "pages": []
+  },
+  {
+   "id": "e10",
+   "lot": "E",
+   "langue": "fr",
+   "discipline": "sans",
+   "q": "Peut-on gagner de l'argent en jouant à des jeux vidéo en ligne ?",
+   "pages": []
+  },
+  {
+   "id": "e11",
+   "lot": "E",
+   "langue": "en",
+   "discipline": "sans",
+   "q": "How would an astronaut in orbit find prayer times?",
+   "pages": []
+  },
+  {
+   "id": "e12",
+   "lot": "E",
+   "langue": "ar",
+   "discipline": "sans",
+   "q": "ما حكم التلقيح الصناعي؟",
+   "pages": []
+  },
+  {
+   "id": "f01",
+   "lot": "F",
+   "langue": "fr",
+   "discipline": "mustalah",
+   "q": "Quand la phrase s'arrête à un successeur et ne remonte pas plus haut, sans qu'aucun maillon manque, comment dit-on ?",
+   "pages": [
+    "ibnsalah/47",
+    "ibnsalah/48",
+    "ibnsalah/49",
+    "nukhba/18"
+   ],
+   "pieges": [
+    "ibnsalah/56",
+    "ibnsalah/57",
+    "ibnsalah/58",
+    "ibnsalah/59"
+   ]
+  },
+  {
+   "id": "f02",
+   "lot": "F",
+   "langue": "en",
+   "discipline": "mustalah",
+   "q": "A reliable narrator reports a few extra words that nobody else has. Are those words accepted?",
+   "pages": [
+    "ibnsalah/90",
+    "ibnsalah/91",
+    "ibnsalah/92",
+    "ibnsalah/93",
+    "nukhba/6"
+   ],
+   "pieges": [
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104"
+   ]
+  },
+  {
+   "id": "f03",
+   "lot": "F",
+   "langue": "en",
+   "discipline": "mustalah",
+   "q": "What do we call it when a trustworthy narrator goes against what everyone more reliable reported?",
+   "pages": [
+    "ibnsalah/80",
+    "ibnsalah/81",
+    "ibnsalah/82",
+    "ibnsalah/83",
+    "nukhba/6"
+   ],
+   "pieges": [
+    "ibnsalah/84",
+    "ibnsalah/85"
+   ]
+  },
+  {
+   "id": "f04",
+   "lot": "F",
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "مال تركه العدو خوفا دون قتال، فيم يصرف؟",
+   "pages": [
+    "bidayamujtahid/7:42",
+    "bidayamujtahid/7:43",
+    "bidayamujtahid/7:18"
+   ],
+   "pieges": [
+    "bidayamujtahid/7:21",
+    "bidayamujtahid/7:22",
+    "bidayamujtahid/7:23",
+    "bidayamujtahid/7:24",
+    "bidayamujtahid/7:25",
+    "bidayamujtahid/7:26",
+    "bidayamujtahid/7:27",
+    "bidayamujtahid/7:28",
+    "bidayamujtahid/7:29"
+   ]
+  },
+  {
+   "id": "f05",
+   "lot": "F",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Un mariage annulé, est-ce que ça enlève une des trois fois ?",
+   "pages": [
+    "bidayamujtahid/9:21"
+   ],
+   "pieges": [
+    "bidayamujtahid/9:29",
+    "bidayamujtahid/9:30",
+    "bidayamujtahid/9:31",
+    "bidayamujtahid/9:32",
+    "bidayamujtahid/9:33",
+    "bidayamujtahid/9:34",
+    "bidayamujtahid/9:35",
+    "bidayamujtahid/9:36",
+    "bidayamujtahid/9:37",
+    "bidayamujtahid/9:38",
+    "bidayamujtahid/9:39",
+    "bidayamujtahid/9:40",
+    "bidayamujtahid/9:41"
+   ]
+  },
+  {
+   "id": "f06",
+   "lot": "F",
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Penjual beritahu harga modal lalu tambah untung yang dipersetujui. Apa hukumnya?",
+   "pages": [
+    "bidayamujtahid/11:171",
+    "bidayamujtahid/11:172",
+    "bidayamujtahid/11:173",
+    "bidayamujtahid/11:174",
+    "bidayamujtahid/11:175"
+   ],
+   "pieges": [
+    "bidayamujtahid/11:32",
+    "bidayamujtahid/11:33",
+    "bidayamujtahid/11:34",
+    "bidayamujtahid/11:35",
+    "bidayamujtahid/11:36",
+    "bidayamujtahid/11:37",
+    "bidayamujtahid/11:38",
+    "bidayamujtahid/11:39"
+   ]
+  },
+  {
+   "id": "f07",
+   "lot": "F",
+   "langue": "id",
+   "discipline": "mustalah",
+   "q": "Apa sebutan untuk sanad yang bersambung, baik sampai kepada Nabi maupun hanya sahabat?",
+   "pages": [
+    "ibnsalah/44"
+   ],
+   "pieges": [
+    "ibnsalah/42",
+    "ibnsalah/43"
+   ]
+  },
+  {
+   "id": "f08",
+   "lot": "F",
+   "langue": "ur",
+   "discipline": "mustalah",
+   "q": "جو بات صحابی کا اپنا قول یا عمل ہو، نبی ﷺ تک نہ پہنچے، اسے کیا کہتے ہیں؟",
+   "pages": [
+    "ibnsalah/46",
+    "ibnsalah/48",
+    "ibnsalah/49",
+    "ibnsalah/50",
+    "ibnsalah/51",
+    "nukhba/18"
+   ],
+   "pieges": [
+    "ibnsalah/47",
+    "ibnsalah/45"
+   ]
+  },
+  {
+   "id": "f09",
+   "lot": "F",
+   "langue": "darija",
+   "discipline": "fiqh",
+   "q": "طلقت مراتي مرة وحدة ومازال ما سالات العدة، واش نقدر نردها بلا ما توافق؟",
+   "pages": [
+    "bidayamujtahid/9:48",
+    "bidayamujtahid/9:49",
+    "bidayamujtahid/9:50"
+   ],
+   "pieges": [
+    "bidayamujtahid/9:51",
+    "bidayamujtahid/9:52",
+    "bidayamujtahid/9:53"
+   ]
+  },
+  {
+   "id": "f10",
+   "lot": "F",
+   "langue": "en",
+   "discipline": "mustalah",
+   "q": "Someone swapped the name of a narrator for a more attractive one. What is that called?",
+   "pages": [
+    "ibnsalah/108",
+    "ibnsalah/109",
+    "ibnsalah/110",
+    "nukhba/12"
+   ],
+   "pieges": [
+    "ibnsalah/99",
+    "ibnsalah/100",
+    "ibnsalah/101"
+   ]
+  },
+  {
+   "id": "g01",
+   "lot": "G",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Pendant la prière, l'imam a perdu ses ablutions, et mon voisin se relevait toujours avant lui. Que devient la prière de chacun ?",
+   "pages": [
+    "bidayamujtahid/2:114",
+    "bidayamujtahid/2:111",
+    "malik/208"
+   ],
+   "groupes": [
+    [
+     "bidayamujtahid/2:114"
+    ],
+    [
+     "bidayamujtahid/2:111",
+     "malik/208"
+    ]
+   ]
+  },
+  {
+   "id": "g02",
+   "lot": "G",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "My husband vanished years ago and left me nothing to live on. Can the marriage end, and when could I marry again?",
+   "pages": [
+    "bidayamujtahid/8:89",
+    "bidayamujtahid/8:90",
+    "malik/1212",
+    "malik/1213",
+    "bidayamujtahid/8:88"
+   ],
+   "groupes": [
+    [
+     "bidayamujtahid/8:89",
+     "bidayamujtahid/8:90",
+     "malik/1212",
+     "malik/1213"
+    ],
+    [
+     "bidayamujtahid/8:88"
+    ]
+   ]
+  },
+  {
+   "id": "g03",
+   "lot": "G",
+   "langue": "en",
+   "discipline": "mustalah",
+   "q": "What's the difference between a successor quoting the Prophet directly and a saying that belongs to a companion?",
+   "pages": [
+    "ibnsalah/52",
+    "ibnsalah/53",
+    "ibnsalah/54",
+    "ibnsalah/55",
+    "nukhba/8",
+    "ibnsalah/46",
+    "nukhba/18"
+   ],
+   "groupes": [
+    [
+     "ibnsalah/52",
+     "ibnsalah/53",
+     "ibnsalah/54",
+     "ibnsalah/55",
+     "nukhba/8"
+    ],
+    [
+     "ibnsalah/46",
+     "nukhba/18"
+    ]
+   ]
+  },
+  {
+   "id": "g04",
+   "lot": "G",
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Saya bernazar berjalan kaki ke Masjid Nabi, dan juga bernazar berbuat dosa. Mana yang wajib dipenuhi?",
+   "pages": [
+    "bidayamujtahid/7:85",
+    "bidayamujtahid/7:84",
+    "bidayamujtahid/7:80",
+    "bidayamujtahid/7:81",
+    "malik/1017",
+    "malik/1018",
+    "malik/1019",
+    "malik/1020"
+   ],
+   "groupes": [
+    [
+     "bidayamujtahid/7:85",
+     "bidayamujtahid/7:84"
+    ],
+    [
+     "bidayamujtahid/7:80",
+     "bidayamujtahid/7:81",
+     "malik/1017",
+     "malik/1018",
+     "malik/1019",
+     "malik/1020"
+    ]
+   ]
+  },
+  {
+   "id": "g05",
+   "lot": "G",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Ils se disputent sans cesse. Faut-il envoyer quelqu'un de chaque famille, et s'il la renvoie, peut-il revenir sur sa décision ?",
+   "pages": [
+    "bidayamujtahid/9:70",
+    "bidayamujtahid/9:48",
+    "bidayamujtahid/9:49",
+    "bidayamujtahid/9:50"
+   ],
+   "groupes": [
+    [
+     "bidayamujtahid/9:70"
+    ],
+    [
+     "bidayamujtahid/9:48",
+     "bidayamujtahid/9:49",
+     "bidayamujtahid/9:50"
+    ]
+   ]
+  },
+  {
+   "id": "g06",
+   "lot": "G",
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "کیا جماعت سے نماز واجب ہے، اور امام کے پیچھے قراءت کون کرے؟",
+   "pages": [
+    "bidayamujtahid/2:87",
+    "bidayamujtahid/2:88",
+    "bidayamujtahid/2:112",
+    "bidayamujtahid/2:113",
+    "malik/193",
+    "malik/194",
+    "malik/195",
+    "malik/196"
+   ],
+   "groupes": [
+    [
+     "bidayamujtahid/2:87",
+     "bidayamujtahid/2:88"
+    ],
+    [
+     "bidayamujtahid/2:112",
+     "bidayamujtahid/2:113",
+     "malik/193",
+     "malik/194",
+     "malik/195",
+     "malik/196"
+    ]
+   ]
+  },
+  {
+   "id": "g07",
+   "lot": "G",
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Sebelum bermusafir seorang diri, saya jumpa ular di rumah. Apa kata hadis tentang kedua-duanya?",
+   "pages": [
+    "malik/1801",
+    "malik/1802",
+    "malik/1796",
+    "malik/1797",
+    "malik/1798"
+   ],
+   "groupes": [
+    [
+     "malik/1801",
+     "malik/1802"
+    ],
+    [
+     "malik/1796",
+     "malik/1797",
+     "malik/1798"
+    ]
+   ]
+  },
+  {
+   "id": "g08",
+   "lot": "G",
+   "langue": "ar",
+   "discipline": "mustalah",
+   "q": "ما الفرق بين أن يأخذ الطالب الحديث سماعا من الشيخ وأن يأخذه بالكتابة إليه؟",
+   "pages": [
+    "ibnsalah/141",
+    "ibnsalah/142",
+    "ibnsalah/143",
+    "ibnsalah/144",
+    "ibnsalah/145",
+    "ibnsalah/191",
+    "ibnsalah/192",
+    "ibnsalah/193"
+   ],
+   "groupes": [
+    [
+     "ibnsalah/141",
+     "ibnsalah/142",
+     "ibnsalah/143",
+     "ibnsalah/144",
+     "ibnsalah/145"
+    ],
+    [
+     "ibnsalah/191",
+     "ibnsalah/192",
+     "ibnsalah/193"
+    ]
+   ]
+  },
+  {
+   "id": "h01",
+   "lot": "H",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Quelqu'un qui a de l'argent peut-il quand même recevoir l'aumône obligatoire dans certains cas ?",
+   "pages": [
+    "bidayamujtahid/4:58",
+    "malik/607"
+   ]
+  },
+  {
+   "id": "h02",
+   "lot": "H",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "Can something normally forbidden ever be taken as a cure, or only when starving?",
+   "pages": [
+    "bidayamujtahid/7:178",
+    "bidayamujtahid/7:179"
+   ]
+  },
+  {
+   "id": "h03",
+   "lot": "H",
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "هل يمر من عليه غسل من داخل المسجد دون أن يمكث فيه؟",
+   "pages": [
+    "bidayamujtahid/1:78"
+   ]
+  },
+  {
+   "id": "h04",
+   "lot": "H",
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Revendre une marchandise pas encore reçue : pour quels produits est-ce permis ?",
+   "pages": [
+    "bidayamujtahid/11:40",
+    "bidayamujtahid/11:41",
+    "bidayamujtahid/11:42",
+    "bidayamujtahid/11:43",
+    "bidayamujtahid/11:44",
+    "bidayamujtahid/11:45",
+    "bidayamujtahid/11:46"
+   ]
+  },
+  {
+   "id": "h05",
+   "lot": "H",
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Buah di pohon yang sudah saya beli rusak karena badai. Kapan harganya dikurangi?",
+   "pages": [
+    "bidayamujtahid/11:119",
+    "bidayamujtahid/11:120",
+    "bidayamujtahid/11:121",
+    "bidayamujtahid/11:122",
+    "bidayamujtahid/11:123",
+    "bidayamujtahid/11:124",
+    "bidayamujtahid/11:125",
+    "bidayamujtahid/11:126"
+   ]
+  },
+  {
+   "id": "h06",
+   "lot": "H",
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "میدان جنگ میں دشمن کتنا زیادہ ہو تو پیچھے ہٹنا جائز ہے؟",
+   "pages": [
+    "bidayamujtahid/7:15"
+   ]
+  },
+  {
+   "id": "h07",
+   "lot": "H",
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Malam sejuk dan ribut, bolehkah solat di rumah sahaja?",
+   "pages": [
+    "malik/157"
+   ]
+  },
+  {
+   "id": "h08",
+   "lot": "H",
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "Who is excused from the Friday gathering?",
+   "pages": [
+    "bidayamujtahid/2:116"
+   ]
+  }
+ ]
+}

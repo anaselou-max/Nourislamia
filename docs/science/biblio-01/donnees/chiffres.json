@@ -1,0 +1,42 @@
+{
+ "catalogue": 75,
+ "avec_texte": 47,
+ "sans_texte": 28,
+ "etats_affiches": {
+  "Texte intégral": 32,
+  "incomplet, manques nommés": 11,
+  "Texte complet, sans la préface de l'auteur": 4,
+  "aucun texte": 28
+ },
+ "statuts_audit": {
+  "2": 30,
+  "3": 15,
+  "4": 2,
+  "0": 28
+ },
+ "ia_en_ligne": 9,
+ "ia_en_essai": 15,
+ "possedes_et_autorises_non_relies": 31,
+ "droit_ia_a_confirmer": [
+  "mukhtasar"
+ ],
+ "par_origine": {
+  "Paquet npm « hadith » 1.3.0 (faressoft)": 12,
+  "QuranEnc.com": 1,
+  "Centre Tafsir pour les études coraniques, données de tafsir-mcp": 5,
+  "Wikisource en arabe": 29,
+  "aucune": 28
+ },
+ "passages": 218124,
+ "redites": {
+  "tibb": "zadmaad",
+  "qisas": "bidaya"
+ },
+ "textes_integraux_affiches_avec_numeros_sans_entree": [
+  "bukhari",
+  "muslim",
+  "nasai",
+  "ibnmajah",
+  "malik"
+ ]
+}

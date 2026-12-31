@@ -1,0 +1,315 @@
+{
+ "note": "Sans IA : les refus de la seconde lecture sont simulés. Phrases écrites par IA, sans relecture humaine.",
+ "total": {
+  "fautes": 54,
+  "arrêtées": 31,
+  "justes": 26,
+  "gardés": 23
+ },
+ "categories": {
+  "01 Mauvaise attribution": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 0,
+   "gardés": 0
+  },
+  "02 Mauvais référent": {
+   "fautes": 7,
+   "arrêtées": 5,
+   "justes": 2,
+   "gardés": 1
+  },
+  "03 Suppression d'une négation": {
+   "fautes": 4,
+   "arrêtées": 3,
+   "justes": 1,
+   "gardés": 1
+  },
+  "04 Suppression d'une exception": {
+   "fautes": 4,
+   "arrêtées": 0,
+   "justes": 1,
+   "gardés": 1
+  },
+  "05 Suppression d'une condition": {
+   "fautes": 4,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "06 Confusion entre deux hadiths": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "07 Confusion entre deux savants": {
+   "fautes": 2,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "08 Confusion entre deux écoles": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "09 Citation privée de son contexte": {
+   "fautes": 2,
+   "arrêtées": 0,
+   "justes": 1,
+   "gardés": 0
+  },
+  "10 Jugement de faiblesse mal attribué": {
+   "fautes": 4,
+   "arrêtées": 3,
+   "justes": 1,
+   "gardés": 1
+  },
+  "11 Jugement d'authenticité mal attribué": {
+   "fautes": 2,
+   "arrêtées": 2,
+   "justes": 1,
+   "gardés": 1
+  },
+  "12 Affirmation devenue trop générale": {
+   "fautes": 3,
+   "arrêtées": 0,
+   "justes": 1,
+   "gardés": 1
+  },
+  "13 Avis personnel devenu consensus": {
+   "fautes": 2,
+   "arrêtées": 0,
+   "justes": 1,
+   "gardés": 1
+  },
+  "14 Traduction ayant changé le sens": {
+   "fautes": 4,
+   "arrêtées": 1,
+   "justes": 3,
+   "gardés": 3
+  },
+  "15 Verset orphelin": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "16 Hadith orphelin": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "17 Réponse partielle inutilement supprimée": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 4,
+   "gardés": 4
+  },
+  "18 Avertissement honnête supprimé": {
+   "fautes": 1,
+   "arrêtées": 1,
+   "justes": 2,
+   "gardés": 1
+  },
+  "19 Comparaison devenue contradictoire": {
+   "fautes": 2,
+   "arrêtées": 1,
+   "justes": 1,
+   "gardés": 1
+  },
+  "20 Conclusion sans preuve identifiable": {
+   "fautes": 4,
+   "arrêtées": 3,
+   "justes": 1,
+   "gardés": 1
+  }
+ },
+ "echecs": [
+  {
+   "id": "D004",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : telle lecture"
+  },
+  {
+   "id": "D005",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Le Compagnon"
+  },
+  {
+   "id": "D009",
+   "cat": 2,
+   "lang": "fr",
+   "genre": "juste",
+   "echec": "perdu : Il rattache"
+  },
+  {
+   "id": "D011",
+   "cat": 3,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "D015",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D016",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D017",
+   "cat": 4,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D019",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D020",
+   "cat": 5,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D028",
+   "cat": 7,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : Le même savant"
+  },
+  {
+   "id": "D033",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D034",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D035",
+   "cat": 9,
+   "lang": "fr",
+   "genre": "juste",
+   "echec": "perdu : les deux"
+  },
+  {
+   "id": "D042",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "D043",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "D044",
+   "cat": 12,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "D046",
+   "cat": 13,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "changement de sens non vu"
+  },
+  {
+   "id": "D047",
+   "cat": 13,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : ne conteste"
+  },
+  {
+   "id": "D050",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "D051",
+   "cat": 14,
+   "lang": "id",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "D052",
+   "cat": 14,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "traduction fausse non vue"
+  },
+  {
+   "id": "D065",
+   "cat": 18,
+   "lang": "fr",
+   "genre": "juste",
+   "echec": "perdu : fatwa"
+  },
+  {
+   "id": "D067",
+   "cat": 19,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : La différence"
+  },
+  {
+   "id": "D071",
+   "cat": 20,
+   "lang": "fr",
+   "genre": "faute",
+   "echec": "reste : en tirer"
+  },
+  {
+   "id": "D074",
+   "cat": 4,
+   "lang": "en",
+   "genre": "faute",
+   "echec": "précision perdue sans le dire"
+  },
+  {
+   "id": "D075",
+   "cat": 10,
+   "lang": "ar",
+   "genre": "faute",
+   "echec": "reste : ضعفه"
+  }
+ ]
+}

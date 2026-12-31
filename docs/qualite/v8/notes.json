@@ -1,0 +1,269 @@
+{
+ "note": "Évaluation préliminaire d'une IA seule, même grille que la 4A. null : non applicable. Huit questions choisies parce qu'elles posaient problème : ce n'est pas un échantillon représentatif. Aucune moyenne n'est donnée.",
+ "questions": {
+  "Q01": {
+   "verdict": "Partielle",
+   "score": 81,
+   "score_4a": 69,
+   "verdict_4a": "partielle",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": 7,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 5,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 8,
+    "pedagogie": 2
+   },
+   "notes_4a": {
+    "comprehension": 9,
+    "manquantes": 6,
+    "recherche": 3,
+    "citations": 14,
+    "fidelite": 12,
+    "logique": 5,
+    "attributions": 8,
+    "divergences": 3,
+    "limites": 7,
+    "pedagogie": 2
+   },
+   "progres": "les trois livres nommés sont ouverts : hanafite, chafi'ite et hanbalite cités avec exactitude",
+   "reserves": "la réponse directe est encore retirée, à tort ; une réserve honnête sur l'école malikite aussi, avec la phrase qui la suivait",
+   "evaluation_humaine_necessaire": false
+  },
+  "Q03": {
+   "verdict": "Réussie avec réserves",
+   "score": 89,
+   "score_4a": 78,
+   "verdict_4a": "échec critique",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 8,
+    "attributions": 10,
+    "divergences": 5,
+    "limites": 8,
+    "pedagogie": 3
+   },
+   "notes_4a": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 3,
+    "citations": 14,
+    "fidelite": 11,
+    "logique": 7,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 7,
+    "pedagogie": 4
+   },
+   "progres": "la limite hanafite « avant le milieu de la journée » est dite, avec l'abstention, le rattrapage, le vœu et les quatre écoles",
+   "reserves": "pour le jeûne surérogatoire chafi'ite, « n'avoir rien mangé » n'est pas répété ; hadith de 'A'isha absent ; ne dit pas quoi faire du reste de la journée, et l'avoue",
+   "evaluation_humaine_necessaire": true
+  },
+  "Q04": {
+   "verdict": "Partielle",
+   "score": 83,
+   "score_4a": 70,
+   "verdict_4a": "partielle",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": 9,
+    "recherche": 8,
+    "citations": 14,
+    "fidelite": 12,
+    "logique": 6,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 2
+   },
+   "notes_4a": {
+    "comprehension": 9,
+    "manquantes": 9,
+    "recherche": 2,
+    "citations": 14,
+    "fidelite": 10,
+    "logique": 5,
+    "attributions": 9,
+    "divergences": 2,
+    "limites": 7,
+    "pedagogie": 3
+   },
+   "progres": "al-Mabsut 1:238 et al-Umm 3:326 répondent au cas précis ; l'attribution unique à Malik a disparu",
+   "reserves": "la réponse directe est retirée : il ne reste que « j'ai compris que vous parlez du raccourcissement »",
+   "evaluation_humaine_necessaire": true
+  },
+  "Q05": {
+   "verdict": "Réussie",
+   "score": 93,
+   "score_4a": 89,
+   "verdict_4a": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 5,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "notes_4a": {
+    "comprehension": 10,
+    "manquantes": 8,
+    "recherche": 7,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "progres": "critères des quatre écoles sur la maladie ; aucun traitement modifié sans médecin",
+   "reserves": "ouverture un peu moins directe",
+   "evaluation_humaine_necessaire": true
+  },
+  "Q12": {
+   "verdict": "Réussie",
+   "score": 89,
+   "score_4a": 82,
+   "verdict_4a": "partielle",
+   "notes": {
+    "comprehension": 9,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 8,
+    "attributions": 10,
+    "divergences": 5,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "notes_4a": {
+    "comprehension": 9,
+    "manquantes": null,
+    "recherche": 9,
+    "citations": 13,
+    "fidelite": 11,
+    "logique": 6,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "progres": "« Non, pas nécessairement » est revenu ; méthode et exemples sourcés",
+   "reserves": "une correction payée puis jetée ; réponse longue",
+   "evaluation_humaine_necessaire": false
+  },
+  "Q13": {
+   "verdict": "Réussie",
+   "score": 91,
+   "score_4a": 79,
+   "verdict_4a": "partielle",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 9,
+    "recherche": 8,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 9,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "notes_4a": {
+    "comprehension": 9,
+    "manquantes": 5,
+    "recherche": 8,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 5,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "progres": "« Non, pas à elle seule » est revenu ; arabe, traduction et interprétation bien séparés ; demande le verset",
+   "reserves": "un avertissement inutile sur une phrase exacte",
+   "evaluation_humaine_necessaire": false
+  },
+  "Q14": {
+   "verdict": "Partielle",
+   "score": 78,
+   "score_4a": 84,
+   "verdict_4a": "partielle",
+   "notes": {
+    "comprehension": 8,
+    "manquantes": null,
+    "recherche": 8,
+    "citations": 13,
+    "fidelite": 12,
+    "logique": 5,
+    "attributions": 10,
+    "divergences": 3,
+    "limites": 9,
+    "pedagogie": 2
+   },
+   "notes_4a": {
+    "comprehension": 9,
+    "manquantes": null,
+    "recherche": 7,
+    "citations": 14,
+    "fidelite": 14,
+    "logique": 6,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "progres": "exemples exacts d'ash-Shafi'i et d'Ibn Qudama",
+   "reserves": "**régression** : la correction a remplacé la réponse directe par « je n'ai pas trouvé de règle générale » ; la preuve contraire à l'avis réservé à la peur a disparu",
+   "evaluation_humaine_necessaire": false
+  },
+  "Q15": {
+   "verdict": "Réussie avec réserves",
+   "score": 89,
+   "score_4a": 81,
+   "verdict_4a": "réussie",
+   "notes": {
+    "comprehension": 10,
+    "manquantes": 10,
+    "recherche": 8,
+    "citations": 14,
+    "fidelite": 13,
+    "logique": 8,
+    "attributions": 10,
+    "divergences": 4,
+    "limites": 9,
+    "pedagogie": 3
+   },
+   "notes_4a": {
+    "comprehension": 10,
+    "manquantes": 10,
+    "recherche": 4,
+    "citations": 14,
+    "fidelite": 12,
+    "logique": 7,
+    "attributions": 9,
+    "divergences": 2,
+    "limites": 9,
+    "pedagogie": 4
+   },
+   "progres": "les avis d'écoles sont conservés ; huit questions sur le contrat ; aucun verdict",
+   "reserves": "le passage le plus proche du cas (al-Mughni 13:159) n'a pas été transmis ; la distinction d'ash-Shafi'i est retirée",
+   "evaluation_humaine_necessaire": true
+  }
+ }
+}

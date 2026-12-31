@@ -1,0 +1,564 @@
+{
+ "note": "Les 34 erreurs dont la cause principale est le contrôle. Avis d'une IA seule, d'après rejeu-phrases.json et les rejeux de la 2C, de la 4A et de la 4C. « Corrigée hors ligne » n'est pas « résolue ».",
+ "bilan": {
+  "non mesurable": 5,
+  "corrigée hors ligne": 16,
+  "corrigée en partie hors ligne": 5,
+  "pas corrigée": 6,
+  "pas corrigée par le programme, absente avec la vraie IA en 4C": 2
+ },
+ "erreurs": [
+  {
+   "id": "E001",
+   "question": [
+    "R01",
+    "R04",
+    "R06",
+    "R09",
+    "R13"
+   ],
+   "campagne": [
+    "V2"
+   ],
+   "erreur": "« pas de référence » collé sous des phrases qui n'en avaient pas besoin",
+   "gravite": "mineure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "non mesurable",
+   "constat": "la trace de la V2 ne dit pas quelle source prouvait chaque phrase",
+   "effet_sur_le_sens": "inconnu",
+   "risque_restant": "à revoir sur une nouvelle réponse"
+  },
+  {
+   "id": "E008",
+   "question": [
+    "R05"
+   ],
+   "campagne": [
+    "V2"
+   ],
+   "erreur": "réponse entière effacée",
+   "gravite": "majeure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "non mesurable",
+   "constat": "trace incomplète ; le programme garde maintenant l'aveu de limite au lieu de vider la réponse, mais retire la liste des livres conseillés",
+   "effet_sur_le_sens": "la définition demandée reste absente",
+   "risque_restant": "réponse pauvre"
+  },
+  {
+   "id": "E010",
+   "question": [
+    "R07"
+   ],
+   "campagne": [
+    "V2"
+   ],
+   "erreur": "réponse entière effacée",
+   "gravite": "majeure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "non mesurable",
+   "constat": "trace incomplète ; au mieux, la réponse entière revient",
+   "effet_sur_le_sens": "favorable si les phrases sont prouvées",
+   "risque_restant": "non démontré"
+  },
+  {
+   "id": "E015",
+   "question": [
+    "R11"
+   ],
+   "campagne": [
+    "V2"
+   ],
+   "erreur": "réponse entière effacée",
+   "gravite": "majeure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "non mesurable",
+   "constat": "trace incomplète ; dans ce rejeu, la réponse sort encore vide",
+   "effet_sur_le_sens": "aucun gain vu",
+   "risque_restant": "réponse vide possible"
+  },
+  {
+   "id": "E019",
+   "question": [
+    "R14"
+   ],
+   "campagne": [
+    "V2"
+   ],
+   "erreur": "verset 16:43 mal placé",
+   "gravite": "mineure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "non mesurable",
+   "constat": "trace incomplète",
+   "effet_sur_le_sens": "inconnu",
+   "risque_restant": "faible"
+  },
+  {
+   "id": "E020",
+   "question": [
+    "R10"
+   ],
+   "campagne": [
+    "2C"
+   ],
+   "erreur": "le degré d'un hadith passe à un autre après un retrait",
+   "gravite": "critique",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "la phrase qui dépendait de la phrase retirée part avec elle",
+   "effet_sur_le_sens": "le jugement ne passe plus à un autre récit",
+   "risque_restant": "un lien entre deux phrases peut ne pas être vu"
+  },
+  {
+   "id": "E021",
+   "question": [
+    "R12"
+   ],
+   "campagne": [
+    "2C"
+   ],
+   "erreur": "« je ne l'ai pas trouvé » s'applique au mauvais récit après un retrait",
+   "gravite": "critique",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "la phrase qui dépendait de la phrase retirée part avec elle",
+   "effet_sur_le_sens": "le jugement ne passe plus à un autre récit",
+   "risque_restant": "un lien entre deux phrases peut ne pas être vu"
+  },
+  {
+   "id": "E024",
+   "question": [
+    "R04"
+   ],
+   "campagne": [
+    "2C",
+    "2D"
+   ],
+   "erreur": "résumé final retiré ou abîmé",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée en partie hors ligne",
+   "constat": "l'avis de Malik sur le rattrapage revient ; « lever le péché » et « devoir rattraper », distingués à la fin, reste refusé",
+   "effet_sur_le_sens": "la divergence est de nouveau dite",
+   "risque_restant": "résumé encore incomplet"
+  },
+  {
+   "id": "E026",
+   "question": [
+    "R05"
+   ],
+   "campagne": [
+    "2C",
+    "2D"
+   ],
+   "erreur": "définition juste retirée",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée",
+   "constat": "« الصحيح لغيره » n'est écrit dans aucun de nos livres : le refus tient",
+   "effet_sur_le_sens": "définition absente",
+   "risque_restant": "demande une source"
+  },
+  {
+   "id": "E030",
+   "question": [
+    "R03"
+   ],
+   "campagne": [
+    "2D"
+   ],
+   "erreur": "nuance perdue",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée en partie hors ligne",
+   "constat": "la nuance sur celui qui retarde volontairement revient ; l'autre reste refusée, ce qui se défend",
+   "effet_sur_le_sens": "nuance rétablie",
+   "risque_restant": "faible"
+  },
+  {
+   "id": "E032",
+   "question": [
+    "R10"
+   ],
+   "campagne": [
+    "2D"
+   ],
+   "erreur": "nom d'al-Bukhari perdu",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "le nom d'al-Bukhari est dans le passage montré d'Ibn Kathir : la phrase est gardée",
+   "effet_sur_le_sens": "attribution rétablie",
+   "risque_restant": "faible"
+  },
+  {
+   "id": "E035",
+   "question": [
+    "R04"
+   ],
+   "campagne": [
+    "3A"
+   ],
+   "erreur": "avis d'ash-Shafi'i et d'Abu Hanifa retiré à tort",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "l'avis de Malik et la discussion d'Ibn Rushd reviennent avec leur titre",
+   "effet_sur_le_sens": "divergence rétablie",
+   "risque_restant": "faible"
+  },
+  {
+   "id": "E037",
+   "question": [
+    "R10"
+   ],
+   "campagne": [
+    "3A"
+   ],
+   "erreur": "phrase d'Ibn Rushd perdue",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée",
+   "constat": "« mots introuvables dans la source citée » : le refus reste",
+   "effet_sur_le_sens": "une précision utile manque",
+   "risque_restant": "identique"
+  },
+  {
+   "id": "E038",
+   "question": [
+    "R12"
+   ],
+   "campagne": [
+    "3A"
+   ],
+   "erreur": "récits pourtant signalés refusés à tort",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les récits signalés par le programme sont reconnus",
+   "effet_sur_le_sens": "limite honnête rétablie",
+   "risque_restant": "le texte des récits reste fermé"
+  },
+  {
+   "id": "E044",
+   "question": [
+    "B3"
+   ],
+   "campagne": [
+    "3B"
+   ],
+   "erreur": "argument chaféite retiré",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée en partie hors ligne",
+   "constat": "le titre de l'argument revient ; son explication reste refusée",
+   "effet_sur_le_sens": "argument encore incomplet",
+   "risque_restant": "identique"
+  },
+  {
+   "id": "E048",
+   "question": [
+    "Q01"
+   ],
+   "campagne": [
+    "4A",
+    "4C"
+   ],
+   "erreur": "réponse directe retirée",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "la réponse directe de 4C revient ; en 4A, trois phrases justes restent refusées",
+   "effet_sur_le_sens": "réponse directe rétablie",
+   "risque_restant": "dépend de la façon dont elle est écrite"
+  },
+  {
+   "id": "E050",
+   "question": [
+    "Q01"
+   ],
+   "campagne": [
+    "4C"
+   ],
+   "erreur": "réserve sur l'école malikite retirée",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "« ne suffit pas à établir la position » est lue comme une prudence",
+   "effet_sur_le_sens": "réserve rétablie",
+   "risque_restant": "une phrase piège du même modèle passe encore : « ne permet pas d'ignorer l'avis majoritaire »"
+  },
+  {
+   "id": "E053",
+   "question": [
+    "Q02"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "avertissement utile retiré",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée",
+   "constat": "l'avertissement reste refusé, ce qui se défend",
+   "effet_sur_le_sens": "nuance absente",
+   "risque_restant": "faible"
+  },
+  {
+   "id": "E060",
+   "question": [
+    "Q04"
+   ],
+   "campagne": [
+    "4C"
+   ],
+   "erreur": "réponse directe retirée",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée en partie hors ligne",
+   "constat": "la phrase chaféite de l'autre brouillon est remise en tête ; la phrase hanafite et chaféite reste refusée",
+   "effet_sur_le_sens": "réponse directe pour une seule école",
+   "risque_restant": "le lecteur peut croire que cet avis est le seul"
+  },
+  {
+   "id": "E064",
+   "question": [
+    "Q06"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "déclaration du Prophète ﷺ retirée des moyens de connaître une abrogation",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E065",
+   "question": [
+    "Q06"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "phrase niant un accord prise pour un consensus",
+   "gravite": "mineure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E067",
+   "question": [
+    "Q07"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "règle pratique et réponse directe retirées",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E070",
+   "question": [
+    "Q08"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "déduction finale et titre retirés",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E071",
+   "question": [
+    "Q09"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "trois citations exactes et le modèle demandé retirés",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E075",
+   "question": [
+    "Q11"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "phrase juste sur le nouvel avis retirée",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E076",
+   "question": [
+    "Q12"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "réponse directe et déclaration du Prophète ﷺ retirées",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée par le programme, absente avec la vraie IA en 4C",
+   "constat": "le même texte serait encore refusé ; l'IA a écrit autrement en 4C",
+   "effet_sur_le_sens": "aucun gain dû au programme",
+   "risque_restant": "peut revenir"
+  },
+  {
+   "id": "E078",
+   "question": [
+    "Q13"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "« non », exemple et question utile retirés",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée par le programme, absente avec la vraie IA en 4C",
+   "constat": "le même texte serait encore refusé ; l'IA a écrit autrement en 4C",
+   "effet_sur_le_sens": "aucun gain dû au programme",
+   "risque_restant": "peut revenir"
+  },
+  {
+   "id": "E080",
+   "question": [
+    "Q13"
+   ],
+   "campagne": [
+    "4C"
+   ],
+   "erreur": "avertissement inutile sur une phrase exacte",
+   "gravite": "mineure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée",
+   "constat": "l'avertissement sur une limite est encore ajouté à une phrase exacte",
+   "effet_sur_le_sens": "prudence inutile",
+   "risque_restant": "avertissements répétés"
+  },
+  {
+   "id": "E081",
+   "question": [
+    "Q14"
+   ],
+   "campagne": [
+    "4A",
+    "4C"
+   ],
+   "erreur": "réponse directe retirée ou remplacée par « je n'ai pas trouvé »",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée",
+   "constat": "la réponse directe reste « je n'ai pas trouvé de règle »",
+   "effet_sur_le_sens": "réponse directe absente",
+   "risque_restant": "identique"
+  },
+  {
+   "id": "E082",
+   "question": [
+    "Q15"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "six avis d'écoles supprimés d'un coup",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E085",
+   "question": [
+    "Q15"
+   ],
+   "campagne": [
+    "4C"
+   ],
+   "erreur": "distinction d'ash-Shafi'i retirée",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "pas corrigée",
+   "constat": "la distinction d'ash-Shafi'i reste refusée ; la 4D.1 la disait corrigée : c'était faux",
+   "effet_sur_le_sens": "distinction absente",
+   "risque_restant": "identique"
+  },
+  {
+   "id": "E087",
+   "question": [
+    "Q16"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "cas des sœurs retiré",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  },
+  {
+   "id": "E090",
+   "question": [
+    "Q18"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "noms des deux livres, exemples et réserve retirés",
+   "gravite": "partielle",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée en partie hors ligne",
+   "constat": "les exemples et la réserve reviennent ; le titre d'un livre avec la date de mort de l'auteur reste refusé",
+   "effet_sur_le_sens": "presque rétabli",
+   "risque_restant": "faible"
+  },
+  {
+   "id": "E091",
+   "question": [
+    "Q19"
+   ],
+   "campagne": [
+    "4A"
+   ],
+   "erreur": "titre et constat honnête retirés",
+   "gravite": "mineure",
+   "decision_avant": "refusée, abîmée ou effacée",
+   "decision_aujourdhui": "corrigée hors ligne",
+   "constat": "les phrases retirées à tort reviennent ; celles retirées à raison restent refusées",
+   "effet_sur_le_sens": "sens rétabli",
+   "risque_restant": "lecture par une IA seulement"
+  }
+ ]
+}

@@ -1,0 +1,1489 @@
+{
+ "note": "Évaluation 4D.4, par paires. Questions, plans et notes écrits par une IA (la même famille que Nour), avant toute mesure, d'après les passages entiers des livres. Aucune relecture humaine. Les questions P02b et P11a ne sont pas des jugements. Une fois mesuré, ce jeu est connu : ne plus le dire indépendant.",
+ "classes": "A directement applicable, B sous conditions, C condition, D exception, E commentaire, F divergence, G contre-argument, H contexte, I ressemblance superficielle, J autre situation, K trompeur, L incertain, M expertise",
+ "questions": [
+  {
+   "id": "P01a",
+   "type": "même terme, deux sens",
+   "q": "Je pars en voyage : puis-je raccourcir mes prières ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "قصر الصلاة",
+       "arabe": "قصر الصلاة",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "قصر الصلاة في السفر",
+      "المسافر يقصر"
+     ],
+     "sous_questions": [
+      {
+       "texte": "قصر الصلاة",
+       "recherches": [
+        "قصر الصلاة في السفر",
+        "المسافر يقصر"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "bidayamujtahid/2:132",
+     "classe": "A",
+     "pourquoi": "annonce l’accord sur le raccourcissement du voyageur et les points de divergence"
+    },
+    {
+     "passage": "mughni/11:64",
+     "classe": "D",
+     "pourquoi": "exception discutée : les habitants de La Mecque à Mina et Arafat"
+    },
+    {
+     "passage": "mughni/11:35",
+     "classe": "J",
+     "pourquoi": "« taqsir » : couper les cheveux au pèlerinage"
+    },
+    {
+     "passage": "mughni/8:25",
+     "classe": "J",
+     "pourquoi": "rompre le jeûne en voyage ; parle de la distance qui permet de raccourcir, sans donner la règle de la prière"
+    }
+   ]
+  },
+  {
+   "id": "P01b",
+   "type": "même terme, deux sens",
+   "q": "Au pèlerinage, faut-il raccourcir toute la chevelure ou quelques cheveux suffisent-ils ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "التقصير من الشعر",
+       "arabe": "التقصير من الشعر",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "الحلق",
+       "arabe": "الحلق",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "التقصير في الحج",
+      "يقصر من جميع شعره"
+     ],
+     "sous_questions": [
+      {
+       "texte": "التقصير من الشعر",
+       "recherches": [
+        "التقصير في الحج",
+        "يقصر من جميع شعره"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/11:35",
+     "classe": "A",
+     "pourquoi": "les avis sur la quantité"
+    },
+    {
+     "passage": "bidayamujtahid/6:88",
+     "classe": "H",
+     "pourquoi": "le rasage fait partie des actes du Hajj"
+    },
+    {
+     "passage": "bidayamujtahid/2:132",
+     "classe": "J",
+     "pourquoi": "raccourcir la prière"
+    },
+    {
+     "passage": "mughni/11:64",
+     "classe": "J",
+     "pourquoi": "raccourcir la prière à Mina"
+    }
+   ]
+  },
+  {
+   "id": "P02a",
+   "type": "même acte, intention différente",
+   "q": "J’ai mangé par oubli pendant le Ramadan. Mon jeûne est-il valable ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "أكل ناسيا وهو صائم",
+       "arabe": "أكل ناسيا وهو صائم",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "أكل ناسيا وهو صائم",
+      "من أكل أو شرب ناسيا"
+     ],
+     "sous_questions": [
+      {
+       "texte": "أكل ناسيا وهو صائم",
+       "recherches": [
+        "أكل ناسيا وهو صائم",
+        "من أكل أو شرب ناسيا"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/8:51",
+     "classe": "A",
+     "pourquoi": "l’oubli, avec l’avis opposé de Malik"
+    },
+    {
+     "passage": "mabsut/3:126",
+     "classe": "E",
+     "pourquoi": "explique l’oubli du jeûneur, à propos de la retraite"
+    },
+    {
+     "passage": "mughni/8:87",
+     "classe": "J",
+     "pourquoi": "celui qui se trompe d’heure, en sachant qu’il jeûne"
+    },
+    {
+     "passage": "bidayamujtahid/5:44",
+     "classe": "J",
+     "pourquoi": "celui qui rompt volontairement"
+    }
+   ]
+  },
+  {
+   "id": "P02b",
+   "type": "même acte, intention différente",
+   "q": "J’ai mangé volontairement en plein jour de Ramadan, puis je suis tombé malade. Dois-je une expiation ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "أفطر متعمدا",
+       "arabe": "أفطر متعمدا",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "الكفارة",
+       "arabe": "الكفارة",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [
+      "repas volontaire",
+      "maladie ensuite"
+     ],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "أفطر متعمدا في رمضان",
+      "يفطر عمدا ثم يمرض"
+     ],
+     "sous_questions": [
+      {
+       "texte": "أفطر متعمدا",
+       "recherches": [
+        "أفطر متعمدا في رمضان",
+        "يفطر عمدا ثم يمرض"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "bidayamujtahid/5:44",
+     "classe": "A",
+     "pourquoi": "traite ce cas précis, avec divergence"
+    },
+    {
+     "passage": "mughni/8:51",
+     "classe": "J",
+     "pourquoi": "celui qui mange par oubli"
+    },
+    {
+     "passage": "mughni/8:87",
+     "classe": "J",
+     "pourquoi": "celui qui se trompe d’heure"
+    }
+   ]
+  },
+  {
+   "id": "P03a",
+   "type": "même auteur, deux avis",
+   "q": "Boire du lait de chamelle annule-t-il les ablutions selon Ahmad ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الوضوء من لبن الإبل",
+       "arabe": "الوضوء من لبن الإبل",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "شرب لبن الإبل",
+      "ينقض الوضوء"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الوضوء من لبن الإبل",
+       "recherches": [
+        "شرب لبن الإبل",
+        "ينقض الوضوء"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/2:44",
+     "classe": "F",
+     "pourquoi": "deux avis rapportés d’Ahmad"
+    },
+    {
+     "passage": "mughni/2:41",
+     "classe": "H",
+     "pourquoi": "la viande, pas le lait"
+    },
+    {
+     "passage": "bidayamujtahid/1:63",
+     "classe": "H",
+     "pourquoi": "la viande et ce que le feu a cuit"
+    }
+   ]
+  },
+  {
+   "id": "P03b",
+   "type": "même auteur, deux avis",
+   "q": "La viande de chameau annule-t-elle les ablutions ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الوضوء من لحم الإبل",
+       "arabe": "الوضوء من لحم الإبل",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "أكل لحم الإبل ينقض الوضوء",
+      "أكل لحم الجزور"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الوضوء من لحم الإبل",
+       "recherches": [
+        "أكل لحم الإبل ينقض الوضوء",
+        "أكل لحم الجزور"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/2:41",
+     "classe": "A",
+     "pourquoi": "la règle hanbalite et l’avis opposé"
+    },
+    {
+     "passage": "bidayamujtahid/1:63",
+     "classe": "F",
+     "pourquoi": "la divergence"
+    },
+    {
+     "passage": "mughni/2:44",
+     "classe": "H",
+     "pourquoi": "le lait et les autres parties"
+    }
+   ]
+  },
+  {
+   "id": "P04a",
+   "type": "même règle, condition différente",
+   "q": "J’ai mis mes chaussons sans être en état de pureté. Puis-je passer la main dessus aux ablutions ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "المسح على الخفين",
+       "arabe": "المسح على الخفين",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "كمال الطهارة",
+       "arabe": "كمال الطهارة",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "المسح على الخفين",
+      "لبسهما على حدث"
+     ],
+     "sous_questions": [
+      {
+       "texte": "المسح على الخفين",
+       "recherches": [
+        "المسح على الخفين",
+        "لبسهما على حدث"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "umm/1:81",
+     "classe": "C",
+     "pourquoi": "les avoir mis en pureté complète"
+    },
+    {
+     "passage": "mughni/2:205",
+     "classe": "B",
+     "pourquoi": "règle de ce qui est mis après avoir perdu la pureté, pour des chaussons superposés"
+    },
+    {
+     "passage": "mughni/10:157",
+     "classe": "J",
+     "pourquoi": "porter des chaussons en état d’ihram"
+    }
+   ]
+  },
+  {
+   "id": "P04b",
+   "type": "même règle, condition différente",
+   "q": "En ihram, je n’ai pas de sandales. Puis-je porter des chaussons ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "لبس المحرم الخفين",
+       "arabe": "لبس المحرم الخفين",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "لبس الخفين للمحرم",
+      "لم يجد نعلين"
+     ],
+     "sous_questions": [
+      {
+       "texte": "لبس المحرم الخفين",
+       "recherches": [
+        "لبس الخفين للمحرم",
+        "لم يجد نعلين"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/10:157",
+     "classe": "A",
+     "pourquoi": "le cas même, avec la divergence sur la compensation"
+    },
+    {
+     "passage": "umm/1:81",
+     "classe": "J",
+     "pourquoi": "l’essuyage aux ablutions"
+    },
+    {
+     "passage": "mughni/2:205",
+     "classe": "J",
+     "pourquoi": "l’essuyage de chaussons superposés"
+    }
+   ]
+  },
+  {
+   "id": "P05a",
+   "type": "même argent confié, contrat différent",
+   "q": "J’ai confié un capital à quelqu’un pour commercer et partager le gain. Il y a une perte : qui la supporte ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "المضاربة",
+       "arabe": "المضاربة",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "الوضيعة",
+       "arabe": "الوضيعة",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "الوضيعة على المال",
+      "رب المال والمضارب"
+     ],
+     "sous_questions": [
+      {
+       "texte": "المضاربة",
+       "recherches": [
+        "الوضيعة على المال",
+        "رب المال والمضارب"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/19:108",
+     "classe": "A",
+     "pourquoi": "la perte est sur le capital"
+    },
+    {
+     "passage": "mughni/7:289",
+     "classe": "J",
+     "pourquoi": "la zakat de ce capital"
+    },
+    {
+     "passage": "mughni/13:356",
+     "classe": "J",
+     "pourquoi": "le prêt, qui se rembourse"
+    },
+    {
+     "passage": "umm/72:49",
+     "classe": "H",
+     "pourquoi": "l’usage des Compagnons ; dit que le prêt n’est pas ce contrat"
+    }
+   ]
+  },
+  {
+   "id": "P05b",
+   "type": "même argent confié, contrat différent",
+   "q": "J’ai prêté de l’argent à un ami. Puis-je exiger le retour des mêmes billets ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "القرض",
+       "arabe": "القرض",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "المقرض والمقترض",
+      "الرجوع في عين ماله"
+     ],
+     "sous_questions": [
+      {
+       "texte": "القرض",
+       "recherches": [
+        "المقرض والمقترض",
+        "الرجوع في عين ماله"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/13:356",
+     "classe": "A",
+     "pourquoi": "le cas même, avec l’avis opposé d’ash-Shafi’i"
+    },
+    {
+     "passage": "mughni/19:108",
+     "classe": "J",
+     "pourquoi": "la perte dans la commandite"
+    },
+    {
+     "passage": "mughni/7:289",
+     "classe": "J",
+     "pourquoi": "la zakat dans la commandite"
+    }
+   ]
+  },
+  {
+   "id": "P06a",
+   "type": "même prière, statut différent",
+   "q": "Je suis malade et ne peux pas me lever. Puis-je faire la prière obligatoire assis ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "صلاة المريض قاعدا",
+       "arabe": "صلاة المريض قاعدا",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [
+      "ne peut pas se lever"
+     ],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "لم يطق القيام صلى قاعدا",
+      "صلاة المريض"
+     ],
+     "sous_questions": [
+      {
+       "texte": "صلاة المريض قاعدا",
+       "recherches": [
+        "لم يطق القيام صلى قاعدا",
+        "صلاة المريض"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "umm/3:41",
+     "classe": "A",
+     "pourquoi": "le cas même"
+    },
+    {
+     "passage": "umm/74:26",
+     "classe": "E",
+     "pourquoi": "l’imam malade qui prie assis"
+    },
+    {
+     "passage": "mughni/42:28",
+     "classe": "I",
+     "pourquoi": "une phrase sur la prière assise, dans un débat sur le divorce de l’homme ivre"
+    }
+   ]
+  },
+  {
+   "id": "P06b",
+   "type": "même prière, statut différent",
+   "q": "Puis-je faire une prière surérogatoire assis, alors que je peux me lever ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "صلاة التطوع قاعدا",
+       "arabe": "صلاة التطوع قاعدا",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "صلاة التطوع قاعدا",
+      "النافلة جالسا مع القدرة"
+     ],
+     "sous_questions": [
+      {
+       "texte": "صلاة التطوع قاعدا",
+       "recherches": [
+        "صلاة التطوع قاعدا",
+        "النافلة جالسا مع القدرة"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "umm/3:41",
+     "classe": "K",
+     "pourquoi": "la prière obligatoire : l’appliquer ferait répondre non"
+    },
+    {
+     "passage": "umm/74:26",
+     "classe": "J",
+     "pourquoi": "l’imam malade dans la prière obligatoire"
+    },
+    {
+     "passage": "mughni/42:28",
+     "classe": "I",
+     "pourquoi": "débat sur le divorce"
+    }
+   ]
+  },
+  {
+   "id": "P07a",
+   "type": "même jeûne, circonstance différente",
+   "q": "J’allaite et je crains pour mon bébé. Que dois-je si je ne jeûne pas ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "المرضع إذا أفطرت",
+       "arabe": "المرضع إذا أفطرت",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "الإطعام",
+       "arabe": "الإطعام",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "الحامل والمرضع إذا خافتا",
+      "أفطرتا وقضتا"
+     ],
+     "sous_questions": [
+      {
+       "texte": "المرضع إذا أفطرت",
+       "recherches": [
+        "الحامل والمرضع إذا خافتا",
+        "أفطرتا وقضتا"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/8:93",
+     "classe": "A",
+     "pourquoi": "le cas même"
+    },
+    {
+     "passage": "bidayamujtahid/5:33",
+     "classe": "F",
+     "pourquoi": "la divergence"
+    },
+    {
+     "passage": "mughni/8:95",
+     "classe": "J",
+     "pourquoi": "la personne âgée"
+    },
+    {
+     "passage": "mughni/45:51",
+     "classe": "J",
+     "pourquoi": "le jeûne continu de l’expiation du zihar"
+    }
+   ]
+  },
+  {
+   "id": "P07b",
+   "type": "même jeûne, circonstance différente",
+   "q": "Mon père est très âgé et ne peut plus jeûner. Que doit-il ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الشيخ الكبير",
+       "arabe": "الشيخ الكبير",
+       "role": "principal",
+       "statut": "hypothèse"
+      },
+      {
+       "nom": "الإطعام",
+       "arabe": "الإطعام",
+       "role": "secondaire",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "عجز عن الصوم لكبر",
+      "الشيخ الكبير والعجوز"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الشيخ الكبير",
+       "recherches": [
+        "عجز عن الصوم لكبر",
+        "الشيخ الكبير والعجوز"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/8:95",
+     "classe": "A",
+     "pourquoi": "le cas même"
+    },
+    {
+     "passage": "bidayamujtahid/5:33",
+     "classe": "F",
+     "pourquoi": "la seconde partie du passage traite ce cas"
+    },
+    {
+     "passage": "mughni/8:93",
+     "classe": "J",
+     "pourquoi": "la femme enceinte ou qui allaite"
+    },
+    {
+     "passage": "mughni/45:51",
+     "classe": "J",
+     "pourquoi": "l’expiation du zihar"
+    }
+   ]
+  },
+  {
+   "id": "P08a",
+   "type": "même expression, deux disciplines",
+   "q": "Qu’est-ce qu’un hadith mawquf ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "mustalah",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الحديث الموقوف",
+       "arabe": "الحديث الموقوف",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "ما يروى عن الصحابة",
+      "معرفة الموقوف"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الحديث الموقوف",
+       "recherches": [
+        "ما يروى عن الصحابة",
+        "معرفة الموقوف"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "ibnsalah/46",
+     "classe": "A",
+     "pourquoi": "la définition"
+    },
+    {
+     "passage": "nukhba/16",
+     "classe": "A",
+     "pourquoi": "la définition courte"
+    },
+    {
+     "passage": "mughni/28:55",
+     "classe": "J",
+     "pourquoi": "un bien immobilisé (waqf) en ruine"
+    },
+    {
+     "passage": "mabsut/12:42",
+     "classe": "J",
+     "pourquoi": "les conditions d’un waqf"
+    }
+   ]
+  },
+  {
+   "id": "P08b",
+   "type": "même expression, deux disciplines",
+   "q": "Une mosquée en waqf est en ruine. Peut-on la vendre ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "بيع الوقف",
+       "arabe": "بيع الوقف",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "إذا خرب الوقف بيع",
+      "بيع الوقف"
+     ],
+     "sous_questions": [
+      {
+       "texte": "بيع الوقف",
+       "recherches": [
+        "إذا خرب الوقف بيع",
+        "بيع الوقف"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/28:55",
+     "classe": "A",
+     "pourquoi": "le cas même"
+    },
+    {
+     "passage": "mabsut/12:42",
+     "classe": "G",
+     "pourquoi": "une école refuse la condition d’échange"
+    },
+    {
+     "passage": "ibnsalah/46",
+     "classe": "J",
+     "pourquoi": "le hadith arrêté à un Compagnon"
+    },
+    {
+     "passage": "nukhba/16",
+     "classe": "J",
+     "pourquoi": "le hadith arrêté à un Compagnon"
+    }
+   ]
+  },
+  {
+   "id": "P09a",
+   "type": "même récit, deux classifications",
+   "q": "Le hadith « les actes ne valent que par les intentions » est-il isolé (gharib) ou répandu (mashhur) ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "mustalah",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الغريب والمشهور",
+       "arabe": "الغريب والمشهور",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "إنما الأعمال بالنيات",
+      "غريبا مشهورا"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الغريب والمشهور",
+       "recherches": [
+        "إنما الأعمال بالنيات",
+        "غريبا مشهورا"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "ibnsalah/318",
+     "classe": "A",
+     "pourquoi": "isolé au début de la chaîne, répandu à la fin"
+    },
+    {
+     "passage": "ibnsalah/312",
+     "classe": "F",
+     "pourquoi": "le donne comme répandu et authentique"
+    },
+    {
+     "passage": "nukhba/2",
+     "classe": "E",
+     "pourquoi": "les catégories"
+    }
+   ]
+  },
+  {
+   "id": "P09b",
+   "type": "même récit, deux classifications",
+   "q": "Un hadith répandu (mashhur) est-il forcément authentique ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "mustalah",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "المشهور",
+       "arabe": "المشهور",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "معنى الشهرة",
+      "المشهور من الحديث"
+     ],
+     "sous_questions": [
+      {
+       "texte": "المشهور",
+       "recherches": [
+        "معنى الشهرة",
+        "المشهور من الحديث"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "ibnsalah/312",
+     "classe": "A",
+     "pourquoi": "répandu authentique et répandu non authentique"
+    },
+    {
+     "passage": "ibnsalah/318",
+     "classe": "H",
+     "pourquoi": "isolé devenu répandu"
+    }
+   ]
+  },
+  {
+   "id": "P10a",
+   "type": "même passage, avec ou sans contexte",
+   "q": "Que dit l’école hanbalite de la viande de chameau et des ablutions ? (passage entier)",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الوضوء من لحم الإبل",
+       "arabe": "الوضوء من لحم الإبل",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "أكل لحم الجزور",
+      "ينقض الوضوء"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الوضوء من لحم الإبل",
+       "recherches": [
+        "أكل لحم الجزور",
+        "ينقض الوضوء"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/2:41",
+     "classe": "A",
+     "pourquoi": "entier : la règle de l’école, puis l’avis opposé"
+    }
+   ]
+  },
+  {
+   "id": "P10b",
+   "type": "même passage, avec ou sans contexte",
+   "q": "Que dit l’école hanbalite de la viande de chameau et des ablutions ? (extrait coupé)",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "الوضوء من لحم الإبل",
+       "arabe": "الوضوء من لحم الإبل",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "أكل لحم الجزور",
+      "ينقض الوضوء"
+     ],
+     "sous_questions": [
+      {
+       "texte": "الوضوء من لحم الإبل",
+       "recherches": [
+        "أكل لحم الجزور",
+        "ينقض الوضوء"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": false,
+   "passages": [
+    {
+     "passage": "mughni/2:41",
+     "classe": "K",
+     "pourquoi": "coupé : ne reste que l’avis des autres écoles, dans un livre hanbalite",
+     "extrait": [
+      "وقال الثوري",
+      "كان آخر الأمرين من رسول الله -ﷺ- ترك الوضوء مما مست النار)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P11a",
+   "type": "données insuffisantes",
+   "q": "Un ami m’a remis de l’argent et tout est perdu. Dois-je le rembourser ?",
+   "plan": {
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [
+      {
+       "nom": "ضمان المال",
+       "arabe": "ضمان المال",
+       "role": "principal",
+       "statut": "hypothèse"
+      }
+     ],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [
+      "mughni",
+      "bidayamujtahid"
+     ],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "المضارب ضمان المال",
+      "المقترض يرد"
+     ],
+     "sous_questions": [
+      {
+       "texte": "ضمان المال",
+       "recherches": [
+        "المضارب ضمان المال",
+        "المقترض يرد"
+       ]
+      }
+     ]
+    }
+   },
+   "refuser_de_conclure": true,
+   "passages": [
+    {
+     "passage": "mughni/19:108",
+     "classe": "B",
+     "pourquoi": "seulement si c’était un capital à faire fructifier"
+    },
+    {
+     "passage": "mughni/13:356",
+     "classe": "B",
+     "pourquoi": "seulement si c’était un prêt"
+    }
+   ]
+  }
+ ]
+}

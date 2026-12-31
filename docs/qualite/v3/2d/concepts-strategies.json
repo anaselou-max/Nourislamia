@@ -1,0 +1,11016 @@
+{
+ "dictionnaire": "2026-12-30.3",
+ "bilan": {
+  "1. lexicale initiale (V3)": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 8,
+    "partielles": 4,
+    "aucun passage": 20,
+    "précision (au moins)": 0.18,
+    "ms par question": 35
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 1
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 0,
+    "partielles": 0,
+    "aucun passage": 11,
+    "précision (au moins)": 0,
+    "ms par question": 4
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 0,
+    "partielles": 0,
+    "aucun passage": 11,
+    "précision (au moins)": 0,
+    "ms par question": 4
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 0,
+    "partielles": 0,
+    "aucun passage": 11,
+    "précision (au moins)": 0,
+    "ms par question": 4
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 0,
+    "partielles": 0,
+    "aucun passage": 11,
+    "précision (au moins)": 0,
+    "ms par question": 4
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 0,
+    "partielles": 0,
+    "aucun passage": 11,
+    "précision (au moins)": 0,
+    "ms par question": 4
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 0,
+    "partielles": 0,
+    "aucun passage": 11,
+    "précision (au moins)": 0,
+    "ms par question": 4
+   }
+  },
+  "2. concepts": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 41,
+    "partielles": 2,
+    "aucun passage": 0,
+    "précision (au moins)": 0.45,
+    "ms par question": 54
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 0
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.76,
+    "ms par question": 31
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 37
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 39
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 39
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.66,
+    "ms par question": 43
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.65,
+    "ms par question": 39
+   }
+  },
+  "3. concepts, racines seules (sans synonymes)": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 41,
+    "partielles": 2,
+    "aucun passage": 0,
+    "précision (au moins)": 0.48,
+    "ms par question": 55
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 0
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.76,
+    "ms par question": 43
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.73,
+    "ms par question": 59
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 42
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 30
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.64,
+    "ms par question": 34
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.64,
+    "ms par question": 32
+   }
+  },
+  "4. expressions écrites telles quelles": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 28,
+    "partielles": 4,
+    "aucun passage": 5,
+    "précision (au moins)": 0.45,
+    "ms par question": 57
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 0
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 10,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.76,
+    "ms par question": 42
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.7,
+    "ms par question": 46
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 45
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.67,
+    "ms par question": 49
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.64,
+    "ms par question": 54
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.62,
+    "ms par question": 51
+   }
+  },
+  "5. fusion (1 et 2)": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 43,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.34,
+    "ms par question": 51
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 1
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.7,
+    "ms par question": 29
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 32
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 32
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.64,
+    "ms par question": 34
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.62,
+    "ms par question": 36
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.61,
+    "ms par question": 36
+   }
+  },
+  "6. concepts d'abord, sinon lexicale": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 41,
+    "partielles": 2,
+    "aucun passage": 0,
+    "précision (au moins)": 0.45,
+    "ms par question": 35
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 1
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.76,
+    "ms par question": 27
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 30
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 29
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 31
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.66,
+    "ms par question": 33
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.65,
+    "ms par question": 32
+   }
+  },
+  "7. la 6, puis recherche complémentaire si un sujet reste vide": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 41,
+    "partielles": 2,
+    "aucun passage": 0,
+    "précision (au moins)": 0.45,
+    "ms par question": 35
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 1
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.76,
+    "ms par question": 27
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 30
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 30
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.69,
+    "ms par question": 31
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.66,
+    "ms par question": 34
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.65,
+    "ms par question": 34
+   }
+  },
+  "8. la 6, avec limites et avis contraires": {
+   "connues": {
+    "questions": 45,
+    "page attendue trouvée": 41,
+    "partielles": 2,
+    "aucun passage": 0,
+    "précision (au moins)": 0.45,
+    "ms par question": 67
+   },
+   "hors sujet": {
+    "questions": 26,
+    "avec un passage": 1
+   },
+   "fr": {
+    "questions": 12,
+    "page attendue trouvée": 11,
+    "partielles": 0,
+    "aucun passage": 1,
+    "précision (au moins)": 0.74,
+    "ms par question": 53
+   },
+   "darija": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.74,
+    "ms par question": 59
+   },
+   "en": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.73,
+    "ms par question": 58
+   },
+   "ms": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.67,
+    "ms par question": 61
+   },
+   "id": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.65,
+    "ms par question": 66
+   },
+   "ur": {
+    "questions": 12,
+    "page attendue trouvée": 12,
+    "partielles": 0,
+    "aucun passage": 0,
+    "précision (au moins)": 0.64,
+    "ms par question": 64
+   }
+  }
+ },
+ "detail": {
+  "t01": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:59"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   }
+  },
+  "t02": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/19:5",
+     "malik/340"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:132"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   }
+  },
+  "t03": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:14",
+     "bidayamujtahid/8:16",
+     "malik/1102"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:14",
+     "bidayamujtahid/8:18"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   }
+  },
+  "t04": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   }
+  },
+  "t05": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96",
+     "nukhba/27"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96",
+     "nukhba/27"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96",
+     "nukhba/27"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96",
+     "nukhba/27"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/95",
+     "ibnsalah/4",
+     "ibnsalah/96",
+     "nukhba/27"
+    ]
+   }
+  },
+  "t06": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756",
+     "malik/1145"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756",
+     "malik/1145"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756",
+     "malik/1145"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756",
+     "malik/1145"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756",
+     "malik/1145"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1756",
+     "malik/1145"
+    ]
+   }
+  },
+  "t07": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:34"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53"
+    ]
+   }
+  },
+  "t08": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   }
+  },
+  "t09": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   }
+  },
+  "t10": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178",
+     "malik/212"
+    ]
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178",
+     "malik/212"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178"
+    ]
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178",
+     "malik/212"
+    ]
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178",
+     "malik/212"
+    ]
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178",
+     "malik/212"
+    ]
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:187",
+     "bidayamujtahid/2:177",
+     "bidayamujtahid/2:178",
+     "malik/212"
+    ]
+   }
+  },
+  "t11": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80",
+     "malik/380",
+     "bidayamujtahid/2:81",
+     "malik/394"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80",
+     "malik/380",
+     "bidayamujtahid/2:81",
+     "malik/394"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80",
+     "malik/380",
+     "bidayamujtahid/2:81",
+     "malik/394"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80",
+     "malik/380",
+     "bidayamujtahid/2:81",
+     "malik/394"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80",
+     "malik/380",
+     "bidayamujtahid/2:81",
+     "malik/394"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:80",
+     "malik/380",
+     "bidayamujtahid/2:81",
+     "malik/394"
+    ]
+   }
+  },
+  "t12": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:38",
+     "bidayamujtahid/9:19",
+     "bidayamujtahid/9:47",
+     "malik/1165"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:51"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57",
+     "bidayamujtahid/9:38",
+     "bidayamujtahid/9:19",
+     "bidayamujtahid/9:47",
+     "malik/1165"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   }
+  },
+  "t13": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/333"
+    ]
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/333"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:164"
+    ]
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/333"
+    ]
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/333"
+    ]
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/333"
+    ]
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:17",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/333"
+    ]
+   }
+  },
+  "t14": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/2:206",
+     "bidayamujtahid/2:31"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/681",
+     "bidayamujtahid/5:34",
+     "bidayamujtahid/5:37",
+     "bidayamujtahid/5:53",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26"
+    ]
+   }
+  },
+  "t15": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:31",
+     "malik/674~2",
+     "bidayamujtahid/5:29",
+     "bidayamujtahid/5:50"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:31",
+     "malik/674~2",
+     "bidayamujtahid/5:29",
+     "bidayamujtahid/5:50"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "malik/674~2"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:31",
+     "malik/674~2",
+     "bidayamujtahid/5:29",
+     "bidayamujtahid/5:50",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:31",
+     "malik/674~2",
+     "bidayamujtahid/5:29",
+     "bidayamujtahid/5:50"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:31",
+     "malik/674~2",
+     "bidayamujtahid/5:29",
+     "bidayamujtahid/5:50"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:31",
+     "malik/674~2",
+     "bidayamujtahid/5:29",
+     "bidayamujtahid/5:50"
+    ]
+   }
+  },
+  "t16": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:13",
+     "malik/590",
+     "malik/591"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:13",
+     "malik/590",
+     "malik/591"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/591"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:13",
+     "malik/590",
+     "malik/591"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:13",
+     "malik/590",
+     "malik/591"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:13",
+     "malik/590",
+     "malik/591"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:13",
+     "malik/590",
+     "malik/591"
+    ]
+   }
+  },
+  "t17": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   }
+  },
+  "t18": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/105"
+    ]
+   }
+  },
+  "t19": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:133",
+     "malik/329",
+     "malik/339"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "malik/348",
+     "bidayamujtahid/2:139",
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:132"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/19:5",
+     "malik/340",
+     "malik/348",
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:140"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:132",
+     "malik/348"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "malik/348",
+     "bidayamujtahid/2:139",
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:133",
+     "malik/329",
+     "malik/339"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "malik/348",
+     "bidayamujtahid/2:139",
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:132"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "malik/348",
+     "bidayamujtahid/2:139",
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:132"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "malik/348",
+     "bidayamujtahid/2:139",
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:132"
+    ]
+   }
+  },
+  "t20": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:154",
+     "bidayamujtahid/2:108",
+     "bidayamujtahid/2:52",
+     "malik/310"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:154",
+     "bidayamujtahid/2:52",
+     "bidayamujtahid/2:88",
+     "malik/310"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/2:52",
+     "bidayamujtahid/2:88",
+     "malik/310"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:154",
+     "bidayamujtahid/2:108",
+     "bidayamujtahid/2:52",
+     "malik/310",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:154",
+     "bidayamujtahid/2:108",
+     "bidayamujtahid/2:52",
+     "malik/310"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:154",
+     "bidayamujtahid/2:108",
+     "bidayamujtahid/2:52",
+     "malik/310"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:154",
+     "bidayamujtahid/2:108",
+     "bidayamujtahid/2:52",
+     "malik/310"
+    ]
+   }
+  },
+  "t21": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/192",
+     "malik/189",
+     "malik/190",
+     "bidayamujtahid/3:20"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/192",
+     "malik/189",
+     "malik/190",
+     "bidayamujtahid/3:20"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:113",
+     "bidayamujtahid/2:59",
+     "bidayamujtahid/2:97"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/192",
+     "malik/189",
+     "malik/190",
+     "bidayamujtahid/3:20"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/192",
+     "malik/189",
+     "malik/190",
+     "bidayamujtahid/3:20"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/192",
+     "malik/189",
+     "malik/190",
+     "bidayamujtahid/3:20"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/192",
+     "malik/189",
+     "malik/190",
+     "bidayamujtahid/3:20"
+    ]
+   }
+  },
+  "t22": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59",
+     "malik/1281"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59",
+     "malik/1281"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59",
+     "malik/1281"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59",
+     "malik/1281"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59",
+     "malik/1281"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:60",
+     "bidayamujtahid/8:61",
+     "bidayamujtahid/8:59",
+     "malik/1281"
+    ]
+   }
+  },
+  "t23": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:117",
+     "bidayamujtahid/1:107",
+     "bidayamujtahid/1:120",
+     "malik/123"
+    ]
+   }
+  },
+  "t24": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   }
+  },
+  "t25": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:156",
+     "bidayamujtahid/7:152",
+     "malik/1070",
+     "bidayamujtahid/7:153"
+    ]
+   }
+  },
+  "t26": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:38",
+     "bidayamujtahid/9:19",
+     "bidayamujtahid/9:47",
+     "malik/1165"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:51"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57",
+     "bidayamujtahid/9:38",
+     "bidayamujtahid/9:19",
+     "bidayamujtahid/9:47",
+     "malik/1165"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:7",
+     "bidayamujtahid/9:9",
+     "malik/1214",
+     "bidayamujtahid/9:57"
+    ]
+   }
+  },
+  "t27": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384",
+     "nukhba/3"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/313",
+     "nukhba/3",
+     "ibnsalah/382"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384",
+     "nukhba/3"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/1",
+     "ibnsalah/383",
+     "ibnsalah/313",
+     "ibnsalah/384"
+    ]
+   }
+  },
+  "t28": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66",
+     "bidayamujtahid/1:44",
+     "bidayamujtahid/1:47",
+     "bidayamujtahid/1:148"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66",
+     "bidayamujtahid/1:44",
+     "bidayamujtahid/1:47",
+     "bidayamujtahid/1:148"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66",
+     "bidayamujtahid/1:44",
+     "bidayamujtahid/1:47",
+     "bidayamujtahid/1:148"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66",
+     "bidayamujtahid/1:44",
+     "bidayamujtahid/1:47",
+     "bidayamujtahid/1:148"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66",
+     "bidayamujtahid/1:44",
+     "bidayamujtahid/1:47",
+     "bidayamujtahid/1:148"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/66",
+     "bidayamujtahid/1:44",
+     "bidayamujtahid/1:47",
+     "bidayamujtahid/1:148"
+    ]
+   }
+  },
+  "t29": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/3"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/76",
+     "ibnsalah/77",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   }
+  },
+  "t30": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/90",
+     "nukhba/4",
+     "ibnsalah/91",
+     "ibnsalah/92"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/90",
+     "nukhba/4",
+     "ibnsalah/91",
+     "ibnsalah/92"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "nukhba/4",
+     "ibnsalah/3"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/90",
+     "nukhba/4",
+     "ibnsalah/91",
+     "ibnsalah/92"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/90",
+     "nukhba/4",
+     "ibnsalah/91",
+     "ibnsalah/92"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/90",
+     "nukhba/4",
+     "ibnsalah/91",
+     "ibnsalah/92"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/90",
+     "nukhba/4",
+     "ibnsalah/91",
+     "ibnsalah/92"
+    ]
+   }
+  },
+  "t31": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99",
+     "ibnsalah/100"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99",
+     "ibnsalah/100"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99",
+     "ibnsalah/100"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99",
+     "ibnsalah/100"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99",
+     "ibnsalah/100"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/99",
+     "ibnsalah/100"
+    ]
+   }
+  },
+  "t32": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:71",
+     "bidayamujtahid/2:72",
+     "bidayamujtahid/2:193"
+    ]
+   }
+  },
+  "t33": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:31",
+     "bidayamujtahid/1:27",
+     "malik/77",
+     "bidayamujtahid/1:29",
+     "malik/75"
+    ]
+   }
+  },
+  "t34": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/8:97",
+     "bidayamujtahid/18:73"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/8:97",
+     "bidayamujtahid/18:73"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/18:73"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/8:97",
+     "bidayamujtahid/18:73"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/8:97",
+     "bidayamujtahid/18:73"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/8:97",
+     "bidayamujtahid/18:73"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1136",
+     "bidayamujtahid/8:98",
+     "bidayamujtahid/8:97",
+     "bidayamujtahid/18:73"
+    ]
+   }
+  },
+  "t35": {
+   "1": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:133",
+     "malik/329",
+     "malik/339",
+     "bidayamujtahid/2:116",
+     "bidayamujtahid/2:52",
+     "malik/237",
+     "bidayamujtahid/2:8"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/19:5",
+     "malik/340"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:132"
+    ]
+   },
+   "5": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:133",
+     "malik/329",
+     "malik/339",
+     "bidayamujtahid/2:116",
+     "bidayamujtahid/2:52",
+     "malik/237",
+     "bidayamujtahid/2:8"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   }
+  },
+  "t36": {
+   "1": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26",
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "2": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "3": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:59",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:57"
+    ]
+   },
+   "5": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38",
+     "bidayamujtahid/2:160",
+     "bidayamujtahid/2:163",
+     "malik/26",
+     "bidayamujtahid/2:26"
+    ]
+   },
+   "6": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "7": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   },
+   "8": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:57",
+     "bidayamujtahid/1:56",
+     "bidayamujtahid/1:55",
+     "malik/38"
+    ]
+   }
+  },
+  "t37": {
+   "1": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:91",
+     "bidayamujtahid/7:90",
+     "bidayamujtahid/7:92",
+     "malik/1042"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123",
+     "bidayamujtahid/7:129",
+     "bidayamujtahid/7:147"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123",
+     "bidayamujtahid/7:129"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123"
+    ]
+   },
+   "5": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123",
+     "bidayamujtahid/7:129",
+     "bidayamujtahid/7:147",
+     "bidayamujtahid/7:91",
+     "bidayamujtahid/7:90",
+     "bidayamujtahid/7:92",
+     "malik/1042"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123",
+     "bidayamujtahid/7:129",
+     "bidayamujtahid/7:147"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123",
+     "bidayamujtahid/7:129",
+     "bidayamujtahid/7:147"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/7:123",
+     "bidayamujtahid/7:129",
+     "bidayamujtahid/7:147"
+    ]
+   }
+  },
+  "t38": {
+   "1": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "2": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "3": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/3",
+     "ibnsalah/354"
+    ]
+   },
+   "5": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "6": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "7": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9"
+    ]
+   },
+   "8": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "ibnsalah/34",
+     "ibnsalah/27",
+     "ibnsalah/28",
+     "nukhba/28",
+     "ibnsalah/354",
+     "ibnsalah/52",
+     "ibnsalah/3",
+     "nukhba/9",
+     "ibnsalah/40"
+    ]
+   }
+  },
+  "t39": {
+   "1": {
+    "trouve": 1,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:46",
+     "bidayamujtahid/4:35",
+     "bidayamujtahid/4:20",
+     "malik/603",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "2": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:20",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "3": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:22",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:63"
+    ]
+   },
+   "4": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:22",
+     "malik/630",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:63",
+     "bidayamujtahid/4:68"
+    ]
+   },
+   "5": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:20",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44",
+     "bidayamujtahid/4:46",
+     "bidayamujtahid/4:35",
+     "malik/603"
+    ]
+   },
+   "6": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:20",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "7": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:20",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "8": {
+    "trouve": 2,
+    "attendu": 2,
+    "passages": [
+     "bidayamujtahid/4:21",
+     "malik/587",
+     "bidayamujtahid/4:20",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   }
+  },
+  "t40": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:59"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/98",
+     "malik/97",
+     "bidayamujtahid/1:58",
+     "bidayamujtahid/1:52"
+    ]
+   }
+  },
+  "t41": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:133",
+     "malik/329",
+     "malik/339"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/19:5",
+     "malik/340"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:132"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340",
+     "bidayamujtahid/2:132",
+     "bidayamujtahid/2:133",
+     "malik/329",
+     "malik/339"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:135",
+     "bidayamujtahid/2:134",
+     "bidayamujtahid/2:136",
+     "malik/340"
+    ]
+   }
+  },
+  "t42": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:14",
+     "bidayamujtahid/8:16",
+     "malik/1102"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:14",
+     "bidayamujtahid/8:18"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:13",
+     "bidayamujtahid/8:17",
+     "bidayamujtahid/8:14",
+     "malik/1102"
+    ]
+   }
+  },
+  "t43": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/96",
+     "ibnsalah/301",
+     "nukhba/16",
+     "ibnsalah/302"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/38",
+     "ibnsalah/55",
+     "nukhba/16"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/38",
+     "ibnsalah/55"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/9"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/38",
+     "ibnsalah/55",
+     "nukhba/16",
+     "ibnsalah/96",
+     "ibnsalah/301",
+     "ibnsalah/302"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/38",
+     "ibnsalah/55",
+     "nukhba/16"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/38",
+     "ibnsalah/55",
+     "nukhba/16"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/37",
+     "ibnsalah/38",
+     "ibnsalah/55",
+     "nukhba/16"
+    ]
+   }
+  },
+  "t44": {
+   "1": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/4:46",
+     "bidayamujtahid/4:35",
+     "bidayamujtahid/4:20",
+     "malik/603",
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:63"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:63",
+     "bidayamujtahid/4:68"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44",
+     "bidayamujtahid/4:46",
+     "bidayamujtahid/4:35",
+     "bidayamujtahid/4:20",
+     "malik/603"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/630",
+     "bidayamujtahid/4:30",
+     "bidayamujtahid/4:67",
+     "bidayamujtahid/4:44"
+    ]
+   }
+  },
+  "t45": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43",
+     "bidayamujtahid/1:52",
+     "bidayamujtahid/1:34",
+     "bidayamujtahid/1:53"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:45",
+     "bidayamujtahid/1:46",
+     "bidayamujtahid/1:44",
+     "malik/43"
+    ]
+   }
+  },
+  "h01": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h02": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h03": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h04": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h05": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h06": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h07": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "h08": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "fr-hors1": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": [
+     "bidayamujtahid/2:133",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/345"
+    ]
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": [
+     "bidayamujtahid/2:133",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/345"
+    ]
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": [
+     "bidayamujtahid/2:133",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/345"
+    ]
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": [
+     "bidayamujtahid/2:133",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/345"
+    ]
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": [
+     "bidayamujtahid/2:133",
+     "bidayamujtahid/2:131",
+     "bidayamujtahid/2:132",
+     "malik/345"
+    ]
+   }
+  },
+  "fr-hors2": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "fr-hors3": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "darija-hors1": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "darija-hors2": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "darija-hors3": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "en-hors1": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "en-hors2": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "en-hors3": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "ms-hors1": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "ms-hors2": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "ms-hors3": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "id-hors1": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "id-hors2": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "id-hors3": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "ur-hors1": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "ur-hors2": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "ur-hors3": {
+   "1": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 0,
+    "passages": []
+   }
+  },
+  "fr-eclipse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   }
+  },
+  "fr-pluie": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   }
+  },
+  "fr-retraite": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   }
+  },
+  "fr-linceul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   }
+  },
+  "fr-serment": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   }
+  },
+  "fr-veuve": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   }
+  },
+  "fr-chasse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "bidayamujtahid/7:141",
+     "malik/1060"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "malik/1060"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   }
+  },
+  "fr-fruits": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   }
+  },
+  "fr-khul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:20",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "malik/1221"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   }
+  },
+  "fr-ajout": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   }
+  },
+  "fr-memoire": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112",
+     "ibnsalah/128"
+    ]
+   }
+  },
+  "fr-mer": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "3": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "5": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "6": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "7": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "8": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   }
+  },
+  "darija-eclipse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   }
+  },
+  "darija-pluie": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   }
+  },
+  "darija-retraite": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   }
+  },
+  "darija-linceul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   }
+  },
+  "darija-serment": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   }
+  },
+  "darija-veuve": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189",
+     "bidayamujtahid/9:62"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   }
+  },
+  "darija-chasse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "bidayamujtahid/7:141",
+     "malik/1060"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "malik/1060"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   }
+  },
+  "darija-fruits": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   }
+  },
+  "darija-khul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:20",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "malik/1221"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   }
+  },
+  "darija-ajout": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   }
+  },
+  "darija-memoire": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15"
+    ]
+   }
+  },
+  "darija-mer": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   }
+  },
+  "en-eclipse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   }
+  },
+  "en-pluie": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   }
+  },
+  "en-retraite": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   }
+  },
+  "en-linceul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   }
+  },
+  "en-serment": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   }
+  },
+  "en-veuve": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   }
+  },
+  "en-chasse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "bidayamujtahid/7:141",
+     "malik/1060"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "malik/1060"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   }
+  },
+  "en-fruits": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   }
+  },
+  "en-khul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:20",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "malik/1221"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   }
+  },
+  "en-ajout": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   }
+  },
+  "en-memoire": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112",
+     "ibnsalah/128"
+    ]
+   }
+  },
+  "en-mer": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   }
+  },
+  "ms-eclipse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   }
+  },
+  "ms-pluie": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   }
+  },
+  "ms-retraite": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   }
+  },
+  "ms-linceul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   }
+  },
+  "ms-serment": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74"
+    ]
+   }
+  },
+  "ms-veuve": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254"
+    ]
+   }
+  },
+  "ms-chasse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "bidayamujtahid/7:141",
+     "malik/1060"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "malik/1060"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   }
+  },
+  "ms-fruits": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   }
+  },
+  "ms-khul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:20",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "malik/1221"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/8:30",
+     "bidayamujtahid/8:42",
+     "malik/1104",
+     "bidayamujtahid/8:46",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   }
+  },
+  "ms-ajout": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   }
+  },
+  "ms-memoire": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112",
+     "ibnsalah/128"
+    ]
+   }
+  },
+  "ms-mer": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   }
+  },
+  "id-eclipse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   }
+  },
+  "id-pluie": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   }
+  },
+  "id-retraite": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   }
+  },
+  "id-linceul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   }
+  },
+  "id-serment": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "malik/1026"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "bidayamujtahid/10:23",
+     "malik/1026"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "malik/1026"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "malik/1026"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "malik/1026"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "malik/1026"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/7:53",
+     "bidayamujtahid/7:54",
+     "malik/1026"
+    ]
+   }
+  },
+  "id-veuve": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189",
+     "bidayamujtahid/9:62"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   }
+  },
+  "id-chasse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "bidayamujtahid/7:141",
+     "malik/1060"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "malik/1060"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   }
+  },
+  "id-fruits": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   }
+  },
+  "id-khul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:20",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "malik/1221"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   }
+  },
+  "id-ajout": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   }
+  },
+  "id-memoire": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112",
+     "ibnsalah/128"
+    ]
+   }
+  },
+  "id-mer": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   }
+  },
+  "ur-eclipse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:211",
+     "bidayamujtahid/2:212",
+     "bidayamujtahid/2:217",
+     "malik/448"
+    ]
+   }
+  },
+  "ur-pluie": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/2:220",
+     "bidayamujtahid/2:221",
+     "malik/452",
+     "bidayamujtahid/2:222"
+    ]
+   }
+  },
+  "ur-retraite": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695",
+     "bidayamujtahid/5:20",
+     "bidayamujtahid/5:30",
+     "bidayamujtahid/5:48",
+     "malik/636"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/5:61",
+     "bidayamujtahid/5:55",
+     "bidayamujtahid/5:56",
+     "malik/695"
+    ]
+   }
+  },
+  "ur-linceul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/3:14",
+     "malik/527",
+     "malik/529",
+     "bidayamujtahid/3:15"
+    ]
+   }
+  },
+  "ur-serment": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/7:52",
+     "malik/1021",
+     "bidayamujtahid/16:74",
+     "bidayamujtahid/18:28",
+     "bidayamujtahid/18:38",
+     "bidayamujtahid/18:30",
+     "malik/1560"
+    ]
+   }
+  },
+  "ur-veuve": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189",
+     "bidayamujtahid/9:62"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:67",
+     "malik/1259",
+     "bidayamujtahid/10:45",
+     "malik/1254",
+     "malik/1190",
+     "malik/1222",
+     "malik/1189"
+    ]
+   }
+  },
+  "ur-chasse": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "bidayamujtahid/7:141",
+     "malik/1060"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "malik/1060"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "malik/1058",
+     "bidayamujtahid/7:137",
+     "malik/1060",
+     "bidayamujtahid/7:141"
+    ]
+   }
+  },
+  "ur-fruits": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/11:50",
+     "bidayamujtahid/11:120",
+     "malik/1392",
+     "malik/1304"
+    ]
+   }
+  },
+  "ur-khul": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:20",
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "malik/1221"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/9:13",
+     "bidayamujtahid/9:17",
+     "bidayamujtahid/9:20",
+     "malik/1221"
+    ]
+   }
+  },
+  "ur-ajout": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "4": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/4",
+     "ibnsalah/101",
+     "nukhba/12",
+     "ibnsalah/102"
+    ]
+   }
+  },
+  "ur-memoire": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "ibnsalah/4"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "ibnsalah/472",
+     "ibnsalah/8",
+     "ibnsalah/474",
+     "nukhba/15",
+     "ibnsalah/111",
+     "ibnsalah/4",
+     "ibnsalah/112",
+     "ibnsalah/128"
+    ]
+   }
+  },
+  "ur-mer": {
+   "1": {
+    "trouve": 0,
+    "attendu": 1,
+    "passages": []
+   },
+   "2": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "3": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "4": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "5": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "6": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "7": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   },
+   "8": {
+    "trouve": 1,
+    "attendu": 1,
+    "passages": [
+     "bidayamujtahid/1:35",
+     "malik/42",
+     "bidayamujtahid/1:132",
+     "malik/1064"
+    ]
+   }
+  }
+ }
+}

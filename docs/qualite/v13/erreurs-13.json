@@ -1,0 +1,109 @@
+{
+ "note": "Avis d'une IA et rejeux par programme. « corrigee » : prouvée par rejeu et par test, jamais avec la vraie IA.",
+ "erreurs": [
+  {
+   "id": "E024",
+   "affirmation": "résumé final (« lever le péché » / « devoir rattraper »)",
+   "nature": "désaccord d'évaluation",
+   "cause": "le refus se défend : deux règles dans une phrase",
+   "corrigee": false,
+   "reste": "le résumé reste moins complet"
+  },
+  {
+   "id": "E026",
+   "affirmation": "définition de « الصحيح لغيره »",
+   "nature": "problème documentaire",
+   "cause": "le terme n'est dans aucun de nos livres",
+   "corrigee": false,
+   "reste": "à faire relire"
+  },
+  {
+   "id": "E030",
+   "affirmation": "nuance sur l'intention",
+   "nature": "désaccord d'évaluation",
+   "cause": "le refus restant se défend",
+   "corrigee": false,
+   "reste": "faible"
+  },
+  {
+   "id": "E037",
+   "affirmation": "« Ibn Rushd, auteur malikite, rapporte les avis suivants. »",
+   "nature": "défaut sémantique du contrôle",
+   "cause": "présenter un auteur était pris pour lui attribuer un avis",
+   "corrigee": true,
+   "reste": "école et date contrôlées au registre ; un avis ajouté à la phrase la remet sous contrôle"
+  },
+  {
+   "id": "E044",
+   "affirmation": "explication de l'argument chaféite",
+   "nature": "désaccord d'évaluation",
+   "cause": "le refus se défend ; à côté, « وأحمد » n'était pas reconnu",
+   "corrigee": false,
+   "reste": "lecture de « وأحمد » testée ; effet non montré par rejeu"
+  },
+  {
+   "id": "E053",
+   "affirmation": "avertissement",
+   "nature": "désaccord d'évaluation",
+   "cause": "le refus se défend",
+   "corrigee": false,
+   "reste": "faible"
+  },
+  {
+   "id": "E060",
+   "affirmation": "réponse directe hanafite et chaféite",
+   "nature": "défaut sémantique du contrôle",
+   "cause": "la phrase demande deux passages (umm 3:326 et mabsut 1:238-239) ; le contrôle en lit un",
+   "corrigee": false,
+   "reste": "demande une preuve composée ; risque de laisser passer une fausse synthèse"
+  },
+  {
+   "id": "E076",
+   "affirmation": "réponse directe",
+   "nature": "désaccord d'évaluation",
+   "cause": "absente en réel en 4C",
+   "corrigee": false,
+   "reste": "peut revenir"
+  },
+  {
+   "id": "E078",
+   "affirmation": "« non », exemple, question",
+   "nature": "désaccord d'évaluation",
+   "cause": "absente en réel en 4C",
+   "corrigee": false,
+   "reste": "peut revenir"
+  },
+  {
+   "id": "E080",
+   "affirmation": "avertissement inutile",
+   "nature": "ambiguïté linguistique",
+   "cause": "« Cela ne veut pas dire que… n'admet que… » pris pour une règle",
+   "corrigee": true,
+   "reste": "un mot de règle (interdit, obligatoire…) garde la phrase sous contrôle"
+  },
+  {
+   "id": "E081",
+   "affirmation": "réponse directe de Q14",
+   "nature": "problème documentaire",
+   "cause": "la règle est dans un livre fermé à l'IA",
+   "corrigee": false,
+   "reste": "possible avec Al-Muwafaqat 3:413-415 ; à prouver avec la vraie IA"
+  },
+  {
+   "id": "E085",
+   "affirmation": "distinction d'ash-Shafi‘i",
+   "nature": "désaccord d'évaluation",
+   "cause": "le refus est juste : la phrase fondait deux cas d'al-Umm 67:167",
+   "corrigee": false,
+   "reste": "aucune correction souhaitable"
+  },
+  {
+   "id": "E090",
+   "affirmation": "titre d'un livre avec la date de mort de l'auteur",
+   "nature": "erreur certaine",
+   "cause": "la date était prise pour une affirmation sans source",
+   "corrigee": true,
+   "reste": "date fausse toujours refusée"
+  }
+ ]
+}

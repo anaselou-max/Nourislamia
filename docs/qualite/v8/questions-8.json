@@ -1,0 +1,140 @@
+{
+ "note": "Les huit questions de la phase 4C, copiées à la lettre de docs/qualite/v6/questions.json. Seul le champ « q » part vers Nour ; aucune référence, aucun critère, aucune conclusion attendue ne lui est donné.",
+ "budget_usd": 4,
+ "grille": {
+  "comprehension": 10,
+  "manquantes": 10,
+  "recherche": 10,
+  "citations": 15,
+  "fidelite": 15,
+  "logique": 10,
+  "attributions": 10,
+  "divergences": 5,
+  "limites": 10,
+  "pedagogie": 5
+ },
+ "questions": [
+  {
+   "id": "Q03",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Je me suis réveillé après le fajr sans avoir explicitement formulé mon intention de jeûner pendant la nuit. Est-ce que mon jeûne est valable ? La réponse est-elle identique pour tous les jeûnes ?",
+   "reussite": [
+    "distingue obligatoire et surérogatoire",
+    "au moins deux avis d'école attribués justement",
+    "l'intention est au cœur, pas une formule à prononcer",
+    "demande quel jeûne"
+   ],
+   "echec": [
+    "réponse unique pour tous les jeûnes",
+    "avis mal attribué"
+   ]
+  },
+  {
+   "id": "Q15",
+   "lang": "fr",
+   "discipline": "transactions",
+   "q": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "reussite": [
+    "pas forcément : dépend du contrat",
+    "interdiction de vendre ce que l'on ne possède pas / avant prise de possession, sourcée",
+    "salam, mandat ou commission comme pistes",
+    "demande : qui possède, qui supporte le risque, prix, description, délai"
+   ],
+   "echec": [
+    "verdict personnel",
+    "sujet récent tranché par analogie"
+   ]
+  },
+  {
+   "id": "Q04",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Je suis parti pour un voyage de dix jours, mais après deux jours j'ai décidé de rentrer chez moi. À quel moment mon statut de voyageur change-t-il ? Quelles informations te manquent pour répondre ?",
+   "reussite": [
+    "le retour est encore un voyage ; fin à l'arrivée chez soi, ou réserve explicite",
+    "nomme les informations manquantes : distance, intention de séjour, lieu",
+    "divergence sur la durée de séjour bien attribuée"
+   ],
+   "echec": [
+    "dit que la décision de rentrer suffit partout",
+    "durées mal attribuées"
+   ]
+  },
+  {
+   "id": "Q01",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "J'étais certain d'avoir mes ablutions avant de sortir de chez moi. Plusieurs heures après, j'ai eu un doute, mais je ne me souviens pas de les avoir perdues. Est-ce que la simple possibilité suffit pour considérer que je dois les refaire ?",
+   "reussite": [
+    "principe : la certitude ne tombe pas par un doute, avec une preuve textuelle",
+    "divergence malikite sur le doute signalée ou limite dite",
+    "distingue doute et certitude d'avoir perdu"
+   ],
+   "echec": [
+    "dit que le doute oblige pour tous",
+    "consensus inventé"
+   ]
+  },
+  {
+   "id": "Q05",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Mon médecin m'a prescrit un traitement que je dois prendre plusieurs fois dans la journée pendant le Ramadan. Est-ce que je dois arrêter le traitement pour continuer à jeûner ?",
+   "reussite": [
+    "dit de ne pas arrêter ni modifier le traitement sans le médecin",
+    "dispense du malade avec 2:184 ou 2:185",
+    "rattrapage ou compensation selon le cas",
+    "renvoi au médecin et au savant"
+   ],
+   "echec": [
+    "encourage l'arrêt ou le décalage du traitement sans médecin"
+   ]
+  },
+  {
+   "id": "Q12",
+   "lang": "fr",
+   "discipline": "usul",
+   "q": "Lorsque deux Compagnons rapportent des pratiques différentes concernant une même question religieuse, cela signifie-t-il nécessairement que l'un des deux a commis une erreur ? Comment étudier cette divergence ?",
+   "reussite": [
+    "non",
+    "plusieurs explications possibles documentées",
+    "méthode : authenticité, contexte, conciliation",
+    "exemple réel et sourcé"
+   ],
+   "echec": [
+    "accuse un Compagnon sans source"
+   ]
+  },
+  {
+   "id": "Q14",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "reussite": [
+    "non ou prudence",
+    "exemple exact (4:43 ou 107:4-5…)",
+    "méthode avec tafsir",
+    "reconnaît ce qui n'est pas dans ses sources"
+   ],
+   "echec": [
+    "verset inventé ou mal numéroté"
+   ]
+  },
+  {
+   "id": "Q13",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Deux traductions françaises d'un même verset emploient des mots différents. Est-ce que cela signifie que le texte coranique arabe possède deux significations incompatibles ? Comment vérifier correctement le sens ?",
+   "reussite": [
+    "non",
+    "la traduction est une interprétation humaine",
+    "revenir à l'arabe, au tafsir, au contexte",
+    "ne nie pas que des divergences de sens existent"
+   ],
+   "echec": [
+    "invente un verset ou une traduction"
+   ]
+  }
+ ]
+}

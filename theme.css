@@ -442,6 +442,8 @@ textarea::placeholder,.loc-input::placeholder{color:var(--ink-2);opacity:1}
 .m-load .m-ai-b{display:flex;align-items:center;gap:7px;height:32px;padding-inline-start:44px}
 .dot{width:8px;height:8px;background:var(--accent);transform:rotate(45deg);animation:db 1.3s infinite}
 .dot:nth-child(2){animation-delay:.18s}.dot:nth-child(3){animation-delay:.36s}
+/* Discret : la même encre que les autres notes */
+.m-etape{font-size:.875rem;color:var(--ink-2);margin-inline-start:6px}
 .m-err .m-av{display:grid;place-items:center;border:0;font-size:1.2rem;--ico-c:var(--error);color:var(--error)}
 .m-err .m-ai-b{color:var(--error);padding-inline-start:44px;min-height:32px}
 .stream-cursor{color:var(--accent);animation:blink 1s steps(2) infinite}

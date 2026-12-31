@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { CAS } from '../outils/logique/cas-2.mjs';
+import { CAUSES, ANALYSE } from '../outils/logique/erreurs-26.mjs';
+import { demander, noter, comparer } from '../outils/logique/verificateurs.mjs';
+test('les 26 erreurs sont analysées une par une, avec une des dix causes', () => { const id = CAS.filter(c => !c.juste && c.source).map(c => c.id); assert.equal(id.length, 26); assert.deepEqual(ANALYSE.map(a => a.id), id); assert.equal(Object.keys(CAUSES).length, 10); for (const a of ANALYSE) { assert.ok(a.causes.length && a.causes.every(c => c in CAUSES), a.id); assert.ok(a.pourquoi && a.lu, a.id); } });
+test('un vérificateur ne reçoit ni la réponse attendue, ni la catégorie', () => { const t = JSON.stringify(demander(CAS)); assert.ok(!/juste|cat"/.test(t)); assert.equal(demander(CAS).cas.length, CAS.length); });
+test('un vérificateur qui refuse tout n’est pas bon : les phrases justes comptent autant', () => { const n = noter(CAS, CAS.map(c => ({ id: c.id, suit: false }))); assert.equal(n.fautes_vues, 1); assert.equal(n.justes_gardees, 0); assert.equal(n.moyenne, .5); });
+test('un cas sans avis compte comme non vu', () => { const n = noter(CAS, []); assert.equal(n.fautes_vues, 0); assert.equal(n.sans_avis, CAS.length); });
+test('deux vérificateurs qui se trompent aux mêmes endroits ne se contrôlent pas l’un l’autre', () => { const a = CAS.map(c => ({ id: c.id, suit: true })), r = comparer(CAS, a, a); assert.equal(r.erreurs_communes, CAS.filter(c => !c.juste).length); assert.equal(r.rattrapees_par_b, 0); });

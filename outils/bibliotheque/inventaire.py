@@ -2,6 +2,7 @@
   assets/livres/registre.json           lu par l'app (livres.js) et par le serveur (api/_livres.js)
   docs/bibliotheque/inventaire.csv/.json, traductions.csv, droits.csv, chiffres.json
 Usage : python3 outils/bibliotheque/inventaire.py      (après importer.py ; ne télécharge rien)"""
+# Après ce script : python3 outils/biblio01b/appliquer.py, qui remet les états démontrés livre par livre (Muwatta', al-Umm, at-Tabari…)
 import csv, glob, gzip, json, os, re
 
 RACINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')

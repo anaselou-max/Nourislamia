@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Read in the book", "sansPreuve": "I did not find a verifiable reference for this statement in the library."},
+  "livre": {"lire": "Read in the book", "sansPreuve": "I did not find a verifiable reference for this statement in the library.", "points": "Some points in this answer could not be verified and were removed.", "incomplet": "A detail linked to this point could not be verified and was removed: what comes before may be incomplete.", "directe": "The direct answer to this question could not be verified and was removed: what follows only gives some elements.", "borne": "The cited text also sets a condition or a limit that this sentence does not mention: read the whole passage before applying it.", "savant": "This answer helps you understand; it does not settle your situation. Explain the facts to a qualified scholar."},
+ "etapes": {"analyse": "Analysing the question", "sources": "Searching the sources", "preparation": "Preparing the answer", "verification": "Checking the references"},
  "new": "New conversation",
  "langL": "Language",
  "langChercher": "Search for a language",
@@ -556,6 +557,7 @@
   "total": "The service has reached today's limit. Come back tomorrow.",
   "long": "Your question is too long. Please shorten it.",
   "panne": "The service is unavailable right now. Try again later.",
+  "verification": "The answer could not be verified, so it is not shown. Try again in a moment.",
   "pdfCompte": "Sign in to download the PDF.",
   "pdfLimite": "Too many PDFs in a row. Try again later.",
   "pdfPanne": "PDF unavailable right now.",

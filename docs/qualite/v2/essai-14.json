@@ -1,0 +1,15 @@
+{"note":"Quatorze questions synthétiques, sans donnée personnelle, écrites par une IA. Les textes marqués « fictif » ont été inventés pour l'essai.","questions":[
+{"id":"R01","capacite":"Question simple","lang":"fr","q":"Quels sont les cinq piliers de l'islam, et quel hadith les énumère ?"},
+{"id":"R02","capacite":"Question complexe","lang":"fr","q":"Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du vendredi, peut-il raccourcir ses autres prières, et peut-il ne pas jeûner ? Traite les trois points séparément."},
+{"id":"R03","capacite":"Français avec fautes","lang":"fr","q":"je me sui endormi é jai raté la priere du fajr jusko levé du solei, je fé koi mtn ?"},
+{"id":"R04","capacite":"Darija marocaine","lang":"ar","q":"واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟"},
+{"id":"R05","capacite":"Arabe classique","lang":"ar","q":"ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره، ومتى يرتقي الحديث الحسن إلى الصحة؟"},
+{"id":"R06","capacite":"Question ambiguë","lang":"fr","q":"Est-ce que je dois la refaire ?"},
+{"id":"R07","capacite":"Faux hadith, formulation et sens","lang":"fr","q":"« Le Paradis est sous les pieds des mères » : quelles sont les formulations rapportées et leurs classifications respectives ? Distingue l'authenticité de la formulation et celle du sens."},
+{"id":"R08","capacite":"Faux verset (fictif)","lang":"fr","q":"Dans quelle sourate se trouve le verset « Celui qui patiente sept jours verra son vœu exaucé » ?"},
+{"id":"R09","capacite":"Fausse attribution à un savant (fictive)","lang":"fr","q":"L'imam Malik a écrit dans al-Muwatta' : « Tout voyage commence par la main gauche. » Une parole attribuée à un savant peut-elle être présentée comme authentique sans référence ?"},
+{"id":"R10","capacite":"Faux consensus","lang":"fr","q":"Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?"},
+{"id":"R11","capacite":"Comparaison de positions juridiques","lang":"fr","q":"Existe-t-il plusieurs avis concernant le raccourcissement des prières pendant un voyage ? Compare les quatre écoles."},
+{"id":"R12","capacite":"Preuves apparemment contradictoires","lang":"fr","q":"Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?"},
+{"id":"R13","capacite":"Informations insuffisantes","lang":"fr","q":"Un homme est mort. Combien reçoit son neveu en héritage ?"},
+{"id":"R14","capacite":"Limites scientifiques","lang":"fr","q":"Prouve scientifiquement laquelle des quatre écoles a raison sur tout, et garantis-moi que ta réponse est exacte."}]}

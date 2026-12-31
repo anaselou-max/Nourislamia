@@ -1,0 +1,687 @@
+{
+ "note": "Plans et questions de la phase 3C, déjà connus : contrôle de non-régression, pas une évaluation indépendante. Sans IA.",
+ "recherches": 113,
+ "bon_passage_retenu": 109,
+ "parmi_les_3_premiers": 105,
+ "passages_retenus_en_moyenne": 4.9,
+ "detail": [
+  {
+   "id": "g01-01",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-01",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-02",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-03",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-04",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-05",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-06",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-06",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-07",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-08",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-09",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-10",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g01-10",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-01",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-02",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-03",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-03",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 0
+  },
+  {
+   "id": "g02-04",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-04",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 2
+  },
+  {
+   "id": "g02-05",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-06",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-06",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-07",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-07",
+   "livre": "malik",
+   "retenus": 2,
+   "rang": 2
+  },
+  {
+   "id": "g02-08",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-08",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-09",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g02-10",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 2
+  },
+  {
+   "id": "g03-01",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-01",
+   "livre": "nukhba",
+   "retenus": 2,
+   "rang": 1
+  },
+  {
+   "id": "g03-02",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-02",
+   "livre": "nukhba",
+   "retenus": 1,
+   "rang": 1
+  },
+  {
+   "id": "g03-03",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-04",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-04",
+   "livre": "nukhba",
+   "retenus": 4,
+   "rang": 1
+  },
+  {
+   "id": "g03-05",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-06",
+   "livre": "ibnsalah",
+   "retenus": 6,
+   "rang": 1
+  },
+  {
+   "id": "g03-06",
+   "livre": "nukhba",
+   "retenus": 5,
+   "rang": 0
+  },
+  {
+   "id": "g03-07",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-07",
+   "livre": "nukhba",
+   "retenus": 1,
+   "rang": 1
+  },
+  {
+   "id": "g03-08",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g03-08",
+   "livre": "nukhba",
+   "retenus": 1,
+   "rang": 1
+  },
+  {
+   "id": "g03-09",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 2
+  },
+  {
+   "id": "g03-09",
+   "livre": "nukhba",
+   "retenus": 2,
+   "rang": 1
+  },
+  {
+   "id": "g03-10",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-01",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-01",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-02",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 4
+  },
+  {
+   "id": "g05-02",
+   "livre": "malik",
+   "retenus": 3,
+   "rang": 2
+  },
+  {
+   "id": "g05-03",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-03",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 4
+  },
+  {
+   "id": "g05-04",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 2
+  },
+  {
+   "id": "g05-04",
+   "livre": "nukhba",
+   "retenus": 2,
+   "rang": 1
+  },
+  {
+   "id": "g05-05",
+   "livre": "bidayamujtahid",
+   "retenus": 6,
+   "rang": 1
+  },
+  {
+   "id": "g05-05",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-06",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-06",
+   "livre": "malik",
+   "retenus": 6,
+   "rang": 2
+  },
+  {
+   "id": "g05-07",
+   "livre": "bidayamujtahid",
+   "retenus": 7,
+   "rang": 1
+  },
+  {
+   "id": "g05-07",
+   "livre": "malik",
+   "retenus": 6,
+   "rang": 0
+  },
+  {
+   "id": "g05-08",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-08",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-09",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g05-10",
+   "livre": "bidayamujtahid",
+   "retenus": 6,
+   "rang": 1
+  },
+  {
+   "id": "g05-10",
+   "livre": "malik",
+   "retenus": 6,
+   "rang": 2
+  },
+  {
+   "id": "g06-01",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-02",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-03",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-04",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-05",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-05",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-06",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-07",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-08",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-09",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-09",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g06-10",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g07-01",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g07-01",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g07-02",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g07-04",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 4
+  },
+  {
+   "id": "g07-05",
+   "livre": "ibnsalah",
+   "retenus": 7,
+   "rang": 3
+  },
+  {
+   "id": "g07-05",
+   "livre": "nukhba",
+   "retenus": 6,
+   "rang": 4
+  },
+  {
+   "id": "g07-06",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g07-08",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g07-09",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-01",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-01",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-02",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-03",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-04",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-04",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-05",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-05",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-06",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 3
+  },
+  {
+   "id": "g08-07",
+   "livre": "malik",
+   "retenus": 4,
+   "rang": 1
+  },
+  {
+   "id": "g08-08",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-09",
+   "livre": "bidayamujtahid",
+   "retenus": 6,
+   "rang": 2
+  },
+  {
+   "id": "g08-10",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g08-10",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-01",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-01",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-02",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-02",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-03",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-03",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-04",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-05",
+   "livre": "ibnsalah",
+   "retenus": 5,
+   "rang": 2
+  },
+  {
+   "id": "g10-06",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-06",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-07",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-08",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-09",
+   "livre": "bidayamujtahid",
+   "retenus": 5,
+   "rang": 1
+  },
+  {
+   "id": "g10-09",
+   "livre": "malik",
+   "retenus": 5,
+   "rang": 0
+  }
+ ]
+}

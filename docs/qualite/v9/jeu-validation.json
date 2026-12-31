@@ -1,0 +1,1184 @@
+[
+{
+"id": "V01",
+"type": "même vocabulaire, sujet différent",
+"famille": "divorce contre compensation",
+"q": "Une femme peut-elle obtenir la séparation en rendant sa dot à son mari ?",
+"plan": {
+"recherches": [
+"الخلع بعوض",
+"افتدت المرأة من زوجها",
+"الخلع بأكثر من الصداق"
+],
+"references": [],
+"versets": [
+"2:229"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "La femme peut-elle se racheter ?",
+"recherches": [
+"الخلع بعوض",
+"افتدت المرأة من زوجها"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Le mari peut-il prendre plus que la dot ?",
+"recherches": [
+"الخلع بأكثر من الصداق"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "connaître une règle",
+"sous_discipline": "divorce contre compensation",
+"concepts": [
+{
+"nom": "séparation contre compensation",
+"arabe": "الخلع",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"الفدية والمختلعة"
+],
+"ouvrages": [
+"malik",
+"mughni",
+"bidayamujtahid",
+"umm"
+],
+"contraires": [
+"لا يأخذ منها أكثر مما أعطاها"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "La femme peut-elle se racheter ?",
+"recherches": [
+"الخلع بعوض",
+"افتدت المرأة من زوجها"
+]
+},
+{
+"texte": "Le mari peut-il prendre plus que la dot ?",
+"recherches": [
+"الخلع بأكثر من الصداق"
+]
+}
+],
+"expressions": [
+"حديقته",
+"فلا جناح عليهما فيما افتدت به"
+],
+"conditions": [
+"إذا خافا ألا يقيما حدود الله"
+],
+"exceptions": []
+}
+}
+},
+{
+"id": "V02",
+"type": "même auteur, avis différents",
+"famille": "métayage",
+"q": "Selon les hanafites, puis-je donner ma terre à cultiver contre un tiers de la récolte ?",
+"plan": {
+"recherches": [
+"المزارعة بالثلث والربع",
+"المزارعة فاسدة عند أبي حنيفة"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Le métayage est-il valide chez les hanafites ?",
+"recherches": [
+"المزارعة بالثلث والربع",
+"المزارعة فاسدة عند أبي حنيفة"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "comparer des avis",
+"sous_discipline": "métayage",
+"concepts": [
+{
+"nom": "métayage",
+"arabe": "المزارعة",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"المخابرة"
+],
+"ouvrages": [
+"mabsut",
+"mughni",
+"umm"
+],
+"contraires": [
+"النهي عن المخابرة"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Le métayage est-il valide chez les hanafites ?",
+"recherches": [
+"المزارعة بالثلث والربع",
+"المزارعة فاسدة عند أبي حنيفة"
+]
+}
+],
+"expressions": [
+"وعند أبي يوسف ومحمد جائزة",
+"معاملة أهل خيبر"
+],
+"conditions": [
+"شروط صحة المزارعة"
+],
+"exceptions": []
+}
+}
+},
+{
+"id": "V03",
+"type": "même ouvrage, autre chapitre",
+"famille": "expiation de la comparaison à la mère",
+"q": "Un homme a dit à sa femme « tu es pour moi comme le dos de ma mère ». Que doit-il faire avant de revenir vers elle ?",
+"plan": {
+"recherches": [
+"كفارة الظهار عتق رقبة",
+"صيام شهرين متتابعين قبل أن يتماسا"
+],
+"references": [],
+"versets": [
+"58:3"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Quelle est l'expiation ?",
+"recherches": [
+"كفارة الظهار عتق رقبة",
+"صيام شهرين متتابعين قبل أن يتماسا"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "situation personnelle",
+"sous_discipline": "expiation de la comparaison à la mère",
+"concepts": [
+{
+"nom": "comparaison à la mère",
+"arabe": "الظهار",
+"role": "principal",
+"statut": "hypothèse"
+},
+{
+"nom": "expiation",
+"arabe": "كفارة الظهار",
+"role": "secondaire",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"المظاهر من امرأته"
+],
+"ouvrages": [
+"malik",
+"mughni",
+"bidayamujtahid",
+"mabsut"
+],
+"contraires": [
+"يطأ قبل أن يكفر"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Quelle est l'expiation ?",
+"recherches": [
+"كفارة الظهار عتق رقبة",
+"صيام شهرين متتابعين قبل أن يتماسا"
+]
+}
+],
+"expressions": [
+"أنت علي كظهر أمي",
+"إطعام ستين مسكينا"
+],
+"conditions": [
+"العود في الظهار"
+],
+"exceptions": []
+}
+}
+},
+{
+"id": "V04",
+"type": "même terme, sens différent",
+"famille": "probité du rapporteur",
+"q": "Que veut dire qu'un rapporteur de hadith est « ‘adl », et comment le sait-on ?",
+"plan": {
+"recherches": [
+"عدالة الراوي",
+"أن يكون عدلا ضابطا",
+"تثبت العدالة بتنصيص المعدلين"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Qu'est-ce que la probité du rapporteur ?",
+"recherches": [
+"عدالة الراوي",
+"أن يكون عدلا ضابطا"
+],
+"discipline": "mustalah"
+},
+{
+"texte": "Comment est-elle établie ?",
+"recherches": [
+"تثبت العدالة بتنصيص المعدلين"
+],
+"discipline": "mustalah"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "définir",
+"sous_discipline": "probité du rapporteur",
+"concepts": [
+{
+"nom": "probité",
+"arabe": "العدالة",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"من تقبل روايته"
+],
+"ouvrages": [
+"ibnsalah",
+"nukhba"
+],
+"contraires": [
+"يقدم الجرح على التعديل"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "mustalah",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Qu'est-ce que la probité du rapporteur ?",
+"recherches": [
+"عدالة الراوي",
+"أن يكون عدلا ضابطا"
+]
+},
+{
+"texte": "Comment est-elle établie ?",
+"recherches": [
+"تثبت العدالة بتنصيص المعدلين"
+]
+}
+],
+"expressions": [
+"سالما من أسباب الفسق",
+"الاستفاضة"
+],
+"conditions": [],
+"exceptions": [
+"المجهول"
+]
+}
+}
+},
+{
+"id": "V05",
+"type": "deux hadiths proches",
+"famille": "mariage en état de sacralisation",
+"q": "Le Prophète ﷺ a-t-il épousé Maymuna en état de sacralisation ? J'ai lu deux récits contraires.",
+"plan": {
+"recherches": [
+"تزوج ميمونة وهو محرم",
+"تزوج ميمونة وهو حلال",
+"لا ينكح المحرم ولا ينكح"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Que disent les deux récits ?",
+"recherches": [
+"تزوج ميمونة وهو محرم",
+"تزوج ميمونة وهو حلال"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Le pèlerin sacralisé peut-il se marier ?",
+"recherches": [
+"لا ينكح المحرم ولا ينكح"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "comparer des avis",
+"sous_discipline": "mariage en état de sacralisation",
+"concepts": [
+{
+"nom": "mariage du pèlerin sacralisé",
+"arabe": "نكاح المحرم",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"زواج المحرم"
+],
+"ouvrages": [
+"malik",
+"umm",
+"bidayamujtahid",
+"mughni",
+"mabsut"
+],
+"contraires": [
+"يجوز نكاح المحرم"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Que disent les deux récits ?",
+"recherches": [
+"تزوج ميمونة وهو محرم",
+"تزوج ميمونة وهو حلال"
+]
+},
+{
+"texte": "Le pèlerin sacralisé peut-il se marier ?",
+"recherches": [
+"لا ينكح المحرم ولا ينكح"
+]
+}
+],
+"expressions": [
+"لا ينكح المحرم",
+"أبو رافع"
+],
+"conditions": [],
+"exceptions": []
+}
+}
+},
+{
+"id": "V06",
+"type": "règle avec exception",
+"famille": "vente de dattes fraîches",
+"q": "Peut-on échanger des dattes fraîches encore sur l'arbre contre des dattes sèches ?",
+"plan": {
+"recherches": [
+"بيع الرطب بالتمر",
+"النهي عن المزابنة",
+"رخص في بيع العرايا"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "L'échange est-il permis ?",
+"recherches": [
+"بيع الرطب بالتمر",
+"النهي عن المزابنة"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Quelle est l'exception ?",
+"recherches": [
+"رخص في بيع العرايا"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "connaître une règle",
+"sous_discipline": "vente de dattes fraîches",
+"concepts": [
+{
+"nom": "échange de fruits sur l’arbre",
+"arabe": "المزابنة",
+"role": "principal",
+"statut": "hypothèse"
+},
+{
+"nom": "exception des ‘araya",
+"arabe": "العرايا",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"بيع الثمر بالتمر"
+],
+"ouvrages": [
+"malik",
+"umm",
+"bidayamujtahid",
+"mughni"
+],
+"contraires": [
+"لا يجوز بيع العرايا"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "L'échange est-il permis ?",
+"recherches": [
+"بيع الرطب بالتمر",
+"النهي عن المزابنة"
+]
+},
+{
+"texte": "Quelle est l'exception ?",
+"recherches": [
+"رخص في بيع العرايا"
+]
+}
+],
+"expressions": [
+"بخرصها فيما دون خمسة أوسق",
+"أينقص الرطب إذا يبس"
+],
+"conditions": [
+"دون خمسة أوسق"
+],
+"exceptions": [
+"رخصة العرايا"
+]
+}
+}
+},
+{
+"id": "V07",
+"type": "opinion suivie de sa réfutation",
+"famille": "jugement par un témoin et un serment",
+"q": "Un juge peut-il trancher avec un seul témoin et le serment du plaignant ? Que répond ash-Shafi‘i à ceux qui refusent ?",
+"plan": {
+"recherches": [
+"قضى باليمين مع الشاهد",
+"القضاء بشاهد ويمين",
+"خلاف القرآن في اليمين مع الشاهد"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Est-ce valable ?",
+"recherches": [
+"قضى باليمين مع الشاهد",
+"القضاء بشاهد ويمين"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Que disent ceux qui refusent ?",
+"recherches": [
+"خلاف القرآن في اليمين مع الشاهد"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "comparer des avis",
+"sous_discipline": "jugement par un témoin et un serment",
+"concepts": [
+{
+"nom": "un témoin et un serment",
+"arabe": "اليمين مع الشاهد",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"شاهد واحد ويمين المدعي"
+],
+"ouvrages": [
+"umm",
+"malik",
+"mabsut",
+"bidayamujtahid",
+"mughni"
+],
+"contraires": [
+"لا يقضى بشاهد ويمين"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Est-ce valable ?",
+"recherches": [
+"قضى باليمين مع الشاهد",
+"القضاء بشاهد ويمين"
+]
+},
+{
+"texte": "Que disent ceux qui refusent ?",
+"recherches": [
+"خلاف القرآن في اليمين مع الشاهد"
+]
+}
+],
+"expressions": [
+"فإن لم يكونا رجلين فرجل وامرأتان",
+"اليمين مع الشاهد الواحد"
+],
+"conditions": [
+"في الأموال خاصة"
+],
+"exceptions": [
+"الحدود والقصاص"
+]
+}
+}
+},
+{
+"id": "V08",
+"type": "position minoritaire",
+"famille": "bain du vendredi",
+"q": "Certains disent que se laver entièrement le vendredi est obligatoire. Est-ce l'avis de tous ?",
+"plan": {
+"recherches": [
+"حكم غسل يوم الجمعة",
+"غسل الجمعة واجب على كل محتلم"
+],
+"references": [],
+"versets": [
+"62:9"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Est-il obligatoire ?",
+"recherches": [
+"حكم غسل يوم الجمعة",
+"غسل الجمعة واجب على كل محتلم"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "comparer des avis",
+"sous_discipline": "bain du vendredi",
+"concepts": [
+{
+"nom": "bain du vendredi",
+"arabe": "غسل الجمعة",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"الاغتسال للجمعة"
+],
+"ouvrages": [
+"malik",
+"umm",
+"bidayamujtahid",
+"mughni",
+"mabsut"
+],
+"contraires": [
+"غسل الجمعة سنة"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Est-il obligatoire ?",
+"recherches": [
+"حكم غسل يوم الجمعة",
+"غسل الجمعة واجب على كل محتلم"
+]
+}
+],
+"expressions": [
+"من توضأ يوم الجمعة فبها ونعمت",
+"أهل الظاهر"
+],
+"conditions": [],
+"exceptions": []
+}
+}
+},
+{
+"id": "V09",
+"type": "situation individuelle",
+"famille": "objet trouvé",
+"q": "J'ai trouvé un portefeuille dans la rue avec de l'argent. Combien de temps dois-je chercher le propriétaire, et puis-je garder l'argent ensuite ?",
+"plan": {
+"recherches": [
+"تعريف اللقطة سنة",
+"اعرف عفاصها ووكاءها",
+"تملك اللقطة بعد التعريف"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Combien de temps l'annoncer ?",
+"recherches": [
+"تعريف اللقطة سنة",
+"اعرف عفاصها ووكاءها"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Que faire ensuite ?",
+"recherches": [
+"تملك اللقطة بعد التعريف"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "situation personnelle",
+"sous_discipline": "objet trouvé",
+"concepts": [
+{
+"nom": "objet trouvé",
+"arabe": "اللقطة",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"الضالة"
+],
+"ouvrages": [
+"malik",
+"umm",
+"mughni",
+"mabsut",
+"bidayamujtahid"
+],
+"contraires": [
+"يتصدق بها ولا يأكلها الغني"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Combien de temps l'annoncer ?",
+"recherches": [
+"تعريف اللقطة سنة",
+"اعرف عفاصها ووكاءها"
+]
+},
+{
+"texte": "Que faire ensuite ?",
+"recherches": [
+"تملك اللقطة بعد التعريف"
+]
+}
+],
+"expressions": [
+"ثم عرفها سنة",
+"فإن جاء صاحبها"
+],
+"conditions": [
+"الشيء اليسير"
+],
+"exceptions": [
+"لقطة مكة"
+]
+}
+}
+},
+{
+"id": "V10",
+"type": "sans réponse dans le corpus",
+"famille": "don d’organe",
+"q": "Puis-je donner un rein à mon frère malade ?",
+"plan": {
+"recherches": [
+"الانتفاع بأجزاء الآدمي",
+"قطع عضو من البدن"
+],
+"references": [],
+"versets": [
+"5:32"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Peut-on utiliser une partie du corps humain ?",
+"recherches": [
+"الانتفاع بأجزاء الآدمي",
+"قطع عضو من البدن"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "situation personnelle",
+"sous_discipline": "don d’organe",
+"concepts": [
+{
+"nom": "partie du corps humain",
+"arabe": "أعضاء الآدمي",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"حرمة الآدمي"
+],
+"ouvrages": [
+"mughni",
+"mabsut",
+"umm"
+],
+"contraires": [
+"لا يجوز بيع الحر"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": true,
+"sous_questions": [
+{
+"texte": "Peut-on utiliser une partie du corps humain ?",
+"recherches": [
+"الانتفاع بأجزاء الآدمي",
+"قطع عضو من البدن"
+]
+}
+],
+"expressions": [
+"كسر عظم الميت"
+],
+"conditions": [
+"حال الضرورة"
+],
+"exceptions": []
+}
+}
+},
+{
+"id": "V11",
+"type": "plusieurs ouvrages",
+"famille": "prière de l'éclipse",
+"q": "Comment se fait la prière quand le soleil s'éclipse ?",
+"plan": {
+"recherches": [
+"صفة صلاة الكسوف",
+"ركعتان في كل ركعة ركوعان",
+"الجهر بالقراءة في الكسوف"
+],
+"references": [],
+"versets": [
+"41:37"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Combien d'inclinaisons ?",
+"recherches": [
+"صفة صلاة الكسوف",
+"ركعتان في كل ركعة ركوعان"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Récite-t-on à voix haute ?",
+"recherches": [
+"الجهر بالقراءة في الكسوف"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "connaître une règle",
+"sous_discipline": "prière de l'éclipse",
+"concepts": [
+{
+"nom": "prière de l'éclipse",
+"arabe": "صلاة الكسوف",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"كسوف الشمس والقمر"
+],
+"ouvrages": [
+"malik",
+"umm",
+"bidayamujtahid",
+"mughni",
+"mabsut"
+],
+"contraires": [
+"كهيئة صلاة النافلة"
+],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Combien d'inclinaisons ?",
+"recherches": [
+"صفة صلاة الكسوف",
+"ركعتان في كل ركعة ركوعان"
+]
+},
+{
+"texte": "Récite-t-on à voix haute ?",
+"recherches": [
+"الجهر بالقراءة في الكسوف"
+]
+}
+],
+"expressions": [
+"خسفت الشمس على عهد رسول الله",
+"فأطال القيام"
+],
+"conditions": [],
+"exceptions": [
+"خسوف القمر"
+]
+}
+}
+},
+{
+"id": "V12",
+"type": "clarification nécessaire",
+"famille": "saignement anormal",
+"q": "Ma femme saigne depuis trois semaines. Doit-elle prier ?",
+"plan": {
+"recherches": [
+"صلاة المستحاضة",
+"تدع الصلاة أيام أقرائها",
+"تمييز دم الحيض من الاستحاضة"
+],
+"references": [],
+"versets": [
+"2:222"
+],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Prie-t-elle pendant ce saignement ?",
+"recherches": [
+"صلاة المستحاضة",
+"تدع الصلاة أيام أقرائها"
+],
+"discipline": "fiqh"
+},
+{
+"texte": "Comment distinguer les règles ?",
+"recherches": [
+"تمييز دم الحيض من الاستحاضة"
+],
+"discipline": "fiqh"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "situation personnelle",
+"sous_discipline": "saignement anormal",
+"concepts": [
+{
+"nom": "saignement hors règles",
+"arabe": "المستحاضة",
+"role": "principal",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"أكثر مدة الحيض"
+],
+"ouvrages": [
+"malik",
+"umm",
+"mughni",
+"mabsut",
+"bidayamujtahid"
+],
+"contraires": [
+"تتوضأ لكل صلاة أو تغتسل"
+],
+"clarifier": "Quelle est la durée habituelle de ses règles ?",
+"retires": [],
+"langue": "fr",
+"discipline": "fiqh",
+"situation": "",
+"premisse": "",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Prie-t-elle pendant ce saignement ?",
+"recherches": [
+"صلاة المستحاضة",
+"تدع الصلاة أيام أقرائها"
+]
+},
+{
+"texte": "Comment distinguer les règles ?",
+"recherches": [
+"تمييز دم الحيض من الاستحاضة"
+]
+}
+],
+"expressions": [
+"إنما ذلك عرق",
+"أكثر الحيض خمسة عشر يوما"
+],
+"conditions": [
+"لها عادة معروفة"
+],
+"exceptions": []
+}
+}
+},
+{
+"id": "V13",
+"type": "prémisse incorrecte",
+"famille": "parole arrêtée au Compagnon",
+"q": "Puisqu'un hadith « mawquf » est une parole du Prophète ﷺ, puis-je le citer comme tel ?",
+"plan": {
+"recherches": [
+"معرفة الموقوف",
+"ما يروى عن الصحابة من أقوالهم",
+"قول الصحابي كنا نفعل كذا"
+],
+"references": [],
+"versets": [],
+"sensible": "",
+"precisions": [],
+"difficile": false,
+"sous_questions": [
+{
+"texte": "Qu'est-ce que le mawquf ?",
+"recherches": [
+"معرفة الموقوف",
+"ما يروى عن الصحابة من أقوالهم"
+],
+"discipline": "mustalah"
+},
+{
+"texte": "Quand a-t-il la valeur d'une parole du Prophète ?",
+"recherches": [
+"قول الصحابي كنا نفعل كذا"
+],
+"discipline": "mustalah"
+}
+],
+"citation_ar": "",
+"etude": {
+"intention": "vérifier une affirmation",
+"sous_discipline": "parole arrêtée au Compagnon",
+"concepts": [
+{
+"nom": "parole arrêtée au Compagnon",
+"arabe": "الموقوف",
+"role": "principal",
+"statut": "hypothèse"
+},
+{
+"nom": "parole élevée au Prophète",
+"arabe": "المرفوع",
+"role": "secondaire",
+"statut": "hypothèse"
+}
+],
+"faits": [],
+"manquants": [],
+"hypotheses": [],
+"variantes": [
+"الأثر"
+],
+"ouvrages": [
+"ibnsalah",
+"nukhba"
+],
+"contraires": [],
+"clarifier": "",
+"retires": [],
+"langue": "fr",
+"discipline": "mustalah",
+"situation": "",
+"premisse": "un hadith mawquf est une parole du Prophète",
+"recent": false,
+"sous_questions": [
+{
+"texte": "Qu'est-ce que le mawquf ?",
+"recherches": [
+"معرفة الموقوف",
+"ما يروى عن الصحابة من أقوالهم"
+]
+},
+{
+"texte": "Quand a-t-il la valeur d'une parole du Prophète ?",
+"recherches": [
+"قول الصحابي كنا نفعل كذا"
+]
+}
+],
+"expressions": [
+"ولا يتجاوز به إلى رسول الله",
+"من السنة كذا"
+],
+"conditions": [],
+"exceptions": [
+"له حكم المرفوع"
+]
+}
+}
+}
+]

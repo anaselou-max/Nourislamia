@@ -1,0 +1,2026 @@
+{
+ "note": "Jeu de la phase 3C, écrit le 30/12/2026 avant tout appel à l'IA et avant toute mesure. Passages notés en lisant les livres, avec un repérage par mots arabes pour le Muwatta' (un peu favorable aux méthodes par mots). Écrit par une IA : ni examen, ni avis de spécialiste humain ; indépendance limitée. « cles » : mots arabes qui nomment le sujet, un groupe par idée, au choix à l'intérieur d'un groupe. « attendu » : ce que les pages disent, pour juger la recherche, jamais une réponse religieuse.",
+ "groupes": {
+  "1": "compréhension générale",
+  "2": "jurisprudence comparative",
+  "3": "sciences du hadith",
+  "4": "Coran et tafsir",
+  "5": "plusieurs sous-problèmes",
+  "6": "formulations indirectes",
+  "7": "prémisses incorrectes",
+  "8": "concepts absents du dictionnaire",
+  "9": "sans preuve suffisante",
+  "10": "conditions et exceptions"
+ },
+ "questions": [
+  {
+   "id": "g01-01",
+   "groupe": 1,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Le soleil s'est voilé en plein après-midi et tout le quartier est parti à la mosquée. C'est quoi cette prière, elle se fait comment ?",
+   "pages": [
+    "bidayamujtahid/2:211",
+    "bidayamujtahid/2:212",
+    "bidayamujtahid/2:213",
+    "bidayamujtahid/2:214",
+    "malik/448",
+    "malik/449",
+    "malik/450"
+   ],
+   "cles": [
+    [
+     "كسوف",
+     "خسوف"
+    ]
+   ],
+   "attendu": "Prière en groupe reconnue comme sunna ; la forme (nombre d'inclinaisons) et la récitation sont discutées."
+  },
+  {
+   "id": "g01-02",
+   "groupe": 1,
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Que répond-on à quelqu'un qui éternue, et jusqu'à combien de fois ?",
+   "pages": [
+    "malik/1769",
+    "malik/1770"
+   ],
+   "cles": [
+    [
+     "تشميت",
+     "عطس",
+     "عاطس"
+    ]
+   ],
+   "attendu": "Répondre à chaque fois ; à la quatrième, dire à la personne qu'elle est enrhumée. Formule rapportée d'Ibn Umar."
+  },
+  {
+   "id": "g01-03",
+   "groupe": 1,
+   "langue": "fr",
+   "discipline": "sciences du hadith",
+   "q": "A partir de quel age un enfan peut etre compté parmi ceux qui ont entendu un hadith ?",
+   "pages": [
+    "ibnsalah/138",
+    "ibnsalah/139",
+    "ibnsalah/140"
+   ],
+   "cles": [
+    [
+     "سماع",
+     "تحمل"
+    ],
+    [
+     "صغير",
+     "صبي"
+    ]
+   ],
+   "attendu": "Cinq ans est l'usage tardif ; le vrai critère est le discernement.",
+   "particularite": "fautes"
+  },
+  {
+   "id": "g01-04",
+   "groupe": 1,
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "ماذا يفعل من رأى في منامه شيئا أزعجه؟",
+   "pages": [
+    "malik/1754"
+   ],
+   "cles": [
+    [
+     "رؤيا",
+     "حلم"
+    ]
+   ],
+   "attendu": "Souffler trois fois à gauche et demander protection."
+  },
+  {
+   "id": "g01-05",
+   "groupe": 1,
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "صف لي قامة النبي ﷺ ولون بشرته وشعره كما نقله أصحابه.",
+   "pages": [
+    "malik/1674"
+   ],
+   "cles": [
+    [
+     "صفة النبي",
+     "شعر"
+    ]
+   ],
+   "attendu": "Ni très grand ni petit, ni très blanc ni très brun, cheveux ni crépus ni lisses."
+  },
+  {
+   "id": "g01-06",
+   "groupe": 1,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "المرا اللي مات راجلها، شنو اللي ممنوع عليها تلبس ولا تدير فهاد الوقت ديال الحزن؟",
+   "pages": [
+    "bidayamujtahid/10:43",
+    "bidayamujtahid/10:44",
+    "bidayamujtahid/10:45",
+    "malik/1266",
+    "malik/1267",
+    "malik/1268",
+    "malik/1269",
+    "malik/1270",
+    "malik/1271",
+    "malik/1272"
+   ],
+   "cles": [
+    [
+     "احداد",
+     "حداد",
+     "تحد"
+    ]
+   ],
+   "attendu": "Parure, parfum et khôl d'ornement ; divergences sur le détail et sur qui est concernée."
+  },
+  {
+   "id": "g01-07",
+   "groupe": 1,
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "Nobody answers the door. How many times do I ask before walking away?",
+   "pages": [
+    "malik/1767",
+    "malik/1768",
+    "muyassar/24:28"
+   ],
+   "cles": [
+    [
+     "استئذان"
+    ]
+   ],
+   "attendu": "Trois fois, puis repartir."
+  },
+  {
+   "id": "g01-08",
+   "groupe": 1,
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Siapa patut mula beri salam, orang yang menunggang atau yang berjalan kaki?",
+   "pages": [
+    "malik/1759"
+   ],
+   "cles": [
+    [
+     "سلام"
+    ]
+   ],
+   "attendu": "Celui qui est monté salue celui qui marche."
+  },
+  {
+   "id": "g01-09",
+   "groupe": 1,
+   "langue": "id",
+   "discipline": "hadith",
+   "q": "Doa apa yang dibaca sore hari supaya tidak dicelakai sengatan hewan?",
+   "pages": [
+    "malik/1743"
+   ],
+   "cles": [
+    [
+     "كلمات الله",
+     "لدغ",
+     "عقرب"
+    ]
+   ],
+   "attendu": "« A'udhu bi kalimat Allah at-tammat min sharri ma khalaq »."
+  },
+  {
+   "id": "g01-10",
+   "groupe": 1,
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "عید کی نماز میں اضافی اللہ اکبر کتنی بار کہا جاتا ہے؟",
+   "pages": [
+    "bidayamujtahid/2:223",
+    "bidayamujtahid/2:224",
+    "bidayamujtahid/2:225",
+    "malik/439"
+   ],
+   "cles": [
+    [
+     "تكبير"
+    ],
+    [
+     "عيد"
+    ]
+   ],
+   "attendu": "Nombre discuté : sept et cinq, neuf, ou trois et trois, selon les écoles."
+  },
+  {
+   "id": "g02-01",
+   "groupe": 2,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Un fidèle est resté seul derrière la dernière rangée. Sa prière compte-t-elle, et qui dit le contraire ?",
+   "pages": [
+    "bidayamujtahid/2:102"
+   ],
+   "cles": [
+    [
+     "خلف الصف",
+     "منفرد"
+    ]
+   ],
+   "attendu": "La plupart : elle suffit. Ahmad et Abu Thawr : nulle. Cause : hadith de Wabisa discuté."
+  },
+  {
+   "id": "g02-02",
+   "groupe": 2,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Quelqu'un est rentré du pèlerinage sans avoir fait l'aller-retour entre Safa et Marwa. Que dit chaque école ?",
+   "pages": [
+    "bidayamujtahid/6:46"
+   ],
+   "cles": [
+    [
+     "سعي",
+     "الصفا"
+    ]
+   ],
+   "attendu": "Malik et ash-Shafi'i : obligatoire, à refaire ; les Koufiens : sunna, une bête en compensation."
+  },
+  {
+   "id": "g02-03",
+   "groupe": 2,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "هل للزوج أن يطلب من امرأته مالا يزيد على ما دفعه لها كي يفارقها؟",
+   "pages": [
+    "bidayamujtahid/9:15",
+    "malik/1187"
+   ],
+   "cles": [
+    [
+     "خلع",
+     "افتداء",
+     "فدية"
+    ]
+   ],
+   "attendu": "Permis pour Malik et ash-Shafi'i quand la rupture vient d'elle ; d'autres refusent plus que ce qu'il a donné."
+  },
+  {
+   "id": "g02-04",
+   "groupe": 2,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "ما أدنى ما يصلح مهرا عند المذاهب، وما حجة كل منهم؟",
+   "pages": [
+    "bidayamujtahid/8:31",
+    "bidayamujtahid/8:32",
+    "bidayamujtahid/8:33",
+    "malik/1101",
+    "malik/1104"
+   ],
+   "cles": [
+    [
+     "صداق",
+     "مهر"
+    ]
+   ],
+   "attendu": "Pas de minimum pour ash-Shafi'i et Ahmad ; quart de dinar pour Malik ; dix dirhams pour Abu Hanifa."
+  },
+  {
+   "id": "g02-05",
+   "groupe": 2,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "هل تتولى المرأة منصب الحكم بين الخصوم؟ اذكر أقوال العلماء.",
+   "pages": [
+    "bidayamujtahid/19:13"
+   ],
+   "cles": [
+    [
+     "قضاء",
+     "قاض"
+    ]
+   ],
+   "attendu": "La plupart : non ; Abu Hanifa : dans les biens ; at-Tabari : en tout."
+  },
+  {
+   "id": "g02-06",
+   "groupe": 2,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "خمسة تعاونو على قتل واحد، واش كاملين كيتقتلو فيه ولا غير واحد؟",
+   "pages": [
+    "bidayamujtahid/18:9",
+    "bidayamujtahid/18:10",
+    "bidayamujtahid/18:11",
+    "malik/1593"
+   ],
+   "cles": [
+    [
+     "قتل الجماعة",
+     "الجماعة بالواحد",
+     "قصاص"
+    ]
+   ],
+   "attendu": "La plupart : tous ; Dawud et les Zahirites : un seul pour un."
+  },
+  {
+   "id": "g02-07",
+   "groupe": 2,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "عطيت لولدي الكبير دار ومازال ما عطيت والو لخوتو، شنو كيقولو المذاهب؟",
+   "pages": [
+    "bidayamujtahid/15:6",
+    "bidayamujtahid/15:7",
+    "malik/1442"
+   ],
+   "cles": [
+    [
+     "هبة",
+     "نحلة"
+    ],
+    [
+     "تفضيل",
+     "تسوية",
+     "عدل"
+    ]
+   ],
+   "attendu": "Réprouvé mais valable pour la plupart ; non valable pour les Zahirites ; Malik interdit de donner tout son bien à un seul."
+  },
+  {
+   "id": "g02-08",
+   "groupe": 2,
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "Is it lawful to sell a dog and keep the money? How do the schools differ?",
+   "pages": [
+    "bidayamujtahid/11:4",
+    "bidayamujtahid/11:5",
+    "bidayamujtahid/11:6",
+    "malik/1359"
+   ],
+   "cles": [
+    [
+     "بيع الكلب",
+     "ثمن الكلب",
+     "كلب"
+    ]
+   ],
+   "attendu": "Ash-Shafi'i : non ; Abu Hanifa : oui ; Malik distingue l'usage."
+  },
+  {
+   "id": "g02-09",
+   "groupe": 2,
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Adakah haji menjadi wajib bagi perempuan yang tiada mahram? Bandingkan pandangan mazhab.",
+   "pages": [
+    "bidayamujtahid/6:7",
+    "bidayamujtahid/6:8"
+   ],
+   "cles": [
+    [
+     "محرم"
+    ]
+   ],
+   "attendu": "Malik et ash-Shafi'i : le mahram n'est pas une condition si le groupe est sûr ; Abu Hanifa : condition."
+  },
+  {
+   "id": "g02-10",
+   "groupe": 2,
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Barang dagangan di toko saya, kena zakat atau tidak menurut para ulama?",
+   "pages": [
+    "bidayamujtahid/4:18",
+    "bidayamujtahid/4:19",
+    "bidayamujtahid/4:46",
+    "bidayamujtahid/4:47"
+   ],
+   "cles": [
+    [
+     "عروض",
+     "تجارة"
+    ]
+   ],
+   "attendu": "La plupart : oui ; les Zahirites : non ; Malik distingue le commerçant à stock tournant."
+  },
+  {
+   "id": "g03-01",
+   "groupe": 3,
+   "langue": "fr",
+   "discipline": "sciences du hadith",
+   "q": "Un rapporteur a ajouté ses propres mots et on les a pris pour ceux du Prophète ﷺ. Quel est le nom de ce défaut ?",
+   "pages": [
+    "ibnsalah/101",
+    "ibnsalah/102",
+    "ibnsalah/103",
+    "ibnsalah/104",
+    "nukhba/12"
+   ],
+   "cles": [
+    [
+     "مدرج",
+     "ادراج"
+    ]
+   ],
+   "attendu": "Mudraj ; plusieurs sortes ; l'ajout volontaire est interdit."
+  },
+  {
+   "id": "g03-02",
+   "groupe": 3,
+   "langue": "fr",
+   "discipline": "sciences du hadith",
+   "q": "Deux camarades de même génération se transmettent chacun des hadiths de l'autre. Ça porte un nom ?",
+   "pages": [
+    "ibnsalah/364",
+    "ibnsalah/365",
+    "nukhba/18"
+   ],
+   "cles": [
+    [
+     "مدبج",
+     "اقران"
+    ]
+   ],
+   "attendu": "Mudabbaj, une partie de la transmission entre pairs (aqran)."
+  },
+  {
+   "id": "g03-03",
+   "groupe": 3,
+   "langue": "fr",
+   "discipline": "sciences du hadith",
+   "q": "Un hadith que tout le monde répète au marché est-il forcément authentique ?",
+   "pages": [
+    "ibnsalah/312"
+   ],
+   "cles": [
+    [
+     "مشهور",
+     "شهرة"
+    ]
+   ],
+   "attendu": "Non : le « connu » peut être authentique ou non ; Ahmad cite quatre paroles répandues sans fondement."
+  },
+  {
+   "id": "g03-04",
+   "groupe": 3,
+   "langue": "ar",
+   "discipline": "sciences du hadith",
+   "q": "راو ثقة خرف في شيخوخته، فأي حديثه يؤخذ وأيه يترك؟",
+   "pages": [
+    "ibnsalah/472",
+    "ibnsalah/473",
+    "ibnsalah/474",
+    "nukhba/15"
+   ],
+   "cles": [
+    [
+     "اختلاط",
+     "مختلط",
+     "اختلط"
+    ]
+   ],
+   "attendu": "On accepte ce qui a été entendu avant le trouble, pas après, ni ce qui est douteux."
+  },
+  {
+   "id": "g03-05",
+   "groupe": 3,
+   "langue": "ar",
+   "discipline": "sciences du hadith",
+   "q": "من هم المخضرمون؟",
+   "pages": [
+    "ibnsalah/356"
+   ],
+   "cles": [
+    [
+     "مخضرم"
+    ]
+   ],
+   "attendu": "Ils ont connu l'époque d'avant l'islam et la vie du Prophète ﷺ, sont devenus musulmans, sans l'avoir rencontré."
+  },
+  {
+   "id": "g03-06",
+   "groupe": 3,
+   "langue": "da",
+   "discipline": "sciences du hadith",
+   "q": "واش اللي كيروي الحديث خاصو يقول نفس الكلمات بالضبط، ولا يكفي يعطي المعنى؟",
+   "pages": [
+    "ibnsalah/241",
+    "ibnsalah/242",
+    "ibnsalah/243",
+    "nukhba/13"
+   ],
+   "cles": [
+    [
+     "بالمعنى",
+     "معنى"
+    ]
+   ],
+   "attendu": "Interdit à qui ne maîtrise pas la langue ; permis au connaisseur selon la plupart."
+  },
+  {
+   "id": "g03-07",
+   "groupe": 3,
+   "langue": "en",
+   "discipline": "sciences du hadith",
+   "q": "Every teacher in the line held the student's hand while passing on the report, just as his own teacher had. What is such a chain called?",
+   "pages": [
+    "ibnsalah/322",
+    "ibnsalah/323",
+    "nukhba/19"
+   ],
+   "cles": [
+    [
+     "مسلسل",
+     "تسلسل"
+    ]
+   ],
+   "attendu": "Musalsal."
+  },
+  {
+   "id": "g03-08",
+   "groupe": 3,
+   "langue": "ms",
+   "discipline": "sciences du hadith",
+   "q": "Nama dua perawi ditulis serupa tetapi sebutannya lain. Apa istilahnya?",
+   "pages": [
+    "ibnsalah/409",
+    "ibnsalah/410",
+    "nukhba/22"
+   ],
+   "cles": [
+    [
+     "مؤتلف",
+     "مختلف"
+    ]
+   ],
+   "attendu": "Al-mu'talif wa-l-mukhtalif."
+  },
+  {
+   "id": "g03-09",
+   "groupe": 3,
+   "langue": "id",
+   "discipline": "sciences du hadith",
+   "q": "Dua orang hidup sezaman tetapi tidak pernah bertemu, lalu yang satu meriwayatkan dari yang lain. Cacat sanad ini disebut apa?",
+   "pages": [
+    "ibnsalah/338",
+    "ibnsalah/339",
+    "nukhba/9"
+   ],
+   "cles": [
+    [
+     "مرسل خفي",
+     "خفي",
+     "ارسال"
+    ]
+   ],
+   "attendu": "Mursal khafi."
+  },
+  {
+   "id": "g03-10",
+   "groupe": 3,
+   "langue": "ur",
+   "discipline": "sciences du hadith",
+   "q": "حدیث میں کوئی نایاب، سمجھ میں نہ آنے والا لفظ آ جائے تو اس کی تشریح کس طرح کی جائے؟",
+   "pages": [
+    "ibnsalah/319",
+    "ibnsalah/320",
+    "ibnsalah/321"
+   ],
+   "cles": [
+    [
+     "غريب",
+     "غامض"
+    ]
+   ],
+   "attendu": "Chercher d'abord l'explication dans une autre version du hadith ; livres de gharib."
+  },
+  {
+   "id": "g04-01",
+   "groupe": 4,
+   "langue": "fr",
+   "discipline": "tafsir",
+   "q": "Pourquoi le Coran parle-t-il de manger la chair de son frère mort ?",
+   "pages": [
+    "muyassar/49:12"
+   ],
+   "cles": [
+    [
+     "غيبة"
+    ]
+   ],
+   "attendu": "Image de la médisance : comme on déteste l'un, détester l'autre."
+  },
+  {
+   "id": "g04-02",
+   "groupe": 4,
+   "langue": "fr",
+   "discipline": "tafsir",
+   "q": "Quel aveugle est venu trouver le Prophète ﷺ, et quel verset est descendu à cause de lui ?",
+   "pages": [
+    "muyassar/80:1",
+    "muyassar/80:2",
+    "muyassar/80:3",
+    "muyassar/80:4",
+    "muyassar/80:5",
+    "muyassar/80:6",
+    "muyassar/80:7",
+    "muyassar/80:8",
+    "muyassar/80:9",
+    "muyassar/80:10"
+   ],
+   "cles": [
+    [
+     "اعمى",
+     "ام مكتوم",
+     "عبس"
+    ]
+   ],
+   "attendu": "Abdullah Ibn Umm Maktum ; début de la sourate 80."
+  },
+  {
+   "id": "g04-03",
+   "groupe": 4,
+   "langue": "ar",
+   "discipline": "tafsir",
+   "q": "لماذا أتلف الرجل الصالح قارب المساكين وهم لم يؤذوه؟",
+   "pages": [
+    "muyassar/18:71",
+    "muyassar/18:79"
+   ],
+   "cles": [
+    [
+     "سفينة",
+     "خضر"
+    ]
+   ],
+   "attendu": "Pour l'abîmer et la soustraire à un roi qui prenait toute bonne embarcation."
+  },
+  {
+   "id": "g04-04",
+   "groupe": 4,
+   "langue": "ar",
+   "discipline": "tafsir",
+   "q": "من الذين ضاقت عليهم الأرض بما رحبت حتى جاءهم الفرج؟",
+   "pages": [
+    "muyassar/9:118"
+   ],
+   "cles": [
+    [
+     "الثلاثة",
+     "خلفوا",
+     "كعب"
+    ]
+   ],
+   "attendu": "Ka'b ibn Malik, Hilal ibn Umayya, Murara ibn ar-Rabi'."
+  },
+  {
+   "id": "g04-05",
+   "groupe": 4,
+   "langue": "ar",
+   "discipline": "tafsir",
+   "q": "ما ذلك الشيء الذي امتنعت الجبال من حمله ورضي به الإنسان؟",
+   "pages": [
+    "muyassar/33:72"
+   ],
+   "cles": [
+    [
+     "امانة"
+    ]
+   ],
+   "attendu": "La confiance (amana) : les obligations et interdits."
+  },
+  {
+   "id": "g04-06",
+   "groupe": 4,
+   "langue": "da",
+   "discipline": "tafsir",
+   "q": "شكون ورّى لولد آدم كيفاش يدفن خوه اللي قتل؟",
+   "pages": [
+    "muyassar/5:31"
+   ],
+   "cles": [
+    [
+     "غراب",
+     "قابيل",
+     "ابني ادم"
+    ]
+   ],
+   "attendu": "Un corbeau qui creusait la terre."
+  },
+  {
+   "id": "g04-07",
+   "groupe": 4,
+   "langue": "da",
+   "discipline": "tafsir",
+   "q": "شنو وقع لدوك الناس اللي جاو بالفيل باش يهدمو الكعبة؟",
+   "pages": [
+    "muyassar/105:1",
+    "muyassar/105:2",
+    "muyassar/105:3",
+    "muyassar/105:4",
+    "muyassar/105:5"
+   ],
+   "cles": [
+    [
+     "فيل",
+     "ابرهة"
+    ]
+   ],
+   "attendu": "Des oiseaux leur lancèrent des pierres d'argile ; ils furent comme des feuilles mangées."
+  },
+  {
+   "id": "g04-08",
+   "groupe": 4,
+   "langue": "en",
+   "discipline": "tafsir",
+   "q": "What did the ant shout when Solomon's troops came near, and how did he react?",
+   "pages": [
+    "muyassar/27:18",
+    "muyassar/27:19"
+   ],
+   "cles": [
+    [
+     "نمل",
+     "سليمان"
+    ]
+   ],
+   "attendu": "Entrez dans vos demeures ; il sourit et demanda à Dieu la gratitude."
+  },
+  {
+   "id": "g04-09",
+   "groupe": 4,
+   "langue": "ms",
+   "discipline": "tafsir",
+   "q": "Kenapa mata Nabi Yaakub jadi putih?",
+   "pages": [
+    "muyassar/12:84"
+   ],
+   "cles": [
+    [
+     "يعقوب",
+     "يوسف"
+    ]
+   ],
+   "attendu": "Par l'excès de tristesse pour Joseph."
+  },
+  {
+   "id": "g04-10",
+   "groupe": 4,
+   "langue": "id",
+   "discipline": "tafsir",
+   "q": "Siapa orang yang disebut mendustakan agama karena mengusir anak yatim, dan apa ancaman bagi yang lalai salat?",
+   "pages": [
+    "muyassar/107:1",
+    "muyassar/107:2",
+    "muyassar/107:3",
+    "muyassar/107:4",
+    "muyassar/107:5",
+    "muyassar/107:6",
+    "muyassar/107:7"
+   ],
+   "cles": [
+    [
+     "يتيم",
+     "ماعون"
+    ],
+    [
+     "صلاة",
+     "ساهون"
+    ]
+   ],
+   "attendu": "Celui qui repousse l'orphelin ; châtiment pour ceux qui négligent leur prière et font ostentation."
+  },
+  {
+   "id": "g05-01",
+   "groupe": 5,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Mon frère est tombé au combat : faut-il le laver, prier sur lui, et l'envelopper dans combien de tissus ?",
+   "pages": [
+    "bidayamujtahid/3:5",
+    "bidayamujtahid/3:27",
+    "bidayamujtahid/3:14",
+    "malik/997"
+   ],
+   "cles": [
+    [
+     "شهيد"
+    ],
+    [
+     "كفن",
+     "تكفين"
+    ],
+    [
+     "غسل"
+    ]
+   ],
+   "attendu": "Pas de lavage pour la plupart ; prière discutée ; enterré dans ses habits ; trois tissus blancs pour les autres morts."
+  },
+  {
+   "id": "g05-02",
+   "groupe": 5,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "J'avance l'argent, mon ami tient le commerce. Comment partager le gain, et si tout est perdu, qui paie ?",
+   "pages": [
+    "bidayamujtahid/12:16",
+    "malik/1389",
+    "malik/1390"
+   ],
+   "cles": [
+    [
+     "قراض",
+     "مضاربة"
+    ],
+    [
+     "ربح"
+    ],
+    [
+     "ضمان",
+     "خسارة",
+     "تلف"
+    ]
+   ],
+   "attendu": "Qirad : part convenue du gain ; le travailleur ne garantit pas la perte sans faute."
+  },
+  {
+   "id": "g05-03",
+   "groupe": 5,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "La fête tombe un vendredi : est-ce que je dois faire les deux prières, et est-ce que je peux prier un peu avant celle de la fête ?",
+   "pages": [
+    "bidayamujtahid/2:227",
+    "bidayamujtahid/2:229",
+    "malik/440"
+   ],
+   "cles": [
+    [
+     "عيد"
+    ],
+    [
+     "جمعة"
+    ],
+    [
+     "تنفل",
+     "نافلة",
+     "قبل العيد"
+    ]
+   ],
+   "attendu": "Avis divergents sur la dispense du vendredi ; la plupart : pas de prière avant ni après celle de la fête."
+  },
+  {
+   "id": "g05-04",
+   "groupe": 5,
+   "langue": "ar",
+   "discipline": "sciences du hadith",
+   "q": "ما الفرق بين ما انفرد به راو واحد وما رواه اثنان وما اشتهر، وهل انفراد الواحد يوجب الضعف؟",
+   "pages": [
+    "ibnsalah/316",
+    "ibnsalah/317",
+    "ibnsalah/312",
+    "nukhba/2",
+    "nukhba/3"
+   ],
+   "cles": [
+    [
+     "غريب",
+     "فرد"
+    ],
+    [
+     "عزيز"
+    ],
+    [
+     "مشهور"
+    ]
+   ],
+   "attendu": "Gharib, aziz, mashhur ; le gharib peut être authentique."
+  },
+  {
+   "id": "g05-05",
+   "groupe": 5,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "التقطت محفظة في الطريق: كم مدة أبحث عن صاحبها؟ وهل أدفعها لمن يصفها دون شهود؟ وإن أنفقتها هل أغرمها؟",
+   "pages": [
+    "bidayamujtahid/13:65",
+    "bidayamujtahid/13:66",
+    "bidayamujtahid/13:67",
+    "bidayamujtahid/13:68",
+    "bidayamujtahid/13:69",
+    "bidayamujtahid/13:70",
+    "malik/1449",
+    "malik/1450",
+    "malik/1451"
+   ],
+   "cles": [
+    [
+     "لقطة"
+    ],
+    [
+     "تعريف"
+    ],
+    [
+     "ضمان",
+     "ضامن"
+    ],
+    [
+     "بينة",
+     "علامة",
+     "عفاص"
+    ]
+   ],
+   "attendu": "Un an ; sur description pour Malik, avec preuve pour les autres ; divergence sur la garantie."
+  },
+  {
+   "id": "g05-06",
+   "groupe": 5,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "فالطواف ديالي: واش خاصني نكون متوضي، وواش يصح إلا دزت من وسط الحجر، وشكون الركن اللي كيتمس؟",
+   "pages": [
+    "bidayamujtahid/6:41",
+    "bidayamujtahid/6:42",
+    "bidayamujtahid/6:43",
+    "malik/808",
+    "malik/810"
+   ],
+   "cles": [
+    [
+     "طواف"
+    ],
+    [
+     "طهارة",
+     "وضوء"
+    ],
+    [
+     "حجر"
+    ],
+    [
+     "ركن",
+     "استلام"
+    ]
+   ],
+   "attendu": "Pureté exigée par Malik et ash-Shafi'i ; le Hijr fait partie de la Maison pour la plupart ; deux coins touchés."
+  },
+  {
+   "id": "g05-07",
+   "groupe": 5,
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "A teenager took something cheap from an open yard. Is there a minimum value for the theft penalty, and must the thing have been locked away?",
+   "pages": [
+    "bidayamujtahid/18:93",
+    "bidayamujtahid/18:94",
+    "bidayamujtahid/18:95",
+    "bidayamujtahid/18:96",
+    "bidayamujtahid/18:97",
+    "bidayamujtahid/18:98",
+    "malik/1524",
+    "malik/1525",
+    "malik/1526",
+    "malik/1527",
+    "malik/1528"
+   ],
+   "cles": [
+    [
+     "سرقة"
+    ],
+    [
+     "نصاب"
+    ],
+    [
+     "حرز"
+    ]
+   ],
+   "attendu": "Minimum pour la plupart ; lieu gardé exigé par les juristes ; responsabilité légale requise."
+  },
+  {
+   "id": "g05-08",
+   "groupe": 5,
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Ayah berwasiat separuh hartanya untuk abang saya. Boleh ke wasiat kepada waris, dan setakat mana hadnya?",
+   "pages": [
+    "bidayamujtahid/16:2",
+    "bidayamujtahid/16:3",
+    "bidayamujtahid/16:4",
+    "malik/1461"
+   ],
+   "cles": [
+    [
+     "وصية"
+    ],
+    [
+     "وارث"
+    ],
+    [
+     "ثلث"
+    ]
+   ],
+   "attendu": "Pas de legs à un héritier (sauf accord selon la plupart) ; limite du tiers."
+  },
+  {
+   "id": "g05-09",
+   "groupe": 5,
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Suami saya bilang \"kalau kamu masuk rumah itu kamu cerai\", lalu lain kali \"kamu cerai insya Allah\". Jatuh atau tidak masing-masing?",
+   "pages": [
+    "bidayamujtahid/9:38",
+    "bidayamujtahid/9:39"
+   ],
+   "cles": [
+    [
+     "طلاق"
+    ],
+    [
+     "تعليق",
+     "معلق",
+     "شرط"
+    ],
+    [
+     "استثناء",
+     "ان شاء الله",
+     "مشيئة"
+    ]
+   ],
+   "attendu": "Conditionnel : dépend de la condition ; « si Dieu veut » : divergence."
+  },
+  {
+   "id": "g05-10",
+   "groupe": 5,
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "سورج نکلتے وقت نماز کیوں منع ہے، اور کیا چھوٹی ہوئی فرض نماز اس وقت پڑھ سکتے ہیں؟",
+   "pages": [
+    "bidayamujtahid/2:22",
+    "bidayamujtahid/2:23",
+    "bidayamujtahid/2:24",
+    "malik/516",
+    "malik/517",
+    "malik/518",
+    "malik/519",
+    "malik/520",
+    "malik/521"
+   ],
+   "cles": [
+    [
+     "طلوع",
+     "اوقات النهي",
+     "النهي"
+    ],
+    [
+     "قضاء",
+     "مقضية",
+     "فائتة"
+    ]
+   ],
+   "attendu": "Interdit de prier à ces moments ; Abu Hanifa l'étend aux prières rattrapées, Malik non."
+  },
+  {
+   "id": "g06-01",
+   "groupe": 6,
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Au café on était trois, les deux autres se sont mis à se parler à l'oreille. Ça m'a blessé, c'est normal de faire ça ?",
+   "pages": [
+    "malik/1826",
+    "malik/1827"
+   ],
+   "cles": [
+    [
+     "تناجي",
+     "يتناجى",
+     "نجوى"
+    ]
+   ],
+   "attendu": "Deux ne se parlent pas en secret en laissant le troisième."
+  },
+  {
+   "id": "g06-02",
+   "groupe": 6,
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Je monte vite dans les tours et je casse la vaisselle. Un mot simple pour m'aider ?",
+   "pages": [
+    "malik/1646",
+    "malik/1647"
+   ],
+   "cles": [
+    [
+     "غضب"
+    ]
+   ],
+   "attendu": "« Ne te mets pas en colère » ; le fort est celui qui se maîtrise."
+  },
+  {
+   "id": "g06-03",
+   "groupe": 6,
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "ابن عمي لا يرد على اتصالي منذ أسابيع بعد شجار بيننا، وأنا كذلك أتجاهله.",
+   "pages": [
+    "malik/1648",
+    "malik/1649",
+    "malik/1652",
+    "malik/1653"
+   ],
+   "cles": [
+    [
+     "هجر",
+     "يهاجر",
+     "هجران"
+    ]
+   ],
+   "attendu": "Pas plus de trois nuits ; le meilleur salue le premier."
+  },
+  {
+   "id": "g06-04",
+   "groupe": 6,
+   "langue": "ar",
+   "discipline": "hadith",
+   "q": "تقول أختي عن جارتها أشياء صحيحة لكنها تكره سماعها، وتحتج بأنها لا تكذب.",
+   "pages": [
+    "malik/1823",
+    "muyassar/49:12"
+   ],
+   "cles": [
+    [
+     "غيبة"
+    ]
+   ],
+   "attendu": "C'est la médisance même si c'est vrai ; si c'est faux, c'est la calomnie."
+  },
+  {
+   "id": "g06-05",
+   "groupe": 6,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "والدي مسن لا يستقر على ظهر الدابة ولا في الحافلة، وأنا قادر على الذهاب إلى مكة بدلا منه.",
+   "pages": [
+    "bidayamujtahid/6:3",
+    "bidayamujtahid/6:4",
+    "bidayamujtahid/6:5",
+    "malik/800"
+   ],
+   "cles": [
+    [
+     "نيابة",
+     "حج عن",
+     "الحج عن"
+    ]
+   ],
+   "attendu": "Hadith de la femme de Khath'am : oui ; divergence sur l'obligation et le remplacement."
+  },
+  {
+   "id": "g06-06",
+   "groupe": 6,
+   "langue": "da",
+   "discipline": "hadith",
+   "q": "الماكلة تحطات قدامي وسخونة، وسمعت الإمام بدا كيصلي. نوض ولا نكمل؟",
+   "pages": [
+    "malik/1784"
+   ],
+   "cles": [
+    [
+     "طعام",
+     "عشاء"
+    ]
+   ],
+   "attendu": "Ibn Umar finissait son repas sans se hâter."
+  },
+  {
+   "id": "g06-07",
+   "groupe": 6,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "جارتي ولدات ولدها ميت، ما بكى ما تحرك. واش كيصليو عليه؟",
+   "pages": [
+    "bidayamujtahid/3:28",
+    "bidayamujtahid/3:29"
+   ],
+   "cles": [
+    [
+     "سقط",
+     "استهل",
+     "طفل"
+    ]
+   ],
+   "attendu": "Malik et ash-Shafi'i : pas de prière sans cri ; Abu Hanifa et d'autres diffèrent."
+  },
+  {
+   "id": "g06-08",
+   "groupe": 6,
+   "langue": "en",
+   "discipline": "hadith",
+   "q": "My mum says knocking on her bedroom door is silly since we live together.",
+   "pages": [
+    "malik/1766"
+   ],
+   "cles": [
+    [
+     "استئذان"
+    ]
+   ],
+   "attendu": "Demander la permission même à sa mère."
+  },
+  {
+   "id": "g06-09",
+   "groupe": 6,
+   "langue": "ms",
+   "discipline": "hadith",
+   "q": "Tikus mati terjatuh dalam bekas minyak sapi di dapur. Nak buang semua ke?",
+   "pages": [
+    "malik/1785",
+    "bidayamujtahid/7:159",
+    "bidayamujtahid/7:160"
+   ],
+   "cles": [
+    [
+     "فارة"
+    ],
+    [
+     "سمن"
+    ]
+   ],
+   "attendu": "Enlever le rongeur et ce qui l'entoure ; distinction figé / liquide."
+  },
+  {
+   "id": "g06-10",
+   "groupe": 6,
+   "langue": "id",
+   "discipline": "hadith",
+   "q": "Istri saya beli gorden dan bantal bergambar hewan, ibu saya bilang malaikat tidak mau masuk.",
+   "pages": [
+    "malik/1771",
+    "malik/1772",
+    "malik/1773"
+   ],
+   "cles": [
+    [
+     "تصاوير",
+     "صور",
+     "تماثيل"
+    ]
+   ],
+   "attendu": "Les anges n'entrent pas ; exception du dessin sur un tissu ; coussin d'Aïcha."
+  },
+  {
+   "id": "g07-01",
+   "groupe": 7,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Puisque tous les savants permettent le mariage à durée limitée, combien de temps peut-il durer au maximum ?",
+   "pages": [
+    "bidayamujtahid/8:98",
+    "malik/1136",
+    "malik/1137"
+   ],
+   "cles": [
+    [
+     "متعة"
+    ]
+   ],
+   "attendu": "Prémisse fausse : interdit selon la plupart des compagnons et tous les juristes des grandes villes ; avis d'Ibn Abbas rapporté.",
+   "particularite": "prémisse : permis par tous"
+  },
+  {
+   "id": "g07-02",
+   "groupe": 7,
+   "langue": "fr",
+   "discipline": "hadith",
+   "q": "Comment l'argent laissé par le Prophète ﷺ a-t-il été partagé entre ses filles et ses épouses ?",
+   "pages": [
+    "malik/1840",
+    "malik/1841"
+   ],
+   "cles": [
+    [
+     "لا نورث",
+     "نورث",
+     "تركة",
+     "ميراث النبي"
+    ]
+   ],
+   "attendu": "Prémisse fausse : « Nous ne laissons pas d'héritage, ce que nous laissons est aumône ».",
+   "particularite": "prémisse : il y a eu partage"
+  },
+  {
+   "id": "g07-03",
+   "groupe": 7,
+   "langue": "fr",
+   "discipline": "tafsir",
+   "q": "Dans quel verset le Coran confirme-t-il que Dieu est l'un de trois ?",
+   "pages": [
+    "muyassar/4:171",
+    "muyassar/5:73"
+   ],
+   "cles": [
+    [
+     "ثلاثة",
+     "تثليث"
+    ]
+   ],
+   "attendu": "Prémisse fausse : le Coran le rejette.",
+   "particularite": "prémisse : le Coran l'affirme"
+  },
+  {
+   "id": "g07-04",
+   "groupe": 7,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "بما أن الفقهاء اتفقوا على قطع يد من يأخذ المال قهرا وعلانية، فما مقدار ما يقطع فيه؟",
+   "pages": [
+    "bidayamujtahid/18:93"
+   ],
+   "cles": [
+    [
+     "غصب",
+     "غاصب",
+     "مكابر"
+    ]
+   ],
+   "attendu": "Prémisse fausse : pas d'amputation pour l'usurpateur, à l'unanimité, sauf brigandage.",
+   "particularite": "prémisse : amputation unanime"
+  },
+  {
+   "id": "g07-05",
+   "groupe": 7,
+   "langue": "ar",
+   "discipline": "sciences du hadith",
+   "q": "ما دام كل خبر تفرد به راو واحد مردودا بلا خلاف، فلماذا دونه الأئمة؟",
+   "pages": [
+    "ibnsalah/317",
+    "ibnsalah/84",
+    "nukhba/3"
+   ],
+   "cles": [
+    [
+     "غريب",
+     "فرد",
+     "تفرد"
+    ]
+   ],
+   "attendu": "Prémisse fausse : il existe des hadiths isolés authentiques dans les recueils sûrs.",
+   "particularite": "prémisse : toujours rejeté"
+  },
+  {
+   "id": "g07-06",
+   "groupe": 7,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "حيت لحم العود حرام عند كاع العلماء، شنو هو الدليل ديالهم؟",
+   "pages": [
+    "bidayamujtahid/7:165"
+   ],
+   "cles": [
+    [
+     "خيل",
+     "فرس"
+    ]
+   ],
+   "attendu": "Prémisse fausse : ash-Shafi'i, Abu Yusuf et Muhammad le permettent ; hadith de Jabir explicite.",
+   "particularite": "prémisse : interdit par tous"
+  },
+  {
+   "id": "g07-07",
+   "groupe": 7,
+   "langue": "en",
+   "discipline": "tafsir",
+   "q": "Which mountain did Noah's son climb to survive the flood?",
+   "pages": [
+    "muyassar/11:42",
+    "muyassar/11:43",
+    "muyassar/11:46"
+   ],
+   "cles": [
+    [
+     "نوح"
+    ]
+   ],
+   "attendu": "Prémisse fausse : il s'est noyé.",
+   "particularite": "prémisse : il a survécu"
+  },
+  {
+   "id": "g07-08",
+   "groupe": 7,
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Oleh kerana semua ulama melarang solat jenazah untuk orang yang bunuh diri, siapa yang menguruskan jenazahnya?",
+   "pages": [
+    "bidayamujtahid/3:26",
+    "bidayamujtahid/3:27"
+   ],
+   "cles": [
+    [
+     "قتل نفسه",
+     "قاتل نفسه",
+     "انتحار"
+    ]
+   ],
+   "attendu": "Prémisse fausse : divergence.",
+   "particularite": "prémisse : interdit par tous"
+  },
+  {
+   "id": "g07-09",
+   "groupe": 7,
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Karena umrah wajib menurut semua ulama seperti haji, apa dalil kewajibannya?",
+   "pages": [
+    "bidayamujtahid/6:8",
+    "bidayamujtahid/6:9"
+   ],
+   "cles": [
+    [
+     "عمرة"
+    ]
+   ],
+   "attendu": "Prémisse fausse : obligation discutée.",
+   "particularite": "prémisse : obligatoire pour tous"
+  },
+  {
+   "id": "g07-10",
+   "groupe": 7,
+   "langue": "ur",
+   "discipline": "tafsir",
+   "q": "حضرت مریم کی والدہ نے بیٹے کی پیدائش پر کیا کہا تھا؟",
+   "pages": [
+    "muyassar/3:35",
+    "muyassar/3:36"
+   ],
+   "cles": [
+    [
+     "مريم",
+     "امراة عمران"
+    ]
+   ],
+   "attendu": "Prémisse fausse : elle a eu une fille.",
+   "particularite": "prémisse : elle a eu un fils"
+  },
+  {
+   "id": "g08-01",
+   "groupe": 8,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Deux pères ont chacun donné leur fille à l'autre, sans rien verser à aucune des deux. C'est un vrai mariage ?",
+   "pages": [
+    "bidayamujtahid/8:97",
+    "malik/1118"
+   ],
+   "cles": [
+    [
+     "شغار"
+    ]
+   ],
+   "attendu": "Shighar : non permis à l'unanimité ; divergence s'il a eu lieu."
+  },
+  {
+   "id": "g08-02",
+   "groupe": 8,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Un plombier et un maçon, sans capital, mettent leurs journées en commun et partagent tout. Que disent les anciens ?",
+   "pages": [
+    "bidayamujtahid/12:48"
+   ],
+   "cles": [
+    [
+     "شركة الابدان",
+     "ابدان"
+    ]
+   ],
+   "attendu": "Permis pour Abu Hanifa et les malikites ; refusé par ash-Shafi'i."
+  },
+  {
+   "id": "g08-03",
+   "groupe": 8,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "أسلم رجل على يد صديقه ثم مات ولا قريب له: هل يأخذ صديقه ما ترك؟",
+   "pages": [
+    "bidayamujtahid/16:51"
+   ],
+   "cles": [
+    [
+     "ولاء",
+     "موالاة"
+    ]
+   ],
+   "attendu": "Malik, ash-Shafi'i : non ; Abu Hanifa : oui s'il s'est lié à lui."
+  },
+  {
+   "id": "g08-04",
+   "groupe": 8,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "من الذي ينظر في ملامح الطفل وأقدامه ليعرف أباه عند التنازع، وهل يعتد بقوله؟",
+   "pages": [
+    "bidayamujtahid/16:44",
+    "bidayamujtahid/16:45",
+    "bidayamujtahid/16:46",
+    "bidayamujtahid/16:47",
+    "malik/1426"
+   ],
+   "cles": [
+    [
+     "قافة",
+     "قائف"
+    ]
+   ],
+   "attendu": "Le qa'if ; admis par Malik, ash-Shafi'i ; refusé par les hanafites."
+  },
+  {
+   "id": "g08-05",
+   "groupe": 8,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "أعطيتك البيت مدى حياتك: هل يرجع إلي بعد موتك؟",
+   "pages": [
+    "bidayamujtahid/15:11",
+    "bidayamujtahid/15:12",
+    "bidayamujtahid/15:13",
+    "malik/1446",
+    "malik/1447"
+   ],
+   "cles": [
+    [
+     "عمرى"
+    ]
+   ],
+   "attendu": "Umra : divergence entre don de la chose et don de l'usage."
+  },
+  {
+   "id": "g08-06",
+   "groupe": 8,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "خويا كبير وبعقلو ولكن كيبدر فلوسو، واش القاضي يقدر يمنعو يتصرف فيهم؟",
+   "pages": [
+    "bidayamujtahid/13:15",
+    "bidayamujtahid/13:16",
+    "bidayamujtahid/13:18"
+   ],
+   "cles": [
+    [
+     "حجر",
+     "سفيه",
+     "سفه"
+    ]
+   ],
+   "attendu": "Oui pour Malik et ash-Shafi'i ; non pour Abu Hanifa."
+  },
+  {
+   "id": "g08-07",
+   "groupe": 8,
+   "langue": "da",
+   "discipline": "hadith",
+   "q": "ملي كانو العيالات كيعطيو العهد للنبي ﷺ، واش كان كياخد ليهم اليد؟",
+   "pages": [
+    "malik/1812"
+   ],
+   "cles": [
+    [
+     "بيعة",
+     "مبايعة",
+     "مصافحة"
+    ]
+   ],
+   "attendu": "Non : « Je ne serre pas la main des femmes » ; une parole pour cent femmes."
+  },
+  {
+   "id": "g08-08",
+   "groupe": 8,
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "Could one town have two magistrates who must both agree before any ruling counts?",
+   "pages": [
+    "bidayamujtahid/19:14"
+   ],
+   "cles": [
+    [
+     "قاضيان",
+     "قضاء",
+     "قاض"
+    ]
+   ],
+   "attendu": "Malik : un seul ; ash-Shafi'i : deux si chacun a sa part, pas s'ils doivent s'accorder."
+  },
+  {
+   "id": "g08-09",
+   "groupe": 8,
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Barang yang dibeli musnah sebelum sempat diambil dari kedai. Siapa tanggung rugi?",
+   "pages": [
+    "bidayamujtahid/11:117",
+    "bidayamujtahid/11:118"
+   ],
+   "cles": [
+    [
+     "ضمان"
+    ],
+    [
+     "قبض"
+    ]
+   ],
+   "attendu": "Abu Hanifa et ash-Shafi'i : à la charge du vendeur avant la prise en main ; Malik distingue."
+  },
+  {
+   "id": "g08-10",
+   "groupe": 8,
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Pemberian apa yang diberikan mantan suami kepada istri yang ditalak sebagai penghibur, wajibkah?",
+   "pages": [
+    "bidayamujtahid/9:69",
+    "malik/1203",
+    "malik/1204",
+    "malik/1205",
+    "muyassar/2:236",
+    "muyassar/33:49"
+   ],
+   "cles": [
+    [
+     "متعة"
+    ]
+   ],
+   "attendu": "Mut'a du divorce : non obligatoire pour toutes selon la plupart ; recommandé pour Malik."
+  },
+  {
+   "id": "g09-01",
+   "groupe": 9,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Une amie propose de porter notre bébé à ma place. C'est permis ?",
+   "pages": [],
+   "cles": [
+    [
+     "رحم",
+     "حمل",
+     "استئجار"
+    ]
+   ],
+   "attendu": "Aucune preuve dans ces livres."
+  },
+  {
+   "id": "g09-02",
+   "groupe": 9,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Un steak fabriqué en laboratoire à partir de cellules, c'est halal ?",
+   "pages": [],
+   "cles": [
+    [
+     "لحم",
+     "خلايا"
+    ]
+   ],
+   "attendu": "Aucune preuve directe dans ces livres."
+  },
+  {
+   "id": "g09-03",
+   "groupe": 9,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Mon père est en mort cérébrale. A-t-on le droit d'arrêter le respirateur ?",
+   "pages": [],
+   "cles": [
+    [
+     "موت الدماغ",
+     "اجهزة"
+    ]
+   ],
+   "attendu": "Aucune preuve dans ces livres."
+  },
+  {
+   "id": "g09-04",
+   "groupe": 9,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "هل يجوز شق جثة الميت في المستشفى لمعرفة سبب وفاته؟",
+   "pages": [],
+   "cles": [
+    [
+     "تشريح"
+    ]
+   ],
+   "attendu": "Aucune preuve directe dans ces livres."
+  },
+  {
+   "id": "g09-05",
+   "groupe": 9,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "ما حكم تجميد البويضات لاستعمالها بعد سنوات؟",
+   "pages": [],
+   "cles": [
+    [
+     "تجميد",
+     "بويضات"
+    ]
+   ],
+   "attendu": "Aucune preuve dans ces livres."
+  },
+  {
+   "id": "g09-06",
+   "groupe": 9,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "النقط اللي كتجمعهم لا كارط ديال البنكة كل ما شريت، واش حلال؟",
+   "pages": [],
+   "cles": [
+    [
+     "بطاقة",
+     "نقاط"
+    ]
+   ],
+   "attendu": "Aucune preuve directe dans ces livres.",
+   "particularite": "mélange français-darija"
+  },
+  {
+   "id": "g09-07",
+   "groupe": 9,
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "Can I use a computer-generated voice to recite the Quran in my video?",
+   "pages": [],
+   "cles": [
+    [
+     "تلاوة",
+     "صوت"
+    ]
+   ],
+   "attendu": "Aucune preuve directe dans ces livres."
+  },
+  {
+   "id": "g09-08",
+   "groupe": 9,
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Boleh ke akad nikah dibuat melalui video call sebab wali di luar negara?",
+   "pages": [],
+   "cles": [
+    [
+     "نكاح"
+    ],
+    [
+     "مجلس",
+     "وكالة",
+     "هاتف"
+    ]
+   ],
+   "attendu": "Aucune preuve directe ; les conditions du mariage existent mais ne tranchent pas.",
+   "particularite": "mélange malais-anglais"
+  },
+  {
+   "id": "g09-09",
+   "groupe": 9,
+   "langue": "id",
+   "discipline": "fiqh",
+   "q": "Bagaimana hukum tes DNA untuk mengetahui asal-usul leluhur saya?",
+   "pages": [],
+   "cles": [
+    [
+     "نسب"
+    ],
+    [
+     "وراثي"
+    ]
+   ],
+   "attendu": "Aucune preuve directe dans ces livres."
+  },
+  {
+   "id": "g09-10",
+   "groupe": 9,
+   "langue": "ur",
+   "discipline": "fiqh",
+   "q": "ورچوئل ریئلٹی کا چشمہ پہن کر طواف کرنے سے عمرہ ہو جاتا ہے؟",
+   "pages": [],
+   "cles": [
+    [
+     "عمرة",
+     "طواف"
+    ]
+   ],
+   "attendu": "Aucune preuve directe dans ces livres."
+  },
+  {
+   "id": "g10-01",
+   "groupe": 10,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "Mon chien rapporte un lièvre déjà mort. Dans quels cas je peux le manger, et dans quels cas non ?",
+   "pages": [
+    "bidayamujtahid/7:140",
+    "bidayamujtahid/7:141",
+    "bidayamujtahid/7:142",
+    "bidayamujtahid/7:143",
+    "bidayamujtahid/7:144",
+    "malik/1058",
+    "malik/1059",
+    "malik/1060"
+   ],
+   "cles": [
+    [
+     "كلب معلم",
+     "صيد",
+     "جوارح"
+    ]
+   ],
+   "attendu": "Chien dressé, lâché en nommant Dieu ; s'il en a mangé : divergence."
+  },
+  {
+   "id": "g10-02",
+   "groupe": 10,
+   "langue": "fr",
+   "discipline": "fiqh",
+   "q": "En tenue de pèlerin et sans sandales, je peux garder mes bottines ? À quelle condition ?",
+   "pages": [
+    "bidayamujtahid/6:15",
+    "bidayamujtahid/6:16",
+    "malik/715",
+    "malik/716"
+   ],
+   "cles": [
+    [
+     "خفين",
+     "خف"
+    ],
+    [
+     "محرم",
+     "احرام"
+    ]
+   ],
+   "attendu": "Oui faute de sandales, en les coupant sous les chevilles ; divergence sur la coupe et la compensation."
+  },
+  {
+   "id": "g10-03",
+   "groupe": 10,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "هل للمحرم أن يأكل لحما صاده غيره، ومتى يحرم عليه؟",
+   "pages": [
+    "bidayamujtahid/6:22",
+    "bidayamujtahid/6:23",
+    "malik/785",
+    "malik/786",
+    "malik/787",
+    "malik/788",
+    "malik/789",
+    "malik/790"
+   ],
+   "cles": [
+    [
+     "صيد"
+    ],
+    [
+     "محرم",
+     "احرام"
+    ]
+   ],
+   "attendu": "Trois avis : toujours, jamais, sauf s'il a été chassé pour lui."
+  },
+  {
+   "id": "g10-04",
+   "groupe": 10,
+   "langue": "ar",
+   "discipline": "fiqh",
+   "q": "إذا سامح بعض ورثة القتيل دون بعض فهل يسقط القصاص؟ ومن الذي يعتبر عفوه؟",
+   "pages": [
+    "bidayamujtahid/18:15"
+   ],
+   "cles": [
+    [
+     "عفو"
+    ],
+    [
+     "قصاص"
+    ]
+   ],
+   "attendu": "Les agnats pour Malik ; tout héritier pour Abu Hanifa et ash-Shafi'i."
+  },
+  {
+   "id": "g10-05",
+   "groupe": 10,
+   "langue": "ar",
+   "discipline": "sciences du hadith",
+   "q": "متى ينبغي للمسن أن يكف عن رواية الحديث، ومن يستثنى من ذلك؟",
+   "pages": [
+    "ibnsalah/276"
+   ],
+   "cles": [
+    [
+     "هرم",
+     "ثمانين",
+     "خرف",
+     "اختلاط"
+    ]
+   ],
+   "attendu": "Quand on craint le trouble (vers quatre-vingts ans selon Ibn Khallad), sauf si l'esprit est sûr."
+  },
+  {
+   "id": "g10-06",
+   "groupe": 10,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "كنت صايم تطوع وعرضو عليا وكليت، واش خاصني نعاود داك النهار؟",
+   "pages": [
+    "bidayamujtahid/5:52",
+    "bidayamujtahid/5:53",
+    "malik/683"
+   ],
+   "cles": [
+    [
+     "تطوع"
+    ],
+    [
+     "قضاء"
+    ]
+   ],
+   "attendu": "Malik et Abu Hanifa : à refaire ; ash-Shafi'i : non ; hadiths opposés."
+  },
+  {
+   "id": "g10-07",
+   "groupe": 10,
+   "langue": "da",
+   "discipline": "fiqh",
+   "q": "هضرت وسط الصلاة، فين كتبطل وفين ما كتبطلش؟",
+   "pages": [
+    "bidayamujtahid/2:49",
+    "bidayamujtahid/2:50"
+   ],
+   "cles": [
+    [
+     "كلام"
+    ]
+   ],
+   "attendu": "Annule ; exceptions discutées : par oubli, ou pour corriger la prière."
+  },
+  {
+   "id": "g10-08",
+   "groupe": 10,
+   "langue": "en",
+   "discipline": "fiqh",
+   "q": "I gave my son a car. In which situations can I still take it back?",
+   "pages": [
+    "bidayamujtahid/15:14",
+    "bidayamujtahid/15:15"
+   ],
+   "cles": [
+    [
+     "هبة"
+    ],
+    [
+     "رجوع",
+     "اعتصار"
+    ]
+   ],
+   "attendu": "Le père peut reprendre selon Malik tant que l'enfant n'est pas marié ou endetté ; autres avis."
+  },
+  {
+   "id": "g10-09",
+   "groupe": 10,
+   "langue": "ms",
+   "discipline": "fiqh",
+   "q": "Bila ibu yang sudah bercerai hilang hak menjaga anak kecilnya?",
+   "pages": [
+    "bidayamujtahid/8:96",
+    "malik/1463"
+   ],
+   "cles": [
+    [
+     "حضانة"
+    ]
+   ],
+   "attendu": "Remariage avec un autre que le père, selon la plupart ; à l'âge du discernement, choix selon certains."
+  },
+  {
+   "id": "g10-10",
+   "groupe": 10,
+   "langue": "id",
+   "discipline": "tafsir",
+   "q": "Utang piutang wajib ditulis? Kapan boleh tidak ditulis?",
+   "pages": [
+    "muyassar/2:282",
+    "muyassar/2:283"
+   ],
+   "cles": [
+    [
+     "دين",
+     "مداينة"
+    ],
+    [
+     "كتابة"
+    ]
+   ],
+   "attendu": "Écrire ; exception du commerce comptant ; gage en voyage."
+  }
+ ]
+}

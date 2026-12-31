@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Ler no livro", "sansPreuve": "Não encontrei na biblioteca uma referência verificável para esta afirmação."},
+  "livre": {"lire": "Ler no livro", "sansPreuve": "Não encontrei na biblioteca uma referência verificável para esta afirmação.", "points": "Alguns pontos desta resposta não puderam ser verificados e foram retirados.", "incomplet": "Um detalhe ligado a este ponto não pôde ser verificado e foi retirado: o que vem antes pode estar incompleto.", "directe": "A resposta direta a esta pergunta não pôde ser verificada e foi retirada: o que segue traz apenas alguns elementos.", "borne": "O texto citado também impõe uma condição ou um limite que esta frase não menciona: leia a passagem inteira antes de aplicá-la.", "savant": "Esta resposta ajuda a compreender; ela não decide a sua situação. Exponha os fatos a um sábio competente."},
+ "etapes": {"analyse": "Análise da pergunta", "sources": "Busca nas fontes", "preparation": "Preparação da resposta", "verification": "Verificação das referências"},
  "new": "Nova conversa",
  "langL": "Idioma",
  "langChercher": "Buscar um idioma",
@@ -556,6 +557,7 @@
   "total": "O serviço atingiu o limite de hoje. Volte amanhã.",
   "long": "Sua pergunta é longa demais. Encurte-a.",
   "panne": "O serviço está indisponível no momento. Tente mais tarde.",
+  "verification": "Não foi possível verificar a resposta, por isso ela não é exibida. Tente novamente em instantes.",
   "pdfCompte": "Entre para baixar o PDF.",
   "pdfLimite": "Muitos PDFs seguidos. Tente mais tarde.",
   "pdfPanne": "PDF indisponível no momento.",

@@ -1,0 +1,86 @@
+﻿rang,titre,auteur,discipline,etat,raison
+indispensables_10,فتح المغيث,as-Sakhawi,مصطلح الحديث,nouveau,"manque démontré : R05, Q07, Q08"
+indispensables_10,المقاصد الحسنة,as-Sakhawi,التخريج,nouveau,"manque démontré : R07, formules répandues"
+indispensables_10,قرارات مجمع الفقه الإسلامي الدولي,Académie internationale du fiqh islamique,فقه النوازل,nouveau,"manque démontré : Q05, Q15 ; autorisation à demander"
+indispensables_10,الشرح الكبير مع حاشية الدسوقي,ad-Dardir ; ad-Dasuqi,الفقه المالكي,nouveau,aucun livre malikite d'avis retenu (Q01) ; enseigné au Maroc
+indispensables_10,المجموع شرح المهذب,an-Nawawi,الفقه الشافعي,fiche,"ancien et nouvel avis (Q11) ; UQU, licence p. 184"
+indispensables_10,كشاف القناع,al-Buhuti,الفقه الحنبلي,nouveau,"prière absente d'al-Mughni (Q04), avis retenu ; UQU"
+indispensables_10,التلخيص الحبير,Ibn Hajar,التخريج,nouveau,"jugements sur les hadiths juridiques (Q03, Q15) ; UQU, master p. 9"
+indispensables_10,المنهاج شرح صحيح مسلم,an-Nawawi,شرح الحديث,nouveau,"explique R04 et R12 ; apport : explication, pas une preuve absente"
+indispensables_10,فتح الباري,Ibn Hajar,شرح الحديث,nouveau,"explique Q01, Q12, Q20 ; même réserve"
+indispensables_10,شرح مشكل الآثار,at-Tahawi,مشكل الحديث,nouveau,"conciliation (R12) ; UQU, QS4218 ; même réserve"
+prioritaires_25,معالم السنن,al-Khattabi,شرح الحديث,nouveau,seul des quinze vu en texte libre : à contrôler en premier
+prioritaires_25,روضة الناظر,Ibn Qudama,أصول الفقه,nouveau,"principal, UQU, licence p. 10-62"
+prioritaires_25,سبل السلام,as-San'ani,أحاديث الأحكام,nouveau,"principal, UQU, licence p. 280-313"
+prioritaires_25,الهداية,al-Marghinani,الفقه الحنفي,fiche,avis hanafite structuré
+prioritaires_25,رد المحتار,Ibn 'Abidin,الفقه الحنفي,nouveau,"avis retenu hanafite ; UQU, FIQH7008"
+prioritaires_25,منهاج الطالبين,an-Nawawi,الفقه الشافعي,fiche,avis retenu chaféite
+prioritaires_25,الروض المربع,al-Buhuti,الفقه الحنبلي,nouveau,"principal, UQU, licence p. 86-173"
+prioritaires_25,زاد المستقنع,al-Hajjawi,الفقه الحنبلي,fiche,abrégé de l'école
+prioritaires_25,الإنصاف,al-Mardawi,الفقه الحنبلي,nouveau,"choix entre versions ; UQU, FIQH7008"
+prioritaires_25,الرسالة,Ibn Abi Zayd al-Qayrawani,الفقه المالكي,fiche,"abrégé court, enseigné au Maroc"
+prioritaires_25,مختصر خليل,Khalil ibn Ishaq,الفقه المالكي,nouveau,base du commentaire d'ad-Dardir
+prioritaires_25,الاستذكار,Ibn 'Abd al-Barr,شرح الحديث,nouveau,droit comparé malikite
+prioritaires_25,التمهيد,Ibn 'Abd al-Barr,شرح الحديث,nouveau,récits du Muwatta'
+prioritaires_25,عون المعبود,al-'Azimabadi,شرح الحديث,nouveau,jugements d'Abu Dawud (R10)
+prioritaires_25,تحفة الأحوذي,al-Mubarakfuri,شرح الحديث,nouveau,savants laissés anonymes par Tirmidhi
+prioritaires_25,شرح معاني الآثار,at-Tahawi,مختلف الحديث,nouveau,preuves hanafites
+prioritaires_25,نيل الأوطار,ash-Shawkani,أحاديث الأحكام,nouveau,avis nombreux avec preuves
+prioritaires_25,جامع العلوم والحكم,Ibn Rajab,شرح الحديث,nouveau,principes généraux
+prioritaires_25,تدريب الراوي,as-Suyuti,مصطلح الحديث,nouveau,"recoupe فتح المغيث ; UQU, QS2204"
+prioritaires_25,نصب الراية,az-Zayla'i,التخريج,nouveau,"UQU, master p. 9"
+prioritaires_25,أحكام القرآن,al-Jassas,التفسير,fiche,versets juridiques
+prioritaires_25,أسباب النزول,al-Wahidi,علوم القرآن,fiche,circonstances des versets
+prioritaires_25,الإتقان في علوم القرآن,as-Suyuti,علوم القرآن,nouveau,aucun livre de sciences du Coran (Q13)
+prioritaires_25,الأشباه والنظائر,as-Suyuti,القواعد الفقهية,fiche,"UQU, licence p. 219"
+prioritaires_25,القواعد,Ibn Rajab,القواعد الفقهية,nouveau,"UQU, licence p. 219"
+complementaires_50,عمدة القاري,al-'Ayni,شرح الحديث,nouveau,regard hanafite sur Bukhari
+complementaires_50,إرشاد الساري,al-Qastallani,شرح الحديث,nouveau,explication mot à mot
+complementaires_50,فتح الباري,Ibn Rajab,شرح الحديث,nouveau,incomplet par son auteur ; autre livre que celui d'Ibn Hajar
+complementaires_50,المفهم,Abu al-'Abbas al-Qurtubi,شرح الحديث,nouveau,regard malikite sur Muslim (R04)
+complementaires_50,شرح الموطأ,az-Zurqani,شرح الحديث,nouveau,commentaire suivi du Muwatta'
+complementaires_50,حاشية السندي على سنن النسائي,as-Sindi,شرح الحديث,nouveau,un des rares sur an-Nasa'i
+complementaires_50,فتح المنعم,Musa Shahin Lashin,شرح الحديث,nouveau,protégé
+complementaires_50,إحكام الأحكام,Ibn Daqiq al-'Id,أحاديث الأحكام,nouveau,"complémentaire, UQU"
+complementaires_50,طرح التثريب,al-'Iraqi,أحاديث الأحكام,nouveau,hadiths juridiques
+complementaires_50,فيض القدير,al-Munawi,شرح الحديث,nouveau,paroles courtes
+complementaires_50,تأويل مختلف الحديث,Ibn Qutayba,مختلف الحديث,nouveau,"principal, UQU, QS4218"
+complementaires_50,اختلاف الحديث,ash-Shafi'i,مختلف الحديث,nouveau,"complémentaire, UQU, QS4218"
+complementaires_50,الاعتبار,al-Hazimi,الناسخ والمنسوخ,nouveau,abrogation dans le hadith
+complementaires_50,علل الحديث,Ibn Abi Hatim,علل الحديث,nouveau,"pour lire un jugement, jamais pour juger"
+complementaires_50,العلل,ad-Daraqutni,علل الحديث,nouveau,même règle
+complementaires_50,الكفاية,al-Khatib al-Baghdadi,مصطلح الحديث,fiche,source ancienne
+complementaires_50,نزهة النظر,Ibn Hajar,مصطلح الحديث,nouveau,"explique la Nukhba, déjà présente"
+complementaires_50,البدر المنير,Ibn al-Mulaqqin,التخريج,nouveau,source du التلخيص
+complementaires_50,إرواء الغليل,al-Albani,التخريج,fiche,protégé
+complementaires_50,البيان والتعريف,Ibn Hamza,أسباب ورود الحديث,nouveau,aucun ouvrage dans cette discipline
+complementaires_50,تهذيب الكمال,al-Mizzi,علم الرجال,fiche,consultation
+complementaires_50,ميزان الاعتدال,adh-Dhahabi,الجرح والتعديل,fiche,consultation
+complementaires_50,الجرح والتعديل,Ibn Abi Hatim,الجرح والتعديل,nouveau,consultation
+complementaires_50,تهذيب التهذيب,Ibn Hajar,علم الرجال,nouveau,consultation
+complementaires_50,لسان الميزان,Ibn Hajar,الجرح والتعديل,nouveau,consultation
+complementaires_50,المستدرك,al-Hakim,متون الحديث,fiche,jugements discutés
+complementaires_50,السنن الكبرى,al-Bayhaqi,متون الحديث,fiche,hadiths juridiques
+complementaires_50,المصنف,Ibn Abi Shayba,متون الحديث,fiche,avis des Compagnons
+complementaires_50,المستصفى,al-Ghazali,أصول الفقه,nouveau,"UQU, master d'usul p. 40"
+complementaires_50,شرح تنقيح الفصول,al-Qarafi,أصول الفقه,nouveau,"UQU, master d'usul p. 9"
+complementaires_50,البحر المحيط,az-Zarkashi,أصول الفقه,nouveau,comparatif
+complementaires_50,أصول السرخسي,as-Sarakhsi,أصول الفقه,nouveau,"UQU, master d'usul p. 40"
+complementaires_50,قواعد الأحكام,al-'Izz ibn 'Abd as-Salam,مقاصد الشريعة,nouveau,finalités
+complementaires_50,مقاصد الشريعة الإسلامية,Ibn 'Ashur,مقاصد الشريعة,nouveau,"auteur du 20e siècle, droits à vérifier"
+complementaires_50,الفروق,al-Qarafi,القواعد الفقهية,nouveau,cas proches et différents
+complementaires_50,بدائع الصنائع,al-Kasani,الفقه الحنفي,nouveau,"UQU, doctorat p. 29"
+complementaires_50,تبيين الحقائق,az-Zayla'i (Fakhr ad-Din),الفقه الحنفي,nouveau,"UQU, master p. 16"
+complementaires_50,المدونة,Sahnun,الفقه المالكي,fiche,avis de Malik transmis
+complementaires_50,مواهب الجليل,al-Hattab,الفقه المالكي,nouveau,"UQU, licence p. 184"
+complementaires_50,التاج والإكليل,al-Mawwaq,الفقه المالكي,nouveau,rattache Khalil à ses sources
+complementaires_50,مغني المحتاج,ash-Shirbini,الفقه الشافعي,nouveau,"UQU, master p. 16"
+complementaires_50,روضة الطالبين,an-Nawawi,الفقه الشافعي,nouveau,"UQU, FIQH7008"
+complementaires_50,شرح منتهى الإرادات,al-Buhuti,الفقه الحنبلي,nouveau,"UQU, master p. 16"
+complementaires_50,تفسير الجلالين,al-Mahalli ; as-Suyuti,التفسير,fiche,court
+complementaires_50,أحكام القرآن,Ibn al-'Arabi,التفسير,nouveau,"UQU, licence p. 234-271 ; malikite"
+complementaires_50,البرهان في علوم القرآن,az-Zarkashi,علوم القرآن,nouveau,recoupe الإتقان
+complementaires_50,مناهل العرفان,az-Zurqani (20e siècle),علوم القرآن,nouveau,"traite de la traduction du Coran (Q13), à vérifier ; droits"
+complementaires_50,السيرة النبوية,Ibn Hisham,السيرة,fiche,récit de base
+complementaires_50,النهاية في غريب الحديث,Ibn al-Athir,غريب الحديث,nouveau,mots rares
+complementaires_50,الإشراف على مذاهب العلماء,Ibn al-Mundhir,علم الخلاف,nouveau,avis anciens

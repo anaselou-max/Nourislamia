@@ -1,0 +1,206 @@
+{
+ "note": "Couverture comptée dans les 47 livres. « explique_une_erreur » : lien relevé dans les réponses réelles, jamais déduit de l'absence seule. Jugement d'une IA, aucune relecture humaine.",
+ "disciplines": [
+  {
+   "discipline": "أصول الفقه",
+   "presents": "الرسالة ; الموافقات ; إعلام الموقعين",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "روضة الناظر ; المستصفى",
+   "reference_universitaire": "Umm al-Qura, licence p. 10-62 ; master p. 40",
+   "explique_une_erreur": "non : Q12, Q14, Q20 avaient déjà les règles, retirées par le contrôle",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "القواعد الفقهية",
+   "presents": "aucun ouvrage dédié",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "الأشباه والنظائر (fiche) ; قواعد ابن رجب",
+   "reference_universitaire": "Umm al-Qura, licence p. 219",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "مقاصد الشريعة",
+   "presents": "الموافقات",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "قواعد الأحكام",
+   "reference_universitaire": "Umm al-Qura, licence p. 79",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "مختلف الحديث",
+   "presents": "aucun ouvrage dédié ; زاد المعاد traite des cas",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "تأويل مختلف الحديث ; اختلاف الحديث",
+   "reference_universitaire": "Umm al-Qura, QS4218 p. 11",
+   "explique_une_erreur": "en partie : R12, mais la conciliation existe dans zadmaad 1:158",
+   "erreurs": [
+    "E018"
+   ],
+   "statut": "Cause probable"
+  },
+  {
+   "discipline": "مشكل الحديث",
+   "presents": "aucun",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "شرح مشكل الآثار",
+   "reference_universitaire": "Umm al-Qura, QS4218 p. 11",
+   "explique_une_erreur": "en partie : R12, même remarque",
+   "erreurs": [
+    "E018"
+   ],
+   "statut": "Cause probable"
+  },
+  {
+   "discipline": "أسباب ورود الحديث",
+   "presents": "aucun",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "البيان والتعريف (Ibn Hamza)",
+   "reference_universitaire": "information inconnue",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "الناسخ والمنسوخ",
+   "presents": "chapitres dans ibnsalah et risalashafii",
+   "accessible_ia": "en partie",
+   "fondamentaux_absents": "الاعتبار (al-Hazimi)",
+   "reference_universitaire": "information inconnue",
+   "explique_une_erreur": "non : Q06 avait la règle, retirée par le contrôle",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "الجرح والتعديل",
+   "presents": "une ligne par rapporteur : تقريب التهذيب",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "الجرح والتعديل ; ميزان الاعتدال (fiche)",
+   "reference_universitaire": "Umm al-Qura, master p. 95",
+   "explique_une_erreur": "non. L'IA ne doit jamais juger un rapporteur",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "علل الحديث",
+   "presents": "aucun",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "علل الدارقطني ; العلل لابن أبي حاتم",
+   "reference_universitaire": "Umm al-Qura, master p. 86",
+   "explique_une_erreur": "non. Même interdit",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "علم الرجال",
+   "presents": "تقريب التهذيب",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "تهذيب الكمال (fiche)",
+   "reference_universitaire": "Umm al-Qura, master p. 42",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "التخريج",
+   "presents": "numéros des recueils seulement",
+   "accessible_ia": "en partie",
+   "fondamentaux_absents": "المقاصد الحسنة ; نصب الراية ; التلخيص الحبير",
+   "reference_universitaire": "Umm al-Qura, QS3215 p. 9 ; master p. 9",
+   "explique_une_erreur": "oui : R07, aucune source ne juge la formule",
+   "erreurs": [
+    "E027"
+   ],
+   "statut": "Cause démontrée"
+  },
+  {
+   "discipline": "أصول التفسير",
+   "presents": "fatawa, tome 13 (introduction d'Ibn Taymiyya) ; préface d'Ibn Kathir absente",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "الإتقان ; البرهان",
+   "reference_universitaire": "information inconnue",
+   "explique_une_erreur": "en partie : Q13, règles de traduction",
+   "erreurs": [
+    "E079"
+   ],
+   "statut": "Cause probable"
+  },
+  {
+   "discipline": "أسباب النزول",
+   "presents": "ce qu'en rapportent les tafsirs",
+   "accessible_ia": "en partie",
+   "fondamentaux_absents": "أسباب النزول (fiche)",
+   "reference_universitaire": "aucun cours dédié lu",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "دلالات الألفاظ",
+   "presents": "chapitres dans risalashafii et muwafaqat",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "روضة الناظر",
+   "reference_universitaire": "Umm al-Qura, licence p. 10-62",
+   "explique_une_erreur": "non : Q14 a échoué par le contrôle",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "العام والخاص",
+   "presents": "risalashafii ; muwafaqat 3:274-287",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "روضة الناظر",
+   "reference_universitaire": "Umm al-Qura, licence p. 10-62",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "المطلق والمقيد",
+   "presents": "chapitres épars",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "روضة الناظر",
+   "reference_universitaire": "Umm al-Qura, licence p. 10-62",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "المجمل والمبين",
+   "presents": "chapitres épars",
+   "accessible_ia": "non",
+   "fondamentaux_absents": "روضة الناظر",
+   "reference_universitaire": "Umm al-Qura, licence p. 10-62",
+   "explique_une_erreur": "non",
+   "erreurs": [],
+   "statut": "Aucun lien trouvé"
+  },
+  {
+   "discipline": "الجمع والترجيح",
+   "presents": "bidayamujtahid par l'exemple ; muwafaqat 4:173",
+   "accessible_ia": "en partie",
+   "fondamentaux_absents": "الاعتبار ; شرح مشكل الآثار",
+   "reference_universitaire": "Umm al-Qura, QS4218 p. 11",
+   "explique_une_erreur": "non démontré",
+   "erreurs": [],
+   "statut": "Hypothèse"
+  },
+  {
+   "discipline": "مصطلح الحديث (hors des 18, ajouté)",
+   "presents": "نخبة الفكر ; ابن الصلاح",
+   "accessible_ia": "oui",
+   "fondamentaux_absents": "فتح المغيث ; تدريب الراوي",
+   "reference_universitaire": "Umm al-Qura, QS2204 p. 7",
+   "explique_une_erreur": "oui : R05, Q07, Q08",
+   "erreurs": [
+    "E025",
+    "E069"
+   ],
+   "statut": "Cause démontrée"
+  }
+ ]
+}

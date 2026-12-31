@@ -1,0 +1,382 @@
+{
+ "0. V3 figée, seuil .42": {
+  "reglage": {
+   "rappel@10": 0.654,
+   "précision@5": 0.375,
+   "MRR": 0.691,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 5.97,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.665,
+   "précision@5": 0.408,
+   "MRR": 0.705,
+   "preuves gardées": "61/89",
+   "autres pages dans les 10, par demande": 5.5,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "1/32"
+  }
+ },
+ "1. sans seuil": {
+  "reglage": {
+   "rappel@10": 0.706,
+   "précision@5": 0.358,
+   "MRR": 0.7,
+   "preuves gardées": "82/86",
+   "autres pages dans les 10, par demande": 7.879,
+   "hors sujet avec résultat": "13/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.72,
+   "précision@5": 0.325,
+   "MRR": 0.722,
+   "preuves gardées": "88/89",
+   "autres pages dans les 10, par demande": 7.875,
+   "hors sujet avec résultat": "12/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "2. seuil .36 partout": {
+  "reglage": {
+   "rappel@10": 0.696,
+   "précision@5": 0.377,
+   "MRR": 0.697,
+   "preuves gardées": "72/86",
+   "autres pages dans les 10, par demande": 6.727,
+   "hors sujet avec résultat": "1/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.692,
+   "précision@5": 0.365,
+   "MRR": 0.722,
+   "preuves gardées": "71/89",
+   "autres pages dans les 10, par demande": 6.438,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "3. seuil par discipline (.34 hadith, .42 droit)": {
+  "reglage": {
+   "rappel@10": 0.654,
+   "précision@5": 0.374,
+   "MRR": 0.691,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 6.152,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.665,
+   "précision@5": 0.361,
+   "MRR": 0.707,
+   "preuves gardées": "64/89",
+   "autres pages dans les 10, par demande": 6,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "1/32"
+  }
+ },
+ "4. pages voisines d’une page sûre (≥ .28 si une page ≥ .55 dans le chapitre)": {
+  "reglage": {
+   "rappel@10": 0.654,
+   "précision@5": 0.374,
+   "MRR": 0.694,
+   "preuves gardées": "70/86",
+   "autres pages dans les 10, par demande": 6.242,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.672,
+   "précision@5": 0.379,
+   "MRR": 0.705,
+   "preuves gardées": "64/89",
+   "autres pages dans les 10, par demande": 5.969,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "1/32"
+  }
+ },
+ "5. seconde recherche si rien (≥ .34, 3 pages, dites « faibles »)": {
+  "reglage": {
+   "rappel@10": 0.654,
+   "précision@5": 0.375,
+   "MRR": 0.691,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 5.97,
+   "hors sujet avec résultat": "1/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.68,
+   "précision@5": 0.429,
+   "MRR": 0.721,
+   "preuves gardées": "63/89",
+   "autres pages dans les 10, par demande": 5.531,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "6. particules collées (بلمس → لمس)": {
+  "reglage": {
+   "rappel@10": 0.654,
+   "précision@5": 0.381,
+   "MRR": 0.691,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 5.939,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.704,
+   "précision@5": 0.42,
+   "MRR": 0.737,
+   "preuves gardées": "65/89",
+   "autres pages dans les 10, par demande": 5.688,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "7. = 6 + familles de mots": {
+  "reglage": {
+   "rappel@10": 0.684,
+   "précision@5": 0.395,
+   "MRR": 0.699,
+   "preuves gardées": "70/86",
+   "autres pages dans les 10, par demande": 6,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.735,
+   "précision@5": 0.438,
+   "MRR": 0.734,
+   "preuves gardées": "76/89",
+   "autres pages dans les 10, par demande": 5.844,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "8. = 7 + pages voisines": {
+  "reglage": {
+   "rappel@10": 0.684,
+   "précision@5": 0.395,
+   "MRR": 0.701,
+   "preuves gardées": "73/86",
+   "autres pages dans les 10, par demande": 6.242,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "1/33"
+  },
+  "controle": {
+   "rappel@10": 0.745,
+   "précision@5": 0.403,
+   "MRR": 0.734,
+   "preuves gardées": "79/89",
+   "autres pages dans les 10, par demande": 6.438,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "e5-small, sans seuil": {
+  "reglage": {
+   "rappel@10": 0.444,
+   "précision@5": 0.182,
+   "MRR": 0.498,
+   "preuves gardées": "56/86",
+   "autres pages dans les 10, par demande": 8.758,
+   "hors sujet avec résultat": "13/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.316,
+   "précision@5": 0.188,
+   "MRR": 0.392,
+   "preuves gardées": "54/89",
+   "autres pages dans les 10, par demande": 8.844,
+   "hors sujet avec résultat": "12/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "e5-small, seuil 0.870 choisi sur le réglage": {
+  "reglage": {
+   "rappel@10": 0.162,
+   "précision@5": 0.187,
+   "MRR": 0.253,
+   "preuves gardées": "14/86",
+   "autres pages dans les 10, par demande": 1.848,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "17/33"
+  },
+  "controle": {
+   "rappel@10": 0.129,
+   "précision@5": 0.198,
+   "MRR": 0.23,
+   "preuves gardées": "16/89",
+   "autres pages dans les 10, par demande": 2.625,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "11/32"
+  }
+ },
+ "mots + e5-small (RRF), sans seuil": {
+  "reglage": {
+   "rappel@10": 0.678,
+   "précision@5": 0.333,
+   "MRR": 0.726,
+   "preuves gardées": "82/86",
+   "autres pages dans les 10, par demande": 7.939,
+   "hors sujet avec résultat": "13/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.549,
+   "précision@5": 0.319,
+   "MRR": 0.61,
+   "preuves gardées": "89/89",
+   "autres pages dans les 10, par demande": 8.156,
+   "hors sujet avec résultat": "12/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "mots + e5-small (RRF), gardé si mots ≥ .42 ou sens ≥ 0.870": {
+  "reglage": {
+   "rappel@10": 0.687,
+   "précision@5": 0.374,
+   "MRR": 0.748,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 6.273,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.585,
+   "précision@5": 0.394,
+   "MRR": 0.643,
+   "preuves gardées": "63/89",
+   "autres pages dans les 10, par demande": 6,
+   "hors sujet avec résultat": "2/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "stratégie 6 + e5-small (RRF), même filtre": {
+  "reglage": {
+   "rappel@10": 0.687,
+   "précision@5": 0.374,
+   "MRR": 0.748,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 6.273,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.616,
+   "précision@5": 0.399,
+   "MRR": 0.64,
+   "preuves gardées": "66/89",
+   "autres pages dans les 10, par demande": 6,
+   "hors sujet avec résultat": "2/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "e5-base, sans seuil": {
+  "reglage": {
+   "rappel@10": 0.423,
+   "précision@5": 0.2,
+   "MRR": 0.502,
+   "preuves gardées": "49/86",
+   "autres pages dans les 10, par demande": 8.697,
+   "hors sujet avec résultat": "13/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.376,
+   "précision@5": 0.169,
+   "MRR": 0.43,
+   "preuves gardées": "52/89",
+   "autres pages dans les 10, par demande": 8.906,
+   "hors sujet avec résultat": "12/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "e5-base, seuil 0.845 choisi sur le réglage": {
+  "reglage": {
+   "rappel@10": 0.156,
+   "précision@5": 0.216,
+   "MRR": 0.273,
+   "preuves gardées": "12/86",
+   "autres pages dans les 10, par demande": 0.879,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "17/33"
+  },
+  "controle": {
+   "rappel@10": 0.09,
+   "précision@5": 0.119,
+   "MRR": 0.18,
+   "preuves gardées": "13/89",
+   "autres pages dans les 10, par demande": 2.469,
+   "hors sujet avec résultat": "1/12",
+   "sans résultat à tort": "17/32"
+  }
+ },
+ "mots + e5-base (RRF), sans seuil": {
+  "reglage": {
+   "rappel@10": 0.641,
+   "précision@5": 0.297,
+   "MRR": 0.626,
+   "preuves gardées": "83/86",
+   "autres pages dans les 10, par demande": 8.152,
+   "hors sujet avec résultat": "13/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.671,
+   "précision@5": 0.3,
+   "MRR": 0.663,
+   "preuves gardées": "89/89",
+   "autres pages dans les 10, par demande": 8.063,
+   "hors sujet avec résultat": "12/12",
+   "sans résultat à tort": "0/32"
+  }
+ },
+ "mots + e5-base (RRF), gardé si mots ≥ .42 ou sens ≥ 0.845": {
+  "reglage": {
+   "rappel@10": 0.693,
+   "précision@5": 0.357,
+   "MRR": 0.69,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 6.03,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.634,
+   "précision@5": 0.344,
+   "MRR": 0.649,
+   "preuves gardées": "62/89",
+   "autres pages dans les 10, par demande": 6.188,
+   "hors sujet avec résultat": "2/12",
+   "sans résultat à tort": "1/32"
+  }
+ },
+ "stratégie 6 + e5-base (RRF), même filtre": {
+  "reglage": {
+   "rappel@10": 0.693,
+   "précision@5": 0.357,
+   "MRR": 0.69,
+   "preuves gardées": "67/86",
+   "autres pages dans les 10, par demande": 6.03,
+   "hors sujet avec résultat": "0/13",
+   "sans résultat à tort": "0/33"
+  },
+  "controle": {
+   "rappel@10": 0.673,
+   "précision@5": 0.38,
+   "MRR": 0.672,
+   "preuves gardées": "66/89",
+   "autres pages dans les 10, par demande": 6.188,
+   "hors sujet avec résultat": "2/12",
+   "sans résultat à tort": "0/32"
+  }
+ }
+}

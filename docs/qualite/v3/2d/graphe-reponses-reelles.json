@@ -1,0 +1,148 @@
+{
+ "note": "Réponses réelles des phases 2C et 2D. Une alerte n’est pas une faute prouvée.",
+ "premier_passage": [
+  {
+   "phase": "2C",
+   "id": "R04",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2C",
+   "id": "R07",
+   "phrases_reconnues": 1,
+   "conformes": 0,
+   "alertes": [
+    {
+     "phrase": "Il précise toutefois que si un auteur de référence juge la chaîne authentique sans signaler de défaut, il apparaît qu'il tient le hadith lui-même pour authentique ⁨(Muqaddimat Ibn as-Salah, 37)⁩ (nour",
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « le Paradis est sous les pieds des mères » dans le graphe",
+     "sujet": "formule:paradis-meres"
+    }
+   ]
+  },
+  {
+   "phase": "2C",
+   "id": "R10",
+   "phrases_reconnues": 3,
+   "conformes": 5,
+   "alertes": [
+    {
+     "phrase": "Ibn Rushd rapporte que, pour Malik et la majorité de ses disciples, le toucher impose les ablutions lorsqu'il s'accompagne de plaisir ou de la recherche du plaisir, avec ou sans obstacle, tandis que l",
+     "etat": "contredit",
+     "quoi": "« le toucher demande l'ablution s'il y a plaisir ou recherche du plaisir » est attribué à Malik, pas à Ibn Rushd",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-malik"
+    },
+    {
+     "phrase": "Ibn Rushd rapporte que, pour ach-Chafi'i et ses disciples, toucher une femme de la main sans rien qui sépare, ou l'embrasser, impose les ablutions, avec ou sans plaisir.",
+     "etat": "contredit",
+     "quoi": "« le toucher direct demande l'ablution, avec ou sans plaisir » est attribué à ash-Shafi'i, pas à Ibn Rushd",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-shafii"
+    }
+   ]
+  },
+  {
+   "phase": "2C",
+   "id": "R12",
+   "phrases_reconnues": 2,
+   "conformes": 3,
+   "alertes": [
+    {
+     "phrase": "Il rapporte aussi qu'Ibn Khuzayma disait ne pas connaître deux hadiths aux chaînes authentiques qui soient contradictoires, et demandait qu'on les lui apporte, le cas échéant, pour qu'il les concilie ",
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « 'Umar, 'Ali et 'Uthman buvaient debout » dans le graphe",
+     "sujet": "recit:compagnons-debout"
+    }
+   ]
+  },
+  {
+   "phase": "2D",
+   "id": "R04",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2D",
+   "id": "R10",
+   "phrases_reconnues": 2,
+   "conformes": 4,
+   "alertes": [
+    {
+     "phrase": "Il cite Abou Omar Ibn Abd al-Barr : les savants du Hedjaz ont jugé ce récit faible, ceux de Koufa l'ont authentifié, et Ibn Abd al-Barr lui-même penchait pour l'authentification [[p:bidayamujtahid:1:5",
+     "etat": "inconnu",
+     "quoi": "aucun degré donné par 'Umar ibn al-Khattab",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "phase": "2D",
+   "id": "R12",
+   "phrases_reconnues": 1,
+   "conformes": 3,
+   "alertes": []
+  }
+ ],
+ "apres_retouches": [
+  {
+   "phase": "2C",
+   "id": "R04",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2C",
+   "id": "R07",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2C",
+   "id": "R10",
+   "phrases_reconnues": 3,
+   "conformes": 2,
+   "alertes": [
+    {
+     "phrase": "Ce récit a été jugé faible par les savants du Hedjaz et authentique par ceux de Koufa, et Ibn 'Abd al-Barr penchait pour son authenticité.",
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « le Prophète ﷺ touchait 'A'isha pendant la prosternation » dans le graphe",
+     "sujet": "recit:prosternation"
+    }
+   ]
+  },
+  {
+   "phase": "2C",
+   "id": "R12",
+   "phrases_reconnues": 1,
+   "conformes": 3,
+   "alertes": []
+  },
+  {
+   "phase": "2D",
+   "id": "R04",
+   "phrases_reconnues": 0,
+   "conformes": 0,
+   "alertes": []
+  },
+  {
+   "phase": "2D",
+   "id": "R10",
+   "phrases_reconnues": 1,
+   "conformes": 1,
+   "alertes": []
+  },
+  {
+   "phase": "2D",
+   "id": "R12",
+   "phrases_reconnues": 1,
+   "conformes": 3,
+   "alertes": []
+  }
+ ]
+}

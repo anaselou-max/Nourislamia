@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Karanta a cikin littafin", "sansPreuve": "Ban sami madogarar da za a iya tantancewa ba ga wannan magana a cikin ɗakin karatu."},
+  "livre": {"lire": "Karanta a cikin littafin", "sansPreuve": "Ban sami madogarar da za a iya tantancewa ba ga wannan magana a cikin ɗakin karatu.", "points": "Ba a iya tabbatar da wasu bayanai a wannan amsa ba, don haka an cire su.", "incomplet": "Ba a iya tabbatar da wani bayani da ya shafi wannan batu ba, don haka an cire shi: abin da ya gabata yana iya zama bai cika ba.", "directe": "Ba a iya tabbatar da amsar kai tsaye ga wannan tambaya ba, don haka an cire ta: abin da ke biye bayanai kaɗan ne kawai.", "borne": "Rubutun da aka kawo ya kuma sanya wani sharaɗi ko iyaka da wannan jimla ba ta ambata ba: karanta wurin gaba ɗaya kafin ka yi aiki da shi.", "savant": "Wannan amsa tana taimaka wa fahimta ne; ba ta yanke hukunci a kan halin da kake ciki. Bayyana wa ƙwararren malami abin da ya faru."},
+ "etapes": {"analyse": "Nazarin tambayar", "sources": "Bincike a cikin majiyoyi", "preparation": "Shirya amsar", "verification": "Tantance madogara"},
  "new": "Sabuwar tattaunawa",
  "langL": "Harshe",
  "langChercher": "Nemo harshe",
@@ -555,6 +556,7 @@
   "total": "Sabis ɗin ya kai iyakarsa ta yau. Ku dawo gobe.",
   "long": "Tambayarku ta yi tsayi. Ku gajarta ta.",
   "panne": "Sabis ɗin ba ya aiki a yanzu. Ku sake gwadawa daga baya.",
+  "verification": "Ba a iya tantance amsar ba, don haka ba a nuna ta ba. Sake gwadawa nan da ɗan lokaci.",
   "pdfCompte": "Ku shiga don sauke PDF.",
   "pdfLimite": "An yi PDF da yawa a jere. Ku sake gwadawa daga baya.",
   "pdfPanne": "Babu PDF a yanzu.",

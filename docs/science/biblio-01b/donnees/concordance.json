@@ -1,0 +1,194 @@
+{
+ "concordance": {
+  "bukhari": {
+   "numéros portés par les deux": 7366,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 7037,
+   "  texte peu retrouvé": 316,
+   "  autre numéro chez nous": 13,
+   "decalages_les_plus_frequents": [
+    [
+     4,
+     6
+    ],
+    [
+     -6,
+     5
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "abudawud": {
+   "numéros portés par les deux": 5271,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 5257,
+   "  texte peu retrouvé": 11,
+   "  autre numéro chez nous": 3,
+   "decalages_les_plus_frequents": [
+    [
+     1,
+     2
+    ],
+    [
+     -2,
+     1
+    ]
+   ]
+  },
+  "tirmidhi": {
+   "numéros portés par les deux": 3933,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 3753,
+   "  texte peu retrouvé": 175,
+   "  autre numéro chez nous": 5,
+   "decalages_les_plus_frequents": [
+    [
+     -1,
+     3
+    ],
+    [
+     1224,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "nasai": {
+   "numéros portés par les deux": 5754,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 5736,
+   "  texte peu retrouvé": 18,
+   "decalages_les_plus_frequents": []
+  },
+  "ibnmajah": {
+   "numéros portés par les deux": 4325,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 4212,
+   "  texte peu retrouvé": 113,
+   "decalages_les_plus_frequents": []
+  },
+  "ahmad": {
+   "numéros portés par les deux": 26170,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 26,
+   "  texte peu retrouvé": 232,
+   "  autre numéro chez nous": 25912,
+   "decalages_les_plus_frequents": [
+    [
+     -527,
+     256
+    ],
+    [
+     -355,
+     191
+    ],
+    [
+     -257,
+     181
+    ],
+    [
+     -368,
+     178
+    ],
+    [
+     -427,
+     170
+    ]
+   ]
+  },
+  "darimi": {
+   "numéros portés par les deux": 3343,
+   "même texte sous le même numéro (moitié des suites de cinq mots)": 38,
+   "  texte peu retrouvé": 270,
+   "  autre numéro chez nous": 3035,
+   "decalages_les_plus_frequents": [
+    [
+     -170,
+     125
+    ],
+    [
+     -58,
+     90
+    ],
+    [
+     -4,
+     88
+    ],
+    [
+     -171,
+     81
+    ],
+    [
+     -151,
+     74
+    ]
+   ]
+  }
+ },
+ "muwatta": {
+  "part_du_texte_de_l_edition_retrouvee_%": 72.8,
+  "par_livre_%": {
+   "كتاب وقوت الصلاة": 86,
+   "كتاب الطهارة": 82,
+   "كتاب الصلاة": 79,
+   "كتاب الجمعة": 73,
+   "كتاب الصلاة في رمضان": 86,
+   "كتاب صلاة الليل": 88,
+   "كتاب صلاة الجماعة": 84,
+   "كتاب قصر الصلاة في السفر": 83,
+   "كتاب صلاة الخوف": 86,
+   "كتاب صلاة الكسوف": 93,
+   "كتاب الاستسقاء": 66,
+   "كتاب القبلة": 75,
+   "كتاب القرآن": 86,
+   "كتاب الجنائز": 86,
+   "كتاب الزكاة": 71,
+   "كتاب الصيام": 72,
+   "كتاب الاعتكاف": 68,
+   "كتاب الحج": 78,
+   "كتاب الجهاد": 72,
+   "كتاب النذور والأيمان": 71,
+   "كتاب الضحايا": 76,
+   "كتاب الذبائح": 83,
+   "كتاب الصيد": 69,
+   "كتاب العقيقة": 85,
+   "كتاب الفرائض": 45,
+   "كتاب النكاح": 79,
+   "كتاب الطلاق": 82,
+   "كتاب الرضاع": 87,
+   "كتاب البيوع": 70,
+   "كتاب القراض": 7,
+   "كتاب المساقاة": 96,
+   "كتاب كراء الأرض": 87,
+   "كتاب الشفعة": 95,
+   "كتاب الأقضية": 57,
+   "كتاب الوصية": 41,
+   "كتاب العتق والولاء": 74,
+   "كتاب المكاتب": 40,
+   "كتاب المدبر": 29,
+   "كتاب الحدود": 83,
+   "كتاب الأشربة": 85,
+   "كتاب العقول": 68,
+   "كتاب القسامة": 92,
+   "كتاب الجامع": 86,
+   "كتاب القدر": 87,
+   "كتاب حسن الخلق": 79,
+   "كتاب اللباس": 82,
+   "كتاب صفة النبي صلى الله عليه وسلم": 85,
+   "كتاب العين": 87,
+   "كتاب الله»": 79,
+   "كتاب الشعر": 82,
+   "كتاب الرؤيا": 87,
+   "كتاب السلام": 84,
+   "كتاب الاستئذان": 85,
+   "كتاب البيعة": 88,
+   "كتاب الكلام": 81,
+   "كتاب الصدقة": 89,
+   "كتاب دعوة المظلوم": 90
+  }
+ }
+}

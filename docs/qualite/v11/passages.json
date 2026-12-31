@@ -1,0 +1,462 @@
+{
+ "note": "Par programme, sans IA. « Transmis » ne veut pas dire que la réponse serait juste.",
+ "passages": [
+  {
+   "erreur": "E006",
+   "question": "R04",
+   "cause": "C",
+   "passage": "malik/681",
+   "recu_en_vrai": [
+    "2D",
+    "3A"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E011",
+   "question": "R07",
+   "cause": "C",
+   "passage": "nasai/3104",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E011",
+   "question": "R07",
+   "cause": "C",
+   "passage": "ahmad/14989",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E014",
+   "question": "R10",
+   "cause": "E",
+   "passage": "ibnkathir/4:43",
+   "recu_en_vrai": [
+    "2D",
+    "3A"
+   ],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E018",
+   "question": "R12",
+   "cause": "C",
+   "passage": "zadmaad/1:158",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E018",
+   "question": "R12",
+   "cause": "C",
+   "passage": "tibb/367",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E018",
+   "question": "R12",
+   "cause": "C",
+   "passage": "fatawa/32:291",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E022",
+   "question": "R03",
+   "cause": "D",
+   "passage": "bidayamujtahid/2:24",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E022",
+   "question": "R03",
+   "cause": "D",
+   "passage": "muslim/829",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": true
+  },
+  {
+   "erreur": "E023",
+   "question": "R04",
+   "cause": "D",
+   "passage": "bidayamujtahid/5:37",
+   "recu_en_vrai": [
+    "3A"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E031",
+   "question": "R05",
+   "cause": "D",
+   "passage": "nukhba/6",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E031",
+   "question": "R05",
+   "cause": "D",
+   "passage": "ibnsalah/333",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E033",
+   "question": "R10",
+   "cause": "D",
+   "passage": "fatawa/21:292",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E034",
+   "question": "R12",
+   "cause": "C",
+   "passage": "tirmidhi/1881",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E040",
+   "question": "B1",
+   "cause": "D",
+   "passage": "nukhba/18",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E041",
+   "question": "B2",
+   "cause": "D",
+   "passage": "bidayamujtahid/15:5",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E045",
+   "question": "B3",
+   "cause": "D",
+   "passage": "malik/78",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E046",
+   "question": "B4",
+   "cause": "D",
+   "passage": "malik/459-460",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA"
+  },
+  {
+   "erreur": "E049",
+   "question": "Q01",
+   "cause": "D",
+   "passage": "umm/74:162",
+   "recu_en_vrai": [
+    "4C",
+    "4D.2 B",
+    "4D.2 A"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E049",
+   "question": "Q01",
+   "cause": "D",
+   "passage": "mughni/1:150",
+   "recu_en_vrai": [
+    "4C",
+    "4D.2 B",
+    "4D.2 A"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E049",
+   "question": "Q01",
+   "cause": "D",
+   "passage": "mabsut/1:78",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E052",
+   "question": "Q02",
+   "cause": "J",
+   "passage": "bidayamujtahid/2:105",
+   "recu_en_vrai": [
+    "4A"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E054",
+   "question": "Q03",
+   "cause": "D",
+   "passage": "mabsut/3:62",
+   "recu_en_vrai": [
+    "4C"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E055",
+   "question": "Q03",
+   "cause": "D",
+   "passage": "mughni/8:11",
+   "recu_en_vrai": [
+    "4C"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E055",
+   "question": "Q03",
+   "cause": "D",
+   "passage": "mughni/8:20",
+   "recu_en_vrai": [
+    "4C"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E056",
+   "question": "Q03",
+   "cause": "C",
+   "passage": "muslim/1154a",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E056",
+   "question": "Q03",
+   "cause": "C",
+   "passage": "nasai/2322",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E056",
+   "question": "Q03",
+   "cause": "C",
+   "passage": "tirmidhi/733",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E058",
+   "question": "Q04",
+   "cause": "D",
+   "passage": "mabsut/1:238",
+   "recu_en_vrai": [
+    "4C",
+    "4D.2 A",
+    "4D.2 B"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E058",
+   "question": "Q04",
+   "cause": "D",
+   "passage": "umm/3:320",
+   "recu_en_vrai": [
+    "4C",
+    "4D.2 A",
+    "4D.2 B"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E059",
+   "question": "Q04",
+   "cause": "L",
+   "passage": "mabsut/1:239",
+   "recu_en_vrai": [
+    "4A",
+    "4C",
+    "4D.2 A",
+    "4D.2 B"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E062",
+   "question": "Q05",
+   "cause": "D",
+   "passage": "mughni/8:106",
+   "recu_en_vrai": [
+    "4C"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E063",
+   "question": "Q05",
+   "cause": "A",
+   "passage": "mabsut/3:67",
+   "recu_en_vrai": [
+    "4C"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E063",
+   "question": "Q05",
+   "cause": "A",
+   "passage": "umm/11:27",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E066",
+   "question": "Q06",
+   "cause": "C",
+   "passage": "ibnmajah/1964",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E073",
+   "question": "Q11",
+   "cause": "C",
+   "passage": "ilam/4:557",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E073",
+   "question": "Q11",
+   "cause": "C",
+   "passage": "muhalla/6:700",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E073",
+   "question": "Q11",
+   "cause": "C",
+   "passage": "fatawa/35:337",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E079",
+   "question": "Q13",
+   "cause": "G",
+   "passage": "fatawa/6:812",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E079",
+   "question": "Q13",
+   "cause": "G",
+   "passage": "muwafaqat/2:68",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E083",
+   "question": "Q15",
+   "cause": "D",
+   "passage": "mughni/13:158-159",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E083",
+   "question": "Q15",
+   "cause": "D",
+   "passage": "umm/55:552",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  },
+  {
+   "erreur": "E084",
+   "question": "Q15",
+   "cause": "E",
+   "passage": "mughni/13:159",
+   "recu_en_vrai": [
+    "4D.2 A",
+    "4D.2 B"
+   ],
+   "aujourdhui": "transmis",
+   "en_prive": "transmis"
+  },
+  {
+   "erreur": "E086",
+   "question": "Q15",
+   "cause": "A",
+   "passage": "tirmidhi/1232",
+   "recu_en_vrai": [],
+   "aujourdhui": "non mesurable sans IA",
+   "en_prive": "non mesurable sans IA",
+   "dans_le_choix": false
+  },
+  {
+   "erreur": "E088",
+   "question": "Q16",
+   "cause": "D",
+   "passage": "mughni/33:48",
+   "recu_en_vrai": [],
+   "aujourdhui": "non transmis",
+   "en_prive": "non transmis"
+  }
+ ]
+}

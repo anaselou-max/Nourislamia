@@ -57,7 +57,7 @@ export async function resoudre(blocs, l) {
 export const fixes = async l => (await resoudre(VERSETS_FIXES.map(ref => ({ k: 'v', ref })), l)).refs;
 
 // ── RECHERCHE ── BM25 sur l'arabe : le texte, puis le titre du chapitre où le savant l'a rangé
-function indexer(docs) {
+export function indexer(docs) {
   const inv = new Map(), longs = docs.map((d, i) => { let n = 0; for (const [t, poids] of d) for (const j of jetons(t)) { n += poids; let m = inv.get(j); if (!m) inv.set(j, m = new Map()); m.set(i, (m.get(i) || 0) + poids); } return n; }), moy = longs.reduce((a, b) => a + b, 0) / docs.length;
   return q => { const s = new Map(); for (const j of new Set(jetons(q))) { const m = inv.get(j); if (!m) continue; const idf = Math.log(1 + (docs.length - m.size + .5) / (m.size + .5)); for (const [i, f] of m) s.set(i, (s.get(i) || 0) + idf * f * 2.2 / (f + 1.2 * (.4 + .6 * longs[i] / moy))); } return s; };
 }
@@ -102,7 +102,7 @@ export function propre(p) {
   return { lang: p.lang, titre: p.titre.trim(), sujet: p.sujet, public: p.public, contexte: p.contexte, duree: p.duree, rythme: p.rythme, date: p.date, valide: !!p.valide, corps };
 }
 // Le nombre de mots de suite qui se lisent dans le Coran, écrits hors d'un repère : ils échapperaient au texte contrôlé
-const motsDuCoran = async x => suiteLue(x, (await coran()).plat);
+export const motsDuCoran = async x => suiteLue(x, (await coran()).plat);
 // ── LE CORAN DANS UN LIVRE ── rend chaque passage coranique cité, avec sa place dans le texte et son verset ; pres : le verset commenté, préféré si la formule se lit à plusieurs endroits
 const places = unefois(async () => { const { textes, debuts, plat } = await coran(), l = []; let n = 0; textes.forEach((t, i) => { if (debuts.includes(i)) n++; l.push(n); n += os(t[0]).length; }); return { plat, l }; });
 export async function coranDans(t, { pres = '', accolades = true } = {}) {
@@ -121,7 +121,8 @@ export async function coranDans(t, { pres = '', accolades = true } = {}) {
   }
   return trouves.sort((x, y) => x.a - y.a);
 }
-const parolesPlates = unefois(async () => (await recueil()).l.map(h => os(h.t)).join('|')), motsDuRecueil = async x => suiteLue(x, await parolesPlates());
+const parolesPlates = unefois(async () => (await recueil()).l.map(h => os(h.t)).join('|'));
+export const motsDuRecueil = async x => suiteLue(x, await parolesPlates());
 function suiteLue(x, plat) {
   let max = 0;
   for (const suite of x.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []) {

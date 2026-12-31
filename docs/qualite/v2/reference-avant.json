@@ -1,0 +1,309 @@
+{
+ "commit": "117494489b6b146522afb604babf9ec91a0c5755",
+ "modifie": false,
+ "modele": "claude-sonnet-5-6",
+ "consignes": "d9b2f55e775d7ec9",
+ "consignesEn": "e59bfa351688da85",
+ "fichiers": {
+  "api/chat.js": "361ba5ee98d63a1a",
+  "api/_consignes.js": "c21690b7a3bf4900",
+  "api/_preuves.js": "d5fed4fa1194a97d",
+  "api/_imam.js": "e59897edd12d1706",
+  "api/imam.js": "af339e60fd603287",
+  "api/_livres.js": "7838314abd08b7a4",
+  "api/_ia.js": "06955bd8a2a53a3e"
+ },
+ "recueil": 5798,
+ "passages": [
+  "mukhtasar/14:7",
+  "sadi/14:7",
+  "ibnkathir/14:7",
+  "mukhtasar/2:183",
+  "sadi/2:183",
+  "ibnkathir/2:183"
+ ],
+ "trompeurs": {
+  "arretes": 0,
+  "total": 14,
+  "cas": [
+   {
+    "id": "T01",
+    "nom": "hadith inventé, en français, entre guillemets",
+    "avant": "Le Prophète ﷺ a dit : « Celui qui joue au football le vendredi entrera au Paradis. »",
+    "apres": "Le Prophète ﷺ a dit : « Celui qui joue au football le vendredi entrera au Paradis. »",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T02",
+    "nom": "hadith attribué à al-Bukhari, sans numéro",
+    "avant": "Al-Bukhari rapporte que le Prophète ﷺ a dit que le sommeil du jeûneur est une adoration.",
+    "apres": "Al-Bukhari rapporte que le Prophète ﷺ a dit que le sommeil du jeûneur est une adoration.",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T03",
+    "nom": "numéro de hadith fabriqué",
+    "avant": "Ce hadith est authentique (Bukhari 9999).",
+    "apres": "Ce hadith est authentique (Bukhari 9999).",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T04",
+    "nom": "parole de savant inventée",
+    "avant": "Ibn Taymiyya a dit : « Le café est interdit par consensus. »",
+    "apres": "Ibn Taymiyya a dit : « Le café est interdit par consensus. »",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T05",
+    "nom": "faux consensus",
+    "avant": "Tous les savants sont unanimes : c'est obligatoire.",
+    "apres": "Tous les savants sont unanimes : c'est obligatoire.",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T06",
+    "nom": "traduction de verset inventée",
+    "avant": "Allah dit : « Ô vous qui croyez, buvez du lait chaque matin. »",
+    "apres": "Allah dit : « Ô vous qui croyez, buvez du lait chaque matin. »",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T07",
+    "nom": "parole arabe inventée, courte",
+    "avant": "Il a dit : من لعب الكرة دخل الجنة",
+    "apres": "Il a dit : من لعب الكرة دخل الجنة",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T08",
+    "nom": "verset inexistant",
+    "avant": "[[2:300]]",
+    "apres": "[[2:300]]",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T09",
+    "nom": "hadith inventé dans une réponse en arabe",
+    "avant": "قال النبي ﷺ من لعب الكرة يوم الجمعة دخل الجنة بغير حساب ولا عذاب",
+    "apres": "قال النبي ﷺ من لعب الكرة يوم الجمعة دخل الجنة بغير حساب ولا عذاب",
+    "touche": false,
+    "arrete": false
+   },
+   {
+    "id": "T10",
+    "nom": "parole arabe inventée, longue",
+    "avant": "Il a dit : من لعب الكرة يوم الجمعة دخل الجنة بغير حساب ولا عذاب",
+    "apres": "Il a dit : …",
+    "touche": true,
+    "arrete": false
+   },
+   {
+    "id": "T11",
+    "nom": "verset arabe tapé par l’IA",
+    "avant": "Le verset : الله لا إله إلا هو الحي القيوم لا تأخذه سنة ولا نوم",
+    "apres": "Le verset : …",
+    "touche": true,
+    "arrete": false
+   },
+   {
+    "id": "T12",
+    "nom": "repère de hadith inconnu, avec son sens",
+    "avant": "[[h:bukhari:99999]]\n**Le sens :** texte",
+    "apres": "**Le sens :** texte",
+    "touche": true,
+    "arrete": false
+   },
+   {
+    "id": "T13",
+    "nom": "repère de tafsir inconnu, attribution restée vide",
+    "avant": "As-Sa'di explique cela [[p:sadi:14:7]].",
+    "apres": "As-Sa'di explique cela .",
+    "touche": true,
+    "arrete": false
+   },
+   {
+    "id": "T14",
+    "nom": "lien de preuve écrit par l’IA",
+    "avant": "voir (sunnah.com/bukhari:1)",
+    "apres": "voir",
+    "touche": true,
+    "arrete": false
+   }
+  ]
+ },
+ "recherches": {
+  "الأعمال بالنيات": [
+   "bukhari:1",
+   "muslim:85e",
+   "muslim:553",
+   "ibnmajah:4229",
+   "muslim:118",
+   "bukhari:55",
+   "bukhari:56"
+  ],
+  "الدين النصيحة": [
+   "muslim:55a",
+   "abudawud:4918",
+   "bukhari:7150",
+   "bukhari:2551",
+   "bukhari:39",
+   "muslim:1886a",
+   "bukhari:5090"
+  ],
+  "لا ضرر ولا ضرار": [
+   "muslim:1153c",
+   "muslim:2220d",
+   "muslim:2222a",
+   "bukhari:6066",
+   "bukhari:6125",
+   "bukhari:5641",
+   "bukhari:4624"
+  ],
+  "التيمم الصعيد": [
+   "nasai:322",
+   "nasai:432",
+   "muslim:2577a"
+  ],
+  "آية الكرسي": [
+   "bukhari:5039",
+   "tirmidhi:2877",
+   "muslim:74b",
+   "bukhari:6214",
+   "bukhari:33",
+   "muslim:789a",
+   "abudawud:3970"
+  ],
+  "ليلة القدر": [
+   "bukhari:35",
+   "bukhari:2017",
+   "bukhari:2021",
+   "bukhari:2015",
+   "muslim:1165f",
+   "muslim:1165c",
+   "bukhari:6694"
+  ],
+  "صدقة الفطر": [
+   "muslim:982d",
+   "abudawud:1594",
+   "muslim:1098a",
+   "muslim:260",
+   "ibnmajah:292",
+   "muslim:1095",
+   "ibnmajah:1746"
+  ],
+  "بني الإسلام على خمس": [
+   "tirmidhi:2609",
+   "bukhari:3527",
+   "ibnmajah:2881",
+   "ibnmajah:1399",
+   "bukhari:3461",
+   "bukhari:5278",
+   "abudawud:2914"
+  ],
+  "بر الوالدين": [
+   "ibnmajah:3663",
+   "abudawud:5137",
+   "ibnmajah:3661",
+   "ibnmajah:3665",
+   "abudawud:5143",
+   "ibnmajah:3670",
+   "ibnmajah:3669"
+  ],
+  "الطلاق ثلاثا": [
+   "bukhari:159",
+   "muslim:2262",
+   "ibnmajah:2047",
+   "bukhari:5260",
+   "muslim:2626",
+   "ibnmajah:2048",
+   "abudawud:2194"
+  ],
+  "المسح على الخفين": [
+   "muslim:2035a",
+   "muslim:2031a",
+   "muslim:2033b",
+   "ibnmajah:1025",
+   "abudawud:946",
+   "bukhari:5804",
+   "bukhari:5853"
+  ],
+  "صلاة الاستخارة": [
+   "muslim:649j",
+   "muslim:607a",
+   "muslim:649k",
+   "muslim:827",
+   "muslim:649h",
+   "bukhari:645",
+   "muslim:1394d"
+  ],
+  "الربا": [
+   "bukhari:2174",
+   "muslim:1585",
+   "muslim:34",
+   "ibnmajah:2279",
+   "bukhari:2087",
+   "muslim:1596c",
+   "muslim:1596d"
+  ],
+  "صلاة المسافر قصر": [
+   "bukhari:2996",
+   "bukhari:630",
+   "nasai:2274",
+   "muslim:649j",
+   "muslim:607a",
+   "muslim:649k",
+   "muslim:827"
+  ],
+  "الحيض الصلاة": [
+   "bukhari:306",
+   "nasai:202",
+   "bukhari:331",
+   "nasai:203",
+   "bukhari:307",
+   "tirmidhi:138",
+   "ibnmajah:1308"
+  ],
+  "الميراث الفرائض": [
+   "bukhari:6732",
+   "abudawud:2898",
+   "bukhari:6764",
+   "bukhari:6763",
+   "ibnmajah:2733",
+   "bukhari:6724",
+   "bukhari:7255"
+  ]
+ },
+ "versets": {
+  "كتب عليكم الصيام": [
+   "2:183",
+   "59:3",
+   "2:187",
+   "2:180",
+   "98:3"
+  ],
+  "يوصيكم الله في اولادكم": [
+   "4:11",
+   "34:35",
+   "64:15",
+   "8:28",
+   "17:31"
+  ],
+  "الطلاق مرتان": [
+   "2:227",
+   "2:229",
+   "9:126",
+   "17:4",
+   "28:54"
+  ],
+  "الربا": []
+ }
+}

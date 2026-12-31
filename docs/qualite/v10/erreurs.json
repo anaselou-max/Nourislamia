@@ -1,0 +1,1652 @@
+{
+ "note": "Une ligne = un défaut visible dans une réponse réelle. Même question et même défaut dans plusieurs campagnes : une seule ligne. Relevé et causes : jugement d'une IA, aucune relecture humaine. * = reprise.",
+ "causes": {
+  "A": "ouvrage absent",
+  "B": "ouvrage présent mais incomplet",
+  "C": "ouvrage présent, inaccessible à l'IA",
+  "D": "passage présent, non retrouvé",
+  "E": "passage retrouvé, non transmis",
+  "F": "commentaire scientifique manquant",
+  "G": "ouvrage méthodologique manquant",
+  "H": "preuve contraire absente du dossier",
+  "I": "mauvaise compréhension linguistique",
+  "J": "erreur de raisonnement de l'IA",
+  "K": "erreur introduite par le vérificateur",
+  "L": "contexte insuffisant",
+  "M": "validation humaine nécessaire",
+  "N": "indéterminée",
+  "T": "défaut technique, hors de la liste demandée"
+ },
+ "erreurs": [
+  {
+   "id": "E001",
+   "questions": [
+    "R01",
+    "R04",
+    "R06",
+    "R09",
+    "R13"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "« pas de référence » collé sous des phrases qui n'en avaient pas besoin",
+   "type": "affichage",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E002",
+   "questions": [
+    "R02"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "exception du vendredi et durée de séjour absentes",
+   "type": "exception oubliée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid, chapitres du voyage : livre présent, fermé à l'IA",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E003",
+   "questions": [
+    "R02"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "mise en page abîmée",
+   "type": "affichage",
+   "cause_principale": "T",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E004",
+   "questions": [
+    "R03"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "conseil hésitant",
+   "type": "réponse partielle",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "probable",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E005",
+   "questions": [
+    "R04"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "répond en arabe classique à une question en darija",
+   "type": "interprétation",
+   "cause_principale": "I",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E006",
+   "questions": [
+    "R04"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "avis de Malik non lu",
+   "type": "divergence non identifiée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "malik 681 : livre présent, fermé à l'IA",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E007",
+   "questions": [
+    "R05"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "passage sur le siwak sans rapport avec la question",
+   "type": "hors sujet",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "recherche sans seuil",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E008",
+   "questions": [
+    "R05"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "réponse entière effacée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "majeure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E009",
+   "questions": [
+    "R05"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "livres de terminologie non lus",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "nukhba et ibnsalah : présents, fermés à l'IA",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E010",
+   "questions": [
+    "R07"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "réponse entière effacée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "majeure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E011",
+   "questions": [
+    "R07"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "récit voisin (nasai 3104, ahmad 14989) non accessible",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "nasai 3104 ; ahmad 14989",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E012",
+   "questions": [
+    "R09"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "Muwatta' non cherché",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "malik : présent, fermé à l'IA",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E013",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "divergence des écoles non lue",
+   "type": "divergence non identifiée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid : présent, fermé à l'IA",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E014",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "V2*"
+   ],
+   "defaut": "tafsir coupé avant la preuve",
+   "type": "preuve non retrouvée",
+   "cause_principale": "E",
+   "causes_secondaires": [
+    "L"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "ibnkathir 4:43 coupé à 1 500 caractères",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E015",
+   "questions": [
+    "R11"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "réponse entière effacée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "majeure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E016",
+   "questions": [
+    "R11"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "divergence du voyage non lue",
+   "type": "divergence non identifiée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid : présent, fermé à l'IA",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E017",
+   "questions": [
+    "R11"
+   ],
+   "campagnes": [
+    "V2*"
+   ],
+   "defaut": "« dont Malik » déduit, non lu",
+   "type": "mauvaise attribution",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E018",
+   "questions": [
+    "R12"
+   ],
+   "campagnes": [
+    "V2",
+    "2D"
+   ],
+   "defaut": "explications de la contradiction apparente non lues",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [
+    "F"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "zadmaad 1:158 ; tibb 367 ; fatawa 32:291 : présents, jamais reliés",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E019",
+   "questions": [
+    "R14"
+   ],
+   "campagnes": [
+    "V2"
+   ],
+   "defaut": "verset 16:43 mal placé",
+   "type": "affichage",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/essai-resultats.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E020",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "le degré d'un hadith passe à un autre après un retrait",
+   "type": "erreur critique",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "critique",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2c/04_CONTROLE_DES_AFFIRMATIONS.md",
+   "etat": "pas reproduite en 2D ni 3A"
+  },
+  {
+   "id": "E021",
+   "questions": [
+    "R12"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "« je ne l'ai pas trouvé » s'applique au mauvais récit après un retrait",
+   "type": "erreur critique",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "critique",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2c/04_CONTROLE_DES_AFFIRMATIONS.md",
+   "etat": "pas reproduite en 2D ni 3A"
+  },
+  {
+   "id": "E022",
+   "questions": [
+    "R03"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "passage utile et hadith non remontés",
+   "type": "preuve non retrouvée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid 2:24 ; muslim 829",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E023",
+   "questions": [
+    "R04"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "passage sur le rattrapage non remonté",
+   "type": "preuve non retrouvée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid 5:37",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E024",
+   "questions": [
+    "R04"
+   ],
+   "campagnes": [
+    "2C",
+    "2D"
+   ],
+   "defaut": "résumé final retiré ou abîmé",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2d/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E025",
+   "questions": [
+    "R05"
+   ],
+   "campagnes": [
+    "2C",
+    "2D"
+   ],
+   "defaut": "« authentique par renfort » : terme sans définition dans l'app",
+   "type": "question sans réponse",
+   "cause_principale": "G",
+   "causes_secondaires": [
+    "A"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "« الصحيح لغيره » et « الحسن لغيره » : 0 occurrence dans les 47 livres",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E026",
+   "questions": [
+    "R05"
+   ],
+   "campagnes": [
+    "2C",
+    "2D"
+   ],
+   "defaut": "définition juste retirée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2d/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E027",
+   "questions": [
+    "R07"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "aucun jugement de savant sur la formule répandue",
+   "type": "question sans réponse",
+   "cause_principale": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "« تحت أقدام الأمهات » : 0 occurrence dans les 47 livres",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E028",
+   "questions": [
+    "R13"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "différence de religion oubliée parmi les empêchements",
+   "type": "condition perdue",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "docs/science/phase-2c/01_RESULTATS_REELS_V3.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E029",
+   "questions": [
+    "R02",
+    "R14"
+   ],
+   "campagnes": [
+    "2C"
+   ],
+   "defaut": "réponse trop longue",
+   "type": "réponse partielle",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2c/01_RESULTATS_REELS_V3.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E030",
+   "questions": [
+    "R03"
+   ],
+   "campagnes": [
+    "2D"
+   ],
+   "defaut": "nuance perdue",
+   "type": "condition perdue",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2d/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E031",
+   "questions": [
+    "R05"
+   ],
+   "campagnes": [
+    "2D"
+   ],
+   "defaut": "définitions présentes non remontées",
+   "type": "preuve non retrouvée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "nukhba 6 ; ibnsalah 333",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E032",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "2D"
+   ],
+   "defaut": "nom d'al-Bukhari perdu",
+   "type": "mauvaise attribution",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-2d/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E033",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "2D"
+   ],
+   "defaut": "avis hanbalite non trouvé",
+   "type": "divergence non identifiée",
+   "cause_principale": "D",
+   "causes_secondaires": [
+    "C"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "fatawa 21:292 (non relié) ; mughni, livre de la purification, présent",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E034",
+   "questions": [
+    "R12"
+   ],
+   "campagnes": [
+    "2D"
+   ],
+   "defaut": "récit de Zamzam absent du recueil contrôlé",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [
+    "H"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "muslim et tirmidhi 1881 : dans la bibliothèque, hors du recueil donné à l'IA",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E035",
+   "questions": [
+    "R04"
+   ],
+   "campagnes": [
+    "3A"
+   ],
+   "defaut": "avis d'ash-Shafi'i et d'Abu Hanifa retiré à tort",
+   "type": "divergence non identifiée",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3a/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E036",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "3A"
+   ],
+   "defaut": "phrase de prudence mal rattachée",
+   "type": "réponse partielle",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "probable",
+   "element": "docs/science/phase-3a/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E037",
+   "questions": [
+    "R10"
+   ],
+   "campagnes": [
+    "3A"
+   ],
+   "defaut": "phrase d'Ibn Rushd perdue",
+   "type": "divergence non identifiée",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3a/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E038",
+   "questions": [
+    "R12"
+   ],
+   "campagnes": [
+    "3A"
+   ],
+   "defaut": "récits pourtant signalés refusés à tort",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3a/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E039",
+   "questions": [
+    "R12"
+   ],
+   "campagnes": [
+    "3A"
+   ],
+   "defaut": "phrase sans source",
+   "type": "réponse partielle",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3a/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E040",
+   "questions": [
+    "B1"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "définition non remontée",
+   "type": "preuve non retrouvée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "nukhba 18",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E041",
+   "questions": [
+    "B2"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "don pendant la dernière maladie non remonté",
+   "type": "condition perdue",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid 15:5",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E042",
+   "questions": [
+    "B2"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "frais funéraires sans référence",
+   "type": "réponse partielle",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3b/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E043",
+   "questions": [
+    "B2"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "plusieurs précisions demandées au lieu d'une",
+   "type": "réponse partielle",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3b/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E044",
+   "questions": [
+    "B3"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "argument chaféite retiré",
+   "type": "divergence non identifiée",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/science/phase-3b/README.md",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E045",
+   "questions": [
+    "B3"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "récit du Muwatta' non remonté",
+   "type": "preuve non retrouvée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "malik 78",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E046",
+   "questions": [
+    "B4"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "récits du Muwatta' non remontés",
+   "type": "preuve non retrouvée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "malik 459-460",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E047",
+   "questions": [
+    "B4"
+   ],
+   "campagnes": [
+    "3B"
+   ],
+   "defaut": "récit d'Ibn 'Umar hors du recueil contrôlé",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [
+    "H"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "recueils présents, hors du recueil donné à l'IA",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E048",
+   "questions": [
+    "Q01"
+   ],
+   "campagnes": [
+    "4A",
+    "4C"
+   ],
+   "defaut": "réponse directe retirée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json ; v8/notes.json",
+   "etat": "corrigé en 4C, non réessayé"
+  },
+  {
+   "id": "E049",
+   "questions": [
+    "Q01"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "position des écoles dite introuvable",
+   "type": "divergence non identifiée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "umm 74:162 ; mughni 1:150 ; mabsut 1:78",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E050",
+   "questions": [
+    "Q01"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "réserve sur l'école malikite retirée",
+   "type": "divergence non identifiée",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "corrigé en 4C, non réessayé"
+  },
+  {
+   "id": "E051",
+   "questions": [
+    "Q02"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "deux références d'al-Mabsut disparaissent",
+   "type": "affichage",
+   "cause_principale": "T",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E052",
+   "questions": [
+    "Q02"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "avis reçu mais non rapporté (inclinaison avant le rang)",
+   "type": "divergence non identifiée",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "bidayamujtahid 2:105 : dans le dossier reçu",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E053",
+   "questions": [
+    "Q02"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "avertissement utile retiré",
+   "type": "condition perdue",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E054",
+   "questions": [
+    "Q03"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "limite hanafite du milieu du jour absente",
+   "type": "erreur critique",
+   "cause_principale": "D",
+   "causes_secondaires": [
+    "K"
+   ],
+   "gravite": "critique",
+   "statut_cause": "démontrée",
+   "element": "mabsut 3:62",
+   "etat": "pas reproduite en 4C"
+  },
+  {
+   "id": "E055",
+   "questions": [
+    "Q03"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "position hanbalite dite non vérifiée",
+   "type": "divergence non identifiée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mughni 8:11 ; 8:20",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E056",
+   "questions": [
+    "Q03"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "hadith de 'A'isha absent",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [
+    "D"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "muslim 1154a ; nasai 2322 ; tirmidhi 733",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E057",
+   "questions": [
+    "Q03"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "« n'avoir rien mangé » non répété",
+   "type": "condition perdue",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E058",
+   "questions": [
+    "Q04"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "deux livres répondent au cas et ne remontent pas",
+   "type": "divergence non identifiée",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mabsut 1:238 ; umm 3:320",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E059",
+   "questions": [
+    "Q04"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "cas hanafite coupé entre deux passages",
+   "type": "preuve non retrouvée",
+   "cause_principale": "L",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mabsut 1:239 commence au milieu du cas de 1:238",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E060",
+   "questions": [
+    "Q04"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "réponse directe retirée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "corrigé en 4C, non réessayé"
+  },
+  {
+   "id": "E061",
+   "questions": [
+    "Q04"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "avis hanbalite sur le demi-tour non trouvé",
+   "type": "divergence non identifiée",
+   "cause_principale": "B",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "mughni : parties 3, 4 et 5 absentes, entre la purification et les funérailles",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E062",
+   "questions": [
+    "Q05"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "critère du danger de la maladie absent",
+   "type": "condition perdue",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mughni 8:106",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E063",
+   "questions": [
+    "Q05"
+   ],
+   "campagnes": [
+    "4A",
+    "4C"
+   ],
+   "defaut": "injections et inhalateurs : aucun texte contemporain",
+   "type": "question sans réponse",
+   "cause_principale": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "base ancienne seulement : mabsut 3:67 ; umm 11:27",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E064",
+   "questions": [
+    "Q06"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "déclaration du Prophète ﷺ retirée des moyens de connaître une abrogation",
+   "type": "condition perdue",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E065",
+   "questions": [
+    "Q06"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "phrase niant un accord prise pour un consensus",
+   "type": "interprétation",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E066",
+   "questions": [
+    "Q06"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "récit contraire de Maymuna non dit",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [
+    "H"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "ibnmajah 1964 : dans la bibliothèque",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E067",
+   "questions": [
+    "Q07"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "règle pratique et réponse directe retirées",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E068",
+   "questions": [
+    "Q07"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "attribution imprécise",
+   "type": "mauvaise attribution",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "probable",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E069",
+   "questions": [
+    "Q07",
+    "Q08"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "« très faible » et « bon par renfort » non définis",
+   "type": "question sans réponse",
+   "cause_principale": "G",
+   "causes_secondaires": [
+    "A"
+   ],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "aucune définition trouvée dans les 47 livres",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E070",
+   "questions": [
+    "Q08"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "déduction finale et titre retirés",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E071",
+   "questions": [
+    "Q09"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "trois citations exactes et le modèle demandé retirés",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E072",
+   "questions": [
+    "Q10"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "exemple un peu à côté",
+   "type": "hors sujet",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E073",
+   "questions": [
+    "Q11"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "repère Irak / Égypte dit introuvable",
+   "type": "preuve non retrouvée",
+   "cause_principale": "C",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "ilam 4:557 ; muhalla 6:700 ; fatawa 35:337 : présents, non reliés",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E074",
+   "questions": [
+    "Q11"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "quel avis l'école retient : sans règle générale",
+   "type": "question sans réponse",
+   "cause_principale": "A",
+   "causes_secondaires": [
+    "F"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "probable",
+   "element": "aucun livre chaféite postérieur à l'imam ; notices de majmu et minhaj sans texte",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E075",
+   "questions": [
+    "Q11"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "phrase juste sur le nouvel avis retirée",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E076",
+   "questions": [
+    "Q12"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "réponse directe et déclaration du Prophète ﷺ retirées",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E077",
+   "questions": [
+    "Q12"
+   ],
+   "campagnes": [
+    "2D",
+    "4C"
+   ],
+   "defaut": "correction payée puis jetée",
+   "type": "affichage",
+   "cause_principale": "T",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E078",
+   "questions": [
+    "Q13"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "« non », exemple et question utile retirés",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E079",
+   "questions": [
+    "Q13"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "règles propres à la traduction du Coran absentes",
+   "type": "question sans réponse",
+   "cause_principale": "G",
+   "causes_secondaires": [
+    "A"
+   ],
+   "gravite": "mineure",
+   "statut_cause": "probable",
+   "element": "éléments voisins : fatawa 6:812 ; muwafaqat 2:68",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E080",
+   "questions": [
+    "Q13"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "avertissement inutile sur une phrase exacte",
+   "type": "affichage",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E081",
+   "questions": [
+    "Q14"
+   ],
+   "campagnes": [
+    "4A",
+    "4C"
+   ],
+   "defaut": "réponse directe retirée ou remplacée par « je n'ai pas trouvé »",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "corrigé en 4C, non réessayé"
+  },
+  {
+   "id": "E082",
+   "questions": [
+    "Q15"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "six avis d'écoles supprimés d'un coup",
+   "type": "divergence non identifiée",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "résolu en 4C"
+  },
+  {
+   "id": "E083",
+   "questions": [
+    "Q15"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "revente avant possession non remontée",
+   "type": "condition perdue",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mughni 13:158-159 ; umm 55:552",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E084",
+   "questions": [
+    "Q15"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "passage le plus proche du cas trouvé mais laissé dehors",
+   "type": "preuve non retrouvée",
+   "cause_principale": "E",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mughni 13:159, faute de place",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E085",
+   "questions": [
+    "Q15"
+   ],
+   "campagnes": [
+    "4C"
+   ],
+   "defaut": "distinction d'ash-Shafi'i retirée",
+   "type": "divergence non identifiée",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v8/notes.json",
+   "etat": "refus maintenu au rejeu 4D.2 ; dit corrigé à tort en 4D.1"
+  },
+  {
+   "id": "E086",
+   "questions": [
+    "Q15"
+   ],
+   "campagnes": [
+    "4A",
+    "4C"
+   ],
+   "defaut": "vente en ligne avec expédition directe : aucun texte contemporain",
+   "type": "question sans réponse",
+   "cause_principale": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "base ancienne présente : tirmidhi 1232 ; bidayamujtahid",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E087",
+   "questions": [
+    "Q16"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "cas des sœurs retiré",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E088",
+   "questions": [
+    "Q16"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "parts dépassant le total : non dit",
+   "type": "condition perdue",
+   "cause_principale": "D",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "mughni 33:48",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E089",
+   "questions": [
+    "Q17"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "répond en français malgré la demande",
+   "type": "interprétation",
+   "cause_principale": "I",
+   "causes_secondaires": [
+    "J"
+   ],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "non réexaminé"
+  },
+  {
+   "id": "E090",
+   "questions": [
+    "Q18"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "noms des deux livres, exemples et réserve retirés",
+   "type": "réponse partielle",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E091",
+   "questions": [
+    "Q19"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "titre et constat honnête retirés",
+   "type": "affichage",
+   "cause_principale": "K",
+   "causes_secondaires": [],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "corrigé en 4B"
+  },
+  {
+   "id": "E092",
+   "questions": [
+    "Q19"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "aucun catalogue de manuscrits pour vérifier un titre",
+   "type": "question sans réponse",
+   "cause_principale": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "gravite": "mineure",
+   "statut_cause": "démontrée",
+   "element": "aucun catalogue dans les 75 ouvrages",
+   "etat": "toujours vrai"
+  },
+  {
+   "id": "E093",
+   "questions": [
+    "Q20"
+   ],
+   "campagnes": [
+    "4A"
+   ],
+   "defaut": "avis d'Abu Hanifa oublié alors qu'il est dans le passage reçu",
+   "type": "divergence non identifiée",
+   "cause_principale": "J",
+   "causes_secondaires": [],
+   "gravite": "partielle",
+   "statut_cause": "démontrée",
+   "element": "docs/qualite/v6/notes.json",
+   "etat": "non réexaminé"
+  }
+ ]
+}

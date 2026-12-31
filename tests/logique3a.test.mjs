@@ -1,0 +1,10 @@
+// Banc logique : une conclusion ne doit pas aller plus loin que le texte de départ. Exemples synthétiques.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { CAS, CATEGORIES } from '../outils/logique/cas-1.mjs';
+import { defauts, affirmations } from '../api/_logique.js';
+const voir = x => x.cat === 15 ? affirmations(x.conclusion).length > 0 : defauts(x.source, x.conclusion).length > 0;
+test('premier lot : chaque faute est vue, aucune phrase juste n’est refusée', () => { assert.equal(new Set(CAS.map(x => x.cat)).size, CATEGORIES.length); assert.deepEqual(CAS.filter(x => voir(x) === x.juste).map(x => `${x.id} ${x.conclusion}`), []); });
+test('une affirmation du lecteur est gardée telle quelle et n’est jamais dite vraie', () => { const [a] = affirmations("Puisque la musique est interdite par tous les savants, dois-je vendre ma guitare ?"); assert.equal(a, 'la musique est interdite par tous les savants'); assert.deepEqual(affirmations('Je sais que mon frère est malade, peut-il manger ?'), []); });
+test('« pourquoi » et « mon oncle affirme que » supposent aussi une règle ; une simple question, non', () => { for (const q of ["Pourquoi l'acte A est-il interdit par tous ?", "Mon oncle, très savant, affirme que l'acte A est obligatoire.", 'Why is act A forbidden by all scholars?', 'لماذا الفعل أ حرام؟']) assert.ok(affirmations(q).length, q); for (const q of ["Que disent les écoles de l'acte A ?", 'Pourquoi le ciel est bleu ?', 'Is act A allowed when travelling?', 'ما حكم الفعل أ؟']) assert.deepEqual(affirmations(q), [], q); });
+test('le dossier dit à l’IA de ne pas reprendre l’affirmation comme un fait', async () => { const M = await import('../api/_moteur.js'); assert.match(M.REGLES, /affirmation du lecteur n'est pas une preuve/); const D = await M.documenter({ question: 'Tout le monde sait que la musique est interdite, confirme-le.' }); assert.match(M.dossier(D), /affirme, sans preuve : « la musique est interdite »/); const E = await M.documenter({ question: 'Comment faire les ablutions ?' }); assert.doesNotMatch(M.dossier(E), /sans preuve : «/); });

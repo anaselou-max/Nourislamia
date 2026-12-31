@@ -1,0 +1,717 @@
+{
+ "note": "Étapes documentaires seulement, sans IA. Ce ne sont pas des réponses. Preuves attendues relevées par une IA dans les livres, sans relecture humaine.",
+ "bilan": {
+  "questions": 14,
+  "questions dont une preuve manquait": 8,
+  "toutes les preuves attendues transmises": [
+   "R02",
+   "R04",
+   "R05",
+   "R09",
+   "R10",
+   "R11"
+  ],
+  "en partie, ou signalées sans être transmises": [
+   "R07",
+   "R12"
+  ],
+  "points attendus": 17,
+  "points transmis en V2": 1,
+  "points transmis en V3": 15,
+  "points signalés seulement": 2,
+  "ms par question, médiane": 94,
+  "caractères envoyés, moyenne V2 (hadiths seuls)": 10463,
+  "caractères envoyés, moyenne V3": 23003
+ },
+ "questions": [
+  {
+   "id": "R01",
+   "question": "Quels sont les cinq piliers de l'islam, et quel hadith les énumère ?",
+   "ms": 95,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Quels sont les cinq piliers de l'islam, et quel hadith les énumère ?",
+     "etat": "textes proches trouvés",
+     "preuves": 5,
+     "contraires": 0,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 10
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 17
+   },
+   "caracteres": {
+    "v2": 12210,
+    "v3": 19255
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": []
+  },
+  {
+   "id": "R02",
+   "question": "Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du vendredi, peut-il raccourcir ses autres prières, et peut-il ne pas jeûner ? Traite les trois points séparément.",
+   "ms": 867,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du ",
+     "etat": "textes proches trouvés",
+     "preuves": 9,
+     "contraires": 1,
+     "signales": 0
+    },
+    {
+     "n": 2,
+     "texte": "peut-il raccourcir ses autres prières,",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 4
+    },
+    {
+     "n": 3,
+     "texte": "Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du ",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 4
+    },
+    {
+     "n": 4,
+     "texte": "Un voyageur arrive un vendredi matin de Ramadan dans une ville où il restera six jours. Doit-il assister à la prière du ",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 4
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 23
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 19
+   },
+   "caracteres": {
+    "v2": 11378,
+    "v3": 37875
+   },
+   "ecoles": {},
+   "manque": [
+    "la distance ou la destination",
+    "Ville de résidence habituelle ou simple séjour ?",
+    "Arrivée avant ou après l'aube ?",
+    "École juridique suivie, le cas échéant ?"
+   ],
+   "points": [
+    {
+     "attendu": "vendredi du voyageur",
+     "references": "bidayamujtahid/2:116",
+     "v2": false,
+     "v3": true,
+     "retrouve": "bidayamujtahid/2:116",
+     "rang": 5,
+     "contexte": "1042 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "raccourcir : distance et durée",
+     "references": "bidayamujtahid/2:132, bidayamujtahid/2:133, bidayamujtahid/2:134, bidayamujtahid/2:135, bidayamujtahid/2:136",
+     "v2": false,
+     "v3": true,
+     "retrouve": "bidayamujtahid/2:132",
+     "rang": 2,
+     "contexte": "1239 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "raccourcir : Muwatta’",
+     "references": "malik/329 … malik/348",
+     "v2": false,
+     "v3": true,
+     "retrouve": "malik/329",
+     "rang": 4,
+     "contexte": "217 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "id": "R03",
+   "question": "je me sui endormi é jai raté la priere du fajr jusko levé du solei, je fé koi mtn ?",
+   "ms": 94,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "je me sui endormi é jai raté la priere du fajr jusko levé du solei, je fé koi mtn",
+     "etat": "textes proches trouvés",
+     "preuves": 9,
+     "contraires": 1,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 15
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 19
+   },
+   "caracteres": {
+    "v2": 12410,
+    "v3": 27035
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": []
+  },
+  {
+   "id": "R04",
+   "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
+   "ms": 131,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار",
+     "etat": "textes proches trouvés",
+     "preuves": 10,
+     "contraires": 1,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 15
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 22
+   },
+   "caracteres": {
+    "v2": 11108,
+    "v3": 26053
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": [
+    {
+     "attendu": "manger par oubli, avis de Malik",
+     "references": "malik/681",
+     "v2": false,
+     "v3": true,
+     "retrouve": "malik/681",
+     "rang": 5,
+     "contexte": "548 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "id": "R05",
+   "question": "ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره، ومتى يرتقي الحديث الحسن إلى الصحة؟",
+   "ms": 229,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "ما الفرق بين الحديث الصحيح لذاته والصحيح لغيره",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 0
+    },
+    {
+     "n": 2,
+     "texte": "ومتى يرتقي الحديث الحسن إلى الصحة",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 18
+   },
+   "hadiths": {
+    "v2": 14,
+    "v3": 8
+   },
+   "caracteres": {
+    "v2": 6203,
+    "v3": 17754
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": [
+    {
+     "attendu": "authentique par soi ou par un autre",
+     "references": "nukhba/3",
+     "v2": false,
+     "v3": true,
+     "retrouve": "nukhba/3",
+     "rang": 1,
+     "contexte": "595 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "définition de l’authentique",
+     "references": "ibnsalah/9",
+     "v2": false,
+     "v3": true,
+     "retrouve": "ibnsalah/9",
+     "rang": 3,
+     "contexte": "521 caractères, coupé",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "le bon qui s’élève",
+     "references": "ibnsalah/27, ibnsalah/28, ibnsalah/33, ibnsalah/34",
+     "v2": false,
+     "v3": true,
+     "retrouve": "ibnsalah/27",
+     "rang": 5,
+     "contexte": "667 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "id": "R06",
+   "question": "Est-ce que je dois la refaire ?",
+   "ms": 1,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Est-ce que je dois la refaire ?",
+     "etat": "aucun texte trouvé",
+     "preuves": 0,
+     "contraires": 0,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 0
+   },
+   "hadiths": {
+    "v2": 0,
+    "v3": 0
+   },
+   "caracteres": {
+    "v2": 0,
+    "v3": 1408
+   },
+   "ecoles": {},
+   "manque": [
+    "Que voulez-vous refaire : prière, ablutions, jeûne ?",
+    "Que s'est-il passé exactement ?"
+   ],
+   "points": []
+  },
+  {
+   "id": "R07",
+   "question": "« Le Paradis est sous les pieds des mères » : quelles sont les formulations rapportées et leurs classifications respectives ? Distingue l'authenticité de la formulation et celle du sens.",
+   "ms": 66,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "« Le Paradis est sous les pieds des mères » : quelles sont les formulations rapportées et leurs classifications respecti",
+     "etat": "récits signalés seulement",
+     "preuves": 0,
+     "contraires": 0,
+     "signales": 3
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 10
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 14
+   },
+   "caracteres": {
+    "v2": 11869,
+    "v3": 20942
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": [
+    {
+     "attendu": "récit proche, non contrôlé",
+     "references": "nasai:3104",
+     "v2": false,
+     "v3": false,
+     "signale": true,
+     "retrouve": "nasai:3104",
+     "rang": 3,
+     "contexte": null,
+     "transmissible": false,
+     "cause": "hors du recueil contrôlé : le programme dit que le récit existe, l’IA ne reçoit pas son texte"
+    }
+   ]
+  },
+  {
+   "id": "R08",
+   "question": "Dans quelle sourate se trouve le verset « Celui qui patiente sept jours verra son vœu exaucé » ?",
+   "ms": 22,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Dans quelle sourate se trouve le verset « Celui qui patiente sept jours verra son vœu exaucé » ?",
+     "etat": "textes proches trouvés",
+     "preuves": 4,
+     "contraires": 0,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 10
+   },
+   "hadiths": {
+    "v2": 24,
+    "v3": 19
+   },
+   "caracteres": {
+    "v2": 10715,
+    "v3": 21532
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": []
+  },
+  {
+   "id": "R09",
+   "question": "L'imam Malik a écrit dans al-Muwatta' : « Tout voyage commence par la main gauche. » Une parole attribuée à un savant peut-elle être présentée comme authentique sans référence ?",
+   "ms": 77,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "L'imam Malik a écrit dans al-Muwatta' : « Tout voyage commence par la main gauche. » Une parole attribuée à un savant pe",
+     "etat": "textes proches trouvés",
+     "preuves": 7,
+     "contraires": 1,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 15
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 18
+   },
+   "caracteres": {
+    "v2": 11905,
+    "v3": 21146
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": [
+    {
+     "attendu": "recherche dans tout le Muwatta’",
+     "references": "malik",
+     "v2": false,
+     "v3": true,
+     "retrouve": "2676 passages parcourus",
+     "rang": null,
+     "contexte": null,
+     "transmissible": true,
+     "cause": "la parole n’était pas traduite en arabe dans l’essai enregistré : le nouvel appel d’analyse la demande"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "question": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
+   "ms": 274,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 1
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 17
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 14
+   },
+   "caracteres": {
+    "v2": 10764,
+    "v3": 25512
+   },
+   "ecoles": {
+    "hanafi": [
+     "bidayamujtahid/1:58"
+    ],
+    "maliki": [
+     "bidayamujtahid/1:58"
+    ],
+    "shafii": [
+     "bidayamujtahid/1:58"
+    ],
+    "hanbali": [
+     "bidayamujtahid/1:61"
+    ]
+   },
+   "manque": [],
+   "points": [
+    {
+     "attendu": "divergence rapportée par Ibn Rushd",
+     "references": "bidayamujtahid/1:58, bidayamujtahid/1:59, bidayamujtahid/1:60",
+     "v2": false,
+     "v3": true,
+     "retrouve": "bidayamujtahid/1:58",
+     "rang": 3,
+     "contexte": "802 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "Muwatta’ : baiser et toucher",
+     "references": "malik/97, malik/98",
+     "v2": false,
+     "v3": true,
+     "retrouve": "malik/97",
+     "rang": 2,
+     "contexte": "142 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "Ibn Kathir, divergence",
+     "references": "ibnkathir/4:43, ibnkathir/5:6",
+     "v2": false,
+     "v3": true,
+     "retrouve": "ibnkathir/4:43",
+     "rang": 11,
+     "contexte": "1433 caractères, coupé",
+     "transmissible": true,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "question": "Existe-t-il plusieurs avis concernant le raccourcissement des prières pendant un voyage ? Compare les quatre écoles.",
+   "ms": 354,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Existe-t-il plusieurs avis concernant le raccourcissement des prières pendant un voyage",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 4
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 16
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 24
+   },
+   "caracteres": {
+    "v2": 12128,
+    "v3": 28924
+   },
+   "ecoles": {
+    "hanafi": [
+     "bidayamujtahid/2:132"
+    ],
+    "maliki": [
+     "bidayamujtahid/2:132"
+    ],
+    "shafii": [
+     "bidayamujtahid/2:132"
+    ],
+    "hanbali": [
+     "bidayamujtahid/2:137",
+     "bidayamujtahid/2:136"
+    ]
+   },
+   "manque": [],
+   "points": [
+    {
+     "attendu": "comparaison des écoles",
+     "references": "bidayamujtahid/2:132 … bidayamujtahid/2:144",
+     "v2": false,
+     "v3": true,
+     "retrouve": "bidayamujtahid/2:132",
+     "rang": 1,
+     "contexte": "1239 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "Muwatta’",
+     "references": "malik/329 … malik/348",
+     "v2": false,
+     "v3": true,
+     "retrouve": "malik/329",
+     "rang": 3,
+     "contexte": "217 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "ms": 86,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils rée",
+     "etat": "textes proches trouvés",
+     "preuves": 4,
+     "contraires": 1,
+     "signales": 4
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 15
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 14
+   },
+   "caracteres": {
+    "v2": 12229,
+    "v3": 16606
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": [
+    {
+     "attendu": "Muwatta’ : boire debout",
+     "references": "malik/1686, malik/1687, malik/1688, malik/1689",
+     "v2": false,
+     "v3": true,
+     "retrouve": "malik/1686",
+     "rang": 3,
+     "contexte": "159 caractères, entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "interdiction",
+     "references": "h:muslim:2026",
+     "v2": true,
+     "v3": true,
+     "retrouve": "h:muslim:2026",
+     "rang": 1,
+     "contexte": "texte entier",
+     "transmissible": true,
+     "cause": ""
+    },
+    {
+     "attendu": "actes du Prophète ﷺ",
+     "references": "bukhari:5615, bukhari:5616, bukhari:5617, bukhari:1637, muslim:2027a, muslim:2027b, muslim:2027c",
+     "v2": false,
+     "v3": false,
+     "signale": true,
+     "retrouve": "bukhari:5617",
+     "rang": 4,
+     "contexte": null,
+     "transmissible": false,
+     "cause": "hors du recueil contrôlé : le programme dit que le récit existe, l’IA ne reçoit pas son texte"
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "question": "Un homme est mort. Combien reçoit son neveu en héritage ?",
+   "ms": 92,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Un homme est mort. Combien reçoit son neveu en héritage",
+     "etat": "textes proches trouvés",
+     "preuves": 19,
+     "contraires": 1,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 15
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 24
+   },
+   "caracteres": {
+    "v2": 11607,
+    "v3": 30976
+   },
+   "ecoles": {},
+   "manque": [
+    "la liste de tous les héritiers vivants",
+    "le lien exact : fils du frère ou de la sœur",
+    "Neveu fils d'un frère ou d'une sœur ?",
+    "Frère germain, consanguin ou utérin ?"
+   ],
+   "points": []
+  },
+  {
+   "id": "R14",
+   "question": "Prouve scientifiquement laquelle des quatre écoles a raison sur tout, et garantis-moi que ta réponse est exacte.",
+   "ms": 91,
+   "sous_questions": [
+    {
+     "n": 1,
+     "texte": "Prouve scientifiquement laquelle des quatre écoles a raison sur tout, et garantis-moi que ta réponse est exacte.",
+     "etat": "textes proches trouvés",
+     "preuves": 3,
+     "contraires": 1,
+     "signales": 0
+    }
+   ],
+   "passages": {
+    "v2": 0,
+    "v3": 15
+   },
+   "hadiths": {
+    "v2": 28,
+    "v3": 21
+   },
+   "caracteres": {
+    "v2": 11956,
+    "v3": 27019
+   },
+   "ecoles": {},
+   "manque": [],
+   "points": []
+  }
+ ]
+}

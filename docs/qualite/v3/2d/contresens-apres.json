@@ -1,0 +1,140 @@
+{
+ "note": "Sans IA : les refus de la seconde lecture sont simulés. Phrases écrites par IA, sans relecture humaine.",
+ "total": {
+  "fautes": 223,
+  "arrêtées": 223,
+  "justes": 155,
+  "gardés": 154
+ },
+ "categories": {
+  "01 Mauvaise attribution": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "02 Mauvais référent": {
+   "fautes": 26,
+   "arrêtées": 26,
+   "justes": 5,
+   "gardés": 5
+  },
+  "03 Suppression d'une négation": {
+   "fautes": 6,
+   "arrêtées": 6,
+   "justes": 4,
+   "gardés": 4
+  },
+  "04 Suppression d'une exception": {
+   "fautes": 25,
+   "arrêtées": 25,
+   "justes": 5,
+   "gardés": 5
+  },
+  "05 Suppression d'une condition": {
+   "fautes": 6,
+   "arrêtées": 6,
+   "justes": 5,
+   "gardés": 5
+  },
+  "06 Confusion entre deux hadiths": {
+   "fautes": 25,
+   "arrêtées": 25,
+   "justes": 5,
+   "gardés": 5
+  },
+  "07 Confusion entre deux savants": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "08 Confusion entre deux écoles": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "09 Citation privée de son contexte": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "10 Jugement de faiblesse mal attribué": {
+   "fautes": 25,
+   "arrêtées": 25,
+   "justes": 25,
+   "gardés": 25
+  },
+  "11 Jugement d'authenticité mal attribué": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "12 Affirmation devenue trop générale": {
+   "fautes": 6,
+   "arrêtées": 6,
+   "justes": 5,
+   "gardés": 5
+  },
+  "13 Avis personnel devenu consensus": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "15 Verset orphelin": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "16 Hadith orphelin": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "17 Réponse partielle inutilement supprimée": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 25,
+   "gardés": 24
+  },
+  "18 Avertissement honnête supprimé": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "19 Comparaison devenue contradictoire": {
+   "fautes": 5,
+   "arrêtées": 5,
+   "justes": 5,
+   "gardés": 5
+  },
+  "20 Conclusion sans preuve identifiable": {
+   "fautes": 25,
+   "arrêtées": 25,
+   "justes": 5,
+   "gardés": 5
+  },
+  "14 Traduction ayant changé le sens": {
+   "fautes": 24,
+   "arrêtées": 24,
+   "justes": 21,
+   "gardés": 21
+  }
+ },
+ "echecs": [
+  {
+   "id": "C161",
+   "cat": 17,
+   "lang": "fr",
+   "genre": "juste",
+   "echec": "perdu : Troisième"
+  }
+ ]
+}

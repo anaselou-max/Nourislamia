@@ -1,0 +1,457 @@
+{
+ "erreurs": {
+  "total": 93,
+  "causes": {
+   "A": {
+    "principale": 5,
+    "secondaire": 3,
+    "part": 5.4
+   },
+   "B": {
+    "principale": 1,
+    "secondaire": 0,
+    "part": 1.1
+   },
+   "C": {
+    "principale": 13,
+    "secondaire": 1,
+    "part": 14.0
+   },
+   "D": {
+    "principale": 16,
+    "secondaire": 1,
+    "part": 17.2
+   },
+   "E": {
+    "principale": 2,
+    "secondaire": 0,
+    "part": 2.2
+   },
+   "F": {
+    "principale": 0,
+    "secondaire": 2,
+    "part": 0.0
+   },
+   "G": {
+    "principale": 3,
+    "secondaire": 0,
+    "part": 3.2
+   },
+   "H": {
+    "principale": 0,
+    "secondaire": 3,
+    "part": 0.0
+   },
+   "I": {
+    "principale": 2,
+    "secondaire": 0,
+    "part": 2.2
+   },
+   "J": {
+    "principale": 13,
+    "secondaire": 1,
+    "part": 14.0
+   },
+   "K": {
+    "principale": 34,
+    "secondaire": 1,
+    "part": 36.6
+   },
+   "L": {
+    "principale": 1,
+    "secondaire": 1,
+    "part": 1.1
+   },
+   "M": {
+    "principale": 0,
+    "secondaire": 4,
+    "part": 0.0
+   },
+   "N": {
+    "principale": 0,
+    "secondaire": 0,
+    "part": 0.0
+   },
+   "T": {
+    "principale": 3,
+    "secondaire": 0,
+    "part": 3.2
+   }
+  },
+  "familles": {
+   "vérificateur": {
+    "n": 34,
+    "part": 36.6
+   },
+   "recherche et transmission": {
+    "n": 19,
+    "part": 20.4
+   },
+   "livre présent, fermé à l’IA": {
+    "n": 13,
+    "part": 14.0
+   },
+   "raisonnement et langue": {
+    "n": 15,
+    "part": 16.1
+   },
+   "absence documentaire réelle": {
+    "n": 9,
+    "part": 9.7
+   },
+   "technique ou indéterminée": {
+    "n": 3,
+    "part": 3.2
+   }
+  },
+  "plusieurs_causes": 17,
+  "chevauchements": {
+   "E+L": 1,
+   "C+F": 1,
+   "G+A": 3,
+   "A+M": 4,
+   "D+C": 1,
+   "C+H": 3,
+   "D+K": 1,
+   "C+D": 1,
+   "A+F": 1,
+   "I+J": 1
+  },
+  "statuts": {
+   "démontrée": 82,
+   "probable": 11
+  },
+  "gravites": {
+   "mineure": 27,
+   "partielle": 60,
+   "majeure": 3,
+   "critique": 3
+  },
+  "types": {
+   "affichage": 7,
+   "exception oubliée": 1,
+   "réponse partielle": 23,
+   "interprétation": 3,
+   "divergence non identifiée": 16,
+   "hors sujet": 2,
+   "preuve non retrouvée": 18,
+   "mauvaise attribution": 3,
+   "erreur critique": 3,
+   "question sans réponse": 8,
+   "condition perdue": 9
+  },
+  "par_campagne": {
+   "V2": {
+    "total": 19,
+    "familles": {
+     "vérificateur": 5,
+     "recherche et transmission": 2,
+     "livre présent, fermé à l’IA": 8,
+     "raisonnement et langue": 3,
+     "absence documentaire réelle": 0,
+     "technique ou indéterminée": 1
+    }
+   },
+   "2C": {
+    "total": 10,
+    "familles": {
+     "vérificateur": 4,
+     "recherche et transmission": 2,
+     "livre présent, fermé à l’IA": 0,
+     "raisonnement et langue": 2,
+     "absence documentaire réelle": 2,
+     "technique ou indéterminée": 0
+    }
+   },
+   "2D": {
+    "total": 10,
+    "familles": {
+     "vérificateur": 4,
+     "recherche et transmission": 2,
+     "livre présent, fermé à l’IA": 2,
+     "raisonnement et langue": 0,
+     "absence documentaire réelle": 1,
+     "technique ou indéterminée": 1
+    }
+   },
+   "3A": {
+    "total": 5,
+    "familles": {
+     "vérificateur": 3,
+     "recherche et transmission": 0,
+     "livre présent, fermé à l’IA": 0,
+     "raisonnement et langue": 2,
+     "absence documentaire réelle": 0,
+     "technique ou indéterminée": 0
+    }
+   },
+   "3B": {
+    "total": 8,
+    "familles": {
+     "vérificateur": 1,
+     "recherche et transmission": 4,
+     "livre présent, fermé à l’IA": 1,
+     "raisonnement et langue": 2,
+     "absence documentaire réelle": 0,
+     "technique ou indéterminée": 0
+    }
+   },
+   "4A": {
+    "total": 37,
+    "familles": {
+     "vérificateur": 15,
+     "recherche et transmission": 8,
+     "livre présent, fermé à l’IA": 2,
+     "raisonnement et langue": 5,
+     "absence documentaire réelle": 6,
+     "technique ou indéterminée": 1
+    }
+   },
+   "4C": {
+    "total": 13,
+    "familles": {
+     "vérificateur": 6,
+     "recherche et transmission": 1,
+     "livre présent, fermé à l’IA": 1,
+     "raisonnement et langue": 1,
+     "absence documentaire réelle": 3,
+     "technique ou indéterminée": 1
+    }
+   }
+  },
+  "non_mineures": {
+   "total": 66,
+   "familles": {
+    "vérificateur": 29,
+    "recherche et transmission": 16,
+    "livre présent, fermé à l’IA": 12,
+    "raisonnement et langue": 3,
+    "absence documentaire réelle": 6,
+    "technique ou indéterminée": 0
+   }
+  },
+  "critiques": {
+   "total": 3,
+   "familles": {
+    "vérificateur": 2,
+    "recherche et transmission": 1,
+    "livre présent, fermé à l’IA": 0,
+    "raisonnement et langue": 0,
+    "absence documentaire réelle": 0,
+    "technique ou indéterminée": 0
+   }
+  },
+  "sans_verificateur": {
+   "total": 59,
+   "familles": {
+    "vérificateur": 0,
+    "recherche et transmission": 19,
+    "livre présent, fermé à l’IA": 13,
+    "raisonnement et langue": 15,
+    "absence documentaire réelle": 9,
+    "technique ou indéterminée": 3
+   }
+  },
+  "toujours_vraies": {
+   "total": 16,
+   "familles": {
+    "vérificateur": 0,
+    "recherche et transmission": 0,
+    "livre présent, fermé à l’IA": 7,
+    "raisonnement et langue": 0,
+    "absence documentaire réelle": 9,
+    "technique ou indéterminée": 0
+   }
+  },
+  "manque_documentaire_cite": {
+   "n": 10,
+   "part": 10.8,
+   "ids": [
+    "E018",
+    "E025",
+    "E027",
+    "E061",
+    "E063",
+    "E069",
+    "E074",
+    "E079",
+    "E086",
+    "E092"
+   ]
+  },
+  "commentaire_de_hadith_possible": {
+   "n": 8,
+   "part": 8.6,
+   "ids": [
+    "E006",
+    "E013",
+    "E018",
+    "E034",
+    "E047",
+    "E056",
+    "E066",
+    "E083"
+   ]
+  }
+ },
+ "passages": {
+  "total": 174,
+  "classes": {
+   "G": 154,
+   "H": 16,
+   "I": 4
+  },
+  "bon_texte_deja_recu": 174,
+  "bon_texte_possede_non_relie": 174,
+  "question_avec_lacune_reelle": 79,
+  "regle_automatique": 119,
+  "causes_techniques": {
+   "verset ajouté par ressemblance": 30,
+   "mots communs, sujet non vérifié": 19,
+   "voisin ajouté d’office": 67,
+   "ressemblance faible (moins de 0,60)": 15,
+   "nombre imposé par livre (rang au-delà du troisième)": 11,
+   "livre nommé, tête de liste": 11,
+   "un seul mot, trop général": 20,
+   "recherche de limite": 1
+  }
+ },
+ "bibliotheque": {
+  "total": 75,
+  "etats": {
+   "complet": 30,
+   "incomplet": 16,
+   "intégralité non établie": 1,
+   "sans texte": 28
+  },
+  "relies_ia": [
+   "malik",
+   "sadi",
+   "ibnkathir",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "possedes_non_relies": 38,
+  "neuf_recueils": {
+   "bukhari": [
+    1186,
+    1687,
+    1695,
+    2357,
+    2360,
+    2384,
+    2417,
+    2516,
+    2556,
+    2584,
+    2608,
+    2667,
+    2670,
+    2677,
+    2696,
+    2725,
+    2789,
+    2800,
+    2878,
+    2895,
+    3187,
+    3723,
+    3741,
+    4454,
+    6826
+   ],
+   "muslim": [
+    1824,
+    2483
+   ],
+   "abudawud": [],
+   "tirmidhi": [
+    2089,
+    2521,
+    2535,
+    3273
+   ],
+   "nasai": [
+    512,
+    570
+   ],
+   "ibnmajah": [
+    1965,
+    2064,
+    2076,
+    2077,
+    2435
+   ],
+   "malik": [
+    28,
+    168,
+    294,
+    295,
+    687,
+    930,
+    954,
+    961,
+    1016,
+    1043,
+    1093,
+    1174,
+    1179,
+    1194,
+    1206,
+    1341,
+    1495,
+    1522,
+    1531,
+    1586,
+    1751
+   ],
+   "ahmad": [
+    14890,
+    15284,
+    15708,
+    15709,
+    16753,
+    16754,
+    16755,
+    16756,
+    16757,
+    16758,
+    16759,
+    16760,
+    16761,
+    16762,
+    16763,
+    16764,
+    16765,
+    16766,
+    16767,
+    16768,
+    16769,
+    16770,
+    16771,
+    16772,
+    19697
+   ],
+   "darimi": []
+  }
+ },
+ "dossiers": {
+  "cas": 15,
+  "references": 44,
+  "externes": 14,
+  "par_acces": {
+   "possédé, non relié à l’IA": 24,
+   "externe": 14,
+   "possédé et relié": 6
+  }
+ },
+ "plan": {
+  "nommes": 85,
+  "nouveaux": 67,
+  "total_apres": 142
+ }
+}

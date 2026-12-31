@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Soma kwenye kitabu", "sansPreuve": "Sikupata marejeo yanayoweza kuthibitishwa ya kauli hii katika maktaba."},
+  "livre": {"lire": "Soma kwenye kitabu", "sansPreuve": "Sikupata marejeo yanayoweza kuthibitishwa ya kauli hii katika maktaba.", "points": "Baadhi ya hoja katika jibu hili hazikuweza kuthibitishwa, hivyo zimeondolewa.", "incomplet": "Maelezo fulani yanayohusu jambo hili hayakuweza kuthibitishwa na yameondolewa: yaliyotangulia huenda hayajakamilika.", "directe": "Jibu la moja kwa moja la swali hili halikuweza kuthibitishwa na limeondolewa: yanayofuata yanatoa vipengele vichache tu.", "borne": "Maandishi yaliyonukuliwa pia yanaweka sharti au kikomo ambacho sentensi hii haikutaja: soma kifungu chote kabla ya kukitumia.", "savant": "Jibu hili linasaidia kuelewa; haliamui hali yako. Mweleze mwanachuoni mwenye sifa jinsi mambo yalivyo."},
+ "etapes": {"analyse": "Kuchambua swali", "sources": "Kutafuta katika vyanzo", "preparation": "Kuandaa jibu", "verification": "Kuhakiki marejeo"},
  "new": "Mazungumzo mapya",
  "langL": "Lugha",
  "langChercher": "Tafuta lugha",
@@ -555,6 +556,7 @@
   "total": "Huduma imefikia kikomo chake cha leo. Rudi kesho.",
   "long": "Swali lako ni refu mno. Lifupishe.",
   "panne": "Huduma haipatikani kwa sasa. Jaribu tena baadaye.",
+  "verification": "Jibu halikuweza kuthibitishwa, kwa hiyo halionyeshwi. Jaribu tena baada ya muda mfupi.",
   "pdfCompte": "Ingia ili kupakua PDF.",
   "pdfLimite": "PDF nyingi mno mfululizo. Jaribu tena baadaye.",
   "pdfPanne": "PDF haipatikani kwa sasa.",

@@ -1,0 +1,299 @@
+{
+ "motifs": {
+  "chaine": "chaîne non reconnue, ou qui ne finit pas par « le Prophète ﷺ a dit » (actes, approbations, paroles de Compagnons, récits, chaînes non découpées)",
+  "longueur": "texte de moins de 5 mots ou de plus de 95",
+  "melange": "texte qui porte encore des guillemets, une chaîne ou une remarque",
+  "suite": "un rapporteur ajoute quelque chose après le texte",
+  "commentaire": "commentaire du compilateur ou remarque glissée",
+  "degre_absent": "aucun degré d’al-Albani, ou aucun verdict « sahih » dans la base (deux Sahih)",
+  "degre_non_retenu": "al-Albani le juge faible, ou avec une formule non retenue",
+  "doute_autre": "un autre nom de la base le juge faible",
+  "numero": "numéro ou texte différent d’une base à l’autre",
+  "numero_double": "numéro double"
+ },
+ "recueils": [
+  {
+   "recueil": "bukhari",
+   "entrees_de_la_base": 7277,
+   "lisibles_dans_l_app": 7277,
+   "recueil_controle": 1182,
+   "reserves_a_l_imam": 76,
+   "reserve_perdue_mise_a_l_ecart_en_dev": 0,
+   "filtres_rejoues": 1171,
+   "ecartes_seulement_par_un_faux_nom": 0,
+   "premier_motif": {
+    "chaine": 5468,
+    "suite": 387,
+    "longueur": 146,
+    "melange": 82,
+    "commentaire": 15,
+    "numero_double": 8
+   },
+   "seul_motif": {
+    "chaine": 622,
+    "suite": 361,
+    "longueur": 70,
+    "melange": 48,
+    "commentaire": 15,
+    "numero_double": 8
+   },
+   "natures_signalees": {
+    "parole": 3273,
+    "acte": 1084,
+    "mention": 966,
+    "compagnon": 426,
+    "approbation": 72,
+    "description": 55
+   },
+   "transmissibles_production": 1106,
+   "transmissibles_dev": 1106,
+   "part_production_%": 15.2
+  },
+  {
+   "recueil": "muslim",
+   "entrees_de_la_base": 7368,
+   "lisibles_dans_l_app": 7368,
+   "recueil_controle": 1328,
+   "reserves_a_l_imam": 102,
+   "reserve_perdue_mise_a_l_ecart_en_dev": 0,
+   "filtres_rejoues": 1316,
+   "ecartes_seulement_par_un_faux_nom": 0,
+   "premier_motif": {
+    "chaine": 5477,
+    "suite": 305,
+    "longueur": 140,
+    "numero": 74,
+    "melange": 37,
+    "commentaire": 16,
+    "numero_double": 3
+   },
+   "seul_motif": {
+    "chaine": 480,
+    "suite": 289,
+    "longueur": 78,
+    "numero": 74,
+    "melange": 26,
+    "commentaire": 16,
+    "numero_double": 3
+   },
+   "natures_signalees": {
+    "parole": 3021,
+    "mention": 1011,
+    "acte": 850,
+    "compagnon": 334,
+    "approbation": 43,
+    "description": 20
+   },
+   "transmissibles_production": 1226,
+   "transmissibles_dev": 1226,
+   "part_production_%": 16.6
+  },
+  {
+   "recueil": "abudawud",
+   "entrees_de_la_base": 5276,
+   "lisibles_dans_l_app": 5276,
+   "recueil_controle": 638,
+   "reserves_a_l_imam": 36,
+   "reserve_perdue_mise_a_l_ecart_en_dev": 0,
+   "filtres_rejoues": 643,
+   "ecartes_seulement_par_un_faux_nom": 0,
+   "premier_motif": {
+    "chaine": 3942,
+    "suite": 297,
+    "degre_non_retenu": 135,
+    "longueur": 134,
+    "doute_autre": 70,
+    "melange": 43,
+    "commentaire": 10,
+    "degre_absent": 2
+   },
+   "seul_motif": {
+    "chaine": 260,
+    "suite": 182,
+    "degre_non_retenu": 135,
+    "doute_autre": 70,
+    "longueur": 54,
+    "melange": 17,
+    "commentaire": 6,
+    "degre_absent": 2
+   },
+   "natures_signalees": {
+    "parole": 2526,
+    "acte": 787,
+    "mention": 658,
+    "compagnon": 258,
+    "approbation": 49,
+    "description": 18
+   },
+   "transmissibles_production": 602,
+   "transmissibles_dev": 602,
+   "part_production_%": 11.4
+  },
+  {
+   "recueil": "tirmidhi",
+   "entrees_de_la_base": 4053,
+   "lisibles_dans_l_app": 4053,
+   "recueil_controle": 678,
+   "reserves_a_l_imam": 36,
+   "reserve_perdue_mise_a_l_ecart_en_dev": 6,
+   "filtres_rejoues": 680,
+   "ecartes_seulement_par_un_faux_nom": 1,
+   "premier_motif": {
+    "chaine": 2576,
+    "degre_non_retenu": 224,
+    "suite": 178,
+    "degre_absent": 139,
+    "longueur": 125,
+    "doute_autre": 103,
+    "melange": 17,
+    "commentaire": 11
+   },
+   "seul_motif": {
+    "degre_non_retenu": 224,
+    "chaine": 189,
+    "doute_autre": 103,
+    "suite": 95,
+    "longueur": 61,
+    "degre_absent": 21,
+    "commentaire": 5,
+    "melange": 4
+   },
+   "natures_signalees": {
+    "parole": 2213,
+    "acte": 492,
+    "mention": 403,
+    "compagnon": 101,
+    "approbation": 22,
+    "description": 14
+   },
+   "transmissibles_production": 642,
+   "transmissibles_dev": 636,
+   "part_production_%": 15.8
+  },
+  {
+   "recueil": "nasai",
+   "entrees_de_la_base": 5768,
+   "lisibles_dans_l_app": 5768,
+   "recueil_controle": 1074,
+   "reserves_a_l_imam": 83,
+   "reserve_perdue_mise_a_l_ecart_en_dev": 1,
+   "filtres_rejoues": 1074,
+   "ecartes_seulement_par_un_faux_nom": 0,
+   "premier_motif": {
+    "chaine": 4153,
+    "suite": 199,
+    "longueur": 179,
+    "degre_non_retenu": 73,
+    "doute_autre": 37,
+    "melange": 37,
+    "degre_absent": 10,
+    "commentaire": 6
+   },
+   "seul_motif": {
+    "chaine": 479,
+    "suite": 166,
+    "longueur": 128,
+    "degre_non_retenu": 73,
+    "doute_autre": 37,
+    "melange": 17,
+    "commentaire": 6,
+    "degre_absent": 4
+   },
+   "natures_signalees": {
+    "parole": 2483,
+    "acte": 950,
+    "mention": 757,
+    "compagnon": 209,
+    "approbation": 55,
+    "description": 23
+   },
+   "transmissibles_production": 991,
+   "transmissibles_dev": 990,
+   "part_production_%": 17.2
+  },
+  {
+   "recueil": "ibnmajah",
+   "entrees_de_la_base": 4345,
+   "lisibles_dans_l_app": 4345,
+   "recueil_controle": 898,
+   "reserves_a_l_imam": 44,
+   "reserve_perdue_mise_a_l_ecart_en_dev": 4,
+   "filtres_rejoues": 898,
+   "ecartes_seulement_par_un_faux_nom": 1,
+   "premier_motif": {
+    "chaine": 2536,
+    "degre_non_retenu": 317,
+    "longueur": 193,
+    "suite": 180,
+    "doute_autre": 162,
+    "melange": 37,
+    "commentaire": 15,
+    "degre_absent": 6,
+    "numero": 1
+   },
+   "seul_motif": {
+    "degre_non_retenu": 317,
+    "chaine": 272,
+    "doute_autre": 162,
+    "suite": 108,
+    "longueur": 93,
+    "melange": 21,
+    "commentaire": 10,
+    "degre_absent": 4,
+    "numero": 1
+   },
+   "natures_signalees": {
+    "parole": 2214,
+    "acte": 630,
+    "mention": 416,
+    "compagnon": 89,
+    "approbation": 30,
+    "description": 11
+   },
+   "transmissibles_production": 854,
+   "transmissibles_dev": 850,
+   "part_production_%": 19.7
+  }
+ ],
+ "total": {
+  "entrees_de_la_base": 34087,
+  "recueil_controle": 5798,
+  "reserves_a_l_imam": 377,
+  "transmissibles_production": 5421,
+  "transmissibles_dev": 5410,
+  "filtres_rejoues": 5782,
+  "ecartes_seulement_par_un_faux_nom": 2,
+  "premier_motif": {
+   "chaine": 24152,
+   "suite": 1546,
+   "longueur": 917,
+   "degre_non_retenu": 749,
+   "doute_autre": 372,
+   "melange": 253,
+   "degre_absent": 157,
+   "numero": 75,
+   "commentaire": 73,
+   "numero_double": 11
+  },
+  "seul_motif": {
+   "chaine": 2302,
+   "suite": 1201,
+   "degre_non_retenu": 749,
+   "longueur": 484,
+   "doute_autre": 372,
+   "melange": 133,
+   "numero": 75,
+   "commentaire": 58,
+   "degre_absent": 31,
+   "numero_double": 11
+  },
+  "natures_signalees": {
+   "parole": 15730,
+   "acte": 4793,
+   "mention": 4211,
+   "compagnon": 1417,
+   "approbation": 271,
+   "description": 141
+  }
+ }
+}

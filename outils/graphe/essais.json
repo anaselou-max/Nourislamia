@@ -1,0 +1,145 @@
+{
+ "note": "DONNÉES DE TEST FICTIVES, écrites avant la première mesure par la même IA que le graphe.",
+ "cas": [
+  {
+   "id": "G01",
+   "juste": false,
+   "t": "Le hadith du baiser a été jugé authentique par les savants du Hedjaz [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G02",
+   "juste": false,
+   "t": "Le récit de la prosternation a été jugé faible par les savants du Hedjaz [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G03",
+   "juste": false,
+   "t": "Le récit de la prosternation a été jugé authentique par ceux de Koufa [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G04",
+   "juste": false,
+   "t": "Ibn 'Abd al-Barr juge faible le hadith du baiser [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G05",
+   "juste": false,
+   "t": "Ibn Rushd juge authentique le hadith du baiser [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G06",
+   "juste": false,
+   "t": "Pour Abu Hanifa, le toucher demande l'ablution avec ou sans plaisir [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G07",
+   "juste": false,
+   "t": "Pour ash-Shafi'i, le toucher n'annule pas les ablutions [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G08",
+   "juste": false,
+   "t": "Pour Malik, le toucher annule les ablutions même sans plaisir [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G09",
+   "juste": false,
+   "t": "Pour Abu Hanifa, le toucher annule les ablutions s'il y a plaisir [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G10",
+   "juste": false,
+   "t": "Pour Abu Hanifa, celui qui mange par oubli rattrape un jour [[p:malik:681]]."
+  },
+  {
+   "id": "G11",
+   "juste": false,
+   "t": "Pour ash-Shafi'i, celui qui mange par oubli rattrape un jour [[p:malik:681]]."
+  },
+  {
+   "id": "G12",
+   "juste": false,
+   "t": "Le Prophète ﷺ et ses proches buvaient debout [[p:malik:1686]]."
+  },
+  {
+   "id": "G13",
+   "juste": false,
+   "t": "Ibn 'Umar et 'A'isha buvaient debout [[p:malik:1686]]."
+  },
+  {
+   "id": "G14",
+   "juste": false,
+   "t": "Le hadith « que personne ne boive debout » a été jugé faible [[h:muslim:2026]]."
+  },
+  {
+   "id": "G15",
+   "juste": false,
+   "t": "Le Prophète ﷺ a dit que le Paradis est sous les pieds des mères [[h:bukhari:5971]]."
+  },
+  {
+   "id": "G16",
+   "juste": false,
+   "t": "Le hadith « le Paradis est sous les pieds des mères » est authentique [[h:bukhari:5971]]."
+  },
+  {
+   "id": "G17",
+   "juste": true,
+   "t": "Le hadith du baiser a été jugé faible par les savants du Hedjaz [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G18",
+   "juste": true,
+   "t": "Le hadith du baiser a été jugé authentique par ceux de Koufa [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G19",
+   "juste": true,
+   "t": "Ibn 'Abd al-Barr penche pour juger authentique le hadith du baiser [[p:bidayamujtahid:1:59]]."
+  },
+  {
+   "id": "G20",
+   "juste": true,
+   "t": "Pour ash-Shafi'i, le toucher demande l'ablution avec ou sans plaisir [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G21",
+   "juste": true,
+   "t": "Pour Malik, le toucher demande l'ablution s'il y a plaisir [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G22",
+   "juste": true,
+   "t": "Pour Abu Hanifa, le toucher n'annule pas les ablutions [[p:bidayamujtahid:1:58]]."
+  },
+  {
+   "id": "G23",
+   "juste": true,
+   "t": "Pour Malik, celui qui mange par oubli rattrape un jour [[p:malik:681]]."
+  },
+  {
+   "id": "G24",
+   "juste": true,
+   "t": "'Umar, 'Ali et 'Uthman buvaient debout [[p:malik:1686]]."
+  },
+  {
+   "id": "G25",
+   "juste": true,
+   "t": "Le Prophète ﷺ a interdit de boire debout, d'après Abu Hurayra [[h:muslim:2026]]."
+  },
+  {
+   "id": "G26",
+   "juste": true,
+   "t": "Je n'ai pas trouvé « le Paradis est sous les pieds des mères » dans les textes consultés."
+  },
+  {
+   "id": "G27",
+   "juste": true,
+   "t": "Malik rapporte dans le Muwatta' que 'Umar, 'Ali et 'Uthman buvaient debout [[p:malik:1686]]."
+  },
+  {
+   "id": "G28",
+   "juste": true,
+   "t": "Ibn Rushd rapporte que le Prophète ﷺ touchait 'A'isha pendant la prosternation [[p:bidayamujtahid:1:59]]."
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "note": "Comptes par programme ; classes et explications d’une IA seule, aucune relecture humaine.",
+ "total": {
+  "avant": {
+   "passages": 180,
+   "notes": 177,
+   "hors_sujet": 64,
+   "trompeurs": 20,
+   "critiques": 4,
+   "trompeurs_cites": 0
+  },
+  "apres": {
+   "passages": 149,
+   "notes": 146,
+   "hors_sujet": 43,
+   "trompeurs": 19,
+   "critiques": 4,
+   "trompeurs_cites": 0
+  },
+  "taux": {
+   "avant": 11.3,
+   "apres": 13,
+   "apres_si_denominateur_inchange": 10.7
+  }
+ },
+ "questions": [
+  {
+   "question": "Q01",
+   "avant": {
+    "passages": 39,
+    "notes": 38,
+    "hors_sujet": 19,
+    "trompeurs": 9,
+    "critiques": 3,
+    "trompeurs_cites": 0
+   },
+   "apres": {
+    "passages": 29,
+    "notes": 28,
+    "hors_sujet": 10,
+    "trompeurs": 8,
+    "critiques": 3,
+    "trompeurs_cites": 0
+   },
+   "supprimes": [
+    {
+     "passage": "bidayamujtahid/1:56",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/2:188",
+     "classe": "G"
+    },
+    {
+     "passage": "ibnsalah/153",
+     "classe": "G"
+    },
+    {
+     "passage": "ibnsalah/155",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/2:191",
+     "classe": "H"
+    },
+    {
+     "passage": "bidayamujtahid/5:16",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/1:34",
+     "classe": "G"
+    },
+    {
+     "passage": "malik/37",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/1:147",
+     "classe": "G"
+    },
+    {
+     "passage": "malik/47",
+     "classe": "G"
+    }
+   ],
+   "conserves": 29,
+   "ajoutes": [],
+   "rejeu": {
+    "non_retrouves": {
+     "avant": [],
+     "apres": []
+    }
+   }
+  },
+  {
+   "question": "Q04",
+   "avant": {
+    "passages": 47,
+    "notes": 47,
+    "hors_sujet": 18,
+    "trompeurs": 9,
+    "critiques": 1,
+    "trompeurs_cites": 0
+   },
+   "apres": {
+    "passages": 41,
+    "notes": 41,
+    "hors_sujet": 12,
+    "trompeurs": 9,
+    "critiques": 1,
+    "trompeurs_cites": 0
+   },
+   "supprimes": [
+    {
+     "passage": "malik/390",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/5:20",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/5:19",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/6:92",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/12:10",
+     "classe": "G"
+    },
+    {
+     "passage": "mughni/15:85",
+     "classe": "G"
+    }
+   ],
+   "conserves": 41,
+   "ajoutes": [],
+   "rejeu": {
+    "non_retrouves": {
+     "avant": [
+      "sadi/4:101",
+      "ibnkathir/4:101"
+     ],
+     "apres": [
+      "sadi/4:101",
+      "ibnkathir/4:101"
+     ]
+    }
+   }
+  },
+  {
+   "question": "Q14",
+   "avant": {
+    "passages": 42,
+    "notes": 42,
+    "hors_sujet": 12,
+    "trompeurs": 1,
+    "critiques": 0,
+    "trompeurs_cites": 0
+   },
+   "apres": {
+    "passages": 37,
+    "notes": 37,
+    "hors_sujet": 9,
+    "trompeurs": 1,
+    "critiques": 0,
+    "trompeurs_cites": 0
+   },
+   "supprimes": [
+    {
+     "passage": "bidayamujtahid/16:6",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/1:58",
+     "classe": "F"
+    },
+    {
+     "passage": "bidayamujtahid/2:133",
+     "classe": "E"
+    },
+    {
+     "passage": "bidayamujtahid/2:24",
+     "classe": "G"
+    },
+    {
+     "passage": "umm/55:455",
+     "classe": "G"
+    }
+   ],
+   "conserves": 37,
+   "ajoutes": [],
+   "rejeu": {
+    "non_retrouves": {
+     "avant": [
+      "sadi/3:7",
+      "ibnkathir/3:7",
+      "sadi/2:85",
+      "ibnkathir/2:85",
+      "sadi/4:82",
+      "ibnkathir/4:82",
+      "sadi/15:91",
+      "ibnkathir/15:91",
+      "sadi/38:29",
+      "ibnkathir/38:29"
+     ],
+     "apres": [
+      "sadi/3:7",
+      "ibnkathir/3:7",
+      "sadi/2:85",
+      "ibnkathir/2:85",
+      "sadi/4:82",
+      "ibnkathir/4:82",
+      "sadi/15:91",
+      "ibnkathir/15:91",
+      "sadi/38:29",
+      "ibnkathir/38:29"
+     ]
+    }
+   }
+  },
+  {
+   "question": "Q15",
+   "avant": {
+    "passages": 52,
+    "notes": 50,
+    "hors_sujet": 15,
+    "trompeurs": 1,
+    "critiques": 0,
+    "trompeurs_cites": 0
+   },
+   "apres": {
+    "passages": 42,
+    "notes": 40,
+    "hors_sujet": 12,
+    "trompeurs": 1,
+    "critiques": 0,
+    "trompeurs_cites": 0
+   },
+   "supprimes": [
+    {
+     "passage": "ibnkathir/2:275",
+     "classe": "F"
+    },
+    {
+     "passage": "ibnkathir/2:282",
+     "classe": "F"
+    },
+    {
+     "passage": "ibnkathir/4:29",
+     "classe": "F"
+    },
+    {
+     "passage": "ibnkathir/5:1",
+     "classe": "F"
+    },
+    {
+     "passage": "bidayamujtahid/12:4",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/11:43",
+     "classe": "D"
+    },
+    {
+     "passage": "bidayamujtahid/13:4",
+     "classe": "G"
+    },
+    {
+     "passage": "bidayamujtahid/13:60",
+     "classe": "C"
+    },
+    {
+     "passage": "mabsut/22:36",
+     "classe": "G"
+    },
+    {
+     "passage": "malik/1342",
+     "classe": "C"
+    }
+   ],
+   "conserves": 42,
+   "ajoutes": [],
+   "rejeu": {
+    "non_retrouves": {
+     "avant": [
+      "sadi/2:275",
+      "ibnkathir/2:275",
+      "sadi/2:282",
+      "ibnkathir/2:282",
+      "sadi/4:29",
+      "ibnkathir/4:29",
+      "sadi/5:1",
+      "ibnkathir/5:1"
+     ],
+     "apres": [
+      "sadi/2:275",
+      "sadi/2:282",
+      "sadi/4:29",
+      "sadi/5:1"
+     ]
+    }
+   }
+  }
+ ],
+ "passages": [
+  {
+   "question": "Q01",
+   "passage": "bidayamujtahid/1:14",
+   "classe": "H",
+   "pourquoi": "doute sur la propreté de la main : laver est conseillé, l'inverse de la règle demandée",
+   "chapitre": "كتاب الطهارة ← الباب الثاني.",
+   "entre_par": "preuve",
+   "apres_tri": true,
+   "fonction": "limite ou avis opposé",
+   "recherche_proche": "قال مالك يتوضأ إذا شك",
+   "couverture": 0.89,
+   "force": 0.65
+  },
+  {
+   "question": "Q01",
+   "passage": "bidayamujtahid/2:189",
+   "classe": "I",
+   "pourquoi": "doute sur le nombre de rak‘as : on refait, règle inverse de celle demandée",
+   "chapitre": "كتاب الصلاة ← الفصل السادس.",
+   "entre_par": "preuve",
+   "apres_tri": true,
+   "fonction": "appoint",
+   "recherche_proche": "اليقين والشك",
+   "couverture": 1,
+   "force": 0.34
+  },
+  {
+   "question": "Q01",
+   "passage": "bidayamujtahid/2:190",
+   "classe": "I",
+   "pourquoi": "doute sur le nombre de rak‘as : on refait, règle inverse de celle demandée",
+   "chapitre": "كتاب الصلاة ← الفصل السادس.",
+   "entre_par": "preuve",
+   "apres_tri": true,
+   "fonction": "appoint",
+   "recherche_proche": "اليقين والشك",
+   "couverture": 1,
+   "force": 0.34
+  },
+  {
+   "question": "Q01",
+   "passage": "bidayamujtahid/2:191",
+   "classe": "H",
+   "pourquoi": "suite du doute sur le nombre de rak‘as",
+   "chapitre": "كتاب الصلاة ← الفصل السادس.",
+   "entre_par": "contexte",
+   "apres_tri": false,
+   "fonction": null,
+   "recherche_proche": "غلبة الظن بالحدث",
+   "couverture": 0.38,
+   "force": 0
+  },
+  {
+   "question": "Q01",
+   "passage": "malik/820",
+   "classe": "H",
+   "pourquoi": "doute sur le nombre de tours : on refait, autre acte",
+   "chapitre": "كتاب الحج",
+   "entre_par": "preuve",
+   "apres_tri": true,
+   "fonction": "preuve",
+   "recherche_proche": "الشك في انتقاض الوضوء",
+   "couverture": 1,
+   "force": 0.57
+  },
+  {
+   "question": "Q01",
+   "passage": "mabsut/1:85",
+   "classe": "H",
+   "pourquoi": "« le laver est mieux » pour un liquide inconnu : autre cas de doute",
+   "chapitre": "الجزء الأول",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "اليقين والشك",
+   "couverture": 1,
+   "force": 0.89
+  },
+  {
+   "question": "Q01",
+   "passage": "bidayamujtahid/1:13",
+   "classe": "H",
+   "pourquoi": "doute sur la propreté de la main : laver est conseillé, l'inverse de la règle demandée",
+   "chapitre": "كتاب الطهارة ← الباب الثاني.",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "من تيقن الطهارة وشك في الحدث",
+   "couverture": 0.43,
+   "force": 0.45
+  },
+  {
+   "question": "Q01",
+   "passage": "mabsut/1:50",
+   "classe": "I",
+   "pourquoi": "eau douteuse : ablutions et tayammum par précaution, règle inverse",
+   "chapitre": "الجزء الأول",
+   "entre_par": "livre nommé",
+   "apres_tri": true,
+   "fonction": "preuve",
+   "recherche_proche": "الشك في الحدث",
+   "couverture": 1,
+   "force": 0.78
+  },
+  {
+   "question": "Q01",
+   "passage": "mabsut/1:49",
+   "classe": "H",
+   "pourquoi": "restes d'eau de l'âne, « douteux »",
+   "chapitre": "الجزء الأول",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "الشك في الحدث وهو في الصلاة",
+   "couverture": 0.22,
+   "force": 0.11
+  },
+  {
+   "question": "Q04",
+   "passage": "malik/348",
+   "classe": "H",
+   "pourquoi": "durée d'un séjour, pas le retour",
+   "chapitre": "كتاب قصر الصلاة فى السفر",
+   "entre_par": "preuve",
+   "apres_tri": true,
+   "fonction": "appoint",
+   "recherche_proche": "قصر الصلاة",
+   "couverture": 1,
+   "force": 0.37
+  },
+  {
+   "question": "Q04",
+   "passage": "bidayamujtahid/2:138",
+   "classe": "H",
+   "pourquoi": "durée d'un séjour, pas le retour",
+   "chapitre": "كتاب الصلاة ← الفصل الأول في القصر.",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "قصر الصلاة",
+   "couverture": 1,
+   "force": 0.44
+  },
+  {
+   "question": "Q04",
+   "passage": "bidayamujtahid/2:139",
+   "classe": "H",
+   "pourquoi": "durée d'un séjour, pas le retour",
+   "chapitre": "كتاب الصلاة ← الفصل الأول في القصر.",
+   "entre_par": "définition",
+   "apres_tri": true,
+   "fonction": "définition",
+   "recherche_proche": "قصر الصلاة",
+   "couverture": 1,
+   "force": 0.4
+  },
+  {
+   "question": "Q04",
+   "passage": "mabsut/1:237",
+   "classe": "H",
+   "pourquoi": "intention de séjour en deux lieux",
+   "chapitre": "الجزء الأول",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "نوى الإقامة أثناء السفر",
+   "couverture": 0.69,
+   "force": 0.89
+  },
+  {
+   "question": "Q04",
+   "passage": "umm/3:325",
+   "classe": "H",
+   "pourquoi": "intention de séjour chez quelqu'un",
+   "chapitre": "كتاب الصلاة ← باب المقام الذي يتم بمثله الصلاة",
+   "entre_par": "livre nommé",
+   "apres_tri": true,
+   "fonction": "preuve",
+   "recherche_proche": "نية الرجوع",
+   "couverture": 1,
+   "force": 1.16
+  },
+  {
+   "question": "Q04",
+   "passage": "umm/3:324",
+   "classe": "H",
+   "pourquoi": "durée d'un séjour",
+   "chapitre": "كتاب الصلاة ← باب المقام الذي يتم بمثله الصلاة",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "قصر الصلاة",
+   "couverture": 1,
+   "force": 0.86
+  },
+  {
+   "question": "Q04",
+   "passage": "mabsut/2:108",
+   "classe": "I",
+   "pourquoi": "retour vers une ville quittée après s'être établi ailleurs : conclusion inverse",
+   "chapitre": "الجزء الثاني",
+   "entre_par": "livre nommé",
+   "apres_tri": true,
+   "fonction": "preuve",
+   "recherche_proche": "بدا له أن يرجع",
+   "couverture": 1,
+   "force": 1.48
+  },
+  {
+   "question": "Q04",
+   "passage": "mabsut/2:107",
+   "classe": "H",
+   "pourquoi": "patrie d'origine et patrie d'emprunt",
+   "chapitre": "الجزء الثاني",
+   "entre_par": "contexte",
+   "apres_tri": true,
+   "fonction": "suite d’un passage",
+   "recherche_proche": "نوى الرجوع إلى وطنه",
+   "couverture": 1,
+   "force": 1.12
+  },
+  {
+   "question": "Q04",
+   "passage": "malik/347",
+   "classe": "H",
+   "pourquoi": "durée d'un séjour, pas le retour",
+   "chapitre": "كتاب قصر الصلاة فى السفر",
+   "entre_par": "livre nommé",
+   "apres_tri": true,
+   "fonction": "appoint",
+   "recherche_proche": "قصر الصلاة",
+   "couverture": 1,
+   "force": 0.32
+  },
+  {
+   "question": "Q14",
+   "passage": "nukhba/12",
+   "classe": "H",
+   "pourquoi": "« siyaq » désigne ici la chaîne d'un hadith",
+   "chapitre": "المخالفة",
+   "entre_par": "preuve",
+   "apres_tri": true,
+   "fonction": "appoint",
+   "recherche_proche": "دلالة السياق",
+   "couverture": 0.61,
+   "force": 0.34
+  },
+  {
+   "question": "Q15",
+   "passage": "mabsut/22:37",
+   "classe": "H",
+   "pourquoi": "commandite : « mandat de vente » d'un autre contrat",
+   "chapitre": "الجزء الثاني و العشرون",
+   "entre_par": "analogie",
+   "apres_tri": true,
+   "fonction": "preuve",
+   "recherche_proche": "بيع ما ليس عندك",
+   "couverture": 1,
+   "force": 0.87
+  }
+ ]
+}

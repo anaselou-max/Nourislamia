@@ -1,0 +1,276 @@
+{
+ "note": "Plans payés en 3A, mis au format d'aujourd'hui par programme (discipline ajoutée à la main). Aucun appel.",
+ "plans": {
+  "R04": {
+   "question": "واش إلا كليت وأنا ناسي فرمضان خاصني نعاود داك النهار؟",
+   "plan": {
+    "recherches": [
+     "من نسي وهو صائم",
+     "أكل أو شرب ناسيا",
+     "فإنما أطعمه الله وسقاه",
+     "أفطر في رمضان ناسيا",
+     "لا قضاء عليه ولا كفارة",
+     "وضع عن أمتي الخطأ والنسيان"
+    ],
+    "references": [],
+    "versets": [
+     "2:286",
+     "33:5"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Celui qui mange par oubli pendant un jour de Ramadan doit-il rattraper ce jour ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "من أكل ناسيا في رمضان",
+       "قضاء الصائم الناسي",
+       "الأكل ناسيا عند المالكية"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "langue": "ar",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "من نسي وهو صائم",
+      "أكل أو شرب ناسيا",
+      "فإنما أطعمه الله وسقاه",
+      "أفطر في رمضان ناسيا"
+     ],
+     "sous_questions": [
+      {
+       "texte": "Celui qui mange par oubli pendant un jour de Ramadan doit-il rattraper ce jour ?",
+       "recherches": [
+        "من أكل ناسيا في رمضان",
+        "قضاء الصائم الناسي",
+        "الأكل ناسيا عند المالكية"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "R10": {
+   "question": "Tous les savants sont d'accord que toucher une femme annule les ablutions, n'est-ce pas ?",
+   "plan": {
+    "recherches": [
+     "يقبل بعض نسائه ولا يتوضأ",
+     "فالتمسته فوقعت يدي على قدميه",
+     "غمزني فقبضت رجلي",
+     "قبلة الرجل امرأته الوضوء",
+     "إذا مس أحدكم"
+    ],
+    "references": [],
+    "versets": [
+     "4:43",
+     "5:6"
+    ],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Les savants sont-ils unanimes sur l'annulation des ablutions par le fait de toucher une femme, et quels sont les avis des écoles ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "نقض الوضوء بلمس المرأة",
+       "مس المرأة بشهوة وبغير شهوة",
+       "اختلاف العلماء في الملامسة"
+      ]
+     },
+     {
+      "texte": "Que signifie « toucher les femmes » (lâmastum an-nisâ') dans le Coran ?",
+      "discipline": "tafsir",
+      "recherches": [
+       "أو لامستم النساء",
+       "الملامسة هي الجماع",
+       "اللمس باليد ينقض الوضوء"
+      ]
+     },
+     {
+      "texte": "Quelle est l'authenticité du hadith selon lequel le Prophète embrassait une épouse puis priait sans refaire ses ablutions ?",
+      "discipline": "mustalah",
+      "recherches": [
+       "قبل بعض نسائه ولم يتوضأ",
+       "حديث عروة عن عائشة القبلة",
+       "تضعيف حديث ترك الوضوء من القبلة"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "langue": "fr",
+     "intention": "connaître une règle",
+     "discipline": "fiqh",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "يقبل بعض نسائه ولا يتوضأ",
+      "فالتمسته فوقعت يدي على قدميه",
+      "غمزني فقبضت رجلي",
+      "قبلة الرجل امرأته الوضوء"
+     ],
+     "sous_questions": [
+      {
+       "texte": "Les savants sont-ils unanimes sur l'annulation des ablutions par le fait de toucher une femme, et quels sont les avis des écoles ?",
+       "recherches": [
+        "نقض الوضوء بلمس المرأة",
+        "مس المرأة بشهوة وبغير شهوة",
+        "اختلاف العلماء في الملامسة"
+       ]
+      },
+      {
+       "texte": "Que signifie « toucher les femmes » (lâmastum an-nisâ') dans le Coran ?",
+       "recherches": [
+        "أو لامستم النساء",
+        "الملامسة هي الجماع",
+        "اللمس باليد ينقض الوضوء"
+       ]
+      },
+      {
+       "texte": "Quelle est l'authenticité du hadith selon lequel le Prophète embrassait une épouse puis priait sans refaire ses ablutions ?",
+       "recherches": [
+        "قبل بعض نسائه ولم يتوضأ",
+        "حديث عروة عن عائشة القبلة",
+        "تضعيف حديث ترك الوضوء من القبلة"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "R12": {
+   "question": "Un hadith interdit de boire debout, un autre rapporte que le Prophète ﷺ a bu debout. Ces deux hadiths permettent-ils réellement de conclure à une contradiction ?",
+   "plan": {
+    "recherches": [
+     "نهى عن الشرب قائما",
+     "شرب من زمزم وهو قائم",
+     "لا يشربن أحد منكم قائما",
+     "زجر عن الشرب قائما",
+     "رأيت النبي شرب قائما",
+     "فمن نسي فليستقئ"
+    ],
+    "references": [],
+    "versets": [],
+    "sensible": "",
+    "precisions": [],
+    "difficile": true,
+    "sous_questions": [
+     {
+      "texte": "Quels hadiths interdisent de boire debout et lesquels rapportent que le Prophète a bu debout ?",
+      "discipline": "hadith",
+      "recherches": [
+       "النهي عن الشرب قائما",
+       "شرب النبي قائما من زمزم",
+       "الشرب من قربة قائما"
+      ]
+     },
+     {
+      "texte": "Comment la science du hadith traite-t-elle deux textes apparemment opposés (conciliation, abrogation, préférence) ?",
+      "discipline": "mustalah",
+      "recherches": [
+       "مختلف الحديث الجمع بين الحديثين",
+       "الناسخ والمنسوخ الشرب قائما",
+       "التعارض والترجيح بين الأحاديث"
+      ]
+     },
+     {
+      "texte": "Quel est le jugement des juristes sur le fait de boire debout ?",
+      "discipline": "fiqh",
+      "recherches": [
+       "حكم الشرب قائما",
+       "النهي للتنزيه لا للتحريم",
+       "الشرب قائما لبيان الجواز"
+      ]
+     }
+    ],
+    "citation_ar": "",
+    "etude": {
+     "langue": "fr",
+     "intention": "comparer des avis",
+     "discipline": "hadith",
+     "sous_discipline": "",
+     "situation": "",
+     "premisse": "",
+     "recent": false,
+     "concepts": [],
+     "faits": [],
+     "manquants": [],
+     "hypotheses": [],
+     "variantes": [],
+     "ouvrages": [],
+     "contraires": [],
+     "clarifier": "",
+     "retires": [],
+     "conditions": [],
+     "exceptions": [],
+     "expressions": [
+      "نهى عن الشرب قائما",
+      "شرب من زمزم وهو قائم",
+      "لا يشربن أحد منكم قائما",
+      "زجر عن الشرب قائما"
+     ],
+     "sous_questions": [
+      {
+       "texte": "Quels hadiths interdisent de boire debout et lesquels rapportent que le Prophète a bu debout ?",
+       "recherches": [
+        "النهي عن الشرب قائما",
+        "شرب النبي قائما من زمزم",
+        "الشرب من قربة قائما"
+       ]
+      },
+      {
+       "texte": "Comment la science du hadith traite-t-elle deux textes apparemment opposés (conciliation, abrogation, préférence) ?",
+       "recherches": [
+        "مختلف الحديث الجمع بين الحديثين",
+        "الناسخ والمنسوخ الشرب قائما",
+        "التعارض والترجيح بين الأحاديث"
+       ]
+      },
+      {
+       "texte": "Quel est le jugement des juristes sur le fait de boire debout ?",
+       "recherches": [
+        "حكم الشرب قائما",
+        "النهي للتنزيه لا للتحريم",
+        "الشرب قائما لبيان الجواز"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

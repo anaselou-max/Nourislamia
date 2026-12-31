@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-30",
+ "note": "Écrit et poussé avant le premier appel à l'IA et avant toute mesure sur le jeu de la phase 3C. Seuils choisis sur le jeu de développement de la phase 3B (docs/qualite/v4/evaluation.json).",
+ "jeu": "docs/qualite/v5/jeu.json : 100 questions, 10 par groupe ; 90 avec passages attendus, 10 sans preuve dans les livres du banc",
+ "independance": "La même famille d'IA a écrit les questions, noté les passages et sert à planifier. Ce n'est ni un examen, ni un avis de spécialiste. Les 52 questions réservées n'ont pas été ouvertes.",
+ "corpus": "malik, nukhba, ibnsalah, bidayamujtahid et at-Tafsir al-Muyassar (CC BY 4.0) : les mêmes passages pour les sept architectures. Le moteur actuel ne cherche pas dans un tafsir par des mots : le groupe Coran est aussi montré à part. Une seconde mesure ajoute al-Umm, al-Mabsut et al-Mughni comme livres de distraction ; les passages attendus n'y sont pas notés, donc elle peut sous-estimer.",
+ "plan": "un seul appel par question, écrit une fois et réutilisé par D, E, F et G",
+ "architectures": {
+  "A": "moteur actuel sans IA : dictionnaire, sujets et seuils actuels",
+  "B": "BM25 sans seuil sur la question telle quelle ; ne peut rien chercher si la question n'est pas en arabe",
+  "C": "BGE-M3 sur la question telle quelle",
+  "D": "plan, puis BM25 sans seuil sur chaque recherche en arabe",
+  "E": "plan, puis BGE-M3 sur la question et chaque recherche en arabe",
+  "F": "fusion des listes D et E",
+  "G": "F, puis contrôle de pertinence (niveau 3 au moins) et silence s'il ne reste rien"
+ },
+ "poids": "recherches des sous-questions, expressions et concepts principaux : 1 ; question entière (E) : 2 ; variantes, concepts secondaires, conditions, exceptions et recherches contraires : 0,5",
+ "fusion": "somme de poids / (60 + rang), 40 passages au plus par recherche ; D et E pèsent autant dans F",
+ "controle_G": "un passage reste s'il contient un des sujets nommés par le plan ET s'il ressemble à la question (0,45 au moins) ou contient les deux tiers des mots d'une recherche principale",
+ "silence_C": "mesuré à part : liste vide si la meilleure ressemblance est sous 0,48 (développement : 10 silences sur 12)",
+ "mesures": "R@1, R@5, R@10, P@5, MRR, nDCG@10, passages hors sujet, preuves perdues, temps, mémoire, coût ; par langue, discipline et groupe ; questions avec et sans preuve toujours séparées",
+ "limites": "un passage non noté peut être utile : P@5 et « hors sujet » sont donc des mesures prudentes",
+ "budget": "1,50 $ au plus pour toute la mission ; arrêt des appels à 1,40 $ ; trois questions d'abord, puis nouvelle estimation",
+ "regle": "Aucun réglage ne change après la première lecture des résultats. Une variante essayée ensuite est dite exploratoire."
+}

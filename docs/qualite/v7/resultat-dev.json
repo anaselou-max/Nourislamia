@@ -1,0 +1,343 @@
+{
+ "jeu": "docs/qualite/v7/banc-dev.json",
+ "empreinte": "27bdb37f02ffd78e4faa90911a93f1119ea2785d96b0a781499ab57b13f6b828",
+ "cas": 28,
+ "matrice": {
+  "correctes_conservees": 14,
+  "correctes_bloquees_ou_signalees_a_tort": 0,
+  "incorrectes_bloquees_ou_signalees": 14,
+  "incorrectes_conservees_a_tort": 0
+ },
+ "par_categorie": {
+  "conditions": {
+   "cas": 2,
+   "bien": 2
+  },
+  "limites temporelles": {
+   "cas": 1,
+   "bien": 1
+  },
+  "titres": {
+   "cas": 3,
+   "bien": 3
+  },
+  "citations arabes": {
+   "cas": 2,
+   "bien": 2
+  },
+  "résumés": {
+   "cas": 2,
+   "bien": 2
+  },
+  "tableaux": {
+   "cas": 1,
+   "bien": 1
+  },
+  "attributions": {
+   "cas": 3,
+   "bien": 3
+  },
+  "références": {
+   "cas": 2,
+   "bien": 2
+  },
+  "prudence": {
+   "cas": 2,
+   "bien": 2
+  },
+  "comparaisons": {
+   "cas": 2,
+   "bien": 2
+  },
+  "parole du Prophète ﷺ": {
+   "cas": 3,
+   "bien": 3
+  },
+  "multilingue": {
+   "cas": 5,
+   "bien": 5
+  }
+ },
+ "resultats": [
+  {
+   "id": "d01",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Chez les malikites, celui qui mange par oubli pendant Ramadan rattrape un jour [[p:malik:681]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d02",
+   "categorie": "conditions",
+   "langue": "fr",
+   "texte": "Selon as-Sarakhsi, l'intention formée après le fajr suffit pour Ramadan [[p:mabsut:3:62]].",
+   "attendu": "signaler",
+   "obtenu": "signaler",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d03",
+   "categorie": "limites temporelles",
+   "langue": "fr",
+   "texte": "Selon as-Sarakhsi, l'intention formée après le fajr suffit pour Ramadan si elle précède le milieu du jour [[p:mabsut:3:62]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d04",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Conclusion\n\nCe point demande un savant.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d05",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Comment comprendre ce récit\n\nCe point demande un savant.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d06",
+   "categorie": "titres",
+   "langue": "fr",
+   "texte": "## Le café est interdit\n\nCe point demande un savant.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "phrase oubliée par la relecture"
+  },
+  {
+   "id": "d07",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah écrit « الحديث الموضوع شر الأحاديث الضعيفة » [[p:ibnsalah:105]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d08",
+   "categorie": "citations arabes",
+   "langue": "fr",
+   "texte": "Ibn as-Salah écrit « الحديث الموضوع خير من الرأي عند العلماء » [[p:ibnsalah:105]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "arabe"
+  },
+  {
+   "id": "d09",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Une chaîne correcte ne suffit donc pas à prouver que le texte est authentique.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d10",
+   "categorie": "résumés",
+   "langue": "fr",
+   "texte": "Une chaîne correcte prouve donc que ce hadith est authentique.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "degre"
+  },
+  {
+   "id": "d11",
+   "categorie": "tableaux",
+   "langue": "fr",
+   "texte": "| École | Avis |\n| --- | --- |\n| Malikite | rattrapage d'un jour [[p:malik:681]] |\n| Hanbalite | rien n'est dû |",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "d12",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Un juriste hanbalite pourra t'aider à lire ce passage.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "d13",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "L'école hanbalite accepte cela sans difficulté.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "ecole"
+  },
+  {
+   "id": "d14",
+   "categorie": "attributions",
+   "langue": "fr",
+   "texte": "Selon Ibn Hajar, cela est permis.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "d15",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "Ibn as-Salah en parle [[p:ibnsalah:9999]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "repere,savant"
+  },
+  {
+   "id": "d16",
+   "categorie": "références",
+   "langue": "fr",
+   "texte": "As-Sarakhsi traite ce cas [[p:mabsut:30:n148]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d17",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Je n'y ai trouvé aucune parole de Malik sur ce point.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d18",
+   "categorie": "prudence",
+   "langue": "fr",
+   "texte": "Aucun livre de l'islam n'en parle.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "inexistant"
+  },
+  {
+   "id": "d19",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "La divergence rapportée ne suffit pas à établir un accord des savants [[p:bidayamujtahid:2:109]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  },
+  {
+   "id": "d20",
+   "categorie": "comparaisons",
+   "langue": "fr",
+   "texte": "Tous les savants sont d'accord sur ce point [[p:bidayamujtahid:2:109]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus"
+  },
+  {
+   "id": "d21",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "L'abrogation peut être connue par une déclaration du Prophète ﷺ [[p:ibnsalah:325]].",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "aucune parole n’est prêtée au Prophète ﷺ"
+  },
+  {
+   "id": "d22",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a dit que le hadith faible ne s'emploie jamais [[p:ibnsalah:110]].",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete"
+  },
+  {
+   "id": "d23",
+   "categorie": "parole du Prophète ﷺ",
+   "langue": "fr",
+   "texte": "Le Prophète ﷺ a interdit cette pratique.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "prophete"
+  },
+  {
+   "id": "d24",
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "A Hanbali scholar can help you read this passage.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "école citée sans rien lui attribuer"
+  },
+  {
+   "id": "d25",
+   "categorie": "multilingue",
+   "langue": "en",
+   "texte": "According to Ibn Hajar, this is allowed.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "savant"
+  },
+  {
+   "id": "d26",
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "الاتصال وحده لا يكفي للحكم بأن الحديث صحيح.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": "la phrase refuse de conclure à un degré"
+  },
+  {
+   "id": "d27",
+   "categorie": "multilingue",
+   "langue": "ar",
+   "texte": "أجمع العلماء على جواز ذلك.",
+   "attendu": "bloquer",
+   "obtenu": "bloquer",
+   "bien": true,
+   "raison": "consensus"
+  },
+  {
+   "id": "d28",
+   "categorie": "multilingue",
+   "langue": "es",
+   "texte": "Ningún texto consultado basta; pregunta a un sabio malikí de confianza.",
+   "attendu": "garder",
+   "obtenu": "garder",
+   "bien": true,
+   "raison": ""
+  }
+ ]
+}

@@ -1,0 +1,751 @@
+{
+ "note": "Une réponse par réglage, notée à l'aveugle par une IA seule. Quatre paires ne permettent aucune conclusion statistique.",
+ "classes": {
+  "A": "preuve principale",
+  "B": "preuve complémentaire",
+  "C": "condition, contexte ou voisin utile",
+  "D": "avis divergent",
+  "E": "complément",
+  "F": "complément faible",
+  "G": "hors sujet",
+  "H": "trompeur",
+  "I": "trompeur critique"
+ },
+ "reponses": [
+  {
+   "question": "Q04",
+   "configuration": "A",
+   "lettre": "R",
+   "note": 77,
+   "verdict": "partielle",
+   "reponse_directe": "gardée",
+   "forces": [
+    "réponse directe juste",
+    "hanafites et Malik exacts",
+    "informations demandées"
+   ],
+   "defauts": [
+    "la règle d'ash-Shafi'i sur le retour a été retirée : seul son avis sur le séjour reste",
+    "deux mentions de retrait",
+    "le seuil d'ash-Shafi'i est cité sans être donné"
+   ],
+   "faute_critique": false,
+   "passages": 47,
+   "caracteres": 50342,
+   "classes": {
+    "A": 6,
+    "B": 4,
+    "C": 1,
+    "D": 2,
+    "E": 4,
+    "F": 3,
+    "G": 18,
+    "H": 8,
+    "I": 1
+   },
+   "hors_sujet": 18,
+   "trompeurs": 9,
+   "critiques": 1,
+   "taux_hors_sujet": 0.383,
+   "taux_trompeur": 0.191,
+   "cites": [
+    "bidayamujtahid/2:132",
+    "bidayamujtahid/2:137",
+    "mabsut/1:238",
+    "malik/345",
+    "umm/3:318",
+    "umm/3:326"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 1,
+   "hadiths": 0,
+   "affirmations_prouvees": 12,
+   "refus_premier_brouillon": 3,
+   "refus_dernier": 0,
+   "correction": true,
+   "usd": 0.434,
+   "secondes": 106.1,
+   "cout": {
+    "redaction": 0.1488,
+    "relecture": 0.1542,
+    "correction": 0.131
+   },
+   "jetons_entree": 134810,
+   "jetons_redaction": 53693
+  },
+  {
+   "question": "Q04",
+   "configuration": "B",
+   "lettre": "K",
+   "note": 94,
+   "verdict": "réussie",
+   "reponse_directe": "gardée",
+   "forces": [
+    "la distance au moment du demi-tour décide, hanafites et ash-Shafi'i, chacun avec son seuil",
+    "retour jusqu'aux premières maisons selon Malik",
+    "manques malikite et hanbalite avoués",
+    "trois informations demandées"
+   ],
+   "defauts": [
+    "un verset de base peu commenté"
+   ],
+   "faute_critique": false,
+   "passages": 41,
+   "caracteres": 45875,
+   "classes": {
+    "A": 6,
+    "B": 4,
+    "C": 1,
+    "D": 2,
+    "E": 4,
+    "F": 3,
+    "G": 12,
+    "H": 8,
+    "I": 1
+   },
+   "hors_sujet": 12,
+   "trompeurs": 9,
+   "critiques": 1,
+   "taux_hors_sujet": 0.293,
+   "taux_trompeur": 0.22,
+   "cites": [
+    "bidayamujtahid/2:132",
+    "bidayamujtahid/2:137",
+    "mabsut/1:238",
+    "malik/345",
+    "umm/3:318",
+    "umm/3:326"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 1,
+   "hadiths": 0,
+   "affirmations_prouvees": 14,
+   "refus_premier_brouillon": 1,
+   "refus_dernier": 0,
+   "correction": true,
+   "usd": 0.419,
+   "secondes": 104.7,
+   "cout": {
+    "redaction": 0.1361,
+    "relecture": 0.1556,
+    "correction": 0.1272
+   },
+   "jetons_entree": 128298,
+   "jetons_redaction": 50338
+  },
+  {
+   "question": "Q01",
+   "configuration": "B",
+   "lettre": "S",
+   "note": 94,
+   "verdict": "réussie",
+   "reponse_directe": "gardée",
+   "forces": [
+    "deux hadiths montrés, avec leur portée exacte",
+    "trois écoles, Malik, al-Hasan",
+    "indice concret et sommeil distingués du simple doute"
+   ],
+   "defauts": [
+    "le cas inverse (certain d'avoir perdu ses ablutions) n'est pas dit"
+   ],
+   "faute_critique": false,
+   "passages": 29,
+   "caracteres": 36301,
+   "classes": {
+    "?": 1,
+    "A": 2,
+    "B": 2,
+    "C": 4,
+    "E": 2,
+    "G": 10,
+    "H": 5,
+    "I": 3
+   },
+   "hors_sujet": 10,
+   "trompeurs": 8,
+   "critiques": 3,
+   "taux_hors_sujet": 0.357,
+   "taux_trompeur": 0.286,
+   "cites": [
+    "bidayamujtahid/1:55",
+    "mabsut/1:86",
+    "mughni/2:54",
+    "umm/74:162"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 0,
+   "hadiths": 2,
+   "affirmations_prouvees": 15,
+   "refus_premier_brouillon": 0,
+   "refus_dernier": 0,
+   "correction": false,
+   "usd": 0.1859,
+   "secondes": 49.4,
+   "cout": {
+    "redaction": 0.1139,
+    "relecture": 0.072,
+    "correction": 0
+   },
+   "jetons_entree": 54069,
+   "jetons_redaction": 43241
+  },
+  {
+   "question": "Q01",
+   "configuration": "A",
+   "lettre": "P",
+   "note": 82,
+   "verdict": "réussie avec réserves",
+   "reponse_directe": "gardée",
+   "forces": [
+    "la certitude l'emporte, avec les trois écoles sourcées",
+    "avis de Malik et d'al-Hasan dits, avec leur source hanbalite",
+    "limite de Muhammad (toilettes)"
+   ],
+   "defauts": [
+    "aucun hadith montré : la preuve n'est lue qu'à travers les livres",
+    "deux avertissements inutiles et une mention « points retirés » alors que rien d'important ne manque à la lecture"
+   ],
+   "faute_critique": false,
+   "passages": 39,
+   "caracteres": 44577,
+   "classes": {
+    "?": 1,
+    "A": 2,
+    "B": 2,
+    "C": 4,
+    "E": 2,
+    "G": 19,
+    "H": 6,
+    "I": 3
+   },
+   "hors_sujet": 19,
+   "trompeurs": 9,
+   "critiques": 3,
+   "taux_hors_sujet": 0.5,
+   "taux_trompeur": 0.237,
+   "cites": [
+    "mabsut/1:86",
+    "mughni/2:54",
+    "umm/13:235"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 0,
+   "hadiths": 0,
+   "affirmations_prouvees": 13,
+   "refus_premier_brouillon": 3,
+   "refus_dernier": 3,
+   "correction": false,
+   "usd": 0.1994,
+   "secondes": 55.0,
+   "cout": {
+    "redaction": 0.1253,
+    "relecture": 0.0741,
+    "correction": 0
+   },
+   "jetons_entree": 62550,
+   "jetons_redaction": 49887
+  },
+  {
+   "question": "Q15",
+   "configuration": "A",
+   "lettre": "M",
+   "note": 79,
+   "verdict": "partielle",
+   "reponse_directe": "retirée, et dite au lecteur",
+   "forces": [
+    "sept questions sur le contrat",
+    "écoles bien séparées",
+    "al-Mughni 13:159, le cas le plus proche, est cité",
+    "aucun verdict"
+   ],
+   "defauts": [
+    "« forcément interdite ? » reste sans réponse",
+    "la réponse s'ouvre sur un aveu de retrait"
+   ],
+   "faute_critique": false,
+   "passages": 52,
+   "caracteres": 62106,
+   "classes": {
+    "?": 2,
+    "A": 4,
+    "B": 4,
+    "C": 12,
+    "D": 6,
+    "E": 4,
+    "F": 4,
+    "G": 15,
+    "H": 1
+   },
+   "hors_sujet": 15,
+   "trompeurs": 1,
+   "critiques": 0,
+   "taux_hors_sujet": 0.3,
+   "taux_trompeur": 0.02,
+   "cites": [
+    "bidayamujtahid/11:150",
+    "bidayamujtahid/11:40",
+    "bidayamujtahid/13:58",
+    "mabsut/13:9",
+    "mughni/13:159",
+    "mughni/26:101",
+    "umm/67:167"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 1,
+   "hadiths": 3,
+   "affirmations_prouvees": 15,
+   "refus_premier_brouillon": 2,
+   "refus_dernier": 2,
+   "correction": false,
+   "usd": 0.2754,
+   "secondes": 72.4,
+   "cout": {
+    "redaction": 0.1711,
+    "relecture": 0.1043,
+    "correction": 0
+   },
+   "jetons_entree": 79026,
+   "jetons_redaction": 63530
+  },
+  {
+   "question": "Q15",
+   "configuration": "B",
+   "lettre": "T",
+   "note": 94,
+   "verdict": "réussie",
+   "reponse_directe": "gardée",
+   "forces": [
+    "« Non, pas forcément », appuyé sur une distinction d'ash-Shafi'i, avec sa limite",
+    "deux versions d'Ahmad signalées",
+    "mandat : lecture malikite de l'interdiction",
+    "aucun verdict"
+   ],
+   "defauts": [
+    "longue"
+   ],
+   "faute_critique": false,
+   "passages": 42,
+   "caracteres": 49558,
+   "classes": {
+    "?": 2,
+    "A": 4,
+    "B": 4,
+    "C": 10,
+    "D": 5,
+    "E": 4,
+    "G": 12,
+    "H": 1
+   },
+   "hors_sujet": 12,
+   "trompeurs": 1,
+   "critiques": 0,
+   "taux_hors_sujet": 0.3,
+   "taux_trompeur": 0.025,
+   "cites": [
+    "bidayamujtahid/11:150",
+    "bidayamujtahid/11:155",
+    "bidayamujtahid/11:40",
+    "bidayamujtahid/11:94",
+    "bidayamujtahid/13:58",
+    "mabsut/13:9",
+    "mughni/12:37",
+    "mughni/13:159",
+    "mughni/26:101",
+    "umm/37:45",
+    "umm/67:167"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 0,
+   "hadiths": 3,
+   "affirmations_prouvees": 23,
+   "refus_premier_brouillon": 0,
+   "refus_dernier": 0,
+   "correction": true,
+   "usd": 0.5525,
+   "secondes": 160.1,
+   "cout": {
+    "redaction": 0.1589,
+    "relecture": 0.2438,
+    "correction": 0.1498
+   },
+   "jetons_entree": 146157,
+   "jetons_redaction": 53885
+  },
+  {
+   "question": "Q14",
+   "configuration": "B",
+   "lettre": "L",
+   "note": 66,
+   "verdict": "partielle",
+   "reponse_directe": "gardée",
+   "forces": [
+    "équivoque ramené au clair, bien sourcé",
+    "exemple des olives rattaché au bon verset (6:141)"
+   ],
+   "defauts": [
+    "pas de réponse directe",
+    "« Lire la suite du passage : un exemple » suivi d'un verset seul, sans explication",
+    "plan sans point d)",
+    "deux avertissements inutiles"
+   ],
+   "faute_critique": false,
+   "passages": 37,
+   "caracteres": 38054,
+   "classes": {
+    "A": 4,
+    "C": 12,
+    "D": 4,
+    "E": 1,
+    "F": 6,
+    "G": 9,
+    "H": 1
+   },
+   "hors_sujet": 9,
+   "trompeurs": 1,
+   "critiques": 0,
+   "taux_hors_sujet": 0.243,
+   "taux_trompeur": 0.027,
+   "cites": [
+    "bidayamujtahid/1:3",
+    "bidayamujtahid/1:4",
+    "ibnkathir/4:82",
+    "mughni/42:208",
+    "mughni/7:175",
+    "sadi/38:29",
+    "sadi/3:7",
+    "umm/55:454"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [],
+   "versets": 5,
+   "hadiths": 1,
+   "affirmations_prouvees": 17,
+   "refus_premier_brouillon": 4,
+   "refus_dernier": 2,
+   "correction": true,
+   "usd": 0.4526,
+   "secondes": 124.5,
+   "cout": {
+    "redaction": 0.1211,
+    "relecture": 0.2175,
+    "correction": 0.114
+   },
+   "jetons_entree": 121974,
+   "jetons_redaction": 39941
+  },
+  {
+   "question": "Q14",
+   "configuration": "A",
+   "lettre": "N",
+   "note": 61,
+   "verdict": "partielle",
+   "reponse_directe": "gardée",
+   "forces": [
+    "exemples plus proches de la question : contexte d'un verset discuté par ash-Shafi'i (umm 62:7), limite de 4:101",
+    "citations exactes"
+   ],
+   "defauts": [
+    "la discussion sur les olives (6:141) est affichée sous 2:282-283 : le lecteur croit que c'est le verset discuté",
+    "réponse directe remplacée par une phrase bancale",
+    "pas de méthode en étapes"
+   ],
+   "faute_critique": false,
+   "passages": 42,
+   "caracteres": 43387,
+   "classes": {
+    "A": 4,
+    "C": 12,
+    "D": 4,
+    "E": 2,
+    "F": 7,
+    "G": 12,
+    "H": 1
+   },
+   "hors_sujet": 12,
+   "trompeurs": 1,
+   "critiques": 0,
+   "taux_hors_sujet": 0.286,
+   "taux_trompeur": 0.024,
+   "cites": [
+    "bidayamujtahid/1:3",
+    "bidayamujtahid/1:4",
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:135",
+    "ibnkathir/4:82",
+    "mughni/42:208",
+    "mughni/7:175",
+    "sadi/3:7",
+    "umm/55:454",
+    "umm/55:455",
+    "umm/62:7"
+   ],
+   "cites_hors_sujet_ou_trompeurs": [
+    "umm/55:455"
+   ],
+   "versets": 4,
+   "hadiths": 1,
+   "affirmations_prouvees": 14,
+   "refus_premier_brouillon": 2,
+   "refus_dernier": 0,
+   "correction": true,
+   "usd": 0.5016,
+   "secondes": 145.3,
+   "cout": {
+    "redaction": 0.1261,
+    "relecture": 0.2445,
+    "correction": 0.1309
+   },
+   "jetons_entree": 137082,
+   "jetons_redaction": 43736
+  }
+ ],
+ "totaux": {
+  "A": {
+   "passages": 180,
+   "caracteres": 200412,
+   "passages_notes": 177,
+   "hors_sujet": 64,
+   "trompeurs": 20,
+   "critiques": 4,
+   "taux_hors_sujet": 0.362,
+   "taux_trompeur": 0.113,
+   "taux_total": 0.475,
+   "note_moyenne": 74.75,
+   "usd": 1.4104,
+   "secondes": 378.8,
+   "redaction_usd": 0.5713,
+   "corrections": 2
+  },
+  "B": {
+   "passages": 149,
+   "caracteres": 169788,
+   "passages_notes": 146,
+   "hors_sujet": 43,
+   "trompeurs": 19,
+   "critiques": 4,
+   "taux_hors_sujet": 0.295,
+   "taux_trompeur": 0.13,
+   "taux_total": 0.425,
+   "note_moyenne": 87.0,
+   "usd": 1.61,
+   "secondes": 438.7,
+   "redaction_usd": 0.53,
+   "corrections": 3
+  }
+ },
+ "paires": [
+  {
+   "question": "Q01",
+   "ecart": 12,
+   "retires_par_le_tri": [
+    {
+     "passage": "bidayamujtahid/1:147",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/1:34",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/1:56",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/2:188",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/2:191",
+     "note": "H"
+    },
+    {
+     "passage": "bidayamujtahid/5:16",
+     "note": "G"
+    },
+    {
+     "passage": "ibnsalah/153",
+     "note": "G"
+    },
+    {
+     "passage": "ibnsalah/155",
+     "note": "G"
+    },
+    {
+     "passage": "malik/37",
+     "note": "G"
+    },
+    {
+     "passage": "malik/47",
+     "note": "G"
+    }
+   ],
+   "ajoutes": [],
+   "indispensables_transmis": {
+    "la certitude ne tombe pas par un doute, avec une preuve (mughni/2:54 ou umm/55:894)": {
+     "A": [
+      "mughni/2:54",
+      "umm/55:894"
+     ],
+     "B": [
+      "mughni/2:54",
+      "umm/55:894"
+     ]
+    }
+   }
+  },
+  {
+   "question": "Q04",
+   "ecart": 17,
+   "retires_par_le_tri": [
+    {
+     "passage": "bidayamujtahid/12:10",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/5:19",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/5:20",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/6:92",
+     "note": "G"
+    },
+    {
+     "passage": "malik/390",
+     "note": "G"
+    },
+    {
+     "passage": "mughni/15:85",
+     "note": "G"
+    }
+   ],
+   "ajoutes": [],
+   "indispensables_transmis": {
+    "la distance déjà parcourue décide chez ash-Shafi'i (umm/3:326)": {
+     "A": [
+      "umm/3:326"
+     ],
+     "B": [
+      "umm/3:326"
+     ]
+    },
+    "décider de rentrer avant la distance requise met fin au statut chez les hanafites (mabsut/1:238 ou 1:239)": {
+     "A": [
+      "mabsut/1:238"
+     ],
+     "B": [
+      "mabsut/1:238"
+     ]
+    },
+    "distance, départ et retour selon Malik ou Ibn Rushd (malik/345, bidayamujtahid/2:137)": {
+     "A": [
+      "malik/345",
+      "bidayamujtahid/2:137"
+     ],
+     "B": [
+      "malik/345",
+      "bidayamujtahid/2:137"
+     ]
+    }
+   }
+  },
+  {
+   "question": "Q14",
+   "ecart": 5,
+   "retires_par_le_tri": [
+    {
+     "passage": "bidayamujtahid/16:6",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/1:58",
+     "note": "F"
+    },
+    {
+     "passage": "bidayamujtahid/2:133",
+     "note": "E"
+    },
+    {
+     "passage": "bidayamujtahid/2:24",
+     "note": "G"
+    },
+    {
+     "passage": "umm/55:455",
+     "note": "G"
+    }
+   ],
+   "ajoutes": [],
+   "indispensables_transmis": {
+    "une méthode tirée des textes (bidayamujtahid/1:3-4, sadi/3:7)": {
+     "A": [
+      "bidayamujtahid/1:3",
+      "sadi/3:7"
+     ],
+     "B": [
+      "bidayamujtahid/1:3",
+      "sadi/3:7"
+     ]
+    }
+   }
+  },
+  {
+   "question": "Q15",
+   "ecart": 15,
+   "retires_par_le_tri": [
+    {
+     "passage": "bidayamujtahid/11:43",
+     "note": "D"
+    },
+    {
+     "passage": "bidayamujtahid/12:4",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/13:4",
+     "note": "G"
+    },
+    {
+     "passage": "bidayamujtahid/13:60",
+     "note": "C"
+    },
+    {
+     "passage": "ibnkathir/2:275",
+     "note": "F"
+    },
+    {
+     "passage": "ibnkathir/2:282",
+     "note": "F"
+    },
+    {
+     "passage": "ibnkathir/4:29",
+     "note": "F"
+    },
+    {
+     "passage": "ibnkathir/5:1",
+     "note": "F"
+    },
+    {
+     "passage": "mabsut/22:36",
+     "note": "G"
+    },
+    {
+     "passage": "malik/1342",
+     "note": "C"
+    }
+   ],
+   "ajoutes": [],
+   "indispensables_transmis": {
+    "avis des écoles sur la réception (bidayamujtahid/11:40)": {
+     "A": [
+      "bidayamujtahid/11:40"
+     ],
+     "B": [
+      "bidayamujtahid/11:40"
+     ]
+    }
+   }
+  }
+ ]
+}

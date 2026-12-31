@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-30",
+ "note": "Écrit et poussé avant toute mesure sur le jeu final. Réglages choisis sur le jeu de développement (docs/qualite/v4/evaluation.json, 72 questions et 12 sans réponse) et sur lui seul.",
+ "corpus": "malik, nukhba, ibnsalah, bidayamujtahid : 4905 unités, 5519 morceaux pour les modèles",
+ "methodes_par_mots": ["bm25", "bm25-seuil", "moteur", "bm25+dictionnaire", "isri", "isri+dictionnaire", "camel", "camel+dictionnaire"],
+ "modeles_de_sens": { "e5s": "multilingual-e5-small", "e5b": "multilingual-e5-base", "gte": "gte-multilingual-base", "bgem3": "BGE-M3", "qwen": "Qwen3-Embedding-0.6B" },
+ "forme_des_modeles": "ONNX en 8 bits, processeur seul, 384 jetons au plus ; le meilleur morceau donne la note du passage",
+ "fusion": "somme de poids/(60 + rang) ; poids 2 pour « isri+dictionnaire », 1 pour le sens",
+ "silence": "liste vide si la meilleure ressemblance de gte est sous 0,60",
+ "reclasseurs": "sur les 20 premiers de « gte+2xisri+dictionnaire » ; mesurés au final seulement s'ils font mieux que cette liste au développement",
+ "regle": "aucun réglage ne change après la première lecture du jeu final ; les modèles encore en calcul y passent avec les mêmes réglages"
+}

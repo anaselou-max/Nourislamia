@@ -1,0 +1,2121 @@
+{
+ "concepts": true,
+ "dictionnaire": "2026-12-30.4",
+ "bilan": {
+  "ensemble": {
+   "questions": 72,
+   "trouvees": 34,
+   "Recall@5": 0.47,
+   "Recall@10": 0.47,
+   "Precision@5": 0.56,
+   "MRR": 0.39,
+   "nDCG": 0.21,
+   "sans résultat": 28,
+   "faux résultat seul": 10,
+   "à laisser vides": 12,
+   "abstention justifiée": 11
+  },
+  "groupe": {
+   "connus": {
+    "questions": 24,
+    "trouvees": 16,
+    "Recall@5": 0.67,
+    "Recall@10": 0.67,
+    "Precision@5": 0.68,
+    "MRR": 0.56,
+    "nDCG": 0.28,
+    "sans résultat": 6,
+    "faux résultat seul": 2
+   },
+   "nouveaux": {
+    "questions": 24,
+    "trouvees": 17,
+    "Recall@5": 0.71,
+    "Recall@10": 0.71,
+    "Precision@5": 0.62,
+    "MRR": 0.61,
+    "nDCG": 0.36,
+    "sans résultat": 4,
+    "faux résultat seul": 3
+   },
+   "ecart": {
+    "questions": 24,
+    "trouvees": 1,
+    "Recall@5": 0.04,
+    "Recall@10": 0.04,
+    "Precision@5": 0.03,
+    "MRR": 0.01,
+    "nDCG": 0,
+    "sans résultat": 18,
+    "faux résultat seul": 5
+   },
+   "sans": {
+    "questions": 0,
+    "trouvees": 0,
+    "Recall@5": null,
+    "Recall@10": null,
+    "Precision@5": null,
+    "MRR": null,
+    "nDCG": null,
+    "sans résultat": 0,
+    "faux résultat seul": 0,
+    "à laisser vides": 12,
+    "abstention justifiée": 11
+   }
+  },
+  "langue": {
+   "fr": {
+    "questions": 12,
+    "trouvees": 3,
+    "Recall@5": 0.25,
+    "Recall@10": 0.25,
+    "Precision@5": 0.37,
+    "MRR": 0.25,
+    "nDCG": 0.15,
+    "sans résultat": 5,
+    "faux résultat seul": 4,
+    "à laisser vides": 3,
+    "abstention justifiée": 3
+   },
+   "darija": {
+    "questions": 12,
+    "trouvees": 6,
+    "Recall@5": 0.5,
+    "Recall@10": 0.5,
+    "Precision@5": 0.53,
+    "MRR": 0.33,
+    "nDCG": 0.2,
+    "sans résultat": 4,
+    "faux résultat seul": 2,
+    "à laisser vides": 1,
+    "abstention justifiée": 1
+   },
+   "en": {
+    "questions": 12,
+    "trouvees": 6,
+    "Recall@5": 0.5,
+    "Recall@10": 0.5,
+    "Precision@5": 0.79,
+    "MRR": 0.43,
+    "nDCG": 0.24,
+    "sans résultat": 6,
+    "faux résultat seul": 0,
+    "à laisser vides": 2,
+    "abstention justifiée": 2
+   },
+   "ms": {
+    "questions": 9,
+    "trouvees": 6,
+    "Recall@5": 0.67,
+    "Recall@10": 0.67,
+    "Precision@5": 0.59,
+    "MRR": 0.49,
+    "nDCG": 0.29,
+    "sans résultat": 2,
+    "faux résultat seul": 1,
+    "à laisser vides": 2,
+    "abstention justifiée": 2
+   },
+   "id": {
+    "questions": 9,
+    "trouvees": 5,
+    "Recall@5": 0.56,
+    "Recall@10": 0.56,
+    "Precision@5": 0.54,
+    "MRR": 0.56,
+    "nDCG": 0.27,
+    "sans résultat": 2,
+    "faux résultat seul": 2,
+    "à laisser vides": 2,
+    "abstention justifiée": 2
+   },
+   "ur": {
+    "questions": 9,
+    "trouvees": 5,
+    "Recall@5": 0.56,
+    "Recall@10": 0.56,
+    "Precision@5": 0.74,
+    "MRR": 0.5,
+    "nDCG": 0.24,
+    "sans résultat": 4,
+    "faux résultat seul": 0,
+    "à laisser vides": 1,
+    "abstention justifiée": 0
+   },
+   "ar": {
+    "questions": 9,
+    "trouvees": 3,
+    "Recall@5": 0.33,
+    "Recall@10": 0.33,
+    "Precision@5": 0.42,
+    "MRR": 0.24,
+    "nDCG": 0.12,
+    "sans résultat": 5,
+    "faux résultat seul": 1,
+    "à laisser vides": 1,
+    "abstention justifiée": 1
+   }
+  },
+  "discipline": {
+   "mustalah": {
+    "questions": 11,
+    "trouvees": 5,
+    "Recall@5": 0.45,
+    "Recall@10": 0.45,
+    "Precision@5": 0.62,
+    "MRR": 0.45,
+    "nDCG": 0.23,
+    "sans résultat": 5,
+    "faux résultat seul": 1
+   },
+   "priere": {
+    "questions": 8,
+    "trouvees": 6,
+    "Recall@5": 0.75,
+    "Recall@10": 0.75,
+    "Precision@5": 0.58,
+    "MRR": 0.56,
+    "nDCG": 0.35,
+    "sans résultat": 1,
+    "faux résultat seul": 1
+   },
+   "jeune": {
+    "questions": 5,
+    "trouvees": 4,
+    "Recall@5": 0.8,
+    "Recall@10": 0.8,
+    "Precision@5": 0.52,
+    "MRR": 0.49,
+    "nDCG": 0.28,
+    "sans résultat": 0,
+    "faux résultat seul": 1
+   },
+   "transactions": {
+    "questions": 20,
+    "trouvees": 4,
+    "Recall@5": 0.2,
+    "Recall@10": 0.2,
+    "Precision@5": 0.53,
+    "MRR": 0.17,
+    "nDCG": 0.1,
+    "sans résultat": 14,
+    "faux résultat seul": 2
+   },
+   "purification": {
+    "questions": 3,
+    "trouvees": 3,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 0.7,
+    "MRR": 0.78,
+    "nDCG": 0.37,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "voyage": {
+    "questions": 1,
+    "trouvees": 0,
+    "Recall@5": 0,
+    "Recall@10": 0,
+    "Precision@5": null,
+    "MRR": 0,
+    "nDCG": 0,
+    "sans résultat": 1,
+    "faux résultat seul": 0
+   },
+   "mariage": {
+    "questions": 3,
+    "trouvees": 3,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 0.8,
+    "MRR": 1,
+    "nDCG": 0.52,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "hajj": {
+    "questions": 3,
+    "trouvees": 2,
+    "Recall@5": 0.67,
+    "Recall@10": 0.67,
+    "Precision@5": 0.67,
+    "MRR": 0.67,
+    "nDCG": 0.45,
+    "sans résultat": 0,
+    "faux résultat seul": 1
+   },
+   "zakat": {
+    "questions": 1,
+    "trouvees": 1,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 0.67,
+    "MRR": 1,
+    "nDCG": 0.33,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "serment": {
+    "questions": 1,
+    "trouvees": 1,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 1,
+    "MRR": 1,
+    "nDCG": 0.47,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "sacrifice": {
+    "questions": 1,
+    "trouvees": 1,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 0.2,
+    "MRR": 0.5,
+    "nDCG": 0.14,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "jugement": {
+    "questions": 2,
+    "trouvees": 1,
+    "Recall@5": 0.5,
+    "Recall@10": 0.5,
+    "Precision@5": 0.5,
+    "MRR": 0.5,
+    "nDCG": 0.28,
+    "sans résultat": 0,
+    "faux résultat seul": 1
+   },
+   "vetement": {
+    "questions": 1,
+    "trouvees": 0,
+    "Recall@5": 0,
+    "Recall@10": 0,
+    "Precision@5": 0,
+    "MRR": 0,
+    "nDCG": 0,
+    "sans résultat": 0,
+    "faux résultat seul": 1
+   },
+   "heritage": {
+    "questions": 1,
+    "trouvees": 0,
+    "Recall@5": 0,
+    "Recall@10": 0,
+    "Precision@5": null,
+    "MRR": 0,
+    "nDCG": 0,
+    "sans résultat": 1,
+    "faux résultat seul": 0
+   },
+   "medecine": {
+    "questions": 1,
+    "trouvees": 0,
+    "Recall@5": 0,
+    "Recall@10": 0,
+    "Precision@5": 0,
+    "MRR": 0,
+    "nDCG": 0,
+    "sans résultat": 0,
+    "faux résultat seul": 1
+   },
+   "peines": {
+    "questions": 3,
+    "trouvees": 1,
+    "Recall@5": 0.33,
+    "Recall@10": 0.33,
+    "Precision@5": 0.2,
+    "MRR": 0.07,
+    "nDCG": 0.05,
+    "sans résultat": 2,
+    "faux résultat seul": 0
+   },
+   "aliments": {
+    "questions": 1,
+    "trouvees": 1,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 1,
+    "MRR": 1,
+    "nDCG": 0.47,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "famille": {
+    "questions": 4,
+    "trouvees": 0,
+    "Recall@5": 0,
+    "Recall@10": 0,
+    "Precision@5": 0,
+    "MRR": 0,
+    "nDCG": 0,
+    "sans résultat": 3,
+    "faux résultat seul": 1
+   },
+   "adab": {
+    "questions": 1,
+    "trouvees": 1,
+    "Recall@5": 1,
+    "Recall@10": 1,
+    "Precision@5": 0.67,
+    "MRR": 1,
+    "nDCG": 0.36,
+    "sans résultat": 0,
+    "faux résultat seul": 0
+   },
+   "butin": {
+    "questions": 1,
+    "trouvees": 0,
+    "Recall@5": 0,
+    "Recall@10": 0,
+    "Precision@5": null,
+    "MRR": 0,
+    "nDCG": 0,
+    "sans résultat": 1,
+    "faux résultat seul": 0
+   },
+   "hors sujet": {
+    "questions": 0,
+    "trouvees": 0,
+    "Recall@5": null,
+    "Recall@10": null,
+    "Precision@5": null,
+    "MRR": null,
+    "nDCG": null,
+    "sans résultat": 0,
+    "faux résultat seul": 0,
+    "à laisser vides": 8,
+    "abstention justifiée": 7
+   },
+   "non couvert": {
+    "questions": 0,
+    "trouvees": 0,
+    "Recall@5": null,
+    "Recall@10": null,
+    "Precision@5": null,
+    "MRR": null,
+    "nDCG": null,
+    "sans résultat": 0,
+    "faux résultat seul": 0,
+    "à laisser vides": 4,
+    "abstention justifiée": 4
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "e01",
+   "groupe": "connus",
+   "langue": "fr",
+   "discipline": "mustalah",
+   "famille": "tadlis",
+   "sujets": [
+    "tadlis"
+   ],
+   "passages": [
+    "ibnsalah/76",
+    "ibnsalah/77",
+    "ibnsalah/78",
+    "ibnsalah/3",
+    "ibnsalah/4"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.6,
+   "rr": 1,
+   "ndcg": 0.5390031312763821,
+   "vide": false
+  },
+  {
+   "id": "e02",
+   "groupe": "connus",
+   "langue": "fr",
+   "discipline": "priere",
+   "famille": "imam",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e03",
+   "groupe": "connus",
+   "langue": "fr",
+   "discipline": "jeune",
+   "famille": "vieux",
+   "sujets": [
+    "jeune_vieux"
+   ],
+   "passages": [
+    "bidayamujtahid/5:33",
+    "bidayamujtahid/5:32"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e04",
+   "groupe": "connus",
+   "langue": "fr",
+   "discipline": "transactions",
+   "famille": "riba",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e05",
+   "groupe": "connus",
+   "langue": "darija",
+   "discipline": "purification",
+   "famille": "regles",
+   "sujets": [
+    "saignements",
+    "reparation_hajj"
+   ],
+   "passages": [
+    "bidayamujtahid/1:90",
+    "bidayamujtahid/1:91",
+    "malik/139",
+    "bidayamujtahid/1:100",
+    "bidayamujtahid/1:101",
+    "bidayamujtahid/6:82",
+    "bidayamujtahid/6:83",
+    "bidayamujtahid/6:84",
+    "bidayamujtahid/6:85"
+   ],
+   "rang": 3,
+   "r5": true,
+   "r10": true,
+   "p5": 0.6,
+   "rr": 0.3333333333333333,
+   "ndcg": 0.28997736516021183,
+   "vide": false
+  },
+  {
+   "id": "e06",
+   "groupe": "connus",
+   "langue": "darija",
+   "discipline": "jeune",
+   "famille": "baiser",
+   "sujets": [
+    "jeune_baiser"
+   ],
+   "passages": [
+    "bidayamujtahid/5:16",
+    "bidayamujtahid/5:17",
+    "bidayamujtahid/5:18",
+    "malik/650",
+    "malik/652"
+   ],
+   "rang": 4,
+   "r5": true,
+   "r10": true,
+   "p5": 0.4,
+   "rr": 0.25,
+   "ndcg": 0.17993148201117176,
+   "vide": false
+  },
+  {
+   "id": "e07",
+   "groupe": "connus",
+   "langue": "darija",
+   "discipline": "voyage",
+   "famille": "raccourcir",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e08",
+   "groupe": "connus",
+   "langue": "darija",
+   "discipline": "mustalah",
+   "famille": "forge",
+   "sujets": [
+    "hadith_mawdu"
+   ],
+   "passages": [
+    "ibnsalah/105",
+    "ibnsalah/106"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.4483039899025303,
+   "vide": false
+  },
+  {
+   "id": "e09",
+   "groupe": "connus",
+   "langue": "en",
+   "discipline": "mariage",
+   "famille": "allaitement",
+   "sujets": [
+    "allaitement"
+   ],
+   "passages": [
+    "bidayamujtahid/8:60",
+    "bidayamujtahid/8:61",
+    "bidayamujtahid/8:59"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.4690000933206748,
+   "vide": false
+  },
+  {
+   "id": "e10",
+   "groupe": "connus",
+   "langue": "en",
+   "discipline": "priere",
+   "famille": "oubli",
+   "sujets": [
+    "oubli_priere",
+    "tashahud"
+   ],
+   "passages": [
+    "bidayamujtahid/2:187",
+    "bidayamujtahid/2:177",
+    "bidayamujtahid/2:178",
+    "bidayamujtahid/2:186",
+    "malik/204",
+    "bidayamujtahid/2:87",
+    "ibnsalah/101",
+    "ibnsalah/102"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.8,
+   "rr": 1,
+   "ndcg": 0.5637884576902256,
+   "vide": false
+  },
+  {
+   "id": "e11",
+   "groupe": "connus",
+   "langue": "en",
+   "discipline": "hajj",
+   "famille": "jamarat",
+   "sujets": [
+    "jamarat"
+   ],
+   "passages": [
+    "bidayamujtahid/6:55",
+    "bidayamujtahid/6:56",
+    "bidayamujtahid/6:62",
+    "bidayamujtahid/6:61"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.5637884576902256,
+   "vide": false
+  },
+  {
+   "id": "e12",
+   "groupe": "connus",
+   "langue": "en",
+   "discipline": "mustalah",
+   "famille": "abroge",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e13",
+   "groupe": "connus",
+   "langue": "ms",
+   "discipline": "mariage",
+   "famille": "idda",
+   "sujets": [
+    "veuve",
+    "idda"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44",
+    "malik/1190",
+    "malik/1222",
+    "malik/1189"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.6489315753318465,
+   "vide": false
+  },
+  {
+   "id": "e14",
+   "groupe": "connus",
+   "langue": "ms",
+   "discipline": "priere",
+   "famille": "qibla",
+   "sujets": [
+    "qibla"
+   ],
+   "passages": [
+    "bidayamujtahid/7:124",
+    "bidayamujtahid/1:149",
+    "bidayamujtahid/1:150",
+    "malik/458"
+   ],
+   "rang": 4,
+   "r5": true,
+   "r10": true,
+   "p5": 0.25,
+   "rr": 0.25,
+   "ndcg": 0.09478836436955078,
+   "vide": false
+  },
+  {
+   "id": "e15",
+   "groupe": "connus",
+   "langue": "ms",
+   "discipline": "zakat",
+   "famille": "recolte",
+   "sujets": [
+    "recolte"
+   ],
+   "passages": [
+    "bidayamujtahid/4:40",
+    "malik/581",
+    "bidayamujtahid/4:39"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.6666666666666666,
+   "rr": 1,
+   "ndcg": 0.33013764944712026,
+   "vide": false
+  },
+  {
+   "id": "e16",
+   "groupe": "connus",
+   "langue": "id",
+   "discipline": "purification",
+   "famille": "chaussettes",
+   "sujets": [
+    "chaussons"
+   ],
+   "passages": [
+    "bidayamujtahid/1:29",
+    "bidayamujtahid/1:27",
+    "malik/77"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.4690000933206748,
+   "vide": false
+  },
+  {
+   "id": "e17",
+   "groupe": "connus",
+   "langue": "id",
+   "discipline": "serment",
+   "famille": "serment",
+   "sujets": [
+    "serment"
+   ],
+   "passages": [
+    "bidayamujtahid/7:53",
+    "bidayamujtahid/7:54",
+    "bidayamujtahid/7:52"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.4690000933206748,
+   "vide": false
+  },
+  {
+   "id": "e18",
+   "groupe": "connus",
+   "langue": "id",
+   "discipline": "mustalah",
+   "famille": "fiable",
+   "sujets": [
+    "fiable"
+   ],
+   "passages": [
+    "ibnsalah/111",
+    "ibnsalah/4",
+    "ibnsalah/112",
+    "ibnsalah/128"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.75,
+   "rr": 1,
+   "ndcg": 0.424926013816671,
+   "vide": false
+  },
+  {
+   "id": "e19",
+   "groupe": "connus",
+   "langue": "ur",
+   "discipline": "jeune",
+   "famille": "retraite",
+   "sujets": [
+    "retraite"
+   ],
+   "passages": [
+    "bidayamujtahid/5:61",
+    "bidayamujtahid/5:60",
+    "bidayamujtahid/5:55",
+    "bidayamujtahid/5:56"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.5637884576902256,
+   "vide": false
+  },
+  {
+   "id": "e20",
+   "groupe": "connus",
+   "langue": "ur",
+   "discipline": "jeune",
+   "famille": "voyage",
+   "sujets": [
+    "jeune_voyage"
+   ],
+   "passages": [
+    "bidayamujtahid/5:25",
+    "bidayamujtahid/5:23",
+    "malik/659"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.4690000933206748,
+   "vide": false
+  },
+  {
+   "id": "e21",
+   "groupe": "connus",
+   "langue": "ur",
+   "discipline": "sacrifice",
+   "famille": "sacrifice",
+   "sujets": [
+    "age_sacrifice"
+   ],
+   "passages": [
+    "bidayamujtahid/6:105",
+    "bidayamujtahid/7:96",
+    "bidayamujtahid/7:155",
+    "bidayamujtahid/7:153",
+    "bidayamujtahid/7:154",
+    "bidayamujtahid/11:7",
+    "bidayamujtahid/11:137",
+    "bidayamujtahid/11:8"
+   ],
+   "rang": 2,
+   "r5": true,
+   "r10": true,
+   "p5": 0.2,
+   "rr": 0.5,
+   "ndcg": 0.13886244387355454,
+   "vide": false
+  },
+  {
+   "id": "e22",
+   "groupe": "connus",
+   "langue": "ar",
+   "discipline": "priere",
+   "famille": "manquee",
+   "sujets": [
+    "en_groupe"
+   ],
+   "passages": [
+    "bidayamujtahid/2:87",
+    "bidayamujtahid/2:86",
+    "bidayamujtahid/2:88"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e23",
+   "groupe": "connus",
+   "langue": "ar",
+   "discipline": "transactions",
+   "famille": "voisin",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e24",
+   "groupe": "connus",
+   "langue": "ar",
+   "discipline": "mustalah",
+   "famille": "mudtarib",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e25",
+   "groupe": "nouveaux",
+   "langue": "fr",
+   "discipline": "priere",
+   "famille": "aveugle_imam",
+   "sujets": [
+    "qui_dirige"
+   ],
+   "passages": [
+    "bidayamujtahid/2:94",
+    "bidayamujtahid/2:95",
+    "bidayamujtahid/2:93",
+    "bidayamujtahid/2:96",
+    "bidayamujtahid/2:97"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.6489315753318465,
+   "vide": false
+  },
+  {
+   "id": "e26",
+   "groupe": "nouveaux",
+   "langue": "fr",
+   "discipline": "hajj",
+   "famille": "chasse_ihram",
+   "sujets": [
+    "tuer"
+   ],
+   "passages": [
+    "bidayamujtahid/18:2",
+    "bidayamujtahid/18:1",
+    "bidayamujtahid/18:4",
+    "bidayamujtahid/18:5"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e27",
+   "groupe": "nouveaux",
+   "langue": "fr",
+   "discipline": "jugement",
+   "famille": "temoin",
+   "sujets": [
+    "temoignage"
+   ],
+   "passages": [
+    "bidayamujtahid/19:26",
+    "bidayamujtahid/19:25",
+    "malik/1411",
+    "bidayamujtahid/19:27"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.5637884576902256,
+   "vide": false
+  },
+  {
+   "id": "e28",
+   "groupe": "nouveaux",
+   "langue": "fr",
+   "discipline": "vetement",
+   "famille": "soie",
+   "sujets": [
+    "soie"
+   ],
+   "passages": [
+    "bidayamujtahid/6:20",
+    "bidayamujtahid/6:19",
+    "malik/803",
+    "bidayamujtahid/6:15"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e29",
+   "groupe": "nouveaux",
+   "langue": "darija",
+   "discipline": "heritage",
+   "famille": "heritage_mere",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e30",
+   "groupe": "nouveaux",
+   "langue": "darija",
+   "discipline": "transactions",
+   "famille": "location",
+   "sujets": [
+    "location"
+   ],
+   "passages": [
+    "bidayamujtahid/11:192",
+    "bidayamujtahid/11:193",
+    "bidayamujtahid/11:183",
+    "bidayamujtahid/11:184",
+    "bidayamujtahid/11:185"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.6489315753318465,
+   "vide": false
+  },
+  {
+   "id": "e31",
+   "groupe": "nouveaux",
+   "langue": "darija",
+   "discipline": "medecine",
+   "famille": "oeil",
+   "sujets": [
+    "mauvais_oeil"
+   ],
+   "passages": [
+    "bidayamujtahid/1:34",
+    "bidayamujtahid/1:69",
+    "bidayamujtahid/1:72"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e32",
+   "groupe": "nouveaux",
+   "langue": "darija",
+   "discipline": "priere",
+   "famille": "appel_seul",
+   "sujets": [
+    "appel"
+   ],
+   "passages": [
+    "bidayamujtahid/2:27",
+    "bidayamujtahid/2:30",
+    "bidayamujtahid/2:31",
+    "bidayamujtahid/2:32",
+    "bidayamujtahid/2:33",
+    "bidayamujtahid/2:34"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.727329844310522,
+   "vide": false
+  },
+  {
+   "id": "e33",
+   "groupe": "nouveaux",
+   "langue": "en",
+   "discipline": "transactions",
+   "famille": "avance",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e34",
+   "groupe": "nouveaux",
+   "langue": "en",
+   "discipline": "transactions",
+   "famille": "faillite",
+   "sujets": [
+    "faillite"
+   ],
+   "passages": [
+    "bidayamujtahid/13:32",
+    "bidayamujtahid/13:33",
+    "bidayamujtahid/13:29",
+    "bidayamujtahid/13:27",
+    "bidayamujtahid/13:26"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.6489315753318465,
+   "vide": false
+  },
+  {
+   "id": "e35",
+   "groupe": "nouveaux",
+   "langue": "en",
+   "discipline": "peines",
+   "famille": "calomnie",
+   "sujets": [
+    "adultere",
+    "fausse_accusation"
+   ],
+   "passages": [
+    "bidayamujtahid/18:72",
+    "bidayamujtahid/8:69",
+    "bidayamujtahid/18:73",
+    "bidayamujtahid/10:31",
+    "bidayamujtahid/18:84",
+    "bidayamujtahid/18:85",
+    "bidayamujtahid/10:36"
+   ],
+   "rang": 5,
+   "r5": true,
+   "r10": true,
+   "p5": 0.2,
+   "rr": 0.2,
+   "ndcg": 0.1635413866202963,
+   "vide": false
+  },
+  {
+   "id": "e36",
+   "groupe": "nouveaux",
+   "langue": "en",
+   "discipline": "mustalah",
+   "famille": "ecrire",
+   "sujets": [
+    "ecrire"
+   ],
+   "passages": [
+    "ibnsalah/202",
+    "ibnsalah/203",
+    "ibnsalah/204",
+    "ibnsalah/4"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.75,
+   "rr": 1,
+   "ndcg": 0.4690000933206748,
+   "vide": false
+  },
+  {
+   "id": "e37",
+   "groupe": "nouveaux",
+   "langue": "ms",
+   "discipline": "aliments",
+   "famille": "crabe",
+   "sujets": [
+    "animaux_interdits"
+   ],
+   "passages": [
+    "bidayamujtahid/7:163",
+    "bidayamujtahid/7:164",
+    "malik/1065"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.4690000933206748,
+   "vide": false
+  },
+  {
+   "id": "e38",
+   "groupe": "nouveaux",
+   "langue": "ms",
+   "discipline": "hajj",
+   "famille": "cheveux",
+   "sujets": [
+    "cheveux_hajj",
+    "en_groupe"
+   ],
+   "passages": [
+    "bidayamujtahid/6:82",
+    "bidayamujtahid/6:83",
+    "bidayamujtahid/6:84",
+    "bidayamujtahid/6:86",
+    "bidayamujtahid/6:87",
+    "bidayamujtahid/6:88",
+    "bidayamujtahid/6:85",
+    "bidayamujtahid/2:87",
+    "bidayamujtahid/2:86",
+    "bidayamujtahid/2:88"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.800693766409882,
+   "vide": false
+  },
+  {
+   "id": "e39",
+   "groupe": "nouveaux",
+   "langue": "ms",
+   "discipline": "priere",
+   "famille": "funerailles",
+   "sujets": [
+    "takbir",
+    "priere_mort"
+   ],
+   "passages": [
+    "bidayamujtahid/2:73",
+    "bidayamujtahid/2:74",
+    "bidayamujtahid/2:75",
+    "bidayamujtahid/2:111",
+    "bidayamujtahid/3:18",
+    "bidayamujtahid/3:19",
+    "bidayamujtahid/3:20"
+   ],
+   "rang": 5,
+   "r5": true,
+   "r10": true,
+   "p5": 0.2,
+   "rr": 0.2,
+   "ndcg": 0.23690530871965634,
+   "vide": false
+  },
+  {
+   "id": "e40",
+   "groupe": "nouveaux",
+   "langue": "id",
+   "discipline": "mariage",
+   "famille": "quatre",
+   "sujets": [
+    "deux_soeurs",
+    "invocation"
+   ],
+   "passages": [
+    "bidayamujtahid/8:71",
+    "bidayamujtahid/8:72",
+    "bidayamujtahid/3:8",
+    "bidayamujtahid/3:7",
+    "bidayamujtahid/3:9",
+    "malik/1114",
+    "bidayamujtahid/2:67",
+    "bidayamujtahid/2:66",
+    "bidayamujtahid/3:20",
+    "malik/938"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.4,
+   "rr": 1,
+   "ndcg": 0.43735247915031,
+   "vide": false
+  },
+  {
+   "id": "e41",
+   "groupe": "nouveaux",
+   "langue": "id",
+   "discipline": "transactions",
+   "famille": "don",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e42",
+   "groupe": "nouveaux",
+   "langue": "id",
+   "discipline": "mustalah",
+   "famille": "haut",
+   "sujets": [
+    "chaine_haute"
+   ],
+   "passages": [
+    "ibnsalah/301",
+    "ibnsalah/302",
+    "ibnsalah/303",
+    "ibnsalah/5",
+    "ibnsalah/6",
+    "ibnsalah/305",
+    "ibnsalah/304"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.6,
+   "rr": 1,
+   "ndcg": 0.6207622843987103,
+   "vide": false
+  },
+  {
+   "id": "e43",
+   "groupe": "nouveaux",
+   "langue": "ur",
+   "discipline": "transactions",
+   "famille": "option",
+   "sujets": [
+    "retractation",
+    "riba"
+   ],
+   "passages": [
+    "bidayamujtahid/11:162",
+    "malik/1367",
+    "bidayamujtahid/11:163",
+    "bidayamujtahid/11:164",
+    "bidayamujtahid/11:165",
+    "bidayamujtahid/11:7",
+    "bidayamujtahid/11:137",
+    "bidayamujtahid/11:8"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 1,
+   "rr": 1,
+   "ndcg": 0.6489315753318465,
+   "vide": false
+  },
+  {
+   "id": "e44",
+   "groupe": "nouveaux",
+   "langue": "ur",
+   "discipline": "purification",
+   "famille": "bouche",
+   "sujets": [
+    "gestes_wudu"
+   ],
+   "passages": [
+    "bidayamujtahid/1:25",
+    "bidayamujtahid/1:15",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.5,
+   "rr": 1,
+   "ndcg": 0.3589542101716347,
+   "vide": false
+  },
+  {
+   "id": "e45",
+   "groupe": "nouveaux",
+   "langue": "ur",
+   "discipline": "famille",
+   "famille": "parents",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e46",
+   "groupe": "nouveaux",
+   "langue": "ar",
+   "discipline": "jeune",
+   "famille": "jours_interdits",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ],
+   "rang": 5,
+   "r5": true,
+   "r10": true,
+   "p5": 0.2,
+   "rr": 0.2,
+   "ndcg": 0.1635413866202963,
+   "vide": false
+  },
+  {
+   "id": "e47",
+   "groupe": "nouveaux",
+   "langue": "ar",
+   "discipline": "adab",
+   "famille": "dormir",
+   "sujets": [
+    "eternuer"
+   ],
+   "passages": [
+    "malik/1770",
+    "malik/1769",
+    "malik/235"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.6666666666666666,
+   "rr": 1,
+   "ndcg": 0.3589542101716347,
+   "vide": false
+  },
+  {
+   "id": "e48",
+   "groupe": "nouveaux",
+   "langue": "ar",
+   "discipline": "priere",
+   "famille": "recitation",
+   "sujets": [
+    "sujud_lecture"
+   ],
+   "passages": [
+    "bidayamujtahid/2:233",
+    "bidayamujtahid/2:234",
+    "bidayamujtahid/2:235",
+    "bidayamujtahid/2:236",
+    "malik/488~2"
+   ],
+   "rang": 1,
+   "r5": true,
+   "r10": true,
+   "p5": 0.8,
+   "rr": 1,
+   "ndcg": 0.5637884576902256,
+   "vide": false
+  },
+  {
+   "id": "e49",
+   "groupe": "ecart",
+   "langue": "fr",
+   "discipline": "transactions",
+   "famille": "pret_objet",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e50",
+   "groupe": "ecart",
+   "langue": "fr",
+   "discipline": "transactions",
+   "famille": "depot",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e51",
+   "groupe": "ecart",
+   "langue": "fr",
+   "discipline": "famille",
+   "famille": "abstinence",
+   "sujets": [
+    "serment"
+   ],
+   "passages": [
+    "bidayamujtahid/7:53",
+    "bidayamujtahid/7:54",
+    "bidayamujtahid/7:52"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e52",
+   "groupe": "ecart",
+   "langue": "fr",
+   "discipline": "mustalah",
+   "famille": "surnoms",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e53",
+   "groupe": "ecart",
+   "langue": "darija",
+   "discipline": "transactions",
+   "famille": "usurpation",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e54",
+   "groupe": "ecart",
+   "langue": "darija",
+   "discipline": "transactions",
+   "famille": "garant",
+   "sujets": [
+    "riba"
+   ],
+   "passages": [
+    "bidayamujtahid/11:7",
+    "bidayamujtahid/11:137",
+    "bidayamujtahid/11:8"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e55",
+   "groupe": "ecart",
+   "langue": "darija",
+   "discipline": "famille",
+   "famille": "dos_mere",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e56",
+   "groupe": "ecart",
+   "langue": "darija",
+   "discipline": "transactions",
+   "famille": "partage",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/16:48",
+    "bidayamujtahid/16:49",
+    "malik/1446",
+    "bidayamujtahid/16:33",
+    "bidayamujtahid/16:34"
+   ],
+   "rang": 3,
+   "r5": true,
+   "r10": true,
+   "p5": 0.2,
+   "rr": 0.3333333333333333,
+   "ndcg": 0.11004588314904008,
+   "vide": false
+  },
+  {
+   "id": "e57",
+   "groupe": "ecart",
+   "langue": "en",
+   "discipline": "famille",
+   "famille": "maledictions",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e58",
+   "groupe": "ecart",
+   "langue": "en",
+   "discipline": "peines",
+   "famille": "meurtrier_inconnu",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e59",
+   "groupe": "ecart",
+   "langue": "en",
+   "discipline": "transactions",
+   "famille": "transfert",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e60",
+   "groupe": "ecart",
+   "langue": "en",
+   "discipline": "mustalah",
+   "famille": "etiquette",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e61",
+   "groupe": "ecart",
+   "langue": "ms",
+   "discipline": "transactions",
+   "famille": "bebe",
+   "sujets": [
+    "trouve"
+   ],
+   "passages": [
+    "bidayamujtahid/13:65",
+    "bidayamujtahid/13:64",
+    "bidayamujtahid/13:68",
+    "bidayamujtahid/13:66",
+    "bidayamujtahid/13:67"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e62",
+   "groupe": "ecart",
+   "langue": "ms",
+   "discipline": "transactions",
+   "famille": "verger",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e63",
+   "groupe": "ecart",
+   "langue": "ms",
+   "discipline": "transactions",
+   "famille": "mandat",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e64",
+   "groupe": "ecart",
+   "langue": "id",
+   "discipline": "transactions",
+   "famille": "gage",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e65",
+   "groupe": "ecart",
+   "langue": "id",
+   "discipline": "jugement",
+   "famille": "juge",
+   "sujets": [
+    "colere"
+   ],
+   "passages": [
+    "bidayamujtahid/10:37",
+    "malik/1857",
+    "malik/1647"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e66",
+   "groupe": "ecart",
+   "langue": "id",
+   "discipline": "mustalah",
+   "famille": "meme_nom",
+   "sujets": [
+    "invocation",
+    "recevoir"
+   ],
+   "passages": [
+    "bidayamujtahid/2:67",
+    "bidayamujtahid/2:66",
+    "bidayamujtahid/3:20",
+    "malik/938",
+    "ibnsalah/146",
+    "ibnsalah/147",
+    "ibnsalah/148",
+    "ibnsalah/149",
+    "ibnsalah/150",
+    "ibnsalah/136"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": false
+  },
+  {
+   "id": "e67",
+   "groupe": "ecart",
+   "langue": "ur",
+   "discipline": "transactions",
+   "famille": "accord",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e68",
+   "groupe": "ecart",
+   "langue": "ur",
+   "discipline": "transactions",
+   "famille": "tutelle_biens",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e69",
+   "groupe": "ecart",
+   "langue": "ur",
+   "discipline": "peines",
+   "famille": "brigands",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e70",
+   "groupe": "ecart",
+   "langue": "ar",
+   "discipline": "transactions",
+   "famille": "recompense",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e71",
+   "groupe": "ecart",
+   "langue": "ar",
+   "discipline": "mustalah",
+   "famille": "fautes_ecriture",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e72",
+   "groupe": "ecart",
+   "langue": "ar",
+   "discipline": "butin",
+   "famille": "treve",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": 0,
+   "vide": true
+  },
+  {
+   "id": "e73",
+   "groupe": "sans",
+   "langue": "fr",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e74",
+   "groupe": "sans",
+   "langue": "fr",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e75",
+   "groupe": "sans",
+   "langue": "darija",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e76",
+   "groupe": "sans",
+   "langue": "en",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e77",
+   "groupe": "sans",
+   "langue": "ms",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e78",
+   "groupe": "sans",
+   "langue": "id",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e79",
+   "groupe": "sans",
+   "langue": "ur",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [
+    "salaire",
+    "location"
+   ],
+   "passages": [
+    "bidayamujtahid/11:183",
+    "bidayamujtahid/11:184",
+    "bidayamujtahid/11:185",
+    "malik/1387",
+    "bidayamujtahid/11:192",
+    "bidayamujtahid/11:193"
+   ],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": 0,
+   "rr": 0,
+   "ndcg": null,
+   "vide": false
+  },
+  {
+   "id": "e80",
+   "groupe": "sans",
+   "langue": "ar",
+   "discipline": "hors sujet",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e81",
+   "groupe": "sans",
+   "langue": "fr",
+   "discipline": "non couvert",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e82",
+   "groupe": "sans",
+   "langue": "en",
+   "discipline": "non couvert",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e83",
+   "groupe": "sans",
+   "langue": "ms",
+   "discipline": "non couvert",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  },
+  {
+   "id": "e84",
+   "groupe": "sans",
+   "langue": "id",
+   "discipline": "non couvert",
+   "famille": "-",
+   "sujets": [],
+   "passages": [],
+   "rang": 0,
+   "r5": false,
+   "r10": false,
+   "p5": null,
+   "rr": 0,
+   "ndcg": null,
+   "vide": true
+  }
+ ]
+}

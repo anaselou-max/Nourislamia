@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Im Buch lesen", "sansPreuve": "Ich habe in der Bibliothek keinen überprüfbaren Beleg für diese Aussage gefunden."},
+  "livre": {"lire": "Im Buch lesen", "sansPreuve": "Ich habe in der Bibliothek keinen überprüfbaren Beleg für diese Aussage gefunden.", "points": "Einige Punkte dieser Antwort konnten nicht überprüft werden und wurden entfernt.", "incomplet": "Eine Einzelheit zu diesem Punkt konnte nicht überprüft werden und wurde entfernt: Das Vorstehende ist möglicherweise unvollständig.", "directe": "Die direkte Antwort auf diese Frage konnte nicht überprüft werden und wurde entfernt: Das Folgende enthält nur einzelne Hinweise.", "borne": "Der zitierte Text nennt auch eine Bedingung oder eine Grenze, die dieser Satz nicht erwähnt: Lies die ganze Stelle, bevor du sie anwendest.", "savant": "Diese Antwort hilft beim Verstehen; sie entscheidet nicht über deine Lage. Schildere die Tatsachen einem fachkundigen Gelehrten."},
+ "etapes": {"analyse": "Frage wird analysiert", "sources": "Suche in den Quellen", "preparation": "Antwort wird vorbereitet", "verification": "Belege werden geprüft"},
  "new": "Neues Gespräch",
  "langL": "Sprache",
  "langChercher": "Sprache suchen",
@@ -555,6 +556,7 @@
   "total": "Der Dienst hat sein Tageslimit erreicht. Komm morgen wieder.",
   "long": "Deine Frage ist zu lang. Kürze sie.",
   "panne": "Der Dienst ist gerade nicht verfügbar. Versuche es später noch einmal.",
+  "verification": "Die Antwort konnte nicht geprüft werden und wird deshalb nicht angezeigt. Versuche es gleich noch einmal.",
   "pdfCompte": "Melde dich an, um das PDF herunterzuladen.",
   "pdfLimite": "Zu viele PDFs hintereinander. Versuche es später noch einmal.",
   "pdfPanne": "PDF gerade nicht verfügbar.",

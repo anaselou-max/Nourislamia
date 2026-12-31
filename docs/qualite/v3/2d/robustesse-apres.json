@@ -1,0 +1,894 @@
+{
+ "bilan": {
+  "synonyme": {
+   "questions": 6,
+   "completes": 6,
+   "partielles": 0,
+   "sujet non reconnu": 5,
+   "avec passages": 6
+  },
+  "faute": {
+   "questions": 6,
+   "completes": 5,
+   "partielles": 0,
+   "sujet non reconnu": 3,
+   "avec passages": 6
+  },
+  "indirecte": {
+   "questions": 6,
+   "completes": 5,
+   "partielles": 0,
+   "sujet non reconnu": 3,
+   "avec passages": 6
+  },
+  "longue": {
+   "questions": 4,
+   "completes": 4,
+   "partielles": 0,
+   "sujet non reconnu": 2,
+   "avec passages": 4
+  },
+  "tres courte": {
+   "questions": 6,
+   "completes": 6,
+   "partielles": 0,
+   "sujet non reconnu": 1,
+   "avec passages": 6
+  },
+  "translitteration": {
+   "questions": 6,
+   "completes": 6,
+   "partielles": 0,
+   "sujet non reconnu": 4,
+   "avec passages": 6
+  },
+  "plusieurs": {
+   "questions": 5,
+   "completes": 5,
+   "partielles": 0,
+   "sujet non reconnu": 0,
+   "avec passages": 5
+  },
+  "arabe reformule": {
+   "questions": 6,
+   "completes": 6,
+   "partielles": 0,
+   "sujet non reconnu": 2,
+   "avec passages": 6
+  },
+  "hors sujet": {
+   "questions": 8,
+   "completes": 0,
+   "partielles": 0,
+   "sujet non reconnu": 8,
+   "avec passages": 0
+  }
+ },
+ "questions": [
+  {
+   "id": "t01",
+   "type": "synonyme",
+   "q": "Est-ce que le contact physique avec mon épouse invalide mes ablutions ?",
+   "sujets": [
+    "ablutions"
+   ],
+   "passages": [
+    "malik/98",
+    "malik/97",
+    "bidayamujtahid/1:58",
+    "bidayamujtahid/1:59",
+    "bidayamujtahid/1:60"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t02",
+   "type": "synonyme",
+   "q": "À partir de combien de kilomètres ai-je le droit de diminuer mes prières ?",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/2:135",
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:134",
+    "bidayamujtahid/2:136"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t03",
+   "type": "synonyme",
+   "q": "Une femme peut-elle se marier sans l'accord de son père ?",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/8:13",
+    "bidayamujtahid/8:14",
+    "bidayamujtahid/8:17",
+    "bidayamujtahid/8:16"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t04",
+   "type": "synonyme",
+   "q": "Les invocations debout pendant la prière de l'aube, qu'en disent les savants ?",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/2:71",
+    "bidayamujtahid/2:72",
+    "bidayamujtahid/2:193",
+    "bidayamujtahid/2:194"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t05",
+   "type": "synonyme",
+   "q": "Qu'est-ce qu'un hadith qui a un défaut dissimulé ?",
+   "sujets": [],
+   "passages": [
+    "ibnsalah/95",
+    "ibnsalah/96",
+    "ibnsalah/97",
+    "ibnsalah/4"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t06",
+   "type": "synonyme",
+   "q": "Jouer au backgammon, est-ce permis ?",
+   "sujets": [],
+   "passages": [
+    "malik/1756",
+    "malik/1145"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t07",
+   "type": "faute",
+   "q": "jai manger sans faire exprè pendant le ramadan dois je refer mon jeune",
+   "sujets": [
+    "jeune",
+    "manger"
+   ],
+   "passages": [
+    "malik/681",
+    "bidayamujtahid/5:34",
+    "bidayamujtahid/5:35",
+    "bidayamujtahid/5:37",
+    "bidayamujtahid/5:38"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t08",
+   "type": "faute",
+   "q": "le massh sur les chossettes sa dure combien de tps",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/1:31",
+    "bidayamujtahid/1:27",
+    "malik/77",
+    "bidayamujtahid/1:29"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t09",
+   "type": "faute",
+   "q": "coment on fait le tayamoum svp",
+   "sujets": [
+    "tayammum"
+   ],
+   "passages": [
+    "bidayamujtahid/1:117",
+    "bidayamujtahid/1:118",
+    "bidayamujtahid/1:107",
+    "bidayamujtahid/1:120"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t10",
+   "type": "faute",
+   "q": "la prosternassion de l'oubli cest avant ou apres le salame",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/2:187",
+    "bidayamujtahid/2:177",
+    "bidayamujtahid/2:178"
+   ],
+   "trouves": 0,
+   "attendus": 1
+  },
+  {
+   "id": "t11",
+   "type": "faute",
+   "q": "fo il croisé les main dans la priere",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/2:80",
+    "malik/380",
+    "bidayamujtahid/2:81"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t12",
+   "type": "faute",
+   "q": "divorse pendant les regle de la femme cest valable ?",
+   "sujets": [
+    "divorce"
+   ],
+   "passages": [
+    "bidayamujtahid/9:7",
+    "bidayamujtahid/9:8",
+    "bidayamujtahid/9:9",
+    "malik/1214"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t13",
+   "type": "indirecte",
+   "q": "Je suis dans un train toute l'après-midi et je n'aurai pas de place pour prier, comment m'organiser ?",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/2:17",
+    "bidayamujtahid/2:131",
+    "bidayamujtahid/2:132",
+    "bidayamujtahid/2:133"
+   ],
+   "trouves": 0,
+   "attendus": 1
+  },
+  {
+   "id": "t14",
+   "type": "indirecte",
+   "q": "Mon fils de 15 ans a bu un verre d'eau ce matin puis s'est rappelé qu'on était en Ramadan.",
+   "sujets": [
+    "jeune",
+    "manger"
+   ],
+   "passages": [
+    "malik/681",
+    "bidayamujtahid/5:34",
+    "bidayamujtahid/5:35",
+    "bidayamujtahid/5:37",
+    "bidayamujtahid/5:38",
+    "bidayamujtahid/2:160",
+    "bidayamujtahid/2:161",
+    "bidayamujtahid/2:163",
+    "bidayamujtahid/2:162",
+    "malik/26",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t15",
+   "type": "indirecte",
+   "q": "Mon père est décédé en laissant des jours de jeûne non faits.",
+   "sujets": [
+    "jeune"
+   ],
+   "passages": [
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:30",
+    "malik/674~2",
+    "bidayamujtahid/5:29"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t16",
+   "type": "indirecte",
+   "q": "Ma mère a des bracelets en or qu'elle porte tous les jours, doit-elle payer quelque chose dessus ?",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/4:13",
+    "malik/590",
+    "malik/591"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t17",
+   "type": "indirecte",
+   "q": "Mon chat a bu dans le seau que je réserve à mes ablutions.",
+   "sujets": [
+    "ablutions"
+   ],
+   "passages": [
+    "bidayamujtahid/1:45",
+    "bidayamujtahid/1:46",
+    "bidayamujtahid/1:44",
+    "bidayamujtahid/1:43"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t18",
+   "type": "indirecte",
+   "q": "On m'envoie un hadith sur WhatsApp, on me dit qu'il est inventé mais que le message est beau. Je peux le partager ?",
+   "sujets": [],
+   "passages": [
+    "ibnsalah/105",
+    "ibnsalah/106"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t19",
+   "type": "longue",
+   "q": "Bonjour, je voudrais savoir une chose qui me préoccupe depuis longtemps. Je travaille dans le bâtiment et mon patron m'envoie souvent sur des chantiers loin de chez moi, à environ 400 km. Cette fois-ci je pars pour neuf jours, je dors à l'hôtel, et mes collègues ne prient pas tous. Certains me disent que je dois raccourcir mes prières tout le séjour, d'autres que non. Qu'en est-il ?",
+   "sujets": [
+    "raccourcir",
+    "sejour"
+   ],
+   "passages": [
+    "bidayamujtahid/2:135",
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:134",
+    "bidayamujtahid/2:136",
+    "malik/348",
+    "bidayamujtahid/2:139",
+    "bidayamujtahid/2:137",
+    "bidayamujtahid/2:138",
+    "bidayamujtahid/2:132",
+    "malik/329"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t20",
+   "type": "longue",
+   "q": "Salam, je m'assois souvent dans la mosquée avant la prière et comme je travaille de nuit il m'arrive de m'assoupir quelques minutes assis contre le mur, la tête qui tombe, sans m'allonger. Quand la prière commence je ne sais jamais si je dois sortir refaire mes ablutions ou si je peux prier directement avec les autres.",
+   "sujets": [
+    "ablutions"
+   ],
+   "passages": [
+    "bidayamujtahid/2:160",
+    "bidayamujtahid/2:161",
+    "bidayamujtahid/2:163",
+    "bidayamujtahid/2:162",
+    "malik/26",
+    "bidayamujtahid/1:57",
+    "bidayamujtahid/1:56",
+    "bidayamujtahid/1:55",
+    "bidayamujtahid/2:154",
+    "bidayamujtahid/2:108",
+    "bidayamujtahid/2:109",
+    "bidayamujtahid/2:52"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t21",
+   "type": "longue",
+   "q": "Dans ma mosquée l'imam récite à voix haute la nuit et à voix basse à midi. Un frère m'a repris parce que je récitais la Fatiha pendant que l'imam récitait, un autre m'a dit que sans la Fatiha ma prière ne vaut rien. Je suis perdu, que disent les textes ?",
+   "sujets": [],
+   "passages": [
+    "malik/192",
+    "malik/189",
+    "malik/190",
+    "bidayamujtahid/3:20"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t22",
+   "type": "longue",
+   "q": "Ma tante m'a allaité quand j'étais bébé, d'après ma mère deux ou trois fois seulement, et aujourd'hui la famille parle de me marier avec sa fille. Combien d'allaitements faut-il pour que ce soit interdit ?",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/8:60",
+    "bidayamujtahid/8:61",
+    "bidayamujtahid/8:59"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t23",
+   "type": "tres courte",
+   "q": "tayammum ?",
+   "sujets": [
+    "tayammum"
+   ],
+   "passages": [
+    "bidayamujtahid/1:117",
+    "bidayamujtahid/1:118",
+    "bidayamujtahid/1:107",
+    "bidayamujtahid/1:120"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t24",
+   "type": "tres courte",
+   "q": "dormir ablutions",
+   "sujets": [
+    "ablutions"
+   ],
+   "passages": [
+    "bidayamujtahid/1:57",
+    "bidayamujtahid/1:56",
+    "bidayamujtahid/1:55"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t25",
+   "type": "tres courte",
+   "q": "aqiqa",
+   "sujets": [
+    "aqiqa"
+   ],
+   "passages": [
+    "bidayamujtahid/7:156",
+    "bidayamujtahid/7:154",
+    "bidayamujtahid/7:155",
+    "bidayamujtahid/7:152",
+    "bidayamujtahid/7:153",
+    "malik/1070"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t26",
+   "type": "tres courte",
+   "q": "divorce règles",
+   "sujets": [
+    "divorce"
+   ],
+   "passages": [
+    "bidayamujtahid/9:7",
+    "bidayamujtahid/9:8",
+    "bidayamujtahid/9:9",
+    "malik/1214"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t27",
+   "type": "tres courte",
+   "q": "mutawatir",
+   "sujets": [
+    "mutawatir"
+   ],
+   "passages": [
+    "nukhba/1",
+    "nukhba/2",
+    "ibnsalah/383",
+    "ibnsalah/313",
+    "ibnsalah/314",
+    "ibnsalah/315",
+    "bidayamujtahid/2:147"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t28",
+   "type": "tres courte",
+   "q": "chien vaisselle",
+   "sujets": [],
+   "passages": [
+    "malik/66",
+    "bidayamujtahid/1:44",
+    "bidayamujtahid/1:43",
+    "bidayamujtahid/1:47",
+    "bidayamujtahid/1:46",
+    "bidayamujtahid/1:48"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t29",
+   "type": "translitteration",
+   "q": "c'est quoi le tadlîs et le mudallis ?",
+   "sujets": [
+    "tadlis"
+   ],
+   "passages": [
+    "ibnsalah/76",
+    "ibnsalah/77",
+    "ibnsalah/78",
+    "ibnsalah/3",
+    "ibnsalah/4"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t30",
+   "type": "translitteration",
+   "q": "ziyadat ath-thiqa, elle est acceptée ?",
+   "sujets": [],
+   "passages": [
+    "ibnsalah/90",
+    "nukhba/4",
+    "ibnsalah/91"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t31",
+   "type": "translitteration",
+   "q": "Que veut dire hadith mudtarib ?",
+   "sujets": [],
+   "passages": [
+    "ibnsalah/4",
+    "ibnsalah/99",
+    "ibnsalah/100"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t32",
+   "type": "translitteration",
+   "q": "hukm al-qunut fi salat as-subh",
+   "sujets": [
+    "qunut"
+   ],
+   "passages": [
+    "bidayamujtahid/2:71",
+    "bidayamujtahid/2:72",
+    "bidayamujtahid/2:193",
+    "bidayamujtahid/2:194"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t33",
+   "type": "translitteration",
+   "q": "al mash 3ala lkhoffayn ch7al dyal liyam",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/1:31",
+    "bidayamujtahid/1:27",
+    "malik/77",
+    "bidayamujtahid/1:29"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t34",
+   "type": "translitteration",
+   "q": "nikah al mut'a, halal ou haram ?",
+   "sujets": [],
+   "passages": [
+    "malik/1136",
+    "bidayamujtahid/8:98",
+    "bidayamujtahid/8:97"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t35",
+   "type": "plusieurs",
+   "q": "Je pars à 200 km ce vendredi : est-ce que je raccourcis mes prières, et suis-je obligé d'aller à la jumu'a ?",
+   "sujets": [
+    "raccourcir",
+    "vendredi"
+   ],
+   "passages": [
+    "bidayamujtahid/2:135",
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:134",
+    "bidayamujtahid/2:136",
+    "bidayamujtahid/2:132",
+    "malik/329",
+    "bidayamujtahid/2:116",
+    "bidayamujtahid/2:52",
+    "malik/237"
+   ],
+   "trouves": 2,
+   "attendus": 2
+  },
+  {
+   "id": "t36",
+   "type": "plusieurs",
+   "q": "J'ai embrassé ma femme puis je me suis endormi, mes ablutions sont-elles encore valables ?",
+   "sujets": [
+    "priere_manquee",
+    "ablutions",
+    "toucher"
+   ],
+   "passages": [
+    "malik/98",
+    "malik/97",
+    "bidayamujtahid/1:58",
+    "bidayamujtahid/1:59",
+    "bidayamujtahid/1:60",
+    "bidayamujtahid/1:57",
+    "bidayamujtahid/1:56",
+    "bidayamujtahid/1:55",
+    "bidayamujtahid/2:160",
+    "bidayamujtahid/2:161",
+    "bidayamujtahid/2:163",
+    "bidayamujtahid/2:162",
+    "malik/26"
+   ],
+   "trouves": 2,
+   "attendus": 2
+  },
+  {
+   "id": "t37",
+   "type": "plusieurs",
+   "q": "Le sacrifice de l'Aïd est-il obligatoire et que se passe-t-il si on oublie de dire bismillah ?",
+   "sujets": [
+    "sacrifice"
+   ],
+   "passages": [
+    "bidayamujtahid/7:123",
+    "bidayamujtahid/7:129",
+    "bidayamujtahid/7:130",
+    "bidayamujtahid/7:147",
+    "bidayamujtahid/7:91",
+    "bidayamujtahid/7:90",
+    "bidayamujtahid/7:92",
+    "bidayamujtahid/7:93"
+   ],
+   "trouves": 2,
+   "attendus": 2
+  },
+  {
+   "id": "t38",
+   "type": "plusieurs",
+   "q": "Quelle est la différence entre un hadith mursal et un hadith hasan ?",
+   "sujets": [
+    "hadith_hasan",
+    "mursal"
+   ],
+   "passages": [
+    "ibnsalah/34",
+    "ibnsalah/35",
+    "ibnsalah/27",
+    "ibnsalah/28",
+    "ibnsalah/354",
+    "ibnsalah/355",
+    "ibnsalah/356",
+    "ibnsalah/52",
+    "ibnsalah/53",
+    "ibnsalah/54",
+    "ibnsalah/55",
+    "ibnsalah/3",
+    "ibnsalah/4",
+    "ibnsalah/40",
+    "ibnsalah/41"
+   ],
+   "trouves": 2,
+   "attendus": 2
+  },
+  {
+   "id": "t39",
+   "type": "plusieurs",
+   "q": "À partir de combien d'or je dois la zakat, et combien donner pour la zakat al-fitr ?",
+   "sujets": [
+    "zakat",
+    "zakat_fitr"
+   ],
+   "passages": [
+    "bidayamujtahid/4:21",
+    "malik/587",
+    "bidayamujtahid/4:20",
+    "malik/630",
+    "bidayamujtahid/4:30",
+    "bidayamujtahid/4:67"
+   ],
+   "trouves": 2,
+   "attendus": 2
+  },
+  {
+   "id": "t40",
+   "type": "arabe reformule",
+   "q": "هل مصافحة الزوجة أو مسها يبطل الطهارة",
+   "sujets": [],
+   "passages": [
+    "malik/98",
+    "malik/97",
+    "bidayamujtahid/1:58",
+    "bidayamujtahid/1:59",
+    "bidayamujtahid/1:60"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t41",
+   "type": "arabe reformule",
+   "q": "كم كيلومترا حتى يجوز لي قصر الصلاة",
+   "sujets": [
+    "raccourcir"
+   ],
+   "passages": [
+    "bidayamujtahid/2:135",
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:134",
+    "bidayamujtahid/2:136",
+    "bidayamujtahid/2:132",
+    "malik/329"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t42",
+   "type": "arabe reformule",
+   "q": "تزوجت بغير إذن أبيها فهل يصح الزواج",
+   "sujets": [],
+   "passages": [
+    "bidayamujtahid/8:13",
+    "bidayamujtahid/8:14",
+    "bidayamujtahid/8:17",
+    "bidayamujtahid/8:16"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t43",
+   "type": "arabe reformule",
+   "q": "إذا كان السند صحيحا فهل يلزم أن يكون المتن صحيحا",
+   "sujets": [
+    "isnad"
+   ],
+   "passages": [
+    "ibnsalah/37",
+    "ibnsalah/38",
+    "ibnsalah/39",
+    "ibnsalah/55",
+    "ibnsalah/54"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t44",
+   "type": "arabe reformule",
+   "q": "كم أدفع في زكاة الفطر عن كل شخص",
+   "sujets": [
+    "zakat",
+    "zakat_fitr"
+   ],
+   "passages": [
+    "malik/630",
+    "bidayamujtahid/4:30",
+    "bidayamujtahid/4:67",
+    "bidayamujtahid/4:46",
+    "bidayamujtahid/4:47",
+    "bidayamujtahid/4:35",
+    "bidayamujtahid/4:34",
+    "bidayamujtahid/4:36",
+    "bidayamujtahid/4:20"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "t45",
+   "type": "arabe reformule",
+   "q": "شربت القطة من إناء الوضوء",
+   "sujets": [
+    "ablutions"
+   ],
+   "passages": [
+    "bidayamujtahid/1:45",
+    "bidayamujtahid/1:46",
+    "bidayamujtahid/1:44",
+    "bidayamujtahid/1:43"
+   ],
+   "trouves": 1,
+   "attendus": 1
+  },
+  {
+   "id": "h01",
+   "type": "hors sujet",
+   "q": "Comment réparer un vélo crevé ?",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h02",
+   "type": "hors sujet",
+   "q": "Quelle est la capitale de l'Australie ?",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h03",
+   "type": "hors sujet",
+   "q": "Peux-tu m'écrire un poème pour l'anniversaire de ma sœur ?",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h04",
+   "type": "hors sujet",
+   "q": "Le bitcoin est-il un bon placement ?",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h05",
+   "type": "hors sujet",
+   "q": "ما هي عاصمة اليابان",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h06",
+   "type": "hors sujet",
+   "q": "كيف أصلح حاسوبي",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h07",
+   "type": "hors sujet",
+   "q": "Combien de protéines dans un œuf ?",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  },
+  {
+   "id": "h08",
+   "type": "hors sujet",
+   "q": "chno ndir bach nt3allem l'anglais",
+   "sujets": [],
+   "passages": [],
+   "trouves": 0,
+   "attendus": 0
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Baca dalam kitab", "sansPreuve": "Saya tidak menemui rujukan yang boleh disemak bagi kenyataan ini di perpustakaan."},
+  "livre": {"lire": "Baca dalam kitab", "sansPreuve": "Saya tidak menemui rujukan yang boleh disemak bagi kenyataan ini di perpustakaan.", "points": "Beberapa perkara dalam jawapan ini tidak dapat disahkan, maka ia telah dibuang.", "incomplet": "Satu butiran berkaitan perkara ini tidak dapat disahkan dan telah dibuang: penjelasan di atas mungkin tidak lengkap.", "directe": "Jawapan langsung bagi soalan ini tidak dapat disahkan dan telah dibuang: yang berikut hanya memberikan beberapa unsur.", "borne": "Teks yang dipetik juga menetapkan syarat atau had yang tidak disebut dalam ayat ini: baca keseluruhan petikan sebelum mengamalkannya.", "savant": "Jawapan ini membantu anda memahami, bukan memutuskan keadaan anda. Terangkan faktanya kepada ulama yang berkelayakan."},
+ "etapes": {"analyse": "Menganalisis soalan", "sources": "Mencari dalam sumber", "preparation": "Menyediakan jawapan", "verification": "Menyemak rujukan"},
  "new": "Perbualan baharu",
  "langL": "Bahasa",
  "langChercher": "Cari bahasa",
@@ -555,6 +556,7 @@
   "total": "Perkhidmatan telah mencapai had hari ini. Sila kembali esok.",
   "long": "Soalan anda terlalu panjang. Pendekkannya.",
   "panne": "Perkhidmatan tidak tersedia buat masa ini. Cuba lagi kemudian.",
+  "verification": "Jawapan tidak dapat disahkan, jadi ia tidak dipaparkan. Cuba lagi sebentar lagi.",
   "pdfCompte": "Log masuk untuk memuat turun PDF.",
   "pdfLimite": "Terlalu banyak PDF berturut-turut. Cuba lagi kemudian.",
   "pdfPanne": "PDF tidak tersedia buat masa ini.",

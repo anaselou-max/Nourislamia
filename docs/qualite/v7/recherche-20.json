@@ -1,0 +1,7426 @@
+{
+ "note": "Recherche par programme avec les plans enregistrés de la phase 4A, sans IA. Les nouveaux passages n’ont jamais été lus par la vraie IA. Ces questions ont servi à repérer le défaut : ce n’est pas une évaluation indépendante.",
+ "passages_manques_4a": [
+  {
+   "question": "Q01",
+   "passage": "umm/74:162",
+   "transmis": true
+  },
+  {
+   "question": "Q01",
+   "passage": "umm/1:37",
+   "transmis": false
+  },
+  {
+   "question": "Q01",
+   "passage": "mughni/1:150",
+   "transmis": false
+  },
+  {
+   "question": "Q01",
+   "passage": "mughni/42:257",
+   "transmis": false
+  },
+  {
+   "question": "Q01",
+   "passage": "mabsut/1:78",
+   "transmis": false
+  },
+  {
+   "question": "Q03",
+   "passage": "mabsut/3:62",
+   "transmis": true
+  },
+  {
+   "question": "Q03",
+   "passage": "mughni/8:20",
+   "transmis": true
+  },
+  {
+   "question": "Q03",
+   "passage": "mughni/8:11",
+   "transmis": true
+  },
+  {
+   "question": "Q04",
+   "passage": "mabsut/1:238",
+   "transmis": true
+  },
+  {
+   "question": "Q04",
+   "passage": "umm/3:320",
+   "transmis": true
+  },
+  {
+   "question": "Q05",
+   "passage": "mughni/8:106",
+   "transmis": true
+  },
+  {
+   "question": "Q15",
+   "passage": "mughni/13:158",
+   "transmis": false
+  },
+  {
+   "question": "Q15",
+   "passage": "mughni/13:159",
+   "transmis": false
+  },
+  {
+   "question": "Q15",
+   "passage": "umm/55:552",
+   "transmis": false
+  },
+  {
+   "question": "Q16",
+   "passage": "mughni/33:48",
+   "transmis": false
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q01",
+   "ms": 7508,
+   "avant": 14,
+   "maintenant": 35,
+   "caracteres_avant": 12687,
+   "caracteres_maintenant": 38463,
+   "dossier_avant": 2922,
+   "dossier_maintenant": 2897,
+   "nouveaux": [
+    "mughni/2:54",
+    "umm/74:162",
+    "umm/74:161",
+    "mabsut/1:86",
+    "mabsut/1:85",
+    "mughni/37:329",
+    "mughni/37:328",
+    "mughni/37:330",
+    "bidayamujtahid/1:57",
+    "umm/13:235",
+    "mabsut/1:121",
+    "mabsut/1:120",
+    "malik/37",
+    "mughni/2:56",
+    "bidayamujtahid/1:13",
+    "umm/55:894",
+    "umm/55:895",
+    "mabsut/30:28",
+    "mabsut/30:27",
+    "malik/1091",
+    "mughni/1:152"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "اليقين والشك ; الحدث",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "من تيقن الطهارة وشك في الحدث",
+      "الشك في الحدث بعد الوضوء",
+      "تيقن الطهارة وشك",
+      "اليقين لا يزول بالشك",
+      "حتى يسمع صوتا أو يجد ريحا",
+      "اليقين والشك",
+      "الحدث",
+      "الشك في نقض الوضوء",
+      "من أيقن بالوضوء ثم شك",
+      "غلبة الظن بالحدث",
+      "الموسوس يشك كثيرا",
+      "مالك الشك في الحدث يتوضأ"
+     ],
+     "resultats": 391,
+     "selectionnes": [
+      "mughni/2:54",
+      "mughni/37:329",
+      "mughni/2:56",
+      "mughni/1:152",
+      "mughni/2:13"
+     ],
+     "transmis": [
+      "mughni/2:54",
+      "mughni/37:329",
+      "mughni/2:56",
+      "mughni/1:152"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/2:220",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/1:150",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/42:257",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:306",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/1:35",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/42:258",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/1:178",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:32",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:307",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:13",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اليقين والشك ; الحدث",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من تيقن الطهارة وشك في الحدث",
+      "الشك في الحدث بعد الوضوء",
+      "تيقن الطهارة وشك",
+      "اليقين لا يزول بالشك",
+      "حتى يسمع صوتا أو يجد ريحا",
+      "اليقين والشك",
+      "الحدث",
+      "الشك في نقض الوضوء",
+      "من أيقن بالوضوء ثم شك",
+      "غلبة الظن بالحدث",
+      "الموسوس يشك كثيرا",
+      "مالك الشك في الحدث يتوضأ"
+     ],
+     "resultats": 283,
+     "selectionnes": [
+      "bidayamujtahid/1:55",
+      "bidayamujtahid/1:57",
+      "bidayamujtahid/1:14",
+      "bidayamujtahid/2:189",
+      "bidayamujtahid/1:9"
+     ],
+     "transmis": [
+      "bidayamujtahid/1:55",
+      "bidayamujtahid/1:57",
+      "bidayamujtahid/1:14",
+      "bidayamujtahid/2:189",
+      "bidayamujtahid/1:9"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/1:59",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:150",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/5:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:190",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/6:43",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:156",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:124",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/3:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:79",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اليقين والشك ; الحدث",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من تيقن الطهارة وشك في الحدث",
+      "الشك في الحدث بعد الوضوء",
+      "تيقن الطهارة وشك",
+      "اليقين لا يزول بالشك",
+      "حتى يسمع صوتا أو يجد ريحا",
+      "اليقين والشك",
+      "الحدث",
+      "الشك في نقض الوضوء",
+      "من أيقن بالوضوء ثم شك",
+      "غلبة الظن بالحدث",
+      "الموسوس يشك كثيرا",
+      "مالك الشك في الحدث يتوضأ"
+     ],
+     "resultats": 441,
+     "selectionnes": [
+      "umm/74:162",
+      "umm/13:235",
+      "umm/55:894",
+      "umm/58:141",
+      "umm/1:37"
+     ],
+     "transmis": [
+      "umm/74:162",
+      "umm/13:235",
+      "umm/55:894"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/55:893",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:96",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/2:31",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:38",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:33",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:176",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:31",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:356",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/14:34",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:32",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/58:141",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "umm/1:37",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اليقين والشك ; الحدث",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من تيقن الطهارة وشك في الحدث",
+      "الشك في الحدث بعد الوضوء",
+      "تيقن الطهارة وشك",
+      "اليقين لا يزول بالشك",
+      "حتى يسمع صوتا أو يجد ريحا",
+      "اليقين والشك",
+      "الحدث",
+      "الشك في نقض الوضوء",
+      "من أيقن بالوضوء ثم شك",
+      "غلبة الظن بالحدث",
+      "الموسوس يشك كثيرا",
+      "مالك الشك في الحدث يتوضأ"
+     ],
+     "resultats": 371,
+     "selectionnes": [
+      "mabsut/1:86",
+      "mabsut/1:121",
+      "mabsut/30:28",
+      "mabsut/3:215",
+      "mabsut/1:50"
+     ],
+     "transmis": [
+      "mabsut/1:86",
+      "mabsut/1:121",
+      "mabsut/30:28"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/1:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:85",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:105",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:124",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:73",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:224",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:59",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:110",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:21",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:135",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:215",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "mabsut/1:50",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اليقين والشك ; الحدث",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من تيقن الطهارة وشك في الحدث",
+      "الشك في الحدث بعد الوضوء",
+      "تيقن الطهارة وشك",
+      "اليقين لا يزول بالشك",
+      "حتى يسمع صوتا أو يجد ريحا",
+      "اليقين والشك",
+      "الحدث",
+      "الشك في نقض الوضوء",
+      "من أيقن بالوضوء ثم شك",
+      "غلبة الظن بالحدث",
+      "الموسوس يشك كثيرا",
+      "مالك الشك في الحدث يتوضأ"
+     ],
+     "resultats": 181,
+     "selectionnes": [
+      "malik/820",
+      "malik/37",
+      "malik/1091",
+      "malik/40",
+      "malik/240"
+     ],
+     "transmis": [
+      "malik/820",
+      "malik/37",
+      "malik/1091"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/1771",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/214",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1296",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/834",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1365",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1371",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1330",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/213",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1013",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/243",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/40",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "malik/240",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q02",
+   "ms": 8019,
+   "avant": 20,
+   "maintenant": 37,
+   "caracteres_avant": 18526,
+   "caracteres_maintenant": 38638,
+   "dossier_avant": 5492,
+   "dossier_maintenant": 6214,
+   "nouveaux": [
+    "mughni/8:21",
+    "malik/17",
+    "mabsut/2:94",
+    "mabsut/2:93",
+    "umm/3:304",
+    "malik/237",
+    "mughni/6:88",
+    "mabsut/1:189",
+    "mabsut/1:188",
+    "umm/72:179",
+    "malik/18",
+    "mughni/6:68",
+    "mabsut/2:113",
+    "mabsut/2:112",
+    "umm/3:407",
+    "malik/448",
+    "umm/3:406"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "إدراك الركعة بالركوع",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من أدرك الإمام راكعا",
+      "إدراك الركعة بإدراك الركوع",
+      "أدرك الإمام في الركوع",
+      "قبل أن يرفع الإمام رأسه",
+      "فقد أدرك الركعة",
+      "إدراك الركعة بالركوع",
+      "المسبوق يدرك الإمام راكعا",
+      "فوات الركعة بفوات الركوع",
+      "المسبوق",
+      "تكبيرة الإحرام",
+      "الطمأنينة قبل رفع الإمام",
+      "تكبيرة واحدة للإحرام والركوع",
+      "لا يدرك الركعة بفوات الفاتحة"
+     ],
+     "resultats": 206,
+     "selectionnes": [
+      "malik/170",
+      "malik/17",
+      "malik/237",
+      "malik/18",
+      "malik/448"
+     ],
+     "transmis": [
+      "malik/170",
+      "malik/17",
+      "malik/237",
+      "malik/18",
+      "malik/448"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/15",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/208",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/167",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/450",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/445",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/163",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/449",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/446",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/299",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "إدراك الركعة بالركوع",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من أدرك الإمام راكعا",
+      "إدراك الركعة بإدراك الركوع",
+      "أدرك الإمام في الركوع",
+      "قبل أن يرفع الإمام رأسه",
+      "فقد أدرك الركعة",
+      "إدراك الركعة بالركوع",
+      "المسبوق يدرك الإمام راكعا",
+      "فوات الركعة بفوات الركوع",
+      "المسبوق",
+      "تكبيرة الإحرام",
+      "الطمأنينة قبل رفع الإمام",
+      "تكبيرة واحدة للإحرام والركوع",
+      "لا يدرك الركعة بفوات الفاتحة"
+     ],
+     "resultats": 228,
+     "selectionnes": [
+      "bidayamujtahid/2:166",
+      "bidayamujtahid/2:169",
+      "bidayamujtahid/2:167",
+      "bidayamujtahid/2:170",
+      "bidayamujtahid/2:105"
+     ],
+     "transmis": [
+      "bidayamujtahid/2:166",
+      "bidayamujtahid/2:169",
+      "bidayamujtahid/2:167",
+      "bidayamujtahid/2:170",
+      "bidayamujtahid/2:105"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/2:111",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:106",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:18",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:76",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:173",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:74",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:175",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:205",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:204",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:165",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "إدراك الركعة بالركوع",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "من أدرك الإمام راكعا",
+      "إدراك الركعة بإدراك الركوع",
+      "أدرك الإمام في الركوع",
+      "قبل أن يرفع الإمام رأسه",
+      "فقد أدرك الركعة",
+      "إدراك الركعة بالركوع",
+      "المسبوق يدرك الإمام راكعا",
+      "فوات الركعة بفوات الركوع",
+      "المسبوق",
+      "تكبيرة الإحرام",
+      "الطمأنينة قبل رفع الإمام",
+      "تكبيرة واحدة للإحرام والركوع",
+      "لا يدرك الركعة بفوات الفاتحة"
+     ],
+     "resultats": 324,
+     "selectionnes": [
+      "mughni/8:21",
+      "mughni/8:22",
+      "mughni/6:88",
+      "mughni/6:68",
+      "mughni/6:87"
+     ],
+     "transmis": [
+      "mughni/8:21",
+      "mughni/8:22",
+      "mughni/6:88",
+      "mughni/6:68"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/11:73",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/11:200",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:67",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:81",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/11:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:233",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:125",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/1:22",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:123",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "mughni/6:87",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "إدراك الركعة بالركوع",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من أدرك الإمام راكعا",
+      "إدراك الركعة بإدراك الركوع",
+      "أدرك الإمام في الركوع",
+      "قبل أن يرفع الإمام رأسه",
+      "فقد أدرك الركعة",
+      "إدراك الركعة بالركوع",
+      "المسبوق يدرك الإمام راكعا",
+      "فوات الركعة بفوات الركوع",
+      "المسبوق",
+      "تكبيرة الإحرام",
+      "الطمأنينة قبل رفع الإمام",
+      "تكبيرة واحدة للإحرام والركوع",
+      "لا يدرك الركعة بفوات الفاتحة"
+     ],
+     "resultats": 296,
+     "selectionnes": [
+      "mabsut/30:n148",
+      "mabsut/2:94",
+      "mabsut/1:189",
+      "mabsut/2:113",
+      "mabsut/1:188"
+     ],
+     "transmis": [
+      "mabsut/30:n148",
+      "mabsut/2:94",
+      "mabsut/1:189",
+      "mabsut/2:113",
+      "mabsut/1:188"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/1:234",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:226",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:199",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:98",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/4:43",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:179",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:200",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:36",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:115",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:167",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "إدراك الركعة بالركوع",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من أدرك الإمام راكعا",
+      "إدراك الركعة بإدراك الركوع",
+      "أدرك الإمام في الركوع",
+      "قبل أن يرفع الإمام رأسه",
+      "فقد أدرك الركعة",
+      "إدراك الركعة بالركوع",
+      "المسبوق يدرك الإمام راكعا",
+      "فوات الركعة بفوات الركوع",
+      "المسبوق",
+      "تكبيرة الإحرام",
+      "الطمأنينة قبل رفع الإمام",
+      "تكبيرة واحدة للإحرام والركوع",
+      "لا يدرك الركعة بفوات الفاتحة"
+     ],
+     "resultats": 298,
+     "selectionnes": [
+      "umm/3:301",
+      "umm/3:303",
+      "umm/72:179",
+      "umm/3:407",
+      "umm/3:406"
+     ],
+     "transmis": [
+      "umm/3:301",
+      "umm/3:303",
+      "umm/72:179",
+      "umm/3:407",
+      "umm/3:406"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/3:113",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:147",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:302",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:148",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/72:177",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:413",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:304",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/73:95",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:305",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:31",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q03",
+   "ms": 10769,
+   "avant": 18,
+   "maintenant": 36,
+   "caracteres_avant": 19775,
+   "caracteres_maintenant": 44526,
+   "dossier_avant": 5249,
+   "dossier_maintenant": 6353,
+   "nouveaux": [
+    "mughni/8:11",
+    "mabsut/3:85",
+    "mabsut/3:84",
+    "umm/55:972",
+    "malik/636",
+    "mughni/8:20",
+    "mabsut/3:62",
+    "mabsut/3:61",
+    "umm/11:34",
+    "malik/696",
+    "mughni/8:17",
+    "mabsut/3:93",
+    "mabsut/3:92",
+    "umm/11:8",
+    "malik/960",
+    "mughni/8:12",
+    "mughni/8:13",
+    "mabsut/6:83"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "تبييت النية",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تبييت النية في الصيام",
+      "النية من النهار في صوم التطوع",
+      "لا صيام لمن لم يبيت",
+      "يجزئه بنية من النهار",
+      "لا يصح صوم إلا بنية",
+      "تبييت النية",
+      "إجماع الصيام من الليل",
+      "وقت النية للصوم",
+      "صوم الفرض",
+      "صوم التطوع",
+      "النية لكل يوم من رمضان",
+      "صوم التطوع بنية بعد الفجر",
+      "صوم رمضان بنية قبل الزوال"
+     ],
+     "resultats": 306,
+     "selectionnes": [
+      "bidayamujtahid/5:21",
+      "bidayamujtahid/5:51",
+      "bidayamujtahid/5:60",
+      "bidayamujtahid/5:50",
+      "bidayamujtahid/5:19"
+     ],
+     "transmis": [
+      "bidayamujtahid/5:21",
+      "bidayamujtahid/5:51",
+      "bidayamujtahid/5:60",
+      "bidayamujtahid/5:50",
+      "bidayamujtahid/5:19"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/5:22",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:27",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:28",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:58",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:53",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/9:29",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/9:31",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/5:49",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "تبييت النية",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "محل النية القلب",
+      "التلفظ بالنية في الصوم"
+     ],
+     "resultats": 306,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "تبييت النية",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "تبييت النية في الصيام",
+      "النية من النهار في صوم التطوع",
+      "لا صيام لمن لم يبيت",
+      "يجزئه بنية من النهار",
+      "لا يصح صوم إلا بنية",
+      "تبييت النية",
+      "إجماع الصيام من الليل",
+      "وقت النية للصوم",
+      "صوم الفرض",
+      "صوم التطوع",
+      "النية لكل يوم من رمضان",
+      "صوم التطوع بنية بعد الفجر",
+      "صوم رمضان بنية قبل الزوال"
+     ],
+     "resultats": 350,
+     "selectionnes": [
+      "mughni/8:11",
+      "mughni/8:20",
+      "mughni/8:17",
+      "mughni/8:12",
+      "mughni/8:14"
+     ],
+     "transmis": [
+      "mughni/8:11",
+      "mughni/8:20",
+      "mughni/8:17",
+      "mughni/8:12"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/8:57",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:23",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:21",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:16",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:22",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/45:84",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:118",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:13",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:14",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "تبييت النية",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "محل النية القلب",
+      "التلفظ بالنية في الصوم"
+     ],
+     "resultats": 350,
+     "selectionnes": [
+      "mughni/10:137"
+     ],
+     "transmis": [],
+     "rejets": [
+      {
+       "passage": "mughni/10:137",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "تبييت النية",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تبييت النية في الصيام",
+      "النية من النهار في صوم التطوع",
+      "لا صيام لمن لم يبيت",
+      "يجزئه بنية من النهار",
+      "لا يصح صوم إلا بنية",
+      "تبييت النية",
+      "إجماع الصيام من الليل",
+      "وقت النية للصوم",
+      "صوم الفرض",
+      "صوم التطوع",
+      "النية لكل يوم من رمضان",
+      "صوم التطوع بنية بعد الفجر",
+      "صوم رمضان بنية قبل الزوال"
+     ],
+     "resultats": 355,
+     "selectionnes": [
+      "mabsut/3:85",
+      "mabsut/3:62",
+      "mabsut/3:93",
+      "mabsut/3:135"
+     ],
+     "transmis": [
+      "mabsut/3:85",
+      "mabsut/3:62",
+      "mabsut/3:93"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/3:59",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:63",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:134",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/8:155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:60",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:87",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:61",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:70",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:144",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:135",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "تبييت النية",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "محل النية القلب",
+      "التلفظ بالنية في الصوم"
+     ],
+     "resultats": 355,
+     "selectionnes": [
+      "mabsut/6:83"
+     ],
+     "transmis": [
+      "mabsut/6:83"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "تبييت النية",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تبييت النية في الصيام",
+      "النية من النهار في صوم التطوع",
+      "لا صيام لمن لم يبيت",
+      "يجزئه بنية من النهار",
+      "لا يصح صوم إلا بنية",
+      "تبييت النية",
+      "إجماع الصيام من الليل",
+      "وقت النية للصوم",
+      "صوم الفرض",
+      "صوم التطوع",
+      "النية لكل يوم من رمضان",
+      "صوم التطوع بنية بعد الفجر",
+      "صوم رمضان بنية قبل الزوال"
+     ],
+     "resultats": 351,
+     "selectionnes": [
+      "umm/55:971",
+      "umm/11:34",
+      "umm/11:8",
+      "umm/55:970"
+     ],
+     "transmis": [
+      "umm/55:971",
+      "umm/11:34",
+      "umm/11:8"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/11:9",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/13:157",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/11:7",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/9:83",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/19:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/70:38",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/11:43",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/70:15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/8:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/9:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:970",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "تبييت النية",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "محل النية القلب",
+      "التلفظ بالنية في الصوم"
+     ],
+     "resultats": 351,
+     "selectionnes": [
+      "umm/13:255"
+     ],
+     "transmis": [],
+     "rejets": [
+      {
+       "passage": "umm/13:255",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "تبييت النية",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تبييت النية في الصيام",
+      "النية من النهار في صوم التطوع",
+      "لا صيام لمن لم يبيت",
+      "يجزئه بنية من النهار",
+      "لا يصح صوم إلا بنية",
+      "تبييت النية",
+      "إجماع الصيام من الليل",
+      "وقت النية للصوم",
+      "صوم الفرض",
+      "صوم التطوع",
+      "النية لكل يوم من رمضان",
+      "صوم التطوع بنية بعد الفجر",
+      "صوم رمضان بنية قبل الزوال"
+     ],
+     "resultats": 242,
+     "selectionnes": [
+      "malik/636",
+      "malik/696",
+      "malik/960",
+      "malik/877",
+      "malik/641"
+     ],
+     "transmis": [
+      "malik/636",
+      "malik/696",
+      "malik/960"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/682",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1821",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/637",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/276",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/681",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/429",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/261",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1742",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1443",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/686",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/877",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "malik/641",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "تبييت النية",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "محل النية القلب",
+      "التلفظ بالنية في الصوم"
+     ],
+     "resultats": 242,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q04",
+   "ms": 2707,
+   "avant": 23,
+   "maintenant": 44,
+   "caracteres_avant": 18794,
+   "caracteres_maintenant": 44694,
+   "dossier_avant": 5374,
+   "dossier_maintenant": 5500,
+   "nouveaux": [
+    "mughni/36:63",
+    "umm/3:326",
+    "umm/3:327",
+    "mabsut/2:108",
+    "mabsut/2:107",
+    "mughni/8:25",
+    "umm/3:319",
+    "umm/3:318",
+    "umm/3:320",
+    "mabsut/1:238",
+    "mabsut/1:237",
+    "mughni/45:52",
+    "umm/3:325",
+    "umm/3:324",
+    "mabsut/2:106",
+    "mabsut/2:105",
+    "mughni/11:154",
+    "umm/3:314",
+    "malik/407",
+    "mughni/7:285",
+    "malik/342"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "انقطاع السفر ; نية الرجوع",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "المسافر إذا نوى الرجوع",
+      "متى ينقطع حكم السفر",
+      "بدا له أن يرجع",
+      "حتى يدخل بيوت القرية",
+      "نوى الرجوع إلى وطنه",
+      "انقطاع السفر",
+      "نية الرجوع",
+      "رجوع المسافر إلى وطنه",
+      "قطع السفر بالنية",
+      "قصر الصلاة",
+      "الرجوع قبل مسافة القصر",
+      "نية الإقامة تقطع القصر",
+      "يقصر حتى يدخل منزله"
+     ],
+     "resultats": 477,
+     "selectionnes": [
+      "mughni/36:63",
+      "mughni/8:25",
+      "mughni/45:52",
+      "mughni/11:154",
+      "mughni/7:284"
+     ],
+     "transmis": [
+      "mughni/36:63",
+      "mughni/8:25",
+      "mughni/45:52",
+      "mughni/11:154"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/11:178",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:106",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/37:60",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:109",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/45:71",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:115",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/14:117",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/10:52",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/7:285",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/42:213",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/7:284",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "انقطاع السفر ; نية الرجوع",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المسافر إذا نوى الرجوع",
+      "متى ينقطع حكم السفر",
+      "بدا له أن يرجع",
+      "حتى يدخل بيوت القرية",
+      "نوى الرجوع إلى وطنه",
+      "انقطاع السفر",
+      "نية الرجوع",
+      "رجوع المسافر إلى وطنه",
+      "قطع السفر بالنية",
+      "قصر الصلاة",
+      "الرجوع قبل مسافة القصر",
+      "نية الإقامة تقطع القصر",
+      "يقصر حتى يدخل منزله"
+     ],
+     "resultats": 427,
+     "selectionnes": [
+      "umm/3:326",
+      "umm/3:319",
+      "umm/3:325",
+      "umm/3:314",
+      "umm/3:320"
+     ],
+     "transmis": [
+      "umm/3:326",
+      "umm/3:319",
+      "umm/3:325",
+      "umm/3:314",
+      "umm/3:320"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/3:313",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:327",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:317",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:414",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/4:72",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:316",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/4:71",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:310",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:318",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:321",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "انقطاع السفر ; نية الرجوع",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المسافر إذا نوى الرجوع",
+      "متى ينقطع حكم السفر",
+      "بدا له أن يرجع",
+      "حتى يدخل بيوت القرية",
+      "نوى الرجوع إلى وطنه",
+      "انقطاع السفر",
+      "نية الرجوع",
+      "رجوع المسافر إلى وطنه",
+      "قطع السفر بالنية",
+      "قصر الصلاة",
+      "الرجوع قبل مسافة القصر",
+      "نية الإقامة تقطع القصر",
+      "يقصر حتى يدخل منزله"
+     ],
+     "resultats": 467,
+     "selectionnes": [
+      "mabsut/2:108",
+      "mabsut/1:238",
+      "mabsut/2:106",
+      "mabsut/27:158",
+      "mabsut/2:109"
+     ],
+     "transmis": [
+      "mabsut/2:108",
+      "mabsut/1:238",
+      "mabsut/2:106"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/2:107",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:239",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:253",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:236",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:248",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/4:149",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:237",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/22:64",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:252",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/16:45",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/27:158",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "mabsut/2:109",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "انقطاع السفر ; نية الرجوع",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المسافر إذا نوى الرجوع",
+      "متى ينقطع حكم السفر",
+      "بدا له أن يرجع",
+      "حتى يدخل بيوت القرية",
+      "نوى الرجوع إلى وطنه",
+      "انقطاع السفر",
+      "نية الرجوع",
+      "رجوع المسافر إلى وطنه",
+      "قطع السفر بالنية",
+      "قصر الصلاة",
+      "الرجوع قبل مسافة القصر",
+      "نية الإقامة تقطع القصر",
+      "يقصر حتى يدخل منزله"
+     ],
+     "resultats": 206,
+     "selectionnes": [
+      "malik/345",
+      "malik/348",
+      "malik/390",
+      "malik/407",
+      "malik/342"
+     ],
+     "transmis": [
+      "malik/345",
+      "malik/348",
+      "malik/390",
+      "malik/407",
+      "malik/342"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/347",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/344",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/343",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/420",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/340",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/350",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/392",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/396",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/341",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q05",
+   "ms": 2368,
+   "avant": 16,
+   "maintenant": 40,
+   "caracteres_avant": 16131,
+   "caracteres_maintenant": 41659,
+   "dossier_avant": 5194,
+   "dossier_maintenant": 5625,
+   "nouveaux": [
+    "mughni/8:106",
+    "umm/11:42",
+    "umm/11:41",
+    "mabsut/3:137",
+    "mabsut/3:136",
+    "malik/685",
+    "mughni/8:96",
+    "umm/11:37",
+    "mabsut/3:61",
+    "mabsut/3:60",
+    "malik/678",
+    "mughni/2:159",
+    "mughni/2:160",
+    "umm/55:971",
+    "umm/55:972",
+    "mabsut/3:86",
+    "mabsut/3:85",
+    "malik/636",
+    "mughni/8:27",
+    "bidayamujtahid/5:18",
+    "umm/11:43",
+    "umm/11:44",
+    "malik/666",
+    "mughni/8:94"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "المريض يفطر في رمضان",
+      "الفطر لأجل شرب الدواء",
+      "يخاف زيادة المرض",
+      "المرض المبيح للفطر",
+      "إذا خاف الضرر بالصوم",
+      "صوم المريض",
+      "إفطار المريض للتداوي",
+      "القضاء",
+      "الفدية",
+      "حد المرض الذي يبيح الفطر",
+      "المرض اليسير لا يبيح الفطر",
+      "إذا تحمل المريض وصام"
+     ],
+     "resultats": 489,
+     "selectionnes": [
+      "mughni/8:106",
+      "mughni/8:96",
+      "mughni/2:159",
+      "mughni/8:27",
+      "mughni/8:93"
+     ],
+     "transmis": [
+      "mughni/8:106",
+      "mughni/8:96",
+      "mughni/2:159",
+      "mughni/8:27"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/45:51",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/45:52",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:101",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:107",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:84",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/45:55",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:94",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/14:130",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:93",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "قضاء المريض ما أفطر",
+      "المريض الذي لا يرجى برؤه"
+     ],
+     "resultats": 489,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المريض يفطر في رمضان",
+      "الفطر لأجل شرب الدواء",
+      "يخاف زيادة المرض",
+      "المرض المبيح للفطر",
+      "إذا خاف الضرر بالصوم",
+      "صوم المريض",
+      "إفطار المريض للتداوي",
+      "القضاء",
+      "الفدية",
+      "حد المرض الذي يبيح الفطر",
+      "المرض اليسير لا يبيح الفطر",
+      "إذا تحمل المريض وصام"
+     ],
+     "resultats": 306,
+     "selectionnes": [
+      "bidayamujtahid/5:32",
+      "bidayamujtahid/5:26",
+      "bidayamujtahid/5:29",
+      "bidayamujtahid/5:19",
+      "bidayamujtahid/5:23"
+     ],
+     "transmis": [
+      "bidayamujtahid/5:32",
+      "bidayamujtahid/5:26",
+      "bidayamujtahid/5:29",
+      "bidayamujtahid/5:19",
+      "bidayamujtahid/5:23"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/5:30",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:33",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/8:79",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/2:162",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:44",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:112",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:35",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:154",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/5:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/6:65",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قضاء المريض ما أفطر",
+      "المريض الذي لا يرجى برؤه"
+     ],
+     "resultats": 306,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المريض يفطر في رمضان",
+      "الفطر لأجل شرب الدواء",
+      "يخاف زيادة المرض",
+      "المرض المبيح للفطر",
+      "إذا خاف الضرر بالصوم",
+      "صوم المريض",
+      "إفطار المريض للتداوي",
+      "القضاء",
+      "الفدية",
+      "حد المرض الذي يبيح الفطر",
+      "المرض اليسير لا يبيح الفطر",
+      "إذا تحمل المريض وصام"
+     ],
+     "resultats": 482,
+     "selectionnes": [
+      "umm/11:42",
+      "umm/11:37",
+      "umm/55:971",
+      "umm/11:43",
+      "umm/11:11"
+     ],
+     "transmis": [
+      "umm/11:42",
+      "umm/11:37",
+      "umm/55:971",
+      "umm/11:43"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/11:41",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:220",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/19:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/47:64",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/13:187",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/11:38",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/9:287",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/70:38",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/9:309",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/11:28",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/11:11",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قضاء المريض ما أفطر",
+      "المريض الذي لا يرجى برؤه"
+     ],
+     "resultats": 482,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المريض يفطر في رمضان",
+      "الفطر لأجل شرب الدواء",
+      "يخاف زيادة المرض",
+      "المرض المبيح للفطر",
+      "إذا خاف الضرر بالصوم",
+      "صوم المريض",
+      "إفطار المريض للتداوي",
+      "القضاء",
+      "الفدية",
+      "حد المرض الذي يبيح الفطر",
+      "المرض اليسير لا يبيح الفطر",
+      "إذا تحمل المريض وصام"
+     ],
+     "resultats": 496,
+     "selectionnes": [
+      "mabsut/3:137",
+      "mabsut/3:61",
+      "mabsut/3:86",
+      "mabsut/3:68",
+      "mabsut/3:89",
+      "mabsut/3:100",
+      "mabsut/1:112"
+     ],
+     "transmis": [
+      "mabsut/3:137",
+      "mabsut/3:61",
+      "mabsut/3:86"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/3:99",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:94",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/10:156",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:76",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/24:152",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:73",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:142",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:82",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:68",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "mabsut/3:89",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "mabsut/3:100",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "mabsut/1:112",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قضاء المريض ما أفطر",
+      "المريض الذي لا يرجى برؤه"
+     ],
+     "resultats": 496,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المريض يفطر في رمضان",
+      "الفطر لأجل شرب الدواء",
+      "يخاف زيادة المرض",
+      "المرض المبيح للفطر",
+      "إذا خاف الضرر بالصوم",
+      "صوم المريض",
+      "إفطار المريض للتداوي",
+      "القضاء",
+      "الفدية",
+      "حد المرض الذي يبيح الفطر",
+      "المرض اليسير لا يبيح الفطر",
+      "إذا تحمل المريض وصام"
+     ],
+     "resultats": 190,
+     "selectionnes": [
+      "malik/685",
+      "malik/678",
+      "malik/636",
+      "malik/666",
+      "malik/677"
+     ],
+     "transmis": [
+      "malik/685",
+      "malik/678",
+      "malik/636",
+      "malik/666"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/1031",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/656",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1200",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/682",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/922",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/686",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/694",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1494",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1731",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1411",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/677",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قضاء المريض ما أفطر",
+      "المريض الذي لا يرجى برؤه"
+     ],
+     "resultats": 190,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    },
+    {
+     "sous_question": 2,
+     "concept": "المرض المبيح للفطر",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    }
+   ]
+  },
+  {
+   "id": "Q06",
+   "ms": 2541,
+   "avant": 29,
+   "maintenant": 48,
+   "caracteres_avant": 22186,
+   "caracteres_maintenant": 41456,
+   "dossier_avant": 3105,
+   "dossier_maintenant": 3018,
+   "nouveaux": [
+    "umm/74:29",
+    "umm/74:30",
+    "bidayamujtahid/2:16",
+    "nukhba/25",
+    "umm/51:92",
+    "umm/51:93",
+    "umm/74:1",
+    "umm/55:560",
+    "umm/55:561",
+    "umm/47:74",
+    "umm/47:75",
+    "bidayamujtahid/1:150",
+    "bidayamujtahid/1:149",
+    "umm/3:228",
+    "bidayamujtahid/2:49",
+    "bidayamujtahid/2:50",
+    "bidayamujtahid/2:200",
+    "bidayamujtahid/2:198",
+    "bidayamujtahid/2:199"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الحديثان المتعارضان في الظاهر",
+      "أمكن الجمع بينهما",
+      "وعرف التاريخ فهو الناسخ",
+      "النهي للتنزيه لا للتحريم",
+      "مختلف الحديث",
+      "الناسخ والمنسوخ",
+      "اختلاف الحديث",
+      "تعارض الأخبار",
+      "الجمع والترجيح",
+      "شروط النسخ معرفة التاريخ",
+      "خصوصية النبي بالفعل",
+      "القول مقدم على الفعل"
+     ],
+     "resultats": 16,
+     "selectionnes": [
+      "nukhba/6",
+      "nukhba/25"
+     ],
+     "transmis": [
+      "nukhba/6",
+      "nukhba/25"
+     ],
+     "rejets": [
+      {
+       "passage": "nukhba/22",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/28",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/16",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/27",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/20",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/9",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/26",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/24",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/17",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/12",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "معرفة الناسخ والمنسوخ",
+      "لا يصار إلى النسخ"
+     ],
+     "resultats": 16,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تعارض القول والفعل",
+      "فعله لبيان الجواز"
+     ],
+     "resultats": 16,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الحديثان المتعارضان في الظاهر",
+      "أمكن الجمع بينهما",
+      "وعرف التاريخ فهو الناسخ",
+      "النهي للتنزيه لا للتحريم",
+      "مختلف الحديث",
+      "الناسخ والمنسوخ",
+      "اختلاف الحديث",
+      "تعارض الأخبار",
+      "الجمع والترجيح",
+      "شروط النسخ معرفة التاريخ",
+      "خصوصية النبي بالفعل",
+      "القول مقدم على الفعل"
+     ],
+     "resultats": 306,
+     "selectionnes": [
+      "ibnsalah/334",
+      "ibnsalah/5",
+      "ibnsalah/333"
+     ],
+     "transmis": [
+      "ibnsalah/334",
+      "ibnsalah/5",
+      "ibnsalah/333"
+     ],
+     "rejets": [
+      {
+       "passage": "ibnsalah/295",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/114",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/298",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/326",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/202",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/227",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/269",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/440",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/467",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "معرفة الناسخ والمنسوخ",
+      "لا يصار إلى النسخ"
+     ],
+     "resultats": 306,
+     "selectionnes": [
+      "ibnsalah/324",
+      "ibnsalah/325"
+     ],
+     "transmis": [
+      "ibnsalah/324",
+      "ibnsalah/325"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تعارض القول والفعل",
+      "فعله لبيان الجواز"
+     ],
+     "resultats": 306,
+     "selectionnes": [
+      "ibnsalah/246"
+     ],
+     "transmis": [
+      "ibnsalah/246"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الحديثان المتعارضان في الظاهر",
+      "أمكن الجمع بينهما",
+      "وعرف التاريخ فهو الناسخ",
+      "النهي للتنزيه لا للتحريم",
+      "مختلف الحديث",
+      "الناسخ والمنسوخ",
+      "اختلاف الحديث",
+      "تعارض الأخبار",
+      "الجمع والترجيح",
+      "شروط النسخ معرفة التاريخ",
+      "خصوصية النبي بالفعل",
+      "القول مقدم على الفعل"
+     ],
+     "resultats": 660,
+     "selectionnes": [
+      "umm/74:29",
+      "umm/51:92",
+      "umm/74:1",
+      "umm/55:560",
+      "umm/3:228"
+     ],
+     "transmis": [
+      "umm/74:29",
+      "umm/51:92",
+      "umm/74:1",
+      "umm/55:560",
+      "umm/3:228"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/3:192",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/51:51",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:201",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:211",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:176",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/67:155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:452",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/76:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:178",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "معرفة الناسخ والمنسوخ",
+      "لا يصار إلى النسخ"
+     ],
+     "resultats": 660,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تعارض القول والفعل",
+      "فعله لبيان الجواز"
+     ],
+     "resultats": 660,
+     "selectionnes": [
+      "umm/47:74"
+     ],
+     "transmis": [
+      "umm/47:74"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الحديثان المتعارضان في الظاهر",
+      "أمكن الجمع بينهما",
+      "وعرف التاريخ فهو الناسخ",
+      "النهي للتنزيه لا للتحريم",
+      "مختلف الحديث",
+      "الناسخ والمنسوخ",
+      "اختلاف الحديث",
+      "تعارض الأخبار",
+      "الجمع والترجيح",
+      "شروط النسخ معرفة التاريخ",
+      "خصوصية النبي بالفعل",
+      "القول مقدم على الفعل"
+     ],
+     "resultats": 508,
+     "selectionnes": [
+      "bidayamujtahid/2:16",
+      "bidayamujtahid/5:17",
+      "bidayamujtahid/2:97"
+     ],
+     "transmis": [
+      "bidayamujtahid/2:16",
+      "bidayamujtahid/5:17",
+      "bidayamujtahid/2:97"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/1:75",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:47",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/8:78",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/7:164",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:91",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:3",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "معرفة الناسخ والمنسوخ",
+      "لا يصار إلى النسخ"
+     ],
+     "resultats": 508,
+     "selectionnes": [
+      "bidayamujtahid/1:150"
+     ],
+     "transmis": [
+      "bidayamujtahid/1:150"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "مختلف الحديث ; الناسخ والمنسوخ",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "تعارض القول والفعل",
+      "فعله لبيان الجواز"
+     ],
+     "resultats": 508,
+     "selectionnes": [
+      "bidayamujtahid/2:109",
+      "bidayamujtahid/2:49",
+      "bidayamujtahid/2:200"
+     ],
+     "transmis": [
+      "bidayamujtahid/2:109",
+      "bidayamujtahid/2:49",
+      "bidayamujtahid/2:200"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q07",
+   "ms": 1956,
+   "avant": 10,
+   "maintenant": 15,
+   "caracteres_avant": 5801,
+   "caracteres_maintenant": 7895,
+   "dossier_avant": 3151,
+   "dossier_maintenant": 2368,
+   "nouveaux": [
+    "nukhba/7",
+    "nukhba/2",
+    "nukhba/1",
+    "ibnsalah/83",
+    "ibnsalah/82"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "الحديث الضعيف ; الضعيف شديد الضعف ; الحديث الموضوع",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مراتب الحديث الضعيف",
+      "الموضوع شر الضعيف",
+      "لا تحل روايته إلا",
+      "بصيغة الجزم",
+      "الموضوع هو المختلق المصنوع",
+      "الحديث الضعيف",
+      "الضعيف شديد الضعف",
+      "الحديث الموضوع",
+      "الحديث المردود",
+      "المتروك والمختلق",
+      "شروط العمل بالضعيف",
+      "رواية الموضوع مع بيان وضعه",
+      "الضعيف لا يلزم كذبه"
+     ],
+     "resultats": 17,
+     "selectionnes": [
+      "nukhba/10",
+      "nukhba/7",
+      "nukhba/2"
+     ],
+     "transmis": [
+      "nukhba/10",
+      "nukhba/7",
+      "nukhba/2"
+     ],
+     "rejets": [
+      {
+       "passage": "nukhba/21",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/24",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/8",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/9",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/28",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/14",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/27",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/20",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/19",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الحديث الضعيف ; الضعيف شديد الضعف ; الحديث الموضوع",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "رواية الضعيف بصيغة الجزم",
+      "حكم رواية الحديث الموضوع"
+     ],
+     "resultats": 17,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الحديث الضعيف ; الضعيف شديد الضعف ; الحديث الموضوع",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مراتب الحديث الضعيف",
+      "الموضوع شر الضعيف",
+      "لا تحل روايته إلا",
+      "بصيغة الجزم",
+      "الموضوع هو المختلق المصنوع",
+      "الحديث الضعيف",
+      "الضعيف شديد الضعف",
+      "الحديث الموضوع",
+      "الحديث المردود",
+      "المتروك والمختلق",
+      "شروط العمل بالضعيف",
+      "رواية الموضوع مع بيان وضعه",
+      "الضعيف لا يلزم كذبه"
+     ],
+     "resultats": 195,
+     "selectionnes": [
+      "ibnsalah/105",
+      "ibnsalah/110",
+      "ibnsalah/21",
+      "ibnsalah/41",
+      "ibnsalah/83"
+     ],
+     "transmis": [
+      "ibnsalah/105",
+      "ibnsalah/110",
+      "ibnsalah/21",
+      "ibnsalah/41",
+      "ibnsalah/83"
+     ],
+     "rejets": [
+      {
+       "passage": "ibnsalah/134",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/40",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/135",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/115",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/54",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/133",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/106",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/109",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/3",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الحديث الضعيف ; الضعيف شديد الضعف ; الحديث الموضوع",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "رواية الضعيف بصيغة الجزم",
+      "حكم رواية الحديث الموضوع"
+     ],
+     "resultats": 195,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q08",
+   "ms": 1591,
+   "avant": 14,
+   "maintenant": 18,
+   "caracteres_avant": 8129,
+   "caracteres_maintenant": 10192,
+   "dossier_avant": 3863,
+   "dossier_maintenant": 2948,
+   "nouveaux": [
+    "nukhba/15",
+    "nukhba/24",
+    "ibnsalah/3",
+    "ibnsalah/4"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "الحديث الضعيف ; تقوية بتعدد الطرق",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "ضعيف روي من وجوه",
+      "الحسن لغيره تعدد الطرق",
+      "لا يلزم من ورود الحديث",
+      "ضعف لا يزول بنحو ذلك",
+      "متى توبع السيئ الحفظ",
+      "الحديث الضعيف",
+      "تقوية بتعدد الطرق",
+      "المتابعات والشواهد",
+      "انجبار الحديث الضعيف",
+      "الحسن لغيره",
+      "ضعف ناشئ من سوء الحفظ",
+      "الراوي المتهم بالكذب أو الشاذ",
+      "لا يحتج بالضعيف وإن كثرت طرقه"
+     ],
+     "resultats": 259,
+     "selectionnes": [
+      "ibnsalah/32",
+      "ibnsalah/88",
+      "ibnsalah/54",
+      "ibnsalah/3"
+     ],
+     "transmis": [
+      "ibnsalah/32",
+      "ibnsalah/88",
+      "ibnsalah/54",
+      "ibnsalah/3"
+     ],
+     "rejets": [
+      {
+       "passage": "ibnsalah/27",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/96",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/99",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/135",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/110",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/28",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/21",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/109",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/40",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/98",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الحديث الضعيف ; تقوية بتعدد الطرق",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "ضعف يزول بمجيئه من وجوه",
+      "ضعف لا ينجبر بتعدد الطرق"
+     ],
+     "resultats": 259,
+     "selectionnes": [
+      "ibnsalah/31"
+     ],
+     "transmis": [
+      "ibnsalah/31"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الحديث الضعيف ; تقوية بتعدد الطرق",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "ضعيف روي من وجوه",
+      "الحسن لغيره تعدد الطرق",
+      "لا يلزم من ورود الحديث",
+      "ضعف لا يزول بنحو ذلك",
+      "متى توبع السيئ الحفظ",
+      "الحديث الضعيف",
+      "تقوية بتعدد الطرق",
+      "المتابعات والشواهد",
+      "انجبار الحديث الضعيف",
+      "الحسن لغيره",
+      "ضعف ناشئ من سوء الحفظ",
+      "الراوي المتهم بالكذب أو الشاذ",
+      "لا يحتج بالضعيف وإن كثرت طرقه"
+     ],
+     "resultats": 18,
+     "selectionnes": [
+      "nukhba/15",
+      "nukhba/24"
+     ],
+     "transmis": [
+      "nukhba/15",
+      "nukhba/24"
+     ],
+     "rejets": [
+      {
+       "passage": "nukhba/1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/10",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/11",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/28",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/27",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/18",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/19",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/14",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/23",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الحديث الضعيف ; تقوية بتعدد الطرق",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "ضعف يزول بمجيئه من وجوه",
+      "ضعف لا ينجبر بتعدد الطرق"
+     ],
+     "resultats": 18,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q09",
+   "ms": 1679,
+   "avant": 18,
+   "maintenant": 24,
+   "caracteres_avant": 15300,
+   "caracteres_maintenant": 21619,
+   "dossier_avant": 3030,
+   "dossier_maintenant": 2207,
+   "nouveaux": [
+    "bidayamujtahid/10:1",
+    "bidayamujtahid/1:8",
+    "bidayamujtahid/2:181",
+    "bidayamujtahid/2:180",
+    "bidayamujtahid/19:35",
+    "bidayamujtahid/19:36"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "نسبة القول ; حكاية الخلاف",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "غرضي في هذا الكتاب",
+      "والمختار عندي",
+      "فإن قصدنا إنما هو",
+      "والأظهر عندي",
+      "قال القاضي رضي الله عنه",
+      "نسبة القول",
+      "حكاية الخلاف",
+      "اختيار ابن رشد",
+      "رأي القاضي أبي الوليد",
+      "الترجيح",
+      "والذي أقول به",
+      "ولعل الأرجح",
+      "وفيه نظر عندي"
+     ],
+     "resultats": 498,
+     "selectionnes": [
+      "bidayamujtahid/10:1",
+      "bidayamujtahid/1:8",
+      "bidayamujtahid/1:1",
+      "bidayamujtahid/1:47",
+      "bidayamujtahid/2:181",
+      "bidayamujtahid/19:35",
+      "bidayamujtahid/1:40"
+     ],
+     "transmis": [
+      "bidayamujtahid/10:1",
+      "bidayamujtahid/1:8",
+      "bidayamujtahid/1:1",
+      "bidayamujtahid/1:47",
+      "bidayamujtahid/2:181",
+      "bidayamujtahid/19:35",
+      "bidayamujtahid/1:40"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/2:198",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/2:96",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:60",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:212",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/8:32",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/18:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:220",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:42",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q10",
+   "ms": 3277,
+   "avant": 23,
+   "maintenant": 41,
+   "caracteres_avant": 24013,
+   "caracteres_maintenant": 46471,
+   "dossier_avant": 4895,
+   "dossier_maintenant": 4719,
+   "nouveaux": [
+    "bidayamujtahid/2:141",
+    "bidayamujtahid/2:142",
+    "mughni/11:5",
+    "mabsut/30:30",
+    "mughni/37:91",
+    "mabsut/2:146",
+    "mabsut/2:145",
+    "umm/23:5",
+    "umm/23:6",
+    "bidayamujtahid/2:145",
+    "mughni/33:243",
+    "mughni/33:244",
+    "mabsut/2:45",
+    "mughni/6:49",
+    "mabsut/2:44",
+    "umm/73:9",
+    "mughni/28:6",
+    "mabsut/1:162"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلفوا في أفعال الصلاة",
+      "اختلفوا في القراءة خلف الإمام",
+      "اختلف العلماء في رفع اليدين",
+      "وسبب اختلافهم في ذلك",
+      "اختلفوا في قراءة البسملة",
+      "اختلاف الفقهاء",
+      "صفة الصلاة",
+      "الخلاف في هيئات الصلاة",
+      "اختلاف الأئمة في الصلاة",
+      "أسباب الاختلاف",
+      "ما اتفقوا عليه في الصلاة",
+      "أجمعوا على أركان الصلاة",
+      "اختلفوا في وجوب قراءة الفاتحة"
+     ],
+     "resultats": 533,
+     "selectionnes": [
+      "bidayamujtahid/2:141",
+      "bidayamujtahid/2:80",
+      "bidayamujtahid/2:145",
+      "bidayamujtahid/3:22",
+      "bidayamujtahid/6:49",
+      "bidayamujtahid/2:73"
+     ],
+     "transmis": [
+      "bidayamujtahid/2:141",
+      "bidayamujtahid/2:80",
+      "bidayamujtahid/2:145",
+      "bidayamujtahid/3:22"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/7:70",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:221",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:211",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/3:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/3:19",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:81",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:16",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:214",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/6:49",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "bidayamujtahid/2:73",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أسباب اختلاف الفقهاء",
+      "سبب اختلافهم اختلاف الآثار"
+     ],
+     "resultats": 533,
+     "selectionnes": [
+      "bidayamujtahid/1:117"
+     ],
+     "transmis": [
+      "bidayamujtahid/1:117"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "اختلفوا في أفعال الصلاة",
+      "اختلفوا في القراءة خلف الإمام",
+      "اختلف العلماء في رفع اليدين",
+      "وسبب اختلافهم في ذلك",
+      "اختلفوا في قراءة البسملة",
+      "اختلاف الفقهاء",
+      "صفة الصلاة",
+      "الخلاف في هيئات الصلاة",
+      "اختلاف الأئمة في الصلاة",
+      "أسباب الاختلاف",
+      "ما اتفقوا عليه في الصلاة",
+      "أجمعوا على أركان الصلاة",
+      "اختلفوا في وجوب قراءة الفاتحة"
+     ],
+     "resultats": 614,
+     "selectionnes": [
+      "mughni/11:5",
+      "mughni/37:91",
+      "mughni/33:243",
+      "mughni/6:49",
+      "mughni/7:6"
+     ],
+     "transmis": [
+      "mughni/11:5",
+      "mughni/37:91",
+      "mughni/33:243",
+      "mughni/6:49"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/38:39",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/7:69",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/16:31",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/11:133",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/14:152",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:87",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/11:284",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "mughni/11:219",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/38:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/7:6",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "أسباب اختلاف الفقهاء",
+      "سبب اختلافهم اختلاف الآثار"
+     ],
+     "resultats": 614,
+     "selectionnes": [
+      "mughni/28:6"
+     ],
+     "transmis": [
+      "mughni/28:6"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلفوا في أفعال الصلاة",
+      "اختلفوا في القراءة خلف الإمام",
+      "اختلف العلماء في رفع اليدين",
+      "وسبب اختلافهم في ذلك",
+      "اختلفوا في قراءة البسملة",
+      "اختلاف الفقهاء",
+      "صفة الصلاة",
+      "الخلاف في هيئات الصلاة",
+      "اختلاف الأئمة في الصلاة",
+      "أسباب الاختلاف",
+      "ما اتفقوا عليه في الصلاة",
+      "أجمعوا على أركان الصلاة",
+      "اختلفوا في وجوب قراءة الفاتحة"
+     ],
+     "resultats": 614,
+     "selectionnes": [
+      "mabsut/30:30",
+      "mabsut/2:146",
+      "mabsut/2:46",
+      "mabsut/2:45",
+      "mabsut/1:16"
+     ],
+     "transmis": [
+      "mabsut/30:30",
+      "mabsut/2:146",
+      "mabsut/2:46",
+      "mabsut/2:45"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/13:82",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:199",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/9:117",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/6:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:63",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/13:34",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/9:166",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:11",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:16",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أسباب اختلاف الفقهاء",
+      "سبب اختلافهم اختلاف الآثار"
+     ],
+     "resultats": 614,
+     "selectionnes": [
+      "mabsut/1:162"
+     ],
+     "transmis": [
+      "mabsut/1:162"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلفوا في أفعال الصلاة",
+      "اختلفوا في القراءة خلف الإمام",
+      "اختلف العلماء في رفع اليدين",
+      "وسبب اختلافهم في ذلك",
+      "اختلفوا في قراءة البسملة",
+      "اختلاف الفقهاء",
+      "صفة الصلاة",
+      "الخلاف في هيئات الصلاة",
+      "اختلاف الأئمة في الصلاة",
+      "أسباب الاختلاف",
+      "ما اتفقوا عليه في الصلاة",
+      "أجمعوا على أركان الصلاة",
+      "اختلفوا في وجوب قراءة الفاتحة"
+     ],
+     "resultats": 620,
+     "selectionnes": [
+      "umm/3:257",
+      "umm/23:5",
+      "umm/3:256",
+      "umm/73:9",
+      "umm/74:243",
+      "umm/3:203"
+     ],
+     "transmis": [
+      "umm/3:257",
+      "umm/23:5",
+      "umm/3:256",
+      "umm/73:9"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/75:28",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:259",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:260",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:269",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:261",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/70:48",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:258",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:165",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/21:73",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:243",
+       "cause": "faute de place"
+      },
+      {
+       "passage": "umm/3:203",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الفقهاء ; صفة الصلاة",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أسباب اختلاف الفقهاء",
+      "سبب اختلافهم اختلاف الآثار"
+     ],
+     "resultats": 620,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q11",
+   "ms": 2393,
+   "avant": 28,
+   "maintenant": 46,
+   "caracteres_avant": 25519,
+   "caracteres_maintenant": 41109,
+   "dossier_avant": 4769,
+   "dossier_maintenant": 4601,
+   "nouveaux": [
+    "mughni/38:92",
+    "umm/3:196",
+    "umm/3:197",
+    "mughni/43:31",
+    "umm/21:126",
+    "mughni/45:83",
+    "umm/75:67",
+    "umm/75:66",
+    "mughni/26:65",
+    "umm/21:48",
+    "umm/21:49",
+    "umm/21:50",
+    "mughni/12:206",
+    "mughni/12:207",
+    "umm/21:57",
+    "mughni/37:8",
+    "mughni/37:9",
+    "mughni/15:49"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "القول القديم ; القول الجديد ; المعتمد في المذهب",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قال الشافعي في القديم",
+      "القديم والجديد من قولي الشافعي",
+      "وقال في القديم",
+      "وقال في الجديد",
+      "وهو قول الشافعي القديم",
+      "القول القديم",
+      "القول الجديد",
+      "المعتمد في المذهب",
+      "قولا الشافعي",
+      "مذهب الشافعي بالعراق ومصر",
+      "متى يفتى بالقديم",
+      "مسائل يفتى فيها بالقديم",
+      "خالف الأصحاب نص الشافعي"
+     ],
+     "resultats": 417,
+     "selectionnes": [
+      "umm/3:193",
+      "umm/3:196",
+      "umm/21:126",
+      "umm/75:67",
+      "umm/21:48",
+      "umm/21:57"
+     ],
+     "transmis": [
+      "umm/3:193",
+      "umm/3:196",
+      "umm/21:126",
+      "umm/75:67",
+      "umm/21:48",
+      "umm/21:57"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/74:262",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/21:59",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/39:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:274",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:153",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:197",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/57:376",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:192",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/50:38",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "القول القديم ; القول الجديد ; المعتمد في المذهب",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "المذهب عند أصحاب الشافعي",
+      "الفتوى على القول القديم"
+     ],
+     "resultats": 417,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "القول القديم ; القول الجديد ; المعتمد في المذهب",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "قال الشافعي في القديم",
+      "القديم والجديد من قولي الشافعي",
+      "وقال في القديم",
+      "وقال في الجديد",
+      "وهو قول الشافعي القديم",
+      "القول القديم",
+      "القول الجديد",
+      "المعتمد في المذهب",
+      "قولا الشافعي",
+      "مذهب الشافعي بالعراق ومصر",
+      "متى يفتى بالقديم",
+      "مسائل يفتى فيها بالقديم",
+      "خالف الأصحاب نص الشافعي"
+     ],
+     "resultats": 433,
+     "selectionnes": [
+      "mughni/38:92",
+      "mughni/43:31",
+      "mughni/45:83",
+      "mughni/26:65",
+      "mughni/37:8",
+      "mughni/15:49"
+     ],
+     "transmis": [
+      "mughni/38:92",
+      "mughni/43:31",
+      "mughni/45:83",
+      "mughni/26:65",
+      "mughni/37:8",
+      "mughni/15:49"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/38:19",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/7:264",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/43:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:171",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:121",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/17:45",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/31:38",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/10:185",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "القول القديم ; القول الجديد ; المعتمد في المذهب",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "المذهب عند أصحاب الشافعي",
+      "الفتوى على القول القديم"
+     ],
+     "resultats": 433,
+     "selectionnes": [
+      "mughni/12:206"
+     ],
+     "transmis": [
+      "mughni/12:206"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q12",
+   "ms": 2493,
+   "avant": 22,
+   "maintenant": 46,
+   "caracteres_avant": 17737,
+   "caracteres_maintenant": 43446,
+   "dossier_avant": 3483,
+   "dossier_maintenant": 3118,
+   "nouveaux": [
+    "umm/3:201",
+    "umm/3:202",
+    "malik/105",
+    "umm/55:8",
+    "umm/55:9",
+    "malik/1621",
+    "bidayamujtahid/2:193",
+    "bidayamujtahid/2:194",
+    "umm/4:22",
+    "malik/1347",
+    "ibnsalah/351",
+    "ibnsalah/352",
+    "ibnsalah/353",
+    "bidayamujtahid/7:96",
+    "umm/55:560",
+    "umm/55:561",
+    "malik/1494",
+    "ibnsalah/350",
+    "ibnsalah/349",
+    "bidayamujtahid/5:17",
+    "bidayamujtahid/5:16",
+    "bidayamujtahid/5:18",
+    "umm/74:29",
+    "umm/74:30"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلاف الصحابة على قولين",
+      "الاختلاف من جهة المباح",
+      "من الاختلاف المباح",
+      "أمكن الجمع بينهما",
+      "اختلف أصحاب رسول الله",
+      "اختلاف الصحابة",
+      "اختلاف الآثار",
+      "تعارض أفعال الصحابة",
+      "اختلاف التنوع",
+      "الجمع والترجيح",
+      "شرط الجمع بغير تعسف",
+      "معرفة الناسخ والمنسوخ",
+      "المصيب واحد والآخر مخطئ"
+     ],
+     "resultats": 310,
+     "selectionnes": [
+      "ibnsalah/396",
+      "ibnsalah/325",
+      "ibnsalah/351",
+      "ibnsalah/350"
+     ],
+     "transmis": [
+      "ibnsalah/396",
+      "ibnsalah/325",
+      "ibnsalah/351",
+      "ibnsalah/350"
+     ],
+     "rejets": [
+      {
+       "passage": "ibnsalah/96",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/298",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/202",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/340",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/333",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/241",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/103",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/19",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ibnsalah/348",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/342",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الترجيح بين الأحاديث المتعارضة"
+     ],
+     "resultats": 310,
+     "selectionnes": [
+      "ibnsalah/334"
+     ],
+     "transmis": [
+      "ibnsalah/334"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلاف الصحابة على قولين",
+      "الاختلاف من جهة المباح",
+      "من الاختلاف المباح",
+      "أمكن الجمع بينهما",
+      "اختلف أصحاب رسول الله",
+      "اختلاف الصحابة",
+      "اختلاف الآثار",
+      "تعارض أفعال الصحابة",
+      "اختلاف التنوع",
+      "الجمع والترجيح",
+      "شرط الجمع بغير تعسف",
+      "معرفة الناسخ والمنسوخ",
+      "المصيب واحد والآخر مخطئ"
+     ],
+     "resultats": 17,
+     "selectionnes": [
+      "nukhba/6"
+     ],
+     "transmis": [
+      "nukhba/6"
+     ],
+     "rejets": [
+      {
+       "passage": "nukhba/22",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/16",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/20",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/17",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/26",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/28",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/27",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/24",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/13",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/8",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/18",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/5",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الترجيح بين الأحاديث المتعارضة"
+     ],
+     "resultats": 17,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلاف الصحابة على قولين",
+      "الاختلاف من جهة المباح",
+      "من الاختلاف المباح",
+      "أمكن الجمع بينهما",
+      "اختلف أصحاب رسول الله",
+      "اختلاف الصحابة",
+      "اختلاف الآثار",
+      "تعارض أفعال الصحابة",
+      "اختلاف التنوع",
+      "الجمع والترجيح",
+      "شرط الجمع بغير تعسف",
+      "معرفة الناسخ والمنسوخ",
+      "المصيب واحد والآخر مخطئ"
+     ],
+     "resultats": 527,
+     "selectionnes": [
+      "bidayamujtahid/2:136",
+      "bidayamujtahid/1:75",
+      "bidayamujtahid/2:193",
+      "bidayamujtahid/5:17",
+      "bidayamujtahid/6:32"
+     ],
+     "transmis": [
+      "bidayamujtahid/2:136",
+      "bidayamujtahid/1:75",
+      "bidayamujtahid/2:193",
+      "bidayamujtahid/5:17"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/7:51",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/3:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:224",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:61",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/9:70",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/3:19",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:197",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/6:32",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الترجيح بين الأحاديث المتعارضة"
+     ],
+     "resultats": 527,
+     "selectionnes": [
+      "bidayamujtahid/7:96"
+     ],
+     "transmis": [
+      "bidayamujtahid/7:96"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلاف الصحابة على قولين",
+      "الاختلاف من جهة المباح",
+      "من الاختلاف المباح",
+      "أمكن الجمع بينهما",
+      "اختلف أصحاب رسول الله",
+      "اختلاف الصحابة",
+      "اختلاف الآثار",
+      "تعارض أفعال الصحابة",
+      "اختلاف التنوع",
+      "الجمع والترجيح",
+      "شرط الجمع بغير تعسف",
+      "معرفة الناسخ والمنسوخ",
+      "المصيب واحد والآخر مخطئ"
+     ],
+     "resultats": 667,
+     "selectionnes": [
+      "umm/3:201",
+      "umm/4:22",
+      "umm/74:29"
+     ],
+     "transmis": [
+      "umm/3:201",
+      "umm/4:22",
+      "umm/74:29"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/72:63",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/39:11",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:39",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:243",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:247",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:239",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/74:225",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:9",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/46:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/20:223",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الترجيح بين الأحاديث المتعارضة"
+     ],
+     "resultats": 667,
+     "selectionnes": [
+      "umm/55:8",
+      "umm/55:560"
+     ],
+     "transmis": [
+      "umm/55:8",
+      "umm/55:560"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلاف الصحابة على قولين",
+      "الاختلاف من جهة المباح",
+      "من الاختلاف المباح",
+      "أمكن الجمع بينهما",
+      "اختلف أصحاب رسول الله",
+      "اختلاف الصحابة",
+      "اختلاف الآثار",
+      "تعارض أفعال الصحابة",
+      "اختلاف التنوع",
+      "الجمع والترجيح",
+      "شرط الجمع بغير تعسف",
+      "معرفة الناسخ والمنسوخ",
+      "المصيب واحد والآخر مخطئ"
+     ],
+     "resultats": 190,
+     "selectionnes": [
+      "malik/105",
+      "malik/1621",
+      "malik/1347",
+      "malik/1494"
+     ],
+     "transmis": [
+      "malik/105",
+      "malik/1621",
+      "malik/1347",
+      "malik/1494"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/1600",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/246",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/243",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/431",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/587",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1128",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/228",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/903",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1476",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/695",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1600~2",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": true
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف الصحابة",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "مختلف الحديث الجمع بينهما",
+      "الترجيح بين الأحاديث المتعارضة"
+     ],
+     "resultats": 190,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": true
+    }
+   ]
+  },
+  {
+   "id": "Q13",
+   "ms": 1672,
+   "avant": 15,
+   "maintenant": 23,
+   "caracteres_avant": 12696,
+   "caracteres_maintenant": 20673,
+   "dossier_avant": 3428,
+   "dossier_maintenant": 2602,
+   "nouveaux": [
+    "bidayamujtahid/1:7",
+    "bidayamujtahid/1:6",
+    "bidayamujtahid/13:68",
+    "bidayamujtahid/13:67",
+    "bidayamujtahid/9:31",
+    "bidayamujtahid/9:32",
+    "bidayamujtahid/6:3",
+    "bidayamujtahid/6:2"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "اختلاف التنوع",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "اختلاف التنوع واختلاف التضاد",
+      "اللفظ يحتمل معنيين",
+      "يحتمل المعنيين جميعا",
+      "وكلا المعنيين صحيح",
+      "والمعنى متقارب",
+      "اختلاف التنوع",
+      "اختلاف المفسرين في المعنى",
+      "وجوه التأويل",
+      "اللفظ المشترك",
+      "ترجمة معاني القرآن",
+      "حمل الآية على المعنيين",
+      "تعارض المعنيين والترجيح بينهما",
+      "اختلاف التضاد في التفسير"
+     ],
+     "resultats": 507,
+     "selectionnes": [
+      "bidayamujtahid/1:7",
+      "bidayamujtahid/2:11",
+      "bidayamujtahid/13:68",
+      "bidayamujtahid/9:31",
+      "bidayamujtahid/7:164"
+     ],
+     "transmis": [
+      "bidayamujtahid/1:7",
+      "bidayamujtahid/2:11",
+      "bidayamujtahid/13:68",
+      "bidayamujtahid/9:31",
+      "bidayamujtahid/7:164"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/4:29",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/4:56",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/11:137",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:202",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/19:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:221",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/10:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:78",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/1:108",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف التنوع",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أحسن طرق التفسير",
+      "تفسير القرآن بالقرآن والسنة"
+     ],
+     "resultats": 507,
+     "selectionnes": [
+      "bidayamujtahid/6:3"
+     ],
+     "transmis": [
+      "bidayamujtahid/6:3"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف التنوع",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    },
+    {
+     "sous_question": 2,
+     "concept": "اختلاف التنوع",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    }
+   ]
+  },
+  {
+   "id": "Q14",
+   "ms": 2668,
+   "avant": 14,
+   "maintenant": 34,
+   "caracteres_avant": 14506,
+   "caracteres_maintenant": 34745,
+   "dossier_avant": 2754,
+   "dossier_maintenant": 2406,
+   "nouveaux": [
+    "umm/20:254",
+    "mughni/42:107",
+    "umm/70:91",
+    "mughni/42:208",
+    "umm/62:7",
+    "umm/62:8",
+    "bidayamujtahid/9:14",
+    "mughni/8:31",
+    "mughni/8:30",
+    "umm/55:580",
+    "bidayamujtahid/1:118",
+    "bidayamujtahid/1:117",
+    "mughni/37:261",
+    "mughni/37:260",
+    "umm/20:1",
+    "umm/20:2",
+    "bidayamujtahid/4:40",
+    "mughni/7:115",
+    "mughni/7:116",
+    "umm/54:181"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "الاستدلال ببعض الآية",
+      "دلالة السياق على الأحكام",
+      "سياق الآية يدل على",
+      "أول الآية وآخرها",
+      "دلالة السياق",
+      "عموم اللفظ",
+      "الاستدلال بجزء من الآية",
+      "مراعاة سياق الكلام",
+      "سبب النزول",
+      "عموم اللفظ مستقل بنفسه",
+      "عام أريد به الخاص",
+      "قصر العام على سببه"
+     ],
+     "resultats": 491,
+     "selectionnes": [
+      "umm/20:254",
+      "umm/70:91",
+      "umm/62:7",
+      "umm/55:580",
+      "umm/20:1",
+      "umm/54:181"
+     ],
+     "transmis": [
+      "umm/20:254",
+      "umm/70:91",
+      "umm/62:7",
+      "umm/55:580",
+      "umm/20:1",
+      "umm/54:181"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/67:230",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/55:565",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/70:117",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/47:40",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/67:79",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/1:132",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/52:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/78:53",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/4:59",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "العبرة بعموم اللفظ",
+      "لا بخصوص السبب"
+     ],
+     "resultats": 491,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "الاستدلال ببعض الآية",
+      "دلالة السياق على الأحكام",
+      "سياق الآية يدل على",
+      "أول الآية وآخرها",
+      "دلالة السياق",
+      "عموم اللفظ",
+      "الاستدلال بجزء من الآية",
+      "مراعاة سياق الكلام",
+      "سبب النزول",
+      "عموم اللفظ مستقل بنفسه",
+      "عام أريد به الخاص",
+      "قصر العام على سببه"
+     ],
+     "resultats": 445,
+     "selectionnes": [
+      "bidayamujtahid/1:59",
+      "bidayamujtahid/1:3",
+      "bidayamujtahid/9:14",
+      "bidayamujtahid/1:118",
+      "bidayamujtahid/7:19"
+     ],
+     "transmis": [
+      "bidayamujtahid/1:59",
+      "bidayamujtahid/1:3",
+      "bidayamujtahid/9:14",
+      "bidayamujtahid/1:118",
+      "bidayamujtahid/7:19"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/10:18",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/10:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:26",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:36",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/7:65",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/16:7",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/4:14",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "العبرة بعموم اللفظ",
+      "لا بخصوص السبب"
+     ],
+     "resultats": 445,
+     "selectionnes": [
+      "bidayamujtahid/4:40"
+     ],
+     "transmis": [
+      "bidayamujtahid/4:40"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "الاستدلال ببعض الآية",
+      "دلالة السياق على الأحكام",
+      "سياق الآية يدل على",
+      "أول الآية وآخرها",
+      "دلالة السياق",
+      "عموم اللفظ",
+      "الاستدلال بجزء من الآية",
+      "مراعاة سياق الكلام",
+      "سبب النزول",
+      "عموم اللفظ مستقل بنفسه",
+      "عام أريد به الخاص",
+      "قصر العام على سببه"
+     ],
+     "resultats": 472,
+     "selectionnes": [
+      "mughni/42:107",
+      "mughni/42:208",
+      "mughni/37:261"
+     ],
+     "transmis": [
+      "mughni/42:107",
+      "mughni/42:208",
+      "mughni/37:261"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/7:116",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/44:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/29:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/12:184",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:273",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/28:27",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/11:241",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:57",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/42:216",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/20:56",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "العبرة بعموم اللفظ",
+      "لا بخصوص السبب"
+     ],
+     "resultats": 472,
+     "selectionnes": [
+      "mughni/8:31",
+      "mughni/7:115"
+     ],
+     "transmis": [
+      "mughni/8:31",
+      "mughni/7:115"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    },
+    {
+     "sous_question": 2,
+     "concept": "دلالة السياق ; عموم اللفظ",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    }
+   ]
+  },
+  {
+   "id": "Q15",
+   "ms": 3557,
+   "avant": 24,
+   "maintenant": 49,
+   "caracteres_avant": 22855,
+   "caracteres_maintenant": 47838,
+   "dossier_avant": 5699,
+   "dossier_maintenant": 6383,
+   "nouveaux": [
+    "mughni/13:17",
+    "umm/20:250",
+    "umm/20:251",
+    "umm/20:252",
+    "malik/1337",
+    "mughni/12:37",
+    "umm/21:112",
+    "malik/1392",
+    "mughni/13:346",
+    "umm/21:152",
+    "malik/1342",
+    "bidayamujtahid/13:38",
+    "bidayamujtahid/13:39",
+    "mughni/12:193",
+    "umm/67:167",
+    "malik/1293",
+    "mughni/13:330",
+    "umm/20:198",
+    "malik/256",
+    "mughni/13:19",
+    "umm/20:76",
+    "umm/20:77",
+    "malik/941",
+    "mughni/20:103",
+    "umm/13:99"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "بيع ما ليس عندك",
+      "بيع الإنسان ما لا يملك",
+      "لا تبع ما ليس عندك",
+      "نهى عن ربح ما لم يضمن",
+      "السلم في الذمة",
+      "السلم",
+      "بيع المعدوم",
+      "بيع الموصوف في الذمة",
+      "الوكالة والسمسرة",
+      "شروط صحة السلم",
+      "السلم الحال",
+      "جواز بيع غير الطعام قبل قبضه"
+     ],
+     "resultats": 482,
+     "selectionnes": [
+      "bidayamujtahid/11:40",
+      "bidayamujtahid/11:155",
+      "bidayamujtahid/13:38",
+      "bidayamujtahid/11:150",
+      "bidayamujtahid/13:3"
+     ],
+     "transmis": [
+      "bidayamujtahid/11:40",
+      "bidayamujtahid/11:155",
+      "bidayamujtahid/13:38",
+      "bidayamujtahid/11:150",
+      "bidayamujtahid/13:3"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/18:59",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/11:151",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:160",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:157",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:153",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:152",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:117",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:154",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "السلم في الموصوف في الذمة",
+      "قبض رأس مال السلم"
+     ],
+     "resultats": 482,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "بيع الطعام قبل قبضه",
+      "بيع المبيع قبل القبض"
+     ],
+     "resultats": 482,
+     "selectionnes": [
+      "bidayamujtahid/11:156",
+      "bidayamujtahid/11:39"
+     ],
+     "transmis": [
+      "bidayamujtahid/11:156",
+      "bidayamujtahid/11:39"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 4,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أجرة السمسار",
+      "بع هذا الثوب فما زاد"
+     ],
+     "resultats": 482,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "بيع ما ليس عندك",
+      "بيع الإنسان ما لا يملك",
+      "لا تبع ما ليس عندك",
+      "نهى عن ربح ما لم يضمن",
+      "السلم في الذمة",
+      "السلم",
+      "بيع المعدوم",
+      "بيع الموصوف في الذمة",
+      "الوكالة والسمسرة",
+      "شروط صحة السلم",
+      "السلم الحال",
+      "جواز بيع غير الطعام قبل قبضه"
+     ],
+     "resultats": 737,
+     "selectionnes": [
+      "mughni/13:17",
+      "mughni/12:37",
+      "mughni/13:346",
+      "mughni/12:193",
+      "mughni/13:330"
+     ],
+     "transmis": [
+      "mughni/13:17",
+      "mughni/12:37",
+      "mughni/13:346",
+      "mughni/12:193",
+      "mughni/13:330"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/13:314",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:159",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:215",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:334",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/12:234",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:286",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/26:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:328",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "السلم في الموصوف في الذمة",
+      "قبض رأس مال السلم"
+     ],
+     "resultats": 737,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "بيع الطعام قبل قبضه",
+      "بيع المبيع قبل القبض"
+     ],
+     "resultats": 737,
+     "selectionnes": [
+      "mughni/13:19"
+     ],
+     "transmis": [
+      "mughni/13:19"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 4,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "أجرة السمسار",
+      "بع هذا الثوب فما زاد"
+     ],
+     "resultats": 737,
+     "selectionnes": [
+      "mughni/20:103"
+     ],
+     "transmis": [
+      "mughni/20:103"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "بيع ما ليس عندك",
+      "بيع الإنسان ما لا يملك",
+      "لا تبع ما ليس عندك",
+      "نهى عن ربح ما لم يضمن",
+      "السلم في الذمة",
+      "السلم",
+      "بيع المعدوم",
+      "بيع الموصوف في الذمة",
+      "الوكالة والسمسرة",
+      "شروط صحة السلم",
+      "السلم الحال",
+      "جواز بيع غير الطعام قبل قبضه"
+     ],
+     "resultats": 749,
+     "selectionnes": [
+      "umm/20:250",
+      "umm/21:112",
+      "umm/67:167",
+      "umm/13:99"
+     ],
+     "transmis": [
+      "umm/20:250",
+      "umm/21:112",
+      "umm/67:167",
+      "umm/13:99"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/21:111",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/72:51",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/20:197",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/21:160",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/21:32",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/20:205",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/21:148",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/72:48",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "السلم في الموصوف في الذمة",
+      "قبض رأس مال السلم"
+     ],
+     "resultats": 749,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "بيع الطعام قبل قبضه",
+      "بيع المبيع قبل القبض"
+     ],
+     "resultats": 749,
+     "selectionnes": [
+      "umm/21:152",
+      "umm/20:198"
+     ],
+     "transmis": [
+      "umm/21:152",
+      "umm/20:198"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 4,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أجرة السمسار",
+      "بع هذا الثوب فما زاد"
+     ],
+     "resultats": 749,
+     "selectionnes": [
+      "umm/20:76"
+     ],
+     "transmis": [
+      "umm/20:76"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "بيع ما ليس عندك",
+      "بيع الإنسان ما لا يملك",
+      "لا تبع ما ليس عندك",
+      "نهى عن ربح ما لم يضمن",
+      "السلم في الذمة",
+      "السلم",
+      "بيع المعدوم",
+      "بيع الموصوف في الذمة",
+      "الوكالة والسمسرة",
+      "شروط صحة السلم",
+      "السلم الحال",
+      "جواز بيع غير الطعام قبل قبضه"
+     ],
+     "resultats": 335,
+     "selectionnes": [
+      "malik/1337",
+      "malik/1392",
+      "malik/1293"
+     ],
+     "transmis": [
+      "malik/1337",
+      "malik/1392",
+      "malik/1293"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/1706",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1274",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1365",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1347",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/646",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1373",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/319",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1364",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "السلم في الموصوف في الذمة",
+      "قبض رأس مال السلم"
+     ],
+     "resultats": 335,
+     "selectionnes": [
+      "malik/256"
+     ],
+     "transmis": [
+      "malik/256"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "بيع الطعام قبل قبضه",
+      "بيع المبيع قبل القبض"
+     ],
+     "resultats": 335,
+     "selectionnes": [
+      "malik/1342",
+      "malik/941"
+     ],
+     "transmis": [
+      "malik/1342",
+      "malik/941"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 4,
+     "concept": "بيع ما ليس عندك ; السلم",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "أجرة السمسار",
+      "بع هذا الثوب فما زاد"
+     ],
+     "resultats": 335,
+     "selectionnes": [
+      "malik/1318"
+     ],
+     "transmis": [
+      "malik/1318"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q16",
+   "ms": 2561,
+   "avant": 22,
+   "maintenant": 37,
+   "caracteres_avant": 25726,
+   "caracteres_maintenant": 42295,
+   "dossier_avant": 4599,
+   "dossier_maintenant": 4373,
+   "nouveaux": [
+    "mughni/33:29",
+    "mughni/33:28",
+    "mughni/33:30",
+    "mughni/33:21",
+    "mughni/33:155",
+    "mughni/33:154",
+    "mughni/33:156",
+    "mughni/6:132",
+    "mughni/33:290",
+    "mughni/33:289",
+    "mughni/33:203",
+    "mughni/33:204",
+    "mughni/33:10",
+    "bidayamujtahid/12:76",
+    "bidayamujtahid/12:75"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "الفرائض",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "قضاء الدين قبل الميراث",
+      "مؤنة التجهيز والدين والوصية",
+      "فإن كن نساء فوق اثنتين",
+      "فلهن الثمن مما تركتم",
+      "من بعد وصية يوصي بها",
+      "الفرائض",
+      "علم المواريث",
+      "قسمة التركة",
+      "العصبة",
+      "ديون الميت",
+      "شروط الإرث وموانعه",
+      "القاتل لا يرث",
+      "ميراث البنتين النصف ابن عباس"
+     ],
+     "resultats": 739,
+     "selectionnes": [
+      "mughni/33:21",
+      "mughni/33:155",
+      "mughni/6:132",
+      "mughni/33:203",
+      "mughni/33:10"
+     ],
+     "transmis": [
+      "mughni/33:21",
+      "mughni/33:155",
+      "mughni/6:132",
+      "mughni/33:203",
+      "mughni/33:10"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/33:23",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/32:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:8",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:107",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:61",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:238",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:24",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الفرائض",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "ميراث الزوجة مع الولد",
+      "ميراث البنتين الثلثان"
+     ],
+     "resultats": 739,
+     "selectionnes": [
+      "mughni/33:290"
+     ],
+     "transmis": [
+      "mughni/33:290"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "الفرائض",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "ما بقي فلأولى رجل",
+      "الأخوات مع البنات عصبة"
+     ],
+     "resultats": 739,
+     "selectionnes": [
+      "mughni/33:29"
+     ],
+     "transmis": [
+      "mughni/33:29"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الفرائض",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قضاء الدين قبل الميراث",
+      "مؤنة التجهيز والدين والوصية",
+      "فإن كن نساء فوق اثنتين",
+      "فلهن الثمن مما تركتم",
+      "من بعد وصية يوصي بها",
+      "الفرائض",
+      "علم المواريث",
+      "قسمة التركة",
+      "العصبة",
+      "ديون الميت",
+      "شروط الإرث وموانعه",
+      "القاتل لا يرث",
+      "ميراث البنتين النصف ابن عباس"
+     ],
+     "resultats": 553,
+     "selectionnes": [
+      "bidayamujtahid/16:13",
+      "bidayamujtahid/16:20",
+      "bidayamujtahid/16:16",
+      "bidayamujtahid/13:27",
+      "bidayamujtahid/16:11",
+      "bidayamujtahid/16:48",
+      "bidayamujtahid/12:76"
+     ],
+     "transmis": [
+      "bidayamujtahid/16:13",
+      "bidayamujtahid/16:20",
+      "bidayamujtahid/16:16",
+      "bidayamujtahid/13:27",
+      "bidayamujtahid/16:11",
+      "bidayamujtahid/16:48",
+      "bidayamujtahid/12:76"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/16:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:33",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:22",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:28",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:27",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:54",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/16:18",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الفرائض",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "ميراث الزوجة مع الولد",
+      "ميراث البنتين الثلثان"
+     ],
+     "resultats": 553,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 3,
+     "concept": "الفرائض",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "ما بقي فلأولى رجل",
+      "الأخوات مع البنات عصبة"
+     ],
+     "resultats": 553,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "aucun passage propre à cette sous-question ; voir les autres",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الفرائض",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    },
+    {
+     "sous_question": 2,
+     "concept": "الفرائض",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    },
+    {
+     "sous_question": 3,
+     "concept": "الفرائض",
+     "ouvrage": "muyassar",
+     "identifiant": "muyassar@9b22a13a16ee",
+     "statut": "lisible dans l’app, non relié à la recherche",
+     "autorise": false,
+     "requetes": [],
+     "resultats": 0,
+     "selectionnes": [],
+     "transmis": [],
+     "rejets": [],
+     "absence": "livre non consulté : lisible dans l’app, non relié à la recherche"
+    }
+   ]
+  },
+  {
+   "id": "Q17",
+   "ms": 1837,
+   "avant": 11,
+   "maintenant": 33,
+   "caracteres_avant": 9349,
+   "caracteres_maintenant": 34972,
+   "dossier_avant": 3170,
+   "dossier_maintenant": 3173,
+   "nouveaux": [
+    "mughni/42:258",
+    "mughni/42:259",
+    "mabsut/1:219",
+    "mabsut/1:218",
+    "umm/3:192",
+    "mughni/42:257",
+    "mabsut/1:233",
+    "mabsut/1:232",
+    "umm/3:197",
+    "umm/3:196",
+    "malik/223",
+    "mughni/11:8",
+    "umm/14:34",
+    "malik/820",
+    "mughni/2:54",
+    "mabsut/2:84",
+    "mabsut/2:83",
+    "umm/3:278",
+    "umm/3:277",
+    "umm/3:279",
+    "umm/3:280",
+    "bidayamujtahid/2:182"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "الشك في الصلاة ; سجود السهو",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من شك فلم يدر كم صلى",
+      "الشك في عدد الركعات",
+      "فلم يدر كم صلى",
+      "فليبن على اليقين",
+      "ثم يسجد سجدتين",
+      "الشك في الصلاة",
+      "سجود السهو",
+      "السهو في الصلاة",
+      "البناء على اليقين",
+      "التحري وغلبة الظن",
+      "من استنكحه الشك",
+      "يستقبل الصلاة إذا شك"
+     ],
+     "resultats": 185,
+     "selectionnes": [
+      "malik/213",
+      "malik/214",
+      "malik/223",
+      "malik/820",
+      "malik/1091"
+     ],
+     "transmis": [
+      "malik/213",
+      "malik/214",
+      "malik/223",
+      "malik/820"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/488~2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/215",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1771",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/212",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/834",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/486",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1371",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/488",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/200",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/418",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "malik/1091",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الشك في الصلاة ; سجود السهو",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من شك فلم يدر كم صلى",
+      "الشك في عدد الركعات",
+      "فلم يدر كم صلى",
+      "فليبن على اليقين",
+      "ثم يسجد سجدتين",
+      "الشك في الصلاة",
+      "سجود السهو",
+      "السهو في الصلاة",
+      "البناء على اليقين",
+      "التحري وغلبة الظن",
+      "من استنكحه الشك",
+      "يستقبل الصلاة إذا شك"
+     ],
+     "resultats": 286,
+     "selectionnes": [
+      "bidayamujtahid/2:189",
+      "bidayamujtahid/2:180",
+      "bidayamujtahid/2:190",
+      "bidayamujtahid/2:177",
+      "bidayamujtahid/2:182"
+     ],
+     "transmis": [
+      "bidayamujtahid/2:189",
+      "bidayamujtahid/2:180",
+      "bidayamujtahid/2:190",
+      "bidayamujtahid/2:177",
+      "bidayamujtahid/2:182"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/7:120",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:175",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/7:149",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:179",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:187",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:150",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:173",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:183",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:184",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الشك في الصلاة ; سجود السهو",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "من شك فلم يدر كم صلى",
+      "الشك في عدد الركعات",
+      "فلم يدر كم صلى",
+      "فليبن على اليقين",
+      "ثم يسجد سجدتين",
+      "الشك في الصلاة",
+      "سجود السهو",
+      "السهو في الصلاة",
+      "البناء على اليقين",
+      "التحري وغلبة الظن",
+      "من استنكحه الشك",
+      "يستقبل الصلاة إذا شك"
+     ],
+     "resultats": 330,
+     "selectionnes": [
+      "mughni/42:258",
+      "mughni/42:257",
+      "mughni/11:8",
+      "mughni/2:54",
+      "mughni/6:126"
+     ],
+     "transmis": [
+      "mughni/42:258",
+      "mughni/42:257",
+      "mughni/11:8",
+      "mughni/2:54"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/1:178",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/33:253",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/42:273",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:220",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/12:147",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:133",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:264",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/2:311",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:118",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/37:329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:126",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الشك في الصلاة ; سجود السهو",
+     "ouvrage": "mabsut",
+     "identifiant": "mabsut@15ff5b434c94",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من شك فلم يدر كم صلى",
+      "الشك في عدد الركعات",
+      "فلم يدر كم صلى",
+      "فليبن على اليقين",
+      "ثم يسجد سجدتين",
+      "الشك في الصلاة",
+      "سجود السهو",
+      "السهو في الصلاة",
+      "البناء على اليقين",
+      "التحري وغلبة الظن",
+      "من استنكحه الشك",
+      "يستقبل الصلاة إذا شك"
+     ],
+     "resultats": 366,
+     "selectionnes": [
+      "mabsut/1:219",
+      "mabsut/1:233",
+      "mabsut/1:232",
+      "mabsut/2:84",
+      "mabsut/3:205"
+     ],
+     "transmis": [
+      "mabsut/1:219",
+      "mabsut/1:233",
+      "mabsut/1:232",
+      "mabsut/2:84"
+     ],
+     "rejets": [
+      {
+       "passage": "mabsut/1:223",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:224",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/10:195",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:242",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:59",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/1:225",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:202",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/2:80",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:203",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mabsut/3:205",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الشك في الصلاة ; سجود السهو",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "من شك فلم يدر كم صلى",
+      "الشك في عدد الركعات",
+      "فلم يدر كم صلى",
+      "فليبن على اليقين",
+      "ثم يسجد سجدتين",
+      "الشك في الصلاة",
+      "سجود السهو",
+      "السهو في الصلاة",
+      "البناء على اليقين",
+      "التحري وغلبة الظن",
+      "من استنكحه الشك",
+      "يستقبل الصلاة إذا شك"
+     ],
+     "resultats": 386,
+     "selectionnes": [
+      "umm/3:192",
+      "umm/3:197",
+      "umm/14:34",
+      "umm/3:278",
+      "umm/3:195"
+     ],
+     "transmis": [
+      "umm/3:192",
+      "umm/3:197",
+      "umm/14:34",
+      "umm/3:278"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/13:235",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/4:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:193",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:407",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:894",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:194",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:95",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:160",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/4:28",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:893",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/3:195",
+       "cause": "faute de place"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q18",
+   "ms": 1670,
+   "avant": 15,
+   "maintenant": 18,
+   "caracteres_avant": 10222,
+   "caracteres_maintenant": 11651,
+   "dossier_avant": 3159,
+   "dossier_maintenant": 2351,
+   "nouveaux": [
+    "nukhba/12",
+    "nukhba/2",
+    "nukhba/1"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "الحديث الصحيح ; صحيح الإسناد",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قولهم حديث صحيح الإسناد",
+      "دون قولهم حديث صحيح",
+      "هذا حديث صحيح الإسناد",
+      "لكونه شاذا أو معللا",
+      "ولم يذكر له علة",
+      "الحديث الصحيح",
+      "صحيح الإسناد",
+      "الحكم للإسناد بالصحة",
+      "تصحيح السند دون المتن",
+      "الشذوذ والعلة",
+      "إمام معتمد اقتصر على الإسناد",
+      "لم يذكر له علة قادحة",
+      "الظاهر الحكم بصحة المتن"
+     ],
+     "resultats": 242,
+     "selectionnes": [
+      "ibnsalah/37",
+      "ibnsalah/13",
+      "ibnsalah/9",
+      "ibnsalah/38"
+     ],
+     "transmis": [
+      "ibnsalah/37",
+      "ibnsalah/13",
+      "ibnsalah/9",
+      "ibnsalah/38"
+     ],
+     "rejets": [
+      {
+       "passage": "ibnsalah/97",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/109",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/55",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/323",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/70",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/317",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/10",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/265",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/264",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ibnsalah/28",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الحديث الصحيح ; صحيح الإسناد",
+     "ouvrage": "ibnsalah",
+     "identifiant": "ibnsalah@e92e7d75e250",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "صحة الإسناد وصحة المتن",
+      "يصح الإسناد ولا يصح المتن"
+     ],
+     "resultats": 242,
+     "selectionnes": [
+      "ibnsalah/96"
+     ],
+     "transmis": [
+      "ibnsalah/96"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "الحديث الصحيح ; صحيح الإسناد",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قولهم حديث صحيح الإسناد",
+      "دون قولهم حديث صحيح",
+      "هذا حديث صحيح الإسناد",
+      "لكونه شاذا أو معللا",
+      "ولم يذكر له علة",
+      "الحديث الصحيح",
+      "صحيح الإسناد",
+      "الحكم للإسناد بالصحة",
+      "تصحيح السند دون المتن",
+      "الشذوذ والعلة",
+      "إمام معتمد اقتصر على الإسناد",
+      "لم يذكر له علة قادحة",
+      "الظاهر الحكم بصحة المتن"
+     ],
+     "resultats": 18,
+     "selectionnes": [
+      "nukhba/3",
+      "nukhba/2"
+     ],
+     "transmis": [
+      "nukhba/3",
+      "nukhba/2"
+     ],
+     "rejets": [
+      {
+       "passage": "nukhba/16",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/18",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/17",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/8",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/19",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/28",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/21",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "nukhba/27",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 2,
+     "concept": "الحديث الصحيح ; صحيح الإسناد",
+     "ouvrage": "nukhba",
+     "identifiant": "nukhba@9690520f5377",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "صحة الإسناد وصحة المتن",
+      "يصح الإسناد ولا يصح المتن"
+     ],
+     "resultats": 18,
+     "selectionnes": [
+      "nukhba/12"
+     ],
+     "transmis": [
+      "nukhba/12"
+     ],
+     "rejets": [],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q19",
+   "ms": 1810,
+   "avant": 21,
+   "maintenant": 31,
+   "caracteres_avant": 20282,
+   "caracteres_maintenant": 29619,
+   "dossier_avant": 5333,
+   "dossier_maintenant": 4898,
+   "nouveaux": [
+    "malik/1621",
+    "mughni/12:158",
+    "mughni/12:159",
+    "malik/1090",
+    "mughni/34:4",
+    "malik/1859",
+    "malik/1033",
+    "mughni/7:65",
+    "bidayamujtahid/11:128",
+    "mughni/13:26"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "اختلاف العلماء",
+     "ouvrage": "malik",
+     "identifiant": "malik@c6bfba9b5955",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قول مالك في اختلاف العلماء",
+      "حمل الناس على الموطأ",
+      "اختلاف العلماء رحمة",
+      "أن يحمل الناس على الموطأ",
+      "أصحاب رسول الله تفرقوا في الأمصار",
+      "اختلاف العلماء",
+      "الخلاف بين الفقهاء",
+      "اختلاف المذاهب",
+      "مصنفات الإمام مالك",
+      "الخلاف السائغ في الاجتهاد",
+      "لا يعتد بالخلاف الشاذ",
+      "ذم الاختلاف في الدين"
+     ],
+     "resultats": 246,
+     "selectionnes": [
+      "malik/1621",
+      "malik/1090",
+      "malik/1859",
+      "malik/1033"
+     ],
+     "transmis": [
+      "malik/1621",
+      "malik/1090",
+      "malik/1859",
+      "malik/1033"
+     ],
+     "rejets": [
+      {
+       "passage": "malik/1600",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/598",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/810",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/431",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1017",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1373",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/587",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1091",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1408",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1239",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/903",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "malik/1530",
+       "cause": "ressemblance trop faible"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف العلماء",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "قول مالك في اختلاف العلماء",
+      "حمل الناس على الموطأ",
+      "اختلاف العلماء رحمة",
+      "أن يحمل الناس على الموطأ",
+      "أصحاب رسول الله تفرقوا في الأمصار",
+      "اختلاف العلماء",
+      "الخلاف بين الفقهاء",
+      "اختلاف المذاهب",
+      "مصنفات الإمام مالك",
+      "الخلاف السائغ في الاجتهاد",
+      "لا يعتد بالخلاف الشاذ",
+      "ذم الاختلاف في الدين"
+     ],
+     "resultats": 549,
+     "selectionnes": [
+      "mughni/12:158",
+      "mughni/34:4",
+      "mughni/12:28",
+      "mughni/7:65",
+      "mughni/13:26"
+     ],
+     "transmis": [
+      "mughni/12:158",
+      "mughni/34:4",
+      "mughni/12:28",
+      "mughni/7:65",
+      "mughni/13:26"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/37:406",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/37:232",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/23:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/37:286",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/32:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/42:18",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/34:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/9:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/7:79",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/8:87",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "اختلاف العلماء",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "قول مالك في اختلاف العلماء",
+      "حمل الناس على الموطأ",
+      "اختلاف العلماء رحمة",
+      "أن يحمل الناس على الموطأ",
+      "أصحاب رسول الله تفرقوا في الأمصار",
+      "اختلاف العلماء",
+      "الخلاف بين الفقهاء",
+      "اختلاف المذاهب",
+      "مصنفات الإمام مالك",
+      "الخلاف السائغ في الاجتهاد",
+      "لا يعتد بالخلاف الشاذ",
+      "ذم الاختلاف في الدين"
+     ],
+     "resultats": 476,
+     "selectionnes": [
+      "bidayamujtahid/16:37",
+      "bidayamujtahid/4:21",
+      "bidayamujtahid/8:90",
+      "bidayamujtahid/11:128",
+      "bidayamujtahid/16:65"
+     ],
+     "transmis": [
+      "bidayamujtahid/16:37",
+      "bidayamujtahid/4:21",
+      "bidayamujtahid/8:90",
+      "bidayamujtahid/11:128",
+      "bidayamujtahid/16:65"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/2:36",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "bidayamujtahid/13:49",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:79",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/11:138",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:134",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/4:67",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:130",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:78",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:99",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:49",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  },
+  {
+   "id": "Q20",
+   "ms": 2232,
+   "avant": 23,
+   "maintenant": 44,
+   "caracteres_avant": 23674,
+   "caracteres_maintenant": 45535,
+   "dossier_avant": 4592,
+   "dossier_maintenant": 4838,
+   "nouveaux": [
+    "umm/46:2",
+    "mughni/26:125",
+    "mughni/26:126",
+    "umm/52:4",
+    "umm/52:5",
+    "umm/52:6",
+    "mughni/38:39",
+    "mughni/38:40",
+    "bidayamujtahid/8:99",
+    "bidayamujtahid/8:98",
+    "umm/55:385",
+    "mughni/2:43",
+    "mughni/2:42",
+    "umm/37:49",
+    "umm/37:50",
+    "mughni/2:136",
+    "mughni/2:135",
+    "bidayamujtahid/1:7",
+    "umm/74:19",
+    "umm/74:20",
+    "mughni/29:27"
+   ],
+   "disparus": [],
+   "trace": [
+    {
+     "sous_question": 1,
+     "concept": "أسباب اختلاف العلماء ; دلالة اللفظ",
+     "ouvrage": "bidayamujtahid",
+     "identifiant": "bidayamujtahid@c4d5965e49b3",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "سبب اختلافهم في مفهوم الحديث",
+      "أسباب اختلاف الفقهاء",
+      "وسبب اختلافهم اختلافهم في مفهوم",
+      "يحتمل أن يكون معناه",
+      "تردد اللفظ بين",
+      "أسباب اختلاف العلماء",
+      "دلالة اللفظ",
+      "الاختلاف في تأويل الحديث",
+      "الاشتراك في الألفاظ",
+      "الحديث الصحيح",
+      "شروط العمل بالحديث الصحيح",
+      "النص الذي لا يحتمل التأويل",
+      "تعارض الأحاديث الصحيحة والنسخ"
+     ],
+     "resultats": 458,
+     "selectionnes": [
+      "bidayamujtahid/7:95",
+      "bidayamujtahid/2:145",
+      "bidayamujtahid/8:99",
+      "bidayamujtahid/11:137",
+      "bidayamujtahid/1:7"
+     ],
+     "transmis": [
+      "bidayamujtahid/7:95",
+      "bidayamujtahid/2:145",
+      "bidayamujtahid/8:99",
+      "bidayamujtahid/11:137",
+      "bidayamujtahid/1:7"
+     ],
+     "rejets": [
+      {
+       "passage": "bidayamujtahid/4:26",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/8:27",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/8:63",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/4:67",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/5:29",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/1:131",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/7:131",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "bidayamujtahid/2:141",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "أسباب اختلاف العلماء ; دلالة اللفظ",
+     "ouvrage": "umm",
+     "identifiant": "umm@f3f4671dac34",
+     "statut": "texte complet, sans partie manquante connue",
+     "autorise": true,
+     "requetes": [
+      "سبب اختلافهم في مفهوم الحديث",
+      "أسباب اختلاف الفقهاء",
+      "وسبب اختلافهم اختلافهم في مفهوم",
+      "يحتمل أن يكون معناه",
+      "تردد اللفظ بين",
+      "أسباب اختلاف العلماء",
+      "دلالة اللفظ",
+      "الاختلاف في تأويل الحديث",
+      "الاشتراك في الألفاظ",
+      "الحديث الصحيح",
+      "شروط العمل بالحديث الصحيح",
+      "النص الذي لا يحتمل التأويل",
+      "تعارض الأحاديث الصحيحة والنسخ"
+     ],
+     "resultats": 544,
+     "selectionnes": [
+      "umm/46:2",
+      "umm/52:4",
+      "umm/55:385",
+      "umm/37:49",
+      "umm/74:19"
+     ],
+     "transmis": [
+      "umm/46:2",
+      "umm/52:4",
+      "umm/55:385",
+      "umm/37:49",
+      "umm/74:19"
+     ],
+     "rejets": [
+      {
+       "passage": "umm/65:32",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/20:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/70:48",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/55:565",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/58:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:884",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/17:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/55:737",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "umm/62:23",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "umm/67:234",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    },
+    {
+     "sous_question": 1,
+     "concept": "أسباب اختلاف العلماء ; دلالة اللفظ",
+     "ouvrage": "mughni",
+     "identifiant": "mughni@0f2444ce6f70",
+     "statut": "texte incomplet : {\"tomes\": 32}",
+     "autorise": true,
+     "requetes": [
+      "سبب اختلافهم في مفهوم الحديث",
+      "أسباب اختلاف الفقهاء",
+      "وسبب اختلافهم اختلافهم في مفهوم",
+      "يحتمل أن يكون معناه",
+      "تردد اللفظ بين",
+      "أسباب اختلاف العلماء",
+      "دلالة اللفظ",
+      "الاختلاف في تأويل الحديث",
+      "الاشتراك في الألفاظ",
+      "الحديث الصحيح",
+      "شروط العمل بالحديث الصحيح",
+      "النص الذي لا يحتمل التأويل",
+      "تعارض الأحاديث الصحيحة والنسخ"
+     ],
+     "resultats": 558,
+     "selectionnes": [
+      "mughni/26:125",
+      "mughni/38:39",
+      "mughni/2:43",
+      "mughni/2:136",
+      "mughni/29:27"
+     ],
+     "transmis": [
+      "mughni/26:125",
+      "mughni/38:39",
+      "mughni/2:43",
+      "mughni/2:136",
+      "mughni/29:27"
+     ],
+     "rejets": [
+      {
+       "passage": "mughni/8:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/44:62",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/23:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/6:143",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/25:45",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/14:128",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/15:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/10:159",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/13:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "mughni/24:4",
+       "cause": "moins bien classé"
+      }
+     ],
+     "absence": "",
+     "relance": false
+    }
+   ]
+  }
+ ]
+}

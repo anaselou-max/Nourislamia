@@ -1,0 +1,149 @@
+{
+ "zubair": [
+  {
+   "recueil": "abudawud"
+  },
+  {
+   "recueil": "tirmidhi",
+   "verdict « Darussalam » dans sunnah.com": 3432,
+   "même famille": 3264,
+   "faible des deux côtés": 705,
+   "faible d’un côté au moins": 872,
+   "cas où il contredit al-Albani": 477,
+   "  … et sunnah.com le confirme": 349
+  },
+  {
+   "recueil": "nasai",
+   "verdict « Darussalam » dans sunnah.com": 5252,
+   "même famille": 5093,
+   "faible des deux côtés": 215,
+   "faible d’un côté au moins": 374,
+   "cas où il contredit al-Albani": 412,
+   "  … et sunnah.com le confirme": 314
+  },
+  {
+   "recueil": "ibnmajah",
+   "verdict « Darussalam » dans sunnah.com": 4157,
+   "même famille": 3932,
+   "faible des deux côtés": 1020,
+   "faible d’un côté au moins": 1245,
+   "cas où il contredit al-Albani": 641,
+   "  … et sunnah.com le confirme": 488
+  }
+ ],
+ "albani": [
+  {
+   "recueil": "abudawud",
+   "hadiths recoupés (même numéro, même texte)": 5272,
+   "verdict d’al-Albani dans sunnah.com": 5165,
+   "identique mot pour mot": 4973,
+   "même famille": 5109
+  },
+  {
+   "recueil": "tirmidhi",
+   "hadiths recoupés (même numéro, même texte)": 3531
+  },
+  {
+   "recueil": "nasai",
+   "hadiths recoupés (même numéro, même texte)": 5666
+  },
+  {
+   "recueil": "ibnmajah",
+   "hadiths recoupés (même numéro, même texte)": 4331
+  }
+ ],
+ "bashar": {
+  "Hasan Sahih · parole d’at-Tirmidhi": 1705,
+  "Hasan · origine non retrouvée": 45,
+  "Hasan · parole d’at-Tirmidhi": 383,
+  "Daif · origine non retrouvée": 107,
+  "Sahih · origine non retrouvée": 17,
+  "Hasan · note de l’édition": 1,
+  "Hasan Sahih · origine non retrouvée": 16,
+  "Sahih · parole d’at-Tirmidhi": 108,
+  "Mauquf · origine non retrouvée": 1,
+  "Batil · origine non retrouvée": 1
+ },
+ "reserves": {
+  "total": 463,
+  "dans_le_recueil_de_l_IA": [
+   {
+    "recueil": "tirmidhi",
+    "numero": "356",
+    "reserve_imprimee": "صحيح دون قصة مالك",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "tirmidhi",
+    "numero": "765",
+    "reserve_imprimee": "صحيح ق دون جملة الظمأ",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "tirmidhi",
+    "numero": "782",
+    "reserve_imprimee": "صحيح ق دون ذكر رمضان",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "tirmidhi",
+    "numero": "2326",
+    "reserve_imprimee": "صحيح بلفظ يموت عاجل أو غني عاجل",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "tirmidhi",
+    "numero": "2331",
+    "reserve_imprimee": "حسن صحيح بلفظ أعمار أمتي ما بين",
+    "al_Albani_dans_la_base": "Hasan Sahih",
+    "sous_l_autre_nom": "Hasan Sahih"
+   },
+   {
+    "recueil": "tirmidhi",
+    "numero": "2849",
+    "reserve_imprimee": "صحيح بلفظ أصدق",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "nasai",
+    "numero": "4281",
+    "reserve_imprimee": "صحيح ق دون قوله ولا جنب",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "ibnmajah",
+    "numero": "790",
+    "reserve_imprimee": "صحيح دون قوله أربعا وعشرين",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "ibnmajah",
+    "numero": "1581",
+    "reserve_imprimee": "صحيح م بلفظ ودرع من جرب",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "ibnmajah",
+    "numero": "1640",
+    "reserve_imprimee": "صحيح ق دون جملة الظمأ",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   },
+   {
+    "recueil": "ibnmajah",
+    "numero": "3906",
+    "reserve_imprimee": "صحيح دون قوله فإذا رأى",
+    "al_Albani_dans_la_base": "Sahih",
+    "sous_l_autre_nom": "Sahih"
+   }
+  ]
+ }
+}

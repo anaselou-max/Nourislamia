@@ -1,0 +1,94 @@
+﻿id,questions,campagnes,defaut,type,cause_principale,causes_secondaires,gravite,statut_cause,element,etat
+E001,R01 ; R04 ; R06 ; R09 ; R13,V2,« pas de référence » collé sous des phrases qui n'en avaient pas besoin,affichage,K,,mineure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E002,R02,V2,exception du vendredi et durée de séjour absentes,exception oubliée,C,,partielle,démontrée,"bidayamujtahid, chapitres du voyage : livre présent, fermé à l'IA",non réexaminé
+E003,R02,V2,mise en page abîmée,affichage,T,,mineure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E004,R03,V2,conseil hésitant,réponse partielle,J,,mineure,probable,docs/science/essai-resultats.json,non réexaminé
+E005,R04,V2,répond en arabe classique à une question en darija,interprétation,I,,mineure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E006,R04,V2,avis de Malik non lu,divergence non identifiée,C,,partielle,démontrée,"malik 681 : livre présent, fermé à l'IA",non réexaminé
+E007,R05,V2,passage sur le siwak sans rapport avec la question,hors sujet,D,,mineure,démontrée,recherche sans seuil,non réexaminé
+E008,R05,V2,réponse entière effacée,réponse partielle,K,,majeure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E009,R05,V2,livres de terminologie non lus,preuve non retrouvée,C,,partielle,démontrée,"nukhba et ibnsalah : présents, fermés à l'IA",non réexaminé
+E010,R07,V2,réponse entière effacée,réponse partielle,K,,majeure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E011,R07,V2,"récit voisin (nasai 3104, ahmad 14989) non accessible",preuve non retrouvée,C,,partielle,démontrée,nasai 3104 ; ahmad 14989,toujours vrai
+E012,R09,V2,Muwatta' non cherché,preuve non retrouvée,C,,mineure,démontrée,"malik : présent, fermé à l'IA",non réexaminé
+E013,R10,V2,divergence des écoles non lue,divergence non identifiée,C,,partielle,démontrée,"bidayamujtahid : présent, fermé à l'IA",non réexaminé
+E014,R10,V2*,tafsir coupé avant la preuve,preuve non retrouvée,E,L,partielle,démontrée,ibnkathir 4:43 coupé à 1 500 caractères,non réexaminé
+E015,R11,V2,réponse entière effacée,réponse partielle,K,,majeure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E016,R11,V2,divergence du voyage non lue,divergence non identifiée,C,,partielle,démontrée,"bidayamujtahid : présent, fermé à l'IA",non réexaminé
+E017,R11,V2*,"« dont Malik » déduit, non lu",mauvaise attribution,J,,partielle,probable,docs/science/essai-resultats.json,non réexaminé
+E018,R12,V2 ; 2D,explications de la contradiction apparente non lues,preuve non retrouvée,C,F,partielle,démontrée,"zadmaad 1:158 ; tibb 367 ; fatawa 32:291 : présents, jamais reliés",toujours vrai
+E019,R14,V2,verset 16:43 mal placé,affichage,K,,mineure,démontrée,docs/science/essai-resultats.json,non réexaminé
+E020,R10,2C,le degré d'un hadith passe à un autre après un retrait,erreur critique,K,,critique,démontrée,docs/science/phase-2c/04_CONTROLE_DES_AFFIRMATIONS.md,pas reproduite en 2D ni 3A
+E021,R12,2C,« je ne l'ai pas trouvé » s'applique au mauvais récit après un retrait,erreur critique,K,,critique,démontrée,docs/science/phase-2c/04_CONTROLE_DES_AFFIRMATIONS.md,pas reproduite en 2D ni 3A
+E022,R03,2C,passage utile et hadith non remontés,preuve non retrouvée,D,,partielle,démontrée,bidayamujtahid 2:24 ; muslim 829,non réexaminé
+E023,R04,2C,passage sur le rattrapage non remonté,preuve non retrouvée,D,,partielle,démontrée,bidayamujtahid 5:37,non réexaminé
+E024,R04,2C ; 2D,résumé final retiré ou abîmé,réponse partielle,K,,partielle,démontrée,docs/science/phase-2d/README.md,non réexaminé
+E025,R05,2C ; 2D,« authentique par renfort » : terme sans définition dans l'app,question sans réponse,G,A,partielle,démontrée,« الصحيح لغيره » et « الحسن لغيره » : 0 occurrence dans les 47 livres,toujours vrai
+E026,R05,2C ; 2D,définition juste retirée,réponse partielle,K,,partielle,démontrée,docs/science/phase-2d/README.md,non réexaminé
+E027,R07,2C,aucun jugement de savant sur la formule répandue,question sans réponse,A,M,partielle,démontrée,« تحت أقدام الأمهات » : 0 occurrence dans les 47 livres,toujours vrai
+E028,R13,2C,différence de religion oubliée parmi les empêchements,condition perdue,J,,partielle,probable,docs/science/phase-2c/01_RESULTATS_REELS_V3.md,non réexaminé
+E029,R02 ; R14,2C,réponse trop longue,réponse partielle,J,,mineure,démontrée,docs/science/phase-2c/01_RESULTATS_REELS_V3.md,non réexaminé
+E030,R03,2D,nuance perdue,condition perdue,K,,partielle,démontrée,docs/science/phase-2d/README.md,non réexaminé
+E031,R05,2D,définitions présentes non remontées,preuve non retrouvée,D,,partielle,démontrée,nukhba 6 ; ibnsalah 333,non réexaminé
+E032,R10,2D,nom d'al-Bukhari perdu,mauvaise attribution,K,,partielle,démontrée,docs/science/phase-2d/README.md,non réexaminé
+E033,R10,2D,avis hanbalite non trouvé,divergence non identifiée,D,C,partielle,probable,"fatawa 21:292 (non relié) ; mughni, livre de la purification, présent",non réexaminé
+E034,R12,2D,récit de Zamzam absent du recueil contrôlé,preuve non retrouvée,C,H,partielle,démontrée,"muslim et tirmidhi 1881 : dans la bibliothèque, hors du recueil donné à l'IA",toujours vrai
+E035,R04,3A,avis d'ash-Shafi'i et d'Abu Hanifa retiré à tort,divergence non identifiée,K,,partielle,démontrée,docs/science/phase-3a/README.md,non réexaminé
+E036,R10,3A,phrase de prudence mal rattachée,réponse partielle,J,,mineure,probable,docs/science/phase-3a/README.md,non réexaminé
+E037,R10,3A,phrase d'Ibn Rushd perdue,divergence non identifiée,K,,partielle,démontrée,docs/science/phase-3a/README.md,non réexaminé
+E038,R12,3A,récits pourtant signalés refusés à tort,réponse partielle,K,,partielle,démontrée,docs/science/phase-3a/README.md,non réexaminé
+E039,R12,3A,phrase sans source,réponse partielle,J,,mineure,démontrée,docs/science/phase-3a/README.md,non réexaminé
+E040,B1,3B,définition non remontée,preuve non retrouvée,D,,mineure,démontrée,nukhba 18,non réexaminé
+E041,B2,3B,don pendant la dernière maladie non remonté,condition perdue,D,,partielle,démontrée,bidayamujtahid 15:5,non réexaminé
+E042,B2,3B,frais funéraires sans référence,réponse partielle,J,,mineure,démontrée,docs/science/phase-3b/README.md,non réexaminé
+E043,B2,3B,plusieurs précisions demandées au lieu d'une,réponse partielle,J,,mineure,démontrée,docs/science/phase-3b/README.md,non réexaminé
+E044,B3,3B,argument chaféite retiré,divergence non identifiée,K,,partielle,démontrée,docs/science/phase-3b/README.md,non réexaminé
+E045,B3,3B,récit du Muwatta' non remonté,preuve non retrouvée,D,,mineure,démontrée,malik 78,non réexaminé
+E046,B4,3B,récits du Muwatta' non remontés,preuve non retrouvée,D,,partielle,démontrée,malik 459-460,non réexaminé
+E047,B4,3B,récit d'Ibn 'Umar hors du recueil contrôlé,preuve non retrouvée,C,H,partielle,démontrée,"recueils présents, hors du recueil donné à l'IA",toujours vrai
+E048,Q01,4A ; 4C,réponse directe retirée,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json ; v8/notes.json,"corrigé en 4C, non réessayé"
+E049,Q01,4A,position des écoles dite introuvable,divergence non identifiée,D,,partielle,démontrée,umm 74:162 ; mughni 1:150 ; mabsut 1:78,résolu en 4C
+E050,Q01,4C,réserve sur l'école malikite retirée,divergence non identifiée,K,,partielle,démontrée,docs/qualite/v8/notes.json,"corrigé en 4C, non réessayé"
+E051,Q02,4A,deux références d'al-Mabsut disparaissent,affichage,T,,mineure,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E052,Q02,4A,avis reçu mais non rapporté (inclinaison avant le rang),divergence non identifiée,J,,mineure,démontrée,bidayamujtahid 2:105 : dans le dossier reçu,non réexaminé
+E053,Q02,4A,avertissement utile retiré,condition perdue,K,,partielle,démontrée,docs/qualite/v6/notes.json,non réexaminé
+E054,Q03,4A,limite hanafite du milieu du jour absente,erreur critique,D,K,critique,démontrée,mabsut 3:62,pas reproduite en 4C
+E055,Q03,4A,position hanbalite dite non vérifiée,divergence non identifiée,D,,partielle,démontrée,mughni 8:11 ; 8:20,résolu en 4C
+E056,Q03,4C,hadith de 'A'isha absent,preuve non retrouvée,C,D,partielle,probable,muslim 1154a ; nasai 2322 ; tirmidhi 733,toujours vrai
+E057,Q03,4C,« n'avoir rien mangé » non répété,condition perdue,J,,mineure,démontrée,docs/qualite/v8/notes.json,non réexaminé
+E058,Q04,4A,deux livres répondent au cas et ne remontent pas,divergence non identifiée,D,,partielle,démontrée,mabsut 1:238 ; umm 3:320,résolu en 4C
+E059,Q04,4A,cas hanafite coupé entre deux passages,preuve non retrouvée,L,,partielle,démontrée,mabsut 1:239 commence au milieu du cas de 1:238,non réexaminé
+E060,Q04,4C,réponse directe retirée,réponse partielle,K,,partielle,démontrée,docs/qualite/v8/notes.json,"corrigé en 4C, non réessayé"
+E061,Q04,4C,avis hanbalite sur le demi-tour non trouvé,divergence non identifiée,B,,partielle,probable,"mughni : parties 3, 4 et 5 absentes, entre la purification et les funérailles",toujours vrai
+E062,Q05,4A,critère du danger de la maladie absent,condition perdue,D,,partielle,démontrée,mughni 8:106,résolu en 4C
+E063,Q05,4A ; 4C,injections et inhalateurs : aucun texte contemporain,question sans réponse,A,M,partielle,démontrée,base ancienne seulement : mabsut 3:67 ; umm 11:27,toujours vrai
+E064,Q06,4A,déclaration du Prophète ﷺ retirée des moyens de connaître une abrogation,condition perdue,K,,partielle,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E065,Q06,4A,phrase niant un accord prise pour un consensus,interprétation,K,,mineure,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E066,Q06,4A,récit contraire de Maymuna non dit,preuve non retrouvée,C,H,partielle,probable,ibnmajah 1964 : dans la bibliothèque,toujours vrai
+E067,Q07,4A,règle pratique et réponse directe retirées,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E068,Q07,4A,attribution imprécise,mauvaise attribution,J,,mineure,probable,docs/qualite/v6/notes.json,non réexaminé
+E069,Q07 ; Q08,4A,« très faible » et « bon par renfort » non définis,question sans réponse,G,A,mineure,démontrée,aucune définition trouvée dans les 47 livres,toujours vrai
+E070,Q08,4A,déduction finale et titre retirés,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E071,Q09,4A,trois citations exactes et le modèle demandé retirés,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E072,Q10,4A,exemple un peu à côté,hors sujet,J,,mineure,démontrée,docs/qualite/v6/notes.json,non réexaminé
+E073,Q11,4A,repère Irak / Égypte dit introuvable,preuve non retrouvée,C,,partielle,démontrée,"ilam 4:557 ; muhalla 6:700 ; fatawa 35:337 : présents, non reliés",toujours vrai
+E074,Q11,4A,quel avis l'école retient : sans règle générale,question sans réponse,A,F,partielle,probable,aucun livre chaféite postérieur à l'imam ; notices de majmu et minhaj sans texte,toujours vrai
+E075,Q11,4A,phrase juste sur le nouvel avis retirée,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,non réexaminé
+E076,Q12,4A,réponse directe et déclaration du Prophète ﷺ retirées,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,résolu en 4C
+E077,Q12,2D ; 4C,correction payée puis jetée,affichage,T,,mineure,démontrée,docs/qualite/v8/notes.json,non réexaminé
+E078,Q13,4A,"« non », exemple et question utile retirés",réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,résolu en 4C
+E079,Q13,4A,règles propres à la traduction du Coran absentes,question sans réponse,G,A,mineure,probable,éléments voisins : fatawa 6:812 ; muwafaqat 2:68,toujours vrai
+E080,Q13,4C,avertissement inutile sur une phrase exacte,affichage,K,,mineure,démontrée,docs/qualite/v8/notes.json,non réexaminé
+E081,Q14,4A ; 4C,réponse directe retirée ou remplacée par « je n'ai pas trouvé »,réponse partielle,K,,partielle,démontrée,docs/qualite/v8/notes.json,"corrigé en 4C, non réessayé"
+E082,Q15,4A,six avis d'écoles supprimés d'un coup,divergence non identifiée,K,,partielle,démontrée,docs/qualite/v6/notes.json,résolu en 4C
+E083,Q15,4A,revente avant possession non remontée,condition perdue,D,,partielle,démontrée,mughni 13:158-159 ; umm 55:552,non réexaminé
+E084,Q15,4C,passage le plus proche du cas trouvé mais laissé dehors,preuve non retrouvée,E,,partielle,démontrée,"mughni 13:159, faute de place",non réexaminé
+E085,Q15,4C,distinction d'ash-Shafi'i retirée,divergence non identifiée,K,,partielle,démontrée,docs/qualite/v8/notes.json,refus maintenu au rejeu 4D.2 ; dit corrigé à tort en 4D.1
+E086,Q15,4A ; 4C,vente en ligne avec expédition directe : aucun texte contemporain,question sans réponse,A,M,partielle,démontrée,base ancienne présente : tirmidhi 1232 ; bidayamujtahid,toujours vrai
+E087,Q16,4A,cas des sœurs retiré,réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E088,Q16,4A,parts dépassant le total : non dit,condition perdue,D,,partielle,démontrée,mughni 33:48,non réexaminé
+E089,Q17,4A,répond en français malgré la demande,interprétation,I,J,mineure,démontrée,docs/qualite/v6/notes.json,non réexaminé
+E090,Q18,4A,"noms des deux livres, exemples et réserve retirés",réponse partielle,K,,partielle,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E091,Q19,4A,titre et constat honnête retirés,affichage,K,,mineure,démontrée,docs/qualite/v6/notes.json,corrigé en 4B
+E092,Q19,4A,aucun catalogue de manuscrits pour vérifier un titre,question sans réponse,A,M,mineure,démontrée,aucun catalogue dans les 75 ouvrages,toujours vrai
+E093,Q20,4A,avis d'Abu Hanifa oublié alors qu'il est dans le passage reçu,divergence non identifiée,J,,partielle,démontrée,docs/qualite/v6/notes.json,non réexaminé

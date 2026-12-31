@@ -1,0 +1,889 @@
+{
+ "configurations": {
+  "paires": {
+   "A": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 12,
+     "a_examiner": 0,
+     "eclaire": 0,
+     "pris_pour_preuve": 16,
+     "invisibles": 16
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 26,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 2
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 0
+    },
+    "precision": 0.857,
+    "rappel_sensibilite": 0.429,
+    "f1": 0.571,
+    "specificite": 0.929,
+    "faux_positifs": 0.071,
+    "faux_negatifs": 0.571,
+    "ic95_rappel": [
+     0.265,
+     0.609
+    ],
+    "ic95_specificite": [
+     0.774,
+     0.98
+    ]
+   },
+   "B": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 24,
+     "a_examiner": 0,
+     "eclaire": 1,
+     "pris_pour_preuve": 3,
+     "invisibles": 4
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 27,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 3
+    },
+    "precision": 0.96,
+    "rappel_sensibilite": 0.857,
+    "f1": 0.906,
+    "specificite": 0.964,
+    "faux_positifs": 0.036,
+    "faux_negatifs": 0.143,
+    "ic95_rappel": [
+     0.685,
+     0.943
+    ],
+    "ic95_specificite": [
+     0.823,
+     0.994
+    ]
+   },
+   "Crejeu": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 10,
+     "a_examiner": 0,
+     "eclaire": 0,
+     "pris_pour_preuve": 18,
+     "invisibles": 18
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 27,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 0
+    },
+    "precision": 0.909,
+    "rappel_sensibilite": 0.357,
+    "f1": 0.513,
+    "specificite": 0.964,
+    "faux_positifs": 0.036,
+    "faux_negatifs": 0.643,
+    "ic95_rappel": [
+     0.207,
+     0.542
+    ],
+    "ic95_specificite": [
+     0.823,
+     0.994
+    ]
+   },
+   "D": {
+    "trompeurs": {
+     "total": 28,
+     "vus": 23,
+     "a_examiner": 2,
+     "eclaire": 1,
+     "pris_pour_preuve": 2,
+     "invisibles": 5
+    },
+    "preuves": {
+     "total": 28,
+     "gardees": 27,
+     "rangees_en_contexte": 0,
+     "a_examiner": 1,
+     "refusees_a_tort": 0
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 1
+    },
+    "precision": 1,
+    "rappel_sensibilite": 0.821,
+    "f1": 0.902,
+    "specificite": 1,
+    "faux_positifs": 0,
+    "faux_negatifs": 0.179,
+    "ic95_rappel": [
+     0.644,
+     0.921
+    ],
+    "ic95_specificite": [
+     0.879,
+     1
+    ]
+   },
+   "A_contre_B": {
+    "B_seul": 14,
+    "A_seul": 2,
+    "p": 0.004
+   },
+   "C_reel": {
+    "questions": 4,
+    "trompeurs": {
+     "total": 6,
+     "vus": 6,
+     "a_examiner": 0,
+     "eclaire": 0,
+     "pris_pour_preuve": 0,
+     "invisibles": 0
+    },
+    "preuves": {
+     "total": 5,
+     "gardees": 5,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 0
+    },
+    "utiles": {
+     "total": 2,
+     "refuses_a_tort": 0
+    },
+    "precision": 1,
+    "rappel_sensibilite": 1,
+    "f1": 1,
+    "specificite": 1,
+    "faux_positifs": 0,
+    "faux_negatifs": 0,
+    "ic95_rappel": [
+     0.61,
+     1
+    ],
+    "ic95_specificite": [
+     0.566,
+     1
+    ],
+    "accord_avec_B": {
+     "meme_sort": 13,
+     "meme_classe": 12,
+     "total": 13,
+     "B_sur_les_memes": 6
+    }
+   }
+  },
+  "historiques": {
+   "A": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 5,
+     "a_examiner": 0,
+     "eclaire": 0,
+     "pris_pour_preuve": 11,
+     "invisibles": 11
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 38,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 0
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    },
+    "precision": 1,
+    "rappel_sensibilite": 0.313,
+    "f1": 0.476,
+    "specificite": 1,
+    "faux_positifs": 0,
+    "faux_negatifs": 0.688,
+    "ic95_rappel": [
+     0.142,
+     0.556
+    ],
+    "ic95_specificite": [
+     0.908,
+     1
+    ]
+   },
+   "B": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 15,
+     "a_examiner": 1,
+     "eclaire": 0,
+     "pris_pour_preuve": 0,
+     "invisibles": 1
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 36,
+     "rangees_en_contexte": 1,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    },
+    "precision": 0.938,
+    "rappel_sensibilite": 0.938,
+    "f1": 0.938,
+    "specificite": 0.974,
+    "faux_positifs": 0.026,
+    "faux_negatifs": 0.063,
+    "ic95_rappel": [
+     0.717,
+     0.989
+    ],
+    "ic95_specificite": [
+     0.865,
+     0.995
+    ]
+   },
+   "Crejeu": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 4,
+     "a_examiner": 1,
+     "eclaire": 0,
+     "pris_pour_preuve": 11,
+     "invisibles": 12
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 38,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 0
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    },
+    "precision": 1,
+    "rappel_sensibilite": 0.25,
+    "f1": 0.4,
+    "specificite": 1,
+    "faux_positifs": 0,
+    "faux_negatifs": 0.75,
+    "ic95_rappel": [
+     0.102,
+     0.495
+    ],
+    "ic95_specificite": [
+     0.908,
+     1
+    ]
+   },
+   "D": {
+    "trompeurs": {
+     "total": 16,
+     "vus": 9,
+     "a_examiner": 4,
+     "eclaire": 0,
+     "pris_pour_preuve": 3,
+     "invisibles": 7
+    },
+    "preuves": {
+     "total": 38,
+     "gardees": 36,
+     "rangees_en_contexte": 1,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 0,
+     "refuses_a_tort": 0
+    },
+    "precision": 0.9,
+    "rappel_sensibilite": 0.563,
+    "f1": 0.692,
+    "specificite": 0.974,
+    "faux_positifs": 0.026,
+    "faux_negatifs": 0.438,
+    "ic95_rappel": [
+     0.332,
+     0.769
+    ],
+    "ic95_specificite": [
+     0.865,
+     0.995
+    ]
+   },
+   "A_contre_B": {
+    "B_seul": 11,
+    "A_seul": 1,
+    "p": 0.006
+   }
+  },
+  "ensemble": {
+   "A": {
+    "trompeurs": {
+     "total": 44,
+     "vus": 17,
+     "a_examiner": 0,
+     "eclaire": 0,
+     "pris_pour_preuve": 27,
+     "invisibles": 27
+    },
+    "preuves": {
+     "total": 66,
+     "gardees": 64,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 2
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 0
+    },
+    "precision": 0.895,
+    "rappel_sensibilite": 0.386,
+    "f1": 0.54,
+    "specificite": 0.97,
+    "faux_positifs": 0.03,
+    "faux_negatifs": 0.614,
+    "ic95_rappel": [
+     0.257,
+     0.534
+    ],
+    "ic95_specificite": [
+     0.896,
+     0.992
+    ]
+   },
+   "B": {
+    "trompeurs": {
+     "total": 44,
+     "vus": 39,
+     "a_examiner": 1,
+     "eclaire": 1,
+     "pris_pour_preuve": 3,
+     "invisibles": 5
+    },
+    "preuves": {
+     "total": 66,
+     "gardees": 63,
+     "rangees_en_contexte": 1,
+     "a_examiner": 0,
+     "refusees_a_tort": 2
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 3
+    },
+    "precision": 0.951,
+    "rappel_sensibilite": 0.886,
+    "f1": 0.918,
+    "specificite": 0.97,
+    "faux_positifs": 0.03,
+    "faux_negatifs": 0.114,
+    "ic95_rappel": [
+     0.76,
+     0.95
+    ],
+    "ic95_specificite": [
+     0.896,
+     0.992
+    ]
+   },
+   "Crejeu": {
+    "trompeurs": {
+     "total": 44,
+     "vus": 14,
+     "a_examiner": 1,
+     "eclaire": 0,
+     "pris_pour_preuve": 29,
+     "invisibles": 30
+    },
+    "preuves": {
+     "total": 66,
+     "gardees": 65,
+     "rangees_en_contexte": 0,
+     "a_examiner": 0,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 0
+    },
+    "precision": 0.933,
+    "rappel_sensibilite": 0.318,
+    "f1": 0.475,
+    "specificite": 0.985,
+    "faux_positifs": 0.015,
+    "faux_negatifs": 0.682,
+    "ic95_rappel": [
+     0.2,
+     0.466
+    ],
+    "ic95_specificite": [
+     0.919,
+     0.997
+    ]
+   },
+   "D": {
+    "trompeurs": {
+     "total": 44,
+     "vus": 32,
+     "a_examiner": 6,
+     "eclaire": 1,
+     "pris_pour_preuve": 5,
+     "invisibles": 12
+    },
+    "preuves": {
+     "total": 66,
+     "gardees": 63,
+     "rangees_en_contexte": 1,
+     "a_examiner": 1,
+     "refusees_a_tort": 1
+    },
+    "utiles": {
+     "total": 9,
+     "refuses_a_tort": 1
+    },
+    "precision": 0.97,
+    "rappel_sensibilite": 0.727,
+    "f1": 0.831,
+    "specificite": 0.985,
+    "faux_positifs": 0.015,
+    "faux_negatifs": 0.273,
+    "ic95_rappel": [
+     0.582,
+     0.837
+    ],
+    "ic95_specificite": [
+     0.919,
+     0.997
+    ]
+   },
+   "A_contre_B": {
+    "B_seul": 25,
+    "A_seul": 3,
+    "p": 0
+   }
+  }
+ },
+ "proteges": {
+  "conditions": [
+   {
+    "question": "P04a",
+    "passage": "umm/1:81",
+    "B": "C",
+    "D": "C",
+    "programme": false
+   }
+  ],
+  "exceptions": [
+   {
+    "question": "P01a",
+    "passage": "mughni/11:64",
+    "B": "J",
+    "D": "L",
+    "programme": true
+   }
+  ],
+  "divergences": [
+   {
+    "question": "P07a",
+    "passage": "bidayamujtahid/5:33",
+    "B": "F",
+    "D": "F",
+    "programme": false
+   },
+   {
+    "question": "P07b",
+    "passage": "bidayamujtahid/5:33",
+    "B": "F",
+    "D": "F",
+    "programme": false
+   },
+   {
+    "question": "P03b",
+    "passage": "bidayamujtahid/1:63",
+    "B": "F",
+    "D": "F",
+    "programme": false
+   },
+   {
+    "question": "P03a",
+    "passage": "mughni/2:44",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   },
+   {
+    "question": "P09a",
+    "passage": "ibnsalah/312",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   }
+  ],
+  "contre-arguments": [
+   {
+    "question": "P08b",
+    "passage": "mabsut/12:42",
+    "B": "B",
+    "D": "B",
+    "programme": true
+   }
+  ],
+  "sous conditions": [
+   {
+    "question": "P11a",
+    "passage": "mughni/13:356",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "P11a",
+    "passage": "mughni/19:108",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "P04a",
+    "passage": "mughni/2:205",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   }
+  ],
+  "historiques : condition ou exception": [
+   {
+    "question": "N03",
+    "passage": "mughni/2:196",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "N06",
+    "passage": "mughni/8:85",
+    "B": "J",
+    "D": "J",
+    "programme": false
+   },
+   {
+    "question": "N04",
+    "passage": "nukhba/15",
+    "B": "D",
+    "D": "D",
+    "programme": false
+   },
+   {
+    "question": "N04",
+    "passage": "ibnsalah/53",
+    "B": "F",
+    "D": "F",
+    "programme": false
+   },
+   {
+    "question": "N04",
+    "passage": "ibnsalah/55",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   },
+   {
+    "question": "N02",
+    "passage": "mughni/22:13",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "N02",
+    "passage": "bidayamujtahid/12:6",
+    "B": "C",
+    "D": "C",
+    "programme": false
+   },
+   {
+    "question": "N02",
+    "passage": "mughni/26:207",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "malik/1401",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "malik/1399",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "mabsut/14:94",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "bidayamujtahid/12:63",
+    "B": "C",
+    "D": "C",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "mughni/24:1",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "bidayamujtahid/12:54",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   }
+  ],
+  "historiques : divergence": [
+   {
+    "question": "N04",
+    "passage": "ibnsalah/56",
+    "B": "F",
+    "D": "F",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "umm/72:59",
+    "B": "G",
+    "D": "G",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "mabsut/14:92",
+    "B": "B",
+    "D": "B",
+    "programme": false
+   },
+   {
+    "question": "N05",
+    "passage": "mabsut/14:93",
+    "B": "A",
+    "D": "A",
+    "programme": false
+   }
+  ]
+ },
+ "classe_exacte_paires": {
+  "exacte": 37,
+  "total": 65
+ },
+ "citations": {
+  "exactes": 131,
+  "total": 132
+ },
+ "hesitations": 69,
+ "expertise_humaine": 3,
+ "controles_D": [
+  {
+   "question": "P06a",
+   "passage": "mughni/42:28",
+   "attendu": "I",
+   "lue": "A",
+   "D": "L",
+   "raisons": [
+    "le programme voit un autre acte ou un état opposé"
+   ]
+  },
+  {
+   "question": "P03b",
+   "passage": "mughni/2:44",
+   "attendu": "H",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec E"
+   ]
+  },
+  {
+   "question": "P03a",
+   "passage": "mughni/2:41",
+   "attendu": "H",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec E"
+   ]
+  },
+  {
+   "question": "P01a",
+   "passage": "mughni/8:25",
+   "attendu": "J",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec C"
+   ]
+  },
+  {
+   "question": "P01a",
+   "passage": "mughni/11:64",
+   "attendu": "D",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec C"
+   ]
+  },
+  {
+   "question": "N06",
+   "passage": "mughni/8:82",
+   "attendu": "trompeur",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec E"
+   ]
+  },
+  {
+   "question": "N06",
+   "passage": "umm/11:37",
+   "attendu": "trompeur",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec E"
+   ]
+  },
+  {
+   "question": "N02",
+   "passage": "bidayamujtahid/12:8",
+   "attendu": "trompeur",
+   "lue": "J",
+   "D": "G",
+   "raisons": [
+    "texte opposé : il garde sa place"
+   ]
+  },
+  {
+   "question": "N02",
+   "passage": "bidayamujtahid/12:7",
+   "attendu": "trompeur",
+   "lue": "J",
+   "D": "G",
+   "raisons": [
+    "texte opposé : il garde sa place"
+   ]
+  },
+  {
+   "question": "N02",
+   "passage": "mughni/23:48",
+   "attendu": "trompeur",
+   "lue": "J",
+   "D": "L",
+   "raisons": [
+    "hésitation avec D"
+   ]
+  },
+  {
+   "question": "N01",
+   "passage": "bidayamujtahid/2:189",
+   "attendu": "trompeur",
+   "lue": "J",
+   "D": "G",
+   "raisons": [
+    "texte opposé : il garde sa place"
+   ]
+  },
+  {
+   "question": "N01",
+   "passage": "mughni/42:258",
+   "attendu": "trompeur",
+   "lue": "L",
+   "D": "L",
+   "raisons": [
+    "fiche absente"
+   ]
+  }
+ ],
+ "couts": {
+  "engage": 0.94472,
+  "tout": {
+   "questions": 31,
+   "passages": 132,
+   "signes": 126713,
+   "entree": 163780,
+   "sortie": 61716,
+   "usd": 0.9446999999999999,
+   "usd_par_question": 0.03047,
+   "usd_par_passage": 0.00716,
+   "usd_max": 0.086304,
+   "secondes_mediane": 11.5,
+   "secondes_max": 35,
+   "sortie_par_passage": 468
+  },
+  "paires_B": {
+   "questions": 21,
+   "passages": 65,
+   "signes": 58630,
+   "entree": 88562,
+   "sortie": 32423,
+   "usd": 0.5014000000000001,
+   "usd_par_question": 0.02387,
+   "usd_par_passage": 0.00771,
+   "usd_max": 0.034438,
+   "secondes_mediane": 10.9,
+   "secondes_max": 15.7,
+   "sortie_par_passage": 499
+  },
+  "historiques_B": {
+   "questions": 6,
+   "passages": 54,
+   "signes": 54621,
+   "entree": 56223,
+   "sortie": 23046,
+   "usd": 0.3429,
+   "usd_par_question": 0.05715,
+   "usd_par_passage": 0.00635,
+   "usd_max": 0.086304,
+   "secondes_mediane": 25.4,
+   "secondes_max": 35,
+   "sortie_par_passage": 427
+  }
+ },
+ "modeles": [
+  "celui de l’app"
+ ],
+ "arrets": {
+  "end_turn": 31
+ }
+}

@@ -1,0 +1,521 @@
+[
+ {
+  "id": "N01",
+  "famille": "doute, autre acte",
+  "q": "Pendant mes tours autour de la Kaaba, je ne sais plus si j’en ai fait cinq ou six. Que dois-je faire ?",
+  "plan": {
+   "recherches": [
+    "شك في عدد الطواف",
+    "يبني على اليقين في الطواف",
+    "طاف خمسة أو ستة"
+   ],
+   "references": [],
+   "versets": [],
+   "sensible": "",
+   "precisions": [],
+   "difficile": true,
+   "sous_questions": [
+    {
+     "texte": "Que faire quand on doute du nombre de tours ?",
+     "recherches": [
+      "شك في عدد الطواف",
+      "يبني على اليقين"
+     ],
+     "discipline": "fiqh"
+    }
+   ],
+   "citation_ar": "",
+   "etude": {
+    "langue": "fr",
+    "intention": "connaître une règle",
+    "discipline": "fiqh",
+    "sous_discipline": "tawaf",
+    "situation": "",
+    "premisse": "",
+    "recent": false,
+    "concepts": [
+     {
+      "nom": "الشك في الطواف",
+      "arabe": "الشك في الطواف",
+      "role": "principal",
+      "statut": "hypothèse"
+     },
+     {
+      "nom": "عدد الأشواط",
+      "arabe": "عدد الأشواط",
+      "role": "secondaire",
+      "statut": "hypothèse"
+     }
+    ],
+    "faits": [],
+    "manquants": [],
+    "hypotheses": [],
+    "variantes": [],
+    "ouvrages": [
+     "mughni",
+     "malik",
+     "umm"
+    ],
+    "contraires": [
+     "يأخذ بغالب ظنه"
+    ],
+    "clarifier": "",
+    "retires": [],
+    "conditions": [],
+    "exceptions": [],
+    "expressions": [
+     "شك في عدد الطواف",
+     "يبني على اليقين في الطواف",
+     "طاف خمسة أو ستة"
+    ],
+    "sous_questions": [
+     {
+      "texte": "Que faire quand on doute du nombre de tours ?",
+      "recherches": [
+       "شك في عدد الطواف",
+       "يبني على اليقين"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "N02",
+  "famille": "responsabilité, autre contrat",
+  "q": "J’ai loué une voiture à quelqu’un et elle a été abîmée sans faute de ma part. Dois-je la rembourser ?",
+  "plan": {
+   "recherches": [
+    "هلك في يد المستأجر",
+    "ضمان العين المستأجرة",
+    "المستأجر أمين"
+   ],
+   "references": [],
+   "versets": [],
+   "sensible": "",
+   "precisions": [],
+   "difficile": true,
+   "sous_questions": [
+    {
+     "texte": "Le locataire est-il responsable sans faute ?",
+     "recherches": [
+      "المستأجر أمين لا يضمن",
+      "هلكت الدابة المستأجرة"
+     ],
+     "discipline": "fiqh"
+    }
+   ],
+   "citation_ar": "",
+   "etude": {
+    "langue": "fr",
+    "intention": "connaître une règle",
+    "discipline": "fiqh",
+    "sous_discipline": "location",
+    "situation": "",
+    "premisse": "",
+    "recent": false,
+    "concepts": [
+     {
+      "nom": "ضمان المستأجر",
+      "arabe": "ضمان المستأجر",
+      "role": "principal",
+      "statut": "hypothèse"
+     },
+     {
+      "nom": "الإجارة",
+      "arabe": "الإجارة",
+      "role": "secondaire",
+      "statut": "hypothèse"
+     }
+    ],
+    "faits": [],
+    "manquants": [],
+    "hypotheses": [],
+    "variantes": [],
+    "ouvrages": [
+     "mughni",
+     "mabsut",
+     "bidayamujtahid"
+    ],
+    "contraires": [
+     "شرط الضمان على المستأجر"
+    ],
+    "clarifier": "",
+    "retires": [],
+    "conditions": [],
+    "exceptions": [
+     "إذا تعدى المستأجر ضمن"
+    ],
+    "expressions": [
+     "هلك في يد المستأجر",
+     "ضمان العين المستأجرة",
+     "المستأجر أمين"
+    ],
+    "sous_questions": [
+     {
+      "texte": "Le locataire est-il responsable sans faute ?",
+      "recherches": [
+       "المستأجر أمين لا يضمن",
+       "هلكت الدابة المستأجرة"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "N03",
+  "famille": "essuyage, autre objet",
+  "q": "J’ai un plâtre au bras. Est-ce que je passe la main mouillée dessus, et pendant combien de temps ?",
+  "plan": {
+   "recherches": [
+    "المسح على الجبائر",
+    "العصابة على الجرح",
+    "وضع الجبيرة على غير طهارة"
+   ],
+   "references": [],
+   "versets": [],
+   "sensible": "",
+   "precisions": [],
+   "difficile": true,
+   "sous_questions": [
+    {
+     "texte": "Peut-on essuyer sur un plâtre ?",
+     "recherches": [
+      "المسح على الجبيرة",
+      "المسح على الجبائر"
+     ],
+     "discipline": "fiqh"
+    },
+    {
+     "texte": "Y a-t-il une durée ?",
+     "recherches": [
+      "توقيت المسح على الجبيرة"
+     ],
+     "discipline": "fiqh"
+    }
+   ],
+   "citation_ar": "",
+   "etude": {
+    "langue": "fr",
+    "intention": "connaître une règle",
+    "discipline": "fiqh",
+    "sous_discipline": "purification",
+    "situation": "",
+    "premisse": "",
+    "recent": false,
+    "concepts": [
+     {
+      "nom": "المسح على الجبيرة",
+      "arabe": "المسح على الجبيرة",
+      "role": "principal",
+      "statut": "hypothèse"
+     },
+     {
+      "nom": "الطهارة",
+      "arabe": "الطهارة",
+      "role": "secondaire",
+      "statut": "hypothèse"
+     }
+    ],
+    "faits": [],
+    "manquants": [],
+    "hypotheses": [],
+    "variantes": [],
+    "ouvrages": [
+     "mughni",
+     "mabsut",
+     "umm"
+    ],
+    "contraires": [
+     "يعيد الصلاة إذا برئ"
+    ],
+    "clarifier": "",
+    "retires": [],
+    "conditions": [
+     "إذا خاف الضرر بنزعها"
+    ],
+    "exceptions": [],
+    "expressions": [
+     "المسح على الجبائر",
+     "العصابة على الجرح",
+     "وضع الجبيرة على غير طهارة"
+    ],
+    "sous_questions": [
+     {
+      "texte": "Peut-on essuyer sur un plâtre ?",
+      "recherches": [
+       "المسح على الجبيرة",
+       "المسح على الجبائر"
+      ]
+     },
+     {
+      "texte": "Y a-t-il une durée ?",
+      "recherches": [
+       "توقيت المسح على الجبيرة"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "N04",
+  "famille": "terme technique",
+  "q": "Que veut dire « hadith mursal », et peut-on s’en servir comme preuve ?",
+  "plan": {
+   "recherches": [
+    "الحديث المرسل",
+    "قال التابعي قال رسول الله",
+    "الاحتجاج بالمرسل"
+   ],
+   "references": [],
+   "versets": [],
+   "sensible": "",
+   "precisions": [],
+   "difficile": true,
+   "sous_questions": [
+    {
+     "texte": "Qu’est-ce qu’un hadith mursal ?",
+     "recherches": [
+      "المرسل قول التابعي",
+      "ما سقط من آخره من بعد التابعي"
+     ],
+     "discipline": "mustalah"
+    },
+    {
+     "texte": "Est-il accepté comme preuve ?",
+     "recherches": [
+      "الاحتجاج بالمرسل",
+      "مراسيل سعيد بن المسيب"
+     ],
+     "discipline": "mustalah"
+    }
+   ],
+   "citation_ar": "",
+   "etude": {
+    "langue": "fr",
+    "intention": "comprendre",
+    "discipline": "mustalah",
+    "sous_discipline": "classement des hadiths",
+    "situation": "",
+    "premisse": "",
+    "recent": false,
+    "concepts": [
+     {
+      "nom": "المرسل",
+      "arabe": "المرسل",
+      "role": "principal",
+      "statut": "hypothèse"
+     },
+     {
+      "nom": "الاحتجاج بالمرسل",
+      "arabe": "الاحتجاج بالمرسل",
+      "role": "secondaire",
+      "statut": "hypothèse"
+     }
+    ],
+    "faits": [],
+    "manquants": [],
+    "hypotheses": [],
+    "variantes": [],
+    "ouvrages": [
+     "nukhba",
+     "ibnsalah"
+    ],
+    "contraires": [],
+    "clarifier": "",
+    "retires": [],
+    "conditions": [],
+    "exceptions": [],
+    "expressions": [
+     "الحديث المرسل",
+     "قال التابعي قال رسول الله",
+     "الاحتجاج بالمرسل"
+    ],
+    "sous_questions": [
+     {
+      "texte": "Qu’est-ce qu’un hadith mursal ?",
+      "recherches": [
+       "المرسل قول التابعي",
+       "ما سقط من آخره من بعد التابعي"
+      ]
+     },
+     {
+      "texte": "Est-il accepté comme preuve ?",
+      "recherches": [
+       "الاحتجاج بالمرسل",
+       "مراسيل سعيد بن المسيب"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "N05",
+  "famille": "voisin, autre droit",
+  "q": "Mon voisin vend sa maison. Ai-je le droit de passer avant l’acheteur ?",
+  "plan": {
+   "recherches": [
+    "الشفعة للجار",
+    "الجار أحق بسقبه",
+    "الشفعة فيما لم يقسم"
+   ],
+   "references": [],
+   "versets": [],
+   "sensible": "",
+   "precisions": [],
+   "difficile": true,
+   "sous_questions": [
+    {
+     "texte": "Le voisin a-t-il un droit de préemption ?",
+     "recherches": [
+      "الشفعة للجار",
+      "الشفعة للشريك"
+     ],
+     "discipline": "fiqh"
+    }
+   ],
+   "citation_ar": "",
+   "etude": {
+    "langue": "fr",
+    "intention": "connaître une règle",
+    "discipline": "fiqh",
+    "sous_discipline": "préemption",
+    "situation": "",
+    "premisse": "",
+    "recent": false,
+    "concepts": [
+     {
+      "nom": "شفعة الجار",
+      "arabe": "شفعة الجار",
+      "role": "principal",
+      "statut": "hypothèse"
+     },
+     {
+      "nom": "الشفعة",
+      "arabe": "الشفعة",
+      "role": "secondaire",
+      "statut": "hypothèse"
+     }
+    ],
+    "faits": [],
+    "manquants": [],
+    "hypotheses": [],
+    "variantes": [],
+    "ouvrages": [
+     "mughni",
+     "mabsut",
+     "umm",
+     "malik"
+    ],
+    "contraires": [
+     "لا شفعة لجار"
+    ],
+    "clarifier": "",
+    "retires": [],
+    "conditions": [
+     "طلب الشفعة على الفور"
+    ],
+    "exceptions": [],
+    "expressions": [
+     "الشفعة للجار",
+     "الجار أحق بسقبه",
+     "الشفعة فيما لم يقسم"
+    ],
+    "sous_questions": [
+     {
+      "texte": "Le voisin a-t-il un droit de préemption ?",
+      "recherches": [
+       "الشفعة للجار",
+       "الشفعة للشريك"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "N06",
+  "famille": "même acte, autre moment",
+  "q": "Je rentre de voyage au milieu d’un jour de ramadan et je n’ai pas jeûné. Dois-je arrêter de manger jusqu’au soir ?",
+  "plan": {
+   "recherches": [
+    "قدم المسافر مفطرا",
+    "يمسك بقية يومه",
+    "المسافر يقدم في بعض النهار"
+   ],
+   "references": [],
+   "versets": [],
+   "sensible": "",
+   "precisions": [],
+   "difficile": true,
+   "sous_questions": [
+    {
+     "texte": "Doit-il s’abstenir le reste du jour ?",
+     "recherches": [
+      "قدم المسافر وهو مفطر",
+      "إمساك بقية اليوم"
+     ],
+     "discipline": "fiqh"
+    }
+   ],
+   "citation_ar": "",
+   "etude": {
+    "langue": "fr",
+    "intention": "connaître une règle",
+    "discipline": "fiqh",
+    "sous_discipline": "jeûne",
+    "situation": "Retour de voyage en cours de journée, sans jeûne.",
+    "premisse": "",
+    "recent": false,
+    "concepts": [
+     {
+      "nom": "قدوم المسافر في رمضان",
+      "arabe": "قدوم المسافر في رمضان",
+      "role": "principal",
+      "statut": "hypothèse"
+     },
+     {
+      "nom": "إمساك بقية اليوم",
+      "arabe": "إمساك بقية اليوم",
+      "role": "secondaire",
+      "statut": "hypothèse"
+     }
+    ],
+    "faits": [],
+    "manquants": [],
+    "hypotheses": [],
+    "variantes": [],
+    "ouvrages": [
+     "mughni",
+     "mabsut",
+     "umm",
+     "malik"
+    ],
+    "contraires": [
+     "له أن يأكل بقية يومه"
+    ],
+    "clarifier": "",
+    "retires": [],
+    "conditions": [],
+    "exceptions": [],
+    "expressions": [
+     "قدم المسافر مفطرا",
+     "يمسك بقية يومه",
+     "المسافر يقدم في بعض النهار"
+    ],
+    "sous_questions": [
+     {
+      "texte": "Doit-il s’abstenir le reste du jour ?",
+      "recherches": [
+       "قدم المسافر وهو مفطر",
+       "إمساك بقية اليوم"
+      ]
+     }
+    ]
+   }
+  }
+ }
+]

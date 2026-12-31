@@ -1,0 +1,7 @@
+// Le banc logique, gratuit et sans IA : node outils/logique/banc.mjs [--ecrire]. Il mesure le programme, pas le raisonnement de la vraie IA.
+import { writeFileSync } from 'node:fs';
+import { affirmations, defauts } from '../../api/_logique.js';
+import { CATEGORIES, CAS as A } from './cas-1.mjs';
+import { CAS as B } from './cas-2.mjs';
+const lot = L => { const l = L.map(x => { const d = x.cat === 15 ? affirmations(x.conclusion) : defauts(x.source, x.conclusion); return { id: x.id, cat: CATEGORIES[x.cat - 1], juste: x.juste, vue: d.length > 0, dit: d }; }), F = l.filter(x => !x.juste), J = l.filter(x => x.juste); return { fautes: F.length, 'fautes vues': F.filter(x => x.vue).length, justes: J.length, 'justes refusées': J.filter(x => x.vue).length, par: Object.fromEntries(CATEGORIES.map(c => [c, `${F.filter(x => x.cat === c && x.vue).length}/${F.filter(x => x.cat === c).length} vues, ${J.filter(x => x.cat === c && x.vue).length}/${J.filter(x => x.cat === c).length} à tort`])), manques: l.filter(x => x.juste === x.vue).map(x => x.id) }; };
+const r = { note: 'Exemples synthétiques écrits par IA. Lot 1 : écrit avant le programme, qui a été fait pour le réussir. Lot 2 : écrit après, mesuré une fois. Seul le lot 2 dit ce que le programme vaut sur des phrases nouvelles.', lot1: lot(A), lot2: lot(B) }; console.log(JSON.stringify(r, null, 1)); if (process.argv.includes('--ecrire')) writeFileSync(new URL('../../docs/qualite/v4/logique.json', import.meta.url), JSON.stringify(r, null, 1) + '\n');

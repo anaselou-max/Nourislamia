@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Baca di dalam kitab", "sansPreuve": "Saya tidak menemukan rujukan yang dapat diperiksa untuk pernyataan ini di perpustakaan."},
+  "livre": {"lire": "Baca di dalam kitab", "sansPreuve": "Saya tidak menemukan rujukan yang dapat diperiksa untuk pernyataan ini di perpustakaan.", "points": "Beberapa bagian jawaban ini tidak dapat diverifikasi sehingga dihapus.", "incomplet": "Satu rincian terkait poin ini tidak dapat diverifikasi dan telah dihapus: penjelasan di atas mungkin belum lengkap.", "directe": "Jawaban langsung atas pertanyaan ini tidak dapat diverifikasi dan telah dihapus: yang berikut hanya memberikan beberapa unsur.", "borne": "Teks yang dikutip juga menetapkan syarat atau batas yang tidak disebutkan kalimat ini: baca seluruh bagiannya sebelum menerapkannya.", "savant": "Jawaban ini membantu memahami, bukan memutuskan keadaanmu. Sampaikan faktanya kepada ulama yang kompeten."},
+ "etapes": {"analyse": "Menganalisis pertanyaan", "sources": "Mencari dalam sumber", "preparation": "Menyiapkan jawaban", "verification": "Memeriksa rujukan"},
  "new": "Percakapan baru",
  "langL": "Bahasa",
  "langChercher": "Cari bahasa",
@@ -555,6 +556,7 @@
   "total": "Layanan sudah mencapai batas hari ini. Silakan kembali besok.",
   "long": "Pertanyaan Anda terlalu panjang. Persingkatlah.",
   "panne": "Layanan sedang tidak tersedia. Coba lagi nanti.",
+  "verification": "Jawaban tidak dapat diverifikasi, jadi tidak ditampilkan. Coba lagi sebentar lagi.",
   "pdfCompte": "Masuk dulu untuk mengunduh PDF.",
   "pdfLimite": "Terlalu banyak PDF beruntun. Coba lagi nanti.",
   "pdfPanne": "PDF sedang tidak tersedia.",

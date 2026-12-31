@@ -1,0 +1,833 @@
+{
+ "note": "Demandes de recherche écrites et jugées par IA, sans relecture humaine : 2 = répond, 1 = éclaire. « reglage » sert à fixer le seuil ; « controle » sert seulement à mesurer. Aucun lien avec le jeu réservé.",
+ "demandes": [
+  {
+   "id": "p01",
+   "jeu": "reglage",
+   "q": "تعريف الحديث المرسل",
+   "attendus": {
+    "ibnsalah/52": 2,
+    "ibnsalah/53": 2,
+    "nukhba/8": 2
+   }
+  },
+  {
+   "id": "p02",
+   "jeu": "controle",
+   "q": "ما معنى الحديث المعضل",
+   "attendus": {
+    "ibnsalah/60": 2,
+    "nukhba/8": 2
+   }
+  },
+  {
+   "id": "p03",
+   "jeu": "reglage",
+   "q": "أنواع التدليس",
+   "attendus": {
+    "ibnsalah/76": 2,
+    "ibnsalah/77": 2
+   }
+  },
+  {
+   "id": "p04",
+   "jeu": "controle",
+   "q": "تعريف الحديث الشاذ عند الشافعي",
+   "attendus": {
+    "ibnsalah/80": 2,
+    "nukhba/4": 2
+   }
+  },
+  {
+   "id": "p05",
+   "jeu": "reglage",
+   "q": "شروط الحديث الصحيح",
+   "attendus": {
+    "ibnsalah/9": 2,
+    "nukhba/3": 2,
+    "ibnsalah/111": 1
+   }
+  },
+  {
+   "id": "p06",
+   "jeu": "controle",
+   "q": "حد الحديث الحسن",
+   "attendus": {
+    "ibnsalah/27": 2,
+    "ibnsalah/28": 2,
+    "nukhba/3": 2
+   }
+  },
+  {
+   "id": "p07",
+   "jeu": "reglage",
+   "q": "ارتقاء الحديث الضعيف إلى الحسن بتعدد الطرق",
+   "attendus": {
+    "nukhba/15": 2,
+    "ibnsalah/28": 2,
+    "ibnsalah/32": 2,
+    "ibnsalah/33": 1
+   }
+  },
+  {
+   "id": "p08",
+   "jeu": "controle",
+   "q": "الصحيح لغيره والصحيح لذاته",
+   "attendus": {
+    "nukhba/3": 2,
+    "ibnsalah/33": 2,
+    "ibnsalah/9": 1
+   }
+  },
+  {
+   "id": "p09",
+   "jeu": "reglage",
+   "q": "الفرق بين الحديث الحسن والحديث الصحيح",
+   "attendus": {
+    "ibnsalah/27": 2,
+    "ibnsalah/28": 2,
+    "nukhba/3": 2,
+    "ibnsalah/31": 1,
+    "ibnsalah/9": 1
+   }
+  },
+  {
+   "id": "p10",
+   "jeu": "controle",
+   "q": "العمل بالحديث الضعيف في فضائل الأعمال",
+   "attendus": {
+    "ibnsalah/110": 2
+   }
+  },
+  {
+   "id": "p11",
+   "jeu": "reglage",
+   "q": "معنى قولهم حديث حسن صحيح",
+   "attendus": {
+    "ibnsalah/38": 2,
+    "nukhba/3": 1
+   }
+  },
+  {
+   "id": "p12",
+   "jeu": "controle",
+   "q": "هل صحة الإسناد تقتضي صحة المتن",
+   "attendus": {
+    "ibnsalah/37": 2,
+    "ibnsalah/10": 1,
+    "ibnsalah/13": 1
+   }
+  },
+  {
+   "id": "p13",
+   "jeu": "reglage",
+   "q": "حكم رواية الحديث الموضوع",
+   "attendus": {
+    "ibnsalah/105": 2
+   }
+  },
+  {
+   "id": "p14",
+   "jeu": "controle",
+   "q": "الحديث المعلول والعلة القادحة",
+   "attendus": {
+    "ibnsalah/95": 2,
+    "ibnsalah/98": 2,
+    "nukhba/11": 2
+   }
+  },
+  {
+   "id": "p15",
+   "jeu": "reglage",
+   "q": "تعارض الجرح والتعديل",
+   "attendus": {
+    "ibnsalah/117": 2,
+    "nukhba/25": 2
+   }
+  },
+  {
+   "id": "p16",
+   "jeu": "controle",
+   "q": "رواية التائب من الكذب",
+   "attendus": {
+    "ibnsalah/123": 2
+   }
+  },
+  {
+   "id": "p17",
+   "jeu": "reglage",
+   "q": "حكم زيادة الثقة",
+   "attendus": {
+    "ibnsalah/90": 2,
+    "nukhba/4": 2,
+    "ibnsalah/91": 1,
+    "ibnsalah/92": 1,
+    "ibnsalah/93": 1
+   }
+  },
+  {
+   "id": "p18",
+   "jeu": "controle",
+   "q": "تعريف الصحابي",
+   "attendus": {
+    "ibnsalah/340": 2,
+    "nukhba/16": 2
+   }
+  },
+  {
+   "id": "p19",
+   "jeu": "reglage",
+   "q": "الفرق بين المرفوع والموقوف",
+   "attendus": {
+    "ibnsalah/45": 2,
+    "ibnsalah/46": 2,
+    "nukhba/16": 2
+   }
+  },
+  {
+   "id": "p20",
+   "jeu": "controle",
+   "q": "المتابعات والشواهد",
+   "attendus": {
+    "ibnsalah/87": 2,
+    "ibnsalah/88": 2,
+    "nukhba/5": 2,
+    "ibnsalah/89": 1
+   }
+  },
+  {
+   "id": "p21",
+   "jeu": "reglage",
+   "q": "الحديث المضطرب",
+   "attendus": {
+    "ibnsalah/99": 2,
+    "nukhba/12": 2
+   }
+  },
+  {
+   "id": "p22",
+   "jeu": "controle",
+   "q": "الحديث المتواتر",
+   "attendus": {
+    "nukhba/1": 2
+   }
+  },
+  {
+   "id": "p23",
+   "jeu": "reglage",
+   "q": "حكم من أكل أو شرب ناسيا وهو صائم",
+   "attendus": {
+    "malik/681": 2,
+    "bidayamujtahid/5:37": 1,
+    "bidayamujtahid/5:38": 1
+   }
+  },
+  {
+   "id": "p24",
+   "jeu": "controle",
+   "q": "نسيان الصائم في رمضان عند مالك",
+   "attendus": {
+    "malik/681": 2,
+    "bidayamujtahid/5:37": 1
+   }
+  },
+  {
+   "id": "p25",
+   "jeu": "reglage",
+   "q": "شرب الماء قائما",
+   "attendus": {
+    "malik/1686": 2,
+    "malik/1687": 2,
+    "malik/1688": 2,
+    "malik/1689": 2
+   }
+  },
+  {
+   "id": "p26",
+   "jeu": "controle",
+   "q": "المسافة التي تقصر فيها الصلاة",
+   "attendus": {
+    "bidayamujtahid/2:134": 2,
+    "bidayamujtahid/2:135": 2,
+    "bidayamujtahid/2:136": 2,
+    "malik/340": 2,
+    "malik/341": 2,
+    "malik/342": 2,
+    "malik/343": 2,
+    "malik/344": 2,
+    "malik/345": 2,
+    "bidayamujtahid/2:132": 1
+   }
+  },
+  {
+   "id": "p27",
+   "jeu": "reglage",
+   "q": "مدة إقامة المسافر التي ينقطع بها القصر",
+   "attendus": {
+    "bidayamujtahid/2:137": 2,
+    "bidayamujtahid/2:138": 2,
+    "bidayamujtahid/2:139": 1,
+    "bidayamujtahid/2:140": 1,
+    "malik/346": 2,
+    "malik/348": 2
+   }
+  },
+  {
+   "id": "p28",
+   "jeu": "controle",
+   "q": "المسافر ينوي الإقامة أربعة أيام",
+   "attendus": {
+    "bidayamujtahid/2:137": 2,
+    "malik/348": 2,
+    "bidayamujtahid/2:138": 2,
+    "bidayamujtahid/2:140": 1,
+    "bidayamujtahid/2:139": 1
+   }
+  },
+  {
+   "id": "p29",
+   "jeu": "reglage",
+   "q": "هل تجب الجمعة على المسافر",
+   "attendus": {
+    "bidayamujtahid/2:116": 2,
+    "bidayamujtahid/2:120": 1,
+    "bidayamujtahid/6:51": 1
+   }
+  },
+  {
+   "id": "p30",
+   "jeu": "controle",
+   "q": "الجمع بين الصلاتين في السفر",
+   "attendus": {
+    "bidayamujtahid/2:141": 2,
+    "bidayamujtahid/2:142": 2,
+    "bidayamujtahid/2:17": 1,
+    "malik/329": 2,
+    "malik/330": 2,
+    "malik/331": 2,
+    "malik/334": 2,
+    "malik/335": 2,
+    "malik/332": 1,
+    "bidayamujtahid/2:143": 1,
+    "bidayamujtahid/2:144": 1
+   }
+  },
+  {
+   "id": "p31",
+   "jeu": "reglage",
+   "q": "تقبيل الزوجة هل ينقض الوضوء",
+   "attendus": {
+    "bidayamujtahid/1:58": 2,
+    "bidayamujtahid/1:59": 2,
+    "malik/96": 2,
+    "malik/97": 2,
+    "malik/98": 2,
+    "bidayamujtahid/1:60": 1
+   }
+  },
+  {
+   "id": "p32",
+   "jeu": "controle",
+   "q": "نقض الوضوء بلمس المرأة",
+   "attendus": {
+    "bidayamujtahid/1:58": 2,
+    "bidayamujtahid/1:59": 2,
+    "malik/96": 2,
+    "bidayamujtahid/1:60": 2,
+    "malik/97": 1,
+    "malik/98": 1
+   }
+  },
+  {
+   "id": "p33",
+   "jeu": "reglage",
+   "q": "مس الذكر ونواقض الوضوء",
+   "attendus": {
+    "bidayamujtahid/1:61": 2,
+    "bidayamujtahid/1:62": 2,
+    "malik/90": 2,
+    "malik/93": 2
+   }
+  },
+  {
+   "id": "p34",
+   "jeu": "controle",
+   "q": "الوضوء من النوم",
+   "attendus": {
+    "bidayamujtahid/1:55": 2,
+    "bidayamujtahid/1:56": 2,
+    "bidayamujtahid/1:57": 2,
+    "malik/39": 2,
+    "malik/41": 2
+   }
+  },
+  {
+   "id": "p35",
+   "jeu": "reglage",
+   "q": "القنوت في صلاة الصبح",
+   "attendus": {
+    "bidayamujtahid/2:71": 2,
+    "bidayamujtahid/2:72": 2,
+    "malik/382": 2
+   }
+  },
+  {
+   "id": "p36",
+   "jeu": "controle",
+   "q": "وضع اليد اليمنى على اليسرى في الصلاة",
+   "attendus": {
+    "bidayamujtahid/2:80": 2,
+    "malik/380": 2,
+    "malik/381": 2
+   }
+  },
+  {
+   "id": "p37",
+   "jeu": "reglage",
+   "q": "زكاة الحلي من الذهب",
+   "attendus": {
+    "bidayamujtahid/4:13": 2,
+    "malik/590": 2,
+    "malik/591": 2
+   }
+  },
+  {
+   "id": "p38",
+   "jeu": "controle",
+   "q": "مقدار نصاب الذهب في الزكاة",
+   "attendus": {
+    "bidayamujtahid/4:21": 2,
+    "malik/587": 2,
+    "bidayamujtahid/4:22": 2,
+    "bidayamujtahid/4:20": 1
+   }
+  },
+  {
+   "id": "p39",
+   "jeu": "reglage",
+   "q": "إخراج زكاة الفطر نقودا قيمة",
+   "attendus": {
+    "bidayamujtahid/4:44": 2,
+    "bidayamujtahid/4:67": 1
+   }
+  },
+  {
+   "id": "p40",
+   "jeu": "controle",
+   "q": "مقدار صدقة الفطر",
+   "attendus": {
+    "malik/629": 2,
+    "malik/630": 2,
+    "bidayamujtahid/4:63": 2,
+    "bidayamujtahid/4:67": 2
+   }
+  },
+  {
+   "id": "p41",
+   "jeu": "reglage",
+   "q": "مدة المسح على الخفين",
+   "attendus": {
+    "bidayamujtahid/1:31": 2
+   }
+  },
+  {
+   "id": "p42",
+   "jeu": "controle",
+   "q": "كيفية التيمم وعدد الضربات",
+   "attendus": {
+    "bidayamujtahid/1:117": 2,
+    "malik/123": 2
+   }
+  },
+  {
+   "id": "p43",
+   "jeu": "reglage",
+   "q": "أقل مدة الحيض وأكثرها",
+   "attendus": {
+    "bidayamujtahid/1:82": 2,
+    "bidayamujtahid/1:84": 2,
+    "bidayamujtahid/1:83": 1
+   }
+  },
+  {
+   "id": "p44",
+   "jeu": "controle",
+   "q": "هل يشترط الولي في عقد الزواج",
+   "attendus": {
+    "bidayamujtahid/8:13": 2,
+    "bidayamujtahid/8:14": 2,
+    "malik/1098": 2,
+    "bidayamujtahid/8:19": 1
+   }
+  },
+  {
+   "id": "p45",
+   "jeu": "reglage",
+   "q": "الطلاق الثلاث بلفظ واحد",
+   "attendus": {
+    "bidayamujtahid/9:4": 2,
+    "bidayamujtahid/9:6": 2,
+    "bidayamujtahid/9:8": 2,
+    "bidayamujtahid/9:40": 1,
+    "bidayamujtahid/9:7": 1
+   }
+  },
+  {
+   "id": "p46",
+   "jeu": "controle",
+   "q": "التسمية عند الذبح",
+   "attendus": {
+    "bidayamujtahid/7:123": 2
+   }
+  },
+  {
+   "id": "p47",
+   "jeu": "reglage",
+   "q": "سجود السهو قبل السلام أو بعده",
+   "attendus": {
+    "bidayamujtahid/2:179": 2,
+    "bidayamujtahid/2:180": 2,
+    "bidayamujtahid/2:181": 1
+   }
+  },
+  {
+   "id": "p48",
+   "jeu": "controle",
+   "q": "من مات وعليه صيام",
+   "attendus": {
+    "bidayamujtahid/5:30": 2,
+    "bidayamujtahid/5:31": 2,
+    "bidayamujtahid/5:29": 1,
+    "malik/676": 2
+   }
+  },
+  {
+   "id": "p49",
+   "jeu": "reglage",
+   "q": "مس المصحف بغير طهارة",
+   "attendus": {
+    "bidayamujtahid/1:66": 2,
+    "malik/473": 2,
+    "malik/473~2": 2
+   }
+  },
+  {
+   "id": "p50",
+   "jeu": "controle",
+   "q": "رفع اليدين عند الركوع",
+   "attendus": {
+    "bidayamujtahid/2:73": 2,
+    "bidayamujtahid/2:74": 2,
+    "bidayamujtahid/2:75": 1,
+    "malik/163": 2,
+    "malik/167": 2,
+    "malik/165": 1
+   }
+  },
+  {
+   "id": "p51",
+   "jeu": "reglage",
+   "q": "عدد الرضعات المحرمة",
+   "attendus": {
+    "bidayamujtahid/8:60": 2,
+    "bidayamujtahid/8:61": 2,
+    "malik/1286": 2,
+    "malik/1292": 2,
+    "malik/1281": 1,
+    "malik/1282": 1
+   }
+  },
+  {
+   "id": "p52",
+   "jeu": "controle",
+   "q": "الطلاق في الحيض",
+   "attendus": {
+    "bidayamujtahid/9:9": 2,
+    "bidayamujtahid/9:7": 1,
+    "bidayamujtahid/9:10": 2,
+    "malik/1214": 2
+   }
+  },
+  {
+   "id": "p53",
+   "jeu": "reglage",
+   "q": "رؤية الهلال في بلد آخر",
+   "attendus": {
+    "bidayamujtahid/5:11": 2,
+    "bidayamujtahid/5:12": 2
+   }
+  },
+  {
+   "id": "p54",
+   "jeu": "controle",
+   "q": "حكم الأضحية",
+   "attendus": {
+    "bidayamujtahid/7:91": 2
+   }
+  },
+  {
+   "id": "p55",
+   "jeu": "reglage",
+   "q": "إمامة المرأة للرجال",
+   "attendus": {
+    "bidayamujtahid/2:96": 2
+   }
+  },
+  {
+   "id": "p56",
+   "jeu": "controle",
+   "q": "حكم صلاة الجماعة",
+   "attendus": {
+    "bidayamujtahid/2:87": 2,
+    "bidayamujtahid/2:88": 2
+   }
+  },
+  {
+   "id": "p57",
+   "jeu": "reglage",
+   "q": "ولوغ الكلب في الإناء",
+   "attendus": {
+    "bidayamujtahid/1:148": 2,
+    "bidayamujtahid/1:44": 2,
+    "bidayamujtahid/1:45": 2,
+    "bidayamujtahid/1:47": 2,
+    "malik/66": 2
+   }
+  },
+  {
+   "id": "p58",
+   "jeu": "controle",
+   "q": "طهارة المني",
+   "attendus": {
+    "bidayamujtahid/1:141": 2
+   }
+  },
+  {
+   "id": "p59",
+   "jeu": "reglage",
+   "q": "نكاح المتعة",
+   "attendus": {
+    "bidayamujtahid/8:98": 2,
+    "malik/1136": 2,
+    "malik/1137": 2,
+    "bidayamujtahid/8:97": 1
+   }
+  },
+  {
+   "id": "p60",
+   "jeu": "controle",
+   "q": "اللعب بالنرد والشطرنج",
+   "attendus": {
+    "malik/1756": 2,
+    "malik/1758": 2,
+    "malik/1757": 2
+   }
+  },
+  {
+   "id": "p61",
+   "jeu": "reglage",
+   "q": "لا ضرر ولا ضرار",
+   "attendus": {
+    "malik/1435": 2
+   }
+  },
+  {
+   "id": "p62",
+   "jeu": "controle",
+   "q": "عدد ركعات قيام رمضان",
+   "attendus": {
+    "malik/250": 2,
+    "malik/251": 2,
+    "bidayamujtahid/2:210": 2
+   }
+  },
+  {
+   "id": "p63",
+   "jeu": "reglage",
+   "q": "القراءة خلف الإمام",
+   "attendus": {
+    "malik/189": 2,
+    "malik/190": 2,
+    "malik/191": 2,
+    "malik/192": 2,
+    "malik/193": 2,
+    "bidayamujtahid/2:112": 2,
+    "bidayamujtahid/2:113": 2
+   }
+  },
+  {
+   "id": "p64",
+   "jeu": "controle",
+   "q": "حكم العقيقة",
+   "attendus": {
+    "malik/1076": 2,
+    "malik/1070": 2,
+    "malik/1074": 1,
+    "bidayamujtahid/7:152": 2,
+    "bidayamujtahid/7:153": 1,
+    "bidayamujtahid/7:154": 1
+   }
+  },
+  {
+   "id": "p65",
+   "jeu": "reglage",
+   "q": "سؤر الهرة",
+   "attendus": {
+    "malik/43": 2,
+    "bidayamujtahid/1:46": 2,
+    "bidayamujtahid/1:44": 1,
+    "bidayamujtahid/1:45": 1
+   }
+  },
+  {
+   "id": "h01",
+   "jeu": "reglage",
+   "q": "العملة الرقمية بتكوين",
+   "attendus": {}
+  },
+  {
+   "id": "h02",
+   "jeu": "controle",
+   "q": "زراعة الأعضاء والتبرع بها",
+   "attendus": {}
+  },
+  {
+   "id": "h03",
+   "jeu": "reglage",
+   "q": "حكم التدخين والسجائر",
+   "attendus": {}
+  },
+  {
+   "id": "h04",
+   "jeu": "controle",
+   "q": "التأمين على الحياة",
+   "attendus": {}
+  },
+  {
+   "id": "h05",
+   "jeu": "reglage",
+   "q": "أطفال الأنابيب والتلقيح الصناعي",
+   "attendus": {}
+  },
+  {
+   "id": "h06",
+   "jeu": "controle",
+   "q": "الصلاة في الطائرة وتحديد القبلة فيها",
+   "attendus": {}
+  },
+  {
+   "id": "h07",
+   "jeu": "reglage",
+   "q": "حكم الموسيقى والأغاني",
+   "attendus": {}
+  },
+  {
+   "id": "h08",
+   "jeu": "controle",
+   "q": "الاحتفال بالمولد النبوي",
+   "attendus": {}
+  },
+  {
+   "id": "h09",
+   "jeu": "reglage",
+   "q": "سورة الكهف قصة ذي القرنين",
+   "attendus": {}
+  },
+  {
+   "id": "h10",
+   "jeu": "controle",
+   "q": "فضل ليلة القدر من سورة القدر وتفسيرها",
+   "attendus": {}
+  },
+  {
+   "id": "h11",
+   "jeu": "reglage",
+   "q": "الذكاء الاصطناعي",
+   "attendus": {}
+  },
+  {
+   "id": "h12",
+   "jeu": "controle",
+   "q": "قرض البنك لشراء منزل",
+   "attendus": {}
+  },
+  {
+   "id": "h13",
+   "jeu": "reglage",
+   "q": "جراحة التجميل",
+   "attendus": {}
+  },
+  {
+   "id": "h14",
+   "jeu": "controle",
+   "q": "الفيزياء والانفجار الكبير",
+   "attendus": {}
+  },
+  {
+   "id": "h15",
+   "jeu": "reglage",
+   "q": "تفسير الأحلام والأسنان",
+   "attendus": {}
+  },
+  {
+   "id": "h16",
+   "jeu": "controle",
+   "q": "تاريخ الدولة العثمانية",
+   "attendus": {}
+  },
+  {
+   "id": "h17",
+   "jeu": "reglage",
+   "q": "طريقة طبخ الكسكس",
+   "attendus": {}
+  },
+  {
+   "id": "h18",
+   "jeu": "controle",
+   "q": "الجنة تحت أقدام الأمهات",
+   "attendus": {}
+  },
+  {
+   "id": "h19",
+   "jeu": "reglage",
+   "q": "وسائل التواصل الاجتماعي",
+   "attendus": {}
+  },
+  {
+   "id": "h20",
+   "jeu": "controle",
+   "q": "الانتخابات والديمقراطية",
+   "attendus": {}
+  },
+  {
+   "id": "h21",
+   "jeu": "reglage",
+   "q": "قصة أصحاب الأخدود",
+   "attendus": {}
+  },
+  {
+   "id": "h22",
+   "jeu": "controle",
+   "q": "لقاح كورونا",
+   "attendus": {}
+  },
+  {
+   "id": "h23",
+   "jeu": "reglage",
+   "q": "نظرية التطور",
+   "attendus": {}
+  },
+  {
+   "id": "h24",
+   "jeu": "controle",
+   "q": "الأسهم والبورصة",
+   "attendus": {}
+  },
+  {
+   "id": "h25",
+   "jeu": "reglage",
+   "q": "أسماء أيام الأسبوع بالفرنسية",
+   "attendus": {}
+  }
+ ]
+}

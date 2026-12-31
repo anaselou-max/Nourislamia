@@ -1,0 +1,540 @@
+{
+ "concepts": true,
+ "bilan": {
+  "fr": {
+   "questions": 12,
+   "page attendue": 5,
+   "avec passages": 6
+  },
+  "darija": {
+   "questions": 6,
+   "page attendue": 4,
+   "avec passages": 4
+  },
+  "en": {
+   "questions": 8,
+   "page attendue": 5,
+   "avec passages": 6
+  },
+  "ms": {
+   "questions": 4,
+   "page attendue": 3,
+   "avec passages": 3
+  },
+  "id": {
+   "questions": 4,
+   "page attendue": 4,
+   "avec passages": 4
+  },
+  "ur": {
+   "questions": 4,
+   "page attendue": 3,
+   "avec passages": 4
+  },
+  "ar": {
+   "questions": 2,
+   "page attendue": 1,
+   "avec passages": 1
+  },
+  "hors sujet": {
+   "questions": 10,
+   "page attendue": 0,
+   "avec passages": 1
+  }
+ },
+ "questions": [
+  {
+   "id": "n01",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n02",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n03",
+   "trouve": true,
+   "themes": [
+    "veuve"
+   ],
+   "passages": [
+    "bidayamujtahid/9:67",
+    "bidayamujtahid/9:68",
+    "malik/1259",
+    "bidayamujtahid/10:45",
+    "bidayamujtahid/10:44"
+   ]
+  },
+  {
+   "id": "n04",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n05",
+   "trouve": true,
+   "themes": [],
+   "passages": [
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:30",
+    "bidayamujtahid/5:31",
+    "bidayamujtahid/5:48",
+    "bidayamujtahid/5:49"
+   ]
+  },
+  {
+   "id": "n06",
+   "trouve": true,
+   "themes": [
+    "associe"
+   ],
+   "passages": [
+    "bidayamujtahid/12:22",
+    "bidayamujtahid/12:23",
+    "bidayamujtahid/12:42",
+    "bidayamujtahid/12:26",
+    "bidayamujtahid/12:27"
+   ]
+  },
+  {
+   "id": "n07",
+   "trouve": false,
+   "themes": [
+    "testament"
+   ],
+   "passages": [
+    "bidayamujtahid/16:2",
+    "bidayamujtahid/16:3",
+    "bidayamujtahid/16:4"
+   ]
+  },
+  {
+   "id": "n08",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n09",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n10",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n11",
+   "trouve": true,
+   "themes": [
+    "serment"
+   ],
+   "passages": [
+    "bidayamujtahid/7:53",
+    "bidayamujtahid/7:54",
+    "bidayamujtahid/7:52"
+   ]
+  },
+  {
+   "id": "n12",
+   "trouve": true,
+   "themes": [],
+   "passages": [
+    "bidayamujtahid/2:116",
+    "bidayamujtahid/2:52",
+    "malik/237"
+   ]
+  },
+  {
+   "id": "n13",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n14",
+   "trouve": true,
+   "themes": [
+    "tawaf"
+   ],
+   "passages": [
+    "bidayamujtahid/6:43",
+    "bidayamujtahid/6:39",
+    "bidayamujtahid/6:40",
+    "malik/824"
+   ]
+  },
+  {
+   "id": "n15",
+   "trouve": true,
+   "themes": [
+    "allaitement"
+   ],
+   "passages": [
+    "bidayamujtahid/8:60",
+    "bidayamujtahid/8:61",
+    "bidayamujtahid/8:59"
+   ]
+  },
+  {
+   "id": "n16",
+   "trouve": true,
+   "themes": [
+    "tarawih"
+   ],
+   "passages": [
+    "bidayamujtahid/2:210",
+    "malik/248",
+    "malik/247"
+   ]
+  },
+  {
+   "id": "n17",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n18",
+   "trouve": true,
+   "themes": [
+    "hadith_daif"
+   ],
+   "passages": [
+    "ibnsalah/40",
+    "ibnsalah/41",
+    "ibnsalah/110"
+   ]
+  },
+  {
+   "id": "n19",
+   "trouve": false,
+   "themes": [
+    "ihram"
+   ],
+   "passages": [
+    "bidayamujtahid/6:35",
+    "bidayamujtahid/6:36",
+    "bidayamujtahid/6:11",
+    "bidayamujtahid/6:12"
+   ]
+  },
+  {
+   "id": "n20",
+   "trouve": true,
+   "themes": [
+    "jeune_enceinte"
+   ],
+   "passages": [
+    "malik/685",
+    "bidayamujtahid/5:32",
+    "bidayamujtahid/5:33"
+   ]
+  },
+  {
+   "id": "n21",
+   "trouve": true,
+   "themes": [
+    "droite"
+   ],
+   "passages": [
+    "malik/1678",
+    "malik/1679",
+    "bidayamujtahid/6:23",
+    "bidayamujtahid/6:22"
+   ]
+  },
+  {
+   "id": "n22",
+   "trouve": true,
+   "themes": [
+    "hajj_mort"
+   ],
+   "passages": [
+    "malik/756",
+    "bidayamujtahid/6:4",
+    "bidayamujtahid/6:3",
+    "bidayamujtahid/2:232"
+   ]
+  },
+  {
+   "id": "n23",
+   "trouve": true,
+   "themes": [
+    "imam_assis"
+   ],
+   "passages": [
+    "bidayamujtahid/2:154",
+    "bidayamujtahid/2:108",
+    "bidayamujtahid/2:109",
+    "bidayamujtahid/2:52"
+   ]
+  },
+  {
+   "id": "n24",
+   "trouve": true,
+   "themes": [
+    "or_nisab"
+   ],
+   "passages": [
+    "bidayamujtahid/4:21",
+    "malik/587",
+    "bidayamujtahid/4:20"
+   ]
+  },
+  {
+   "id": "n25",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n26",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n27",
+   "trouve": true,
+   "themes": [
+    "jeune_malade"
+   ],
+   "passages": [
+    "bidayamujtahid/5:24",
+    "bidayamujtahid/5:19",
+    "bidayamujtahid/5:20",
+    "bidayamujtahid/5:29"
+   ]
+  },
+  {
+   "id": "n28",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n29",
+   "trouve": true,
+   "themes": [
+    "jamarat"
+   ],
+   "passages": [
+    "bidayamujtahid/6:55",
+    "bidayamujtahid/6:56",
+    "bidayamujtahid/6:62",
+    "bidayamujtahid/6:61"
+   ]
+  },
+  {
+   "id": "n30",
+   "trouve": true,
+   "themes": [],
+   "passages": [
+    "bidayamujtahid/8:13",
+    "bidayamujtahid/8:14",
+    "bidayamujtahid/8:17",
+    "bidayamujtahid/8:16"
+   ]
+  },
+  {
+   "id": "n31",
+   "trouve": true,
+   "themes": [
+    "sommeil_wudu"
+   ],
+   "passages": [
+    "bidayamujtahid/1:57",
+    "bidayamujtahid/1:56",
+    "bidayamujtahid/1:55"
+   ]
+  },
+  {
+   "id": "n32",
+   "trouve": true,
+   "themes": [
+    "echecs"
+   ],
+   "passages": [
+    "malik/1758"
+   ]
+  },
+  {
+   "id": "n33",
+   "trouve": true,
+   "themes": [
+    "egorger"
+   ],
+   "passages": [
+    "bidayamujtahid/7:123",
+    "bidayamujtahid/7:129",
+    "bidayamujtahid/7:130",
+    "bidayamujtahid/7:147"
+   ]
+  },
+  {
+   "id": "n34",
+   "trouve": true,
+   "themes": [
+    "mursal"
+   ],
+   "passages": [
+    "ibnsalah/354",
+    "ibnsalah/355",
+    "ibnsalah/356",
+    "ibnsalah/52",
+    "ibnsalah/53",
+    "ibnsalah/54",
+    "ibnsalah/55",
+    "ibnsalah/3",
+    "ibnsalah/4"
+   ]
+  },
+  {
+   "id": "n35",
+   "trouve": false,
+   "themes": [],
+   "passages": [
+    "bidayamujtahid/2:133",
+    "bidayamujtahid/2:132",
+    "bidayamujtahid/2:131"
+   ]
+  },
+  {
+   "id": "n36",
+   "trouve": true,
+   "themes": [
+    "trois_divorces"
+   ],
+   "passages": [
+    "bidayamujtahid/9:4",
+    "bidayamujtahid/9:7",
+    "bidayamujtahid/9:8"
+   ]
+  },
+  {
+   "id": "n37",
+   "trouve": true,
+   "themes": [
+    "regles"
+   ],
+   "passages": [
+    "bidayamujtahid/1:83",
+    "bidayamujtahid/1:84",
+    "bidayamujtahid/1:96",
+    "bidayamujtahid/1:103",
+    "bidayamujtahid/1:104"
+   ]
+  },
+  {
+   "id": "n38",
+   "trouve": true,
+   "themes": [
+    "aqiqa"
+   ],
+   "passages": [
+    "bidayamujtahid/7:156",
+    "bidayamujtahid/7:154",
+    "bidayamujtahid/7:155",
+    "bidayamujtahid/7:152",
+    "bidayamujtahid/7:153",
+    "malik/1070"
+   ]
+  },
+  {
+   "id": "n39",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "n40",
+   "trouve": true,
+   "themes": [
+    "hadith_hasan"
+   ],
+   "passages": [
+    "ibnsalah/34",
+    "ibnsalah/35",
+    "ibnsalah/27",
+    "ibnsalah/28",
+    "ibnsalah/40",
+    "ibnsalah/41"
+   ]
+  },
+  {
+   "id": "nh01",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh02",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh03",
+   "trouve": false,
+   "themes": [],
+   "passages": [
+    "bidayamujtahid/9:38",
+    "bidayamujtahid/9:39",
+    "bidayamujtahid/9:19",
+    "bidayamujtahid/9:47"
+   ]
+  },
+  {
+   "id": "nh04",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh05",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh06",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh07",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh08",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh09",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  },
+  {
+   "id": "nh10",
+   "trouve": false,
+   "themes": [],
+   "passages": []
+  }
+ ]
+}

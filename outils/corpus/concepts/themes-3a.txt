@@ -1,0 +1,136 @@
+# Phase 3A : sujets tirés des tables des matières. Même format que themes.txt.
+gestes_wudu|fiqh|rincer+ablution; rincer; tete+ablution; ordre+ablution; intention+ablution|المضمضة والاستنشاق في الوضوء، فرائض الوضوء، النية في الوضوء، ترتيب أفعال الوضوء
+eau_souillee|fiqh|eaupure; eau+impurete; eau+chien|الماء إذا خالطته نجاسة، الماء المستعمل في الطهارة
+urine_enfant|fiqh|urine+bebe; urine+habit; urine+priere|بول الصبي، بول الرضيع على الثوب، إزالة النجاسة من الثوب
+sang_habit|fiqh|sang+habit; sang+priere+habit|قليل النجاسات والدم في الثوب، غسل الدم من الثوب
+mushaf|fiqh|mushaf|مس المصحف، لا يمس القرآن إلا طاهر
+heures_priere|fiqh|horaires; horaires+priere|أوقات الصلوات، وقت الظهر والعصر
+heures_interdites|fiqh|tempsinterdit+priere; tempsinterdit|الأوقات المنهي عن الصلاة فيها، النهي عن الصلاة بعد الصبح وبعد العصر
+en_groupe|fiqh|groupe+priere; groupe|حكم صلاة الجماعة، فضل صلاة الجماعة على صلاة الفذ
+qui_dirige|fiqh|diriger; imam+bebe+priere; imam+epouse+priere|إمامة الصبي، إمامة المرأة، من أولى بالإمامة
+place_rang|fiqh|rang+priere; rang|مقام المأموم من الإمام، صلى خلف الصف وحده
+devant_prieur|fiqh|passerdevant|المرور بين يدي المصلي، التشديد في أن يمر أحد بين يدي المصلي
+arrive_tard|fiqh|retardataire; manquee+rakat+imam|من أدرك ركعة من الصلاة، المأموم يفوته بعض الصلاة قضاء أو أداء
+tashahud|fiqh|tashahud|التشهد في الصلاة، حكم السلام من الصلاة
+takbir|fiqh|takbir+priere; takbir|حكم التكبير في الصلاة، رفع اليدين في الصلاة
+sujud|fiqh|sujud+priere|صفة السجود، الاعتدال من الركوع والطمأنينة
+sujud_lecture|fiqh|recitationsujud|سجود القرآن، حكم سجود التلاوة
+parler_priere|fiqh|parler+priere|الكلام في الصلاة، قطع الصلاة بالكلام والضحك
+prieres_en_plus|fiqh|sunna; sunna+priere|النوافل، ركعتي الفجر
+entree_mosquee|fiqh|entrermosquee|ركعتي دخول المسجد
+priere_mort|fiqh|janaza; mort+priere|صفة صلاة الجنازة، عدد التكبير على الجنازة، القراءة في صلاة الجنازة
+priere_absent|fiqh|absent+mort; absent|الصلاة على الغائب، الصلاة على القبر
+tombe|fiqh|tombe|الدفن، الجلوس على القبور، تجصيص القبور
+cortege|fiqh|suivremort|المشي أمام الجنازة
+zakat_annee|fiqh|anneezakat+zakat|الحول في الزكاة، اعتبار الحول
+zakat_commerce|fiqh|commerce+zakat|زكاة العروض، نصاب العروض
+zakat_dette|fiqh|dettes+zakat|زكاة الدين، من عليه دين هل تجب عليه الزكاة
+zakat_enfant|fiqh|orphelin+zakat; bebe+zakat|زكاة أموال اليتامى، زكاة مال الصغير
+aumone|fiqh|famillepauvre|الترغيب في الصدقة، التعفف عن المسألة
+manger_aube|fiqh|aube_jeune+jeune/ramadan/manger; aube_jeune|زمان الإمساك، الأكل بعد طلوع الفجر، آخر وقت السحور
+rompre_jeune|fiqh|coucher_jeune+jeune/ramadan; coucher_jeune|أفطر وقد ظن أن الشمس قد غربت، تعجيل الفطر
+jours_interdits|fiqh|joursinterdits|الأيام المنهي عن الصيام فيها، صيام يوم الفطر والأضحى، صيام يوم الشك
+jeune_volontaire|fiqh|jeunevolontaire; jeune+sunna|صيام التطوع، الصيام المندوب إليه، صيام يوم عاشوراء
+intention_jeune|fiqh|intention+jeune/ramadan|النية في الصيام، وقت النية للصيام
+vomir_jeune|fiqh|vomir+jeune/ramadan|القيء للصائم، ذرعه القيء
+hajj_obligation|fiqh|hajj_oblig|وجوب الحج وشروطه، الاستطاعة في الحج
+femme_seule|fiqh|accompagnateur; accompagnateur+hajj/voyage|حج المرأة بغير ذي محرم، سفر المرأة مع ذي محرم
+miqat|fiqh|miqat|المواقيت، ميقات المكان
+formes_hajj|fiqh|formeshajj|التمتع بالعمرة إلى الحج، القران في الحج، الإفراد
+gibier_ihram|fiqh|gibierihram; tuer+ihram; chasse+ihram|جزاء الصيد، قتل المحرم الصيد، الصيد للمحرم
+cheveux_hajj|fiqh|raser+hajj/omra/ihram; raser|الحلق والتقصير في الحج والعمرة، حلق الرأس قبل محل الحلق
+reparation_hajj|fiqh|reparation+hajj/omra/ihram; reparation|فدية الأذى، كفارة محظورات الإحرام
+offrande_hajj|fiqh|offrande|الهدي، محل الهدي وجنسه
+hajj_empeche|fiqh|empeche|الإحصار بعدو أو مرض، المحصر
+muzdalifa|fiqh|muzdalifa|أفعال المزدلفة، المبيت بالمزدلفة
+butin|fiqh|butin|حكم خمس الغنيمة، قسم الغنيمة
+jizya|fiqh|jizya|الجزية ممن تؤخذ
+age_sacrifice|fiqh|ageanimal+sacrifice; ageanimal|أسنان الضحايا، صفات الضحايا والعيوب
+viande_sacrifice|fiqh|viandesacrifice|لحوم الضحايا، ادخار لحوم الضحايا
+viande_livre|fiqh|gensdulivre|ذبائح أهل الكتاب
+animaux_interdits|fiqh|fauves; fauves+manger|لحوم السباع ذوات الأربع، أكل كل ذي ناب من السباع
+animaux_mer|fiqh|animauxmer|ميتة البحر، صيد البحر
+necessite|fiqh|charogne; porc+manger; porc|أكل الميتة في حال الاضطرار، لحم الخنزير
+fiancailles|fiqh|demandemariage|الخطبة على خطبة الغير، النظر إلى المخطوبة
+deux_soeurs|fiqh|deuxsoeurs+mariage; deuxsoeurs+epouse|الجمع بين الأختين، الجمع بين المرأة وعمتها
+quatre_epouses|fiqh|quatreepouses|الجمع بين أكثر من أربع نساء، مانع العدد في النكاح
+epouse_livre|fiqh|epousegensdulivre|نكاح الكتابية، مانع الكفر في النكاح
+belle_famille|fiqh|bellefamille+mariage/adultere/baiser; bellefamille|المصاهرة زوجات الآباء، تحريم أم الزوجة والربيبة
+defaut_conjoint|fiqh|defautconjoint; defaut+mariage|خيار العيوب في النكاح
+mari_disparu|fiqh|disparu|المفقود الذي تجهل حياته أو موته، زوجة المفقود
+droits_epoux|fiqh|justiceepouses|حقوق الزوجية، العدل بين النساء في القسم
+echange_filles|fiqh|echangefilles|نكاح الشغار
+revenir_ex|fiqh|remarierexmari|نكاح المحلل، المبتوتة حتى تنكح زوجا غيره
+adultere|fiqh|adultere; adultere+mariage|حد الزنى، نكاح الزانية
+reprendre|fiqh|reprendrefemme; divorce+rattraper|الرجعة في الطلاق الرجعي، الارتجاع
+mots_divorce|fiqh|motsdivorce; divorce+colere|ألفاظ الطلاق الصريح والكناية
+divorce_si|fiqh|sicondition+divorce; sicondition|الطلاق المعلق بشرط
+divorce_ivre|fiqh|divorce+ivre/force|طلاق السكران، طلاق المكره
+deuil|fiqh|deuil|الإحداد على المتوفى عنها زوجها
+arbitres|fiqh|arbitres|بعث الحكمين بين الزوجين
+incertain|fiqh|incertain+vendre; incertain|بيع الغرر، بيع الغائب
+vente_interdite|fiqh|choseinterdite; alcool+vendre; chien+vendre; porc+vendre|الأعيان المحرمة البيع، بيع الخمر والميتة والخنزير، ثمن الكلب
+paiement_avance|fiqh|avance|شروط السلم، السلف في الطعام
+retractation|fiqh|retractation+vendre; retractation|بيع الخيار، مدة الخيار، المتبايعان بالخيار ما لم يفترقا
+marge|fiqh|marge+vendre; marge|بيع المرابحة، ما يعد من رأس المال
+surenchere|fiqh|encherir|النجش، بيع الرجل على بيع أخيه
+stocker|fiqh|stocker|لا حكرة في سوقنا، ينهى عن الحكرة
+vente_condition|fiqh|conditionvente|البيع والشرط، بيوع الشروط والثنيا
+avant_recevoir|fiqh|avantrecevoir|بيع الطعام قبل قبضه، القبض في البيع
+recolte_perdue|fiqh|recolteperdue|القضاء بالجوائح، وضع الجوائح
+location|fiqh|louer; louer+defaut|كراء الدور، الإجارات، ضمان المكتري
+artisan|fiqh|artisan|تضمين الصناع
+investir|fiqh|qirad; associe+salaire|شروط القراض، ربح القراض
+faillite|fiqh|faillite; dettes+faillite|التفليس، من أدرك ماله بعينه عند رجل أفلس
+don|fiqh|don; don+bebe|تفضيل بعض الولد على بعض في الهبة، الاعتصار في الهبة، شروط الهبة
+part_mere|fiqh|partmere|ميراث الأب والأم، ميراث الأم الثلث والسدس
+part_epoux|fiqh|partconjoint; heritage+epouse|ميراث الزوجات والأزواج
+part_freres|fiqh|partfreres|ميراث الإخوة للأب والأم، الحجب، ميراث الجد
+heritage_religion|fiqh|heritagereligion|لا يرث المسلم الكافر، ميراث أهل الملل
+affranchir|fiqh|affranchir|العتق، المكاتب
+tuer|fiqh|tuer|القصاص في النفوس، شروط القاتل
+accident|fiqh|accident+tuer/mort; accident|الدية في قتل الخطأ، على من تجب دية الخطأ، كفارة القتل الخطأ
+fausse_accusation|fiqh|fauxaccuser|حد القذف، القذف ونفي النسب
+temoignage|fiqh|temoignage; temoignage+dettes|القضاء باليمين مع الشاهد، الشهادة عددها وجنسها
+proces|fiqh|preuvejuge|البينة على من ادعى واليمين على من أنكر، الإقرار
+mauvais_oeil|fiqh|mauvaisoeil|الوضوء من العين، الرقية من العين
+soigner|fiqh|soigner+malade; soigner|أنزل الدواء الذي أنزل الأدواء، الطب خير
+epidemie|fiqh|epidemie|الطاعون
+soie|fiqh|soie; soie+habit|لبس الحرير، ما جاء في لبس الثياب
+bague_or|fiqh|bagueor|لبس الخاتم، لبس الذهب للرجال
+vetement_long|fiqh|traine|لا ينظر الله إلى من يجر ثوبه خيلاء، يجر إزاره بطرا
+barbe|fiqh|cheveuxsoin|إحفاء الشوارب وإعفاء اللحى، السنة في الشعر
+eternuer|fiqh|eternuer|إن عطس فشمته، إذا عطس فقيل له يرحمك الله
+a_table|fiqh|manieretable|جامع ما جاء في الطعام والشراب، النهي عن الشراب في آنية الفضة والنفخ في الشراب
+invitation|fiqh|invitation|ما جاء في الوليمة
+hote|fiqh|hote|إكرام الضيف جائزته يوم وليلة وضيافته ثلاثة أيام
+brouille|fiqh|rupture|لا يحل لمسلم أن يهجر أخاه فوق ثلاث ليال، المهاجرة
+medisance|fiqh|medire|الغيبة
+bon_caractere|fiqh|pudeur|ما جاء في حسن الخلق، ما جاء في الحياء
+messes_basses|fiqh|privediscussion|مناجاة اثنين دون واحد
+predestination|fiqh|destinpredest|النهي عن القول بالقدر
+invocation|fiqh|invocation|العمل في الدعاء، ما جاء في الدعاء
+lire_coran|fiqh|recitercoran|القراءة على غير وضوء، ما جاء في القرآن
+partir_voyage|fiqh|voyageradab|ما يؤمر به من الكلام في السفر، الوحدة في السفر للرجال والنساء
+indemnite_divorce|fiqh|teterdivorce|المتعة في الطلاق
+relie|mustalah|musnad+hadith/chaine; musnad|معرفة المسند، معرفة المتصل
+marfu|mustalah|marfu|معرفة المرفوع
+mawquf|mustalah|mawquf|معرفة الموقوف
+maqtu|mustalah|maqtu+hadith; maqtu|معرفة المقطوع
+appuis|mustalah|appuis|معرفة الاعتبار والمتابعات والشواهد
+recevoir|mustalah|recevoir|كيفية سماع الحديث وتحمله، السماع من لفظ الشيخ
+wijada|mustalah|wijada|الوجادة، المناولة
+ecrire|mustalah|ecrirehadith|كتابة الحديث وكيفية ضبط الكتاب، النهي عن كتابة الحديث وإباحته
+par_le_sens|mustalah|sensmots|رواية الحديث على المعنى دون اللفظ
+maitre|mustalah|adabmaitre|معرفة آداب المحدث
+chaine_haute|mustalah|chainecourte; chainecourte+chaine|معرفة الإسناد العالي والنازل
+celebre|mustalah|celebre|معرفة المشهور من الحديث
+mot_rare|mustalah|motrare|معرفة غريب الحديث
+musalsal|mustalah|musalsal|معرفة المسلسل من الحديث
+chaine_nom_en_trop|mustalah|chainedetrop|معرفة المزيد في متصل الأسانيد
+pere_du_fils|mustalah|ancienjeune|معرفة الأكابر الرواة عن الأصاغر، رواية الآباء عن الأبناء
+inconnu|mustalah|inconnus+transmetteur/hadith/chaine; inconnus|رواية المجهول، معرفة المبهمات
+dates|mustalah|dates|معرفة تواريخ الرواة في الوفيات والمواليد
+livres_transmetteurs|mustalah|listesfiables|معرفة الثقات والضعفاء من رواة الحديث
+generations|mustalah|generations|معرفة طبقات الرواة والعلماء
+innovateur|mustalah|innovateur|رواية المبتدع الذي لا يكفر ببدعته

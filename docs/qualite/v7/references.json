@@ -1,0 +1,478 @@
+{
+ "note": "Contrôle par programme, sans IA. « Page de la transcription » : numéro donné par la source, non comparé à un exemplaire imprimé. Les livres non transmis à l’IA sont contrôlés pour l’ouverture seulement.",
+ "total": {
+  "references": 218094,
+  "resolues": 218089
+ },
+ "transmissibles_ia": {
+  "references": 23995,
+  "resolues": 23995
+ },
+ "livres": {
+  "bukhari": {
+   "ia": false,
+   "references": 7277,
+   "resolues": 7277,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "muslim": {
+   "ia": false,
+   "references": 7368,
+   "resolues": 7363,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "abudawud": {
+   "ia": false,
+   "references": 5276,
+   "resolues": 5276,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "tirmidhi": {
+   "ia": false,
+   "references": 4053,
+   "resolues": 4053,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "nasai": {
+   "ia": false,
+   "references": 5768,
+   "resolues": 5768,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ibnmajah": {
+   "ia": false,
+   "references": 4345,
+   "resolues": 4345,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "malik": {
+   "ia": true,
+   "references": 1861,
+   "resolues": 1861,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 1861,
+   "reperes_n": 0
+  },
+  "riyad": {
+   "ia": false,
+   "references": 1896,
+   "resolues": 1896,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "adab": {
+   "ia": false,
+   "references": 1326,
+   "resolues": 1326,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "shamail": {
+   "ia": false,
+   "references": 402,
+   "resolues": 402,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "nawawi": {
+   "ia": false,
+   "references": 42,
+   "resolues": 42,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "bulugh": {
+   "ia": false,
+   "references": 1770,
+   "resolues": 1770,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "mukhtasar": {
+   "ia": false,
+   "references": 6236,
+   "resolues": 6236,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "muyassar": {
+   "ia": false,
+   "references": 6236,
+   "resolues": 6236,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "sadi": {
+   "ia": false,
+   "references": 6236,
+   "resolues": 6236,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ibnkathir": {
+   "ia": false,
+   "references": 6236,
+   "resolues": 6236,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "tabari": {
+   "ia": false,
+   "references": 6236,
+   "resolues": 6236,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "baghawi": {
+   "ia": false,
+   "references": 6236,
+   "resolues": 6236,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "nukhba": {
+   "ia": true,
+   "references": 28,
+   "resolues": 28,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 28,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ibnsalah": {
+   "ia": true,
+   "references": 488,
+   "resolues": 488,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 488,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "tahawiyya": {
+   "ia": false,
+   "references": 38,
+   "resolues": 38,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "wasitiyya": {
+   "ia": false,
+   "references": 36,
+   "resolues": 36,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "tibb": {
+   "ia": false,
+   "references": 680,
+   "resolues": 680,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "mughni": {
+   "ia": true,
+   "references": 6278,
+   "resolues": 6278,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 6278,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "mabsut": {
+   "ia": true,
+   "references": 6577,
+   "resolues": 6577,
+   "pages_de_la_transcription": 6099,
+   "reperes_internes": 478,
+   "numeros": 0,
+   "reperes_n": 478
+  },
+  "umm": {
+   "ia": true,
+   "references": 7050,
+   "resolues": 7050,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 7050,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "bidayamujtahid": {
+   "ia": true,
+   "references": 1713,
+   "resolues": 1713,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 1713,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "muhalla": {
+   "ia": false,
+   "references": 8625,
+   "resolues": 8625,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ilam": {
+   "ia": false,
+   "references": 2883,
+   "resolues": 2883,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "zadmaad": {
+   "ia": false,
+   "references": 4225,
+   "resolues": 4225,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "fatawa": {
+   "ia": false,
+   "references": 22761,
+   "resolues": 22761,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ahmad": {
+   "ia": false,
+   "references": 26349,
+   "resolues": 26349,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "bidaya": {
+   "ia": false,
+   "references": 19953,
+   "resolues": 19953,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "qurtubi": {
+   "ia": false,
+   "references": 4636,
+   "resolues": 4636,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ihya": {
+   "ia": false,
+   "references": 2659,
+   "resolues": 2659,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "taqrib": {
+   "ia": false,
+   "references": 1965,
+   "resolues": 1965,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "darimi": {
+   "ia": false,
+   "references": 3368,
+   "resolues": 3368,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ibnkhuzayma": {
+   "ia": false,
+   "references": 3448,
+   "resolues": 3448,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "ibnhibban": {
+   "ia": false,
+   "references": 838,
+   "resolues": 838,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "abdrazzaq": {
+   "ia": false,
+   "references": 9793,
+   "resolues": 9793,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "qisas": {
+   "ia": false,
+   "references": 1223,
+   "resolues": 1223,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "risalashafii": {
+   "ia": false,
+   "references": 457,
+   "resolues": 457,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "muwafaqat": {
+   "ia": false,
+   "references": 1313,
+   "resolues": 1313,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "tawhid": {
+   "ia": false,
+   "references": 167,
+   "resolues": 167,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "luma": {
+   "ia": false,
+   "references": 55,
+   "resolues": 55,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "lalikai": {
+   "ia": false,
+   "references": 1638,
+   "resolues": 1638,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  },
+  "barbahari": {
+   "ia": false,
+   "references": 50,
+   "resolues": 50,
+   "pages_de_la_transcription": 0,
+   "reperes_internes": 0,
+   "numeros": 0,
+   "reperes_n": 0
+  }
+ },
+ "non_resolues": [
+  {
+   "cle": "muslim/1697/1698a",
+   "etape": "ouverture du livre"
+  },
+  {
+   "cle": "muslim/1697/1698a",
+   "etape": "adresse #livre="
+  },
+  {
+   "cle": "muslim/1697/1698b",
+   "etape": "ouverture du livre"
+  },
+  {
+   "cle": "muslim/1697/1698b",
+   "etape": "adresse #livre="
+  },
+  {
+   "cle": "muslim/2913/2914a",
+   "etape": "ouverture du livre"
+  },
+  {
+   "cle": "muslim/2913/2914a",
+   "etape": "adresse #livre="
+  },
+  {
+   "cle": "muslim/2913/2914b",
+   "etape": "ouverture du livre"
+  },
+  {
+   "cle": "muslim/2913/2914b",
+   "etape": "adresse #livre="
+  },
+  {
+   "cle": "muslim/2934/2935",
+   "etape": "ouverture du livre"
+  },
+  {
+   "cle": "muslim/2934/2935",
+   "etape": "adresse #livre="
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+[
+ {
+  "discipline": "Coran",
+  "possedes": "mushaf Hafs, 6 236 versets, traductions QuranEnc",
+  "incomplets": "aucun",
+  "ia_en_essai": "par numéro de verset",
+  "ia_en_ligne": "par numéro de verset",
+  "lacune": "faible",
+  "manque_principal": "aucun",
+  "consequence": "texte sûr ; une seule lecture"
+ },
+ {
+  "discipline": "Tafsir",
+  "possedes": [
+   "mukhtasar",
+   "muyassar",
+   "sadi",
+   "ibnkathir",
+   "tabari",
+   "baghawi",
+   "qurtubi"
+  ],
+  "incomplets": [
+   "sadi",
+   "ibnkathir",
+   "tabari",
+   "baghawi",
+   "qurtubi"
+  ],
+  "ia_en_essai": [
+   "sadi",
+   "ibnkathir"
+  ],
+  "ia_en_ligne": [
+   "mukhtasar",
+   "sadi",
+   "ibnkathir"
+  ],
+  "lacune": "moyenne",
+  "manque_principal": "al-Qurtubi après la sourate 5 ; exégèses d’autres traditions (Ibn ‘Atiyya, ar-Razi)",
+  "consequence": "rayon proche d’une seule famille d’exégèse ; avis juridiques absents dès la sourate 6"
+ },
+ {
+  "discipline": "Sciences du Coran",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "al-Itqan ; al-Burhan",
+  "consequence": "règles de traduction du Coran non sourcées (Q13)"
+ },
+ {
+  "discipline": "Causes de révélation",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "al-Wahidi (fiche)",
+  "consequence": "seulement ce que les tafsirs en disent"
+ },
+ {
+  "discipline": "Lectures coraniques",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "an-Nashr",
+  "consequence": "l’app ne doit rien expliquer sur les lectures au-delà de leur existence"
+ },
+ {
+  "discipline": "Hadith",
+  "possedes": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah",
+   "malik",
+   "ahmad",
+   "darimi",
+   "ibnkhuzayma",
+   "ibnhibban",
+   "abdrazzaq",
+   "bulugh",
+   "nawawi",
+   "riyad"
+  ],
+  "incomplets": [
+   "tirmidhi",
+   "ahmad",
+   "ibnkhuzayma",
+   "ibnhibban",
+   "abdrazzaq",
+   "bulugh",
+   "riyad"
+  ],
+  "ia_en_essai": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah",
+   "malik"
+  ],
+  "ia_en_ligne": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah"
+  ],
+  "lacune": "moyenne",
+  "manque_principal": "actes du Prophète ﷺ non donnés à l’IA ; al-Bayhaqi, al-Hakim, Ibn Abi Shayba",
+  "consequence": "une interdiction peut arriver sans le récit qui la nuance (R12, Q03)"
+ },
+ {
+  "discipline": "Commentaires de hadiths",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "Fath al-Bari ; Sharh Muslim ; al-Istidhkar",
+  "consequence": "l’IA lit un récit sans son explication"
+ },
+ {
+  "discipline": "Terminologie du hadith",
+  "possedes": [
+   "nukhba",
+   "ibnsalah"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": [
+   "nukhba",
+   "ibnsalah"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Fath al-Mughith ou Tadrib ar-Rawi",
+  "consequence": "« authentique par renfort » jamais défini (R05, Q07, Q08)"
+ },
+ {
+  "discipline": "Critique des transmetteurs",
+  "possedes": [
+   "taqrib"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Tahdhib al-Kamal ; Mizan (fiches)",
+  "consequence": "une ligne par rapporteur, sans débat"
+ },
+ {
+  "discipline": "Défauts cachés",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "Ibn Abi Hatim ; ad-Daraqutni ; al-‘Ilal d’at-Tirmidhi",
+  "consequence": "l’app ne peut pas dire pourquoi un récit est jugé défectueux"
+ },
+ {
+  "discipline": "Recherche des sources (takhrij)",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "at-Talkhis al-Habir ; Nasb ar-Raya ; al-Maqasid",
+  "consequence": "formules répandues sans jugement (R07)"
+ },
+ {
+  "discipline": "Conciliation des textes",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "at-Tahawi ; Ibn Qutayba",
+  "consequence": "cas traités dans Zad al-Ma‘ad, ouvert en essai seulement"
+ },
+ {
+  "discipline": "Fiqh hanafite",
+  "possedes": [
+   "mabsut"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": [
+   "mabsut"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Radd al-Muhtar ; al-Hidaya (fiche)",
+  "consequence": "exposé d’un juriste pris pour l’avis retenu"
+ },
+ {
+  "discipline": "Fiqh malikite",
+  "possedes": [
+   "malik"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": [
+   "malik"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "ad-Dardir et ad-Dasuqi ; Khalil ; ar-Risala (fiche)",
+  "consequence": "aucun livre d’école : avis tirés d’un comparatif (Q01)"
+ },
+ {
+  "discipline": "Fiqh chaféite",
+  "possedes": [
+   "umm"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": [
+   "umm"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "al-Minhaj et al-Majmu‘ (fiches)",
+  "consequence": "avis de l’imam pris pour l’avis de l’école (Q11)"
+ },
+ {
+  "discipline": "Fiqh hanbalite",
+  "possedes": [
+   "mughni"
+  ],
+  "incomplets": [
+   "mughni"
+  ],
+  "ia_en_essai": [
+   "mughni"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Kashshaf al-Qina‘ ; parties absentes d’al-Mughni",
+  "consequence": "rien sur la prière (Q04)"
+ },
+ {
+  "discipline": "Fiqh comparé",
+  "possedes": [
+   "bidayamujtahid",
+   "mughni",
+   "muhalla"
+  ],
+  "incomplets": [
+   "mughni"
+  ],
+  "ia_en_essai": [
+   "bidayamujtahid",
+   "mughni"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "faible",
+  "manque_principal": "al-Ifsah ; Ibn al-Mundhir",
+  "consequence": "comparaisons possibles, sans avis retenu"
+ },
+ {
+  "discipline": "Fondements du droit",
+  "possedes": [
+   "risalashafii",
+   "muwafaqat",
+   "ilam"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Rawdat an-Nazir",
+  "consequence": "livres présents, fermés à l’IA (Q14)"
+ },
+ {
+  "discipline": "Maximes juridiques",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "as-Suyuti (fiche) ; Ibn Rajab",
+  "consequence": "maximes citées sans livre dédié"
+ },
+ {
+  "discipline": "Finalités",
+  "possedes": [
+   "muwafaqat"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "faible",
+  "manque_principal": "Qawa‘id al-Ahkam",
+  "consequence": "un seul auteur ; fermé à l’IA"
+ },
+ {
+  "discipline": "Divergences entre savants",
+  "possedes": [
+   "bidayamujtahid"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": [
+   "bidayamujtahid"
+  ],
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Raf‘ al-Malam ; Ibn al-Mundhir",
+  "consequence": "causes des divergences peu expliquées ; consensus non vérifiable"
+ },
+ {
+  "discipline": "Croyance",
+  "possedes": [
+   "tahawiyya",
+   "wasitiyya",
+   "luma",
+   "tawhid",
+   "barbahari",
+   "lalikai"
+  ],
+  "incomplets": [
+   "lalikai"
+  ],
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "textes ash‘arites et maturidites",
+  "consequence": "rayon surtout athari : une seule tradition présentée comme toutes"
+ },
+ {
+  "discipline": "Biographie prophétique",
+  "possedes": [
+   "zadmaad",
+   "shamail",
+   "bidaya"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "Ibn Hisham (fiche)",
+  "consequence": "récit suivi seulement dans une histoire générale"
+ },
+ {
+  "discipline": "Histoire islamique",
+  "possedes": [
+   "bidaya"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "at-Tabari ; Ibn Khaldun",
+  "consequence": "un seul historien"
+ },
+ {
+  "discipline": "Biographies des savants",
+  "possedes": [
+   "taqrib"
+  ],
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "Siyar A‘lam an-Nubala’",
+  "consequence": "dates et portraits des savants non sourcés"
+ },
+ {
+  "discipline": "Éthique et spiritualité",
+  "possedes": [
+   "ihya",
+   "adab",
+   "riyad"
+  ],
+  "incomplets": [
+   "ihya",
+   "riyad"
+  ],
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "moyenne",
+  "manque_principal": "12 livres de l’Ihya’ ; al-‘Iraqi pour ses hadiths",
+  "consequence": "l’Ihya’ cite des récits faibles sans avertissement ici"
+ },
+ {
+  "discipline": "Langue arabe et lexicographie",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "al-Misbah al-Munir ; Lisan al-‘Arab",
+  "consequence": "sens des mots laissé à l’IA ; le dictionnaire de « Apprendre » n’est pas classique"
+ },
+ {
+  "discipline": "Héritage",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "ar-Rahbiyya et son commentaire",
+  "consequence": "calculs sans livre dédié (Q16)"
+ },
+ {
+  "discipline": "Transactions commerciales",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "normes AAOIFI ; décisions de l’académie",
+  "consequence": "base ancienne seulement (Q15)"
+ },
+ {
+  "discipline": "Questions contemporaines",
+  "possedes": "aucun livre dédié",
+  "incomplets": "aucun",
+  "ia_en_essai": "aucun",
+  "ia_en_ligne": "aucun",
+  "lacune": "forte",
+  "manque_principal": "décisions de l’Académie internationale du fiqh",
+  "consequence": "injections, inhalateurs, vente en ligne : aucun texte (Q05, Q15)"
+ }
+]

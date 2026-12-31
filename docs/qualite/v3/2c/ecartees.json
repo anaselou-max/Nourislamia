@@ -1,0 +1,643 @@
+{
+ "seuil": 0.42,
+ "attendues": 88,
+ "ecartees": [
+  {
+   "demande": "p04",
+   "question": "تعريف الحديث الشاذ عند الشافعي",
+   "page": "nukhba/4",
+   "rang": 35,
+   "pertinence": 0.38,
+   "mots_absents": [
+    "تعريف",
+    "الحديث",
+    "الشافعي"
+   ],
+   "mots_presents": [
+    "الشاذ"
+   ],
+   "marques": [
+    "exception"
+   ],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 237,
+   "autres_pages_gardees": [
+    "ibnsalah/80"
+   ]
+  },
+  {
+   "demande": "p06",
+   "question": "حد الحديث الحسن",
+   "page": "nukhba/3",
+   "rang": 151,
+   "pertinence": 0.35,
+   "mots_absents": [
+    "حد",
+    "الحديث"
+   ],
+   "mots_presents": [
+    "الحسن"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 595,
+   "autres_pages_gardees": [
+    "ibnsalah/27",
+    "ibnsalah/28"
+   ]
+  },
+  {
+   "demande": "p08",
+   "question": "الصحيح لغيره والصحيح لذاته",
+   "page": "ibnsalah/33",
+   "rang": 98,
+   "pertinence": 0.15,
+   "mots_absents": [
+    "لغيره",
+    "لذاته"
+   ],
+   "mots_presents": [
+    "الصحيح"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 650,
+   "autres_pages_gardees": [
+    "nukhba/3"
+   ]
+  },
+  {
+   "demande": "p12",
+   "question": "هل صحة الإسناد تقتضي صحة المتن",
+   "page": "ibnsalah/37",
+   "rang": 27,
+   "pertinence": 0.39,
+   "mots_absents": [
+    "تقتضي",
+    "المتن"
+   ],
+   "mots_presents": [
+    "صحة",
+    "الاسناد"
+   ],
+   "marques": [
+    "exception"
+   ],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 502,
+   "autres_pages_gardees": []
+  },
+  {
+   "demande": "p14",
+   "question": "الحديث المعلول والعلة القادحة",
+   "page": "nukhba/11",
+   "rang": 81,
+   "pertinence": 0.13,
+   "mots_absents": [
+    "الحديث",
+    "والعلة",
+    "القادحة"
+   ],
+   "mots_presents": [
+    "المعلول"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 91,
+   "autres_pages_gardees": [
+    "ibnsalah/95",
+    "ibnsalah/98"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "bidayamujtahid/2:135",
+   "rang": 12,
+   "pertinence": 0.37,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [
+    "divergence",
+    "cause",
+    "exception"
+   ],
+   "imams": [
+    "hanafi",
+    "zahiri"
+   ],
+   "nature": "commentaire",
+   "longueur": 802,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "bidayamujtahid/2:136",
+   "rang": 72,
+   "pertinence": 0.28,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [
+    "divergence",
+    "cause",
+    "exception"
+   ],
+   "imams": [
+    "hanafi",
+    "maliki",
+    "shafii",
+    "hanbali"
+   ],
+   "nature": "commentaire",
+   "longueur": 836,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "malik/340",
+   "rang": 26,
+   "pertinence": 0.31,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "successeur",
+   "longueur": 164,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "malik/341",
+   "rang": 28,
+   "pertinence": 0.31,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 178,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "malik/342",
+   "rang": 21,
+   "pertinence": 0.31,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 121,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "malik/343",
+   "rang": 27,
+   "pertinence": 0.31,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 175,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "malik/344",
+   "rang": 22,
+   "pertinence": 0.31,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 120,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p26",
+   "question": "المسافة التي تقصر فيها الصلاة",
+   "page": "malik/345",
+   "rang": 9,
+   "pertinence": 0.4,
+   "mots_absents": [
+    "المسافة"
+   ],
+   "mots_presents": [
+    "تقصر",
+    "الصلاة"
+   ],
+   "marques": [],
+   "imams": [
+    "maliki"
+   ],
+   "nature": "avis",
+   "longueur": 97,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:134"
+   ]
+  },
+  {
+   "demande": "p28",
+   "question": "المسافر ينوي الإقامة أربعة أيام",
+   "page": "malik/348",
+   "rang": 8,
+   "pertinence": 0.36,
+   "mots_absents": [
+    "ينوي",
+    "ايام"
+   ],
+   "mots_presents": [
+    "المسافر",
+    "الاقامة",
+    "اربعة"
+   ],
+   "marques": [
+    "accord"
+   ],
+   "imams": [],
+   "nature": "successeur",
+   "longueur": 191,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:137"
+   ]
+  },
+  {
+   "demande": "p28",
+   "question": "المسافر ينوي الإقامة أربعة أيام",
+   "page": "bidayamujtahid/2:138",
+   "rang": 16,
+   "pertinence": 0.26,
+   "mots_absents": [
+    "ينوي",
+    "اربعة",
+    "ايام"
+   ],
+   "mots_presents": [
+    "المسافر",
+    "الاقامة"
+   ],
+   "marques": [
+    "divergence",
+    "cause",
+    "refute"
+   ],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 344,
+   "autres_pages_gardees": [
+    "bidayamujtahid/2:137"
+   ]
+  },
+  {
+   "demande": "p32",
+   "question": "نقض الوضوء بلمس المرأة",
+   "page": "bidayamujtahid/1:58",
+   "rang": 2,
+   "pertinence": 0.38,
+   "mots_absents": [
+    "بلمس"
+   ],
+   "mots_presents": [
+    "نقض",
+    "الوضو",
+    "المراة"
+   ],
+   "marques": [
+    "divergence",
+    "accord",
+    "exception",
+    "majorite"
+   ],
+   "imams": [
+    "hanafi",
+    "maliki",
+    "shafii"
+   ],
+   "nature": "commentaire",
+   "longueur": 802,
+   "autres_pages_gardees": []
+  },
+  {
+   "demande": "p32",
+   "question": "نقض الوضوء بلمس المرأة",
+   "page": "bidayamujtahid/1:59",
+   "rang": 3,
+   "pertinence": 0.36,
+   "mots_absents": [
+    "بلمس"
+   ],
+   "mots_presents": [
+    "نقض",
+    "الوضو",
+    "المراة"
+   ],
+   "marques": [
+    "divergence",
+    "cause",
+    "exception"
+   ],
+   "imams": [
+    "hanafi",
+    "shafii"
+   ],
+   "nature": "commentaire",
+   "longueur": 1231,
+   "autres_pages_gardees": []
+  },
+  {
+   "demande": "p32",
+   "question": "نقض الوضوء بلمس المرأة",
+   "page": "malik/96",
+   "rang": 28,
+   "pertinence": 0.23,
+   "mots_absents": [
+    "نقض",
+    "بلمس"
+   ],
+   "mots_presents": [
+    "الوضو",
+    "المراة"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 294,
+   "autres_pages_gardees": []
+  },
+  {
+   "demande": "p32",
+   "question": "نقض الوضوء بلمس المرأة",
+   "page": "bidayamujtahid/1:60",
+   "rang": 15,
+   "pertinence": 0.33,
+   "mots_absents": [
+    "بلمس",
+    "المراة"
+   ],
+   "mots_presents": [
+    "نقض",
+    "الوضو"
+   ],
+   "marques": [
+    "refute"
+   ],
+   "imams": [],
+   "nature": "commentaire",
+   "longueur": 543,
+   "autres_pages_gardees": []
+  },
+  {
+   "demande": "p34",
+   "question": "الوضوء من النوم",
+   "page": "malik/41",
+   "rang": 113,
+   "pertinence": 0.22,
+   "mots_absents": [
+    "النوم"
+   ],
+   "mots_presents": [
+    "الوضو"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 117,
+   "autres_pages_gardees": [
+    "bidayamujtahid/1:55",
+    "bidayamujtahid/1:56",
+    "bidayamujtahid/1:57",
+    "malik/39"
+   ]
+  },
+  {
+   "demande": "p38",
+   "question": "مقدار نصاب الذهب في الزكاة",
+   "page": "malik/587",
+   "rang": 53,
+   "pertinence": 0.39,
+   "mots_absents": [
+    "مقدار",
+    "نصاب"
+   ],
+   "mots_presents": [
+    "الذهب",
+    "الزكاة"
+   ],
+   "marques": [],
+   "imams": [
+    "maliki"
+   ],
+   "nature": "avis",
+   "longueur": 524,
+   "autres_pages_gardees": [
+    "bidayamujtahid/4:21",
+    "bidayamujtahid/4:22"
+   ]
+  },
+  {
+   "demande": "p40",
+   "question": "مقدار صدقة الفطر",
+   "page": "malik/629",
+   "rang": 48,
+   "pertinence": 0.36,
+   "mots_absents": [
+    "مقدار",
+    "صدقة"
+   ],
+   "mots_presents": [
+    "الفطر"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "acte",
+   "longueur": 291,
+   "autres_pages_gardees": [
+    "bidayamujtahid/4:67"
+   ]
+  },
+  {
+   "demande": "p40",
+   "question": "مقدار صدقة الفطر",
+   "page": "malik/630",
+   "rang": 54,
+   "pertinence": 0.36,
+   "mots_absents": [
+    "مقدار",
+    "صدقة"
+   ],
+   "mots_presents": [
+    "الفطر"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "mention",
+   "longueur": 382,
+   "autres_pages_gardees": [
+    "bidayamujtahid/4:67"
+   ]
+  },
+  {
+   "demande": "p40",
+   "question": "مقدار صدقة الفطر",
+   "page": "bidayamujtahid/4:63",
+   "rang": 19,
+   "pertinence": 0.36,
+   "mots_absents": [
+    "مقدار",
+    "صدقة"
+   ],
+   "mots_presents": [
+    "الفطر"
+   ],
+   "marques": [
+    "divergence",
+    "cause",
+    "exception",
+    "majorite"
+   ],
+   "imams": [
+    "maliki"
+   ],
+   "nature": "commentaire",
+   "longueur": 814,
+   "autres_pages_gardees": [
+    "bidayamujtahid/4:67"
+   ]
+  },
+  {
+   "demande": "p42",
+   "question": "كيفية التيمم وعدد الضربات",
+   "page": "malik/123",
+   "rang": 3,
+   "pertinence": 0.41,
+   "mots_absents": [
+    "كيفية",
+    "وعدد"
+   ],
+   "mots_presents": [
+    "التيمم",
+    "الضربات"
+   ],
+   "marques": [],
+   "imams": [
+    "maliki"
+   ],
+   "nature": "avis",
+   "longueur": 159,
+   "autres_pages_gardees": [
+    "bidayamujtahid/1:117"
+   ]
+  },
+  {
+   "demande": "p44",
+   "question": "هل يشترط الولي في عقد الزواج",
+   "page": "malik/1098",
+   "rang": 66,
+   "pertinence": 0.25,
+   "mots_absents": [
+    "يشترط",
+    "عقد"
+   ],
+   "mots_presents": [
+    "الولي",
+    "الزواج"
+   ],
+   "marques": [
+    "exception"
+   ],
+   "imams": [],
+   "nature": "compagnon",
+   "longueur": 224,
+   "autres_pages_gardees": [
+    "bidayamujtahid/8:13",
+    "bidayamujtahid/8:14"
+   ]
+  },
+  {
+   "demande": "p60",
+   "question": "اللعب بالنرد والشطرنج",
+   "page": "malik/1757",
+   "rang": 7,
+   "pertinence": 0.19,
+   "mots_absents": [
+    "اللعب",
+    "والشطرنج"
+   ],
+   "mots_presents": [
+    "بالنرد"
+   ],
+   "marques": [],
+   "imams": [],
+   "nature": "mention",
+   "longueur": 338,
+   "autres_pages_gardees": [
+    "malik/1756",
+    "malik/1758"
+   ]
+  }
+ ]
+}

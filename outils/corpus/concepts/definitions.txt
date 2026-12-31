@@ -1,0 +1,32 @@
+# concept | passage | premiers mots | derniers mots | explication simple, écrite par IA, non relue
+# Le texte arabe n'est jamais tapé ici : le programme découpe la phrase dans le livre, du premier au dernier mot. Introuvable : la fabrication s'arrête.
+sahih|nukhba/3|وخبر الآحاد بنقل عدل|هو الصحيح لذاته|Un récit authentique par lui-même : rapporteurs intègres et précis, chaîne continue, sans défaut caché ni contradiction avec plus fiable.
+hasan|nukhba/3|فإن خف الضبط|يصحح|Un bon récit : comme l'authentique, mais avec une précision un peu moindre. Plusieurs voies peuvent le renforcer.
+daif|ibnsalah/40|كل حديث لم يجتمع فيه|فهو حديث ضعيف|Un récit faible : il lui manque les qualités de l'authentique et du bon.
+forge|ibnsalah/105|وهو المختلق|المصنوع|Un récit fabriqué.
+musnad|ibnsalah/42|أن المسند عند أهل الحديث|إلى منتهاه|Un récit dont la chaîne est continue jusqu'au bout. Le mot s'emploie surtout pour ce qui vient du Prophète ﷺ.
+marfu|ibnsalah/45|وهو: ما أضيف إلى رسول الله|خاصة|Un récit attribué au Prophète ﷺ. Cela ne dit pas s'il est authentique.
+mawquf|ibnsalah/46|وهو: ما يروي عن الصحابة|ونحوها|Une parole ou un acte d'un Compagnon.
+mursal|ibnsalah/52|حديث التابعي الكبير|قال رسول الله ﷺ|Un successeur cite le Prophète ﷺ sans nommer celui qui l'a entendu.
+munqati|nukhba/8|والثالث: إن كان باثنين|وإلا فالمنقطع|Un récit où un rapporteur manque dans la chaîne. S'il en manque deux de suite ou plus, on parle de « mu'dal ».
+tadlis|nukhba/9|والثاني: المدلس|وقال|Le rapporteur laisse croire qu'il a entendu directement, avec un mot vague comme « d'après ».
+shadh|ibnsalah/80|إنما الشاذ أن يروي الثقة|ما روى الناس|Un rapporteur fiable contredit ce que les autres rapportent. Définition d'ash-Shafi'i, citée par Ibn as-Salah.
+munkar|nukhba/4|فإن خولف بأرجح|ومقابله المنكر|Un rapporteur faible contredit plus solide que lui.
+illa|nukhba/11|ثم الوهم|فالمعلل|Un défaut caché, découvert en comparant toutes les voies.
+mudtarib|ibnsalah/99|المضطرب من الحديث|مخالف له|Un récit rapporté de façons différentes et opposées, sans qu'on puisse trancher.
+maqlub|nukhba/12|أو بتقديم أو تأخير|فالمقلوب|Un récit dont des éléments ont été inversés.
+mutawatir|nukhba/1|فالأول: المتواتر|بشروطه|Un récit transmis par tant de voies qu'il donne une certitude, selon des conditions.
+gharib|nukhba/2|والرابع|الغريب|Un récit qui n'a qu'une seule voie à un niveau de sa chaîne.
+compagnon|nukhba/16|من لقي النبي|ومات على الإسلام|Une personne qui a rencontré le Prophète ﷺ en croyant en lui et qui est morte musulmane.
+successeur|nukhba/16|أو إلى التابعي|لقي الصحابي كذلك|Une personne qui a rencontré un Compagnon.
+maqtu|nukhba/16|فالأول: المرفوع|والثالث: المقطوع|Une parole d'un successeur. À ne pas confondre avec « munqati' ».
+abroge|nukhba/6|أو لا وثبت المتأخر|والآخر المنسوخ|Deux récits s'opposent et le plus récent remplace l'ancien.
+contradictoire|nukhba/6|فإن أمكن الجمع|فمختلف الحديث|Deux récits semblent s'opposer, mais peuvent être compris ensemble.
+fiable|ibnsalah/111|أنه يشترط فيمن يحتج بروايته|لما يرويه|Les deux qualités demandées à un rapporteur : l'intégrité et la précision.
+musalsal|nukhba/19|وإن اتفق الرواة|فهو المسلسل|Les rapporteurs partagent tous la même formule ou le même geste.
+zakat|mughni/7:1|وهي في الشريعة حق|في المال|Un droit dû sur la richesse.
+jeune|mughni/8:1|الصيام في اللغة|الإمساك|Au sens de la langue : s'abstenir.
+retraite|mughni/9:1|الاعتكاف في اللغة|وحبس النفس عليه|Au sens de la langue : s'attacher à une chose et y rester.
+hajj|mughni/10:1|الحج في اللغة|القصد|Au sens de la langue : se diriger vers.
+riba|mughni/12:59|الربا في اللغة|هو الزيادة|Au sens de la langue : l'augmentation.
+mariage|mughni/37:1|النكاح في الشرع|هو عقد التزويج|Le contrat de mariage. L'auteur cite ensuite un autre avis sur ce mot.

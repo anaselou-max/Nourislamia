@@ -1,0 +1,3 @@
+import {readFileSync,existsSync} from 'node:fs';import {noter,Q,S,jeu} from './mesure.mjs';const T={},A={},J={...JSON.parse(readFileSync(S+'r-lexical.json')).R},s=JSON.parse(readFileSync(S+`r-sem-${jeu}.json`));for(const k in s.R)if(!/2x(bm25|camel|moteur)|\+(bm25|camel|moteur|isri)/.test(k))J[k]=s.R[k];
+const g=J['gte+2xisri+dictionnaire'];J['gte+2xisri+dico, silence']=Object.fromEntries(Object.entries(g).map(([i,l])=>[i,s.sc.gte[i][0]>=.6?l:[]]));for(const m of ['rmini','rgte','rbge']){const f=S+`r-rec-${m}-${jeu}.json`;if(existsSync(f))Object.assign(J,JSON.parse(readFileSync(f)).R)}
+for(const k in J)T[k]=noter(J[k]);console.table(T);export {J,T,Q};

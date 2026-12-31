@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+// Chargé ici, et pas par api/pdf.js : sans les paquets npm, pdf.js ne s'ouvre pas et ce test accusait à tort la note de traduction
+await import('../langues.js');
 await import('../export.js');
 
 const doc=(content,dir='ltr',q='Question ?')=>nourDocument({hist:[{role:'user',content:q},{role:'assistant',content}],L:{dir},lang:dir==='rtl'?'ar':'fr',date:'1 janvier 2026',iso:'2026-01-01',css:'',entete:'e.svg',rosace:'r.svg'});

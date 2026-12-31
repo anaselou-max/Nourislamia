@@ -1,0 +1,626 @@
+{
+ "note": "Projet. Aucun import. Titres vus dans nos programmes ou connus de l'IA : édition, auteur et droits à confirmer avant toute demande. « fiche » : déjà parmi les 75, sans texte ; il ne compte pas comme un nouveau titre. Jugement d'une IA, aucune relecture humaine.",
+ "etape_0_gratuite": [
+  "relier les livres possédés utiles : zadmaad, ilam, muwafaqat, risalashafii, fatawa",
+  "ouvrir à l'IA les récits des six livres absents du recueil contrôlé, après contrôle",
+  "chercher une source autorisée pour les 32 parties absentes d'al-Mughni"
+ ],
+ "indispensables_10": [
+  {
+   "titre": "فتح المغيث",
+   "auteur": "as-Sakhawi",
+   "discipline": "مصطلح الحديث",
+   "etat": "nouveau",
+   "raison": "manque démontré : R05, Q07, Q08"
+  },
+  {
+   "titre": "المقاصد الحسنة",
+   "auteur": "as-Sakhawi",
+   "discipline": "التخريج",
+   "etat": "nouveau",
+   "raison": "manque démontré : R07, formules répandues"
+  },
+  {
+   "titre": "قرارات مجمع الفقه الإسلامي الدولي",
+   "auteur": "Académie internationale du fiqh islamique",
+   "discipline": "فقه النوازل",
+   "etat": "nouveau",
+   "raison": "manque démontré : Q05, Q15 ; autorisation à demander"
+  },
+  {
+   "titre": "الشرح الكبير مع حاشية الدسوقي",
+   "auteur": "ad-Dardir ; ad-Dasuqi",
+   "discipline": "الفقه المالكي",
+   "etat": "nouveau",
+   "raison": "aucun livre malikite d'avis retenu (Q01) ; enseigné au Maroc"
+  },
+  {
+   "titre": "المجموع شرح المهذب",
+   "auteur": "an-Nawawi",
+   "discipline": "الفقه الشافعي",
+   "etat": "fiche",
+   "raison": "ancien et nouvel avis (Q11) ; UQU, licence p. 184"
+  },
+  {
+   "titre": "كشاف القناع",
+   "auteur": "al-Buhuti",
+   "discipline": "الفقه الحنبلي",
+   "etat": "nouveau",
+   "raison": "prière absente d'al-Mughni (Q04), avis retenu ; UQU"
+  },
+  {
+   "titre": "التلخيص الحبير",
+   "auteur": "Ibn Hajar",
+   "discipline": "التخريج",
+   "etat": "nouveau",
+   "raison": "jugements sur les hadiths juridiques (Q03, Q15) ; UQU, master p. 9"
+  },
+  {
+   "titre": "المنهاج شرح صحيح مسلم",
+   "auteur": "an-Nawawi",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "explique R04 et R12 ; apport : explication, pas une preuve absente"
+  },
+  {
+   "titre": "فتح الباري",
+   "auteur": "Ibn Hajar",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "explique Q01, Q12, Q20 ; même réserve"
+  },
+  {
+   "titre": "شرح مشكل الآثار",
+   "auteur": "at-Tahawi",
+   "discipline": "مشكل الحديث",
+   "etat": "nouveau",
+   "raison": "conciliation (R12) ; UQU, QS4218 ; même réserve"
+  }
+ ],
+ "prioritaires_25": [
+  {
+   "titre": "معالم السنن",
+   "auteur": "al-Khattabi",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "seul des quinze vu en texte libre : à contrôler en premier"
+  },
+  {
+   "titre": "روضة الناظر",
+   "auteur": "Ibn Qudama",
+   "discipline": "أصول الفقه",
+   "etat": "nouveau",
+   "raison": "principal, UQU, licence p. 10-62"
+  },
+  {
+   "titre": "سبل السلام",
+   "auteur": "as-San'ani",
+   "discipline": "أحاديث الأحكام",
+   "etat": "nouveau",
+   "raison": "principal, UQU, licence p. 280-313"
+  },
+  {
+   "titre": "الهداية",
+   "auteur": "al-Marghinani",
+   "discipline": "الفقه الحنفي",
+   "etat": "fiche",
+   "raison": "avis hanafite structuré"
+  },
+  {
+   "titre": "رد المحتار",
+   "auteur": "Ibn 'Abidin",
+   "discipline": "الفقه الحنفي",
+   "etat": "nouveau",
+   "raison": "avis retenu hanafite ; UQU, FIQH7008"
+  },
+  {
+   "titre": "منهاج الطالبين",
+   "auteur": "an-Nawawi",
+   "discipline": "الفقه الشافعي",
+   "etat": "fiche",
+   "raison": "avis retenu chaféite"
+  },
+  {
+   "titre": "الروض المربع",
+   "auteur": "al-Buhuti",
+   "discipline": "الفقه الحنبلي",
+   "etat": "nouveau",
+   "raison": "principal, UQU, licence p. 86-173"
+  },
+  {
+   "titre": "زاد المستقنع",
+   "auteur": "al-Hajjawi",
+   "discipline": "الفقه الحنبلي",
+   "etat": "fiche",
+   "raison": "abrégé de l'école"
+  },
+  {
+   "titre": "الإنصاف",
+   "auteur": "al-Mardawi",
+   "discipline": "الفقه الحنبلي",
+   "etat": "nouveau",
+   "raison": "choix entre versions ; UQU, FIQH7008"
+  },
+  {
+   "titre": "الرسالة",
+   "auteur": "Ibn Abi Zayd al-Qayrawani",
+   "discipline": "الفقه المالكي",
+   "etat": "fiche",
+   "raison": "abrégé court, enseigné au Maroc"
+  },
+  {
+   "titre": "مختصر خليل",
+   "auteur": "Khalil ibn Ishaq",
+   "discipline": "الفقه المالكي",
+   "etat": "nouveau",
+   "raison": "base du commentaire d'ad-Dardir"
+  },
+  {
+   "titre": "الاستذكار",
+   "auteur": "Ibn 'Abd al-Barr",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "droit comparé malikite"
+  },
+  {
+   "titre": "التمهيد",
+   "auteur": "Ibn 'Abd al-Barr",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "récits du Muwatta'"
+  },
+  {
+   "titre": "عون المعبود",
+   "auteur": "al-'Azimabadi",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "jugements d'Abu Dawud (R10)"
+  },
+  {
+   "titre": "تحفة الأحوذي",
+   "auteur": "al-Mubarakfuri",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "savants laissés anonymes par Tirmidhi"
+  },
+  {
+   "titre": "شرح معاني الآثار",
+   "auteur": "at-Tahawi",
+   "discipline": "مختلف الحديث",
+   "etat": "nouveau",
+   "raison": "preuves hanafites"
+  },
+  {
+   "titre": "نيل الأوطار",
+   "auteur": "ash-Shawkani",
+   "discipline": "أحاديث الأحكام",
+   "etat": "nouveau",
+   "raison": "avis nombreux avec preuves"
+  },
+  {
+   "titre": "جامع العلوم والحكم",
+   "auteur": "Ibn Rajab",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "principes généraux"
+  },
+  {
+   "titre": "تدريب الراوي",
+   "auteur": "as-Suyuti",
+   "discipline": "مصطلح الحديث",
+   "etat": "nouveau",
+   "raison": "recoupe فتح المغيث ; UQU, QS2204"
+  },
+  {
+   "titre": "نصب الراية",
+   "auteur": "az-Zayla'i",
+   "discipline": "التخريج",
+   "etat": "nouveau",
+   "raison": "UQU, master p. 9"
+  },
+  {
+   "titre": "أحكام القرآن",
+   "auteur": "al-Jassas",
+   "discipline": "التفسير",
+   "etat": "fiche",
+   "raison": "versets juridiques"
+  },
+  {
+   "titre": "أسباب النزول",
+   "auteur": "al-Wahidi",
+   "discipline": "علوم القرآن",
+   "etat": "fiche",
+   "raison": "circonstances des versets"
+  },
+  {
+   "titre": "الإتقان في علوم القرآن",
+   "auteur": "as-Suyuti",
+   "discipline": "علوم القرآن",
+   "etat": "nouveau",
+   "raison": "aucun livre de sciences du Coran (Q13)"
+  },
+  {
+   "titre": "الأشباه والنظائر",
+   "auteur": "as-Suyuti",
+   "discipline": "القواعد الفقهية",
+   "etat": "fiche",
+   "raison": "UQU, licence p. 219"
+  },
+  {
+   "titre": "القواعد",
+   "auteur": "Ibn Rajab",
+   "discipline": "القواعد الفقهية",
+   "etat": "nouveau",
+   "raison": "UQU, licence p. 219"
+  }
+ ],
+ "complementaires_50": [
+  {
+   "titre": "عمدة القاري",
+   "auteur": "al-'Ayni",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "regard hanafite sur Bukhari"
+  },
+  {
+   "titre": "إرشاد الساري",
+   "auteur": "al-Qastallani",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "explication mot à mot"
+  },
+  {
+   "titre": "فتح الباري",
+   "auteur": "Ibn Rajab",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "incomplet par son auteur ; autre livre que celui d'Ibn Hajar"
+  },
+  {
+   "titre": "المفهم",
+   "auteur": "Abu al-'Abbas al-Qurtubi",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "regard malikite sur Muslim (R04)"
+  },
+  {
+   "titre": "شرح الموطأ",
+   "auteur": "az-Zurqani",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "commentaire suivi du Muwatta'"
+  },
+  {
+   "titre": "حاشية السندي على سنن النسائي",
+   "auteur": "as-Sindi",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "un des rares sur an-Nasa'i"
+  },
+  {
+   "titre": "فتح المنعم",
+   "auteur": "Musa Shahin Lashin",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "protégé"
+  },
+  {
+   "titre": "إحكام الأحكام",
+   "auteur": "Ibn Daqiq al-'Id",
+   "discipline": "أحاديث الأحكام",
+   "etat": "nouveau",
+   "raison": "complémentaire, UQU"
+  },
+  {
+   "titre": "طرح التثريب",
+   "auteur": "al-'Iraqi",
+   "discipline": "أحاديث الأحكام",
+   "etat": "nouveau",
+   "raison": "hadiths juridiques"
+  },
+  {
+   "titre": "فيض القدير",
+   "auteur": "al-Munawi",
+   "discipline": "شرح الحديث",
+   "etat": "nouveau",
+   "raison": "paroles courtes"
+  },
+  {
+   "titre": "تأويل مختلف الحديث",
+   "auteur": "Ibn Qutayba",
+   "discipline": "مختلف الحديث",
+   "etat": "nouveau",
+   "raison": "principal, UQU, QS4218"
+  },
+  {
+   "titre": "اختلاف الحديث",
+   "auteur": "ash-Shafi'i",
+   "discipline": "مختلف الحديث",
+   "etat": "nouveau",
+   "raison": "complémentaire, UQU, QS4218"
+  },
+  {
+   "titre": "الاعتبار",
+   "auteur": "al-Hazimi",
+   "discipline": "الناسخ والمنسوخ",
+   "etat": "nouveau",
+   "raison": "abrogation dans le hadith"
+  },
+  {
+   "titre": "علل الحديث",
+   "auteur": "Ibn Abi Hatim",
+   "discipline": "علل الحديث",
+   "etat": "nouveau",
+   "raison": "pour lire un jugement, jamais pour juger"
+  },
+  {
+   "titre": "العلل",
+   "auteur": "ad-Daraqutni",
+   "discipline": "علل الحديث",
+   "etat": "nouveau",
+   "raison": "même règle"
+  },
+  {
+   "titre": "الكفاية",
+   "auteur": "al-Khatib al-Baghdadi",
+   "discipline": "مصطلح الحديث",
+   "etat": "fiche",
+   "raison": "source ancienne"
+  },
+  {
+   "titre": "نزهة النظر",
+   "auteur": "Ibn Hajar",
+   "discipline": "مصطلح الحديث",
+   "etat": "nouveau",
+   "raison": "explique la Nukhba, déjà présente"
+  },
+  {
+   "titre": "البدر المنير",
+   "auteur": "Ibn al-Mulaqqin",
+   "discipline": "التخريج",
+   "etat": "nouveau",
+   "raison": "source du التلخيص"
+  },
+  {
+   "titre": "إرواء الغليل",
+   "auteur": "al-Albani",
+   "discipline": "التخريج",
+   "etat": "fiche",
+   "raison": "protégé"
+  },
+  {
+   "titre": "البيان والتعريف",
+   "auteur": "Ibn Hamza",
+   "discipline": "أسباب ورود الحديث",
+   "etat": "nouveau",
+   "raison": "aucun ouvrage dans cette discipline"
+  },
+  {
+   "titre": "تهذيب الكمال",
+   "auteur": "al-Mizzi",
+   "discipline": "علم الرجال",
+   "etat": "fiche",
+   "raison": "consultation"
+  },
+  {
+   "titre": "ميزان الاعتدال",
+   "auteur": "adh-Dhahabi",
+   "discipline": "الجرح والتعديل",
+   "etat": "fiche",
+   "raison": "consultation"
+  },
+  {
+   "titre": "الجرح والتعديل",
+   "auteur": "Ibn Abi Hatim",
+   "discipline": "الجرح والتعديل",
+   "etat": "nouveau",
+   "raison": "consultation"
+  },
+  {
+   "titre": "تهذيب التهذيب",
+   "auteur": "Ibn Hajar",
+   "discipline": "علم الرجال",
+   "etat": "nouveau",
+   "raison": "consultation"
+  },
+  {
+   "titre": "لسان الميزان",
+   "auteur": "Ibn Hajar",
+   "discipline": "الجرح والتعديل",
+   "etat": "nouveau",
+   "raison": "consultation"
+  },
+  {
+   "titre": "المستدرك",
+   "auteur": "al-Hakim",
+   "discipline": "متون الحديث",
+   "etat": "fiche",
+   "raison": "jugements discutés"
+  },
+  {
+   "titre": "السنن الكبرى",
+   "auteur": "al-Bayhaqi",
+   "discipline": "متون الحديث",
+   "etat": "fiche",
+   "raison": "hadiths juridiques"
+  },
+  {
+   "titre": "المصنف",
+   "auteur": "Ibn Abi Shayba",
+   "discipline": "متون الحديث",
+   "etat": "fiche",
+   "raison": "avis des Compagnons"
+  },
+  {
+   "titre": "المستصفى",
+   "auteur": "al-Ghazali",
+   "discipline": "أصول الفقه",
+   "etat": "nouveau",
+   "raison": "UQU, master d'usul p. 40"
+  },
+  {
+   "titre": "شرح تنقيح الفصول",
+   "auteur": "al-Qarafi",
+   "discipline": "أصول الفقه",
+   "etat": "nouveau",
+   "raison": "UQU, master d'usul p. 9"
+  },
+  {
+   "titre": "البحر المحيط",
+   "auteur": "az-Zarkashi",
+   "discipline": "أصول الفقه",
+   "etat": "nouveau",
+   "raison": "comparatif"
+  },
+  {
+   "titre": "أصول السرخسي",
+   "auteur": "as-Sarakhsi",
+   "discipline": "أصول الفقه",
+   "etat": "nouveau",
+   "raison": "UQU, master d'usul p. 40"
+  },
+  {
+   "titre": "قواعد الأحكام",
+   "auteur": "al-'Izz ibn 'Abd as-Salam",
+   "discipline": "مقاصد الشريعة",
+   "etat": "nouveau",
+   "raison": "finalités"
+  },
+  {
+   "titre": "مقاصد الشريعة الإسلامية",
+   "auteur": "Ibn 'Ashur",
+   "discipline": "مقاصد الشريعة",
+   "etat": "nouveau",
+   "raison": "auteur du 20e siècle, droits à vérifier"
+  },
+  {
+   "titre": "الفروق",
+   "auteur": "al-Qarafi",
+   "discipline": "القواعد الفقهية",
+   "etat": "nouveau",
+   "raison": "cas proches et différents"
+  },
+  {
+   "titre": "بدائع الصنائع",
+   "auteur": "al-Kasani",
+   "discipline": "الفقه الحنفي",
+   "etat": "nouveau",
+   "raison": "UQU, doctorat p. 29"
+  },
+  {
+   "titre": "تبيين الحقائق",
+   "auteur": "az-Zayla'i (Fakhr ad-Din)",
+   "discipline": "الفقه الحنفي",
+   "etat": "nouveau",
+   "raison": "UQU, master p. 16"
+  },
+  {
+   "titre": "المدونة",
+   "auteur": "Sahnun",
+   "discipline": "الفقه المالكي",
+   "etat": "fiche",
+   "raison": "avis de Malik transmis"
+  },
+  {
+   "titre": "مواهب الجليل",
+   "auteur": "al-Hattab",
+   "discipline": "الفقه المالكي",
+   "etat": "nouveau",
+   "raison": "UQU, licence p. 184"
+  },
+  {
+   "titre": "التاج والإكليل",
+   "auteur": "al-Mawwaq",
+   "discipline": "الفقه المالكي",
+   "etat": "nouveau",
+   "raison": "rattache Khalil à ses sources"
+  },
+  {
+   "titre": "مغني المحتاج",
+   "auteur": "ash-Shirbini",
+   "discipline": "الفقه الشافعي",
+   "etat": "nouveau",
+   "raison": "UQU, master p. 16"
+  },
+  {
+   "titre": "روضة الطالبين",
+   "auteur": "an-Nawawi",
+   "discipline": "الفقه الشافعي",
+   "etat": "nouveau",
+   "raison": "UQU, FIQH7008"
+  },
+  {
+   "titre": "شرح منتهى الإرادات",
+   "auteur": "al-Buhuti",
+   "discipline": "الفقه الحنبلي",
+   "etat": "nouveau",
+   "raison": "UQU, master p. 16"
+  },
+  {
+   "titre": "تفسير الجلالين",
+   "auteur": "al-Mahalli ; as-Suyuti",
+   "discipline": "التفسير",
+   "etat": "fiche",
+   "raison": "court"
+  },
+  {
+   "titre": "أحكام القرآن",
+   "auteur": "Ibn al-'Arabi",
+   "discipline": "التفسير",
+   "etat": "nouveau",
+   "raison": "UQU, licence p. 234-271 ; malikite"
+  },
+  {
+   "titre": "البرهان في علوم القرآن",
+   "auteur": "az-Zarkashi",
+   "discipline": "علوم القرآن",
+   "etat": "nouveau",
+   "raison": "recoupe الإتقان"
+  },
+  {
+   "titre": "مناهل العرفان",
+   "auteur": "az-Zurqani (20e siècle)",
+   "discipline": "علوم القرآن",
+   "etat": "nouveau",
+   "raison": "traite de la traduction du Coran (Q13), à vérifier ; droits"
+  },
+  {
+   "titre": "السيرة النبوية",
+   "auteur": "Ibn Hisham",
+   "discipline": "السيرة",
+   "etat": "fiche",
+   "raison": "récit de base"
+  },
+  {
+   "titre": "النهاية في غريب الحديث",
+   "auteur": "Ibn al-Athir",
+   "discipline": "غريب الحديث",
+   "etat": "nouveau",
+   "raison": "mots rares"
+  },
+  {
+   "titre": "الإشراف على مذاهب العلماء",
+   "auteur": "Ibn al-Mundhir",
+   "discipline": "علم الخلاف",
+   "etat": "nouveau",
+   "raison": "avis anciens"
+  }
+ ],
+ "cibles_400": {
+  "الفقه": 95,
+  "شرح_الحديث": 45,
+  "متون_الحديث": 40,
+  "التفسير": 35,
+  "أصول_الفقه": 30,
+  "التخريج_والعلل": 25,
+  "علم_الرجال": 20,
+  "مصطلح_الحديث": 15,
+  "علوم_القرآن": 20,
+  "القواعد_والمقاصد": 15,
+  "علم_الخلاف": 12,
+  "فقه_النوازل": 12,
+  "العربية": 16,
+  "السيرة_والتاريخ": 12,
+  "العقيدة_بعد_قرار_المجلس": 8
+ }
+}

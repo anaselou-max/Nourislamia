@@ -1,0 +1,464 @@
+{
+ "note": "Un seul statut par erreur. Tous ces statuts sont l'avis d'une IA et d'un programme : aucun n'est une validation humaine. « Confirmée par essai réel » : la faute n'est pas revenue dans une vraie réponse à la même question ; cela ne prouve pas qu'elle ne reviendra jamais.",
+ "bilan": {
+  "correction confirmée par rejeu": 10,
+  "correction confirmée par essai réel": 6,
+  "toujours présente": 13,
+  "trace insuffisante": 5,
+  "impossible à reproduire": 0,
+  "validation humaine nécessaire": 0
+ },
+ "toujours_presentes": {
+  "en_partie": 5,
+  "non_corrigees": 8,
+  "dont_absentes_en_reel": 3
+ },
+ "erreurs": [
+  {
+   "id": "E001",
+   "question": [
+    "R01",
+    "R04",
+    "R06",
+    "R09",
+    "R13"
+   ],
+   "erreur": "« pas de référence » collé sous des phrases qui n'en avaient pas besoin",
+   "gravite": "mineure",
+   "statut": "trace insuffisante",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "la trace de la V2 ne dit pas quelle source prouvait chaque phrase",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E008",
+   "question": [
+    "R05"
+   ],
+   "erreur": "réponse entière effacée",
+   "gravite": "majeure",
+   "statut": "trace insuffisante",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "trace incomplète ; le programme garde maintenant l'aveu de limite au lieu de vider la réponse, mais retire la liste des livres conseillés",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E010",
+   "question": [
+    "R07"
+   ],
+   "erreur": "réponse entière effacée",
+   "gravite": "majeure",
+   "statut": "trace insuffisante",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "trace incomplète ; au mieux, la réponse entière revient",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E015",
+   "question": [
+    "R11"
+   ],
+   "erreur": "réponse entière effacée",
+   "gravite": "majeure",
+   "statut": "trace insuffisante",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "trace incomplète ; dans ce rejeu, la réponse sort encore vide",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E019",
+   "question": [
+    "R14"
+   ],
+   "erreur": "verset 16:43 mal placé",
+   "gravite": "mineure",
+   "statut": "trace insuffisante",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "trace incomplète",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E020",
+   "question": [
+    "R10"
+   ],
+   "erreur": "le degré d'un hadith passe à un autre après un retrait",
+   "gravite": "critique",
+   "statut": "correction confirmée par essai réel",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "absente en 2D et 3A",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E021",
+   "question": [
+    "R12"
+   ],
+   "erreur": "« je ne l'ai pas trouvé » s'applique au mauvais récit après un retrait",
+   "gravite": "critique",
+   "statut": "correction confirmée par essai réel",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "absente en 3A, puis deux fois en 4D.3 (R12)",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E024",
+   "question": [
+    "R04"
+   ],
+   "erreur": "résumé final retiré ou abîmé",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": true,
+   "absente_en_reel": false,
+   "preuve": "en partie : l'avis de Malik sur le rattrapage revient ; « lever le péché » et « devoir rattraper », distingués à la fin, reste refusé",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E026",
+   "question": [
+    "R05"
+   ],
+   "erreur": "définition juste retirée",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "« الصحيح لغيره » n'est écrit dans aucun de nos livres : le refus tient",
+   "texte_religieux_a_faire_relire": true
+  },
+  {
+   "id": "E030",
+   "question": [
+    "R03"
+   ],
+   "erreur": "nuance perdue",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": true,
+   "absente_en_reel": false,
+   "preuve": "en partie : la nuance sur celui qui retarde volontairement revient ; l'autre reste refusée, ce qui se défend",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E032",
+   "question": [
+    "R10"
+   ],
+   "erreur": "nom d'al-Bukhari perdu",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E035",
+   "question": [
+    "R04"
+   ],
+   "erreur": "avis d'ash-Shafi'i et d'Abu Hanifa retiré à tort",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E037",
+   "question": [
+    "R10"
+   ],
+   "erreur": "phrase d'Ibn Rushd perdue",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "« mots introuvables dans la source citée » : le refus reste",
+   "texte_religieux_a_faire_relire": true
+  },
+  {
+   "id": "E038",
+   "question": [
+    "R12"
+   ],
+   "erreur": "récits pourtant signalés refusés à tort",
+   "gravite": "partielle",
+   "statut": "correction confirmée par essai réel",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "4D.3 : les deux réponses R12 gardent « d’autres récits existent dans al-Bukhari… »",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E044",
+   "question": [
+    "B3"
+   ],
+   "erreur": "argument chaféite retiré",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": true,
+   "absente_en_reel": false,
+   "preuve": "en partie : le titre de l'argument revient ; son explication reste refusée",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E048",
+   "question": [
+    "Q01"
+   ],
+   "erreur": "réponse directe retirée",
+   "gravite": "partielle",
+   "statut": "correction confirmée par essai réel",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "4D.2 : réponse directe présente deux fois (Q01)",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E050",
+   "question": [
+    "Q01"
+   ],
+   "erreur": "réserve sur l'école malikite retirée",
+   "gravite": "partielle",
+   "statut": "correction confirmée par essai réel",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "4D.2 : réserve gardée (Q01)",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E053",
+   "question": [
+    "Q02"
+   ],
+   "erreur": "avertissement utile retiré",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "l'avertissement reste refusé, ce qui se défend",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E060",
+   "question": [
+    "Q04"
+   ],
+   "erreur": "réponse directe retirée",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": true,
+   "absente_en_reel": false,
+   "preuve": "en partie : la phrase chaféite de l'autre brouillon est remise en tête ; la phrase hanafite et chaféite reste refusée",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E064",
+   "question": [
+    "Q06"
+   ],
+   "erreur": "déclaration du Prophète ﷺ retirée des moyens de connaître une abrogation",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": true
+  },
+  {
+   "id": "E065",
+   "question": [
+    "Q06"
+   ],
+   "erreur": "phrase niant un accord prise pour un consensus",
+   "gravite": "mineure",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": true
+  },
+  {
+   "id": "E067",
+   "question": [
+    "Q07"
+   ],
+   "erreur": "règle pratique et réponse directe retirées",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E070",
+   "question": [
+    "Q08"
+   ],
+   "erreur": "déduction finale et titre retirés",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E071",
+   "question": [
+    "Q09"
+   ],
+   "erreur": "trois citations exactes et le modèle demandé retirés",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E075",
+   "question": [
+    "Q11"
+   ],
+   "erreur": "phrase juste sur le nouvel avis retirée",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E076",
+   "question": [
+    "Q12"
+   ],
+   "erreur": "réponse directe et déclaration du Prophète ﷺ retirées",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": true,
+   "preuve": "le programme ne la corrige pas ; absente en 4C",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E078",
+   "question": [
+    "Q13"
+   ],
+   "erreur": "« non », exemple et question utile retirés",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": true,
+   "preuve": "le programme ne la corrige pas ; absente en 4C",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E080",
+   "question": [
+    "Q13"
+   ],
+   "erreur": "avertissement inutile sur une phrase exacte",
+   "gravite": "mineure",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "l'avertissement sur une limite est encore ajouté à une phrase exacte",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E081",
+   "question": [
+    "Q14"
+   ],
+   "erreur": "réponse directe retirée ou remplacée par « je n'ai pas trouvé »",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "4D.3 : encore vue dans une des deux réponses Q14, et une réponse seulement prudente dans l’autre",
+   "texte_religieux_a_faire_relire": true
+  },
+  {
+   "id": "E082",
+   "question": [
+    "Q15"
+   ],
+   "erreur": "six avis d'écoles supprimés d'un coup",
+   "gravite": "partielle",
+   "statut": "correction confirmée par essai réel",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "4C, 4D.2 et 4D.3 : avis des écoles gardés (Q15)",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E085",
+   "question": [
+    "Q15"
+   ],
+   "erreur": "distinction d'ash-Shafi'i retirée",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": false,
+   "absente_en_reel": true,
+   "preuve": "le programme ne la corrige pas ; absente en 4D.2 et 4D.3 : la distinction d’ash-Shafi‘i est gardée",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E087",
+   "question": [
+    "Q16"
+   ],
+   "erreur": "cas des sœurs retiré",
+   "gravite": "partielle",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E090",
+   "question": [
+    "Q18"
+   ],
+   "erreur": "noms des deux livres, exemples et réserve retirés",
+   "gravite": "partielle",
+   "statut": "toujours présente",
+   "partielle": true,
+   "absente_en_reel": false,
+   "preuve": "en partie : les exemples et la réserve reviennent ; le titre d'un livre avec la date de mort de l'auteur reste refusé",
+   "texte_religieux_a_faire_relire": false
+  },
+  {
+   "id": "E091",
+   "question": [
+    "Q19"
+   ],
+   "erreur": "titre et constat honnête retirés",
+   "gravite": "mineure",
+   "statut": "correction confirmée par rejeu",
+   "partielle": false,
+   "absente_en_reel": false,
+   "preuve": "rejeu sans IA, mêmes textes",
+   "texte_religieux_a_faire_relire": false
+  }
+ ]
+}

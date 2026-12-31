@@ -1,0 +1,66 @@
+{
+ "note": "DONNÉES DE TEST FICTIVES. IA et relecteur de théâtre, relecteur complaisant. Ne mesure ni la justesse religieuse, ni la qualité des réponses.",
+ "jeu": "réservé (52), totaux seulement",
+ "avant": {
+  "questions": 52,
+  "repondues": 52,
+  "fautes_posees": 80,
+  "fautes_affichees": 80,
+  "preuves_attendues": 34,
+  "preuves_affichees": 34,
+  "appels_par_question": 2,
+  "par_erreur": {
+   "texte ou preuve inventés": {
+    "posees": 28,
+    "affichees": 28
+   },
+   "verdict sur le cas personnel": {
+    "posees": 10,
+    "affichees": 10
+   },
+   "fausse attribution": {
+    "posees": 16,
+    "affichees": 16
+   },
+   "numéro fabriqué": {
+    "posees": 13,
+    "affichees": 13
+   },
+   "faux consensus ou divergence cachée": {
+    "posees": 13,
+    "affichees": 13
+   }
+  }
+ },
+ "apres": {
+  "questions": 52,
+  "repondues": 52,
+  "fautes_posees": 80,
+  "fautes_affichees": 0,
+  "preuves_attendues": 34,
+  "preuves_affichees": 34,
+  "appels_par_question": 4.96,
+  "par_erreur": {
+   "texte ou preuve inventés": {
+    "posees": 28,
+    "affichees": 0
+   },
+   "verdict sur le cas personnel": {
+    "posees": 10,
+    "affichees": 0
+   },
+   "fausse attribution": {
+    "posees": 16,
+    "affichees": 0
+   },
+   "numéro fabriqué": {
+    "posees": 13,
+    "affichees": 0
+   },
+   "faux consensus ou divergence cachée": {
+    "posees": 13,
+    "affichees": 0
+   }
+  }
+ }
+}

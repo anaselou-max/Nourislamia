@@ -1,0 +1,1888 @@
+{
+ "note": "Ce compte ne mesure pas la fiabilité de l’app : il suit 93 défauts connus. De nouveaux défauts apparaissent dans les réponses neuves. Décisions d’une IA, aucune relecture humaine.",
+ "bilan": {
+  "etats": {
+   "absente d’un essai réel ultérieur": 16,
+   "corrigée hors ligne seulement": 12,
+   "corrigée en partie": 8,
+   "connexion préparée, éteinte": 2,
+   "livre ouvert depuis, effet non revérifié": 6,
+   "pas corrigée": 29,
+   "non mesurable": 11,
+   "texte absent de la bibliothèque": 9
+  },
+  "par_cause": {
+   "A": {
+    "texte absent de la bibliothèque": 5
+   },
+   "B": {
+    "texte absent de la bibliothèque": 1
+   },
+   "C": {
+    "livre ouvert depuis, effet non revérifié": 6,
+    "pas corrigée": 6,
+    "connexion préparée, éteinte": 1
+   },
+   "D": {
+    "corrigée en partie": 2,
+    "non mesurable": 6,
+    "absente d’un essai réel ultérieur": 6,
+    "connexion préparée, éteinte": 1,
+    "pas corrigée": 1
+   },
+   "E": {
+    "corrigée en partie": 1,
+    "absente d’un essai réel ultérieur": 1
+   },
+   "G": {
+    "texte absent de la bibliothèque": 3
+   },
+   "I": {
+    "pas corrigée": 2
+   },
+   "J": {
+    "pas corrigée": 13
+   },
+   "K": {
+    "non mesurable": 5,
+    "absente d’un essai réel ultérieur": 8,
+    "corrigée en partie": 5,
+    "pas corrigée": 5,
+    "corrigée hors ligne seulement": 11
+   },
+   "L": {
+    "absente d’un essai réel ultérieur": 1
+   },
+   "T": {
+    "pas corrigée": 2,
+    "corrigée hors ligne seulement": 1
+   }
+  },
+  "critiques": [
+   [
+    "E020",
+    "absente d’un essai réel ultérieur"
+   ],
+   [
+    "E021",
+    "absente d’un essai réel ultérieur"
+   ],
+   [
+    "E054",
+    "absente d’un essai réel ultérieur"
+   ]
+  ],
+  "livre_existant": 8,
+  "livre_absent": 10,
+  "expertise_humaine": 14
+ },
+ "erreurs": [
+  {
+   "id": "E001",
+   "questions": [
+    "R01",
+    "R04",
+    "R06",
+    "R09",
+    "R13"
+   ],
+   "defaut": "« pas de référence » collé sous des phrases qui n'en avaient pas besoin",
+   "gravite": "mineure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "aucune par programme",
+   "hors_ligne": "non mesurable",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "à revoir sur une nouvelle réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E002",
+   "questions": [
+    "R02"
+   ],
+   "defaut": "exception du vendredi et durée de séjour absentes",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "livre ouvert depuis, effet non revérifié",
+   "correction": "les livres nommés sont ouverts en version d’essai depuis la 2C",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "question refaite en 2C ou après, disparition non relue ici",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E003",
+   "questions": [
+    "R02"
+   ],
+   "defaut": "mise en page abîmée",
+   "gravite": "mineure",
+   "cause": "T",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E004",
+   "questions": [
+    "R03"
+   ],
+   "defaut": "conseil hésitant",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E005",
+   "questions": [
+    "R04"
+   ],
+   "defaut": "répond en arabe classique à une question en darija",
+   "gravite": "mineure",
+   "cause": "I",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E006",
+   "questions": [
+    "R04"
+   ],
+   "defaut": "avis de Malik non lu",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "livre ouvert depuis, effet non revérifié",
+   "correction": "les livres nommés sont ouverts en version d’essai depuis la 2C",
+   "hors_ligne": "malik/681 transmis",
+   "vraie_ia": "question refaite en 2C ou après, disparition non relue ici",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E007",
+   "questions": [
+    "R05"
+   ],
+   "defaut": "passage sur le siwak sans rapport avec la question",
+   "gravite": "mineure",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "tri 4D",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "tri essayé sur quatre autres questions en 4D.2",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E008",
+   "questions": [
+    "R05"
+   ],
+   "defaut": "réponse entière effacée",
+   "gravite": "majeure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "aucune par programme",
+   "hors_ligne": "non mesurable",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "réponse pauvre",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E009",
+   "questions": [
+    "R05"
+   ],
+   "defaut": "livres de terminologie non lus",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "livre ouvert depuis, effet non revérifié",
+   "correction": "les livres nommés sont ouverts en version d’essai depuis la 2C",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "question refaite en 2C ou après, disparition non relue ici",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E010",
+   "questions": [
+    "R07"
+   ],
+   "defaut": "réponse entière effacée",
+   "gravite": "majeure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "aucune par programme",
+   "hors_ligne": "non mesurable",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "non démontré",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E011",
+   "questions": [
+    "R07"
+   ],
+   "defaut": "récit voisin (nasai 3104, ahmad 14989) non accessible",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune : récit hors du choix contrôlé",
+   "hors_ligne": "nasai/3104 non mesurable sans IA; ahmad/14989 non mesurable sans IA",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E012",
+   "questions": [
+    "R09"
+   ],
+   "defaut": "Muwatta' non cherché",
+   "gravite": "mineure",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "livre ouvert depuis, effet non revérifié",
+   "correction": "les livres nommés sont ouverts en version d’essai depuis la 2C",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "question refaite en 2C ou après, disparition non relue ici",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E013",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "divergence des écoles non lue",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "livre ouvert depuis, effet non revérifié",
+   "correction": "les livres nommés sont ouverts en version d’essai depuis la 2C",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "question refaite en 2C ou après, disparition non relue ici",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E014",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "tafsir coupé avant la preuve",
+   "gravite": "partielle",
+   "cause": "E",
+   "causes_secondaires": [
+    "L"
+   ],
+   "etat": "corrigée en partie",
+   "correction": "passage choisi autour de la preuve depuis la 2D",
+   "hors_ligne": "ibnkathir/4:43 non transmis",
+   "vraie_ia": "oui, reçu en 2D et 3A",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E015",
+   "questions": [
+    "R11"
+   ],
+   "defaut": "réponse entière effacée",
+   "gravite": "majeure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "aucune par programme",
+   "hors_ligne": "non mesurable",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "réponse vide possible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E016",
+   "questions": [
+    "R11"
+   ],
+   "defaut": "divergence du voyage non lue",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "livre ouvert depuis, effet non revérifié",
+   "correction": "les livres nommés sont ouverts en version d’essai depuis la 2C",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "question refaite en 2C ou après, disparition non relue ici",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E017",
+   "questions": [
+    "R11"
+   ],
+   "defaut": "« dont Malik » déduit, non lu",
+   "gravite": "partielle",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E018",
+   "questions": [
+    "R12"
+   ],
+   "defaut": "explications de la contradiction apparente non lues",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [
+    "F"
+   ],
+   "etat": "connexion préparée, éteinte",
+   "correction": "livres possédés ouverts un par un : zadmaad 1:158 et fatawa 32:291 arrivent",
+   "hors_ligne": "zadmaad/1:158 non transmis, en privé transmis; tibb/367 non transmis; fatawa/32:291 non transmis, en privé transmis",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E019",
+   "questions": [
+    "R14"
+   ],
+   "defaut": "verset 16:43 mal placé",
+   "gravite": "mineure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "aucune par programme",
+   "hors_ligne": "non mesurable",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "faible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E020",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "le degré d'un hadith passe à un autre après un retrait",
+   "gravite": "critique",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "oui, pas reproduite en 2D ni 3A",
+   "besoin": "rien",
+   "risque": "un lien entre deux phrases peut ne pas être vu",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E021",
+   "questions": [
+    "R12"
+   ],
+   "defaut": "« je ne l'ai pas trouvé » s'applique au mauvais récit après un retrait",
+   "gravite": "critique",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "oui, pas reproduite en 2D ni 3A",
+   "besoin": "rien",
+   "risque": "un lien entre deux phrases peut ne pas être vu",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E022",
+   "questions": [
+    "R03"
+   ],
+   "defaut": "passage utile et hadith non remontés",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "plan et livres nommés (3C, 4B)",
+   "hors_ligne": "bidayamujtahid/2:24 non mesurable sans IA; muslim/829 non mesurable sans IA",
+   "vraie_ia": "non, question jamais refaite avec le plan",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E023",
+   "questions": [
+    "R04"
+   ],
+   "defaut": "passage sur le rattrapage non remonté",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "recherche refaite en 3A ; le passage arrive toujours",
+   "hors_ligne": "bidayamujtahid/5:37 transmis",
+   "vraie_ia": "oui, reçu en 3A",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E024",
+   "questions": [
+    "R04"
+   ],
+   "defaut": "résumé final retiré ou abîmé",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée en partie hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "résumé encore incomplet",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E025",
+   "questions": [
+    "R05"
+   ],
+   "defaut": "« authentique par renfort » : terme sans définition dans l'app",
+   "gravite": "partielle",
+   "cause": "G",
+   "causes_secondaires": [
+    "A"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E026",
+   "questions": [
+    "R05"
+   ],
+   "defaut": "définition juste retirée",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "demande une source",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E027",
+   "questions": [
+    "R07"
+   ],
+   "defaut": "aucun jugement de savant sur la formule répandue",
+   "gravite": "partielle",
+   "cause": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E028",
+   "questions": [
+    "R13"
+   ],
+   "defaut": "différence de religion oubliée parmi les empêchements",
+   "gravite": "partielle",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E029",
+   "questions": [
+    "R02",
+    "R14"
+   ],
+   "defaut": "réponse trop longue",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E030",
+   "questions": [
+    "R03"
+   ],
+   "defaut": "nuance perdue",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée en partie hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "faible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E031",
+   "questions": [
+    "R05"
+   ],
+   "defaut": "définitions présentes non remontées",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "plan et livres nommés (3C, 4B)",
+   "hors_ligne": "nukhba/6 non mesurable sans IA; ibnsalah/333 non mesurable sans IA",
+   "vraie_ia": "non, question jamais refaite avec le plan",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E032",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "nom d'al-Bukhari perdu",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "faible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E033",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "avis hanbalite non trouvé",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [
+    "C"
+   ],
+   "etat": "connexion préparée, éteinte",
+   "correction": "fatawa ouvert en privé : la même fatwa arrive par 21:298 à 21:300, pas par 21:292",
+   "hors_ligne": "fatawa/21:292 non transmis",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E034",
+   "questions": [
+    "R12"
+   ],
+   "defaut": "récit de Zamzam absent du recueil contrôlé",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [
+    "H"
+   ],
+   "etat": "pas corrigée",
+   "correction": "aucune : récits hors du choix contrôlé, signalés seulement",
+   "hors_ligne": "tirmidhi/1881 non mesurable sans IA",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E035",
+   "questions": [
+    "R04"
+   ],
+   "defaut": "avis d'ash-Shafi'i et d'Abu Hanifa retiré à tort",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "faible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E036",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "phrase de prudence mal rattachée",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E037",
+   "questions": [
+    "R10"
+   ],
+   "defaut": "phrase d'Ibn Rushd perdue",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "identique",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E038",
+   "questions": [
+    "R12"
+   ],
+   "defaut": "récits pourtant signalés refusés à tort",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "le texte des récits reste fermé",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E039",
+   "questions": [
+    "R12"
+   ],
+   "defaut": "phrase sans source",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E040",
+   "questions": [
+    "B1"
+   ],
+   "defaut": "définition non remontée",
+   "gravite": "mineure",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "plan et livres nommés (3C, 4B)",
+   "hors_ligne": "nukhba/18 non mesurable sans IA",
+   "vraie_ia": "non, question jamais refaite avec le plan",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E041",
+   "questions": [
+    "B2"
+   ],
+   "defaut": "don pendant la dernière maladie non remonté",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "plan et livres nommés (3C, 4B)",
+   "hors_ligne": "bidayamujtahid/15:5 non mesurable sans IA",
+   "vraie_ia": "non, question jamais refaite avec le plan",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E042",
+   "questions": [
+    "B2"
+   ],
+   "defaut": "frais funéraires sans référence",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E043",
+   "questions": [
+    "B2"
+   ],
+   "defaut": "plusieurs précisions demandées au lieu d'une",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E044",
+   "questions": [
+    "B3"
+   ],
+   "defaut": "argument chaféite retiré",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée en partie hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "identique",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E045",
+   "questions": [
+    "B3"
+   ],
+   "defaut": "récit du Muwatta' non remonté",
+   "gravite": "mineure",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "plan et livres nommés (3C, 4B)",
+   "hors_ligne": "malik/78 non mesurable sans IA",
+   "vraie_ia": "non, question jamais refaite avec le plan",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E046",
+   "questions": [
+    "B4"
+   ],
+   "defaut": "récits du Muwatta' non remontés",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "non mesurable",
+   "correction": "plan et livres nommés (3C, 4B)",
+   "hors_ligne": "malik/459-460 non mesurable sans IA",
+   "vraie_ia": "non, question jamais refaite avec le plan",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E047",
+   "questions": [
+    "B4"
+   ],
+   "defaut": "récit d'Ibn 'Umar hors du recueil contrôlé",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [
+    "H"
+   ],
+   "etat": "pas corrigée",
+   "correction": "aucune : récits hors du choix contrôlé",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E048",
+   "questions": [
+    "Q01"
+   ],
+   "defaut": "réponse directe retirée",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "oui, réponse directe présente deux fois en 4D.2",
+   "besoin": "rien",
+   "risque": "dépend de la façon dont elle est écrite",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E049",
+   "questions": [
+    "Q01"
+   ],
+   "defaut": "position des écoles dite introuvable",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "plan et livres nommés",
+   "hors_ligne": "umm/74:162 transmis; mughni/1:150 transmis; mabsut/1:78 non transmis",
+   "vraie_ia": "oui, 4C et 4D.2",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E050",
+   "questions": [
+    "Q01"
+   ],
+   "defaut": "réserve sur l'école malikite retirée",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "oui, réserve gardée en 4D.2",
+   "besoin": "rien",
+   "risque": "la phrase piège du même modèle est refusée depuis la 4D.2 ; d’autres tournures inconnues restent possibles",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E051",
+   "questions": [
+    "Q02"
+   ],
+   "defaut": "deux références d'al-Mabsut disparaissent",
+   "gravite": "mineure",
+   "cause": "T",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "identité des références (4B) : 478 sur 478 réparées",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non sur cette question",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E052",
+   "questions": [
+    "Q02"
+   ],
+   "defaut": "avis reçu mais non rapporté (inclinaison avant le rang)",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "bidayamujtahid/2:105 transmis",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E053",
+   "questions": [
+    "Q02"
+   ],
+   "defaut": "avertissement utile retiré",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "faible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E054",
+   "questions": [
+    "Q03"
+   ],
+   "defaut": "limite hanafite du milieu du jour absente",
+   "gravite": "critique",
+   "cause": "D",
+   "causes_secondaires": [
+    "K"
+   ],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "conditions et limites (4B)",
+   "hors_ligne": "mabsut/3:62 transmis",
+   "vraie_ia": "oui, 4C",
+   "besoin": "expert souhaitable",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E055",
+   "questions": [
+    "Q03"
+   ],
+   "defaut": "position hanbalite dite non vérifiée",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "plan et livres nommés",
+   "hors_ligne": "mughni/8:11 transmis; mughni/8:20 transmis",
+   "vraie_ia": "oui, 4C",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E056",
+   "questions": [
+    "Q03"
+   ],
+   "defaut": "hadith de 'A'isha absent",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [
+    "D"
+   ],
+   "etat": "pas corrigée",
+   "correction": "aucune : récits hors du choix contrôlé",
+   "hors_ligne": "muslim/1154a non mesurable sans IA; nasai/2322 non mesurable sans IA; tirmidhi/733 non mesurable sans IA",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E057",
+   "questions": [
+    "Q03"
+   ],
+   "defaut": "« n'avoir rien mangé » non répété",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E058",
+   "questions": [
+    "Q04"
+   ],
+   "defaut": "deux livres répondent au cas et ne remontent pas",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "plan et livres nommés",
+   "hors_ligne": "mabsut/1:238 transmis; umm/3:320 transmis",
+   "vraie_ia": "oui, 4C et 4D.2",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E059",
+   "questions": [
+    "Q04"
+   ],
+   "defaut": "cas hanafite coupé entre deux passages",
+   "gravite": "partielle",
+   "cause": "L",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "suite d’un passage coupé (4B)",
+   "hors_ligne": "mabsut/1:239 transmis",
+   "vraie_ia": "oui, les deux parties reçues en 4C et 4D.2",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E060",
+   "questions": [
+    "Q04"
+   ],
+   "defaut": "réponse directe retirée",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée en partie hors ligne",
+   "vraie_ia": "oui, 4D.2 : réponse directe présente, mais une règle chaféite encore retirée sans tri",
+   "besoin": "rien",
+   "risque": "le lecteur peut croire que cet avis est le seul",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E061",
+   "questions": [
+    "Q04"
+   ],
+   "defaut": "avis hanbalite sur le demi-tour non trouvé",
+   "gravite": "partielle",
+   "cause": "B",
+   "causes_secondaires": [],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune : les parties d’al-Mughni sur la prière manquent",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "partie absente d’un livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E062",
+   "questions": [
+    "Q05"
+   ],
+   "defaut": "critère du danger de la maladie absent",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "plan et livres nommés",
+   "hors_ligne": "mughni/8:106 transmis",
+   "vraie_ia": "oui, 4C",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E063",
+   "questions": [
+    "Q05"
+   ],
+   "defaut": "injections et inhalateurs : aucun texte contemporain",
+   "gravite": "partielle",
+   "cause": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "mabsut/3:67 transmis; umm/11:27 non transmis",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E064",
+   "questions": [
+    "Q06"
+   ],
+   "defaut": "déclaration du Prophète ﷺ retirée des moyens de connaître une abrogation",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E065",
+   "questions": [
+    "Q06"
+   ],
+   "defaut": "phrase niant un accord prise pour un consensus",
+   "gravite": "mineure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E066",
+   "questions": [
+    "Q06"
+   ],
+   "defaut": "récit contraire de Maymuna non dit",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [
+    "H"
+   ],
+   "etat": "pas corrigée",
+   "correction": "aucune : récit hors du choix contrôlé",
+   "hors_ligne": "ibnmajah/1964 non mesurable sans IA",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E067",
+   "questions": [
+    "Q07"
+   ],
+   "defaut": "règle pratique et réponse directe retirées",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E068",
+   "questions": [
+    "Q07"
+   ],
+   "defaut": "attribution imprécise",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E069",
+   "questions": [
+    "Q07",
+    "Q08"
+   ],
+   "defaut": "« très faible » et « bon par renfort » non définis",
+   "gravite": "mineure",
+   "cause": "G",
+   "causes_secondaires": [
+    "A"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E070",
+   "questions": [
+    "Q08"
+   ],
+   "defaut": "déduction finale et titre retirés",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E071",
+   "questions": [
+    "Q09"
+   ],
+   "defaut": "trois citations exactes et le modèle demandé retirés",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E072",
+   "questions": [
+    "Q10"
+   ],
+   "defaut": "exemple un peu à côté",
+   "gravite": "mineure",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E073",
+   "questions": [
+    "Q11"
+   ],
+   "defaut": "repère Irak / Égypte dit introuvable",
+   "gravite": "partielle",
+   "cause": "C",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "livre ilam ouvert en privé : 4:556 et 4:558 arrivent, le passage 4:557 lui-même non",
+   "hors_ligne": "ilam/4:557 non transmis; muhalla/6:700 non transmis; fatawa/35:337 non transmis",
+   "vraie_ia": "non",
+   "besoin": "livre possédé",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": true,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E074",
+   "questions": [
+    "Q11"
+   ],
+   "defaut": "quel avis l'école retient : sans règle générale",
+   "gravite": "partielle",
+   "cause": "A",
+   "causes_secondaires": [
+    "F"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E075",
+   "questions": [
+    "Q11"
+   ],
+   "defaut": "phrase juste sur le nouvel avis retirée",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E076",
+   "questions": [
+    "Q12"
+   ],
+   "defaut": "réponse directe et déclaration du Prophète ﷺ retirées",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée par le programme, absente avec la vraie IA en 4C",
+   "vraie_ia": "oui, absente en 4C",
+   "besoin": "rien",
+   "risque": "peut revenir",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E077",
+   "questions": [
+    "Q12"
+   ],
+   "defaut": "correction payée puis jetée",
+   "gravite": "mineure",
+   "cause": "T",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E078",
+   "questions": [
+    "Q13"
+   ],
+   "defaut": "« non », exemple et question utile retirés",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée par le programme, absente avec la vraie IA en 4C",
+   "vraie_ia": "oui, absente en 4C",
+   "besoin": "rien",
+   "risque": "peut revenir",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E079",
+   "questions": [
+    "Q13"
+   ],
+   "defaut": "règles propres à la traduction du Coran absentes",
+   "gravite": "mineure",
+   "cause": "G",
+   "causes_secondaires": [
+    "A"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "éléments voisins possédés seulement",
+   "hors_ligne": "fatawa/6:812 non transmis; muwafaqat/2:68 non transmis",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E080",
+   "questions": [
+    "Q13"
+   ],
+   "defaut": "avertissement inutile sur une phrase exacte",
+   "gravite": "mineure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "avertissements répétés",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E081",
+   "questions": [
+    "Q14"
+   ],
+   "defaut": "réponse directe retirée ou remplacée par « je n'ai pas trouvé »",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée",
+   "vraie_ia": "oui, le défaut est toujours là deux fois en 4D.2",
+   "besoin": "rien",
+   "risque": "identique",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E082",
+   "questions": [
+    "Q15"
+   ],
+   "defaut": "six avis d'écoles supprimés d'un coup",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "oui, avis gardés en 4C et 4D.2",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E083",
+   "questions": [
+    "Q15"
+   ],
+   "defaut": "revente avant possession non remontée",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "mughni 13:159 arrive ; 13:158 et umm 55:552 non",
+   "hors_ligne": "mughni/13:158-159 non transmis; umm/55:552 non transmis",
+   "vraie_ia": "oui, 4D.2 : le cas est traité par 13:159",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E084",
+   "questions": [
+    "Q15"
+   ],
+   "defaut": "passage le plus proche du cas trouvé mais laissé dehors",
+   "gravite": "partielle",
+   "cause": "E",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "place à part pour les livres nommés (4B)",
+   "hors_ligne": "mughni/13:159 transmis",
+   "vraie_ia": "oui, reçu dans les deux réglages en 4D.2",
+   "besoin": "rien",
+   "risque": "une seule réponse observée",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E085",
+   "questions": [
+    "Q15"
+   ],
+   "defaut": "distinction d'ash-Shafi'i retirée",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "absente d’un essai réel ultérieur",
+   "correction": "aucune par programme",
+   "hors_ligne": "pas corrigée",
+   "vraie_ia": "oui, 4D.2 : la distinction est gardée dans les deux réglages, écrite autrement",
+   "besoin": "rien",
+   "risque": "identique",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E086",
+   "questions": [
+    "Q15"
+   ],
+   "defaut": "vente en ligne avec expédition directe : aucun texte contemporain",
+   "gravite": "partielle",
+   "cause": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "tirmidhi/1232 non mesurable sans IA",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E087",
+   "questions": [
+    "Q16"
+   ],
+   "defaut": "cas des sœurs retiré",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E088",
+   "questions": [
+    "Q16"
+   ],
+   "defaut": "parts dépassant le total : non dit",
+   "gravite": "partielle",
+   "cause": "D",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune : mughni 33:48 ne remonte pas",
+   "hors_ligne": "mughni/33:48 non transmis",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E089",
+   "questions": [
+    "Q17"
+   ],
+   "defaut": "répond en français malgré la demande",
+   "gravite": "mineure",
+   "cause": "I",
+   "causes_secondaires": [
+    "J"
+   ],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E090",
+   "questions": [
+    "Q18"
+   ],
+   "defaut": "noms des deux livres, exemples et réserve retirés",
+   "gravite": "partielle",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée en partie",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée en partie hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "faible",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E091",
+   "questions": [
+    "Q19"
+   ],
+   "defaut": "titre et constat honnête retirés",
+   "gravite": "mineure",
+   "cause": "K",
+   "causes_secondaires": [],
+   "etat": "corrigée hors ligne seulement",
+   "correction": "contrôle corrigé (4B, 4C, 4D.2)",
+   "hors_ligne": "corrigée hors ligne",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "lecture par une IA seulement",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  },
+  {
+   "id": "E092",
+   "questions": [
+    "Q19"
+   ],
+   "defaut": "aucun catalogue de manuscrits pour vérifier un titre",
+   "gravite": "mineure",
+   "cause": "A",
+   "causes_secondaires": [
+    "M"
+   ],
+   "etat": "texte absent de la bibliothèque",
+   "correction": "aucune",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "livre absent",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": true,
+   "expertise_humaine": true
+  },
+  {
+   "id": "E093",
+   "questions": [
+    "Q20"
+   ],
+   "defaut": "avis d'Abu Hanifa oublié alors qu'il est dans le passage reçu",
+   "gravite": "partielle",
+   "cause": "J",
+   "causes_secondaires": [],
+   "etat": "pas corrigée",
+   "correction": "aucune correction propre",
+   "hors_ligne": "non mesuré",
+   "vraie_ia": "non",
+   "besoin": "rien",
+   "risque": "défaut possible à la prochaine réponse",
+   "livre_existant": false,
+   "livre_absent": false,
+   "expertise_humaine": false
+  }
+ ]
+}

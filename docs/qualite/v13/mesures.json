@@ -1,0 +1,149 @@
+{
+ "note": "T : trompeurs ou autre cas ; P : preuves mises en doute à tort. Effectifs entiers. Notes d'une IA seule. Mesure du jeu par paires faite une fois sur le moteur figé 7588c3f ; après elle, seul l'envoi à l'IA a été borné (lecture par programme inchangée, mesure rejouée à l'identique).",
+ "etiquette_4d3": {
+  "4c": {
+   "T": [
+    6,
+    19
+   ],
+   "P": [
+    5,
+    72
+   ]
+  },
+  "4d": {
+   "T": [
+    5,
+    15
+   ],
+   "P": [
+    17,
+    149
+   ]
+  },
+  "neuf": {
+   "T": [
+    2,
+    16
+   ],
+   "P": [
+    0,
+    38
+   ]
+  },
+  "paires": {
+   "T": [
+    8,
+    28
+   ],
+   "P": [
+    0,
+    28
+   ]
+  }
+ },
+ "auditeur_local": {
+  "4c": {
+   "T": [
+    5,
+    19
+   ],
+   "P": [
+    5,
+    72
+   ]
+  },
+  "4d": {
+   "T": [
+    6,
+    15
+   ],
+   "P": [
+    5,
+    149
+   ]
+  },
+  "neuf": {
+   "T": [
+    5,
+    16
+   ],
+   "P": [
+    0,
+    38
+   ]
+  },
+  "paires": {
+   "T": [
+    12,
+    28
+   ],
+   "P": [
+    2,
+    28
+   ]
+  }
+ },
+ "modele_nli_local": {
+  "seuil": "fixé sur « neuf », une preuve perdue admise",
+  "neuf": {
+   "T": [
+    4,
+    16
+   ],
+   "P": [
+    1,
+    38
+   ]
+  },
+  "paires": {
+   "T": [
+    3,
+    28
+   ],
+   "P": [
+    1,
+    28
+   ]
+  },
+  "auc": {
+   "neuf": 0.74,
+   "paires": 0.68
+  },
+  "memoire_mo": 1013
+ },
+ "reclasseur_bge_local": {
+  "seuil": "fixé sur « neuf », une preuve perdue admise",
+  "neuf": {
+   "T": [
+    2,
+    16
+   ],
+   "P": [
+    1,
+    38
+   ]
+  },
+  "paires": {
+   "T": [
+    16,
+    28
+   ],
+   "P": [
+    2,
+    28
+   ]
+  },
+  "auc": {
+   "neuf": 0.73,
+   "paires": 0.89
+  },
+  "memoire_mo": 1177
+ },
+ "pages_suivies": {
+  "questions": 27,
+  "preuves_ou_passages_perdus": 0,
+  "passages_ajoutes": 14
+ },
+ "auditeur_ia": "jamais essayé : aucun appel payant permis"
+}

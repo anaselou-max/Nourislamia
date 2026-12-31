@@ -1,0 +1,6057 @@
+{
+ "note": "Mesure par programme, sans IA. Lecture : début de chaque passage lu par une IA seule. Les livres muwafaqat et risalashafii ont été mesurés aussi en fiqh, puis limités au tafsir à cause du bruit. Aucun de ces livres n’est ouvert dans l’app en ligne. Trouver un passage ne prouve pas que la réponse serait meilleure.",
+ "lecture": {
+  "zadmaad": {
+   "R04": "1 utile sur 5",
+   "R12": "1 utile sur 3",
+   "Q03": "2 utiles, 1 voisin, 2 hors sujet",
+   "Q04": "2 voisins",
+   "Q15": "6 utiles, 1 voisin"
+  },
+  "ilam": {
+   "R04": "2 utiles, 1 voisin",
+   "Q03": "1 utile, 2 voisins, 1 hors sujet",
+   "Q04": "2 voisins, 2 hors sujet",
+   "Q15": "3 utiles, 2 voisins"
+  },
+  "fatawa": {
+   "R04": "2 utiles, 1 voisin, 1 hors sujet",
+   "R12": "2 utiles, 1 voisin",
+   "Q03": "5 utiles, 1 suite",
+   "Q04": "6 voisins : distance et statut du raccourcissement, pas le retour",
+   "Q15": "1 utile, 4 voisins"
+  },
+  "muwafaqat": {
+   "Q14": "7 du même chapitre, sur le général et son contexte : utiles",
+   "fiqh": "presque tout hors sujet : discipline retirée"
+  },
+  "risalashafii": {
+   "Q14": "2 utiles, 1 voisin",
+   "fiqh": "surtout des mots communs : discipline retirée"
+  }
+ },
+ "livres": {
+  "zadmaad": {
+   "disciplines_retenues": [
+    "fiqh",
+    "hadith"
+   ],
+   "mesures": [
+    {
+     "question": "Q01",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/3:578",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:944",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:324",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:194",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:1148",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:793",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/3:794",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:323",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1156",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:60",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1145",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1154",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "zadmaad/1:212",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "zadmaad/5:1161",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q02",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/1:239",
+      "zadmaad/1:563",
+      "zadmaad/1:531"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/1:284",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:522",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:301",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:513",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:315",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:535",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:57",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:654",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:611",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:536",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:537",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:630",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q03",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/2:87",
+      "zadmaad/2:86",
+      "zadmaad/2:88",
+      "zadmaad/2:80",
+      "zadmaad/2:81"
+     ],
+     "chasses": [],
+     "vises": [
+      "2:102"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/2:106",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:89",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:102",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:63",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:93",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:304",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:461",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:54",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:299",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:99",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:484",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q04",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/1:555",
+      "zadmaad/1:557"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/2:329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:554",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:550",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:610",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:551",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:347",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:434",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:318",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/3:796",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:447",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/3:410",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/1:552",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:604",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q05",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/4:4",
+      "zadmaad/4:3",
+      "zadmaad/4:95",
+      "zadmaad/1:176"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:1022",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:618",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:33",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:227",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:296",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:165",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:295",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:144",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/4:213",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/4:23",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:763",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:248",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q06",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q07",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q08",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q09",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/5:645",
+      "zadmaad/5:644",
+      "zadmaad/5:919"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/1:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/3:240",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:565",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:782",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:418",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:910",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1131",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:689",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1240",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:197",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:703",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:888",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:690",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q10",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/1:348",
+      "zadmaad/4:257",
+      "zadmaad/4:258",
+      "zadmaad/5:1201"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:914",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1009",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:267",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:632",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:535",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:406",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1154",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:238",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:396",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:397",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:442",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:316",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q11",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/5:914",
+      "zadmaad/1:433",
+      "zadmaad/5:1151"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:771",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:505",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:519",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:680",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1047",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1194",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:999",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:656",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:434",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:529",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:598",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:231",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q12",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/2:151",
+      "zadmaad/3:624",
+      "zadmaad/3:625",
+      "zadmaad/1:302",
+      "zadmaad/1:301"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:406",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:186",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:224",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:693",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:39",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:372",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:237",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:314",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:905",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:350",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:417",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q13",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q14",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q15",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/5:1240",
+      "zadmaad/5:1239",
+      "zadmaad/5:1241",
+      "zadmaad/5:1236",
+      "zadmaad/5:1237",
+      "zadmaad/5:1232",
+      "zadmaad/5:1233"
+     ],
+     "chasses": [],
+     "vises": [
+      "5:1236"
+     ],
+     "vises_transmis": [
+      "5:1236"
+     ],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:1231",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1208",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:1237",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1242",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1238",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1247",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1239",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1266",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1255",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1243",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1154",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:918",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q16",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/5:610",
+      "zadmaad/5:611",
+      "zadmaad/5:767",
+      "zadmaad/5:104"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/2:337",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:290",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:993",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:935",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:609",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:483",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1039",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:926",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:732",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:560",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:652",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:346",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q17",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/1:324",
+      "zadmaad/1:323",
+      "zadmaad/1:322"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/1:320",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:60",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:321",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:256",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:317",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:944",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:319",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:242",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:318",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:796",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:325",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:340",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q18",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q19",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/5:350",
+      "zadmaad/5:372",
+      "zadmaad/2:294"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:498",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/3:915",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:301",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:253",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:834",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1256",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:504",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:869",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:406",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:417",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/1:391",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1201",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q20",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/5:505",
+      "zadmaad/5:1201",
+      "zadmaad/2:399"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/4:236",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1154",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/4:257",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:550",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:253",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/4:157",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/1:336",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:237",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:484",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:733",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:637",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:550",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R04",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/2:71",
+      "zadmaad/2:72",
+      "zadmaad/2:73",
+      "zadmaad/5:489",
+      "zadmaad/2:74"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/3:163",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:300",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:69",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:50",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:546",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:63",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:49",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:75",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:70",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/4:95",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:68",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:67",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R10",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "zadmaad/4:5",
+      "zadmaad/4:611",
+      "zadmaad/4:165"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:372",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:483",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:402",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:176",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:612",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/1:209",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:207",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:737",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:424",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/2:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:613",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/5:1246",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R12",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "hadith",
+     "ajoutes": [
+      "zadmaad/1:158",
+      "zadmaad/4:362",
+      "zadmaad/2:392"
+     ],
+     "chasses": [],
+     "vises": [
+      "1:158"
+     ],
+     "vises_transmis": [
+      "1:158"
+     ],
+     "trouves_non_transmis": [
+      {
+       "passage": "zadmaad/5:186",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:363",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:641",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:184",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/4:369",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:185",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/1:365",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/1:366",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "zadmaad/4:370",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/2:499",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/5:1251",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "zadmaad/1:217",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    }
+   ]
+  },
+  "ilam": {
+   "disciplines_retenues": [
+    "fiqh"
+   ],
+   "mesures": [
+    {
+     "question": "Q01",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/2:43",
+      "ilam/2:44",
+      "ilam/5:230"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/3:282",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:47",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:281",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:235",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:136",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:329",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/5:236",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:330",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/3:149",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/5:229",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:231",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:332",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q02",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/3:141",
+      "ilam/3:140",
+      "ilam/3:206"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/3:497",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:112",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:503",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:116",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:168",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:156",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:14",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:153",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/3:218",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/3:157",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:106",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q03",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/1:554",
+      "ilam/1:555",
+      "ilam/2:514",
+      "ilam/2:513"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/5:70",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:556",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:262",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:196",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:572",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/4:507",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:505",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:374",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:48",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/3:475",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:441",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q04",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/2:339",
+      "ilam/1:544",
+      "ilam/1:543",
+      "ilam/2:498"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/3:413",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:285",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:429",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:357",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/1:414",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:538",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/5:82",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:246",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:73",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:75",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:241",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:543",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q05",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/1:527",
+      "ilam/1:456",
+      "ilam/1:503"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/4:429",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:492",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:75",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/1:445",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:428",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/2:339",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:97",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/4:270",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:247",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:166",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/2:231",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:419",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q06",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q07",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q08",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q09",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/5:102",
+      "ilam/3:406",
+      "ilam/5:159"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/3:552",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:467",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:238",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:65",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:432",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/1:442",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:82",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:441",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:232",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:45",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:155",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/1:68",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q10",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/3:441",
+      "ilam/3:442",
+      "ilam/3:444"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/1:542",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:475",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:559",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:604",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:484",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:549",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:443",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:392",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:478",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:550",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:165",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q11",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/4:556",
+      "ilam/4:558",
+      "ilam/4:560",
+      "ilam/3:394"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/5:155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:160",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:218",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:16",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:334",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:161",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:298",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:573",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:158",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:181",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:172",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:146",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q12",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/2:74",
+      "ilam/2:73",
+      "ilam/1:54",
+      "ilam/2:81",
+      "ilam/2:80"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/2:599",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:206",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:604",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:555",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:102",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:437",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:545",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:75",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:443",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:176",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:71",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q13",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q14",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q15",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/2:141",
+      "ilam/2:142",
+      "ilam/2:143",
+      "ilam/4:247",
+      "ilam/4:246"
+     ],
+     "chasses": [],
+     "vises": [
+      "2:141"
+     ],
+     "vises_transmis": [
+      "2:141"
+     ],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/4:257",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:429",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:324",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:420",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:167",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:579",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:168",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:388",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:306",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:385",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:369",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q16",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/2:85",
+      "ilam/2:84",
+      "ilam/2:86",
+      "ilam/2:95",
+      "ilam/2:96",
+      "ilam/2:82"
+     ],
+     "chasses": [],
+     "vises": [
+      "1:394"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/2:587",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:507",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:93",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:400",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:83",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:67",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:73",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:74",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:90",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:92",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q17",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/5:247",
+      "ilam/2:44",
+      "ilam/2:43"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/2:456",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:46",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:475",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:216",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:331",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:165",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:62",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/3:158",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:332",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:218",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:330",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q18",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q19",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/3:329",
+      "ilam/1:85",
+      "ilam/1:514"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/5:92",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:479",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:210",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:343",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:383",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:281",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "ilam/1:58",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:43",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:373",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:25",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:8",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q20",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/3:420",
+      "ilam/4:31",
+      "ilam/3:435"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/3:441",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:138",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:86",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:346",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:131",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:338",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:81",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:215",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:604",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:606",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:371",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R04",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/5:265",
+      "ilam/2:197",
+      "ilam/4:515"
+     ],
+     "chasses": [],
+     "vises": [
+      "4:515"
+     ],
+     "vises_transmis": [
+      "4:515"
+     ],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/1:503",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:500",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:198",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:162",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:556",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:117",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:534",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:195",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:456",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:501",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:196",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/4:493",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "R10",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "ilam/1:389",
+      "ilam/2:493",
+      "ilam/2:283"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "ilam/5:349",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:136",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:236",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:508",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:135",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:232",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/1:508",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:235",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:44",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/2:588",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/3:58",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "ilam/5:14",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R12",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "hadith",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    }
+   ]
+  },
+  "fatawa": {
+   "disciplines_retenues": [
+    "fiqh",
+    "hadith"
+   ],
+   "mesures": [
+    {
+     "question": "Q01",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/21:95",
+      "fatawa/21:94",
+      "fatawa/21:96",
+      "fatawa/21:467",
+      "fatawa/21:288"
+     ],
+     "chasses": [],
+     "vises": [
+      "21:416"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/23:520",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:468",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:274",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:513",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:707",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/21:409",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:259",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:464",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/26:268",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:10",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:222",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:416",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q02",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/23:444",
+      "fatawa/23:305",
+      "fatawa/23:529",
+      "fatawa/23:528"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/22:743",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:93",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:445",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:443",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:325",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:51",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:345",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:326",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:384",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:122",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:399",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:449",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q03",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/25:151",
+      "fatawa/25:152",
+      "fatawa/25:153",
+      "fatawa/18:364",
+      "fatawa/18:363",
+      "fatawa/25:269"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/18:373",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:152",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/18:363",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:632",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:179",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:224",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:300",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/18:354",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:314",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/18:372",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:296",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:153",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q04",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/24:161",
+      "fatawa/24:159",
+      "fatawa/24:160",
+      "fatawa/24:162",
+      "fatawa/24:4",
+      "fatawa/24:5"
+     ],
+     "chasses": [],
+     "vises": [
+      "24:158"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/24:146",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:13",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:190",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/27:262",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/26:36",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:164",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:131",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/26:39",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:110",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:16",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:103",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:102",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q05",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/26:304",
+      "fatawa/21:176",
+      "fatawa/34:309"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/24:339",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/32:26",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/17:244",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/26:267",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:273",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/26:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/10:152",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/21:242",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/15:402",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/32:404",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/10:614",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "fatawa/26:391",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q06",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q07",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q08",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q09",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/35:120",
+      "fatawa/35:155",
+      "fatawa/35:154"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/5:10",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:460",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/9:271",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:280",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/28:115",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/2:595",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:328",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:269",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/12:41",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/14:223",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:348",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/28:462",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q10",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/12:601",
+      "fatawa/12:555",
+      "fatawa/29:190",
+      "fatawa/29:189"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/31:51",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/24:53",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:91",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/28:711",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/17:470",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:240",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/7:537",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:478",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/12:179",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:610",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/28:166",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/13:529",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q11",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/21:171",
+      "fatawa/31:538",
+      "fatawa/25:78"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/20:227",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:325",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:338",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/17:600",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:356",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/30:332",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/32:496",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:77",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/12:168",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:415",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:387",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:9",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q12",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/20:229",
+      "fatawa/25:152",
+      "fatawa/6:587"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/1:415",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/19:158",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:378",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:306",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:283",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/13:464",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/13:512",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:254",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/26:83",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/12:626",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/13:466",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/12:510",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q13",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [
+      "13:490"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q14",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q15",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/20:576",
+      "fatawa/29:653",
+      "fatawa/29:650",
+      "fatawa/29:649",
+      "fatawa/29:651"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/28:89",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:67",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/28:116",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:534",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:19",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:637",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:38",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:644",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:657",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:643",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:642",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/29:598",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q16",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/31:499",
+      "fatawa/31:511",
+      "fatawa/31:512",
+      "fatawa/31:496"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/29:369",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:494",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:202",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:503",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:524",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/10:839",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:505",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:502",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:498",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:497",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:488",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:500",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q17",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/23:3",
+      "fatawa/23:4",
+      "fatawa/23:5",
+      "fatawa/23:30",
+      "fatawa/23:31",
+      "fatawa/23:32"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/23:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:33",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:372",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:8",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:12",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:10",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:11",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:34",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:23",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/23:60",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q18",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q19",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/30:98",
+      "fatawa/30:99",
+      "fatawa/20:323",
+      "fatawa/20:322",
+      "fatawa/20:341",
+      "fatawa/20:339"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/3:455",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:324",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/9:361",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:474",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:212",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/26:70",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/30:494",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:493",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:227",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:44",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:11",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:622",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q20",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/20:438",
+      "fatawa/20:439",
+      "fatawa/20:240",
+      "fatawa/20:241",
+      "fatawa/31:181"
+     ],
+     "chasses": [],
+     "vises": [
+      "20:252"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/24:53",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/19:367",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/12:179",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:536",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/15:424",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/7:144",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/6:587",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/31:175",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:483",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:245",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:236",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/6:627",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R04",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/20:632",
+      "fatawa/20:631",
+      "fatawa/20:633",
+      "fatawa/4:790"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/22:132",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:284",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:634",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:281",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:630",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:635",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:631",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:633",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/14:196",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/25:271",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/18:358",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R10",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "fatawa/35:471",
+      "fatawa/35:472",
+      "fatawa/25:296",
+      "fatawa/21:298",
+      "fatawa/21:299",
+      "fatawa/21:300"
+     ],
+     "chasses": [],
+     "vises": [
+      "21:292"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/21:308",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/22:237",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:294",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/20:389",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:293",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:295",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:292",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:303",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:525",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/15:577",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:296",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:524",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R12",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "hadith",
+     "ajoutes": [
+      "fatawa/32:291",
+      "fatawa/32:290",
+      "fatawa/32:292"
+     ],
+     "chasses": [],
+     "vises": [
+      "32:291",
+      "32:293"
+     ],
+     "vises_transmis": [
+      "32:291"
+     ],
+     "trouves_non_transmis": [
+      {
+       "passage": "fatawa/1:415",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/32:293",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/17:255",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/11:597",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:37",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/17:359",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/2:536",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/21:107",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:316",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/27:539",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/14:187",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "fatawa/34:311",
+       "cause": "moins bien classé"
+      }
+     ]
+    }
+   ]
+  },
+  "muwafaqat": {
+   "disciplines_retenues": [
+    "tafsir"
+   ],
+   "mesures": [
+    {
+     "question": "Q01",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/3:17",
+      "muwafaqat/3:312"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/3:44",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:289",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:152",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:68",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:301",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:311",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:218",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:30",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:66",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:23",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:36",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:186",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:16",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "muwafaqat/1:217",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q02",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/4:150",
+      "muwafaqat/3:59"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/3:60",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:20",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:324",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:86",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:274",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:342",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:251",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:38",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:66",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:80",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:141",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:313",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:175",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q03",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/1:236",
+      "muwafaqat/2:21",
+      "muwafaqat/2:214"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/1:217",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:203",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:248",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:201",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:218",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:292",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:178",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:208",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:206",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:76",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:209",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:235",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q04",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/1:342",
+      "muwafaqat/1:349",
+      "muwafaqat/4:30"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/1:323",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:333",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:206",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:299",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:375",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:265",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:310",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:314",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:168",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:324",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:93",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:315",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q05",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/1:208",
+      "muwafaqat/4:30",
+      "muwafaqat/2:41"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/1:314",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:284",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:302",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:272",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:320",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:241",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:318",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:193",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:142",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:236",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:333",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:318",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q06",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q07",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q08",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q09",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/1:31"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/1:98",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:150",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:137",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:96",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:39",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:209",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:135",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:311",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:139",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:248",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:138",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:155",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:169",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "muwafaqat/4:136",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q10",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/4:161",
+      "muwafaqat/4:160",
+      "muwafaqat/4:162",
+      "muwafaqat/4:159",
+      "muwafaqat/4:158",
+      "muwafaqat/1:331",
+      "muwafaqat/1:330"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/1:161",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:186",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:209",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:103",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:140",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:347",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:120",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:136",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:124",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:141",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:252",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:16",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q11",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/2:71",
+      "muwafaqat/3:213",
+      "muwafaqat/3:377"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:164",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:285",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:43",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:275",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:30",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:231",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:265",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:160",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:298",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:209",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:338",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q12",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/4:129",
+      "muwafaqat/4:128",
+      "muwafaqat/4:130",
+      "muwafaqat/4:131"
+     ],
+     "chasses": [],
+     "vises": [
+      "4:211"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:270",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:142",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:56",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:125",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:161",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:198",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:141",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:126",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:88",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:60",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:294",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:149",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q13",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [
+      "muwafaqat/4:214",
+      "muwafaqat/4:215",
+      "muwafaqat/4:308"
+     ],
+     "chasses": [],
+     "vises": [
+      "2:68"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/3:54",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:409",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:400",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:120",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:23",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:129",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:424",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:221",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:68",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:343",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:421",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:130",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q14",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [
+      "muwafaqat/3:273",
+      "muwafaqat/3:274",
+      "muwafaqat/3:275",
+      "muwafaqat/3:281",
+      "muwafaqat/3:280",
+      "muwafaqat/3:282",
+      "muwafaqat/3:283"
+     ],
+     "chasses": [],
+     "vises": [
+      "3:413"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/3:276",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:174",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:285",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:102",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:282",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:284",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:108",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:117",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:287",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:76",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:270",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:53",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q15",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/1:304",
+      "muwafaqat/2:47"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:85",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:92",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:102",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:129",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:199",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:231",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:199",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:170",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:294",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:149",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:268",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:31",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:14",
+       "cause": "aucune recherche précise du plan n’y est nettement présente"
+      },
+      {
+       "passage": "muwafaqat/2:46",
+       "cause": "aucune recherche précise du plan n’y est nettement présente"
+      }
+     ]
+    },
+    {
+     "question": "Q16",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/4:44",
+      "muwafaqat/4:43",
+      "muwafaqat/3:111",
+      "muwafaqat/3:110"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:245",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:26",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:39",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:290",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:325",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:175",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:12",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:261",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:409",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:262",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:142",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:237",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q17",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/1:84",
+      "muwafaqat/4:225",
+      "muwafaqat/1:313",
+      "muwafaqat/1:312"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:283",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:312",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:30",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:214",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:383",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:274",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:363",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:68",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:423",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:153",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:17",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q18",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q19",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/4:161",
+      "muwafaqat/4:160",
+      "muwafaqat/4:130",
+      "muwafaqat/4:129",
+      "muwafaqat/4:126",
+      "muwafaqat/4:125",
+      "muwafaqat/4:127"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:120",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:329",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:331",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:129",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:217",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:127",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:82",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:158",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:125",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:30",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:124",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:139",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q20",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/2:102",
+      "muwafaqat/2:101",
+      "muwafaqat/2:103",
+      "muwafaqat/4:215",
+      "muwafaqat/4:211",
+      "muwafaqat/4:210"
+     ],
+     "chasses": [],
+     "vises": [
+      "4:173"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:161",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:130",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:209",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:273",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:347",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:98",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:252",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:331",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:92",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:383",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:153",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:217",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R04",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/3:132",
+      "muwafaqat/3:131",
+      "muwafaqat/3:134",
+      "muwafaqat/4:250"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:150",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:68",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:165",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:154",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/2:214",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/1:236",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:318",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:314",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:141",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:90",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:193",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:39",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "R10",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "muwafaqat/3:377",
+      "muwafaqat/3:334",
+      "muwafaqat/3:333",
+      "muwafaqat/3:411"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "muwafaqat/4:161",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:59",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/3:44",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/1:349",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:159",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:203",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:49",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "muwafaqat/4:152",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/2:132",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:46",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/3:312",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "muwafaqat/4:62",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "R12",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "hadith",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    }
+   ]
+  },
+  "risalashafii": {
+   "disciplines_retenues": [
+    "tafsir"
+   ],
+   "mesures": [
+    {
+     "question": "Q01",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/42:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/49:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/23:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:40",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:31",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/41:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:13",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/13:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/52:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/57:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/32:29",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/40:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/32:20",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/20:1",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/23:2",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q02",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/44:4",
+      "risalashafii/25:4"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/35:11",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/1:11",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/32:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/25:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/20:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:29",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:22",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:12",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:7",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:2",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q03",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/20:3",
+      "risalashafii/20:4",
+      "risalashafii/3:1",
+      "risalashafii/3:2",
+      "risalashafii/3:3",
+      "risalashafii/22:6",
+      "risalashafii/22:5"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/1:11",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/48:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/3:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/44:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/9:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/54:27",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/19:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:35",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/3:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/40:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/44:3",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q04",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/20:4"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/49:10",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/57:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/33:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/25:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/44:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/20:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/22:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/9:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/3:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/22:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/49:16",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/38:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:2",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/20:3",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/20:8",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q05",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/22:6",
+      "risalashafii/22:5"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/35:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/7:16",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/3:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/20:8",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/3:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/33:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/22:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/40:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/21:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/16:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/1:10",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/25:3",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q06",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q07",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q08",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q09",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/50:33"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/55:24",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:38",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/49:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/51:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:40",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/36:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/13:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/54:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/56:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/32:19",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/32:15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/13:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:15",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/50:14",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q10",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/36:2",
+      "risalashafii/32:6",
+      "risalashafii/32:7",
+      "risalashafii/32:3"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/36:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:7",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:17",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:9",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:20",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/1:9",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:38",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/57:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/36:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/36:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:43",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q11",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/55:24",
+      "risalashafii/55:1",
+      "risalashafii/55:2",
+      "risalashafii/50:37",
+      "risalashafii/50:38",
+      "risalashafii/50:39"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/39:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:10",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:42",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/7:7",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/51:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/50:41",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/36:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/14:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/32:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/38:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/17:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:9",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q12",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/38:1",
+      "risalashafii/38:2",
+      "risalashafii/38:3",
+      "risalashafii/36:5",
+      "risalashafii/36:6",
+      "risalashafii/54:24"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/56:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/54:41",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/49:15",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/37:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/54:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/36:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/36:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:24",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/38:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/32:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:7",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q13",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [
+      "risalashafii/20:10",
+      "risalashafii/20:11",
+      "risalashafii/44:3"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/54:9",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/36:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/7:10",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/22:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/1:8",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/36:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:24",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/26:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/32:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/46:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/32:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/37:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/24:4",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q14",
+     "plan": "plan payé",
+     "discipline": "tafsir",
+     "ajoutes": [
+      "risalashafii/55:13",
+      "risalashafii/11:2",
+      "risalashafii/55:12"
+     ],
+     "chasses": [],
+     "vises": [
+      "7:16"
+     ],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/8:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/9:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/7:16",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/11:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/12:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/17:10",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/10:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/19:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/30:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/3:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/13:7",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/46:3",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q15",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/46:2",
+      "risalashafii/42:2",
+      "risalashafii/54:10",
+      "risalashafii/54:9"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/45:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/53:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/43:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:4",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/43:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/47:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:20",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/46:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/48:9",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/53:7",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/32:23",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q16",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/13:1",
+      "risalashafii/13:2",
+      "risalashafii/4:2"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/55:17",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:21",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/24:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/22:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/21:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/54:27",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/21:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:7",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/22:8",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/21:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:18",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/48:2",
+       "cause": "moins bien classé"
+      }
+     ]
+    },
+    {
+     "question": "Q17",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/50:40",
+      "risalashafii/50:39",
+      "risalashafii/52:2"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/35:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:13",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/40:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/37:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/49:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/32:14",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/20:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/44:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/20:7",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/32:10",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "Q18",
+     "plan": "plan payé",
+     "discipline": "mustalah",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": []
+    },
+    {
+     "question": "Q19",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/50:24",
+      "risalashafii/41:2",
+      "risalashafii/55:1",
+      "risalashafii/55:2"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/36:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/52:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/36:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/7:9",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/37:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/52:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/36:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/7:8",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/44:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/37:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:9",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "Q20",
+     "plan": "plan payé",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/54:9",
+      "risalashafii/54:10",
+      "risalashafii/32:3",
+      "risalashafii/36:5",
+      "risalashafii/36:6"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/32:6",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/37:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/38:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/36:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/55:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/10:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/37:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/46:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/36:6",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/53:5",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/42:1",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "R04",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/52:7",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/44:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/24:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/44:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/37:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/41:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:15",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/38:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/38:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:34",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/3:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/20:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/3:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/37:3",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      },
+      {
+       "passage": "risalashafii/22:6",
+       "cause": "aucune recherche précise du plan n’y est à moitié présente"
+      }
+     ]
+    },
+    {
+     "question": "R10",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "fiqh",
+     "ajoutes": [
+      "risalashafii/23:3",
+      "risalashafii/50:34",
+      "risalashafii/7:6"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/23:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/47:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/38:1",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/20:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/22:8",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/41:2",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:3",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/29:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:32",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/55:5",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:2",
+       "cause": "moins bien classé"
+      },
+      {
+       "passage": "risalashafii/23:5",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    },
+    {
+     "question": "R12",
+     "plan": "plan payé en 3A, mis au format d’aujourd’hui",
+     "discipline": "hadith",
+     "ajoutes": [
+      "risalashafii/33:2",
+      "risalashafii/54:41",
+      "risalashafii/32:19"
+     ],
+     "chasses": [],
+     "vises": [],
+     "vises_transmis": [],
+     "trouves_non_transmis": [
+      {
+       "passage": "risalashafii/35:3",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:4",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:30",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:33",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/53:11",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/25:7",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/35:10",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/54:1",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/48:9",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/50:10",
+       "cause": "ressemblance trop faible"
+      },
+      {
+       "passage": "risalashafii/27:3",
+       "cause": "ressemblance trop faible"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

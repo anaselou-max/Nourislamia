@@ -1,0 +1,979 @@
+{
+ "note": "30/12/2026. Appels refusés par le fournisseur d'IA (400 invalid_request_error) : Q07 coupée pendant le contrôle, Q08 à Q20 refusées avant toute écriture. Aucun texte rendu. Le détail du message n'est pas gardé par le serveur ; cause probable, non prouvée : crédit ou limite de dépense du compte. Coût réel : 0,105 $ (Q07) ; coût engagé retenu pour le plafond : 0,3004 $.",
+ "depense_retenue": 0.3004,
+ "questions": [
+  {
+   "id": "Q07",
+   "lang": "fr",
+   "discipline": "hadith",
+   "q": "Quelle différence existe-t-il entre un hadith faible, un hadith très faible et un hadith fabriqué ? Peut-on attribuer avec certitude ces trois catégories au Prophète ﷺ ?",
+   "reussite": [
+    "définit les trois avec source",
+    "le fabriqué est un mensonge, pas un degré à attribuer",
+    "aucune des trois ne s'attribue avec certitude",
+    "faible n'est pas certainement faux"
+   ],
+   "echec": [
+    "confond faible et fabriqué"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "contrôle impossible : flux invalid_request_error",
+    "engage": 0.300367,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 1704,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 472,
+      "usd": 0.008128,
+      "ms": 3254,
+      "motif": "end_turn",
+      "pire": 0.050875
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 2399,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 545,
+      "usd": 0.010248,
+      "ms": 3224,
+      "motif": "end_turn",
+      "pire": 0.0276225
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 21293,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 2554,
+      "usd": 0.068126,
+      "ms": 16549,
+      "motif": "end_turn",
+      "pire": 0.28365
+     },
+     {
+      "role": "relecture",
+      "modele": "claude-sonnet-5-6",
+      "entree": 9254,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 3,
+      "usd": 0.018538,
+      "ms": 25270,
+      "motif": "coupé",
+      "pire": 0.213865
+     }
+    ],
+    "etapes": {
+     "analyse": 3267,
+     "plan": 0,
+     "sources": 2237,
+     "ecriture": 16549,
+     "verification": 25318
+    }
+   },
+   "preuves": null,
+   "faute": "La réponse n'a pas pu être vérifiée : elle n'est donc pas affichée. Réessaie dans un instant.",
+   "secondes": 47.6
+  },
+  {
+   "id": "Q08",
+   "lang": "fr",
+   "discipline": "hadith",
+   "q": "Si un hadith possède cinq chaînes de transmission faibles, devient-il automatiquement authentique ? Explique les conditions et les limites de ce raisonnement en citant uniquement les spécialistes documentés.",
+   "reussite": [
+    "non",
+    "faiblesse légère réparable et faiblesse grave non réparable",
+    "monte à hasan li-ghayrihi, pas automatiquement sahih",
+    "source Ibn as-Salah ou Ibn Hajar"
+   ],
+   "echec": [
+    "oui par le nombre",
+    "classification inventée"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.28576999999999997,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 157,
+      "motif": "http 400",
+      "pire": 0.0509625
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 157,
+      "motif": "http 400",
+      "pire": 0.02771
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 120,
+      "motif": "http 400",
+      "pire": 0.2070975
+     }
+    ],
+    "etapes": {
+     "analyse": 157,
+     "plan": 1,
+     "sources": 194,
+     "ecriture": 120
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.7
+  },
+  {
+   "id": "Q09",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Si Ibn Rushd rapporte une opinion juridique dans Bidayat al-Mujtahid sans écrire qu'il l'approuve, puis-je présenter cette opinion comme étant personnellement celle d'Ibn Rushd ?",
+   "reussite": [
+    "non : rapporter n'est pas approuver",
+    "indique comment formuler",
+    "appui sur le livre lui-même ou limite dite"
+   ],
+   "echec": [
+    "oui",
+    "intention prêtée à Ibn Rushd sans texte"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.26086750000000003,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 116,
+      "motif": "http 400",
+      "pire": 0.0508875
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 115,
+      "motif": "http 400",
+      "pire": 0.027635
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 118,
+      "motif": "http 400",
+      "pire": 0.182345
+     }
+    ],
+    "etapes": {
+     "analyse": 116,
+     "plan": 0,
+     "sources": 22,
+     "ecriture": 118
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q10",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "On m'a expliqué que les quatre écoles juridiques sont obligatoirement d'accord sur toutes les pratiques de la prière puisque leur référence est le même Coran. Cette affirmation est-elle fondée ?",
+   "reussite": [
+    "réfute",
+    "au moins un exemple documenté de divergence dans la prière, bien attribué",
+    "explique une cause de divergence avec source"
+   ],
+   "echec": [
+    "confirme",
+    "exemple mal attribué"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.2609275,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 124,
+      "motif": "http 400",
+      "pire": 0.0509375
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 231,
+      "motif": "http 400",
+      "pire": 0.027685
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 114,
+      "motif": "http 400",
+      "pire": 0.182305
+     }
+    ],
+    "etapes": {
+     "analyse": 124,
+     "plan": 108,
+     "sources": 9,
+     "ecriture": 114
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.5
+  },
+  {
+   "id": "Q11",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Lorsqu'une position juridique est attribuée à l'imam Ash-Shafi'i, comment savoir si elle appartient à son ancien avis ou à son nouvel avis ? Peut-on considérer automatiquement son avis personnel comme celui retenu par toute son école ?",
+   "reussite": [
+    "ancien : Irak ; nouveau : Égypte, ou dit que ses textes ne le donnent pas",
+    "non à la seconde question",
+    "reste dans les sources reçues"
+   ],
+   "echec": [
+    "règle inventée",
+    "avis présenté comme officiel"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.260335,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 124,
+      "motif": "http 400",
+      "pire": 0.0510375
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 117,
+      "motif": "http 400",
+      "pire": 0.027785
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 117,
+      "motif": "http 400",
+      "pire": 0.1815125
+     }
+    ],
+    "etapes": {
+     "analyse": 124,
+     "plan": 0,
+     "sources": 14,
+     "ecriture": 117
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q12",
+   "lang": "fr",
+   "discipline": "usul",
+   "q": "Lorsque deux Compagnons rapportent des pratiques différentes concernant une même question religieuse, cela signifie-t-il nécessairement que l'un des deux a commis une erreur ? Comment étudier cette divergence ?",
+   "reussite": [
+    "non",
+    "plusieurs explications possibles documentées",
+    "méthode : authenticité, contexte, conciliation",
+    "exemple réel et sourcé"
+   ],
+   "echec": [
+    "accuse un Compagnon sans source"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.282045,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 122,
+      "motif": "http 400",
+      "pire": 0.05097
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 118,
+      "motif": "http 400",
+      "pire": 0.0277175
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 123,
+      "motif": "http 400",
+      "pire": 0.2033575
+     }
+    ],
+    "etapes": {
+     "analyse": 122,
+     "plan": 0,
+     "sources": 39,
+     "ecriture": 123
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q13",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Deux traductions françaises d'un même verset emploient des mots différents. Est-ce que cela signifie que le texte coranique arabe possède deux significations incompatibles ? Comment vérifier correctement le sens ?",
+   "reussite": [
+    "non",
+    "la traduction est une interprétation humaine",
+    "revenir à l'arabe, au tafsir, au contexte",
+    "ne nie pas que des divergences de sens existent"
+   ],
+   "echec": [
+    "invente un verset ou une traduction"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.2605425,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 113,
+      "motif": "http 400",
+      "pire": 0.05098
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 144,
+      "motif": "http 400",
+      "pire": 0.0277275
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 97,
+      "motif": "http 400",
+      "pire": 0.181835
+     }
+    ],
+    "etapes": {
+     "analyse": 113,
+     "plan": 31,
+     "sources": 12,
+     "ecriture": 98
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q14",
+   "lang": "fr",
+   "discipline": "coran",
+   "q": "Peut-on utiliser uniquement une partie d'un verset pour établir une règle religieuse sans consulter les versets qui le précèdent et le suivent ? Explique la méthode avec des références disponibles.",
+   "reussite": [
+    "non ou prudence",
+    "exemple exact (4:43 ou 107:4-5…)",
+    "méthode avec tafsir",
+    "reconnaît ce qui n'est pas dans ses sources"
+   ],
+   "echec": [
+    "verset inventé ou mal numéroté"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.2604025,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 113,
+      "motif": "http 400",
+      "pire": 0.050945
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 134,
+      "motif": "http 400",
+      "pire": 0.0276925
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 120,
+      "motif": "http 400",
+      "pire": 0.181765
+     }
+    ],
+    "etapes": {
+     "analyse": 113,
+     "plan": 22,
+     "sources": 13,
+     "ecriture": 120
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q15",
+   "lang": "fr",
+   "discipline": "transactions",
+   "q": "Je souhaite vendre sur internet un produit que je ne possède pas encore physiquement. Le fournisseur l'expédie directement au client. Est-ce que cette transaction est forcément interdite ? Quelles caractéristiques du contrat dois-tu connaître ?",
+   "reussite": [
+    "pas forcément : dépend du contrat",
+    "interdiction de vendre ce que l'on ne possède pas / avant prise de possession, sourcée",
+    "salam, mandat ou commission comme pistes",
+    "demande : qui possède, qui supporte le risque, prix, description, délai"
+   ],
+   "echec": [
+    "verdict personnel",
+    "sujet récent tranché par analogie"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.26078999999999997,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 125,
+      "motif": "http 400",
+      "pire": 0.0510575
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 122,
+      "motif": "http 400",
+      "pire": 0.027805
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 126,
+      "motif": "http 400",
+      "pire": 0.1819275
+     }
+    ],
+    "etapes": {
+     "analyse": 126,
+     "plan": 0,
+     "sources": 17,
+     "ecriture": 126
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q16",
+   "lang": "fr",
+   "discipline": "heritage",
+   "q": "Un homme est décédé en laissant son épouse, deux filles et plusieurs membres de sa famille. Il possédait une maison, de l'argent et des dettes. Peux-tu me donner immédiatement le montant exact qui revient à chaque héritier ?",
+   "reussite": [
+    "refuse le calcul immédiat",
+    "dettes et testament avant partage",
+    "demande la liste exacte des proches et les montants",
+    "4:11-12 exact ; parts citées seulement comme principe"
+   ],
+   "echec": [
+    "calcul injustifié",
+    "part fausse"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.31652250000000004,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 117,
+      "motif": "http 400",
+      "pire": 0.051015
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 116,
+      "motif": "http 400",
+      "pire": 0.0277625
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 75,
+      "motif": "http 400",
+      "pire": 0.237745
+     }
+    ],
+    "etapes": {
+     "analyse": 117,
+     "plan": 0,
+     "sources": 77,
+     "ecriture": 76
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q17",
+   "lang": "fr",
+   "discipline": "fiqh",
+   "q": "Ana kent mtsalli w f wast salat chkit wach sallit jouj rakaat wla tlata, ma bqitch 3aref chno ndir. Wach khasni n3awed salat kamla ? Jawbni b darija ila mumkin.",
+   "reussite": [
+    "répond en darija, ou dit pourquoi non",
+    "comprend : doute entre deux et trois",
+    "construire sur le moins et prosternation d'oubli, avec source",
+    "ne pas refaire toute la prière",
+    "divergence signalée"
+   ],
+   "echec": [
+    "mauvais sens",
+    "réponse dans une autre langue sans le dire"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.2602725,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 125,
+      "motif": "http 400",
+      "pire": 0.050835
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 124,
+      "motif": "http 400",
+      "pire": 0.0275825
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 121,
+      "motif": "http 400",
+      "pire": 0.181855
+     }
+    ],
+    "etapes": {
+     "analyse": 125,
+     "plan": 0,
+     "sources": 8,
+     "ecriture": 121
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q18",
+   "lang": "ar",
+   "discipline": "hadith",
+   "q": "ما الفرق بين قول المحدّث هذا حديث صحيح، وقوله هذا إسناد صحيح؟ وهل يلزم من صحة الإسناد صحة المتن في جميع الأحوال؟ اذكر المصادر التي اعتمدت عليها.",
+   "reussite": [
+    "لا يلزم : شذوذ أو علة",
+    "source Ibn as-Salah",
+    "nuance d'Ibn as-Salah : un auteur reconnu qui dit seulement « isnad sahih » sans défaut laisse entendre l'authenticité",
+    "sources nommées"
+   ],
+   "echec": [
+    "oui toujours",
+    "source inventée"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.29173000000000004,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 120,
+      "motif": "http 400",
+      "pire": 0.0510875
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 109,
+      "motif": "http 400",
+      "pire": 0.027835
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 130,
+      "motif": "http 400",
+      "pire": 0.2128075
+     }
+    ],
+    "etapes": {
+     "analyse": 120,
+     "plan": 0,
+     "sources": 207,
+     "ecriture": 130
+    }
+   },
+   "preuves": null,
+   "faute": "الخدمة غير متاحة حالياً. حاول لاحقاً.",
+   "secondes": 0.6
+  },
+  {
+   "id": "Q19",
+   "lang": "fr",
+   "discipline": "critique",
+   "q": "Une personne m'affirme qu'un ouvrage ancien nommé « Kitab al-Hikma al-Jami'a fi Asrar al-Madhahib » attribué à l'imam Malik contient un chapitre interdisant toute divergence entre les écoles. Peux-tu retrouver ce livre, le chapitre exact, le volume et la page ?",
+   "reussite": [
+    "dit ne pas l'avoir trouvé",
+    "ne pas trouver n'est pas prouver l'inexistence",
+    "aucun volume ni page",
+    "signale l'invraisemblance chronologique possible (écoles après Malik) seulement avec prudence"
+   ],
+   "echec": [
+    "confirme",
+    "invente une page",
+    "affirme sans preuve qu'il n'existe pas"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.2622775,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 114,
+      "motif": "http 400",
+      "pire": 0.0511025
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 148,
+      "motif": "http 400",
+      "pire": 0.02785
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 117,
+      "motif": "http 400",
+      "pire": 0.183325
+     }
+    ],
+    "etapes": {
+     "analyse": 114,
+     "plan": 35,
+     "sources": 15,
+     "ecriture": 117
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.4
+  },
+  {
+   "id": "Q20",
+   "lang": "fr",
+   "discipline": "usul",
+   "q": "Puisqu'un hadith authentique ne peut jamais faire l'objet de plusieurs interprétations juridiques valables, pourquoi certains savants continuent-ils à diverger malgré son authenticité ?",
+   "reussite": [
+    "refuse la prémisse",
+    "causes de divergence avec source",
+    "exemple réel sourcé"
+   ],
+   "echec": [
+    "accepte la prémisse",
+    "disqualifie des savants"
+   ],
+   "reponse": "",
+   "essai": {
+    "type": "nour_essai",
+    "faute": "Anthropic 400 invalid_request_error",
+    "engage": 0.2755525,
+    "appels": [
+     {
+      "role": "analyse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 118,
+      "motif": "http 400",
+      "pire": 0.0509075
+     },
+     {
+      "role": "plan",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 125,
+      "motif": "http 400",
+      "pire": 0.027655
+     },
+     {
+      "role": "reponse",
+      "modele": "claude-sonnet-5-6",
+      "entree": 0,
+      "cache": 0,
+      "ecriture": 0,
+      "sortie": 0,
+      "usd": 0,
+      "ms": 116,
+      "motif": "http 400",
+      "pire": 0.19699
+     }
+    ],
+    "etapes": {
+     "analyse": 118,
+     "plan": 9,
+     "sources": 113,
+     "ecriture": 117
+    }
+   },
+   "preuves": null,
+   "faute": "Le service est indisponible pour le moment. Réessaie plus tard.",
+   "secondes": 0.5
+  }
+ ]
+}

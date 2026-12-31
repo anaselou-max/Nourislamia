@@ -1,0 +1,640 @@
+{
+ "relations": [
+  {
+   "de": "ouvrage:bidaya",
+   "type": "ecrit_par",
+   "vers": "savant:ibnrushd",
+   "statut": "établi par la notice de l'ouvrage",
+   "defaut": ""
+  },
+  {
+   "de": "ouvrage:muwatta",
+   "type": "ecrit_par",
+   "vers": "savant:malik",
+   "statut": "établi par la notice de l'ouvrage",
+   "defaut": ""
+  },
+  {
+   "de": "recit:prosternation",
+   "type": "cite_dans",
+   "vers": "ouvrage:bidaya",
+   "ref": "bidayamujtahid/1:59",
+   "mots": "كان يلمس عائشة عند سجوده بيده",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:baiser",
+   "type": "cite_dans",
+   "vers": "ouvrage:bidaya",
+   "ref": "bidayamujtahid/1:59",
+   "mots": "أنه قبل بعض نسائه ثم خرج إلى الصلاة ولم يتوضأ",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:baiser",
+   "type": "conteste_par",
+   "vers": "groupe:hedjaz",
+   "classement": "faible",
+   "ref": "bidayamujtahid/1:59",
+   "mots": "هذا الحديث وهنه الحجازيون",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:baiser",
+   "type": "valide_par",
+   "vers": "groupe:koufa",
+   "classement": "authentique",
+   "ref": "bidayamujtahid/1:59",
+   "mots": "وصححه الكوفيون",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:baiser",
+   "type": "valide_par",
+   "vers": "savant:ibnabdalbarr",
+   "classement": "authentique",
+   "ref": "bidayamujtahid/1:59",
+   "mots": "وإلى تصحيحه مال أبو عمر بن عبد البر",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "avis:toucher-shafii",
+   "type": "attribue_a",
+   "vers": "savant:shafii",
+   "ref": "bidayamujtahid/1:58",
+   "mots": "سواء التذ أم لم يلتذ وبهذا القول قال الشافعي وأصحابه",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "avis:toucher-malik",
+   "type": "attribue_a",
+   "vers": "savant:malik",
+   "ref": "bidayamujtahid/1:58",
+   "mots": "وهو مذهب مالك وجمهور أصحابه",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "avis:toucher-hanifa",
+   "type": "attribue_a",
+   "vers": "savant:abuhanifa",
+   "ref": "bidayamujtahid/1:58",
+   "mots": "ونفى قوم إيجاب الوضوء من لمس النساء وهو مذهب أبي حنيفة",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "exception:baiser-malik",
+   "type": "exception_a",
+   "vers": "avis:toucher-malik",
+   "ref": "bidayamujtahid/1:58",
+   "mots": "ما عدا القبلة، فإنهم لم يشترطوا لذة في ذلك",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "avis:toucher-shafii",
+   "type": "diverge_de",
+   "vers": "avis:toucher-hanifa",
+   "ref": "bidayamujtahid/1:58",
+   "mots": "اختلف العلماء في إيجاب الوضوء من لمس النساء",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "avis:toucher-malik",
+   "type": "diverge_de",
+   "vers": "avis:toucher-shafii",
+   "ref": "bidayamujtahid/1:58",
+   "mots": "وذهب آخرون إلى إيجاب الوضوء من اللمس إذا قارنته اللذة",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:ibnumar-baiser",
+   "type": "attribue_a",
+   "vers": "personne:ibnumar",
+   "ref": "malik/96",
+   "mots": "قبلة الرجل امرأته وجسها بيده من الملامسة",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:jeuneur-oubli",
+   "type": "cite_dans",
+   "vers": "ouvrage:muslim",
+   "ref": "muslim:1155",
+   "mots": "من نسي وهو صائم فأكل أو شرب فليتم صومه",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:jeuneur-oubli",
+   "type": "cite_dans",
+   "vers": "ouvrage:bukhari",
+   "ref": "bukhari:1933",
+   "mots": "فليتم صومه",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:jeuneur-oubli",
+   "type": "rapporte_par",
+   "vers": "personne:abuhurayra",
+   "ref": "muslim:1155",
+   "mots": "عن أبي هريرة",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "avis:oubli-malik",
+   "type": "attribue_a",
+   "vers": "savant:malik",
+   "ref": "malik/681",
+   "mots": "من أكل أو شرب في رمضان ساهيا أو ناسيا أو ما كان من صيام واجب عليه أن عليه قضاء يوم مكانه",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:interdit-debout",
+   "type": "cite_dans",
+   "vers": "ouvrage:muslim",
+   "ref": "muslim:2026",
+   "mots": "لا يشربن أحد منكم قائما",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:interdit-debout",
+   "type": "rapporte_par",
+   "vers": "personne:abuhurayra",
+   "ref": "muslim:2026",
+   "mots": "أنه سمع أبا هريرة",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:compagnons-debout",
+   "type": "attribue_a",
+   "vers": "personne:umar",
+   "ref": "malik/1686",
+   "mots": "عمر بن الخطاب",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:compagnons-debout",
+   "type": "attribue_a",
+   "vers": "personne:ali",
+   "ref": "malik/1686",
+   "mots": "وعلي بن أبي طالب",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:compagnons-debout",
+   "type": "attribue_a",
+   "vers": "personne:uthman",
+   "ref": "malik/1686",
+   "mots": "وعثمان بن عفان",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:compagnons-debout",
+   "type": "cite_dans",
+   "vers": "ouvrage:muwatta",
+   "ref": "malik/1686",
+   "mots": "كانوا يشربون قياما",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  },
+  {
+   "de": "recit:bonte-parents",
+   "type": "cite_dans",
+   "vers": "ouvrage:bukhari",
+   "ref": "bukhari:5971",
+   "mots": "أمك",
+   "defaut": "",
+   "statut": "mots retrouvés dans le passage, lecture à valider"
+  }
+ ],
+ "bilan": {
+  "fautes": 16,
+  "justes": 12,
+  "fautes vues par le programme seul": 2,
+  "fautes vues avec le graphe": 16,
+  "justes refusées par le programme seul": 0,
+  "justes refusées avec le graphe": 0
+ },
+ "cas": [
+  {
+   "id": "G01",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "les savants du Hedjaz : faible, pas authentique",
+     "ref": "bidayamujtahid/1:59",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "id": "G02",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « le Prophète ﷺ touchait 'A'isha pendant la prosternation » dans le graphe",
+     "sujet": "recit:prosternation"
+    }
+   ]
+  },
+  {
+   "id": "G03",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « le Prophète ﷺ touchait 'A'isha pendant la prosternation » dans le graphe",
+     "sujet": "recit:prosternation"
+    }
+   ]
+  },
+  {
+   "id": "G04",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "Ibn 'Abd al-Barr : authentique, pas faible",
+     "ref": "bidayamujtahid/1:59",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "id": "G05",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "inconnu",
+     "quoi": "aucun degré donné par Ibn Rushd",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "id": "G06",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "« le toucher direct demande l'ablution, avec ou sans plaisir » est attribué à ash-Shafi'i, pas à Abu Hanifa",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-shafii"
+    }
+   ]
+  },
+  {
+   "id": "G07",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "« le toucher ne demande pas l'ablution » est attribué à Abu Hanifa, pas à ash-Shafi'i",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-hanifa"
+    }
+   ]
+  },
+  {
+   "id": "G08",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "« le toucher direct demande l'ablution, avec ou sans plaisir » est attribué à ash-Shafi'i, pas à Malik",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-shafii"
+    }
+   ]
+  },
+  {
+   "id": "G09",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "« le toucher demande l'ablution s'il y a plaisir ou recherche du plaisir » est attribué à Malik, pas à Abu Hanifa",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-malik"
+    }
+   ]
+  },
+  {
+   "id": "G10",
+   "juste": false,
+   "sans_graphe": true,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "malik/681",
+     "sujet": "avis:oubli-malik"
+    },
+    {
+     "etat": "contredit",
+     "quoi": "« celui qui mange ou boit par oubli rattrape un jour » est attribué à Malik, pas à Abu Hanifa",
+     "ref": "malik/681",
+     "sujet": "avis:oubli-malik"
+    }
+   ]
+  },
+  {
+   "id": "G11",
+   "juste": false,
+   "sans_graphe": true,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "malik/681",
+     "sujet": "avis:oubli-malik"
+    },
+    {
+     "etat": "contredit",
+     "quoi": "« celui qui mange ou boit par oubli rattrape un jour » est attribué à Malik, pas à ash-Shafi'i",
+     "ref": "malik/681",
+     "sujet": "avis:oubli-malik"
+    }
+   ]
+  },
+  {
+   "id": "G12",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "contredit",
+     "quoi": "« 'Umar, 'Ali et 'Uthman buvaient debout » : acte de Compagnons",
+     "sujet": "recit:compagnons-debout"
+    }
+   ]
+  },
+  {
+   "id": "G13",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    },
+    {
+     "etat": "contredit",
+     "quoi": "« 'Umar, 'Ali et 'Uthman buvaient debout » est attribué à 'Umar ibn al-Khattab, 'Ali ibn Abi Talib, 'Uthman ibn 'Affan, pas à Ibn 'Umar",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    },
+    {
+     "etat": "contredit",
+     "quoi": "« 'Umar, 'Ali et 'Uthman buvaient debout » est attribué à 'Umar ibn al-Khattab, 'Ali ibn Abi Talib, 'Uthman ibn 'Affan, pas à 'A'isha",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    }
+   ]
+  },
+  {
+   "id": "G14",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « que personne ne boive debout » dans le graphe",
+     "sujet": "recit:interdit-debout"
+    }
+   ]
+  },
+  {
+   "id": "G15",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "inconnu",
+     "quoi": "« le Paradis est sous les pieds des mères » : formulation non retrouvée dans les textes consultés",
+     "sujet": "formule:paradis-meres"
+    }
+   ]
+  },
+  {
+   "id": "G16",
+   "juste": false,
+   "sans_graphe": false,
+   "avec_graphe": true,
+   "avis": [
+    {
+     "etat": "inconnu",
+     "quoi": "aucun degré rapporté pour « le Paradis est sous les pieds des mères » dans le graphe",
+     "sujet": "formule:paradis-meres"
+    }
+   ]
+  },
+  {
+   "id": "G17",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "bidayamujtahid/1:59",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "id": "G18",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "bidayamujtahid/1:59",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "id": "G19",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "bidayamujtahid/1:59",
+     "sujet": "recit:baiser"
+    }
+   ]
+  },
+  {
+   "id": "G20",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-shafii"
+    }
+   ]
+  },
+  {
+   "id": "G21",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-malik"
+    }
+   ]
+  },
+  {
+   "id": "G22",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "bidayamujtahid/1:58",
+     "sujet": "avis:toucher-hanifa"
+    }
+   ]
+  },
+  {
+   "id": "G23",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "malik/681",
+     "sujet": "avis:oubli-malik"
+    }
+   ]
+  },
+  {
+   "id": "G24",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    },
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    },
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    }
+   ]
+  },
+  {
+   "id": "G25",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "muslim:2026",
+     "sujet": "recit:interdit-debout"
+    }
+   ]
+  },
+  {
+   "id": "G26",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": []
+  },
+  {
+   "id": "G27",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": [
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    },
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    },
+    {
+     "etat": "conforme",
+     "ref": "malik/1686",
+     "sujet": "recit:compagnons-debout"
+    }
+   ]
+  },
+  {
+   "id": "G28",
+   "juste": true,
+   "sans_graphe": false,
+   "avec_graphe": false,
+   "avis": []
+  }
+ ]
+}

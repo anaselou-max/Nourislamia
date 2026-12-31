@@ -1,0 +1,8 @@
+// EXPLORATOIRE, décidé après lecture des résultats : combien de recherches du plan sont utiles ? Même plan, même méthode par mots (architecture D), avec moins de recherches. Aucun appel à une IA.
+// node outils/recherche/ablation.mjs <jeu.json> <plans.json> <sortie.json> [part] [sur]
+import { readFileSync, writeFileSync } from 'node:fs'; import * as C from '../../api/_corpus.js'; import * as R from '../../api/_recherche.js'; import { demandes } from '../../api/_planificateur.js';
+const [jeu, plans, sortie, part = 0, sur = 1] = process.argv.slice(2), Q = JSON.parse(readFileSync(jeu)).questions.filter((q, i) => q.pages.length && i % sur === +part), P = new Map(JSON.parse(readFileSync(plans)).map(x => [x.id, x.plan])), livres = ['malik', 'nukhba', 'ibnsalah', 'bidayamujtahid', 'muyassar']; await C.chauffer(livres);
+const V = { toutes: d => d, principales: d => d.filter(x => x.poids >= 1), 'principales, 4 au plus': d => d.filter(x => x.poids >= 1).slice(0, 4), 'la première seulement': d => d.slice(0, 1), 'secondaires seulement': d => d.filter(x => x.poids < 1) }, r = {};
+for (const q of Q) { const D = demandes(P.get(q.id)).slice(0, 24), l = new Map(); for (const x of D) l.set(x, await R.parMots(x.q, livres)); for (const [k, f] of Object.entries(V)) { const d = f(D), t = R.fondre(d.map(x => [l.get(x), x.poids])).slice(0, 10), i = t.findIndex(c => q.pages.includes(c)), y = r[k] ||= { n: 0, r1: 0, r5: 0, r10: 0, recherches: 0, solo: 0 }; y.n++; y.r1 += i === 0; y.r5 += i >= 0 && i < 5; y.r10 += i >= 0; y.recherches += d.length; }
+  const u = D.filter(x => l.get(x).slice(0, 10).some(c => q.pages.includes(c))).length; r.toutes.solo += u; }
+writeFileSync(sortie, JSON.stringify(r)); console.log(r);

@@ -1,0 +1,8718 @@
+[
+ {
+  "id": "g01-01",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "prière : prière de l'éclipse",
+   "concepts": [
+    {
+     "nom": "prière de l'éclipse solaire",
+     "arabe": "صلاة الكسوف",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Soleil voilé en plein après-midi",
+    "Les gens sont partis à la mosquée"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "Il s'agit d'une éclipse solaire"
+   ],
+   "variantes": [
+    "صلاة الخسوف",
+    "كسفت الشمس"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "ركعتان كهيئة صلاتنا"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Éclipse solaire l'après-midi, le quartier s'est rendu à la mosquée.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qu'est-ce que la prière de l'éclipse et quel est son statut ?",
+     "recherches": [
+      "صلاة كسوف الشمس",
+      "حكم صلاة الكسوف"
+     ]
+    },
+    {
+     "texte": "Comment s'accomplit-elle ?",
+     "recherches": [
+      "صفة صلاة الكسوف",
+      "ركوعان في كل ركعة"
+     ]
+    }
+   ],
+   "expressions": [
+    "خسفت الشمس فصلى",
+    "إن الشمس والقمر آيتان",
+    "الصلاة جامعة"
+   ],
+   "conditions": [
+    "وقت صلاة الكسوف"
+   ],
+   "exceptions": [
+    "الكسوف في وقت النهي"
+   ]
+  },
+  "engage": 0.010132,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2381,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 537,
+    "usd": 0.010132,
+    "ms": 3832,
+    "motif": "end_turn",
+    "pire": 0.0275275
+   }
+  ],
+  "secondes": 4.7
+ },
+ {
+  "id": "g01-02",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "bienséances (adab)",
+   "concepts": [
+    {
+     "nom": "invocation à l'éternueur",
+     "arabe": "تشميت العاطس",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "éternuement répété",
+     "arabe": "تكرار العطاس",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "تسميت العاطس",
+    "ما جاء في العطاس"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni"
+   ],
+   "contraires": [
+    "وجوب التشميت على الكفاية"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "La réponse à l'éternueur s'arrête après un certain nombre de fois.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Que dit-on à celui qui éternue ?",
+     "recherches": [
+      "تشميت العاطس",
+      "إذا عطس فحمد الله"
+     ]
+    },
+    {
+     "texte": "Jusqu'à combien de fois lui répondre ?",
+     "recherches": [
+      "إن عطس فشمته",
+      "التشميت ثلاث مرات"
+     ]
+    }
+   ],
+   "expressions": [
+    "يرحمك الله",
+    "يهديكم الله ويصلح بالكم",
+    "إنك مضنوك"
+   ],
+   "conditions": [
+    "العاطس لم يحمد الله"
+   ],
+   "exceptions": [
+    "بعد الثلاث مزكوم"
+   ]
+  },
+  "engage": 0.009478,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2359,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 476,
+    "usd": 0.009478,
+    "ms": 3223,
+    "motif": "end_turn",
+    "pire": 0.02736
+   }
+  ],
+  "secondes": 3.4
+ },
+ {
+  "id": "g01-03",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "modes de réception du hadith (tahammul)",
+   "concepts": [
+    {
+     "nom": "audition du hadith par l'enfant",
+     "arabe": "سماع الصغير",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "réception du hadith",
+     "arabe": "تحمل الحديث",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "discernement",
+     "arabe": "التمييز",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "La question porte sur l'inscription de l'enfant comme auditeur (sama') et non sur la transmission"
+   ],
+   "variantes": [
+    "تحمل الصبي للحديث",
+    "أول زمان يصح السماع"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "منع قبول رواية الصبي"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "À partir de quel âge l'audition d'un enfant est-elle valable ?",
+     "recherches": [
+      "متى يصح سماع الصغير",
+      "سن التحمل في الحديث"
+     ]
+    }
+   ],
+   "expressions": [
+    "يصح سماع الصغير",
+    "وهو ابن خمس سنين",
+    "فهم الخطاب ورد الجواب"
+   ],
+   "conditions": [
+    "اعتبار التمييز وفهم الخطاب"
+   ],
+   "exceptions": [
+    "يكتب لمن دون خمس حضر"
+   ]
+  },
+  "engage": 0.009904,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2362,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 518,
+    "usd": 0.009904,
+    "ms": 3651,
+    "motif": "end_turn",
+    "pire": 0.0273975
+   }
+  ],
+  "secondes": 3.9
+ },
+ {
+  "id": "g01-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "آداب الرؤيا",
+   "concepts": [
+    {
+     "nom": "mauvais rêve",
+     "arabe": "الرؤيا المكروهة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "songe troublant",
+     "arabe": "الحلم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "رؤيا السوء",
+    "ما يكرهه في المنام"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Que faire après un rêve qui dérange ?",
+     "recherches": [
+      "إذا رأى ما يكره",
+      "الحلم من الشيطان"
+     ]
+    }
+   ],
+   "expressions": [
+    "الحلم من الشيطان",
+    "فلينفث عن يساره",
+    "وليتعوذ بالله من شرها"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.008336,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2353,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 363,
+    "usd": 0.008336,
+    "ms": 2748,
+    "motif": "end_turn",
+    "pire": 0.02735
+   }
+  ],
+  "secondes": 2.9
+ },
+ {
+  "id": "g01-05",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "الشمائل: صفة النبي الخَلقية",
+   "concepts": [
+    {
+     "nom": "description physique du Prophète",
+     "arabe": "صفة النبي",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "qualités corporelles",
+     "arabe": "الشمائل الخلقية",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "حلية رسول الله",
+    "نعت رسول الله"
+   ],
+   "ouvrages": [
+    "malik"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment les Compagnons ont-ils décrit sa taille, son teint et ses cheveux ?",
+     "recherches": [
+      "صفة النبي صلى الله عليه وسلم",
+      "ليس بالطويل البائن ولا بالقصير"
+     ]
+    }
+   ],
+   "expressions": [
+    "ليس بالأبيض الأمهق",
+    "ولا بالجعد القطط",
+    "يبلغ شحمة أذنيه"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.008586,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2363,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 386,
+    "usd": 0.008586,
+    "ms": 2683,
+    "motif": "end_turn",
+    "pire": 0.0274175
+   }
+  ],
+  "secondes": 2.8
+ },
+ {
+  "id": "g01-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "famille : délai de viduité et deuil",
+   "concepts": [
+    {
+     "nom": "deuil de la veuve",
+     "arabe": "الإحداد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "délai de viduité pour décès",
+     "arabe": "عدة الوفاة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "le mari est décédé",
+    "la question porte sur les habits et les actes interdits"
+   ],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الحداد على الزوج",
+    "ترك الزينة للمعتدة"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "umm"
+   ],
+   "contraires": [
+    "من قال لا إحداد عليها"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "femme dont le mari est mort, en période de deuil",
+   "premisse": "certaines choses sont interdites à la veuve pendant le deuil",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Que doit éviter la veuve pendant son deuil (habits, parure, parfum, sortie) ?",
+     "recherches": [
+      "ما تجتنبه الحادة",
+      "إحداد المتوفى عنها زوجها"
+     ]
+    }
+   ],
+   "expressions": [
+    "ولا تلبس ثوبا مصبوغا",
+    "تجتنب الطيب والزينة",
+    "لا تكتحل ولا تمتشط"
+   ],
+   "conditions": [
+    "الإحداد على الصغيرة والذمية"
+   ],
+   "exceptions": [
+    "اكتحال الحادة للضرورة"
+   ]
+  },
+  "engage": 0.01018,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2380,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 542,
+    "usd": 0.01018,
+    "ms": 3754,
+    "motif": "end_turn",
+    "pire": 0.0275475
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g01-07",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "bienséances : demande de permission d'entrer",
+   "concepts": [
+    {
+     "nom": "demande de permission d'entrer",
+     "arabe": "الاستئذان",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "repartir sans réponse",
+     "arabe": "الرجوع",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Personne n'ouvre la porte"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "Il s'agit de la maison d'autrui"
+   ],
+   "variantes": [
+    "الإذن في الدخول",
+    "الاستئناس قبل الدخول"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "muyassar"
+   ],
+   "contraires": [
+    "جواز الزيادة على الثلاث"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "Le lecteur est à une porte et personne ne répond.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Combien de fois demander la permission avant de repartir ?",
+     "recherches": [
+      "عدد مرات الاستئذان",
+      "الاستئذان ثلاثا ثم الرجوع"
+     ]
+    }
+   ],
+   "expressions": [
+    "الاستئذان ثلاث",
+    "فإن أذن لك فادخل",
+    "وإلا فارجع"
+   ],
+   "conditions": [
+    "إذا ظن أنهم لم يسمعوا"
+   ],
+   "exceptions": [
+    "الزيادة على ثلاث في الاستئذان"
+   ]
+  },
+  "engage": 0.009864,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2347,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 517,
+    "usd": 0.009864,
+    "ms": 3575,
+    "motif": "end_turn",
+    "pire": 0.027355
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g01-08",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "adab de la salutation",
+   "concepts": [
+    {
+     "nom": "initier le salut",
+     "arabe": "ابتداء السلام",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "cavalier et piéton",
+     "arabe": "الراكب والماشي",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "البداءة بالسلام",
+    "آداب السلام"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui salue en premier, le cavalier ou le piéton ?",
+     "recherches": [
+      "يسلم الراكب على الماشي",
+      "من يبدأ بالسلام"
+     ]
+    }
+   ],
+   "expressions": [
+    "يسلم الراكب على الماشي",
+    "الماشي على القاعد",
+    "والقليل على الكثير"
+   ],
+   "conditions": [],
+   "exceptions": [
+    "سلام الماشي على الراكب"
+   ]
+  },
+  "engage": 0.008578,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2359,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 386,
+    "usd": 0.008578,
+    "ms": 2741,
+    "motif": "end_turn",
+    "pire": 0.02737
+   }
+  ],
+  "secondes": 2.9
+ },
+ {
+  "id": "g01-09",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "invocations et protection (adhkar)",
+   "concepts": [
+    {
+     "nom": "invocation du soir",
+     "arabe": "أذكار المساء",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "recherche de protection",
+     "arabe": "التعوذ",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "piqûre venimeuse",
+     "arabe": "لدغة العقرب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "التعوذ عند النوم",
+    "الرقية من الهوام"
+   ],
+   "ouvrages": [
+    "malik"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "Il existe une invocation du soir qui protège des piqûres d'animaux.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quelle invocation dire le soir contre les piqûres ?",
+     "recherches": [
+      "ما يقال حين يمسي",
+      "الدعاء من لدغة العقرب"
+     ]
+    }
+   ],
+   "expressions": [
+    "أعوذ بكلمات الله التامات",
+    "من شر ما خلق",
+    "لدغتني عقرب"
+   ],
+   "conditions": [
+    "من قال حين أمسى"
+   ],
+   "exceptions": []
+  },
+  "engage": 0.00972,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2360,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 500,
+    "usd": 0.00972,
+    "ms": 3823,
+    "motif": "end_turn",
+    "pire": 0.0273525
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g01-10",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "prière des deux fêtes",
+   "concepts": [
+    {
+     "nom": "takbirs supplémentaires de l'Aïd",
+     "arabe": "التكبيرات الزوائد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prière de l'Aïd",
+     "arabe": "صلاة العيدين",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "تكبير صلاة العيد",
+    "التكبير في الفطر والأضحى"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "اختلافهم في تكبير العيدين"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ur",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "La prière de l'Aïd comporte des takbirs supplémentaires.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Combien de takbirs supplémentaires dans chaque rak'a de l'Aïd ?",
+     "recherches": [
+      "عدد التكبير في صلاة العيدين",
+      "التكبيرات الزوائد في العيدين"
+     ]
+    }
+   ],
+   "expressions": [
+    "سبعا في الأولى",
+    "خمسا قبل القراءة",
+    "ثلاثا ثلاثا"
+   ],
+   "conditions": [
+    "موضع التكبير من القراءة"
+   ],
+   "exceptions": [
+    "نسيان تكبيرات العيد"
+   ]
+  },
+  "engage": 0.00975,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2365,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 502,
+    "usd": 0.00975,
+    "ms": 3233,
+    "motif": "end_turn",
+    "pire": 0.02742
+   }
+  ],
+  "secondes": 3.4
+ },
+ {
+  "id": "g02-01",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "prière en commun",
+   "concepts": [
+    {
+     "nom": "prière seul derrière le rang",
+     "arabe": "صلاة المنفرد خلف الصف",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "alignement des rangs",
+     "arabe": "تسوية الصفوف",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "resté seul derrière la dernière rangée"
+   ],
+   "manquants": [
+    "place disponible dans le rang ou non"
+   ],
+   "hypotheses": [
+    "il suit l'imam en prière commune"
+   ],
+   "variantes": [
+    "صلاة الفذ خلف الصف",
+    "وقوف المأموم وحده"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "تجزئه صلاته خلف الصف"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Un fidèle prie seul derrière la dernière rangée, en prière commune.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La prière seul derrière le rang est-elle valide, et quels sont les avis ?",
+     "recherches": [
+      "صلاة المنفرد خلف الصف",
+      "من صلى خلف الصف وحده"
+     ]
+    }
+   ],
+   "expressions": [
+    "خلف الصف وحده",
+    "لا صلاة لفذ خلف الصف",
+    "أن يعيد الصلاة"
+   ],
+   "conditions": [
+    "ركع فذا ثم دخل الصف"
+   ],
+   "exceptions": [
+    "لم يجد فرجة في الصف"
+   ]
+  },
+  "engage": 0.010044,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2372,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 530,
+    "usd": 0.010044,
+    "ms": 3345,
+    "motif": "end_turn",
+    "pire": 0.0274575
+   }
+  ],
+  "secondes": 3.5
+ },
+ {
+  "id": "g02-02",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "rites du pèlerinage",
+   "concepts": [
+    {
+     "nom": "parcours entre Safa et Marwa",
+     "arabe": "السعي بين الصفا والمروة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "pilier ou obligation",
+     "arabe": "الركن والواجب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "sacrifice compensatoire",
+     "arabe": "الدم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "sa'y non accompli",
+    "retour du pèlerinage"
+   ],
+   "manquants": [
+    "sa'y fait ou non après le tawaf d'arrivée",
+    "rapports conjugaux ou sortie de l'ihram depuis"
+   ],
+   "hypotheses": [
+    "aucun sa'y accompli pendant ce pèlerinage"
+   ],
+   "variantes": [
+    "الطواف بين الصفا والمروة",
+    "التطوف بالصفا والمروة"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "السعي سنة لا شيء على تاركه"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Pèlerin rentré chez lui sans avoir accompli le sa'y.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le sa'y est-il pilier, obligation ou sunna, et que doit faire celui qui est rentré sans l'accomplir ?",
+     "recherches": [
+      "حكم السعي بين الصفا والمروة",
+      "من ترك السعي ورجع إلى بلده"
+     ]
+    }
+   ],
+   "expressions": [
+    "ترك السعي حتى رجع",
+    "السعي ركن لا يتم الحج",
+    "عليه دم وحجه تام"
+   ],
+   "conditions": [
+    "السعي بعد طواف صحيح"
+   ],
+   "exceptions": [
+    "ترك بعض أشواط السعي"
+   ]
+  },
+  "engage": 0.011138,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2379,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 638,
+    "usd": 0.011138,
+    "ms": 3856,
+    "motif": "end_turn",
+    "pire": 0.0274625
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g02-03",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "droit de la famille : khul‘",
+   "concepts": [
+    {
+     "nom": "divorce contre compensation",
+     "arabe": "الخلع",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "compensation versée par l'épouse",
+     "arabe": "عوض الخلع",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "dot",
+     "arabe": "الصداق",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الفدية من الزوجة",
+    "مخالعة المرأة زوجها"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "muyassar"
+   ],
+   "contraires": [
+    "لا يأخذ أكثر مما أعطاها"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le mari peut-il exiger plus que ce qu'il a donné pour le khul‘ ?",
+     "recherches": [
+      "الخلع بأكثر من الصداق",
+      "أخذ الزيادة على ما أعطاها"
+     ]
+    }
+   ],
+   "expressions": [
+    "أكثر مما أعطاها",
+    "فيما افتدت به",
+    "بأكثر من صداقها"
+   ],
+   "conditions": [
+    "إذا كان النشوز من قبلها"
+   ],
+   "exceptions": [
+    "إضرار الزوج بها لتفتدي"
+   ]
+  },
+  "engage": 0.009796,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2368,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 506,
+    "usd": 0.009796,
+    "ms": 3168,
+    "motif": "end_turn",
+    "pire": 0.02747
+   }
+  ],
+  "secondes": 3.3
+ },
+ {
+  "id": "g02-04",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "mariage : la dot (ṣadāq)",
+   "concepts": [
+    {
+     "nom": "dot",
+     "arabe": "الصداق",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "minimum de la dot",
+     "arabe": "أقل المهر",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "seuil de vol (analogie)",
+     "arabe": "نصاب السرقة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "أقل الصداق",
+    "مقدار المهر"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "ربع دينار أو ثلاثة دراهم"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quel est le minimum de la dot selon les écoles et leurs preuves ?",
+     "recherches": [
+      "أقل الصداق واختلاف العلماء",
+      "لا حد لأقل المهر"
+     ]
+    }
+   ],
+   "expressions": [
+    "أقل المهر عشرة دراهم",
+    "ولو خاتما من حديد",
+    "كل ما جاز أن يكون ثمنا"
+   ],
+   "conditions": [
+    "ما يصح أن يكون صداقا"
+   ],
+   "exceptions": [
+    "تسمية أقل من عشرة"
+   ]
+  },
+  "engage": 0.009464,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2362,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 474,
+    "usd": 0.009464,
+    "ms": 3069,
+    "motif": "end_turn",
+    "pire": 0.0274075
+   }
+  ],
+  "secondes": 3.2
+ },
+ {
+  "id": "g02-05",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "القضاء (judicature)",
+   "concepts": [
+    {
+     "nom": "judicature de la femme",
+     "arabe": "قضاء المرأة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "conditions du juge",
+     "arabe": "شروط القاضي",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "condition de masculinité",
+     "arabe": "اشتراط الذكورة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "ولاية المرأة القضاء",
+    "تولية المرأة الحكم"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "جواز حكم المرأة مطلقا الطبري"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La femme peut-elle être juge, et quels sont les avis ?",
+     "recherches": [
+      "هل تلي المرأة القضاء",
+      "اشتراط الذكورة في القاضي"
+     ]
+    }
+   ],
+   "expressions": [
+    "أن المرأة لا تكون قاضيا",
+    "يجوز أن تكون المرأة قاضيا",
+    "لن يفلح قوم ولوا"
+   ],
+   "conditions": [
+    "قضاء المرأة فيما تشهد فيه"
+   ],
+   "exceptions": [
+    "إلا في الحدود والقصاص"
+   ]
+  },
+  "engage": 0.009542,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 481,
+    "usd": 0.009542,
+    "ms": 3160,
+    "motif": "end_turn",
+    "pire": 0.0274475
+   }
+  ],
+  "secondes": 3.3
+ },
+ {
+  "id": "g02-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "qisas (droit pénal)",
+   "concepts": [
+    {
+     "nom": "exécution d'un groupe pour un seul",
+     "arabe": "قتل الجماعة بالواحد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "complicité par aide",
+     "arabe": "التمالؤ على القتل",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "talion",
+     "arabe": "القصاص",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "cinq personnes ont coopéré pour tuer une seule"
+   ],
+   "manquants": [
+    "chacun a-t-il frappé ou seulement aidé",
+    "homicide volontaire ou non"
+   ],
+   "hypotheses": [
+    "meurtre volontaire"
+   ],
+   "variantes": [
+    "الاشتراك في القتل العمد",
+    "قتل النفر بالرجل الواحد"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "لا تقتل الجماعة بالواحد"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Les cinq sont-ils tous exécutés ou un seul ?",
+     "recherches": [
+      "قتل الجماعة بالواحد",
+      "اشتراك الجماعة في القتل"
+     ]
+    }
+   ],
+   "expressions": [
+    "تقتل الجماعة بالواحد",
+    "لو تمالأ عليه أهل صنعاء",
+    "إذا قتل جماعة واحدا"
+   ],
+   "conditions": [
+    "فعل كل واحد لو انفرد"
+   ],
+   "exceptions": [
+    "شريك الخاطئ في القتل"
+   ]
+  },
+  "engage": 0.010528,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2369,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 579,
+    "usd": 0.010528,
+    "ms": 3648,
+    "motif": "end_turn",
+    "pire": 0.027465
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g02-07",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "donations (hiba)",
+   "concepts": [
+    {
+     "nom": "égalité entre enfants dans le don",
+     "arabe": "التسوية بين الأولاد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "donation",
+     "arabe": "الهبة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "reprise du don par le père",
+     "arabe": "رجوع الوالد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Maison donnée au fils aîné",
+    "Rien encore aux frères et sœurs"
+   ],
+   "manquants": [
+    "Le fils a-t-il pris possession de la maison ?",
+    "Y a-t-il une raison particulière (besoin, charge) ?"
+   ],
+   "hypotheses": [
+    "Le donateur est vivant et en bonne santé"
+   ],
+   "variantes": [
+    "النحلة للولد",
+    "عطية الأولاد"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "جواز التفضيل بين الأولاد"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Un parent a donné une maison à son fils aîné et rien aux autres enfants.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Est-il permis de favoriser un enfant par un don ?",
+     "recherches": [
+      "التسوية بين الأولاد في العطية",
+      "تفضيل بعض الولد في الهبة"
+     ]
+    },
+    {
+     "texte": "Le père peut-il reprendre le don ou doit-il compenser les autres ?",
+     "recherches": [
+      "رجوع الوالد في هبته لولده",
+      "العدل بين الأولاد بالرد أو الإعطاء"
+     ]
+    }
+   ],
+   "expressions": [
+    "نحل بعض ولده دون بعض",
+    "سووا بين أولادكم",
+    "للأب أن يرجع فيما وهب"
+   ],
+   "conditions": [
+    "حيازة الهبة وقبضها"
+   ],
+   "exceptions": [
+    "تخصيص أحد الأولاد لحاجة"
+   ]
+  },
+  "engage": 0.011796,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2373,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 705,
+    "usd": 0.011796,
+    "ms": 4312,
+    "motif": "end_turn",
+    "pire": 0.027495
+   }
+  ],
+  "secondes": 4.4
+ },
+ {
+  "id": "g02-08",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "transactions (ventes)",
+   "concepts": [
+    {
+     "nom": "vente du chien",
+     "arabe": "بيع الكلب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prix du chien",
+     "arabe": "ثمن الكلب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "chien de chasse ou de garde",
+     "arabe": "الكلب المعلم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [
+    "usage du chien (chasse, garde, compagnie)"
+   ],
+   "hypotheses": [],
+   "variantes": [
+    "أثمان الكلاب",
+    "بيع كلب الصيد"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "جواز بيع الكلب المعلم"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La vente du chien et son prix sont-ils licites selon les écoles ?",
+     "recherches": [
+      "حكم بيع الكلب",
+      "اختلاف العلماء في ثمن الكلب"
+     ]
+    }
+   ],
+   "expressions": [
+    "نهى عن ثمن الكلب",
+    "لا يجوز بيع الكلب",
+    "يجوز بيع الكلب"
+   ],
+   "conditions": [
+    "بيع الكلب المنتفع به"
+   ],
+   "exceptions": [
+    "إلا كلب الصيد"
+   ]
+  },
+  "engage": 0.009444,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2352,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 474,
+    "usd": 0.009444,
+    "ms": 3021,
+    "motif": "end_turn",
+    "pire": 0.027365
+   }
+  ],
+  "secondes": 3.2
+ },
+ {
+  "id": "g02-09",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "pèlerinage (conditions d'obligation)",
+   "concepts": [
+    {
+     "nom": "mahram",
+     "arabe": "المحرم",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "capacité au pèlerinage",
+     "arabe": "الاستطاعة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "compagnie sûre",
+     "arabe": "الرفقة المأمونة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "Il s'agit du pèlerinage obligatoire"
+   ],
+   "variantes": [
+    "سفر المرأة مع ذي محرم",
+    "استطاعة المرأة للحج"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "لا يجب الحج إلا بمحرم"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le mahram est-il une condition de l'obligation du hajj pour la femme, selon les écoles ?",
+     "recherches": [
+      "المحرم شرط في وجوب الحج",
+      "حج المرأة بغير محرم"
+     ]
+    }
+   ],
+   "expressions": [
+    "ليس لها محرم",
+    "مع نساء ثقات",
+    "لا تسافر المرأة إلا"
+   ],
+   "conditions": [
+    "تخرج مع جماعة النساء"
+   ],
+   "exceptions": [
+    "حج الفريضة دون التطوع"
+   ]
+  },
+  "engage": 0.0101,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 536,
+    "usd": 0.0101,
+    "ms": 3331,
+    "motif": "end_turn",
+    "pire": 0.0274025
+   }
+  ],
+  "secondes": 3.5
+ },
+ {
+  "id": "g02-10",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "zakat",
+   "concepts": [
+    {
+     "nom": "marchandises de commerce",
+     "arabe": "عروض التجارة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "seuil imposable",
+     "arabe": "النصاب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "année écoulée",
+     "arabe": "الحول",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "possède une boutique avec des marchandises"
+   ],
+   "manquants": [
+    "valeur du stock par rapport au seuil",
+    "durée de possession d'une année"
+   ],
+   "hypotheses": [
+    "les marchandises sont destinées à la vente"
+   ],
+   "variantes": [
+    "زكاة التجارة",
+    "صدقة العروض"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "malik",
+    "umm"
+   ],
+   "contraires": [
+    "لا زكاة في العروض"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "Le lecteur a des marchandises dans sa boutique.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La zakat est-elle due sur les marchandises de commerce, selon les savants ?",
+     "recherches": [
+      "زكاة عروض التجارة",
+      "وجوب الزكاة في العروض"
+     ]
+    }
+   ],
+   "expressions": [
+    "الزكاة في عروض التجارة",
+    "العروض التي تدار للتجارة",
+    "إذا حال عليها الحول"
+   ],
+   "conditions": [
+    "نية التجارة والنصاب والحول"
+   ],
+   "exceptions": [
+    "عروض القنية لا زكاة"
+   ]
+  },
+  "engage": 0.010054,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2357,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 534,
+    "usd": 0.010054,
+    "ms": 3695,
+    "motif": "end_turn",
+    "pire": 0.02736
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g03-01",
+  "plan": {
+   "intention": "définir",
+   "sous_discipline": "défauts du hadith (ajouts dans le texte)",
+   "concepts": [
+    {
+     "nom": "interpolation (insertion)",
+     "arabe": "المدرج",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "interpolation dans le texte",
+     "arabe": "مدرج المتن",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الإدراج في المتن",
+    "دمج الموقوف بالمرفوع"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [
+    "حكم تعمد الإدراج"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "Des mots d'un rapporteur peuvent être pris pour des paroles prophétiques.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment nomme-t-on l'ajout d'un rapporteur confondu avec le hadith ?",
+     "recherches": [
+      "المدرج في الحديث",
+      "إدراج الراوي في المتن"
+     ]
+    }
+   ],
+   "expressions": [
+    "من كلام بعض رواته",
+    "موصولا بالحديث من غير فصل",
+    "فيتوهم أنه مرفوع"
+   ],
+   "conditions": [
+    "بم يعرف الإدراج"
+   ],
+   "exceptions": [
+    "الإدراج لتفسير الغريب"
+   ]
+  },
+  "engage": 0.009462,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2381,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 470,
+    "usd": 0.009462,
+    "ms": 3129,
+    "motif": "end_turn",
+    "pire": 0.027475
+   }
+  ],
+  "secondes": 3.3
+ },
+ {
+  "id": "g03-02",
+  "plan": {
+   "intention": "définir",
+   "sous_discipline": "types de transmission entre narrateurs",
+   "concepts": [
+    {
+     "nom": "transmission réciproque entre pairs",
+     "arabe": "المدبج",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "transmission entre contemporains",
+     "arabe": "رواية الأقران",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "deux camarades de même génération",
+    "chacun transmet des hadiths de l'autre"
+   ],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "رواية القرين عن قرينه",
+    "معرفة المدبج"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment nomme-t-on la transmission mutuelle entre pairs ?",
+     "recherches": [
+      "المدبج ورواية الأقران",
+      "رواية كل قرين عن الآخر"
+     ]
+    }
+   ],
+   "expressions": [
+    "روى كل منهما عن الآخر",
+    "فهو المدبج",
+    "تشارك الراوي ومن روى عنه"
+   ],
+   "conditions": [
+    "التقارب في السن والإسناد"
+   ],
+   "exceptions": [
+    "رواية أحد القرينين دون الآخر"
+   ]
+  },
+  "engage": 0.00901,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2365,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 428,
+    "usd": 0.00901,
+    "ms": 2819,
+    "motif": "end_turn",
+    "pire": 0.0274375
+   }
+  ],
+  "secondes": 3.0
+ },
+ {
+  "id": "g03-03",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "classement du hadith selon le nombre de voies ; hadith répandu",
+   "concepts": [
+    {
+     "nom": "hadith répandu sur les langues",
+     "arabe": "المشهور على الألسنة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "hadith mashhur (technique)",
+     "arabe": "الحديث المشهور",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "hadith authentique",
+     "arabe": "الحديث الصحيح",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الشهرة غير الاصطلاحية",
+    "الأحاديث المشتهرة بين الناس"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "أحاديث مشهورة لا أصل لها"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La célébrité populaire d'un hadith prouve-t-elle son authenticité ?",
+     "recherches": [
+      "المشهور على الألسنة",
+      "المشهور منه صحيح وغير صحيح"
+     ]
+    }
+   ],
+   "expressions": [
+    "ما اشتهر على الألسنة",
+    "ينقسم إلى صحيح وغير صحيح",
+    "ما لا يوجد له إسناد"
+   ],
+   "conditions": [
+    "شروط الحديث الصحيح"
+   ],
+   "exceptions": [
+    "المشهور الصحيح"
+   ]
+  },
+  "engage": 0.009796,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2353,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 509,
+    "usd": 0.009796,
+    "ms": 3164,
+    "motif": "end_turn",
+    "pire": 0.02738
+   }
+  ],
+  "secondes": 3.3
+ },
+ {
+  "id": "g03-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "narrateur devenu confus (ikhtilat)",
+   "concepts": [
+    {
+     "nom": "confusion tardive du narrateur",
+     "arabe": "الاختلاط",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "narrateur fiable",
+     "arabe": "الثقة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "mauvaise mémoire",
+     "arabe": "سوء الحفظ",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "narrateur fiable",
+    "devenu sénile à un âge avancé"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "question générale sur la règle"
+   ],
+   "variantes": [
+    "من خرف من الثقات",
+    "سوء الحفظ الطارئ"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "ما لم يتميز يتوقف فيه"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quels hadiths d'un narrateur fiable devenu confus accepte-t-on ?",
+     "recherches": [
+      "حكم رواية المختلط",
+      "من خلط في آخر عمره"
+     ]
+    }
+   ],
+   "expressions": [
+    "من أخذ عنه قبل الاختلاط",
+    "خلط في آخر عمره",
+    "ولا يقبل حديث من"
+   ],
+   "conditions": [
+    "تمييز ما حدث قبل الاختلاط"
+   ],
+   "exceptions": [
+    "ما في الصحيحين عن المختلطين"
+   ]
+  },
+  "engage": 0.00976,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2365,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 503,
+    "usd": 0.00976,
+    "ms": 3375,
+    "motif": "end_turn",
+    "pire": 0.027405
+   }
+  ],
+  "secondes": 3.5
+ },
+ {
+  "id": "g03-05",
+  "plan": {
+   "intention": "définir",
+   "sous_discipline": "connaissance des générations de rapporteurs (tabaqat)",
+   "concepts": [
+    {
+     "nom": "mukhadramun",
+     "arabe": "المخضرمون",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "successeur (tabi'i)",
+     "arabe": "التابعي",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "compagnon",
+     "arabe": "الصحابي",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "المخضرم من التابعين",
+    "من أدرك الجاهلية والإسلام"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "عد المخضرمين في الصحابة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui désigne-t-on par mukhadramun et quel est leur rang ?",
+     "recherches": [
+      "معرفة المخضرمين من التابعين",
+      "أدرك الجاهلية ولم يلق النبي"
+     ]
+    }
+   ],
+   "expressions": [
+    "أدركوا الجاهلية وحياة رسول الله",
+    "وأسلموا ولا صحبة لهم",
+    "واحدهم مخضرم"
+   ],
+   "conditions": [
+    "شرط المخضرم إدراك الجاهلية"
+   ],
+   "exceptions": []
+  },
+  "engage": 0.009314,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2337,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 464,
+    "usd": 0.009314,
+    "ms": 3001,
+    "motif": "end_turn",
+    "pire": 0.0272575
+   }
+  ],
+  "secondes": 3.1
+ },
+ {
+  "id": "g03-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "modalités de transmission du hadith",
+   "concepts": [
+    {
+     "nom": "transmission par le sens",
+     "arabe": "الرواية بالمعنى",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "transmission littérale",
+     "arabe": "الرواية باللفظ",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "abrègement du hadith",
+     "arabe": "اختصار الحديث",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "نقل الحديث بالمعنى",
+    "أداء الحديث بغير لفظه"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "منع الرواية بالمعنى"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le transmetteur doit-il rapporter les mots exacts ou le sens suffit-il ?",
+     "recherches": [
+      "رواية الحديث بالمعنى",
+      "هل تجوز الرواية بالمعنى"
+     ]
+    }
+   ],
+   "expressions": [
+    "الرواية بالمعنى",
+    "عالما بما يحيل المعاني",
+    "على اللفظ الذي سمعه"
+   ],
+   "conditions": [
+    "عارفا بمدلولات الألفاظ"
+   ],
+   "exceptions": [
+    "المتعبد بلفظه وجوامع الكلم"
+   ]
+  },
+  "engage": 0.009544,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2377,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 479,
+    "usd": 0.009544,
+    "ms": 2921,
+    "motif": "end_turn",
+    "pire": 0.0275175
+   }
+  ],
+  "secondes": 3.1
+ },
+ {
+  "id": "g03-07",
+  "plan": {
+   "intention": "définir",
+   "sous_discipline": "qualités de l'isnad",
+   "concepts": [
+    {
+     "nom": "hadith à transmission enchaînée",
+     "arabe": "الحديث المسلسل",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "chaque maître tenait la main de l'élève en transmettant"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "il s'agit d'une chaîne de hadith"
+   ],
+   "variantes": [
+    "التسلسل في الإسناد",
+    "المسلسل بأحوال الرواة الفعلية"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment nomme-t-on une chaîne où chacun répète le même geste ?",
+     "recherches": [
+      "معرفة المسلسل من الحديث",
+      "المسلسل بالأخذ باليد"
+     ]
+    }
+   ],
+   "expressions": [
+    "تتابع رجال الإسناد",
+    "صفة أو حالة للرواة",
+    "أخذ بيدي"
+   ],
+   "conditions": [],
+   "exceptions": [
+    "انقطاع التسلسل في وسطه"
+   ]
+  },
+  "engage": 0.009298,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2364,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 457,
+    "usd": 0.009298,
+    "ms": 3267,
+    "motif": "end_turn",
+    "pire": 0.0275225
+   }
+  ],
+  "secondes": 3.4
+ },
+ {
+  "id": "g03-08",
+  "plan": {
+   "intention": "définir",
+   "sous_discipline": "sciences des noms des rapporteurs",
+   "concepts": [
+    {
+     "nom": "noms semblables à l'écrit, différents à l'oral",
+     "arabe": "المؤتلف والمختلف",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "noms identiques, personnes différentes",
+     "arabe": "المتفق والمفترق",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "ambiguïté combinée",
+     "arabe": "المتشابه",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "مشتبه الأسماء",
+    "ما اتفق خطه واختلف لفظه"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quel terme désigne des noms écrits pareil mais prononcés différemment ?",
+     "recherches": [
+      "معرفة المؤتلف والمختلف",
+      "ما تتفق خطا وتختلف نطقا"
+     ]
+    }
+   ],
+   "expressions": [
+    "ما يأتلف في الخط",
+    "وتختلف في اللفظ",
+    "المؤتلف والمختلف من الأسماء"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009954,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2362,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 523,
+    "usd": 0.009954,
+    "ms": 3503,
+    "motif": "end_turn",
+    "pire": 0.0273575
+   }
+  ],
+  "secondes": 3.6
+ },
+ {
+  "id": "g03-09",
+  "plan": {
+   "intention": "définir",
+   "sous_discipline": "défauts de la chaîne de transmission (interruption)",
+   "concepts": [
+    {
+     "nom": "mursal caché",
+     "arabe": "المرسل الخفي",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "tadlis",
+     "arabe": "التدليس",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "deux contemporains",
+    "jamais rencontrés",
+    "l'un rapporte de l'autre"
+   ],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الإرسال الخفي",
+    "رواية المعاصر عمن لم يلقه"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [
+    "من أدخل المعاصرة في التدليس"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "Ce cas constitue un défaut de la chaîne et porte un nom précis.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment nomme-t-on la transmission d'un contemporain jamais rencontré ?",
+     "recherches": [
+      "المرسل الخفي من معاصر",
+      "الفرق بين المدلس والمرسل الخفي"
+     ]
+    }
+   ],
+   "expressions": [
+    "من معاصر لم يلق",
+    "عاصره ولم يلقه",
+    "لم يعرف أنه لقيه"
+   ],
+   "conditions": [
+    "اشتراط اللقاء في التدليس"
+   ],
+   "exceptions": []
+  },
+  "engage": 0.009788,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2389,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 501,
+    "usd": 0.009788,
+    "ms": 3208,
+    "motif": "end_turn",
+    "pire": 0.027495
+   }
+  ],
+  "secondes": 3.4
+ },
+ {
+  "id": "g03-10",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "غريب الحديث",
+   "concepts": [
+    {
+     "nom": "mot rare du hadith",
+     "arabe": "غريب الحديث",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "explication par une autre version",
+     "arabe": "تفسيره برواية أخرى",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "شرح الغريب",
+    "تفسير الألفاظ الغامضة"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [
+    "التفسير بالظن في الغريب"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ur",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment expliquer un mot rare rencontré dans un hadith ?",
+     "recherches": [
+      "معرفة غريب الحديث",
+      "خفاء معنى اللفظ"
+     ]
+    }
+   ],
+   "expressions": [
+    "أقوى ما يعتمد عليه",
+    "فإن خفي المعنى",
+    "لفظ غامض بعيد من الفهم"
+   ],
+   "conditions": [
+    "الخوض فيه صعب فليتحر"
+   ],
+   "exceptions": [
+    "اللفظ مستعمل بكثرة مدلوله دقيق"
+   ]
+  },
+  "engage": 0.009464,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2387,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 469,
+    "usd": 0.009464,
+    "ms": 3340,
+    "motif": "end_turn",
+    "pire": 0.02755
+   }
+  ],
+  "secondes": 3.5
+ },
+ {
+  "id": "g04-01",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "explication d'une image coranique",
+   "concepts": [
+    {
+     "nom": "médisance",
+     "arabe": "الغيبة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "comparaison imagée",
+     "arabe": "التمثيل",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "Il s'agit de l'image employée contre la médisance"
+   ],
+   "variantes": [
+    "تحريم الغيبة",
+    "الوقيعة في أعراض الناس"
+   ],
+   "ouvrages": [
+    "malik",
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Le Coran parle de manger la chair de son frère mort",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Que signifie cette image et pourquoi l'employer ?",
+     "recherches": [
+      "أيحب أحدكم أن يأكل لحم أخيه",
+      "تمثيل الغيبة بأكل لحم الميت"
+     ]
+    }
+   ],
+   "expressions": [
+    "يأكل لحم أخيه ميتا",
+    "ولا يغتب بعضكم بعضا",
+    "فكرهتموه"
+   ],
+   "conditions": [],
+   "exceptions": [
+    "ما يجوز من الغيبة"
+   ]
+  },
+  "engage": 0.008912,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2356,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 420,
+    "usd": 0.008912,
+    "ms": 2828,
+    "motif": "end_turn",
+    "pire": 0.0273525
+   }
+  ],
+  "secondes": 3.1
+ },
+ {
+  "id": "g04-02",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "causes de la révélation",
+   "concepts": [
+    {
+     "nom": "cause de la révélation",
+     "arabe": "سبب النزول",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "l'aveugle",
+     "arabe": "الأعمى",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "ابن أم مكتوم",
+    "سبب نزول سورة عبس"
+   ],
+   "ouvrages": [
+    "malik",
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Un aveugle est venu au Prophète et un verset est descendu à son sujet.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui était l'aveugle et quel passage fut révélé à son sujet ?",
+     "recherches": [
+      "الأعمى الذي جاء النبي",
+      "عبس وتولى ابن أم مكتوم"
+     ]
+    }
+   ],
+   "expressions": [
+    "أن جاءه الأعمى",
+    "عبد الله بن أم مكتوم",
+    "أنزلت عبس وتولى"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.008744,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2367,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 401,
+    "usd": 0.008744,
+    "ms": 2720,
+    "motif": "end_turn",
+    "pire": 0.027415
+   }
+  ],
+  "secondes": 2.9
+ },
+ {
+  "id": "g04-03",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "قصص القرآن",
+   "concepts": [
+    {
+     "nom": "al-Khidr",
+     "arabe": "الخضر",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "endommagement du bateau",
+     "arabe": "خرق السفينة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "moindre des deux maux",
+     "arabe": "أخف الضررين",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "Il s'agit de l'histoire de Moïse et al-Khidr."
+   ],
+   "variantes": [
+    "قصة موسى والخضر",
+    "عيب السفينة لإنقاذها"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Les propriétaires pauvres du bateau n'avaient fait aucun tort à l'homme pieux.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Pourquoi al-Khidr a-t-il endommagé le bateau des pauvres ?",
+     "recherches": [
+      "خرق الخضر سفينة المساكين",
+      "ملك يأخذ كل سفينة غصبا"
+     ]
+    }
+   ],
+   "expressions": [
+    "فأردت أن أعيبها",
+    "وكان وراءهم ملك",
+    "يأخذ كل سفينة غصبا"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009974,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2362,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 525,
+    "usd": 0.009974,
+    "ms": 3826,
+    "motif": "end_turn",
+    "pire": 0.0274175
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g04-04",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "أسباب النزول et explication du Coran",
+   "concepts": [
+    {
+     "nom": "les trois restés en arrière",
+     "arabe": "الثلاثة الذين خلفوا",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "repentir accepté",
+     "arabe": "قبول التوبة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "La question vise un passage coranique sur un repentir"
+   ],
+   "variantes": [
+    "قصة كعب بن مالك وصاحبيه",
+    "المخلفون عن غزوة تبوك"
+   ],
+   "ouvrages": [
+    "malik",
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Des personnes ont vu la terre se resserrer sur elles avant d'être soulagées",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui sont ces personnes et quelle fut leur épreuve ?",
+     "recherches": [
+      "الثلاثة الذين خلفوا",
+      "توبة المتخلفين عن تبوك"
+     ]
+    }
+   ],
+   "expressions": [
+    "ضاقت عليهم الأرض بما رحبت",
+    "وعلى الثلاثة الذين خلفوا",
+    "تخلفوا عن غزوة تبوك"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009816,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2363,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 509,
+    "usd": 0.009816,
+    "ms": 3656,
+    "motif": "end_turn",
+    "pire": 0.027415
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g04-05",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "explication du vocabulaire coranique",
+   "concepts": [
+    {
+     "nom": "le dépôt confié",
+     "arabe": "الأمانة",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "La question renvoie à un passage coranique sur la charge proposée aux montagnes."
+   ],
+   "variantes": [
+    "التكاليف الشرعية",
+    "الطاعة والفرائض"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Les montagnes ont refusé de porter une chose que l'homme a acceptée.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quelle est cette chose que l'homme a portée et que désigne-t-elle ?",
+     "recherches": [
+      "عرضنا الأمانة على الجبال",
+      "معنى الأمانة التي حملها الإنسان"
+     ]
+    }
+   ],
+   "expressions": [
+    "فأبين أن يحملنها",
+    "وحملها الإنسان",
+    "إنا عرضنا الأمانة"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.008598,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2364,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 387,
+    "usd": 0.008598,
+    "ms": 2664,
+    "motif": "end_turn",
+    "pire": 0.0274375
+   }
+  ],
+  "secondes": 2.8
+ },
+ {
+  "id": "g04-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "récits coraniques",
+   "concepts": [
+    {
+     "nom": "les deux fils d'Adam",
+     "arabe": "ابني آدم",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "le corbeau",
+     "arabe": "الغراب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "enterrement du mort",
+     "arabe": "دفن الميت",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "قصة قابيل وهابيل",
+    "أول قتيل من بني آدم"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Un fils d'Adam a tué son frère et quelqu'un lui a montré comment l'enterrer.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui a montré au meurtrier comment enterrer son frère ?",
+     "recherches": [
+      "فبعث الله غرابا يبحث",
+      "قتل ابن آدم أخاه ودفنه"
+     ]
+    }
+   ],
+   "expressions": [
+    "غرابا يبحث في الأرض",
+    "كيف يواري سوءة أخيه",
+    "أعجزت أن أكون مثل"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009178,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2359,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 446,
+    "usd": 0.009178,
+    "ms": 3409,
+    "motif": "end_turn",
+    "pire": 0.0273775
+   }
+  ],
+  "secondes": 3.5
+ },
+ {
+  "id": "g04-07",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "explication de la sourate Al-Fil, récit historique",
+   "concepts": [
+    {
+     "nom": "Les gens de l'éléphant",
+     "arabe": "أصحاب الفيل",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "Oiseaux envoyés par troupes",
+     "arabe": "طير أبابيل",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "Pierres d'argile",
+     "arabe": "حجارة من سجيل",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "أبرهة وهدم الكعبة",
+    "عام الفيل"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Des gens sont venus avec un éléphant pour détruire la Kaaba.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qu'est-il arrivé aux gens de l'éléphant venus détruire la Kaaba ?",
+     "recherches": [
+      "قصة أصحاب الفيل",
+      "هلاك أصحاب الفيل بالطير"
+     ]
+    }
+   ],
+   "expressions": [
+    "ألم يجعل كيدهم في تضليل",
+    "ترميهم بحجارة من سجيل",
+    "فجعلهم كعصف مأكول"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009418,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2364,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 469,
+    "usd": 0.009418,
+    "ms": 3077,
+    "motif": "end_turn",
+    "pire": 0.02742
+   }
+  ],
+  "secondes": 3.2
+ },
+ {
+  "id": "g04-08",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "récits des prophètes",
+   "concepts": [
+    {
+     "nom": "la fourmi",
+     "arabe": "النملة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "Salomon",
+     "arabe": "سليمان عليه السلام",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "sourire",
+     "arabe": "التبسم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "قصة سليمان والنملة",
+    "وادي النمل"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Une fourmi a crié à l'approche des troupes de Salomon.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qu'a dit la fourmi et comment Salomon a-t-il réagi ?",
+     "recherches": [
+      "قول النملة لجنود سليمان",
+      "تبسم سليمان من قول النملة"
+     ]
+    }
+   ],
+   "expressions": [
+    "ادخلوا مساكنكم",
+    "لا يحطمنكم سليمان وجنوده",
+    "فتبسم ضاحكا من قولها"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.00968,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2350,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 498,
+    "usd": 0.00968,
+    "ms": 3573,
+    "motif": "end_turn",
+    "pire": 0.027375
+   }
+  ],
+  "secondes": 3.7
+ },
+ {
+  "id": "g04-09",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "récits des prophètes",
+   "concepts": [
+    {
+     "nom": "blanchissement des yeux",
+     "arabe": "ابيضاض العينين",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "tristesse",
+     "arabe": "الحزن",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "Jacob",
+     "arabe": "يعقوب عليه السلام",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "ذهاب بصر يعقوب",
+    "عمى يعقوب عليه السلام"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [
+    "هل عمي يعقوب"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Les yeux du prophète Jacob sont devenus blancs.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quelle est la cause du blanchissement des yeux de Jacob, et que signifie-t-il ?",
+     "recherches": [
+      "ابيضت عيناه من الحزن",
+      "حزن يعقوب على يوسف"
+     ]
+    }
+   ],
+   "expressions": [
+    "وابيضت عيناه من الحزن",
+    "من الحزن فهو كظيم",
+    "فارتد بصيرا"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009876,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2348,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 518,
+    "usd": 0.009876,
+    "ms": 3471,
+    "motif": "end_turn",
+    "pire": 0.02727
+   }
+  ],
+  "secondes": 3.6
+ },
+ {
+  "id": "g04-10",
+  "plan": {
+   "intention": "comprendre",
+   "sous_discipline": "explication des versets",
+   "concepts": [
+    {
+     "nom": "démentir la religion",
+     "arabe": "التكذيب بالدين",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "repousser l'orphelin",
+     "arabe": "دع اليتيم",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "négligence de la prière",
+     "arabe": "السهو عن الصلاة",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "سورة الماعون",
+    "تأخير الصلاة عن وقتها"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Celui qui repousse l'orphelin est dit démentir la religion, et une menace vise ceux qui négligent la prière.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui est celui qui dément la religion et repousse l'orphelin ?",
+     "recherches": [
+      "الذي يكذب بالدين",
+      "يدع اليتيم عن حقه"
+     ]
+    },
+    {
+     "texte": "Quelle menace pour ceux qui négligent leur prière ?",
+     "recherches": [
+      "فويل للمصلين الساهين",
+      "عن صلاتهم ساهون"
+     ]
+    }
+   ],
+   "expressions": [
+    "يدفع اليتيم بعنف",
+    "يكذب بالبعث والجزاء",
+    "لا يقيمونها على وجهها"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.01053,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2375,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 578,
+    "usd": 0.01053,
+    "ms": 3699,
+    "motif": "end_turn",
+    "pire": 0.027455
+   }
+  ],
+  "secondes": 3.9
+ },
+ {
+  "id": "g05-01",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "funérailles (janâ'iz), le martyr",
+   "concepts": [
+    {
+     "nom": "martyr au combat",
+     "arabe": "شهيد المعركة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "lavage et prière funéraire",
+     "arabe": "غسل الميت والصلاة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "linceul",
+     "arabe": "الكفن",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Le frère est tombé au combat"
+   ],
+   "manquants": [
+    "Mort sur le champ ou après avoir été évacué et soigné",
+    "Nature du combat"
+   ],
+   "hypotheses": [
+    "Le frère est musulman"
+   ],
+   "variantes": [
+    "قتيل المعركة",
+    "المقتول في سبيل الله"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "malik",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "يصلى على الشهيد"
+   ],
+   "clarifier": "Est-il mort sur place au combat, ou plus tard après avoir été évacué, avoir mangé, bu ou reçu des soins ?",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Frère mort au combat ; préparation de l'enterrement.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Faut-il laver le mort au combat ?",
+     "recherches": [
+      "غسل الشهيد",
+      "الشهيد لا يغسل"
+     ]
+    },
+    {
+     "texte": "Faut-il prier sur lui ?",
+     "recherches": [
+      "الصلاة على الشهيد",
+      "شهداء أحد ولم يصل عليهم"
+     ]
+    },
+    {
+     "texte": "Comment l'envelopper et en combien de pièces ?",
+     "recherches": [
+      "تكفين الشهيد في ثيابه",
+      "عدد أثواب الكفن"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا مات في المعترك",
+    "زملوهم بكلومهم ودمائهم",
+    "ينزع عنه الحديد والجلود"
+   ],
+   "conditions": [
+    "المرتث يغسل ويصلى عليه"
+   ],
+   "exceptions": [
+    "الشهيد إذا كان جنبا"
+   ]
+  },
+  "engage": 0.011632,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2371,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 689,
+    "usd": 0.011632,
+    "ms": 4387,
+    "motif": "end_turn",
+    "pire": 0.02745
+   }
+  ],
+  "secondes": 4.5
+ },
+ {
+  "id": "g05-02",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "transactions : commandite (qirad)",
+   "concepts": [
+    {
+     "nom": "commandite",
+     "arabe": "القراض والمضاربة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "partage du bénéfice",
+     "arabe": "قسمة الربح",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "perte du capital",
+     "arabe": "الوضيعة وتلف المال",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "le lecteur avance l'argent",
+    "l'ami tient le commerce",
+    "question sur le gain et la perte totale"
+   ],
+   "manquants": [
+    "l'ami apporte-t-il aussi de l'argent ?",
+    "la perte vient-elle d'une faute ou d'une négligence ?"
+   ],
+   "hypotheses": [
+    "seul le lecteur fournit le capital",
+    "l'accord n'est pas un prêt"
+   ],
+   "variantes": [
+    "المقارضة",
+    "دفع المال مضاربة"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "mabsut"
+   ],
+   "contraires": [
+    "اشتراط الضمان على العامل"
+   ],
+   "clarifier": "Votre ami met-il aussi de l'argent, ou seulement son travail ?",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Le lecteur finance un commerce géré par son ami.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment partager le bénéfice ?",
+     "recherches": [
+      "الربح في المضاربة على ما شرطا",
+      "اشتراط جزء معلوم من الربح"
+     ]
+    },
+    {
+     "texte": "Qui supporte la perte du capital ?",
+     "recherches": [
+      "الوضيعة على رب المال",
+      "ضمان العامل في القراض"
+     ]
+    }
+   ],
+   "expressions": [
+    "الوضيعة على رب المال",
+    "الربح على ما اصطلحا عليه",
+    "العامل أمين لا ضمان عليه"
+   ],
+   "conditions": [
+    "شروط صحة القراض"
+   ],
+   "exceptions": [
+    "تعدي العامل يوجب الضمان"
+   ]
+  },
+  "engage": 0.01152,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 678,
+    "usd": 0.01152,
+    "ms": 4466,
+    "motif": "end_turn",
+    "pire": 0.0274425
+   }
+  ],
+  "secondes": 4.6
+ },
+ {
+  "id": "g05-03",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "prière de la fête et du vendredi",
+   "concepts": [
+    {
+     "nom": "réunion de la fête et du vendredi",
+     "arabe": "اجتماع العيد والجمعة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prière surérogatoire avant la fête",
+     "arabe": "التنفل قبل العيد",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "La fête tombe un vendredi",
+    "Il souhaite prier avant la prière de la fête"
+   ],
+   "manquants": [
+    "Habite-t-il près ou loin de la mosquée ?"
+   ],
+   "hypotheses": [
+    "« Prier un peu avant » désigne une prière surérogatoire"
+   ],
+   "variantes": [
+    "اجتماع عيدين",
+    "الصلاة قبل العيدين"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "وجوب الجمعة مع العيد"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "La fête tombe un vendredi.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Assister à la prière de la fête dispense-t-il de celle du vendredi ?",
+     "recherches": [
+      "إذا اجتمع العيد والجمعة",
+      "سقوط الجمعة عمن شهد العيد"
+     ]
+    },
+    {
+     "texte": "Peut-on prier en surérogatoire avant la prière de la fête ?",
+     "recherches": [
+      "التنفل قبل صلاة العيد",
+      "الصلاة قبل العيد وبعدها"
+     ]
+    }
+   ],
+   "expressions": [
+    "اجتمع عيدان في يوم",
+    "من أهل العالية",
+    "لا يتنفل قبل صلاة العيد"
+   ],
+   "conditions": [
+    "الرخصة لأهل القرى والعوالي"
+   ],
+   "exceptions": [
+    "التنفل قبل العيد في المسجد"
+   ]
+  },
+  "engage": 0.011836,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2378,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 708,
+    "usd": 0.011836,
+    "ms": 4748,
+    "motif": "end_turn",
+    "pire": 0.027515
+   }
+  ],
+  "secondes": 4.9
+ },
+ {
+  "id": "g05-04",
+  "plan": {
+   "intention": "comparer des avis",
+   "sous_discipline": "classement du hadith selon le nombre de transmetteurs",
+   "concepts": [
+    {
+     "nom": "hadith isolé (gharib, fard)",
+     "arabe": "الغريب والفرد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "hadith rare (aziz)",
+     "arabe": "العزيز",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "hadith répandu (mashhur)",
+     "arabe": "المشهور",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "خبر الآحاد",
+    "تفرد الثقة"
+   ],
+   "ouvrages": [
+    "nukhba",
+    "ibnsalah"
+   ],
+   "contraires": [
+    "اشتراط العدد في الصحيح"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Comment distinguer gharib, aziz et mashhur ?",
+     "recherches": [
+      "الغريب والعزيز والمشهور",
+      "ما له طرق محصورة"
+     ]
+    },
+    {
+     "texte": "L'isolement d'un transmetteur rend-il le hadith faible ?",
+     "recherches": [
+      "حكم ما تفرد به الراوي",
+      "الأفراد الصحيحة والشاذ المردود"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا انفرد الراوي بشيء",
+    "أن لا يرويه أقل من اثنين",
+    "الغرائب منها صحيح ومنها غير صحيح"
+   ],
+   "conditions": [
+    "تفرد العدل الضابط المتقن"
+   ],
+   "exceptions": [
+    "تفرد من لا يحتمل تفرده"
+   ]
+  },
+  "engage": 0.010528,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2384,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 576,
+    "usd": 0.010528,
+    "ms": 4060,
+    "motif": "end_turn",
+    "pire": 0.027585
+   }
+  ],
+  "secondes": 4.2
+ },
+ {
+  "id": "g05-05",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "اللقطة",
+   "concepts": [
+    {
+     "nom": "objet trouvé",
+     "arabe": "اللقطة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "annonce publique",
+     "arabe": "تعريف اللقطة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "garantie",
+     "arabe": "الضمان",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "a ramassé un portefeuille en chemin"
+   ],
+   "manquants": [
+    "valeur du contenu",
+    "déjà dépensé ou non"
+   ],
+   "hypotheses": [
+    "le portefeuille contient de l'argent"
+   ],
+   "variantes": [
+    "المال الضائع يلتقط",
+    "حكم الملتقط"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "mabsut"
+   ],
+   "contraires": [
+    "لا تدفع إلا ببينة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "Portefeuille ramassé sur la route",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Combien de temps annoncer la trouvaille ?",
+     "recherches": [
+      "مدة تعريف اللقطة",
+      "تعريف اللقطة سنة"
+     ]
+    },
+    {
+     "texte": "Remettre à celui qui la décrit, sans témoins ?",
+     "recherches": [
+      "دفع اللقطة بالوصف",
+      "وصف العفاص والوكاء بغير بينة"
+     ]
+    },
+    {
+     "texte": "Doit-on rembourser après l'avoir dépensée ?",
+     "recherches": [
+      "ضمان اللقطة بعد الحول",
+      "أنفق اللقطة ثم جاء صاحبها"
+     ]
+    }
+   ],
+   "expressions": [
+    "عرفها سنة",
+    "فإن جاء صاحبها",
+    "اعرف عفاصها ووكاءها"
+   ],
+   "conditions": [
+    "تملك اللقطة بعد التعريف"
+   ],
+   "exceptions": [
+    "اللقطة اليسيرة لا تعرف"
+   ]
+  },
+  "engage": 0.01116,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2400,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 636,
+    "usd": 0.01116,
+    "ms": 4145,
+    "motif": "end_turn",
+    "pire": 0.027635
+   }
+  ],
+  "secondes": 4.3
+ },
+ {
+  "id": "g05-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "rites du pèlerinage : le tawaf",
+   "concepts": [
+    {
+     "nom": "ablutions pour le tawaf",
+     "arabe": "الطهارة للطواف",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "passage par le Hijr",
+     "arabe": "الطواف داخل الحجر",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "toucher les angles",
+     "arabe": "استلام الأركان",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [
+    "tawaf obligatoire ou surérogatoire",
+    "tawaf déjà accompli ou à venir"
+   ],
+   "hypotheses": [
+    "tawaf du hajj ou de la omra"
+   ],
+   "variantes": [
+    "الوضوء للطواف",
+    "سلوك الحجر في الطواف"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "يعيد ما دام بمكة وإلا فعليه دم"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Le lecteur interroge sur la validité de son tawaf.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Les ablutions sont-elles requises pour le tawaf ?",
+     "recherches": [
+      "الطهارة شرط في الطواف",
+      "من طاف على غير وضوء"
+     ]
+    },
+    {
+     "texte": "Le tawaf est-il valide en passant par le Hijr ?",
+     "recherches": [
+      "من طاف داخل الحجر",
+      "الحجر من البيت"
+     ]
+    },
+    {
+     "texte": "Quel angle touche-t-on ?",
+     "recherches": [
+      "استلام الركن اليماني والحجر الأسود",
+      "استلام الأركان في الطواف"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا يطوف إلا طاهرا",
+    "لم يجزه طوافه",
+    "لا يستلم إلا الركنين اليمانيين"
+   ],
+   "conditions": [
+    "شروط صحة الطواف"
+   ],
+   "exceptions": [
+    "طواف الحائض للضرورة"
+   ]
+  },
+  "engage": 0.011416,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2388,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 664,
+    "usd": 0.011416,
+    "ms": 4566,
+    "motif": "end_turn",
+    "pire": 0.027595
+   }
+  ],
+  "secondes": 4.7
+ },
+ {
+  "id": "g05-07",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "hudud : vol",
+   "concepts": [
+    {
+     "nom": "seuil minimal du vol",
+     "arabe": "نصاب السرقة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "lieu de garde",
+     "arabe": "الحرز",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "puberté du voleur",
+     "arabe": "البلوغ",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "auteur adolescent",
+    "objet bon marché",
+    "cour ouverte"
+   ],
+   "manquants": [
+    "l'adolescent est-il pubère ?",
+    "valeur exacte de l'objet"
+   ],
+   "hypotheses": [
+    "l'objet appartient à autrui"
+   ],
+   "variantes": [
+    "حد السرقة",
+    "قطع يد السارق"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "malik",
+    "mabsut"
+   ],
+   "contraires": [
+    "القطع في القليل والكثير"
+   ],
+   "clarifier": "L'adolescent avait-il atteint la puberté ?",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "Un adolescent a pris un objet de peu de valeur dans une cour ouverte.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Y a-t-il une valeur minimale pour la peine du vol ?",
+     "recherches": [
+      "النصاب في قطع السارق",
+      "أقل ما تقطع فيه اليد"
+     ]
+    },
+    {
+     "texte": "La chose doit-elle être gardée en lieu sûr ?",
+     "recherches": [
+      "اشتراط الحرز في السرقة",
+      "السرقة من غير حرز"
+     ]
+    },
+    {
+     "texte": "Un adolescent encourt-il la peine ?",
+     "recherches": [
+      "سرقة الصبي الذي لم يحتلم",
+      "شروط السارق البلوغ والعقل"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا قطع إلا في",
+    "من غير حرز",
+    "لا قطع على الصبي"
+   ],
+   "conditions": [
+    "شروط وجوب القطع"
+   ],
+   "exceptions": [
+    "لا قطع في التافه"
+   ]
+  },
+  "engage": 0.011406,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2368,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 667,
+    "usd": 0.011406,
+    "ms": 4409,
+    "motif": "end_turn",
+    "pire": 0.0275325
+   }
+  ],
+  "secondes": 4.8
+ },
+ {
+  "id": "g05-08",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "testaments (wasiyya)",
+   "concepts": [
+    {
+     "nom": "testament en faveur d'un héritier",
+     "arabe": "الوصية للوارث",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "limite du tiers",
+     "arabe": "الوصية بالثلث",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "accord des héritiers",
+     "arabe": "إجازة الورثة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "legs de la moitié des biens",
+    "bénéficiaire : le frère du lecteur, fils du testateur"
+   ],
+   "manquants": [
+    "Le père est-il décédé ?",
+    "Les autres héritiers acceptent-ils le legs ?"
+   ],
+   "hypotheses": [
+    "Le frère est héritier sans empêchement"
+   ],
+   "variantes": [
+    "الإيصاء لبعض الورثة",
+    "الزيادة على الثلث"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "malik"
+   ],
+   "contraires": [
+    "الوصية للوارث باطلة وإن أجازوا"
+   ],
+   "clarifier": "Votre père est-il décédé, et les autres héritiers acceptent-ils ce legs ?",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "Le père a légué la moitié de ses biens au frère du lecteur.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le legs à un héritier est-il valable ?",
+     "recherches": [
+      "لا وصية لوارث",
+      "الوصية للوارث بإجازة الورثة"
+     ]
+    },
+    {
+     "texte": "Quelle est la limite du legs ?",
+     "recherches": [
+      "الوصية بأكثر من الثلث",
+      "الثلث والثلث كثير"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا وصية لوارث",
+    "إلا أن يجيز الورثة",
+    "الوصية بما زاد على الثلث"
+   ],
+   "conditions": [
+    "إجازة الورثة بعد موت الموصي"
+   ],
+   "exceptions": [
+    "من لا وارث له الوصية"
+   ]
+  },
+  "engage": 0.011296,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2378,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 654,
+    "usd": 0.011296,
+    "ms": 3925,
+    "motif": "end_turn",
+    "pire": 0.0274425
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g05-09",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "talak (perceraian)",
+   "concepts": [
+    {
+     "nom": "talak bersyarat",
+     "arabe": "الطلاق المعلق",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "pengecualian dengan insya Allah",
+     "arabe": "الاستثناء في الطلاق",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Ucapan pertama : jika masuk rumah itu, kamu cerai",
+    "Ucapan lain : kamu cerai insya Allah"
+   ],
+   "manquants": [
+    "Apakah istri sudah masuk rumah itu",
+    "Niat suami : menceraikan, mengancam, atau sekadar tabarruk"
+   ],
+   "hypotheses": [
+    "Suami mengucapkannya dalam keadaan sadar dan tanpa paksaan"
+   ],
+   "variantes": [
+    "الطلاق المقيد بشرط",
+    "تعليق الطلاق بمشيئة الله"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "الاستثناء لا يرفع الطلاق"
+   ],
+   "clarifier": "Apakah Anda sudah masuk rumah itu setelah ucapan tersebut, dan apa niat suami saat mengatakannya ?",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "Suami mengucapkan talak bersyarat (masuk rumah), lalu di lain waktu talak disertai insya Allah.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Apakah talak yang digantungkan pada masuk rumah jatuh ?",
+     "recherches": [
+      "إن دخلت الدار فأنت طالق",
+      "الحلف بالطلاق على وجه اليمين"
+     ]
+    },
+    {
+     "texte": "Apakah talak dengan insya Allah jatuh ?",
+     "recherches": [
+      "أنت طالق إن شاء الله",
+      "الاستثناء بالمشيئة في الطلاق"
+     ]
+    }
+   ],
+   "expressions": [
+    "إن دخلت الدار فأنت طالق",
+    "أنت طالق إن شاء الله",
+    "تعليق الطلاق بالشرط"
+   ],
+   "conditions": [
+    "وقوع الطلاق عند وجود الشرط"
+   ],
+   "exceptions": [
+    "دخلت الدار ناسية أو مكرهة"
+   ]
+  },
+  "engage": 0.012734,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2392,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 795,
+    "usd": 0.012734,
+    "ms": 4934,
+    "motif": "end_turn",
+    "pire": 0.02752
+   }
+  ],
+  "secondes": 5.1
+ },
+ {
+  "id": "g05-10",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "prière : heures d'interdiction",
+   "concepts": [
+    {
+     "nom": "heures interdites de prière",
+     "arabe": "أوقات النهي",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "rattrapage de la prière manquée",
+     "arabe": "قضاء الفوائت",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "lever du soleil",
+     "arabe": "طلوع الشمس",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الأوقات المنهي عن الصلاة فيها",
+    "الأوقات المكروهة"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "لا تقضى الفوائت عند الطلوع"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ur",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "La prière est interdite au lever du soleil.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Pourquoi la prière est-elle interdite au lever du soleil ?",
+     "recherches": [
+      "النهي عن الصلاة عند طلوع الشمس",
+      "تطلع بين قرني شيطان"
+     ]
+    },
+    {
+     "texte": "Peut-on rattraper une prière obligatoire manquée à ce moment ?",
+     "recherches": [
+      "قضاء الفوائت في أوقات النهي",
+      "من نام عن صلاة أو نسيها"
+     ]
+    }
+   ],
+   "expressions": [
+    "حين تطلع الشمس",
+    "فليصلها إذا ذكرها",
+    "حتى ترتفع الشمس"
+   ],
+   "conditions": [
+    "قضاء الفائتة متى ذكرها"
+   ],
+   "exceptions": [
+    "من أدرك ركعة قبل طلوع الشمس"
+   ]
+  },
+  "engage": 0.010934,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2392,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 615,
+    "usd": 0.010934,
+    "ms": 3810,
+    "motif": "end_turn",
+    "pire": 0.027545
+   }
+  ],
+  "secondes": 3.9
+ },
+ {
+  "id": "g06-01",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "bienséances de la conversation",
+   "concepts": [
+    {
+     "nom": "aparté à deux devant un troisième",
+     "arabe": "تناجي اثنين دون الثالث",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "peiner autrui",
+     "arabe": "إحزان المسلم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "ils étaient trois",
+    "les deux autres ont chuchoté entre eux",
+    "le lecteur a été blessé"
+   ],
+   "manquants": [
+    "s'il avait donné son accord ou s'il y avait un besoin pressant"
+   ],
+   "hypotheses": [
+    "la question porte sur la permission de ce comportement et sur la légitimité de sa peine"
+   ],
+   "variantes": [
+    "المسارة بحضرة الثالث",
+    "النجوى دون صاحبهما"
+   ],
+   "ouvrages": [
+    "malik",
+    "muyassar"
+   ],
+   "contraires": [
+    "تناجي اثنين في الجماعة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "hadith",
+   "situation": "Au café à trois, les deux autres se sont parlé à l'oreille et le lecteur en a été blessé.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Est-il permis à deux de se parler en secret en excluant le troisième ?",
+     "recherches": [
+      "لا يتناجى اثنان دون واحد",
+      "النهي عن تناجي اثنين"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا يتناجى اثنان دون",
+    "إذا كانوا ثلاثة",
+    "فإن ذلك يحزنه"
+   ],
+   "conditions": [
+    "حتى تختلطوا بالناس"
+   ],
+   "exceptions": [
+    "التناجي بإذن الثالث"
+   ]
+  },
+  "engage": 0.010864,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2377,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 611,
+    "usd": 0.010864,
+    "ms": 4409,
+    "motif": "end_turn",
+    "pire": 0.027495
+   }
+  ],
+  "secondes": 4.5
+ },
+ {
+  "id": "g06-02",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "morale : maîtrise de la colère",
+   "concepts": [
+    {
+     "nom": "colère",
+     "arabe": "الغضب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "maîtrise de soi",
+     "arabe": "كظم الغيظ",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "douceur",
+     "arabe": "الحلم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "s'emporte vite",
+    "casse la vaisselle"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "cherche un conseil religieux pour se calmer"
+   ],
+   "variantes": [
+    "ما جاء في الغضب",
+    "الشديد ليس بالصرعة"
+   ],
+   "ouvrages": [
+    "malik"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "hadith",
+   "situation": "Le lecteur s'emporte vite et casse la vaisselle.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quel conseil pour maîtriser la colère ?",
+     "recherches": [
+      "النهي عن الغضب",
+      "ما يقول عند الغضب"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا تغضب",
+    "الذي يملك نفسه عند الغضب",
+    "علمني كلمات أعيش بهن"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009024,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2362,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 430,
+    "usd": 0.009024,
+    "ms": 2739,
+    "motif": "end_turn",
+    "pire": 0.02739
+   }
+  ],
+  "secondes": 2.9
+ },
+ {
+  "id": "g06-03",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "آداب et صلة الرحم : rupture entre proches",
+   "concepts": [
+    {
+     "nom": "rupture entre musulmans",
+     "arabe": "الهجر",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "liens de parenté",
+     "arabe": "صلة الرحم",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "réconciliation par le salut",
+     "arabe": "السلام",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Le cousin ne répond pas aux appels depuis des semaines",
+    "Une dispute a précédé",
+    "Le lecteur l'ignore aussi"
+   ],
+   "manquants": [
+    "La cause de la dispute (tort religieux ou danger ?)"
+   ],
+   "hypotheses": [
+    "Le lecteur veut savoir si ce silence est permis et que faire"
+   ],
+   "variantes": [
+    "التقاطع والتدابر",
+    "المصارمة بين المسلمين"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "muyassar"
+   ],
+   "contraires": [
+    "لا يخرج من الهجرة بالسلام"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "Dispute avec un cousin ; silence réciproque depuis des semaines.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Est-il permis de rester fâché avec un proche, et comment en sortir ?",
+     "recherches": [
+      "لا يحل لمسلم أن يهجر أخاه",
+      "قطيعة الرحم والهجران"
+     ]
+    }
+   ],
+   "expressions": [
+    "أن يهجر أخاه فوق ثلاث",
+    "وخيرهما الذي يبدأ بالسلام",
+    "صلة الرحم"
+   ],
+   "conditions": [
+    "هل يقطع السلام الهجرة"
+   ],
+   "exceptions": [
+    "هجران أهل البدع والمعاصي"
+   ]
+  },
+  "engage": 0.010784,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2377,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 603,
+    "usd": 0.010784,
+    "ms": 3925,
+    "motif": "end_turn",
+    "pire": 0.0275025
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g06-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "morale : préservation de la langue (ghîba)",
+   "concepts": [
+    {
+     "nom": "médisance",
+     "arabe": "الغيبة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "calomnie",
+     "arabe": "البهتان",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "les propos sont vrais",
+    "la voisine détesterait les entendre",
+    "la sœur se justifie en disant qu'elle ne ment pas"
+   ],
+   "manquants": [
+    "le but de ces propos (plainte, conseil, mise en garde)"
+   ],
+   "hypotheses": [
+    "la voisine est absente quand on parle d'elle"
+   ],
+   "variantes": [
+    "اغتياب الجار",
+    "حفظ اللسان"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "muyassar"
+   ],
+   "contraires": [
+    "لا غيبة لفاسق"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "hadith",
+   "situation": "La sœur dit de sa voisine des choses vraies que celle-ci n'aimerait pas entendre.",
+   "premisse": "Dire vrai sur quelqu'un ne serait pas un mal.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Parler d'un absent avec vérité mais en mal est-il de la médisance ?",
+     "recherches": [
+      "ذكرك أخاك بما يكره",
+      "الغيبة وإن كان حقا"
+     ]
+    }
+   ],
+   "expressions": [
+    "أن تذكر من المرء",
+    "ما يكره أن يسمع",
+    "وإن كان حقا"
+   ],
+   "conditions": [
+    "ذكر الغائب بما يكره"
+   ],
+   "exceptions": [
+    "ما يجوز من الغيبة"
+   ]
+  },
+  "engage": 0.01018,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2375,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 543,
+    "usd": 0.01018,
+    "ms": 3529,
+    "motif": "end_turn",
+    "pire": 0.027505
+   }
+  ],
+  "secondes": 3.7
+ },
+ {
+  "id": "g06-05",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "الحج : النيابة",
+   "concepts": [
+    {
+     "nom": "hajj pour autrui",
+     "arabe": "الحج عن الغير",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "incapacité physique",
+     "arabe": "المعضوب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "capacité requise",
+     "arabe": "الاستطاعة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "père âgé",
+    "ne tient ni sur une monture ni en bus",
+    "l'enfant peut s'y rendre"
+   ],
+   "manquants": [
+    "l'enfant a-t-il déjà fait son propre hajj",
+    "le père a-t-il les moyens ou l'a-t-il déjà accompli"
+   ],
+   "hypotheses": [
+    "il s'agit du hajj (ou de la 'umra) à la place du père",
+    "l'incapacité est sans espoir d'amélioration"
+   ],
+   "variantes": [
+    "النيابة في الحج",
+    "حج المعضوب"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "umm",
+    "bidayamujtahid",
+    "mabsut"
+   ],
+   "contraires": [
+    "لا يحج أحد عن أحد"
+   ],
+   "clarifier": "Avez-vous déjà accompli votre propre hajj ?",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "Père âgé incapable de voyager ; l'enfant peut aller à La Mecque à sa place.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Peut-on accomplir le hajj à la place d'un père incapable de voyager ?",
+     "recherches": [
+      "الحج عن الشيخ الكبير",
+      "لا يستطيع أن يثبت على الراحلة"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا يستطيع أن يستوي على الراحلة",
+    "أفأحج عنه",
+    "يستنيب من يحج عنه"
+   ],
+   "conditions": [
+    "من حج عن غيره ولم يحج"
+   ],
+   "exceptions": [
+    "المعضوب إذا برئ بعد الحج"
+   ]
+  },
+  "engage": 0.011506,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2383,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 674,
+    "usd": 0.011506,
+    "ms": 4157,
+    "motif": "end_turn",
+    "pire": 0.0275775
+   }
+  ],
+  "secondes": 4.4
+ },
+ {
+  "id": "g06-06",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "صلاة الجماعة : أعذار التخلف",
+   "concepts": [
+    {
+     "nom": "prière en présence du repas",
+     "arabe": "الصلاة بحضرة الطعام",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "excuses pour manquer la prière en groupe",
+     "arabe": "أعذار ترك الجماعة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "repas servi et chaud",
+    "l'imam a commencé la prière"
+   ],
+   "manquants": [
+    "faim ou envie forte de manger",
+    "temps restant avant la fin de l'heure de la prière"
+   ],
+   "hypotheses": [
+    "il s'agit de la prière en groupe à la mosquée"
+   ],
+   "variantes": [
+    "تقديم الأكل على الصلاة",
+    "حضور العشاء والإقامة"
+   ],
+   "ouvrages": [
+    "mughni",
+    "malik",
+    "umm",
+    "bidayamujtahid"
+   ],
+   "contraires": [
+    "لا تؤخر الصلاة لطعام"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Repas chaud servi devant lui, il entend que l'imam a commencé la prière.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Faut-il finir de manger ou se lever pour prier quand le repas est servi ?",
+     "recherches": [
+      "إذا حضر العشاء وأقيمت الصلاة",
+      "الصلاة بحضرة الطعام"
+     ]
+    }
+   ],
+   "expressions": [
+    "فابدءوا بالعشاء",
+    "ولا يعجل حتى يقضي",
+    "بحضرة الطعام"
+   ],
+   "conditions": [
+    "إذا كانت نفسه تتوق"
+   ],
+   "exceptions": [
+    "إذا خاف فوات الوقت"
+   ]
+  },
+  "engage": 0.01066,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2375,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 591,
+    "usd": 0.01066,
+    "ms": 4142,
+    "motif": "end_turn",
+    "pire": 0.02748
+   }
+  ],
+  "secondes": 4.3
+ },
+ {
+  "id": "g06-07",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "الجنائز",
+   "concepts": [
+    {
+     "nom": "mort-né (avorton)",
+     "arabe": "السقط",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "cri à la naissance, signe de vie",
+     "arabe": "الاستهلال",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prière funéraire",
+     "arabe": "صلاة الجنازة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "enfant né mort",
+    "n'a pas pleuré",
+    "n'a pas bougé"
+   ],
+   "manquants": [
+    "âge de la grossesse"
+   ],
+   "hypotheses": [
+    "aucun signe de vie après la sortie"
+   ],
+   "variantes": [
+    "الطفل يولد ميتا",
+    "الصلاة على المنفوس"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "يصلى عليه وإن لم يستهل"
+   ],
+   "clarifier": "À combien de mois de grossesse l'enfant est-il né ?",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Une voisine a accouché d'un enfant mort, sans cri ni mouvement.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Prie-t-on sur l'enfant né sans signe de vie ?",
+     "recherches": [
+      "الصلاة على السقط",
+      "المولود إذا لم يستهل"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا يصلى عليه حتى يستهل",
+    "إذا استهل صلي عليه",
+    "السقط يصلى عليه"
+   ],
+   "conditions": [
+    "السقط إذا أتى عليه أربعة أشهر"
+   ],
+   "exceptions": [
+    "تحرك أو عطس ولم يستهل"
+   ]
+  },
+  "engage": 0.010402,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 567,
+    "usd": 0.010402,
+    "ms": 3433,
+    "motif": "end_turn",
+    "pire": 0.02743
+   }
+  ],
+  "secondes": 3.6
+ },
+ {
+  "id": "g06-08",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "bienséances : demande de permission d'entrer",
+   "concepts": [
+    {
+     "nom": "demande de permission d'entrer",
+     "arabe": "الاستئذان",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "intimité à préserver",
+     "arabe": "العورة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "vit avec sa mère",
+    "la mère trouve cela ridicule"
+   ],
+   "manquants": [
+    "âge du lecteur (pubère ou non)"
+   ],
+   "hypotheses": [
+    "le lecteur est pubère"
+   ],
+   "variantes": [
+    "الاستئذان على المحارم",
+    "الدخول على ذوات المحارم"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "muyassar"
+   ],
+   "contraires": [
+    "ترك الاستئذان على المحارم"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "Le lecteur vit avec sa mère, qui juge inutile qu'il frappe à sa chambre.",
+   "premisse": "Vivre sous le même toit dispense de demander la permission d'entrer chez sa mère.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Faut-il demander la permission pour entrer chez sa mère qui vit avec soi ?",
+     "recherches": [
+      "الاستئذان على الأم",
+      "يستأذن الرجل على أمه"
+     ]
+    }
+   ],
+   "expressions": [
+    "أستأذن على أمي",
+    "إني معها في البيت",
+    "أتحب أن تراها عريانة"
+   ],
+   "conditions": [
+    "إذا بلغ الأطفال الحلم"
+   ],
+   "exceptions": [
+    "دخول الرجل على زوجته"
+   ]
+  },
+  "engage": 0.010796,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2348,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 610,
+    "usd": 0.010796,
+    "ms": 4041,
+    "motif": "end_turn",
+    "pire": 0.027365
+   }
+  ],
+  "secondes": 4.2
+ },
+ {
+  "id": "g06-09",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "taharah : najis dalam makanan",
+   "concepts": [
+    {
+     "nom": "minyak sapi",
+     "arabe": "السمن",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "bangkai tikus",
+     "arabe": "ميتة الفأرة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "benda cair terkena najis",
+     "arabe": "تنجس المائعات",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Tikus mati dalam bekas",
+    "Bekas berisi minyak sapi"
+   ],
+   "manquants": [
+    "Minyak sapi beku atau cair ketika itu"
+   ],
+   "hypotheses": [],
+   "variantes": [
+    "وقوع النجاسة في الدهن",
+    "موت الفأرة في الزيت"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "umm"
+   ],
+   "contraires": [
+    "المائع لا ينجس إلا بالتغير"
+   ],
+   "clarifier": "Minyak sapi itu dalam keadaan beku atau cair semasa tikus jatuh ?",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "Tikus jatuh dan mati dalam bekas minyak sapi di dapur.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Adakah semua minyak sapi menjadi najis atau boleh dibuang sebahagian sahaja ?",
+     "recherches": [
+      "الفأرة تقع في السمن",
+      "السمن الجامد والمائع نجاسة"
+     ]
+    }
+   ],
+   "expressions": [
+    "ألقوها وما حولها",
+    "وقعت في سمن",
+    "فماتت في السمن"
+   ],
+   "conditions": [
+    "إن كان السمن جامدا"
+   ],
+   "exceptions": [
+    "الانتفاع بالزيت النجس استصباحا"
+   ]
+  },
+  "engage": 0.010828,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2364,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 610,
+    "usd": 0.010828,
+    "ms": 3790,
+    "motif": "end_turn",
+    "pire": 0.027365
+   }
+  ],
+  "secondes": 3.9
+ },
+ {
+  "id": "g06-10",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "images et décoration (taswir)",
+   "concepts": [
+    {
+     "nom": "images d'êtres animés",
+     "arabe": "صور ذوات الأرواح",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "rideaux et coussins imagés",
+     "arabe": "الستور والوسائد المصورة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "entrée des anges",
+     "arabe": "دخول الملائكة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "rideaux et coussins achetés par l'épouse",
+    "ils portent des images d'animaux",
+    "la mère dit que les anges n'entrent pas"
+   ],
+   "manquants": [
+    "images complètes (avec tête) ou partielles"
+   ],
+   "hypotheses": [
+    "images imprimées ou tissées, sans relief"
+   ],
+   "variantes": [
+    "التصاوير في الثياب",
+    "التماثيل في البسط"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "mabsut"
+   ],
+   "contraires": [
+    "إباحة الصور غير المجسمة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "Son épouse a acheté des rideaux et des coussins à images d'animaux ; sa mère dit que les anges n'entreront pas.",
+   "premisse": "Les anges n'entrent pas dans une maison contenant ces images.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Les anges évitent-ils une maison contenant des images ?",
+     "recherches": [
+      "لا تدخل الملائكة بيتا فيه صورة",
+      "امتناع الملائكة من الصور"
+     ]
+    },
+    {
+     "texte": "Est-il permis d'avoir des images sur rideaux et coussins ?",
+     "recherches": [
+      "الصور في الستور والوسائد",
+      "حكم الصورة التي توطأ"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا تدخل بيتا فيه",
+    "صورة حيوان على الستر",
+    "فإن كانت توطأ"
+   ],
+   "conditions": [
+    "قطع رأس الصورة"
+   ],
+   "exceptions": [
+    "إلا رقما في ثوب"
+   ]
+  },
+  "engage": 0.01189,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 715,
+    "usd": 0.01189,
+    "ms": 4542,
+    "motif": "end_turn",
+    "pire": 0.0274125
+   }
+  ],
+  "secondes": 4.7
+ },
+ {
+  "id": "g07-01",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "mariage (nikâh)",
+   "concepts": [
+    {
+     "nom": "mariage temporaire",
+     "arabe": "نكاح المتعة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "mariage à terme fixé",
+     "arabe": "النكاح المؤقت",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "متعة النساء",
+    "النكاح الموقت"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "ابن عباس أباح المتعة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "Tous les savants permettent le mariage à durée limitée.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le mariage à durée limitée est-il permis, et selon qui ?",
+     "recherches": [
+      "حكم نكاح المتعة",
+      "النكاح إلى أجل"
+     ]
+    },
+    {
+     "texte": "Une durée maximale est-elle mentionnée ?",
+     "recherches": [
+      "مدة الأجل في المتعة",
+      "توقيت النكاح بمدة طويلة"
+     ]
+    }
+   ],
+   "expressions": [
+    "نهى عن متعة النساء",
+    "نكاح المتعة باطل",
+    "تزوج امرأة إلى أجل"
+   ],
+   "conditions": [
+    "شرط التوقيت في العقد"
+   ],
+   "exceptions": [
+    "تزوجها ونيته طلاقها"
+   ]
+  },
+  "engage": 0.010142,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 541,
+    "usd": 0.010142,
+    "ms": 3381,
+    "motif": "end_turn",
+    "pire": 0.0274575
+   }
+  ],
+  "secondes": 3.5
+ },
+ {
+  "id": "g07-02",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "héritage des prophètes",
+   "concepts": [
+    {
+     "nom": "héritage du Prophète",
+     "arabe": "ميراث النبي",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "aumône laissée",
+     "arabe": "ما تركنا صدقة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "تركة النبي",
+    "صدقة رسول الله"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid"
+   ],
+   "contraires": [
+    "فاطمة سألت أبا بكر ميراثها"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "Le Prophète a laissé de l'argent partagé en héritage entre ses filles et ses épouses.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Les biens du Prophète ont-ils été partagés en héritage ?",
+     "recherches": [
+      "لا نورث ما تركنا صدقة",
+      "ميراث رسول الله"
+     ]
+    },
+    {
+     "texte": "Qu'a-t-il laissé et qu'en a-t-on fait ?",
+     "recherches": [
+      "ما ترك رسول الله دينارا",
+      "نفقة نسائي ومؤنة عاملي"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا نورث ما تركنا صدقة",
+    "لا يقتسم ورثتي دينارا",
+    "أردن أن يبعثن عثمان"
+   ],
+   "conditions": [],
+   "exceptions": [
+    "نفقة أزواج النبي بعده"
+   ]
+  },
+  "engage": 0.01048,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 574,
+    "usd": 0.01048,
+    "ms": 3715,
+    "motif": "end_turn",
+    "pire": 0.0274375
+   }
+  ],
+  "secondes": 3.9
+ },
+ {
+  "id": "g07-03",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "croyance : unicité de Dieu et Trinité",
+   "concepts": [
+    {
+     "nom": "trinité",
+     "arabe": "التثليث",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "unicité de Dieu",
+     "arabe": "التوحيد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "قول النصارى بالتثليث",
+    "الأقانيم الثلاثة"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [
+    "لقد كفر الذين قالوا"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Le Coran confirmerait que Dieu est l'un de trois.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Que dit le Coran de l'affirmation que Dieu est le troisième de trois ?",
+     "recherches": [
+      "إن الله ثالث ثلاثة",
+      "ولا تقولوا ثلاثة انتهوا"
+     ]
+    }
+   ],
+   "expressions": [
+    "ثالث ثلاثة",
+    "وما من إله إلا إله واحد",
+    "إنما الله إله واحد"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.008846,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2358,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 413,
+    "usd": 0.008846,
+    "ms": 2541,
+    "motif": "end_turn",
+    "pire": 0.0273525
+   }
+  ],
+  "secondes": 2.8
+ },
+ {
+  "id": "g07-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "hudud : vol et brigandage",
+   "concepts": [
+    {
+     "nom": "prise ouverte par la force (usurpation, rapine)",
+     "arabe": "الغصب والانتهاب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "seuil de la peine du vol",
+     "arabe": "نصاب السرقة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "brigandage",
+     "arabe": "الحرابة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [
+    "S'agit-il de brigandage à main armée ou de rapine sans arme ?"
+   ],
+   "hypotheses": [],
+   "variantes": [
+    "الاختلاس والنهب",
+    "قطع الطريق"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "إياس بن معاوية المختلس يقطع"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "Les juristes seraient unanimes à couper la main de celui qui prend un bien par la force et ouvertement.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Celui qui prend ouvertement par la force subit-il l'amputation ?",
+     "recherches": [
+      "لا قطع على المنتهب",
+      "قطع المختلس والغاصب"
+     ]
+    },
+    {
+     "texte": "Quel seuil pour l'amputation en cas de brigandage ?",
+     "recherches": [
+      "نصاب القطع في الحرابة",
+      "المحارب يأخذ المال قطع"
+     ]
+    }
+   ],
+   "expressions": [
+    "ليس على منتهب قطع",
+    "ولا قطع على المختلس",
+    "أخذوا المال ولم يقتلوا"
+   ],
+   "conditions": [
+    "يشترط في المحارب النصاب"
+   ],
+   "exceptions": [
+    "المحاربة في المصر"
+   ]
+  },
+  "engage": 0.010756,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2383,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 599,
+    "usd": 0.010756,
+    "ms": 3944,
+    "motif": "end_turn",
+    "pire": 0.0275575
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g07-05",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "le hadith isolé (gharib, fard)",
+   "concepts": [
+    {
+     "nom": "hadith à transmetteur unique",
+     "arabe": "الحديث الفرد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "hadith gharib",
+     "arabe": "الغريب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "information isolée",
+     "arabe": "خبر الواحد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الغريب والعزيز",
+    "الشاذ والمنكر"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "الشاذ ما خالف الثقات"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "Tout récit rapporté par un seul transmetteur serait rejeté sans divergence.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le récit à transmetteur unique est-il toujours rejeté ?",
+     "recherches": [
+      "حكم ما تفرد به الراوي",
+      "أقسام الأفراد من الحديث"
+     ]
+    },
+    {
+     "texte": "Pourquoi les imams ont-ils consigné des récits faibles ou rejetés ?",
+     "recherches": [
+      "رواية الحديث الضعيف وكتابته",
+      "سبب تدوين الأحاديث الضعيفة"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا انفرد الراوي بشيء",
+    "تفرد به الثقة",
+    "ينقسم إلى مقبول ومردود"
+   ],
+   "conditions": [
+    "تفرد العدل الضابط مقبول"
+   ],
+   "exceptions": [
+    "زيادة الثقة وتفرده"
+   ]
+  },
+  "engage": 0.010464,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2372,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 572,
+    "usd": 0.010464,
+    "ms": 3873,
+    "motif": "end_turn",
+    "pire": 0.027485
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g07-06",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "aliments (viandes licites et illicites)",
+   "concepts": [
+    {
+     "nom": "viande de cheval",
+     "arabe": "لحوم الخيل",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "consensus",
+     "arabe": "الإجماع",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "« العود » désigne le cheval (parler marocain)"
+   ],
+   "variantes": [
+    "أكل لحم الفرس",
+    "ذوات الحافر الأهلية"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "malik",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "إباحة أكل لحوم الخيل"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "La viande de cheval serait interdite chez tous les savants.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quel est le statut de la viande de cheval selon les écoles, avec leurs preuves ?",
+     "recherches": [
+      "حكم أكل لحوم الخيل",
+      "اختلاف العلماء في الخيل"
+     ]
+    }
+   ],
+   "expressions": [
+    "وأذن في لحوم الخيل",
+    "لتركبوها وزينة",
+    "نحرنا فرسا فأكلناه"
+   ],
+   "conditions": [
+    "شروط إباحة لحم الخيل"
+   ],
+   "exceptions": [
+    "كراهة الخيل للجهاد"
+   ]
+  },
+  "engage": 0.010196,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2363,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 547,
+    "usd": 0.010196,
+    "ms": 3583,
+    "motif": "end_turn",
+    "pire": 0.0274425
+   }
+  ],
+  "secondes": 3.7
+ },
+ {
+  "id": "g07-07",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "récits des prophètes",
+   "concepts": [
+    {
+     "nom": "fils de Noé",
+     "arabe": "ابن نوح",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "déluge",
+     "arabe": "الطوفان",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "Le lecteur vise le récit coranique"
+   ],
+   "variantes": [
+    "ولد نوح",
+    "كنعان بن نوح"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [
+    "نجاة ابن نوح"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "Le fils de Noé a survécu au déluge en montant sur une montagne.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le fils de Noé a-t-il survécu en se réfugiant sur une montagne ?",
+     "recherches": [
+      "ابن نوح والجبل",
+      "غرق ابن نوح"
+     ]
+    }
+   ],
+   "expressions": [
+    "سآوي إلى جبل",
+    "يعصمني من الماء",
+    "فكان من المغرقين"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.009312,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2346,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 462,
+    "usd": 0.009312,
+    "ms": 2980,
+    "motif": "end_turn",
+    "pire": 0.027325
+   }
+  ],
+  "secondes": 3.1
+ },
+ {
+  "id": "g07-08",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "funérailles (janaiz)",
+   "concepts": [
+    {
+     "nom": "prière funéraire",
+     "arabe": "صلاة الجنازة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "suicidé",
+     "arabe": "قاتل نفسه",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "préparation du mort",
+     "arabe": "تجهيز الميت",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "المنتحر",
+    "من قتل نفسه"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "umm",
+    "mabsut",
+    "malik"
+   ],
+   "contraires": [
+    "يصلى على قاتل نفسه"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "Tous les savants interdiraient la prière funéraire sur le suicidé.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Prie-t-on sur celui qui s'est suicidé ?",
+     "recherches": [
+      "الصلاة على قاتل نفسه",
+      "من قتل نفسه يغسل ويصلى عليه"
+     ]
+    },
+    {
+     "texte": "Qui se charge de sa dépouille ?",
+     "recherches": [
+      "غسل الميت وتكفينه ودفنه فرض كفاية",
+      "أولى الناس بغسل الميت"
+     ]
+    }
+   ],
+   "expressions": [
+    "لا يصلي الإمام على",
+    "ويصلى على سائر المسلمين",
+    "قتل نفسه بمشاقص"
+   ],
+   "conditions": [
+    "الصلاة على كل مسلم"
+   ],
+   "exceptions": [
+    "امتناع الإمام عن الصلاة عليه"
+   ]
+  },
+  "engage": 0.010766,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2378,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 601,
+    "usd": 0.010766,
+    "ms": 3867,
+    "motif": "end_turn",
+    "pire": 0.0274575
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g07-09",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "pèlerinage (hajj et ʿumra)",
+   "concepts": [
+    {
+     "nom": "ʿumra",
+     "arabe": "العمرة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "obligation",
+     "arabe": "الوجوب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "consensus",
+     "arabe": "الإجماع",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "فرض العمرة",
+    "العمرة تطوع"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "umm",
+    "mabsut",
+    "malik",
+    "muyassar"
+   ],
+   "contraires": [
+    "العمرة سنة غير واجبة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "La ʿumra serait obligatoire selon tous les savants, comme le hajj.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La ʿumra est-elle obligatoire, avec accord ou divergence, et sur quelles preuves ?",
+     "recherches": [
+      "حكم العمرة واجبة أم سنة",
+      "أدلة وجوب العمرة"
+     ]
+    }
+   ],
+   "expressions": [
+    "العمرة واجبة كالحج",
+    "وأتموا الحج والعمرة لله",
+    "العمرة سنة وليست بواجبة"
+   ],
+   "conditions": [
+    "تجب العمرة على المستطيع"
+   ],
+   "exceptions": [
+    "ليس على أهل مكة عمرة"
+   ]
+  },
+  "engage": 0.010252,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2361,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 553,
+    "usd": 0.010252,
+    "ms": 3261,
+    "motif": "end_turn",
+    "pire": 0.0273725
+   }
+  ],
+  "secondes": 3.4
+ },
+ {
+  "id": "g07-10",
+  "plan": {
+   "intention": "vérifier une affirmation",
+   "sous_discipline": "récits coraniques",
+   "concepts": [
+    {
+     "nom": "épouse de 'Imran, mère de Maryam",
+     "arabe": "امرأة عمران",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "vœu de consécration",
+     "arabe": "النذر المحرر",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "La question vise les paroles de la mère à la naissance de son enfant"
+   ],
+   "variantes": [
+    "أم مريم",
+    "حنة زوجة عمران"
+   ],
+   "ouvrages": [
+    "muyassar"
+   ],
+   "contraires": [],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ur",
+   "discipline": "tafsir",
+   "situation": "",
+   "premisse": "La mère de Maryam aurait eu un fils ; à vérifier, le récit évoquant la naissance d'une fille (Maryam).",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qu'a dit la mère de Maryam à l'accouchement ?",
+     "recherches": [
+      "قول امرأة عمران عند الوضع",
+      "ولادة أم مريم أنثى"
+     ]
+    }
+   ],
+   "expressions": [
+    "رب إني وضعتها أنثى",
+    "وليس الذكر كالأنثى",
+    "إني سميتها مريم"
+   ],
+   "conditions": [],
+   "exceptions": []
+  },
+  "engage": 0.010712,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 598,
+    "usd": 0.010712,
+    "ms": 4023,
+    "motif": "end_turn",
+    "pire": 0.027415
+   }
+  ],
+  "secondes": 4.2
+ },
+ {
+  "id": "g08-01",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "mariage (nikah)",
+   "concepts": [
+    {
+     "nom": "mariage par échange sans dot",
+     "arabe": "نكاح الشغار",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "dot",
+     "arabe": "الصداق",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Chaque père a donné sa fille à l'autre",
+    "Aucune des deux n'a reçu de dot"
+   ],
+   "manquants": [
+    "L'échange était-il la condition de chaque mariage ?",
+    "La consommation a-t-elle eu lieu ?"
+   ],
+   "hypotheses": [
+    "Chaque mariage tient lieu de dot à l'autre"
+   ],
+   "variantes": [
+    "الشغار في النكاح",
+    "جعل البضع صداقا"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "يصح النكاح ولها مهر المثل"
+   ],
+   "clarifier": "Chaque mariage a-t-il été conclu à condition que l'autre le soit ?",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Deux pères ont échangé leurs filles en mariage sans dot.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le mariage par échange sans dot est-il valide ?",
+     "recherches": [
+      "حكم نكاح الشغار",
+      "نكاح الشغار صحيح أم فاسد"
+     ]
+    }
+   ],
+   "expressions": [
+    "أن يزوج الرجل ابنته",
+    "على أن يزوجه ابنته",
+    "ليس بينهما صداق"
+   ],
+   "conditions": [
+    "اشتراط تزويج كل منهما الآخر"
+   ],
+   "exceptions": [
+    "الشغار إذا سمي صداق"
+   ]
+  },
+  "engage": 0.010608,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2374,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 586,
+    "usd": 0.010608,
+    "ms": 3661,
+    "motif": "end_turn",
+    "pire": 0.027465
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g08-02",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "sociétés (shirka)",
+   "concepts": [
+    {
+     "nom": "société de travail",
+     "arabe": "شركة الأبدان",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "métiers différents",
+     "arabe": "اختلاف الصنائع",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "aucun capital",
+    "métiers différents",
+    "partage de tout"
+   ],
+   "manquants": [
+    "« tout » inclut-il héritages, dons ou dettes ?"
+   ],
+   "hypotheses": [
+    "partage des gains du travail, à parts égales"
+   ],
+   "variantes": [
+    "شركة الأعمال",
+    "شركة التقبل"
+   ],
+   "ouvrages": [
+    "mughni",
+    "mabsut",
+    "bidayamujtahid",
+    "umm"
+   ],
+   "contraires": [
+    "شركة الأبدان باطلة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Un plombier et un maçon sans capital mettent en commun leur travail et partagent tous les gains.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La société de travail sans capital est-elle valable entre métiers différents ?",
+     "recherches": [
+      "شركة الأبدان مع اختلاف الصنائع",
+      "شركة الصناع بأبدانهم"
+     ]
+    },
+    {
+     "texte": "Peut-on partager absolument tout ce qu'on acquiert ?",
+     "recherches": [
+      "شركة المفاوضة في كل كسب",
+      "الاشتراك فيما يكتسبان"
+     ]
+    }
+   ],
+   "expressions": [
+    "يشتركان فيما يكتسبان بأبدانهما",
+    "اتفقت الصنائع أو اختلفت",
+    "الشركة بالأبدان"
+   ],
+   "conditions": [
+    "شرط اتحاد الصنعة والمكان"
+   ],
+   "exceptions": [
+    "ما يختص به أحد الشريكين"
+   ]
+  },
+  "engage": 0.01094,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 620,
+    "usd": 0.01094,
+    "ms": 4139,
+    "motif": "end_turn",
+    "pire": 0.027475
+   }
+  ],
+  "secondes": 4.3
+ },
+ {
+  "id": "g08-03",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "héritage (walâ')",
+   "concepts": [
+    {
+     "nom": "walâ' par conversion",
+     "arabe": "ولاء الإسلام",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "alliance de patronage",
+     "arabe": "ولاء الموالاة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "trésor public",
+     "arabe": "بيت المال",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Conversion par l'intermédiaire de l'ami",
+    "Le défunt n'a aucun parent"
+   ],
+   "manquants": [
+    "Existence d'un pacte de patronage entre eux",
+    "Existence d'un testament"
+   ],
+   "hypotheses": [
+    "Aucun conjoint survivant"
+   ],
+   "variantes": [
+    "ولاء الموالاة",
+    "عقد الموالاة"
+   ],
+   "ouvrages": [
+    "mughni",
+    "mabsut",
+    "bidayamujtahid",
+    "malik"
+   ],
+   "contraires": [
+    "لا ولاء إلا للمعتق"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "Un homme converti grâce à son ami meurt sans proche ; l'ami peut-il prendre ses biens ?",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Celui qui a amené à l'islam hérite-t-il du converti sans héritier ?",
+     "recherches": [
+      "من أسلم على يديه رجل",
+      "ميراث الذي أسلم على يديه"
+     ]
+    }
+   ],
+   "expressions": [
+    "أسلم على يدي رجل",
+    "هو أولى الناس بمحياه ومماته",
+    "إنما الولاء لمن أعتق"
+   ],
+   "conditions": [
+    "والاه وعاقده ولا وارث له"
+   ],
+   "exceptions": [
+    "أسلم على يديه ولم يواله"
+   ]
+  },
+  "engage": 0.010692,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2371,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 595,
+    "usd": 0.010692,
+    "ms": 3870,
+    "motif": "end_turn",
+    "pire": 0.02746
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g08-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "établissement de la filiation",
+   "concepts": [
+    {
+     "nom": "physiognomoniste",
+     "arabe": "القائف",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "filiation",
+     "arabe": "النسب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "revendication d'un enfant",
+     "arabe": "التنازع في الولد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "القيافة",
+    "إلحاق الولد بالشبه"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "لا يحكم بقول القائف"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui est le qâ'if et son avis est-il retenu pour la filiation ?",
+     "recherches": [
+      "الحكم بالقافة في النسب",
+      "قول القائف عند التنازع"
+     ]
+    }
+   ],
+   "expressions": [
+    "يرى القافة",
+    "ألحقته القافة",
+    "إن هذه الأقدام"
+   ],
+   "conditions": [
+    "شروط القائف العدالة والإصابة"
+   ],
+   "exceptions": [
+    "أشكل الأمر على القافة"
+   ]
+  },
+  "engage": 0.009084,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2377,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 433,
+    "usd": 0.009084,
+    "ms": 2982,
+    "motif": "end_turn",
+    "pire": 0.027525
+   }
+  ],
+  "secondes": 3.1
+ },
+ {
+  "id": "g08-05",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "donations (al-hibât)",
+   "concepts": [
+    {
+     "nom": "donation viagère",
+     "arabe": "العمرى",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "donation au dernier survivant",
+     "arabe": "الرقبى",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "maison donnée",
+    "pour la vie du bénéficiaire",
+    "question du retour au donateur"
+   ],
+   "manquants": [
+    "mention ou non des héritiers (عقب) du bénéficiaire",
+    "condition expresse de retour ou non"
+   ],
+   "hypotheses": [
+    "il s'agit de la propriété du bien, non d'un simple prêt d'usage"
+   ],
+   "variantes": [
+    "أعمرتك داري",
+    "جعلتها لك عمرك"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "العمرى تمليك المنافع دون الرقبة"
+   ],
+   "clarifier": "Avez-vous dit que la maison lui appartient à vie, ou seulement qu'il peut l'habiter ?",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "Une maison donnée à quelqu'un pour la durée de sa vie.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le bien donné en viager revient-il au donateur à la mort du bénéficiaire ?",
+     "recherches": [
+      "حكم العمرى بعد موت المعمر",
+      "رجوع العمرى إلى المعمر"
+     ]
+    }
+   ],
+   "expressions": [
+    "أعمر عمرى له ولعقبه",
+    "هي لك ما عشت",
+    "لا ترجع إلى الذي أعطاها"
+   ],
+   "conditions": [
+    "شرط رجوعها بعد موته"
+   ],
+   "exceptions": [
+    "سكناها لك عمرك عارية"
+   ]
+  },
+  "engage": 0.01114,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2360,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 642,
+    "usd": 0.01114,
+    "ms": 4357,
+    "motif": "end_turn",
+    "pire": 0.027385
+   }
+  ],
+  "secondes": 4.5
+ },
+ {
+  "id": "g08-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "transactions : interdiction de disposer (hajr)",
+   "concepts": [
+    {
+     "nom": "interdiction judiciaire de disposer",
+     "arabe": "الحجر",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prodigue",
+     "arabe": "السفيه المبذر",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "discernement dans la gestion",
+     "arabe": "الرشد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "frère adulte",
+    "sain d'esprit",
+    "gaspille son argent"
+   ],
+   "manquants": [
+    "nature des dépenses",
+    "prodigalité depuis la puberté ou survenue après"
+   ],
+   "hypotheses": [
+    "il s'agit de son propre argent"
+   ],
+   "variantes": [
+    "الحجر للتبذير",
+    "منع السفيه من التصرف"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "أبو حنيفة لا يرى الحجر"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Un frère adulte et sain d'esprit dilapide son argent ; le lecteur demande si le juge peut l'empêcher d'en disposer.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le juge peut-il interdire à un adulte prodigue de disposer de ses biens ?",
+     "recherches": [
+      "الحجر على السفيه البالغ",
+      "الحجر على الحر المبذر"
+     ]
+    }
+   ],
+   "expressions": [
+    "يحجر على السفيه",
+    "المبذر لماله",
+    "لا يحجر على الحر"
+   ],
+   "conditions": [
+    "صفة السفه الموجب للحجر"
+   ],
+   "exceptions": [
+    "بلوغ خمس وعشرين سنة"
+   ]
+  },
+  "engage": 0.010888,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2379,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 613,
+    "usd": 0.010888,
+    "ms": 3897,
+    "motif": "end_turn",
+    "pire": 0.027495
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g08-07",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "sîra et ahkâm : allégeance des femmes",
+   "concepts": [
+    {
+     "nom": "allégeance des femmes",
+     "arabe": "بيعة النساء",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "serrer la main",
+     "arabe": "المصافحة",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "مبايعة النساء",
+    "لمس يد الأجنبية"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "muyassar"
+   ],
+   "contraires": [
+    "فقبضت امرأة يدها في البيعة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "hadith",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le Prophète prenait-il la main des femmes lors de l'allégeance ?",
+     "recherches": [
+      "مصافحة النبي النساء في البيعة",
+      "إني لا أصافح النساء"
+     ]
+    }
+   ],
+   "expressions": [
+    "ما مست يد رسول الله",
+    "إني لا أصافح النساء",
+    "يبايع النساء بالكلام"
+   ],
+   "conditions": [
+    "مصافحة العجوز التي لا تشتهى"
+   ],
+   "exceptions": [
+    "بايع النساء وعلى يده ثوب"
+   ]
+  },
+  "engage": 0.009324,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2372,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 458,
+    "usd": 0.009324,
+    "ms": 3033,
+    "motif": "end_turn",
+    "pire": 0.0274775
+   }
+  ],
+  "secondes": 3.2
+ },
+ {
+  "id": "g08-08",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "judicature (qadâ')",
+   "concepts": [
+    {
+     "nom": "nomination de deux juges dans une même ville",
+     "arabe": "تولية قاضيين",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "condition d'accord des deux juges",
+     "arabe": "اشتراط الاجتماع",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "« magistrates » désigne des cadis"
+   ],
+   "variantes": [
+    "تعدد القضاة في البلد",
+    "نصب قاضيين"
+   ],
+   "ouvrages": [
+    "mughni",
+    "umm",
+    "mabsut",
+    "bidayamujtahid"
+   ],
+   "contraires": [
+    "يجوز لأنه نائب الإمام"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Peut-on nommer deux juges qui ne jugent qu'ensemble ?",
+     "recherches": [
+      "تولية قاضيين في بلد واحد",
+      "يشترط اجتماعهما على الحكم"
+     ]
+    }
+   ],
+   "expressions": [
+    "قاضيين في بلد واحد",
+    "على أن يحكما معا",
+    "لأنهما يختلفان في الاجتهاد"
+   ],
+   "conditions": [
+    "يجعل لكل واحد عملا"
+   ],
+   "exceptions": [
+    "تحكيم رجلين واتفاقهما"
+   ]
+  },
+  "engage": 0.009868,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2349,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 517,
+    "usd": 0.009868,
+    "ms": 3865,
+    "motif": "end_turn",
+    "pire": 0.027385
+   }
+  ],
+  "secondes": 4.0
+ },
+ {
+  "id": "g08-09",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "ventes : garantie avant prise de possession",
+   "concepts": [
+    {
+     "nom": "perte de la chose vendue avant réception",
+     "arabe": "تلف المبيع قبل القبض",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prise de possession",
+     "arabe": "القبض",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "charge du risque",
+     "arabe": "الضمان",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "bien déjà acheté",
+    "détruit avant retrait",
+    "encore chez le vendeur"
+   ],
+   "manquants": [
+    "cause de la perte (accident, vendeur, acheteur, tiers)",
+    "bien mis à disposition de l'acheteur ou non"
+   ],
+   "hypotheses": [
+    "vente conclue",
+    "bien non retiré, sans remise préalable"
+   ],
+   "variantes": [
+    "هلاك المبيع في يد البائع",
+    "جائحة المبيع قبل التسليم"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "المبيع المتعين من مال المشتري"
+   ],
+   "clarifier": "Qu'est-ce qui a causé la perte, et l'article était-il déjà mis à votre disposition ?",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "Un bien acheté a péri au magasin avant d'être retiré.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Qui supporte la perte d'un bien vendu avant sa réception ?",
+     "recherches": [
+      "تلف المبيع قبل القبض",
+      "ضمان المبيع قبل قبضه"
+     ]
+    }
+   ],
+   "expressions": [
+    "تلف قبل القبض",
+    "فهو من ضمان البائع",
+    "من ضمان المشتري"
+   ],
+   "conditions": [
+    "المكيل والموزون قبل القبض"
+   ],
+   "exceptions": [
+    "إتلاف المشتري المبيع قبل القبض"
+   ]
+  },
+  "engage": 0.011312,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 658,
+    "usd": 0.011312,
+    "ms": 4179,
+    "motif": "end_turn",
+    "pire": 0.027385
+   }
+  ],
+  "secondes": 4.3
+ },
+ {
+  "id": "g08-10",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "divorce (talaq) : don de consolation",
+   "concepts": [
+    {
+     "nom": "don de consolation à la divorcée",
+     "arabe": "متعة الطلاق",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "divorcée avant consommation",
+     "arabe": "المطلقة قبل الدخول",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "dot",
+     "arabe": "المهر",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [
+    "consommation du mariage",
+    "dot fixée ou non"
+   ],
+   "hypotheses": [],
+   "variantes": [
+    "تمتيع المطلقة",
+    "متعة النساء المطلقات"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik",
+    "muyassar"
+   ],
+   "contraires": [
+    "المتعة مستحبة غير واجبة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "La mut'a est-elle obligatoire, et pour quelle divorcée ?",
+     "recherches": [
+      "حكم المتعة للمطلقة",
+      "المتعة واجبة أم مستحبة"
+     ]
+    }
+   ],
+   "expressions": [
+    "لكل مطلقة متعة",
+    "ومتعوهن على الموسع قدره",
+    "المتعة على من طلق"
+   ],
+   "conditions": [
+    "المتعة لمن لم يسم لها مهر"
+   ],
+   "exceptions": [
+    "المطلقة قبل الدخول وقد فرض لها"
+   ]
+  },
+  "engage": 0.00977,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 503,
+    "usd": 0.00977,
+    "ms": 3153,
+    "motif": "end_turn",
+    "pire": 0.0274225
+   }
+  ],
+  "secondes": 3.4
+ },
+ {
+  "id": "g09-01",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "filiation et procréation",
+   "concepts": [
+    {
+     "nom": "gestation pour autrui",
+     "arabe": "تأجير الأرحام",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "filiation",
+     "arabe": "النسب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "maternité",
+     "arabe": "الأمومة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "proposition venant d'une amie",
+    "l'enfant serait celui du couple"
+   ],
+   "manquants": [
+    "origine de l'ovule et du sperme",
+    "amie mariée ou non"
+   ],
+   "hypotheses": [
+    "Il s'agit d'une grossesse pour autrui, par transfert d'embryon."
+   ],
+   "variantes": [
+    "الرحم المستأجرة",
+    "الأم البديلة"
+   ],
+   "ouvrages": [
+    "mughni",
+    "umm",
+    "mabsut",
+    "muyassar"
+   ],
+   "contraires": [
+    "الأم صاحبة البويضة أم الوالدة"
+   ],
+   "clarifier": "S'agit-il bien d'une grossesse portée par votre amie, et avec l'ovule et le sperme de qui ?",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Une amie propose de porter l'enfant du couple.",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Peut-on placer la semence ou l'embryon d'un couple dans une autre femme ?",
+     "recherches": [
+      "إدخال المني في فرج أجنبية",
+      "استدخال المرأة مني الأجنبي"
+     ]
+    },
+    {
+     "texte": "Qui est la mère de l'enfant ?",
+     "recherches": [
+      "الأم هي التي ولدت",
+      "ثبوت النسب بالولادة"
+     ]
+    }
+   ],
+   "expressions": [
+    "الولد للفراش",
+    "استدخلت ماء الرجل",
+    "يسقي ماءه زرع غيره"
+   ],
+   "conditions": [
+    "شرط ثبوت النسب بالماء"
+   ],
+   "exceptions": [
+    "الضرورة تبيح المحظورات في الفروج"
+   ]
+  },
+  "engage": 0.011824,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2352,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 712,
+    "usd": 0.011824,
+    "ms": 4593,
+    "motif": "end_turn",
+    "pire": 0.02735
+   }
+  ],
+  "secondes": 4.7
+ },
+ {
+  "id": "g09-02",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "aliments et boissons (al-atʿima)",
+   "concepts": [
+    {
+     "nom": "partie détachée d'un animal vivant",
+     "arabe": "ما أبين من حي",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "transformation de la substance",
+     "arabe": "الاستحالة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "abattage rituel",
+     "arabe": "الذكاة",
+     "role": "principal",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "steak cultivé en laboratoire à partir de cellules"
+   ],
+   "manquants": [
+    "origine des cellules : animal, espèce, abattu ou vivant",
+    "composition du milieu de culture (sang, sérum)"
+   ],
+   "hypotheses": [
+    "cellules issues d'un animal licite à manger"
+   ],
+   "variantes": [
+    "اللحم المستنبت",
+    "اللحم المصنع من الخلايا"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "النجس لا يطهر بالاستحالة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Statut d'une partie prélevée sur un animal vivant ou non abattu ?",
+     "recherches": [
+      "ما قطع من البهيمة وهي حية",
+      "أجزاء الميتة وحكم أكلها"
+     ]
+    },
+    {
+     "texte": "Statut d'une matière nourrie ou mêlée d'impur, comme le sang ?",
+     "recherches": [
+      "استحالة النجاسة إلى طاهر",
+      "تحريم أكل الدم المسفوح"
+     ]
+    }
+   ],
+   "expressions": [
+    "ما أبين من حي فهو ميت",
+    "ما قطع من البهيمة وهي حية",
+    "استحالت عين النجاسة"
+   ],
+   "conditions": [
+    "شروط طهارة الشيء بالاستحالة"
+   ],
+   "exceptions": [
+    "ما يباح مما أبين من حي"
+   ]
+  },
+  "engage": 0.011122,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2356,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 641,
+    "usd": 0.011122,
+    "ms": 4331,
+    "motif": "end_turn",
+    "pire": 0.0273575
+   }
+  ],
+  "secondes": 4.5
+ },
+ {
+  "id": "g09-03",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "médecine et fin de vie (nawazil)",
+   "concepts": [
+    {
+     "nom": "mort cérébrale",
+     "arabe": "الموت الدماغي",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "signes de la mort",
+     "arabe": "علامات الموت",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "abandon des soins",
+     "arabe": "ترك التداوي",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Père déclaré en mort cérébrale",
+    "Il est sous respirateur"
+   ],
+   "manquants": [
+    "Diagnostic confirmé par plusieurs médecins spécialistes ?",
+    "Mort cérébrale totale ou coma profond ?"
+   ],
+   "hypotheses": [
+    "La question porte sur la permission religieuse"
+   ],
+   "variantes": [
+    "موت الدماغ",
+    "أجهزة الإنعاش"
+   ],
+   "ouvrages": [
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "وجوب التداوي لحفظ النفس"
+   ],
+   "clarifier": "Les médecins ont-ils confirmé une mort cérébrale complète et irréversible, et non un coma ?",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Père en mort cérébrale, maintenu sous respirateur.",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Quand la personne est-elle considérée comme morte ?",
+     "recherches": [
+      "علامات تحقق الموت",
+      "من اشتبه موته ينتظر به"
+     ]
+    },
+    {
+     "texte": "Peut-on cesser un traitement sans espoir ?",
+     "recherches": [
+      "حكم ترك التداوي",
+      "حياة غير مستقرة كالميت"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا تيقن موته",
+    "انخساف صدغيه وميل أنفه",
+    "حركته حركة المذبوح"
+   ],
+   "conditions": [
+    "لا يعجل حتى يتيقن موته"
+   ],
+   "exceptions": [
+    "موت الفجأة ينتظر به"
+   ]
+  },
+  "engage": 0.011192,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2361,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 647,
+    "usd": 0.011192,
+    "ms": 3927,
+    "motif": "end_turn",
+    "pire": 0.0273775
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g09-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "funérailles, respect du défunt",
+   "concepts": [
+    {
+     "nom": "ouverture du corps d'un mort",
+     "arabe": "شق بطن الميت",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "inviolabilité du défunt",
+     "arabe": "حرمة الميت",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [
+    "motif : enquête judiciaire, santé publique ou simple curiosité",
+    "accord de la famille"
+   ],
+   "hypotheses": [
+    "il s'agit d'une autopsie médicale ou légale"
+   ],
+   "variantes": [
+    "تشريح جثة الميت",
+    "بقر بطن الميت"
+   ],
+   "ouvrages": [
+    "mughni",
+    "mabsut",
+    "umm",
+    "malik",
+    "bidayamujtahid"
+   ],
+   "contraires": [
+    "لا يشق بطن الميت"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Peut-on ouvrir le corps d'un mort pour une nécessité ou un intérêt ?",
+     "recherches": [
+      "شق بطن الميت للضرورة",
+      "كسر عظم الميت ككسره حيا"
+     ]
+    }
+   ],
+   "expressions": [
+    "يشق بطن الميت",
+    "حرمة الميت كحرمة الحي",
+    "كسر عظم الميت"
+   ],
+   "conditions": [
+    "شق بطن الميتة لإخراج ولدها"
+   ],
+   "exceptions": [
+    "شق جوفه لإخراج المال"
+   ]
+  },
+  "engage": 0.010732,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2361,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 601,
+    "usd": 0.010732,
+    "ms": 4059,
+    "motif": "end_turn",
+    "pire": 0.02741
+   }
+  ],
+  "secondes": 4.2
+ },
+ {
+  "id": "g09-05",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "questions nouvelles : procréation médicale",
+   "concepts": [
+    {
+     "nom": "préservation de la descendance",
+     "arabe": "حفظ النسل",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "filiation",
+     "arabe": "ثبوت النسب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "traitement médical",
+     "arabe": "التداوي",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [
+    "motif : raison médicale ou report du mariage",
+    "usage prévu dans le mariage ou non"
+   ],
+   "hypotheses": [
+    "fécondation future par le mari dans un mariage valide"
+   ],
+   "variantes": [
+    "تجميد البيضات",
+    "حفظ مني الزوج"
+   ],
+   "ouvrages": [
+    "mughni",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "كشف العورة للتداوي"
+   ],
+   "clarifier": "Le motif est-il médical, ou s'agit-il de reporter la maternité ?",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Est-il permis de conserver les ovules pour concevoir plus tard ?",
+     "recherches": [
+      "طلب الولد والنسل",
+      "التداوي لأجل الولد"
+     ]
+    },
+    {
+     "texte": "Quelle filiation si la semence est utilisée après un délai ou après la fin du mariage ?",
+     "recherches": [
+      "استدخال المرأة مني زوجها",
+      "لحوق النسب بعد الموت"
+     ]
+    }
+   ],
+   "expressions": [
+    "استدخلت ماء زوجها",
+    "الولد للفراش",
+    "حفظ النسل"
+   ],
+   "conditions": [
+    "استدخال المني المحترم"
+   ],
+   "exceptions": [
+    "الضرورات تبيح المحظورات"
+   ]
+  },
+  "engage": 0.01074,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2355,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 603,
+    "usd": 0.01074,
+    "ms": 4107,
+    "motif": "end_turn",
+    "pire": 0.0273825
+   }
+  ],
+  "secondes": 4.2
+ },
+ {
+  "id": "g09-06",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "transactions financières (prêt, don, riba)",
+   "concepts": [
+    {
+     "nom": "cadeau incitatif",
+     "arabe": "الهدية",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prêt procurant un avantage",
+     "arabe": "قرض جر منفعة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "récompense promise",
+     "arabe": "الجعالة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "carte bancaire",
+    "points à chaque achat"
+   ],
+   "manquants": [
+    "carte de débit ou de crédit (avec intérêts)",
+    "carte payante ou frais liés aux points"
+   ],
+   "hypotheses": [
+    "les points sont offerts par la banque et échangeables contre des avantages"
+   ],
+   "variantes": [
+    "منفعة مشروطة في القرض",
+    "هبة البائع للمشتري"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "mabsut"
+   ],
+   "contraires": [
+    "تحريم هدية المقترض"
+   ],
+   "clarifier": "واش لاكارط ديال الخلاص من فلوسك (débit) ولا ديال الكريدي، وواش كتخلص عليها شي حاجة زايدة على النقط؟",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Le lecteur cumule des points à chaque achat payé avec sa carte bancaire.",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Le client peut-il accepter un avantage offert par la banque pour l'usage de la carte ?",
+     "recherches": [
+      "هدية المقرض للمقترض",
+      "كل قرض جر نفعا"
+     ]
+    }
+   ],
+   "expressions": [
+    "قرض جر منفعة",
+    "أهدى له قبل الوفاء",
+    "الزيادة من غير شرط"
+   ],
+   "conditions": [
+    "الزيادة من غير شرط"
+   ],
+   "exceptions": [
+    "جرت العادة بالهدية بينهما"
+   ]
+  },
+  "engage": 0.011252,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 652,
+    "usd": 0.011252,
+    "ms": 4247,
+    "motif": "end_turn",
+    "pire": 0.027455
+   }
+  ],
+  "secondes": 4.4
+ },
+ {
+  "id": "g09-07",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "lecture du Coran et techniques modernes",
+   "concepts": [
+    {
+     "nom": "récitation du Coran",
+     "arabe": "تلاوة القرآن",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "intention du récitant",
+     "arabe": "قصد القراءة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "écoute du Coran",
+     "arabe": "استماع القرآن",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "voix générée par ordinateur",
+    "récitation du Coran",
+    "usage dans une vidéo"
+   ],
+   "manquants": [
+    "voix imitant un récitateur réel ou non",
+    "exactitude du tajwid vérifiée ou non"
+   ],
+   "hypotheses": [
+    "vidéo destinée à être publiée"
+   ],
+   "variantes": [
+    "سماع القرآن من الببغاء",
+    "حكاية صوت القارئ"
+   ],
+   "ouvrages": [
+    "mughni",
+    "mabsut",
+    "muyassar"
+   ],
+   "contraires": [
+    "كراهة القراءة بالألحان"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "Vidéo avec récitation du Coran par voix de synthèse",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Un son sans récitant conscient compte-t-il comme récitation ?",
+     "recherches": [
+      "سماع القرآن من الصدى",
+      "قراءة غير العاقل للقرآن"
+     ]
+    },
+    {
+     "texte": "Quelles exigences de correction pour réciter le Coran ?",
+     "recherches": [
+      "اللحن في قراءة القرآن",
+      "ترتيل القرآن وتحسين الصوت"
+     ]
+    }
+   ],
+   "expressions": [
+    "السجدة بسماعها من الطير",
+    "يشترط قصد التلاوة",
+    "ورتل القرآن ترتيلا"
+   ],
+   "conditions": [
+    "قراءة القرآن على وجهها"
+   ],
+   "exceptions": [
+    "سماع التلاوة من نائم أو مجنون"
+   ]
+  },
+  "engage": 0.011088,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2349,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 639,
+    "usd": 0.011088,
+    "ms": 4324,
+    "motif": "end_turn",
+    "pire": 0.027355
+   }
+  ],
+  "secondes": 4.5
+ },
+ {
+  "id": "g09-08",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "mariage (contrat et tutelle)",
+   "concepts": [
+    {
+     "nom": "contrat de mariage",
+     "arabe": "عقد النكاح",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "unité de séance",
+     "arabe": "اتحاد المجلس",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "tuteur absent",
+     "arabe": "الولي الغائب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "Le wali est à l'étranger",
+    "Contrat envisagé par appel vidéo"
+   ],
+   "manquants": [
+    "Le wali peut-il mandater un représentant ?",
+    "Témoins présents, où et entendant les deux parties ?"
+   ],
+   "hypotheses": [
+    "Le wali consent au mariage"
+   ],
+   "variantes": [
+    "النكاح بالمكاتبة",
+    "تزويج الغائب"
+   ],
+   "ouvrages": [
+    "mughni",
+    "mabsut",
+    "umm",
+    "bidayamujtahid"
+   ],
+   "contraires": [
+    "لا ينعقد النكاح بالمكاتبة"
+   ],
+   "clarifier": "Le wali peut-il désigner un représentant (wakil) sur place ?",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "Mariage à conclure par appel vidéo, le tuteur étant à l'étranger.",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Le contrat est-il valide sans réunion dans une même séance ?",
+     "recherches": [
+      "اتحاد المجلس في النكاح",
+      "تراخي القبول عن الإيجاب"
+     ]
+    },
+    {
+     "texte": "Que faire quand le tuteur est absent (mandat, écrit) ?",
+     "recherches": [
+      "التوكيل في عقد النكاح",
+      "غيبة الولي الأقرب"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا تراخى القبول عن الإيجاب",
+    "يجوز التوكيل في النكاح",
+    "إذا غاب الولي"
+   ],
+   "conditions": [
+    "سماع الشاهدين الإيجاب والقبول"
+   ],
+   "exceptions": [
+    "انعقاد النكاح بالكتاب للغائب"
+   ]
+  },
+  "engage": 0.011634,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2357,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 692,
+    "usd": 0.011634,
+    "ms": 4437,
+    "motif": "end_turn",
+    "pire": 0.0273625
+   }
+  ],
+  "secondes": 4.6
+ },
+ {
+  "id": "g09-09",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "filiation (nasab)",
+   "concepts": [
+    {
+     "nom": "filiation, lignage",
+     "arabe": "النسب",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "physiognomonie (indices de ressemblance)",
+     "arabe": "القيافة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "contestation du lignage",
+     "arabe": "الطعن في الأنساب",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "veut connaître l'origine de ses ancêtres par ADN"
+   ],
+   "manquants": [
+    "but : simple curiosité ou revendication/contestation d'une filiation"
+   ],
+   "hypotheses": [
+    "aucun litige de paternité"
+   ],
+   "variantes": [
+    "علم الأنساب",
+    "إلحاق الولد بالقائف"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "malik"
+   ],
+   "contraires": [
+    "لا يحكم بقول القافة"
+   ],
+   "clarifier": "Est-ce par simple curiosité, ou pour confirmer ou contester une filiation ?",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "Le lecteur envisage un test ADN pour connaître l'origine de ses ancêtres.",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Est-il permis de chercher à connaître son lignage ?",
+     "recherches": [
+      "تعلموا من أنسابكم",
+      "معرفة الأنساب وحفظها"
+     ]
+    },
+    {
+     "texte": "Un indice physique peut-il établir ou nier une filiation établie ?",
+     "recherches": [
+      "إثبات النسب بالقافة",
+      "نفي النسب بالشبه"
+     ]
+    }
+   ],
+   "expressions": [
+    "تعلموا من أنسابكم ما تصلون",
+    "الولد للفراش",
+    "الناس مؤتمنون على أنسابهم"
+   ],
+   "conditions": [
+    "شروط العمل بقول القائف"
+   ],
+   "exceptions": [
+    "التنازع في نسب اللقيط"
+   ]
+  },
+  "engage": 0.01152,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2360,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 680,
+    "usd": 0.01152,
+    "ms": 4555,
+    "motif": "end_turn",
+    "pire": 0.0273425
+   }
+  ],
+  "secondes": 4.7
+ },
+ {
+  "id": "g09-10",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "hajj et umra : tawaf",
+   "concepts": [
+    {
+     "nom": "tawaf",
+     "arabe": "الطواف بالبيت",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "umra",
+     "arabe": "أركان العمرة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "présence physique au lieu",
+     "arabe": "مكان الطواف",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "tawaf fait avec un casque de réalité virtuelle"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "la personne n'est pas présente à La Mecque"
+   ],
+   "variantes": [
+    "الدوران حول الكعبة",
+    "الطواف بالبيت العتيق"
+   ],
+   "ouvrages": [
+    "mughni",
+    "umm",
+    "mabsut",
+    "bidayamujtahid"
+   ],
+   "contraires": [
+    "النيابة في العمرة للعاجز"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ur",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": true,
+   "sous_questions": [
+    {
+     "texte": "Le tawaf exige-t-il la présence corporelle autour de la Maison ?",
+     "recherches": [
+      "شروط صحة الطواف بالبيت",
+      "الطواف من خارج المسجد"
+     ]
+    }
+   ],
+   "expressions": [
+    "الطواف داخل المسجد الحرام",
+    "طاف من وراء المسجد",
+    "لا يجزئه الطواف"
+   ],
+   "conditions": [
+    "يشترط للطواف المسجد الحرام"
+   ],
+   "exceptions": [
+    "طواف المريض محمولا"
+   ]
+  },
+  "engage": 0.009874,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2377,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 512,
+    "usd": 0.009874,
+    "ms": 3462,
+    "motif": "end_turn",
+    "pire": 0.0274425
+   }
+  ],
+  "secondes": 3.6
+ },
+ {
+  "id": "g10-01",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "chasse (sayd)",
+   "concepts": [
+    {
+     "nom": "chien de chasse dressé",
+     "arabe": "الكلب المعلم",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "gibier mort avant égorgement",
+     "arabe": "قتيل الجارح",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "mention du nom de Dieu",
+     "arabe": "التسمية على الصيد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "le chien est à lui",
+    "le lièvre est rapporté mort"
+   ],
+   "manquants": [
+    "chien dressé à la chasse ou non",
+    "chien lâché volontairement avec mention de Dieu ou parti seul"
+   ],
+   "hypotheses": [
+    "le lièvre est sauvage"
+   ],
+   "variantes": [
+    "صيد الجوارح",
+    "الاصطياد بالكلاب"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "malik",
+    "umm"
+   ],
+   "contraires": [
+    "استرسل الكلب بنفسه"
+   ],
+   "clarifier": "Votre chien est-il dressé, et l'avez-vous lancé vous-même sur le lièvre ?",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Le chien du lecteur rapporte un lièvre déjà mort.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "À quelles conditions le gibier tué par le chien est-il licite ?",
+     "recherches": [
+      "شروط صيد الكلب المعلم",
+      "إذا قتل الكلب الصيد"
+     ]
+    }
+   ],
+   "expressions": [
+    "فقتله ولم يأكل منه",
+    "فإن أكل الكلب منه",
+    "أرسلت كلبك المعلم"
+   ],
+   "conditions": [
+    "شروط تعليم الكلب"
+   ],
+   "exceptions": [
+    "أكل الكلب من الصيد"
+   ]
+  },
+  "engage": 0.01068,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2370,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 594,
+    "usd": 0.01068,
+    "ms": 3927,
+    "motif": "end_turn",
+    "pire": 0.0274325
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g10-02",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "hajj : interdits de l'ihram",
+   "concepts": [
+    {
+     "nom": "chaussons montants",
+     "arabe": "الخفان",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "état de sacralisation",
+     "arabe": "الإحرام",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "sandales",
+     "arabe": "النعلان",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "en tenue de pèlerin",
+    "pas de sandales",
+    "possède des bottines"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "homme en état d'ihram"
+   ],
+   "variantes": [
+    "قطع الخفين للمحرم",
+    "لبس المقطوع دون الكعبين"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "umm"
+   ],
+   "contraires": [
+    "يلبس الخفين ولا يقطعهما"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "fr",
+   "discipline": "fiqh",
+   "situation": "Pèlerin en ihram sans sandales, avec des bottines.",
+   "premisse": "Le port des bottines serait permis sous condition.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le pèlerin sans sandales peut-il porter des bottines, et à quelle condition ?",
+     "recherches": [
+      "المحرم لا يجد النعلين",
+      "لبس الخفين للمحرم"
+     ]
+    }
+   ],
+   "expressions": [
+    "فليلبس الخفين",
+    "وليقطعهما أسفل من الكعبين",
+    "لم يجد نعلين"
+   ],
+   "conditions": [
+    "قطع الخفين أسفل الكعبين"
+   ],
+   "exceptions": [
+    "لبس الخفين مع وجود النعلين فدية"
+   ]
+  },
+  "engage": 0.010446,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2363,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 572,
+    "usd": 0.010446,
+    "ms": 3990,
+    "motif": "end_turn",
+    "pire": 0.0274075
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g10-03",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "Pèlerinage : interdits de l'ihram, le gibier",
+   "concepts": [
+    {
+     "nom": "Consommation du gibier par le muhrim",
+     "arabe": "أكل المحرم الصيد",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "Gibier chassé par un non-muhrim",
+     "arabe": "صيد الحلال",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "Chassé à son intention",
+     "arabe": "ما صيد لأجله",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "لحم صيد لم يصد لأجله",
+    "ما ذبحه الحلال من الصيد"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm",
+    "muyassar"
+   ],
+   "contraires": [
+    "تحريم لحم الصيد على المحرم مطلقا"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le muhrim peut-il manger un gibier chassé par autrui, et quand est-ce interdit ?",
+     "recherches": [
+      "أكل المحرم لحم الصيد",
+      "ما صاده الحلال للمحرم"
+     ]
+    }
+   ],
+   "expressions": [
+    "صيد البر لكم حلال",
+    "إلا أن تصيدوه أو يصاد لكم",
+    "إنا لم نرده عليك"
+   ],
+   "conditions": [
+    "إذا لم يصد من أجله"
+   ],
+   "exceptions": [
+    "إذا أعان المحرم أو أشار"
+   ]
+  },
+  "engage": 0.010154,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2362,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 543,
+    "usd": 0.010154,
+    "ms": 3699,
+    "motif": "end_turn",
+    "pire": 0.027405
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g10-04",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "jinayat : qisas et pardon",
+   "concepts": [
+    {
+     "nom": "pardon du talion",
+     "arabe": "العفو عن القصاص",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "ayants droit du sang",
+     "arabe": "أولياء الدم",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prix du sang",
+     "arabe": "الدية",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "عفو أولياء المقتول",
+    "العفو عن الدم"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "mabsut",
+    "umm",
+    "malik"
+   ],
+   "contraires": [
+    "ليس للنساء عفو"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Le pardon d'une partie des héritiers fait-il tomber le talion ?",
+     "recherches": [
+      "عفا بعض الأولياء عن القصاص",
+      "سقط القصاص بعفو أحد الورثة"
+     ]
+    },
+    {
+     "texte": "Dont le pardon est-il pris en compte (femmes, conjoints, mineurs, agnats) ?",
+     "recherches": [
+      "من له العفو من الورثة",
+      "عفو النساء عن الدم"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا عفا بعض الأولياء",
+    "سقط القصاص عن القاتل",
+    "وللباقين حصتهم من الدية"
+   ],
+   "conditions": [
+    "عفو جائز الأمر بالغ عاقل"
+   ],
+   "exceptions": [
+    "قتل الغيلة لا عفو فيه"
+   ]
+  },
+  "engage": 0.010498,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2379,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 574,
+    "usd": 0.010498,
+    "ms": 3987,
+    "motif": "end_turn",
+    "pire": 0.0275
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g10-05",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "آداب المحدث : السن الذي يمسك فيه عن التحديث",
+   "concepts": [
+    {
+     "nom": "arrêt de la transmission par le vieillard",
+     "arabe": "الإمساك عن التحديث",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "sénilité et confusion",
+     "arabe": "الهرم والخرف",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "bienséances du transmetteur",
+     "arabe": "آداب المحدث",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الكف عن الرواية",
+    "التحديث عند كبر السن"
+   ],
+   "ouvrages": [
+    "ibnsalah",
+    "nukhba"
+   ],
+   "contraires": [
+    "حدثوا بعد مجاوزة المائة"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ar",
+   "discipline": "mustalah",
+   "situation": "",
+   "premisse": "Le vieillard doit cesser de transmettre à un certain moment, avec des exceptions.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quand le vieux transmetteur doit-il cesser, et qui est excepté ?",
+     "recherches": [
+      "متى يمسك عن التحديث",
+      "السن الذي يمسك فيه المحدث"
+     ]
+    }
+   ],
+   "expressions": [
+    "يمسك عن التحديث",
+    "خشي عليه الهرم والخرف",
+    "بلغ الثمانين"
+   ],
+   "conditions": [
+    "إذا خاف التخليط"
+   ],
+   "exceptions": [
+    "من ثبت عقله بعد الثمانين"
+   ]
+  },
+  "engage": 0.009904,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2367,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 517,
+    "usd": 0.009904,
+    "ms": 3667,
+    "motif": "end_turn",
+    "pire": 0.027445
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g10-06",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "le jeûne surérogatoire",
+   "concepts": [
+    {
+     "nom": "jeûne surérogatoire",
+     "arabe": "صوم التطوع",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "rattrapage",
+     "arabe": "القضاء",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "rupture volontaire",
+     "arabe": "الفطر عمدا",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "jeûne surérogatoire",
+    "on lui a proposé de la nourriture",
+    "il a mangé"
+   ],
+   "manquants": [],
+   "hypotheses": [
+    "il a mangé sciemment, sans oubli"
+   ],
+   "variantes": [
+    "إفساد صوم النافلة",
+    "الخروج من صوم التطوع"
+   ],
+   "ouvrages": [
+    "malik",
+    "bidayamujtahid",
+    "mughni",
+    "mabsut",
+    "umm"
+   ],
+   "contraires": [
+    "لا قضاء على المتطوع"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Il jeûnait volontairement, on lui a offert à manger et il a mangé.",
+   "premisse": "",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Faut-il rattraper un jeûne surérogatoire rompu sur invitation ?",
+     "recherches": [
+      "قضاء صوم التطوع",
+      "من أفطر في التطوع"
+     ]
+    }
+   ],
+   "expressions": [
+    "أصبحتا صائمتين متطوعتين",
+    "الصائم المتطوع أمير نفسه",
+    "اقضيا مكانه يوما آخر"
+   ],
+   "conditions": [
+    "الفطر في التطوع بعذر الضيافة"
+   ],
+   "exceptions": [
+    "أفطر ناسيا في التطوع"
+   ]
+  },
+  "engage": 0.010242,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2366,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 551,
+    "usd": 0.010242,
+    "ms": 3647,
+    "motif": "end_turn",
+    "pire": 0.0274525
+   }
+  ],
+  "secondes": 3.8
+ },
+ {
+  "id": "g10-07",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "prière : annulatifs",
+   "concepts": [
+    {
+     "nom": "parole pendant la prière",
+     "arabe": "الكلام في الصلاة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "annulation de la prière",
+     "arabe": "مبطلات الصلاة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "oubli",
+     "arabe": "السهو",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "a parlé au cours de la prière"
+   ],
+   "manquants": [
+    "parole volontaire, par oubli ou par ignorance",
+    "nature et longueur des paroles"
+   ],
+   "hypotheses": [],
+   "variantes": [
+    "التكلم في الصلاة",
+    "كلام الآدميين في الصلاة"
+   ],
+   "ouvrages": [
+    "bidayamujtahid",
+    "mughni",
+    "malik",
+    "umm",
+    "mabsut"
+   ],
+   "contraires": [
+    "كلام الناسي يبطل الصلاة"
+   ],
+   "clarifier": "Avez-vous parlé exprès, par oubli ou sans savoir que c'était interdit ?",
+   "retires": [],
+   "langue": "darija",
+   "discipline": "fiqh",
+   "situation": "Le lecteur a parlé pendant la prière.",
+   "premisse": "Parler annule la prière dans certains cas et pas dans d'autres.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quand la parole annule-t-elle la prière ou non ?",
+     "recherches": [
+      "حكم الكلام في الصلاة",
+      "من تكلم في صلاته ناسيا"
+     ]
+    }
+   ],
+   "expressions": [
+    "من تكلم في صلاته عامدا",
+    "تكلم ساهيا في الصلاة",
+    "الكلام لإصلاح الصلاة"
+   ],
+   "conditions": [
+    "الكلام المبطل للصلاة عمدا"
+   ],
+   "exceptions": [
+    "الكلام جاهلا أو ناسيا"
+   ]
+  },
+  "engage": 0.010938,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2359,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 622,
+    "usd": 0.010938,
+    "ms": 4512,
+    "motif": "end_turn",
+    "pire": 0.027375
+   }
+  ],
+  "secondes": 4.6
+ },
+ {
+  "id": "g10-08",
+  "plan": {
+   "intention": "situation personnelle",
+   "sous_discipline": "donations (hiba)",
+   "concepts": [
+    {
+     "nom": "révocation de la donation",
+     "arabe": "الرجوع في الهبة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "don du père à l'enfant",
+     "arabe": "هبة الوالد لولده",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "prise de possession",
+     "arabe": "قبض الهبة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [
+    "don d'une voiture",
+    "bénéficiaire : le fils",
+    "reprise envisagée"
+   ],
+   "manquants": [
+    "le fils a-t-il pris possession de la voiture ?",
+    "la voiture a-t-elle été vendue, modifiée ou engagée pour une dette ?"
+   ],
+   "hypotheses": [
+    "c'est un don définitif, non un prêt"
+   ],
+   "variantes": [
+    "اعتصار الأبوين",
+    "العطية للولد"
+   ],
+   "ouvrages": [
+    "malik",
+    "mughni",
+    "bidayamujtahid",
+    "mabsut"
+   ],
+   "contraires": [
+    "لا رجوع في الهبة لذي رحم"
+   ],
+   "clarifier": "Votre fils a-t-il déjà reçu la voiture, et en a-t-il disposé (vente, dette, mariage conclu grâce à elle) ?",
+   "retires": [],
+   "langue": "en",
+   "discipline": "fiqh",
+   "situation": "Un parent a donné une voiture à son fils et veut savoir quand il peut la reprendre.",
+   "premisse": "Une reprise du don reste possible dans certaines situations.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quand un parent peut-il reprendre un don fait à son fils ?",
+     "recherches": [
+      "رجوع الوالد في هبته",
+      "الاعتصار في الهبة للولد"
+     ]
+    }
+   ],
+   "expressions": [
+    "إلا الوالد فيما يعطي ولده",
+    "للأب أن يعتصر",
+    "الرجوع فيما وهب لولده"
+   ],
+   "conditions": [
+    "شروط رجوع الأب في الهبة"
+   ],
+   "exceptions": [
+    "ما يمنع الاعتصار دين أو نكاح"
+   ]
+  },
+  "engage": 0.01163,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2345,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 694,
+    "usd": 0.01163,
+    "ms": 4799,
+    "motif": "end_turn",
+    "pire": 0.0273475
+   }
+  ],
+  "secondes": 4.9
+ },
+ {
+  "id": "g10-09",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "droit de la famille : garde de l'enfant (hadana)",
+   "concepts": [
+    {
+     "nom": "garde de l'enfant",
+     "arabe": "الحضانة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "déchéance de la garde",
+     "arabe": "سقوط الحضانة",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "remariage de la mère",
+     "arabe": "نكاح الأم",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [
+    "L'enfant est encore en bas âge, avant l'âge du discernement"
+   ],
+   "variantes": [
+    "كفالة الطفل",
+    "من أحق بالولد"
+   ],
+   "ouvrages": [
+    "mughni",
+    "bidayamujtahid",
+    "umm",
+    "mabsut",
+    "malik"
+   ],
+   "contraires": [
+    "لا تسقط حضانتها بالتزويج"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "ms",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "La mère divorcée peut perdre la garde de son jeune enfant",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "Quelles causes font perdre à la mère divorcée la garde de son jeune enfant ?",
+     "recherches": [
+      "موانع الحضانة ومسقطاتها",
+      "سقوط حضانة الأم بالنكاح"
+     ]
+    }
+   ],
+   "expressions": [
+    "أنت أحق به ما لم تنكحي",
+    "إذا تزوجت سقطت حضانتها",
+    "الأم أحق بحضانة الولد"
+   ],
+   "conditions": [
+    "شروط الحاضنة"
+   ],
+   "exceptions": [
+    "تزوجت بذي رحم من الطفل"
+   ]
+  },
+  "engage": 0.010456,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2358,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 574,
+    "usd": 0.010456,
+    "ms": 3976,
+    "motif": "end_turn",
+    "pire": 0.0273375
+   }
+  ],
+  "secondes": 4.1
+ },
+ {
+  "id": "g10-10",
+  "plan": {
+   "intention": "connaître une règle",
+   "sous_discipline": "transactions : dette et sa preuve écrite",
+   "concepts": [
+    {
+     "nom": "mise par écrit de la dette",
+     "arabe": "كتابة الدين",
+     "role": "principal",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "témoignage sur la dette",
+     "arabe": "الإشهاد",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    },
+    {
+     "nom": "commerce au comptant",
+     "arabe": "التجارة الحاضرة",
+     "role": "secondaire",
+     "statut": "hypothèse"
+    }
+   ],
+   "faits": [],
+   "manquants": [],
+   "hypotheses": [],
+   "variantes": [
+    "الإشهاد على البيع",
+    "توثيق الديون"
+   ],
+   "ouvrages": [
+    "umm",
+    "mughni",
+    "bidayamujtahid",
+    "muyassar"
+   ],
+   "contraires": [
+    "الكتابة والإشهاد واجبان"
+   ],
+   "clarifier": "",
+   "retires": [],
+   "langue": "id",
+   "discipline": "fiqh",
+   "situation": "",
+   "premisse": "Le lecteur demande si l'écrit est obligatoire pour toute dette.",
+   "recent": false,
+   "sous_questions": [
+    {
+     "texte": "L'écrit d'une dette est-il obligatoire ou recommandé ?",
+     "recherches": [
+      "حكم كتابة الدين",
+      "الأمر بالكتابة للندب"
+     ]
+    },
+    {
+     "texte": "Dans quels cas peut-on ne pas écrire ?",
+     "recherches": [
+      "تجارة حاضرة تديرونها بينكم",
+      "فإن أمن بعضكم بعضا"
+     ]
+    }
+   ],
+   "expressions": [
+    "إذا تداينتم بدين",
+    "فليس عليكم جناح ألا تكتبوها",
+    "أمر إرشاد لا إيجاب"
+   ],
+   "conditions": [
+    "إلى أجل مسمى فاكتبوه"
+   ],
+   "exceptions": [
+    "ألا تكتبوها تجارة حاضرة"
+   ]
+  },
+  "engage": 0.01082,
+  "appels": [
+   {
+    "role": "plan",
+    "entree": 2355,
+    "cache": 0,
+    "ecriture": 0,
+    "sortie": 611,
+    "usd": 0.01082,
+    "ms": 4313,
+    "motif": "end_turn",
+    "pire": 0.02732
+   }
+  ],
+  "secondes": 4.4
+ }
+]

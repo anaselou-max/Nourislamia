@@ -1,0 +1,136 @@
+# id | discipline | concepts : « a+b » demande les deux, « a/b » l'un ou l'autre, « ; » sépare deux chemins | recherches en arabe | vide si le sujet existe déjà dans api/_question.js
+toucher|fiqh|contact/baiser+epouse+ablution/annuler; contact/baiser+ablution|
+sommeil_wudu|fiqh|sommeil+ablution/annuler|
+tayammum|fiqh|tayammum|
+gusl|fiqh|gusl; jnaba+priere/ablution/jeune|
+eau_mer|fiqh|mer+ablution/gusl; mer+eaupure|هو الطهور ماؤه، ماء البحر الطهور
+chat_eau|fiqh|chat+ablution/recipient/lecher/impurete|الهرة إناء ليست بنجس، سؤر الهرة
+chien_vase|fiqh|chien+recipient/lecher/impurete|إذا شرب الكلب في إناء أحدكم فليغسله سبع مرات، ولغ الكلب في الإناء
+impurete|fiqh|impurete+priere/ablution|إزالة النجاسة، أنواع النجاسات
+duree_chaussons|fiqh|chaussettes+sejour/duree|توقيت المسح على الخفين يوم وليلة للمقيم، المسح على الخفين مؤقت
+chaussons|fiqh|chaussettes+essuyer/ablution|
+regles|fiqh|regles+priere/jeune/ramadan|
+saignements|fiqh|metrorragie|المستحاضة، الاستحاضة تتوضأ لكل صلاة
+lochies|fiqh|accouchement+priere/jeune|أكثر النفاس وأقله
+toilettes|fiqh|toilettes|الاستنجاء، استقبال القبلة لغائط أو بول
+siwak|fiqh|dents+jeune/priere/ablution|السواك
+distance_qasr|fiqh|distance+raccourcir; distance+voyage+priere|المسافة التي تقصر فيها الصلاة، يقصر الصلاة أربعة برد، أقل ما تقصر فيه الصلاة ثلاثة أيام
+sejour_qasr|fiqh|sejour+raccourcir; sejour+voyage+priere|مدة إقامة المسافر التي يقصر فيها، من أجمع إقامة أربع ليال وهو مسافر أتم الصلاة
+regrouper|fiqh|regrouper; voyage+priere+manquee|
+vendredi_voyage|fiqh|vendredi+voyage|على من تجب الجمعة، الجمعة على المسافر
+sermon|fiqh|sermon+vendredi/priere/imam|الإنصات يوم الجمعة والإمام يخطب
+appel|fiqh|appel|الأذان، حكم الأذان
+qibla|fiqh|qibla+priere/manquee/annuler|استقبال القبلة، من صلى إلى غير القبلة
+imam_assis|fiqh|imam+assis; assis+malade+priere; assis+priere|صلاة الإمام وهو جالس، صلاة القاعد، صلاة المريض
+fatiha|fiqh|fatiha+imam; fatiha+priere|
+qunut|fiqh|qunut|
+mains|fiqh|mains|
+witr|fiqh|witr|
+oubli_priere|fiqh|sahw; oubli+priere+rakat|
+nuit|fiqh|nuit|صلاة الليل
+tarawih|fiqh|tarawih; nuit+ramadan|قيام رمضان، الصلاة في رمضان
+eclipse|fiqh|eclipse+priere|صلاة الكسوف، كسوف الشمس صفة الصلاة
+pluie|fiqh|pluie+priere|صلاة الاستسقاء، الاستسقاء
+peur|fiqh|peur|صلاة الخوف
+aid|fiqh|aid+priere|صلاة العيدين
+priere_manquee|fiqh|sommeil/manquee/oubli+aube; manquee+priere; sommeil+priere+rattraper|
+tenue|fiqh|tenue+priere|ستر العورة في الصلاة، اللباس في الصلاة
+linceul|fiqh|linceul+mort; linceul|كفن الميت، كفن في ثلاثة أثواب
+lavage_mort|fiqh|lavagemort|غسل الميت، صفة الغسل للميت
+pleurer|fiqh|pleurer+mort|البكاء على الميت
+bijoux|fiqh|bijoux+zakat; bijoux+or+payer|
+or_nisab|fiqh|or+zakat|نصاب الذهب عشرين دينارا، الزكاة تجب في عشرين دينارا
+betail|fiqh|betail+zakat|زكاة الغنم، نصاب الإبل
+recolte|fiqh|recolte+zakat|زكاة الحبوب والثمار، خمسة أوسق صدقة
+zakat_fitr|fiqh|zakatfitr|
+pauvres|fiqh|pauvres+zakat|الأصناف الذين تجب لهم الزكاة
+jeune_oubli|fiqh|oubli+manger/boire+jeune/ramadan|من أكل أو شرب في رمضان ساهيا أو ناسيا، إن أكل ناسيا وهو صائم القضاء
+jeune_mort|fiqh|mort+jeune|من مات وعليه صوم صام عنه وليه، هل يصوم أحد عن أحد
+jeune_expiation|fiqh|expiation+jeune/ramadan|كفارة من أفطر في رمضان متعمدا
+jeune_baiser|fiqh|baiser+jeune/ramadan|القبلة للصائم
+jeune_voyage|fiqh|voyage+jeune/ramadan|الصيام في السفر، الفطر للمسافر في رمضان
+jeune_malade|fiqh|malade+jeune/ramadan|المريض يفطر في رمضان
+jeune_enceinte|fiqh|enceinte+jeune/ramadan|الحامل والمرضع إذا أفطرتا، الحامل إذا خافت على ولدها
+jeune_vieux|fiqh|vieux+jeune/ramadan|الشيخ الكبير الذي لا يقدر على الصيام فدية
+jeune_ventouse|fiqh|ventouse+jeune/ramadan|حجامة الصائم
+lune|fiqh|lune+jeune/ramadan|رؤية الهلال للصوم والفطر
+retraite|fiqh|retraite|الاعتكاف، ما يفسد الاعتكاف، المعتكف لا يخرج إلا لحاجة الإنسان
+destin|fiqh|destin|ليلة القدر
+ihram_parfum|fiqh|ihram/hajj/omra+parfum|الطيب للمحرم
+ihram|fiqh|ihram|الإحرام، ما يمنع المحرم من اللباس
+tawaf|fiqh|tawaf|الطواف بالبيت، شروط الطواف
+tawaf_regles|fiqh|regles+tawaf/hajj/omra|الحائض لا تطوف بالبيت، الحائض تفعل ما يفعل الحاج
+say|fiqh|say|السعي بين الصفا والمروة
+arafat|fiqh|arafat+hajj; arafat+jeune|الوقوف بعرفة، صيام يوم عرفة
+jamarat|fiqh|jamarat|رمي الجمار
+hajj_mort|fiqh|hajj+mort/vieux|الحج عن الغير
+serment_vain|fiqh|serment+involontaire|لغو اليمين، اللغو في الأيمان
+serment|fiqh|serment+expiation; serment|كفارة اليمين، الأيمان المنعقدة
+voeu|fiqh|voeu|ما يلزم من النذور، النذر
+sacrifice|fiqh|sacrifice|
+egorger|fiqh|abattre/sacrifice/manger+bismillah|
+abattre|fiqh|abattre|شروط الذكاة، الذبيحة
+chasse|fiqh|chien+dresse+manger/chasse; chasse+manger|الكلب المعلم كل ما أمسك عليك، صيد الكلب المعلم إذا قتل أو أكل
+alcool|fiqh|alcool+boire; alcool|تحريم الخمر، كل شراب أسكر فهو حرام
+aqiqa|fiqh|aqiqa|
+mariage_tuteur|fiqh|tuteur+mariage|
+dot|fiqh|dot+mariage|أقل الصداق، الصداق
+temoins|fiqh|temoins+mariage|الشهادة في النكاح
+allaitement|fiqh|allaitement|مقدار المحرم من اللبن، لا تحرم المصة ولا المصتان، عشر رضعات خمس رضعات
+mutaa|fiqh|mutaa|نكاح المتعة، نهى عن متعة النساء يوم خيبر
+divorce_regles|fiqh|divorce+regles|من طلق في وقت الحيض، طلق امرأته وهي حائض مره فليراجعها
+trois_divorces|fiqh|divorce+triple|
+khul|fiqh|khul; dot+divorce|الخلع، المختلعة، فيما افتدت به
+veuve|fiqh|veuve+idda/mariage; veuve|عدة المتوفى عنها زوجها، المتوفى عنها زوجها إذا كانت حاملا
+idda|fiqh|idda+divorce/mariage; idda|عدة المطلقة
+entretien|fiqh|entretien+epouse/divorce|النفقة على الزوجة
+garde|fiqh|garde+divorce; garde|الحضانة، من أحق بالولد
+fruits_verts|fiqh|fruits+vert+vendre; fruits+vert|بيع الثمار قبل أن يبدو صلاحها، نهى عن بيع الثمار حتى يبدو صلاحها
+riba|fiqh|riba|
+change|fiqh|argent; or+vendre; or+echanger|الذهب بالذهب مثلا بمثل، الصرف
+defaut_achat|fiqh|defaut+vendre|العيب في المبيع الرد بالعيب
+salaire|fiqh|salaire+vendre/priere; salaire|الإجارة
+associe|fiqh|associe|القراض، الشركة
+voisin|fiqh|voisin|الشفعة للشريك، شفعة الجار
+trouve|fiqh|trouve|اللقطة اعرف عفاصها ووكاءها ثم عرفها سنة
+testament|fiqh|testament|الوصية بالثلث، لا وصية لوارث
+vol|fiqh|vol|قطع يد السارق النصاب
+blessure|fiqh|blessure|دية الخطأ
+backgammon|fiqh|backgammon|من لعب بالنرد فقد عصى الله ورسوله، اللعب بالنرد
+echecs|fiqh|echecs|لا خير في الشطرنج
+saluer|fiqh|saluer|العمل في السلام، رد السلام
+permission|fiqh|permission|الاستئذان ثلاث
+teinture|fiqh|teinture|صبغ الشعر
+images|fiqh|images+priere/maison; images|الصور والتماثيل
+droite|fiqh|droite+manger/boire|النهي عن الأكل بالشمال
+boire_debout|hadith|debout+boire|
+colere|fiqh|colere|الغضب
+mensonge|fiqh|mensonge|الصدق والكذب
+mendier|fiqh|mendier|التعفف عن المسألة
+reve|fiqh|reve|الرؤيا الصالحة
+mots_ajoutes|mustalah|motajoute; ajout+matn|معرفة المدرج في الحديث، مدرج المتن
+memoire|mustalah|memoire+transmetteur/hadith/fiable|من خلط في آخر عمره من الثقات، الاختلاط، سوء الحفظ طارئا فالمختلط
+fiable|mustalah|fiable+transmetteur|صفة من تقبل روايته ومن ترد
+hadith_mawdu|mustalah|forge+hadith|
+forge_partager|mustalah|forge+hadith+partager|الموضوع لا تحل روايته لأحد علم حاله
+faible_partager|mustalah|daif+hadith+partager/vertus|التساهل في الأسانيد ورواية ما سوى الموضوع من أنواع الأحاديث الضعيفة
+hadith_daif|mustalah|daif+hadith|
+hadith_hasan|mustalah|hasan+hadith|
+hadith_sahih|mustalah|sahih+hadith+chaine/definition|
+chaine_texte|mustalah|chaine+matn+sahih; chaine+sahih|صحيح الإسناد ولا يصح لكونه شاذا أو معللا، هذا حديث صحيح الإسناد دون قولهم هذا حديث صحيح
+mursal|mustalah|mursal|
+munqati|mustalah|munqati|معرفة المنقطع، المعضل
+tadlis|mustalah|tadlis|
+shadh|mustalah|shadh|
+munkar|mustalah|munkar+hadith|معرفة المنكر من الحديث
+illa|mustalah|illa+hadith; illa|
+mudtarib|mustalah|mudtarib|معرفة المضطرب من الحديث، المضطرب تختلف الرواية فيه
+maqlub|mustalah|maqlub|معرفة المقلوب
+mutawatir|mustalah|mutawatir|المتواتر، الآحاد، المتواتر المفيد للعلم اليقيني بشروطه
+gharib|mustalah|gharib+hadith|الغريب والعزيز من الحديث
+ajout|mustalah|ajout|زيادات الثقات وحكمها، زيادة راويهما مقبولة ما لم تقع منافية
+sahabi|mustalah|compagnon+definition|
+successeur|mustalah|successeur+definition/hadith|معرفة التابعين
+ijaza|mustalah|ijaza|الإجازة
+abroge|mustalah|abroge+hadith|ناسخ الحديث ومنسوخه
+contradiction|mustalah|contradictoire+hadith|

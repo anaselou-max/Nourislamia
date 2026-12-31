@@ -1,0 +1,1752 @@
+{
+ "note": "Écrit par outils/qualite/livres-4d2.mjs. Lu dans le code et dans les traces des essais ; rien n'est supposé.",
+ "bilan": {
+  "integres": 47,
+  "complets": 32,
+  "indexes_moteur": [
+   "malik",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "interrogeables": 13,
+  "autorises_ia": 46,
+  "selectionnables": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah",
+   "malik",
+   "sadi",
+   "ibnkathir",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "transmis_au_moins_une_fois": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah",
+   "malik",
+   "mukhtasar",
+   "sadi",
+   "ibnkathir",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "cites_au_moins_une_fois": [
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah",
+   "malik",
+   "mukhtasar",
+   "sadi",
+   "ibnkathir",
+   "nukhba",
+   "ibnsalah",
+   "mughni",
+   "mabsut",
+   "umm",
+   "bidayamujtahid"
+  ],
+  "possibles_mais_non_relies": [
+   "riyad",
+   "adab",
+   "shamail",
+   "nawawi",
+   "bulugh",
+   "muyassar",
+   "tabari",
+   "baghawi",
+   "tahawiyya",
+   "wasitiyya",
+   "tibb",
+   "muhalla",
+   "ilam",
+   "zadmaad",
+   "fatawa",
+   "ahmad",
+   "bidaya",
+   "qurtubi",
+   "ihya",
+   "taqrib",
+   "darimi",
+   "ibnkhuzayma",
+   "ibnhibban",
+   "abdrazzaq",
+   "qisas",
+   "risalashafii",
+   "muwafaqat",
+   "tawhid",
+   "luma",
+   "lalikai",
+   "barbahari"
+  ],
+  "bloques_par_les_droits": [
+   "mukhtasar"
+  ],
+  "en_ligne_recoit": [
+   "mukhtasar",
+   "sadi",
+   "ibnkathir",
+   "bukhari",
+   "muslim",
+   "abudawud",
+   "tirmidhi",
+   "nasai",
+   "ibnmajah"
+  ],
+  "hadiths_du_choix": {
+   "bukhari": [
+    1182,
+    1106
+   ],
+   "muslim": [
+    1328,
+    1226
+   ],
+   "abudawud": [
+    638,
+    602
+   ],
+   "tirmidhi": [
+    678,
+    642
+   ],
+   "nasai": [
+    1074,
+    991
+   ],
+   "ibnmajah": [
+    898,
+    854
+   ]
+  },
+  "relies_au_moteur_par_branche": {
+   "en ligne": [],
+   "2C": [
+    "malik",
+    "nukhba",
+    "ibnsalah",
+    "bidayamujtahid"
+   ],
+   "3C": [
+    "malik",
+    "nukhba",
+    "ibnsalah",
+    "mughni",
+    "mabsut",
+    "umm",
+    "bidayamujtahid"
+   ],
+   "4B": [
+    "malik",
+    "nukhba",
+    "ibnsalah",
+    "mughni",
+    "mabsut",
+    "umm",
+    "bidayamujtahid"
+   ],
+   "aujourd’hui": [
+    "malik",
+    "nukhba",
+    "ibnsalah",
+    "mughni",
+    "mabsut",
+    "umm",
+    "bidayamujtahid"
+   ]
+  },
+  "campagnes": {
+   "V2": 17,
+   "2C": 14,
+   "2D": 6,
+   "3A": 4,
+   "3B": 4,
+   "4A": 20,
+   "4C": 8,
+   "4D.2": 8
+  }
+ },
+ "livres": [
+  {
+   "id": "bukhari",
+   "titre": "صحيح البخاري",
+   "auteur": "Muhammad ibn Isma'il al-Bukhari",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "bukhari@e052275813a7",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du choix contrôlé ; index des récits, pour signaler seulement",
+   "nommable_par_le_plan": false,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "choix contrôlé de 1106 hadiths",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 74,
+   "reponses_cite": 21,
+   "campagnes": {
+    "V2": {
+     "transmis": 16,
+     "cite": 6
+    },
+    "2C": {
+     "transmis": 13,
+     "cite": 3
+    },
+    "2D": {
+     "transmis": 6,
+     "cite": 2
+    },
+    "3A": {
+     "transmis": 4,
+     "cite": 1
+    },
+    "3B": {
+     "transmis": 3,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 16,
+     "cite": 4
+    },
+    "4C": {
+     "transmis": 8,
+     "cite": 2
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 2
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "partiel : 1106 textes transmissibles seulement"
+  },
+  {
+   "id": "muslim",
+   "titre": "صحيح مسلم",
+   "auteur": "Muslim ibn al-Hajjaj",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "muslim@1db553d8f5fd",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du choix contrôlé ; index des récits, pour signaler seulement",
+   "nommable_par_le_plan": false,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "choix contrôlé de 1226 hadiths",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 72,
+   "reponses_cite": 33,
+   "campagnes": {
+    "V2": {
+     "transmis": 16,
+     "cite": 4
+    },
+    "2C": {
+     "transmis": 13,
+     "cite": 6
+    },
+    "2D": {
+     "transmis": 5,
+     "cite": 4
+    },
+    "3A": {
+     "transmis": 3,
+     "cite": 2
+    },
+    "3B": {
+     "transmis": 3,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 16,
+     "cite": 9
+    },
+    "4C": {
+     "transmis": 8,
+     "cite": 4
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 3
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "partiel : 1226 textes transmissibles seulement"
+  },
+  {
+   "id": "abudawud",
+   "titre": "سنن أبي داود",
+   "auteur": "Abu Dawud as-Sijistani",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "abudawud@928a362466d8",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du choix contrôlé ; index des récits, pour signaler seulement",
+   "nommable_par_le_plan": false,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "choix contrôlé de 602 hadiths",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 49,
+   "reponses_cite": 10,
+   "campagnes": {
+    "V2": {
+     "transmis": 11,
+     "cite": 1
+    },
+    "2C": {
+     "transmis": 10,
+     "cite": 1
+    },
+    "2D": {
+     "transmis": 4,
+     "cite": 1
+    },
+    "3A": {
+     "transmis": 3,
+     "cite": 0
+    },
+    "3B": {
+     "transmis": 2,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 11,
+     "cite": 2
+    },
+    "4C": {
+     "transmis": 4,
+     "cite": 1
+    },
+    "4D.2": {
+     "transmis": 4,
+     "cite": 3
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "partiel : 602 textes transmissibles seulement"
+  },
+  {
+   "id": "tirmidhi",
+   "titre": "جامع الترمذي",
+   "auteur": "Muhammad ibn 'Isa at-Tirmidhi",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"numeros\": 1}",
+   "edition_du_fichier": "tirmidhi@2a8db97ac128",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du choix contrôlé ; index des récits, pour signaler seulement",
+   "nommable_par_le_plan": false,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "choix contrôlé de 642 hadiths",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 54,
+   "reponses_cite": 8,
+   "campagnes": {
+    "V2": {
+     "transmis": 13,
+     "cite": 2
+    },
+    "2C": {
+     "transmis": 8,
+     "cite": 1
+    },
+    "2D": {
+     "transmis": 4,
+     "cite": 1
+    },
+    "3A": {
+     "transmis": 2,
+     "cite": 0
+    },
+    "3B": {
+     "transmis": 1,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 11,
+     "cite": 3
+    },
+    "4C": {
+     "transmis": 7,
+     "cite": 0
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 0
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "partiel : 642 textes transmissibles seulement"
+  },
+  {
+   "id": "nasai",
+   "titre": "سنن النسائي",
+   "auteur": "Ahmad ibn Shu'ayb an-Nasa'i",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "nasai@c9d86418fa61",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du choix contrôlé ; index des récits, pour signaler seulement",
+   "nommable_par_le_plan": false,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "choix contrôlé de 991 hadiths",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 60,
+   "reponses_cite": 7,
+   "campagnes": {
+    "V2": {
+     "transmis": 13,
+     "cite": 2
+    },
+    "2C": {
+     "transmis": 12,
+     "cite": 2
+    },
+    "2D": {
+     "transmis": 6,
+     "cite": 0
+    },
+    "3A": {
+     "transmis": 3,
+     "cite": 0
+    },
+    "3B": {
+     "transmis": 2,
+     "cite": 0
+    },
+    "4A": {
+     "transmis": 12,
+     "cite": 2
+    },
+    "4C": {
+     "transmis": 6,
+     "cite": 1
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 0
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "partiel : 991 textes transmissibles seulement"
+  },
+  {
+   "id": "ibnmajah",
+   "titre": "سنن ابن ماجه",
+   "auteur": "Muhammad ibn Yazid Ibn Majah",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "ibnmajah@133dc347b666",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du choix contrôlé ; index des récits, pour signaler seulement",
+   "nommable_par_le_plan": false,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "choix contrôlé de 854 hadiths",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 60,
+   "reponses_cite": 6,
+   "campagnes": {
+    "V2": {
+     "transmis": 16,
+     "cite": 1
+    },
+    "2C": {
+     "transmis": 10,
+     "cite": 0
+    },
+    "2D": {
+     "transmis": 5,
+     "cite": 0
+    },
+    "3A": {
+     "transmis": 4,
+     "cite": 0
+    },
+    "3B": {
+     "transmis": 2,
+     "cite": 0
+    },
+    "4A": {
+     "transmis": 11,
+     "cite": 2
+    },
+    "4C": {
+     "transmis": 6,
+     "cite": 1
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 2
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "partiel : 854 textes transmissibles seulement"
+  },
+  {
+   "id": "malik",
+   "titre": "موطأ مالك",
+   "auteur": "Malik ibn Anas",
+   "discipline": "hadith_fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "malik@c6bfba9b5955",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, à chaque question",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 41,
+   "reponses_cite": 16,
+   "campagnes": {
+    "2C": {
+     "transmis": 9,
+     "cite": 4
+    },
+    "2D": {
+     "transmis": 5,
+     "cite": 3
+    },
+    "3A": {
+     "transmis": 3,
+     "cite": 3
+    },
+    "3B": {
+     "transmis": 2,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 10,
+     "cite": 2
+    },
+    "4C": {
+     "transmis": 6,
+     "cite": 1
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 2
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "riyad",
+   "titre": "رياض الصالحين",
+   "auteur": "Yahya ibn Sharaf an-Nawawi",
+   "discipline": "ethique",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"preface\": 1}",
+   "edition_du_fichier": "riyad@3fb5b15197fc",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "adab",
+   "titre": "الأدب المفرد",
+   "auteur": "Muhammad ibn Isma'il al-Bukhari",
+   "discipline": "ethique",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "adab@9883ca5c9119",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "shamail",
+   "titre": "الشمائل المحمدية",
+   "auteur": "Muhammad ibn 'Isa at-Tirmidhi",
+   "discipline": "sira",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "shamail@78656e131222",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "nawawi",
+   "titre": "الأربعون النووية",
+   "auteur": "Yahya ibn Sharaf an-Nawawi",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "nawawi@d996d6d110a3",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "bulugh",
+   "titre": "بلوغ المرام",
+   "auteur": "Ibn Hajar al-'Asqalani",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"numeros\": 41}",
+   "edition_du_fichier": "bulugh@05ecfe06fad4",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "mukhtasar",
+   "titre": "المختصر في التفسير",
+   "auteur": "Centre Tafsir pour les études coraniques",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "mukhtasar@b58efb84dae0",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "à confirmer",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "V2 seulement",
+   "reponses_transmis": 3,
+   "reponses_cite": 3,
+   "campagnes": {
+    "V2": {
+     "transmis": 3,
+     "cite": 3
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "juridique : droit de transmission à confirmer"
+  },
+  {
+   "id": "muyassar",
+   "titre": "التفسير الميسر",
+   "auteur": "Complexe du Roi Fahd",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "muyassar@9b22a13a16ee",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "sadi",
+   "titre": "تفسير السعدي",
+   "auteur": "'Abd ar-Rahman as-Sa'di",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"preface\": 1}",
+   "edition_du_fichier": "sadi@5e0a73855318",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "commentaire d'un verset choisi par l'analyse",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 59,
+   "reponses_cite": 29,
+   "campagnes": {
+    "V2": {
+     "transmis": 3,
+     "cite": 2
+    },
+    "2C": {
+     "transmis": 13,
+     "cite": 9
+    },
+    "2D": {
+     "transmis": 6,
+     "cite": 3
+    },
+    "3A": {
+     "transmis": 4,
+     "cite": 2
+    },
+    "3B": {
+     "transmis": 3,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 16,
+     "cite": 5
+    },
+    "4C": {
+     "transmis": 8,
+     "cite": 5
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 2
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "ibnkathir",
+   "titre": "تفسير ابن كثير",
+   "auteur": "Isma'il ibn 'Umar Ibn Kathir",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"preface\": 1}",
+   "edition_du_fichier": "ibnkathir@ce02e735db0b",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "commentaire d'un verset choisi par l'analyse",
+   "effectivement_recherche": "oui, dans le choix ou par verset",
+   "reponses_transmis": 58,
+   "reponses_cite": 16,
+   "campagnes": {
+    "V2": {
+     "transmis": 3,
+     "cite": 2
+    },
+    "2C": {
+     "transmis": 13,
+     "cite": 4
+    },
+    "2D": {
+     "transmis": 6,
+     "cite": 2
+    },
+    "3A": {
+     "transmis": 4,
+     "cite": 1
+    },
+    "3B": {
+     "transmis": 3,
+     "cite": 0
+    },
+    "4A": {
+     "transmis": 16,
+     "cite": 3
+    },
+    "4C": {
+     "transmis": 8,
+     "cite": 2
+    },
+    "4D.2": {
+     "transmis": 5,
+     "cite": 2
+    }
+   },
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "tabari",
+   "titre": "تفسير الطبري",
+   "auteur": "Muhammad ibn Jarir at-Tabari",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"preface\": 1}",
+   "edition_du_fichier": "tabari@c0b55052da3b",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "baghawi",
+   "titre": "تفسير البغوي",
+   "auteur": "Al-Husayn ibn Mas'ud al-Baghawi",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"coupes\": 4, \"preface\": 1}",
+   "edition_du_fichier": "baghawi@89d67099c3e1",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "nukhba",
+   "titre": "نخبة الفكر في مصطلح أهل الأثر",
+   "auteur": "Ibn Hajar al-Asqalani",
+   "discipline": "mustalah",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "nukhba@9690520f5377",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, à chaque question",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 18,
+   "reponses_cite": 11,
+   "campagnes": {
+    "2C": {
+     "transmis": 2,
+     "cite": 2
+    },
+    "2D": {
+     "transmis": 1,
+     "cite": 1
+    },
+    "3A": {
+     "transmis": 2,
+     "cite": 2
+    },
+    "4A": {
+     "transmis": 8,
+     "cite": 5
+    },
+    "4C": {
+     "transmis": 3,
+     "cite": 1
+    },
+    "4D.2": {
+     "transmis": 2,
+     "cite": 0
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "ibnsalah",
+   "titre": "معرفة أنواع علوم الحديث",
+   "auteur": "Ibn as-Salah",
+   "discipline": "mustalah",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "ibnsalah@e92e7d75e250",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, à chaque question",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 32,
+   "reponses_cite": 16,
+   "campagnes": {
+    "2C": {
+     "transmis": 5,
+     "cite": 4
+    },
+    "2D": {
+     "transmis": 2,
+     "cite": 1
+    },
+    "3A": {
+     "transmis": 3,
+     "cite": 2
+    },
+    "3B": {
+     "transmis": 3,
+     "cite": 2
+    },
+    "4A": {
+     "transmis": 13,
+     "cite": 6
+    },
+    "4C": {
+     "transmis": 4,
+     "cite": 1
+    },
+    "4D.2": {
+     "transmis": 2,
+     "cite": 0
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "tahawiyya",
+   "titre": "العقيدة الطحاوية",
+   "auteur": "Imam at-Tahawi",
+   "discipline": "aqida",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "tahawiyya@4a8f7bffd31b",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "wasitiyya",
+   "titre": "العقيدة الواسطية",
+   "auteur": "Ibn Taymiyya",
+   "discipline": "aqida",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "wasitiyya@ec77ac12492a",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "tibb",
+   "titre": "الطب النبوي",
+   "auteur": "Ibn al-Qayyim",
+   "discipline": "sira",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "tibb@819b8002e456",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "mughni",
+   "titre": "المغني",
+   "auteur": "Ibn Qudama",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"tomes\": 32}",
+   "edition_du_fichier": "mughni@0f2444ce6f70",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, si la question compare des écoles ou si le plan le nomme",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 25,
+   "reponses_cite": 17,
+   "campagnes": {
+    "3B": {
+     "transmis": 3,
+     "cite": 2
+    },
+    "4A": {
+     "transmis": 7,
+     "cite": 3
+    },
+    "4C": {
+     "transmis": 7,
+     "cite": 6
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 6
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "mabsut",
+   "titre": "المبسوط",
+   "auteur": "As-Sarakhsi",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "mabsut@15ff5b434c94",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, si la question compare des écoles ou si le plan le nomme",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 23,
+   "reponses_cite": 14,
+   "campagnes": {
+    "3B": {
+     "transmis": 3,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 8,
+     "cite": 1
+    },
+    "4C": {
+     "transmis": 6,
+     "cite": 6
+    },
+    "4D.2": {
+     "transmis": 6,
+     "cite": 6
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "umm",
+   "titre": "الأم",
+   "auteur": "Imam ash-Shafi'i",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "umm@f3f4671dac34",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, si la question compare des écoles ou si le plan le nomme",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 25,
+   "reponses_cite": 19,
+   "campagnes": {
+    "3B": {
+     "transmis": 3,
+     "cite": 1
+    },
+    "4A": {
+     "transmis": 7,
+     "cite": 4
+    },
+    "4C": {
+     "transmis": 7,
+     "cite": 6
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 8
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "bidayamujtahid",
+   "titre": "بداية المجتهد ونهاية المقتصد",
+   "auteur": "Ibn Rushd / Averroès",
+   "discipline": "fiqh_compare",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "bidayamujtahid@c4d5965e49b3",
+   "edition_imprimee": "non identifiée",
+   "indexe": "index du moteur",
+   "nommable_par_le_plan": true,
+   "interrogeable": true,
+   "autorise_ia": "oui",
+   "selectionnable": true,
+   "voie": "recherche, à chaque question",
+   "effectivement_recherche": "oui",
+   "reponses_transmis": 57,
+   "reponses_cite": 47,
+   "campagnes": {
+    "2C": {
+     "transmis": 11,
+     "cite": 7
+    },
+    "2D": {
+     "transmis": 6,
+     "cite": 4
+    },
+    "3A": {
+     "transmis": 4,
+     "cite": 3
+    },
+    "3B": {
+     "transmis": 3,
+     "cite": 3
+    },
+    "4A": {
+     "transmis": 17,
+     "cite": 16
+    },
+    "4C": {
+     "transmis": 8,
+     "cite": 7
+    },
+    "4D.2": {
+     "transmis": 8,
+     "cite": 7
+    }
+   },
+   "desactive_par_reglage": "éteint en production (NOUR_PHASE2 y est ignoré)",
+   "autre_branche_seulement": false,
+   "blocage": "aucun en version d’essai"
+  },
+  {
+   "id": "muhalla",
+   "titre": "المحلى بالآثار",
+   "auteur": "Ibn Hazm",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "muhalla@0446abbdbd1d",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "ilam",
+   "titre": "إعلام الموقعين عن رب العالمين",
+   "auteur": "Ibn al-Qayyim",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "ilam@ba4904812f23",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "zadmaad",
+   "titre": "زاد المعاد في هدي خير العباد",
+   "auteur": "Ibn al-Qayyim",
+   "discipline": "sira",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "zadmaad@a20b4ab5d5ca",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "fatawa",
+   "titre": "مجموع الفتاوى",
+   "auteur": "Ibn Taymiyya",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "fatawa@d59d2f4eca26",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "ahmad",
+   "titre": "مسند الإمام أحمد بن حنبل",
+   "auteur": "Imam Ahmad ibn Hanbal",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"numeros\": 25}",
+   "edition_du_fichier": "ahmad@105aeed60d4c",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "bidaya",
+   "titre": "البداية والنهاية",
+   "auteur": "Ibn Kathir",
+   "discipline": "sira",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "bidaya@8022aa1b0f6b",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "qurtubi",
+   "titre": "الجامع لأحكام القرآن",
+   "auteur": "Al-Qurtubi",
+   "discipline": "tafsir",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"tomes\": 109}",
+   "edition_du_fichier": "qurtubi@d0c6472a8280",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "ihya",
+   "titre": "إحياء علوم الدين",
+   "auteur": "Imam al-Ghazali",
+   "discipline": "ethique",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"tomes\": 12}",
+   "edition_du_fichier": "ihya@d35661e21f45",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "taqrib",
+   "titre": "تقريب التهذيب",
+   "auteur": "Ibn Hajar al-Asqalani",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "taqrib@d89e1c2ac6fd",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "darimi",
+   "titre": "سنن الدارمي",
+   "auteur": "Ad-Darimi",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "darimi@296838516b18",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "ibnkhuzayma",
+   "titre": "صحيح ابن خزيمة",
+   "auteur": "Ibn Khuzayma",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"numeros\": 3, \"fin\": 1}",
+   "edition_du_fichier": "ibnkhuzayma@fbd567778896",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "ibnhibban",
+   "titre": "صحيح ابن حبان",
+   "auteur": "Ibn Hibban",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"tomes\": 53}",
+   "edition_du_fichier": "ibnhibban@d7c1159b3541",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "abdrazzaq",
+   "titre": "المصنف",
+   "auteur": "Abd ar-Razzaq as-San'ani",
+   "discipline": "hadith",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"numeros\": 6, \"fin\": 1}",
+   "edition_du_fichier": "abdrazzaq@9c3a08530db4",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "qisas",
+   "titre": "قصص الأنبياء",
+   "auteur": "Ibn Kathir",
+   "discipline": "sira",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "qisas@1698605b46d4",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "risalashafii",
+   "titre": "الرسالة",
+   "auteur": "Ash-Shafi'i",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "risalashafii@b6ff95b982a5",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "muwafaqat",
+   "titre": "الموافقات في أصول الشريعة",
+   "auteur": "Ash-Shatibi",
+   "discipline": "fiqh",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "muwafaqat@75b1d0175707",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "tawhid",
+   "titre": "كتاب التوحيد",
+   "auteur": "Muhammad ibn Abd al-Wahhab",
+   "discipline": "aqida",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "tawhid@057fbf608330",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "luma",
+   "titre": "لمعة الاعتقاد",
+   "auteur": "Ibn Qudama",
+   "discipline": "aqida",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "luma@d759fe598fb8",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "lalikai",
+   "titre": "شرح أصول اعتقاد أهل السنة والجماعة",
+   "auteur": "Al-Lalika'i",
+   "discipline": "aqida",
+   "integre": true,
+   "texte": "partiel",
+   "parties_absentes": "{\"numeros\": 34, \"fin\": 1}",
+   "edition_du_fichier": "lalikai@85e61b30efa6",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  },
+  {
+   "id": "barbahari",
+   "titre": "شرح السنة",
+   "auteur": "Al-Barbahari",
+   "discipline": "aqida",
+   "integre": true,
+   "texte": "complet",
+   "parties_absentes": "aucune connue",
+   "edition_du_fichier": "barbahari@e6d7eb252f0e",
+   "edition_imprimee": "non identifiée",
+   "indexe": "non",
+   "nommable_par_le_plan": false,
+   "interrogeable": false,
+   "autorise_ia": "oui",
+   "selectionnable": false,
+   "voie": "aucune",
+   "effectivement_recherche": "non",
+   "reponses_transmis": 0,
+   "reponses_cite": 0,
+   "campagnes": {},
+   "desactive_par_reglage": "non",
+   "autre_branche_seulement": false,
+   "blocage": "technique : jamais relié au moteur, sans interdit de droit"
+  }
+ ]
+}

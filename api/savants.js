@@ -6,6 +6,8 @@ import { admise, message } from './_langues.js';
 import { regles, prendre, rendre, base } from './_quota.js';
 import { lectureAdmise } from './_acces.js';
 import { reunir, sourate } from './_tafsirs.js';
+import { mesurer } from './_mesures.js';
+import { plafondAtteint } from './_couts.js';
 
 const VERSION = 1;                                         // à augmenter pour faire réécrire toutes les explications
 // Mots propres à cet écran, puis ceux qui sont communs à tout le serveur
@@ -74,6 +76,7 @@ export default async function handler(req, res) {
   const KEY = process.env.ANTHROPIC_API_KEY;
   if (!KEY) { console.error('[savants] ANTHROPIC_API_KEY absente'); return refuser(500, 'panne'); }
   const ip = req.headers['x-vercel-forwarded-for'] || req.headers['x-real-ip'] || (req.socket && req.socket.remoteAddress);
+  if (await plafondAtteint()) return refuser(503, 'total');
   const liste = regles({ mode: 'savants', ip }), limite = await prendre(liste);
   if (limite) {
     if (limite === 'minute') res.setHeader('Retry-After', '60');
@@ -87,12 +90,13 @@ export default async function handler(req, res) {
   const arret = new AbortController(); let ferme = false;
   res.on('close', () => { ferme = true; if (!table) arret.abort(); });
   const dire = o => { if (!ferme) res.write(JSON.stringify(o) + '\n'); };
-  try {
-    const { documents, complet } = await reunir(n, langue);
+  await mesurer({ mode: 'savants', langue }, async s => { let note; try {
+    const { documents, complet } = await s.etape('sources', () => reunir(n, langue)); s.sources_trouvees = documents.length;
     if (!documents.length) { await rembourser(); return refuser(502, 'sources'); }
+    const corps = await demande(n, langue, documents); note = s.ouvrir('explication', corps.model);
     const upstream = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'Content-Type': 'application/json', 'x-api-key': KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },      // fallbacks : si le modèle refuse à tort une sourate, un autre la reprend
-      body: JSON.stringify(await demande(n, langue, documents)), signal: arret.signal
+      body: JSON.stringify(corps), signal: arret.signal
     });
     if (!upstream.ok) {
       const d = await upstream.json().catch(() => ({}));
@@ -107,7 +111,8 @@ export default async function handler(req, res) {
     dire({ sources });
     for await (const e of evenements(upstream.body)) {
       if (e.type === 'error') throw new Error('flux ' + (e.error && e.error.type));
-      if (e.type === 'message_delta') motif = e.delta.stop_reason || motif;
+      if (e.type === 'message_start') note.usage(e.message?.model, e.message?.usage);
+      if (e.type === 'message_delta') { note.usage('', e.usage); motif = e.delta.stop_reason || motif; }
       if (e.type === 'content_block_start') { clore(); bloc = e.content_block.type === 'text' ? { t: '', c: [] } : null; }      // la réflexion de l'IA n'est pas transmise
       if (!bloc) continue;
       if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') { bloc.t += e.delta.text; dire({ t: e.delta.text }); }
@@ -118,12 +123,13 @@ export default async function handler(req, res) {
     if (motif !== 'end_turn' || !blocs.some(b => b.c.length)) throw new Error('réponse écartée (' + (motif === 'end_turn' ? 'sans citation' : motif) + ')');
     dire({ fin: 1 });
     if (complet) await garder(n, langue, [{ sources }, ...blocs.flatMap(b => [{ t: b.t }, ...b.c.map(c => ({ c })), { clos: 1 }]), { fin: 1 }].map(o => JSON.stringify(o) + '\n').join(''), table);
-    res.end();
+    note.fin(motif); await s.finir('fait'); res.end();
   } catch (e) {
+    note?.fin('panne');
     if (arret.signal.aborted) return;
     console.error('[savants]', e.message);
     await rembourser();
     if (!res.headersSent) return refuser(502, 'panne');
     dire({ erreur: await dit('panne') }); res.end();
-  }
+  } });
 }

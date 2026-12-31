@@ -1,0 +1,47 @@
+{
+ "seuil_en_lettres": 60,
+ "passages_annonces": 218094,
+ "passages_comptes": 218124,
+ "passages_assez_longs": 214373,
+ "textes_distincts_parmi_eux": 212242,
+ "passages_trop_courts_pour_comparer": 3751,
+ "textes_presents_dans_plusieurs_livres": 589,
+ "paires": [
+  {
+   "a": "tibb",
+   "b": "zadmaad",
+   "textes_identiques": 556
+  },
+  {
+   "a": "bidaya",
+   "b": "qisas",
+   "textes_identiques": 16
+  },
+  {
+   "a": "bulugh",
+   "b": "riyad",
+   "textes_identiques": 12
+  },
+  {
+   "a": "ibnmajah",
+   "b": "muslim",
+   "textes_identiques": 2
+  },
+  {
+   "a": "malik",
+   "b": "muslim",
+   "textes_identiques": 1
+  },
+  {
+   "a": "adab",
+   "b": "bukhari",
+   "textes_identiques": 1
+  },
+  {
+   "a": "abudawud",
+   "b": "ibnmajah",
+   "textes_identiques": 1
+  }
+ ],
+ "note": "Identité exacte après retrait des voyelles et de la ponctuation. Un même récit écrit autrement compte pour deux textes."
+}

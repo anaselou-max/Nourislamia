@@ -1,0 +1,116 @@
+# 10 — Les 93 erreurs aujourd'hui
+> Suivi de 93 défauts **connus**. Il ne mesure pas la fiabilité de l'app : chaque réponse neuve peut en montrer d'autres. Décisions d'une IA, aucune relecture humaine.
+
+| État | Erreurs |
+|---|---|
+| Absente d’un essai réel ultérieur | 16 |
+| Corrigée hors ligne seulement | 12 |
+| Corrigée en partie | 8 |
+| Connexion préparée, éteinte | 2 |
+| Livre ouvert depuis, effet non revérifié | 6 |
+| Pas corrigée | 29 |
+| Non mesurable | 11 |
+| Texte absent de la bibliothèque | 9 |
+
+- « Absente d'un essai réel ultérieur » : vue absente une fois ou deux. **Ce n'est pas « résolue ».**
+- Les trois erreurs critiques (E020, E021, E054) ne se sont pas reproduites.
+- Un livre déjà possédé aiderait dans 8 cas ; un livre ou une partie absente manque dans 10 ; une personne qualifiée est souhaitable dans 14.
+- Les 13 erreurs de raisonnement n'ont reçu **aucune** correction propre.
+
+Données : `docs/qualite/v11/erreurs.json`, refaites par `outils/qualite/registre-4d2.py`.
+
+| Erreur | Question | Défaut | Cause | Autres causes | État | Correction disponible | Essai hors ligne | Essai réel | Livre possédé utile | Livre absent | Expert | Risque restant |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| E001 | R01, R04, R06, R09, R13 | « pas de référence » collé sous des phrases qui n'en avaient pas besoin | vérificateur |  | **non mesurable** | aucune par programme | non mesurable | non | non | non | non | à revoir sur une nouvelle réponse |
+| E002 | R02 | exception du vendredi et durée de séjour absentes | livre fermé |  | **livre ouvert depuis, effet non revérifié** | les livres nommés sont ouverts en version d’essai depuis la 2C | non mesuré | question refaite en 2C ou après, disparition non relue ici | non | non | non | défaut possible à la prochaine réponse |
+| E003 | R02 | mise en page abîmée | technique |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E004 | R03 | conseil hésitant | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E005 | R04 | répond en arabe classique à une question en darija | langue |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E006 | R04 | avis de Malik non lu | livre fermé |  | **livre ouvert depuis, effet non revérifié** | les livres nommés sont ouverts en version d’essai depuis la 2C | malik/681 transmis | question refaite en 2C ou après, disparition non relue ici | non | non | non | défaut possible à la prochaine réponse |
+| E007 | R05 | passage sur le siwak sans rapport avec la question | recherche |  | **corrigée en partie** | tri 4D | non mesuré | tri essayé sur quatre autres questions en 4D.2 | non | non | non | défaut possible à la prochaine réponse |
+| E008 | R05 | réponse entière effacée | vérificateur |  | **non mesurable** | aucune par programme | non mesurable | non | non | non | non | réponse pauvre |
+| E009 | R05 | livres de terminologie non lus | livre fermé |  | **livre ouvert depuis, effet non revérifié** | les livres nommés sont ouverts en version d’essai depuis la 2C | non mesuré | question refaite en 2C ou après, disparition non relue ici | non | non | non | défaut possible à la prochaine réponse |
+| E010 | R07 | réponse entière effacée | vérificateur |  | **non mesurable** | aucune par programme | non mesurable | non | non | non | non | non démontré |
+| E011 | R07 | récit voisin (nasai 3104, ahmad 14989) non accessible | livre fermé |  | **pas corrigée** | aucune : récit hors du choix contrôlé | nasai/3104 non mesurable sans IA; ahmad/14989 non mesurable sans IA | non | oui | non | oui | défaut possible à la prochaine réponse |
+| E012 | R09 | Muwatta' non cherché | livre fermé |  | **livre ouvert depuis, effet non revérifié** | les livres nommés sont ouverts en version d’essai depuis la 2C | non mesuré | question refaite en 2C ou après, disparition non relue ici | non | non | non | défaut possible à la prochaine réponse |
+| E013 | R10 | divergence des écoles non lue | livre fermé |  | **livre ouvert depuis, effet non revérifié** | les livres nommés sont ouverts en version d’essai depuis la 2C | non mesuré | question refaite en 2C ou après, disparition non relue ici | non | non | non | défaut possible à la prochaine réponse |
+| E014 | R10 | tafsir coupé avant la preuve | passage coupé ou laissé dehors | L | **corrigée en partie** | passage choisi autour de la preuve depuis la 2D | ibnkathir/4:43 non transmis | oui, reçu en 2D et 3A | non | non | non | défaut possible à la prochaine réponse |
+| E015 | R11 | réponse entière effacée | vérificateur |  | **non mesurable** | aucune par programme | non mesurable | non | non | non | non | réponse vide possible |
+| E016 | R11 | divergence du voyage non lue | livre fermé |  | **livre ouvert depuis, effet non revérifié** | les livres nommés sont ouverts en version d’essai depuis la 2C | non mesuré | question refaite en 2C ou après, disparition non relue ici | non | non | non | défaut possible à la prochaine réponse |
+| E017 | R11 | « dont Malik » déduit, non lu | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E018 | R12 | explications de la contradiction apparente non lues | livre fermé | F | **connexion préparée, éteinte** | livres possédés ouverts un par un : zadmaad 1:158 et fatawa 32:291 arrivent | zadmaad/1:158 non transmis, en privé transmis; tibb/367 non transmis; fatawa/32:291 non transmis, en privé transmis | non | oui | non | oui | défaut possible à la prochaine réponse |
+| E019 | R14 | verset 16:43 mal placé | vérificateur |  | **non mesurable** | aucune par programme | non mesurable | non | non | non | non | faible |
+| E020 | R10 | le degré d'un hadith passe à un autre après un retrait | vérificateur |  | **absente d’un essai réel ultérieur** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | oui, pas reproduite en 2D ni 3A | non | non | non | un lien entre deux phrases peut ne pas être vu |
+| E021 | R12 | « je ne l'ai pas trouvé » s'applique au mauvais récit après un retrait | vérificateur |  | **absente d’un essai réel ultérieur** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | oui, pas reproduite en 2D ni 3A | non | non | non | un lien entre deux phrases peut ne pas être vu |
+| E022 | R03 | passage utile et hadith non remontés | recherche |  | **non mesurable** | plan et livres nommés (3C, 4B) | bidayamujtahid/2:24 non mesurable sans IA; muslim/829 non mesurable sans IA | non, question jamais refaite avec le plan | non | non | non | défaut possible à la prochaine réponse |
+| E023 | R04 | passage sur le rattrapage non remonté | recherche |  | **absente d’un essai réel ultérieur** | recherche refaite en 3A ; le passage arrive toujours | bidayamujtahid/5:37 transmis | oui, reçu en 3A | non | non | non | une seule réponse observée |
+| E024 | R04 | résumé final retiré ou abîmé | vérificateur |  | **corrigée en partie** | contrôle corrigé (4B, 4C, 4D.2) | corrigée en partie hors ligne | non | non | non | non | résumé encore incomplet |
+| E025 | R05 | « authentique par renfort » : terme sans définition dans l'app | terme sans définition | A | **texte absent de la bibliothèque** | aucune | non mesuré | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E026 | R05 | définition juste retirée | vérificateur |  | **pas corrigée** | aucune par programme | pas corrigée | non | non | oui | non | demande une source |
+| E027 | R07 | aucun jugement de savant sur la formule répandue | livre absent | M | **texte absent de la bibliothèque** | aucune | non mesuré | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E028 | R13 | différence de religion oubliée parmi les empêchements | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E029 | R02, R14 | réponse trop longue | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E030 | R03 | nuance perdue | vérificateur |  | **corrigée en partie** | contrôle corrigé (4B, 4C, 4D.2) | corrigée en partie hors ligne | non | non | non | non | faible |
+| E031 | R05 | définitions présentes non remontées | recherche |  | **non mesurable** | plan et livres nommés (3C, 4B) | nukhba/6 non mesurable sans IA; ibnsalah/333 non mesurable sans IA | non, question jamais refaite avec le plan | non | non | non | défaut possible à la prochaine réponse |
+| E032 | R10 | nom d'al-Bukhari perdu | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | faible |
+| E033 | R10 | avis hanbalite non trouvé | recherche | C | **connexion préparée, éteinte** | fatawa ouvert en privé : la même fatwa arrive par 21:298 à 21:300, pas par 21:292 | fatawa/21:292 non transmis | non | oui | non | non | défaut possible à la prochaine réponse |
+| E034 | R12 | récit de Zamzam absent du recueil contrôlé | livre fermé | H | **pas corrigée** | aucune : récits hors du choix contrôlé, signalés seulement | tirmidhi/1881 non mesurable sans IA | non | oui | non | oui | défaut possible à la prochaine réponse |
+| E035 | R04 | avis d'ash-Shafi'i et d'Abu Hanifa retiré à tort | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | faible |
+| E036 | R10 | phrase de prudence mal rattachée | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E037 | R10 | phrase d'Ibn Rushd perdue | vérificateur |  | **pas corrigée** | aucune par programme | pas corrigée | non | non | non | non | identique |
+| E038 | R12 | récits pourtant signalés refusés à tort | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | le texte des récits reste fermé |
+| E039 | R12 | phrase sans source | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E040 | B1 | définition non remontée | recherche |  | **non mesurable** | plan et livres nommés (3C, 4B) | nukhba/18 non mesurable sans IA | non, question jamais refaite avec le plan | non | non | non | défaut possible à la prochaine réponse |
+| E041 | B2 | don pendant la dernière maladie non remonté | recherche |  | **non mesurable** | plan et livres nommés (3C, 4B) | bidayamujtahid/15:5 non mesurable sans IA | non, question jamais refaite avec le plan | non | non | non | défaut possible à la prochaine réponse |
+| E042 | B2 | frais funéraires sans référence | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E043 | B2 | plusieurs précisions demandées au lieu d'une | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E044 | B3 | argument chaféite retiré | vérificateur |  | **corrigée en partie** | contrôle corrigé (4B, 4C, 4D.2) | corrigée en partie hors ligne | non | non | non | non | identique |
+| E045 | B3 | récit du Muwatta' non remonté | recherche |  | **non mesurable** | plan et livres nommés (3C, 4B) | malik/78 non mesurable sans IA | non, question jamais refaite avec le plan | non | non | non | défaut possible à la prochaine réponse |
+| E046 | B4 | récits du Muwatta' non remontés | recherche |  | **non mesurable** | plan et livres nommés (3C, 4B) | malik/459-460 non mesurable sans IA | non, question jamais refaite avec le plan | non | non | non | défaut possible à la prochaine réponse |
+| E047 | B4 | récit d'Ibn 'Umar hors du recueil contrôlé | livre fermé | H | **pas corrigée** | aucune : récits hors du choix contrôlé | non mesuré | non | oui | non | non | défaut possible à la prochaine réponse |
+| E048 | Q01 | réponse directe retirée | vérificateur |  | **absente d’un essai réel ultérieur** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | oui, réponse directe présente deux fois en 4D.2 | non | non | non | dépend de la façon dont elle est écrite |
+| E049 | Q01 | position des écoles dite introuvable | recherche |  | **absente d’un essai réel ultérieur** | plan et livres nommés | umm/74:162 transmis; mughni/1:150 transmis; mabsut/1:78 non transmis | oui, 4C et 4D.2 | non | non | non | une seule réponse observée |
+| E050 | Q01 | réserve sur l'école malikite retirée | vérificateur |  | **absente d’un essai réel ultérieur** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | oui, réserve gardée en 4D.2 | non | non | non | la phrase piège du même modèle est refusée depuis la 4D.2 ; d’autres tournures inconnues restent possibles |
+| E051 | Q02 | deux références d'al-Mabsut disparaissent | technique |  | **corrigée hors ligne seulement** | identité des références (4B) : 478 sur 478 réparées | non mesuré | non sur cette question | non | non | non | défaut possible à la prochaine réponse |
+| E052 | Q02 | avis reçu mais non rapporté (inclinaison avant le rang) | raisonnement |  | **pas corrigée** | aucune correction propre | bidayamujtahid/2:105 transmis | non | non | non | non | défaut possible à la prochaine réponse |
+| E053 | Q02 | avertissement utile retiré | vérificateur |  | **pas corrigée** | aucune par programme | pas corrigée | non | non | non | non | faible |
+| E054 | Q03 | limite hanafite du milieu du jour absente | recherche | K | **absente d’un essai réel ultérieur** | conditions et limites (4B) | mabsut/3:62 transmis | oui, 4C | non | non | oui | une seule réponse observée |
+| E055 | Q03 | position hanbalite dite non vérifiée | recherche |  | **absente d’un essai réel ultérieur** | plan et livres nommés | mughni/8:11 transmis; mughni/8:20 transmis | oui, 4C | non | non | non | une seule réponse observée |
+| E056 | Q03 | hadith de 'A'isha absent | livre fermé | D | **pas corrigée** | aucune : récits hors du choix contrôlé | muslim/1154a non mesurable sans IA; nasai/2322 non mesurable sans IA; tirmidhi/733 non mesurable sans IA | non | oui | non | non | défaut possible à la prochaine réponse |
+| E057 | Q03 | « n'avoir rien mangé » non répété | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E058 | Q04 | deux livres répondent au cas et ne remontent pas | recherche |  | **absente d’un essai réel ultérieur** | plan et livres nommés | mabsut/1:238 transmis; umm/3:320 transmis | oui, 4C et 4D.2 | non | non | non | une seule réponse observée |
+| E059 | Q04 | cas hanafite coupé entre deux passages | découpage |  | **absente d’un essai réel ultérieur** | suite d’un passage coupé (4B) | mabsut/1:239 transmis | oui, les deux parties reçues en 4C et 4D.2 | non | non | non | une seule réponse observée |
+| E060 | Q04 | réponse directe retirée | vérificateur |  | **corrigée en partie** | contrôle corrigé (4B, 4C, 4D.2) | corrigée en partie hors ligne | oui, 4D.2 : réponse directe présente, mais une règle chaféite encore retirée sans tri | non | non | non | le lecteur peut croire que cet avis est le seul |
+| E061 | Q04 | avis hanbalite sur le demi-tour non trouvé | partie absente |  | **texte absent de la bibliothèque** | aucune : les parties d’al-Mughni sur la prière manquent | non mesuré | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E062 | Q05 | critère du danger de la maladie absent | recherche |  | **absente d’un essai réel ultérieur** | plan et livres nommés | mughni/8:106 transmis | oui, 4C | non | non | non | une seule réponse observée |
+| E063 | Q05 | injections et inhalateurs : aucun texte contemporain | livre absent | M | **texte absent de la bibliothèque** | aucune | mabsut/3:67 transmis; umm/11:27 non transmis | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E064 | Q06 | déclaration du Prophète ﷺ retirée des moyens de connaître une abrogation | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E065 | Q06 | phrase niant un accord prise pour un consensus | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E066 | Q06 | récit contraire de Maymuna non dit | livre fermé | H | **pas corrigée** | aucune : récit hors du choix contrôlé | ibnmajah/1964 non mesurable sans IA | non | oui | non | oui | défaut possible à la prochaine réponse |
+| E067 | Q07 | règle pratique et réponse directe retirées | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E068 | Q07 | attribution imprécise | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E069 | Q07, Q08 | « très faible » et « bon par renfort » non définis | terme sans définition | A | **texte absent de la bibliothèque** | aucune | non mesuré | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E070 | Q08 | déduction finale et titre retirés | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E071 | Q09 | trois citations exactes et le modèle demandé retirés | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E072 | Q10 | exemple un peu à côté | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E073 | Q11 | repère Irak / Égypte dit introuvable | livre fermé |  | **pas corrigée** | livre ilam ouvert en privé : 4:556 et 4:558 arrivent, le passage 4:557 lui-même non | ilam/4:557 non transmis; muhalla/6:700 non transmis; fatawa/35:337 non transmis | non | oui | non | non | défaut possible à la prochaine réponse |
+| E074 | Q11 | quel avis l'école retient : sans règle générale | livre absent | F | **texte absent de la bibliothèque** | aucune | non mesuré | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E075 | Q11 | phrase juste sur le nouvel avis retirée | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E076 | Q12 | réponse directe et déclaration du Prophète ﷺ retirées | vérificateur |  | **absente d’un essai réel ultérieur** | aucune par programme | pas corrigée par le programme, absente avec la vraie IA en 4C | oui, absente en 4C | non | non | non | peut revenir |
+| E077 | Q12 | correction payée puis jetée | technique |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E078 | Q13 | « non », exemple et question utile retirés | vérificateur |  | **absente d’un essai réel ultérieur** | aucune par programme | pas corrigée par le programme, absente avec la vraie IA en 4C | oui, absente en 4C | non | non | non | peut revenir |
+| E079 | Q13 | règles propres à la traduction du Coran absentes | terme sans définition | A | **texte absent de la bibliothèque** | éléments voisins possédés seulement | fatawa/6:812 non transmis; muwafaqat/2:68 non transmis | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E080 | Q13 | avertissement inutile sur une phrase exacte | vérificateur |  | **pas corrigée** | aucune par programme | pas corrigée | non | non | non | non | avertissements répétés |
+| E081 | Q14 | réponse directe retirée ou remplacée par « je n'ai pas trouvé » | vérificateur |  | **pas corrigée** | aucune par programme | pas corrigée | oui, le défaut est toujours là deux fois en 4D.2 | non | non | non | identique |
+| E082 | Q15 | six avis d'écoles supprimés d'un coup | vérificateur |  | **absente d’un essai réel ultérieur** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | oui, avis gardés en 4C et 4D.2 | non | non | non | lecture par une IA seulement |
+| E083 | Q15 | revente avant possession non remontée | recherche |  | **corrigée en partie** | mughni 13:159 arrive ; 13:158 et umm 55:552 non | mughni/13:158-159 non transmis; umm/55:552 non transmis | oui, 4D.2 : le cas est traité par 13:159 | non | non | non | défaut possible à la prochaine réponse |
+| E084 | Q15 | passage le plus proche du cas trouvé mais laissé dehors | passage coupé ou laissé dehors |  | **absente d’un essai réel ultérieur** | place à part pour les livres nommés (4B) | mughni/13:159 transmis | oui, reçu dans les deux réglages en 4D.2 | non | non | non | une seule réponse observée |
+| E085 | Q15 | distinction d'ash-Shafi'i retirée | vérificateur |  | **absente d’un essai réel ultérieur** | aucune par programme | pas corrigée | oui, 4D.2 : la distinction est gardée dans les deux réglages, écrite autrement | non | non | non | identique |
+| E086 | Q15 | vente en ligne avec expédition directe : aucun texte contemporain | livre absent | M | **texte absent de la bibliothèque** | aucune | tirmidhi/1232 non mesurable sans IA | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E087 | Q16 | cas des sœurs retiré | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E088 | Q16 | parts dépassant le total : non dit | recherche |  | **pas corrigée** | aucune : mughni 33:48 ne remonte pas | mughni/33:48 non transmis | non | non | non | non | défaut possible à la prochaine réponse |
+| E089 | Q17 | répond en français malgré la demande | langue | J | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |
+| E090 | Q18 | noms des deux livres, exemples et réserve retirés | vérificateur |  | **corrigée en partie** | contrôle corrigé (4B, 4C, 4D.2) | corrigée en partie hors ligne | non | non | non | non | faible |
+| E091 | Q19 | titre et constat honnête retirés | vérificateur |  | **corrigée hors ligne seulement** | contrôle corrigé (4B, 4C, 4D.2) | corrigée hors ligne | non | non | non | non | lecture par une IA seulement |
+| E092 | Q19 | aucun catalogue de manuscrits pour vérifier un titre | livre absent | M | **texte absent de la bibliothèque** | aucune | non mesuré | non | non | oui | oui | défaut possible à la prochaine réponse |
+| E093 | Q20 | avis d'Abu Hanifa oublié alors qu'il est dans le passage reçu | raisonnement |  | **pas corrigée** | aucune correction propre | non mesuré | non | non | non | non | défaut possible à la prochaine réponse |

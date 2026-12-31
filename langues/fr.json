@@ -1,5 +1,6 @@
 {
-  "livre": {"lire": "Lire dans le livre", "sansPreuve": "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque."},
+  "livre": {"lire": "Lire dans le livre", "sansPreuve": "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque.", "points": "Des points de cette réponse n'ont pas pu être vérifiés : ils ont été retirés.", "incomplet": "Une précision liée à ce point n'a pas pu être vérifiée et a été retirée : ce qui précède est peut-être incomplet.", "directe": "La réponse directe à cette question n'a pas pu être vérifiée et a été retirée : ce qui suit ne donne que des éléments.", "borne": "Le texte cité pose aussi une condition ou une limite que cette phrase ne précise pas : lis le passage en entier avant de l'appliquer.", "savant": "Cette réponse aide à comprendre ; elle ne tranche pas ta situation. Expose les faits à un savant compétent."},
+ "etapes": {"analyse": "Analyse de la question", "sources": "Recherche dans les sources", "preparation": "Préparation de la réponse", "verification": "Vérification des références"},
  "new": "Nouvelle conversation",
  "langL": "Langue",
  "langChercher": "Chercher une langue",
@@ -556,6 +557,7 @@
   "total": "Le service a atteint sa limite du jour. Reviens demain.",
   "long": "Ta question est trop longue. Raccourcis-la.",
   "panne": "Le service est indisponible pour le moment. Réessaie plus tard.",
+  "verification": "La réponse n'a pas pu être vérifiée : elle n'est donc pas affichée. Réessaie dans un instant.",
   "pdfCompte": "Connecte-toi pour télécharger le PDF.",
   "pdfLimite": "Trop de PDF à la suite. Réessaie plus tard.",
   "pdfPanne": "PDF indisponible pour le moment.",
