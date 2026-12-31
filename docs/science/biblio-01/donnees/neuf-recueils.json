@@ -1,0 +1,438 @@
+{
+ "bukhari": {
+  "passages": 7283,
+  "titres": 4084,
+  "numeros_distincts": 7538,
+  "dernier_numero": 7563,
+  "numeros_sans_entree": [
+   1186,
+   1687,
+   1695,
+   2357,
+   2360,
+   2384,
+   2417,
+   2516,
+   2556,
+   2584,
+   2608,
+   2667,
+   2670,
+   2677,
+   2696,
+   2725,
+   2789,
+   2800,
+   2878,
+   2895,
+   3187,
+   3723,
+   3741,
+   4454,
+   6826
+  ],
+  "textes_distincts_normalises": 7275,
+  "textes_repetes_a_l_identique": 8,
+  "renvois_courts_moins_de_40_lettres": 1,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 7224,
+   "nomme le Prophète ﷺ": 6599,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 684,
+   "sans chaîne repérée": 59
+  },
+  "passages_avec_commentaire_du_compilateur": 111,
+  "savants_nommes_pour_un_degre": {},
+  "passages_sans_aucun_degre": 7283
+ },
+ "muslim": {
+  "passages": 7391,
+  "titres": 1354,
+  "numeros_distincts": 3024,
+  "dernier_numero": 3033,
+  "numeros_sans_entree": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   1824,
+   2483
+  ],
+  "textes_distincts_normalises": 7389,
+  "textes_repetes_a_l_identique": 2,
+  "renvois_courts_moins_de_40_lettres": 0,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 7374,
+   "nomme le Prophète ﷺ": 6129,
+   "sans chaîne repérée": 17,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 1262
+  },
+  "passages_avec_commentaire_du_compilateur": 36,
+  "savants_nommes_pour_un_degre": {},
+  "passages_sans_aucun_degre": 7391
+ },
+ "abudawud": {
+  "passages": 5276,
+  "titres": 1892,
+  "numeros_distincts": 5274,
+  "dernier_numero": 5274,
+  "numeros_sans_entree": [],
+  "textes_distincts_normalises": 5271,
+  "textes_repetes_a_l_identique": 5,
+  "renvois_courts_moins_de_40_lettres": 1,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 5268,
+   "nomme le Prophète ﷺ": 4638,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 638,
+   "sans chaîne repérée": 8
+  },
+  "passages_avec_commentaire_du_compilateur": 869,
+  "savants_nommes_pour_un_degre": {
+   "Al-Albani": 5250,
+   "Zubair Ali Zai": 5224,
+   "Muhammad Muhyi Al-Din Abdul Hamid": 5169,
+   "Shuaib Al Arnaut": 3170
+  },
+  "passages_sans_aucun_degre": 4
+ },
+ "tirmidhi": {
+  "passages": 4053,
+  "titres": 2170,
+  "numeros_distincts": 3952,
+  "dernier_numero": 3956,
+  "numeros_sans_entree": [
+   2089,
+   2521,
+   2535,
+   3273
+  ],
+  "textes_distincts_normalises": 4052,
+  "textes_repetes_a_l_identique": 1,
+  "renvois_courts_moins_de_40_lettres": 1,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 4049,
+   "nomme le Prophète ﷺ": 3866,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 187,
+   "sans chaîne repérée": 4
+  },
+  "passages_avec_commentaire_du_compilateur": 3186,
+  "savants_nommes_pour_un_degre": {
+   "Zubair Ali Zai": 3859,
+   "Al-Albani": 3727,
+   "Ahmad Muhammad Shakir": 3666,
+   "Bashar Awad Maarouf": 2383
+  },
+  "passages_sans_aucun_degre": 168
+ },
+ "nasai": {
+  "passages": 5768,
+  "titres": 2537,
+  "numeros_distincts": 5756,
+  "dernier_numero": 5758,
+  "numeros_sans_entree": [
+   512,
+   570
+  ],
+  "textes_distincts_normalises": 5761,
+  "textes_repetes_a_l_identique": 7,
+  "renvois_courts_moins_de_40_lettres": 0,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 5765,
+   "nomme le Prophète ﷺ": 5366,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 402,
+   "sans chaîne repérée": 3
+  },
+  "passages_avec_commentaire_du_compilateur": 185,
+  "savants_nommes_pour_un_degre": {
+   "Al-Albani": 5638,
+   "Zubair Ali Zai": 5623,
+   "Abu Ghuddah": 5606
+  },
+  "passages_sans_aucun_degre": 100
+ },
+ "ibnmajah": {
+  "passages": 4345,
+  "titres": 1537,
+  "numeros_distincts": 4336,
+  "dernier_numero": 4341,
+  "numeros_sans_entree": [
+   1965,
+   2064,
+   2076,
+   2077,
+   2435
+  ],
+  "textes_distincts_normalises": 4341,
+  "textes_repetes_a_l_identique": 4,
+  "renvois_courts_moins_de_40_lettres": 0,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 4345,
+   "nomme le Prophète ﷺ": 4207,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 138
+  },
+  "passages_avec_commentaire_du_compilateur": 75,
+  "savants_nommes_pour_un_degre": {
+   "Zubair Ali Zai": 4318,
+   "Muhammad Fouad Abd al-Baqi": 4308,
+   "Al-Albani": 4302,
+   "Shuaib Al Arnaut": 3239
+  },
+  "passages_sans_aucun_degre": 10
+ },
+ "malik": {
+  "passages": 1861,
+  "titres": 0,
+  "numeros_distincts": 1840,
+  "dernier_numero": 1861,
+  "numeros_sans_entree": [
+   28,
+   168,
+   294,
+   295,
+   687,
+   930,
+   954,
+   961,
+   1016,
+   1043,
+   1093,
+   1174,
+   1179,
+   1194,
+   1206,
+   1341,
+   1495,
+   1522,
+   1531,
+   1586,
+   1751
+  ],
+  "textes_distincts_normalises": 1860,
+  "textes_repetes_a_l_identique": 1,
+  "renvois_courts_moins_de_40_lettres": 6,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 1800,
+   "nomme le Prophète ﷺ": 882,
+   "sans chaîne repérée": 61,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 979
+  },
+  "passages_avec_commentaire_du_compilateur": 313,
+  "savants_nommes_pour_un_degre": {},
+  "passages_sans_aucun_degre": 1861
+ },
+ "ahmad": {
+  "passages": 26349,
+  "titres": 1890,
+  "numeros_distincts": 26338,
+  "dernier_numero": 26363,
+  "numeros_sans_entree": [
+   14890,
+   15284,
+   15708,
+   15709,
+   16753,
+   16754,
+   16755,
+   16756,
+   16757,
+   16758,
+   16759,
+   16760,
+   16761,
+   16762,
+   16763,
+   16764,
+   16765,
+   16766,
+   16767,
+   16768,
+   16769,
+   16770,
+   16771,
+   16772,
+   19697
+  ],
+  "textes_distincts_normalises": 26257,
+  "textes_repetes_a_l_identique": 91,
+  "renvois_courts_moins_de_40_lettres": 24,
+  "reperage_par_mots": {
+   "sans chaîne repérée": 595,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 825,
+   "avec chaîne repérée": 25754,
+   "nomme le Prophète ﷺ": 25524
+  },
+  "passages_avec_commentaire_du_compilateur": 814,
+  "savants_nommes_pour_un_degre": {},
+  "passages_sans_aucun_degre": 26335
+ },
+ "darimi": {
+  "passages": 3368,
+  "titres": 1395,
+  "numeros_distincts": 3367,
+  "dernier_numero": 3367,
+  "numeros_sans_entree": [],
+  "textes_distincts_normalises": 3364,
+  "textes_repetes_a_l_identique": 4,
+  "renvois_courts_moins_de_40_lettres": 0,
+  "reperage_par_mots": {
+   "avec chaîne repérée": 3359,
+   "nomme le Prophète ﷺ": 2052,
+   "ne nomme pas le Prophète ﷺ (parole de Compagnon, de successeur, du compilateur, ou renvoi)": 1316,
+   "sans chaîne repérée": 9
+  },
+  "passages_avec_commentaire_du_compilateur": 229,
+  "savants_nommes_pour_un_degre": {},
+  "passages_sans_aucun_degre": 3364
+ },
+ "_corpus_controle": {
+  "total": 5798,
+  "exclus_pour_l_IA": 377,
+  "utilises_par_l_IA": 5421,
+  "par_livre": {
+   "bukhari": 1182,
+   "muslim": 1328,
+   "abudawud": 638,
+   "tirmidhi": 678,
+   "nasai": 1074,
+   "ibnmajah": 898
+  },
+  "textes_distincts": 5009,
+  "savants_nommes": {
+   "Al-Albani": 3288,
+   "Abu Ghuddah": 1073,
+   "Zubair Ali Zai": 1072,
+   "Shuaib Al Arnaut": 1025,
+   "Muhammad Fouad Abd al-Baqi": 898,
+   "Ahmad Muhammad Shakir": 667,
+   "Muhammad Muhyi Al-Din Abdul Hamid": 627,
+   "Bashar Awad Maarouf": 521
+  },
+  "sans_degre": {
+   "bukhari": 1182,
+   "muslim": 1328
+  }
+ },
+ "_recits_signales": {
+  "total": 26563,
+  "communs_avec_le_corpus_controle": 0,
+  "natures": {
+   "0": 15730,
+   "5": 1417,
+   "1": 4793,
+   "4": 4211,
+   "2": 271,
+   "3": 141
+  },
+  "par_livre": {
+   "bukhari": 5876,
+   "muslim": 5279,
+   "abudawud": 4296,
+   "tirmidhi": 3245,
+   "nasai": 4477,
+   "ibnmajah": 3390
+  }
+ },
+ "_attribution_des_degres": [
+  {
+   "recueil": "abudawud",
+   "savant_affiche": "Muhammad Muhyi Al-Din Abdul Hamid",
+   "degres": 5169,
+   "compares_a_al_Albani": 5153,
+   "mot_pour_mot_%": 96.7,
+   "meme_sens_%": 98.4,
+   "dernier_numero_juge": 5274
+  },
+  {
+   "recueil": "abudawud",
+   "savant_affiche": "Shuaib Al Arnaut",
+   "degres": 3170,
+   "compares_a_al_Albani": 3154,
+   "mot_pour_mot_%": 70.8,
+   "meme_sens_%": 92.7,
+   "dernier_numero_juge": 5274
+  },
+  {
+   "recueil": "abudawud",
+   "savant_affiche": "Zubair Ali Zai",
+   "degres": 5224,
+   "compares_a_al_Albani": 5202,
+   "mot_pour_mot_%": 20.2,
+   "meme_sens_%": 82.8,
+   "dernier_numero_juge": 5274
+  },
+  {
+   "recueil": "tirmidhi",
+   "savant_affiche": "Ahmad Muhammad Shakir",
+   "degres": 3666,
+   "compares_a_al_Albani": 3647,
+   "mot_pour_mot_%": 96.7,
+   "meme_sens_%": 98.8,
+   "dernier_numero_juge": 3956
+  },
+  {
+   "recueil": "tirmidhi",
+   "savant_affiche": "Bashar Awad Maarouf",
+   "degres": 2383,
+   "compares_a_al_Albani": 2322,
+   "mot_pour_mot_%": 15.0,
+   "meme_sens_%": 93.8,
+   "dernier_numero_juge": 3956
+  },
+  {
+   "recueil": "tirmidhi",
+   "savant_affiche": "Zubair Ali Zai",
+   "degres": 3859,
+   "compares_a_al_Albani": 3701,
+   "mot_pour_mot_%": 23.9,
+   "meme_sens_%": 85.6,
+   "dernier_numero_juge": 3955
+  },
+  {
+   "recueil": "nasai",
+   "savant_affiche": "Abu Ghuddah",
+   "degres": 5606,
+   "compares_a_al_Albani": 5578,
+   "mot_pour_mot_%": 95.3,
+   "meme_sens_%": 99.4,
+   "dernier_numero_juge": 5758
+  },
+  {
+   "recueil": "nasai",
+   "savant_affiche": "Zubair Ali Zai",
+   "degres": 5623,
+   "compares_a_al_Albani": 5593,
+   "mot_pour_mot_%": 16.1,
+   "meme_sens_%": 91.6,
+   "dernier_numero_juge": 5758
+  },
+  {
+   "recueil": "ibnmajah",
+   "savant_affiche": "Muhammad Fouad Abd al-Baqi",
+   "degres": 4308,
+   "compares_a_al_Albani": 4296,
+   "mot_pour_mot_%": 94.8,
+   "meme_sens_%": 99.0,
+   "dernier_numero_juge": 4341
+  },
+  {
+   "recueil": "ibnmajah",
+   "savant_affiche": "Shuaib Al Arnaut",
+   "degres": 3239,
+   "compares_a_al_Albani": 3219,
+   "mot_pour_mot_%": 66.9,
+   "meme_sens_%": 92.9,
+   "dernier_numero_juge": 4341
+  },
+  {
+   "recueil": "ibnmajah",
+   "savant_affiche": "Zubair Ali Zai",
+   "degres": 4318,
+   "compares_a_al_Albani": 4285,
+   "mot_pour_mot_%": 27.9,
+   "meme_sens_%": 84.6,
+   "dernier_numero_juge": 4341
+  }
+ ]
+}
