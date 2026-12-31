@@ -1,6 +1,7 @@
 // livres.js — La bibliothèque : rayonnages, liste, fiche d'un livre et lecteur. Chargée seulement à l'ouverture.
 // Les textes viennent de assets/livres/ (livres-donnees.js), les versets du lecteur du Coran (coran.js). Rien n'est écrit ni complété ici.
 // Un livre n'est dit « en entier » que si le registre, écrit après contrôle de l'import, le dit complet.
+import { bloc } from './attributions-hadith.js';
 import './langues.js';
 import { creerFonds, plier, sonne, situer, extrait, textesDe, parties, lots, REF_LIVRE } from './livres-donnees.js';
 import * as G from './livres-garde.js';
@@ -13,6 +14,7 @@ const I = {
   fermer: ico('<path d="M6 6l12 12M18 6 6 18"/>'), loupe: ico('<circle cx="11" cy="11" r="6.500"/><path d="m20 20-4-4"/>'), sommaire: ico('<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>'), signet: ico('<path d="M7 4h10v16l-5-4-5 4z"/>'), langue: ico('<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c5 5 5 12 0 17M12 3.500c-5 5-5 12 0 17"/>'),
   aa: ico('<path d="m3.500 18 4.700-12 4.700 12M5.200 14h6M14.500 18l3-7.500 3 7.500M15.500 15.500h4"/>'), suite: ico('<path d="m9 5 7 7-7 7"/>'), points: ico('<path d="M6 12h.01M12 12h.01M18 12h.01" stroke-width="3"/>'), juste: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>')
 };
+let reserves = {}, sesReserves = null; const lesReserves = () => (sesReserves ||= fetch(new URL('assets/livres/reserves.json', BASE), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : {})).then(x => { reserves = x; }).catch(() => { sesReserves = null; }));
 const feuille = f => new Promise((ok, non) => { if (document.querySelector(`link[href$="${f}"]`)) return ok(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = new URL(f, BASE).href; l.onload = ok; l.onerror = () => { l.remove(); non(new Error(f)); }; document.head.append(l); });
 const PAS = 14, GARDES = 84, PETITS = ['tawhid', 'luma', 'barbahari', 'nawawi', 'adab', 'shamail', 'riyad', 'bulugh', 'mukhtasar', 'bukhari', 'muslim', 'abudawud', 'tirmidhi', 'nasai', 'ibnmajah', 'malik'];
 
@@ -183,7 +185,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
   // ── LECTEUR ──
   const sourceDe = (e, l) => F.registre.sources[e.l[l]?.s || e.s];
   async function ouvrirLecteur(p, v, retourne, encore) {
-    const e = F.edition(v.id), x = await F.sommaire(v.id), arabe = e.g; let place = await F.trouver(v.id, v.p); if (!encore()) return;
+    const e = F.edition(v.id), [x] = await Promise.all([F.sommaire(v.id), e.g === 'h' && lesReserves()]), arabe = e.g; let place = await F.trouver(v.id, v.p); if (!encore()) return;
     const cible = v.p && v.p === (v.vise ??= v.p) ? v.p : ''; if (!place || cache(v.id, place.id)) { toast(place ? u.retire : u.introuvable, 4200); place = { i: 0, id: x.ids[0], exact: true }; } else if (!place.exact) toast(N.dire(langue, u.correspond, { n: ch(v.p) }), 5200);
     if (!v.p) { const c = x.ids.findIndex(k => k[0] !== 'c'); place = { i: 0, id: x.ids[0], exact: true, premier: c }; }
     const r = () => ({ mode: 'defile', montre: 'deux', taille: 0, ...reglages() }), trad = () => { const l = reglages().trad?.[v.id] || langue; return l !== 'ar' && e.l[l] ? l : ''; }, voulue = () => reglages().trad?.[v.id] || langue;
@@ -212,7 +214,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
       if (s[1] === 'r' || cache(v.id, ref)) return `<article dir="${R.dir}" class="lv-p" data-i="${i}" data-id="${esc(ref)}">${titreLivre}<p class="ap-aide">${esc(u.retire)}</p></article>`;
       if (s[1] === 'k') return `<article dir="${R.dir}" class="lv-p lv-k" data-i="${i}" data-id="${esc(ref)}">${titreLivre}${tete?.[0] === s[2] ? '' : `<h3 lang="ar" dir="rtl">${esc(s[2])}</h3>`}${s[3] ? paras([s[3]], 'ar lv-intro', 'ar') : ''}${suivi(s, i, au)}</article>`;
       if (s[1] === 'i') return `<article dir="${R.dir}" class="lv-p" data-i="${i}" data-id="${esc(ref)}">${titreLivre}${paras([s[2]], 'ar', 'ar')}${suivi(s, i, au)}</article>`;
-      const degres = arabe === 'h' && s[5]?.length ? `<div class="lv-degres"><strong>${esc(u.degres)}${divergent(s[5]) ? ` · ${esc(u.avisDifferents)}` : ''}</strong><ul>${s[5].map(([q, j]) => `<li><bdi>${esc(q)}</bdi>${N.deuxPoints(langue)}<bdi>${esc(j)}</bdi></li>`).join('')}</ul></div>` : e.j ? `<p class="lv-degres">${esc(u.sansDegre)}</p>` : '';
+      const degres = arabe === 'h' && s[5]?.length ? bloc(`${v.id}:${ref}`, s[5], { u, esc, deuxPoints: N.deuxPoints(langue), virgule: N.virgule(langue), reserves, chiffres: ch }) : e.j ? `<p class="lv-degres">${esc(u.sansDegre)}</p>` : '';
       const orig = arabe === 'h' ? `<div class="ar lv-h" lang="ar" dir="rtl">${[s[2], s[3], s[4]].map((y, k) => y && `<span class="${k === 1 && s[2] ? 'lv-matn' : 'lv-isnad'}">${v.q ? marquer(y, situer(y, v.q)) : esc(y)}</span>`).filter(Boolean).join(' ')}</div>` : montre === 'trad' && textesDe(t || []).length ? '' : paras(textesDe(s), 'ar', 'ar') || renvoi(s);
       const rendu = t && montre !== 'orig' ? (textesDe(t).length ? paras(textesDe(t), 'lv-tr', l) : renvoi(t) || `<p class="ap-aide">${compter(u.manque.vides, 1)}</p>`) : suivi(s, i, au);
       return `<article dir="${R.dir}" class="lv-p${ref === cible ? ' lv-ici' : ''}" data-i="${i}" data-id="${esc(ref)}">${titreLivre}<header><strong>${esc(nomPassage(v.id, ref))}</strong>${marque ? `<span class="lv-marque" role="img" aria-label="${esc(u.signets)}">${I.signet}</span>` : ''}<button class="lv-plus" data-lv="actions" data-p="${esc(ref)}" aria-label="${esc(u.actions)} · ${esc(nomPassage(v.id, ref))}">${I.points}</button></header>${vers ? `<div class="lv-verset">${vers}</div>` : ''}${orig}${coupe(s)}${aComparer(s)}${rendu}${au ? coupe(s) : ''}${degres}${note ? `<aside class="lv-note"><strong>${esc(u.note)}</strong><p dir="auto">${esc(note)}</p></aside>` : ''}</article>`;

@@ -20,7 +20,7 @@ test('le recueil : numéros uniques, textes pleins, aucun avis contraire hors de
   const { l, par } = await recueil(); assert.ok(l.length > 5000); assert.equal(par.size, l.length);
   for (const h of l) {
     assert.match(h.i, D.REF_HADITH); assert.ok(h.t.length > 8, h.i); assert.ok(/[\u0621-\u064a]/.test(h.t) && !/[A-Za-z<>]/.test(h.t + h.c), h.i);
-    assert.equal(!h.r[0], !h.r[1], h.i); const sahih = /^(bukhari|muslim):/.test(h.i); assert.equal(h.g.length > 0, !sahih, h.i);
+    assert.equal(!h.r[0], !h.r[1], h.i); const sahih = /^(bukhari|muslim):/.test(h.i); assert.ok(sahih ? !h.g.length : h.g.length || h.m, h.i);
     if (h.g.length) { assert.match(h.g[0][0], /Albani/, h.i); assert.ok(fr.degres[h.g[0][1].replace(/ /g, '')], h.i + ' ' + h.g); assert.ok(h.g.every(g => !/da.?if|weak|munkar|maw|shadh/i.test(g[1])), h.i + ' ' + h.g); }
   }
   assert.ok(par.get('bukhari:13').t.includes('حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ'));

@@ -153,5 +153,14 @@
  "extraitDe": "Trecho de",
  "transcriptionPages": "Verificada por programa, ainda não revisada por uma pessoa. As páginas são as de uma edição impressa, anotadas pela fonte.",
  "sommaireAide": "A integridade é avaliada pelo sumário da fonte. Ainda falta compará-la com uma edição impressa.",
- "lireSource": "Ler na fonte: {s}"
+ "lireSource": "Ler na fonte: {s}",
+ "avisReserve": "Este julgamento traz uma ressalva que nossa fonte não conservou.",
+ "avisProbable": "atribuição provável",
+ "avisEcartes": "Alguns julgamentos não são exibidos: seu autor não está estabelecido.",
+ "avisContraire": "Um deles vai em outro sentido.",
+ "nonEtabli": "O grau de autenticidade não está estabelecido em nossa base. Consulte as referências especializadas.",
+ "avecReserve": "com uma ressalva",
+ "lireReserve": "Ver a ressalva",
+ "arabeSeul": "Julgamento original, em árabe. Nenhuma tradução foi revisada.",
+ "consulter": "Encontrar este julgamento na edição on-line, hadith nº {n}"
 }

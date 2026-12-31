@@ -148,5 +148,14 @@
  "extraitDe": "Cuplikan dari",
  "transcriptionPages": "Diperiksa oleh program, belum ditinjau oleh seseorang. Nomor halaman mengikuti edisi cetak yang dicatat oleh sumber.",
  "sommaireAide": "Kelengkapan dinilai dari daftar isi sumber. Masih perlu dibandingkan dengan edisi cetak.",
- "lireSource": "Baca di sumbernya: {s}"
+ "lireSource": "Baca di sumbernya: {s}",
+ "avisReserve": "Penilaian ini memiliki catatan yang tidak disimpan oleh sumber kami.",
+ "avisProbable": "kemungkinan penisbatan",
+ "avisEcartes": "Sebagian penilaian tidak ditampilkan: pemberinya belum dipastikan.",
+ "avisContraire": "Salah satunya berbeda arah.",
+ "nonEtabli": "Derajat keautentikan belum ditetapkan dalam basis data kami. Silakan merujuk ke referensi khusus.",
+ "avecReserve": "dengan catatan",
+ "lireReserve": "Lihat catatannya",
+ "arabeSeul": "Penilaian asli, dalam bahasa Arab. Belum ada terjemahan yang ditinjau.",
+ "consulter": "Cari penilaian ini dalam edisi daring, hadis no. {n}"
 }

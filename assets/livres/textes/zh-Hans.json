@@ -148,5 +148,14 @@
  "extraitDe": "摘自",
  "transcriptionPages": "已由程序检查，尚未经人工审阅。页码为来源所标注的印刷版页码。",
  "sommaireAide": "完整性依据来源的目录判断，仍需与印刷版对照。",
- "lireSource": "在来源处阅读：{s}"
+ "lireSource": "在来源处阅读：{s}",
+ "avisReserve": "此评定附有保留，我们的来源未予保存。",
+ "avisProbable": "可能的归属",
+ "avisEcartes": "部分评定未显示：其评定者尚未确认。",
+ "avisContraire": "其中之一看法不同。",
+ "nonEtabli": "本段圣训的等级在我们的资料库中尚未确定。请查阅专门的参考书。",
+ "avecReserve": "附有保留",
+ "lireReserve": "查看保留意见",
+ "arabeSeul": "原始评定，阿拉伯文。尚无经审阅的译文。",
+ "consulter": "在网上版本中查找此评定，圣训第 {n} 段"
 }
