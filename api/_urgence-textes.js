@@ -1,4 +1,5 @@
-{
+// Messages d'urgence dans les vingt langues, écrits par IA, sans relecture humaine. Numéros : seulement ceux d'une source officielle nommée. Un module, pour être toujours embarqué avec le serveur.
+export default {
  "note": "Écrit par IA, sans relecture humaine. Aucun numéro sans page officielle ; relevé le 31/12/2026 par une recherche web, pages non ouvertes directement. Maroc : sources contradictoires (15, 141 ou 150 ; 19 ou 190), donc aucun numéro.",
  "pays": {
   "FR": {

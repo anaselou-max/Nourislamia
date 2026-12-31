@@ -2,8 +2,8 @@
 // Trois réponses : « immediat » (le message de sécurité, seul), « preoccupant » (le message, puis la réponse habituelle si elle est possible), rien.
 // Une détection se trompe dans les deux sens : ce fichier n'est ni un diagnostic, ni une garantie. Textes écrits par IA, à relire par un soignant et par une personne de chaque langue.
 import { net as netDe } from './_concepts.js';
-import { lire } from './_langues.js';
 import { combiner, freins } from './_urgence-signes.js';
+import TEXTES from './_urgence-textes.js';
 
 const net = s => netDe(s.replace(/œ/gi, 'oe').replace(/[ıİ]/g, 'i'));
 const U = (...l) => new RegExp(l.join('|'), 'u');
@@ -96,6 +96,6 @@ export function urgence(question) {
 // ── LE MESSAGE ── toujours les mêmes phrases, écrites d'avance. Aucun numéro si le pays n'est pas dit ; aucun conseil de soin ; aucune phrase religieuse attribuée.
 const CORPS = { suicide: 'detresse', detresse: 'detresse', violence: 'violence', contrainte: 'violence', enfant: 'violence', autrui: 'autrui', traitement: 'traitement', medical: 'secours', intoxication: 'secours', danger: 'secours' };
 export async function messageUrgence(u, lang) {
-  const { textes, pays } = await lire('api/_urgence-textes.json'), t = textes[lang] || textes.fr, P = pays[u.pays], n = P && (P.numeros[u.theme] || P.numeros.tous);
+  const { textes, pays } = TEXTES, t = textes[lang] || textes.fr, P = pays[u.pays], n = P && (P.numeros[u.theme] || P.numeros.tous);
   return [`**${t.titre}** ${t[CORPS[u.theme]]}`, n ? t.numeros.replace('{pays}', P.nom).replace('{n}', n) : t.inconnu, u.niveau === 'immediat' ? t.ensuite : '', t.limite].filter(Boolean).join('\n\n');
 }
