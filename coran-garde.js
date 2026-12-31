@@ -50,6 +50,8 @@ export const chiffres = s => s.replace(/[\p{Nd}]/gu, c => { const n = c.codePoin
 const FORT = ['ar', 'ur', 'fa'];
 export const ATTEND = new RegExp(`[${LETTRE}«“„"「『‹﴿﴾{(\\[]`, 'u');       // à partir de là, une ligne attend d'être finie et contrôlée
 
+export const SEUILS = { seul: 40, forme: 28, voyelles: 22 };
+
 // textes : les 6 236 versets, dans l'ordre ; comptes : le nombre de versets de chaque sourate. Le corpus doit avoir été contrôlé avant (empreintes).
 export function creerGarde({ textes, comptes }) {
   if (textes.length !== 6236 || comptes.length !== 114 || comptes.reduce((a, b) => a + b, 0) !== 6236) throw new Error('corpus incomplet : protection impossible');
@@ -108,6 +110,34 @@ export function creerGarde({ textes, comptes }) {
     }
     return trouves;
   }
+  // ── CITATION NON ANNONCÉE ── (CORAN 03B) Compter les mots ou les lettres trompe : « ثم لا يموت فيها » est court mais rare, « رب السماوات والأرض » est long mais courant.
+  // Chaque mot du mushaf apporte donc le poids de sa rareté ; un mot changé, ajouté ou oublié en retire. Un passage est retenu si le total de sa suite de mots dépasse un seuil.
+  const combien = new Map(); for (const m of mots) if (m.q) combien.set(m.q, (combien.get(m.q) || 0) + 1);
+  const poids = q => Math.log2(mots.length / (combien.get(q) || .25)), PERTE = 5;
+  function rares(l, seuil) {
+    if (l.length > 140) { const r = []; for (let i = 0; i < l.length; i += 100) for (const [a, b, s] of rares(l.slice(i, i + 120), seuil)) r.push([a + i, b + i, s]); return r; }
+    const k = l.map((m, i) => i).filter(i => l[i].q), n = k.length, vote = new Map(), r = [];
+    k.forEach((i, j) => { const P = place.get(l[i].q); if (!P || P.length > 1500) return; const w = poids(l[i].q); for (const p of P) { const c = (p - j + 256) >> 1; for (const b of [c, c - 1]) { const v = vote.get(b); if (!v) vote.set(b, [w, j]); else if (v[1] !== j) { v[0] += w; v[1] = j; } } } });
+    for (const [b, [somme]] of vote) {
+      if (somme < seuil * .55) continue; const d = b * 2 - 256; let s = 0, deb = 0, haut = 0, A = 0, Z = 0;
+      for (let j = 0; j < n; j++) { let ok = false; for (let e = 0; e < 4 && !ok; e++) ok = mots[d + j + e]?.q === l[k[j]].q && !/^ب[\u064b-\u0652]?ن[\u064b-\u0652]?$/.test(l[k[j]].x); if (ok) { if (!s) deb = j; s += poids(l[k[j]].q); if (s > haut) { haut = s; A = deb; Z = j; } } else { s = Math.max(0, s - PERTE); if (haut >= seuil && s === 0) { r.push([k[A], k[Z] + 1, haut]); haut = 0; } } }
+      if (haut >= seuil) r.push([k[A], k[Z] + 1, haut]);
+    }
+    return r.sort((x, y) => y[2] - x[2]);
+  }
+  const voyelle = x => /[\u064b-\u0652\u06e1\u08f0-\u08f2]/.test(x);
+  // Une citation se trahit aussi par sa forme : seule écrite avec ses voyelles, ou seule en arabe dans une autre langue. Le seuil baisse alors.
+  function cachees(g, fort) {
+    const R = [], part = (a, b) => (b - a) / g.length;
+    for (const [a, b, s] of rares(g, SEUILS.voyelles)) {
+      if (R.some(x => a >= x[0] && b <= x[1])) continue; const n = b - a, dehors = [...g.slice(0, a), ...g.slice(b)], v = l => l.filter(m => voyelle(m.x)).length / (l.length || 1);
+      const seuil = n >= 3 && dehors.length >= 2 && v(g.slice(a, b)) >= .7 && v(dehors) < .35 ? SEUILS.voyelles : n >= (fort ? 5 : 3) && part(a, b) >= (fort ? .8 : .6) ? SEUILS.forme : SEUILS.seul;
+      if (s >= seuil && !courante(g, a, b)) R.push([a, b, 'proche']);
+    }
+    // Les règles d'avant restent : en écriture arabe partout ; ailleurs, pour un passage arabe isolé (un long texte arabe y est un livre, pas une citation)
+    for (const [a, b, m] of fort || g.length <= 14 ? ressemblances(g, fort) : []) if (!R.some(x => a >= x[0] && b <= x[1]) && (fort || part(a, b) >= .5)) R.push([a, b, m]);
+    return R;
+  }
   const squeletteVide = (a, b) => a.replace(/[^\u0621-\u064a\u0671]/g, '').replace(/[أإآٱ]/g, 'ا') === b.replace(/[^\u0621-\u064a\u0671]/g, '').replace(/[أإآٱ]/g, 'ا');
   // Une suite faite seulement d'expressions courantes, écrites sans contredire le mushaf
   function courante(l, a, b) {
@@ -154,7 +184,7 @@ export function creerGarde({ textes, comptes }) {
     // Du texte coranique sans aucune annonce, guillemets ou non
     const l = decoupe(t, 0).filter(m => !permis(m.i, m.f) && !R.some(x => m.i < x[1] && m.f > x[0]));
     if (R.length > 300) return { retraits: [[0, t.length, 'cadre']], etat: { annonce: false, queue: [] } };
-    for (const g of groupes(l, t)) for (const [a, b, motif] of ressemblances(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
+    for (const g of groupes(l, t)) for (const [a, b, motif] of cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
     // Un verset coupé en petites lignes : les derniers mots de la ligne d'avant sont relus avec les premiers de celle-ci
     const queue = c.queue || []; if (queue.length && l.length) { const j = [...queue, ...l.slice(0, 14)], q = queue.length; for (const [a, b] of ressemblances(j, c.coupe ? '' : fort, c.coupe)) if (a < q && b > q) retirer(l[0].i, l[b - q - 1].f, 'coupee'); }
     const etat = { annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
