@@ -1,7 +1,7 @@
 // imam-document.js — Le prêche : sa structure, sa durée et son document (PDF et aperçu). Lu par la page (imam.js) et par le serveur (api/).
 // Un prêche garde des textes libres et des repères (verset, hadith, invocation). Les textes sacrés ne sont jamais écrits par l'IA ni par la page :
 // ils viennent toujours des fichiers contrôlés (assets/coran/, assets/imam/).
-import { reserve } from './attributions-hadith.js';
+import { reserve, statut } from './attributions-hadith.js';
 const N = () => globalThis.NOUR_LANGUES;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -72,7 +72,10 @@ export function dates(iso, l, u) {
 
 // ── CE QUI ACCOMPAGNE UNE CITATION ──
 // Bukhari et Muslim n'ont pas de jugement ajouté ; ailleurs, seul celui d'al-Albani est écrit, avec sa réserve si notre base l'a perdue
-export const degre = (h, u) => { const a = h.g.find(x => x[0] === 'Al-Albani'); return a ? n(u.jugePar, { d: u.degres[a[1].replace(/ /g, '')] || a[1], s: u.albani }) + (reserve(h.i) ? ` (${u.reserve})` : '') : /^(?:bukhari|muslim):/.test(h.i || '') || !h.i ? u.degres.Sahih : u.degreInconnu; };
+export const degre = (h, u) => {
+  if (/^(?:bukhari|muslim):/.test(h.i || '') || !h.i) return u.degres.Sahih; const s = statut(h.i, 'Al-Albani'), a = (s === 'A' || s === 'B') && h.g.find(x => x[0] === 'Al-Albani'); if (!a) return u.degreInconnu;
+  const notes = [s === 'B' && u.probable, reserve(h.i) && u.reserve].filter(Boolean); return n(u.jugePar, { d: u.degres[a[1].replace(/ /g, '')] || a[1], s: u.albani }) + (notes.length ? ` (${notes.join(' ; ')})` : '');
+};
 const n = (t, v) => N().dire('fr', t, v);
 const enArabe = l => ['ar', 'ur', 'fa'].includes(l);
 export const rapporteur = (h, l) => (enArabe(l) ? h.r[0] || h.r[1] : h.r[1] || h.r[0]) || '';

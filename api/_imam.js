@@ -5,7 +5,7 @@ import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { N, lire } from './_langues.js';
 import { TOUTES, INVOCATIONS, RYTHMES, VERSETS_FIXES, REF_VERSET, REF_HADITH, cle, citations, duree } from '../imam-document.js';
-import { jugements, reserve } from '../attributions-hadith.js';
+import { jugements, reserve, statut } from '../attributions-hadith.js';
 
 // ── ÉCRITURE ARABE ── pour chercher et comparer seulement ; le texte montré reste celui de la source
 const SIGNES = /[\u0610-\u061a\u0640\u064b-\u065f\u06d6-\u06ed]/g;
@@ -22,8 +22,8 @@ const jetons = s => nu(s).split(' ').filter(x => x.length > 1 && !VIDES.has(x)).
 // ── RECUEILS ──
 const unefois = f => { let p; return () => (p ||= f().catch(e => { p = null; throw e; })); };
 const chemin = f => join(process.cwd(), f);
-// Le fichier reste entier ; à la lecture, seuls restent les jugements dont l'auteur est établi, et un hadith jugé avec une réserve perdue, ou dont le jugement n'est plus établi, n'est plus proposé par l'IA
-export const recueil = unefois(async () => { const l = JSON.parse(gunzipSync(await readFile(chemin('assets/imam/hadiths.json.gz')))).map(h => { if (!h.g?.length) return h; const g = jugements(h.i, h.g).avis.map(x => [x.nom, x.degre]); return { ...h, g, ...((reserve(h.i) || !g.some(x => x[0] === 'Al-Albani')) && { m: 1 }) }; }), par = new Map(l.map(h => [h.i, h])); return { l, par }; });
+// Le fichier reste entier ; à la lecture, seuls restent les jugements dont l'auteur est établi, et un hadith à réserve, au jugement seulement probable ou plus établi n'est plus proposé par l'IA
+export const recueil = unefois(async () => { const l = JSON.parse(gunzipSync(await readFile(chemin('assets/imam/hadiths.json.gz')))).map(h => { if (!h.g?.length) return h; const t = jugements(h.i, h.g).avis.map(x => [x.nom, x.degre]), g = t.some(x => x[0] === 'Al-Albani') ? t : []; return { ...h, g, ...((!g.length || reserve(h.i) || statut(h.i, 'Al-Albani') !== 'A') && { m: 1 }) }; }), par = new Map(l.map(h => [h.i, h])); return { l, par }; });
 export const formules = () => lire('assets/imam/formules.json');
 const deux = n => String(n).padStart(2, '0');
 const coran = unefois(async () => {

@@ -203,5 +203,10 @@
   "utilNon": "否",
   "langues": "語言"
  },
- "avisContraire": "其中之一看法不同。"
+ "avisContraire": "其中之一看法不同。",
+ "nonEtabli": "本段聖訓的等級在我們的資料庫中尚未確定。請查閱專門的參考書。",
+ "avecReserve": "附有保留",
+ "lireReserve": "查看保留意見",
+ "arabeSeul": "原始評定，阿拉伯文。尚無經審閱的譯文。",
+ "consulter": "在線上版本中查找此評定，聖訓第 {n} 段"
 }

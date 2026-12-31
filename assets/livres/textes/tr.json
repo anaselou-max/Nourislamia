@@ -208,5 +208,10 @@
   "utilNon": "Hayır",
   "langues": "Diller"
  },
- "avisContraire": "Bunlardan biri farklı yönde."
+ "avisContraire": "Bunlardan biri farklı yönde.",
+ "nonEtabli": "Bu hadisin derecesi veri tabanımızda belirlenmemiştir. Lütfen uzmanlık kaynaklarına başvurun.",
+ "avecReserve": "bir kayıtla",
+ "lireReserve": "Kaydı gör",
+ "arabeSeul": "Özgün hüküm, Arapça. Hiçbir çeviri gözden geçirilmedi.",
+ "consulter": "Bu hükmü çevrimiçi baskıda bul, hadis no. {n}"
 }

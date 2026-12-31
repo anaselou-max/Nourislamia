@@ -57,7 +57,7 @@
  "verify": "Kila jibu unaweza kulithibitisha mwenyewe",
  "sugLabel": "Pa kuanzia",
  "dom": "Nyanja",
- "status": "Vyanzo {n} sahihi",
+ "status": "Vyanzo na marejeo {n}",
  "ph": "Andika swali lako...",
  "hint": "↵ Tuma · ⇧↵ Mstari mpya",
  "ouvrirMenu": "Fungua menyu",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "Wasifu sahihi wa Mtume ﷺ, tangu kuzaliwa hadi kufariki kwake."
+   "Wasifu wa Mtume ﷺ, tangu kuzaliwa hadi kufariki kwake."
   ],
   "anbiya": [
    "Manabii",
-   "Visa sahihi vilivyochukuliwa kwa Ibn Kathir pekee, bila hekaya."
+   "Visa vya manabii kama alivyovipokea Ibn Kathir."
   ],
   "hadith": [
    "Hadithi",
@@ -180,7 +180,7 @@
    "Elimu ya kuchunguza mlolongo wa wapokezi."
   ]
  },
- "catDetailDesc": "Hivi ndivyo vyanzo sahihi ambavyo akili bandia (AI) hutumia katika uwanja huu. Gusa hapa chini kuuliza swali lako.",
+ "catDetailDesc": "Hivi ndivyo vyanzo na marejeo ya uwanja huu: matini asilia, marejeo yake na hukumu za wataalamu zilizoandikwa. Gusa hapa chini kuuliza swali lako.",
  "askCatBtn": "Uliza swali kuhusu uwanja huu",
  "clickDetail": "Gusa upate maelezo kamili + isnadi",
  "mTitle": "Vyanzo {n} vinavyotumika",
@@ -196,8 +196,8 @@
  "sensNote": "Maana imetafsiriwa kwa ajili ya Nour Islamia. Maandishi ya Kiarabu ndiyo ya kutegemewa.",
  "chaineAbregee": "Isnadi imefupishwa: si wapokezi wote waliotajwa.",
  "hadithsTitle": "Hadithi za msingi",
- "hadithsSub": "Hadithi sahihi {n} pamoja na isnadi",
- "hadithsIntro": "Hadithi sahihi za msingi — maandishi ya Kiarabu, tafsiri na mlolongo wa wapokezi (isnadi). Zinaonekana papo hapo.",
+ "hadithsSub": "Hadithi {n} pamoja na isnadi",
+ "hadithsIntro": "Hadithi za msingi — maandishi ya Kiarabu, tafsiri na mlolongo wa wapokezi (isnadi). Zinaonekana papo hapo.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Ukubwa wa maandishi",
@@ -238,7 +238,7 @@
  "exported": "Imehamishwa",
  "expQuestion": "Swali",
  "expAnswer": "Jibu lenye vyanzo",
- "expFooter": "Vyanzo sahihi vyenye isnadi zinazothibitishika",
+ "expFooter": "Vyanzo na marejeo yanayoweza kuangaliwa",
  "expVerify": "Jibu hili limeandikwa na AI. Ni aya na hadithi zinazofuatwa na kiungo cha sunnah.com pekee zinazotoka kwenye matini yaliyokaguliwa; mengine yahakikishwe kwa mtu mwenye elimu.",
  "priere": {
   "title": "Nyakati za swala",

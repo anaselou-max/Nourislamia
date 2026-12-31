@@ -57,7 +57,7 @@
  "verify": "Her cevabı kendiniz doğrulayabilirsiniz",
  "sugLabel": "Nereden başlamalı",
  "dom": "Alanlar",
- "status": "{n} güvenilir kaynak",
+ "status": "{n} kaynak ve referans",
  "ph": "Sorunuzu yazın...",
  "hint": "↵ Gönder · ⇧↵ Yeni satır",
  "ouvrirMenu": "Menüyü aç",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Siyer",
-   "Doğumundan vefatına, Peygamber'in ﷺ sahih kaynaklı hayatı."
+   "Doğumundan vefatına, Peygamber'in ﷺ hayatı."
   ],
   "anbiya": [
    "Peygamberler",
-   "Yalnızca İbn Kesîr'den alınan sahih kıssalar, efsaneler olmadan."
+   "İbn Kesîr'in aktardığı peygamber kıssaları."
   ],
   "hadith": [
    "Hadisler",
@@ -180,7 +180,7 @@
    "Rivayet zincirlerini inceleme ilmi."
   ]
  },
- "catDetailDesc": "Yapay zekânın bu alanda kullandığı güvenilir kaynaklar bunlardır. Sorunuzu sormak için aşağıya dokunun.",
+ "catDetailDesc": "Bu alanın kaynakları ve referansları: özgün metinler, künyeleri ve uzmanların belgelenmiş hükümleri. Sorunuzu sormak için aşağıya dokunun.",
  "askCatBtn": "Bu alan hakkında soru sor",
  "clickDetail": "Tüm ayrıntılar ve isnad için dokunun",
  "mTitle": "Kullanılan {n} Kaynak",
@@ -196,8 +196,8 @@
  "sensNote": "Anlam, Nour Islamia için çevrilmiştir. Esas olan Arapça metindir.",
  "chaineAbregee": "Kısaltılmış isnad: bütün râviler anılmamıştır.",
  "hadithsTitle": "Temel hadisler",
- "hadithsSub": "İsnadıyla {n} sahih hadis",
- "hadithsIntro": "Temel sahih hadisler — Arapça metin, çeviri ve rivayet zinciri (isnad). Hemen görüntülenir.",
+ "hadithsSub": "İsnadıyla {n} hadis",
+ "hadithsIntro": "Temel hadisler — Arapça metin, çeviri ve rivayet zinciri (isnad). Hemen görüntülenir.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Yazı boyutu",
@@ -238,7 +238,7 @@
  "exported": "Dışa aktarıldı",
  "expQuestion": "Soru",
  "expAnswer": "Kaynaklı cevap",
- "expFooter": "Doğrulanabilir rivayet zincirleriyle güvenilir kaynaklar",
+ "expFooter": "Başvurulabilir kaynaklar ve referanslar",
  "expVerify": "Bu cevabı bir yapay zekâ yazdı. Yalnızca ayetler ve ardından sunnah.com bağlantısı gelen hadisler denetlenmiş metinlerden alınır; gerisi ilim sahibi birine danışılarak doğrulanmalıdır.",
  "priere": {
   "title": "Namaz vakitleri",

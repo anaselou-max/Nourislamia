@@ -57,7 +57,7 @@
  "verify": "Elk antwoord kun je zelf nagaan",
  "sugLabel": "Waar te beginnen",
  "dom": "Domeinen",
- "status": "{n} authentieke bronnen",
+ "status": "{n} bronnen en verwijzingen",
  "ph": "Stel je vraag...",
  "hint": "↵ Versturen · ⇧↵ Nieuwe regel",
  "ouvrirMenu": "Menu openen",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "De authentieke levensbeschrijving van de Profeet ﷺ, van geboorte tot overlijden."
+   "De levensbeschrijving van de Profeet ﷺ, van geboorte tot overlijden."
   ],
   "anbiya": [
    "Profeten",
-   "Authentieke verhalen, uitsluitend uit Ibn Kathir, zonder legenden."
+   "De verhalen van de profeten zoals Ibn Kathir ze overlevert."
   ],
   "hadith": [
    "Hadiths",
@@ -180,7 +180,7 @@
    "De wetenschap van het onderzoeken van overleveringsketens."
   ]
  },
- "catDetailDesc": "Dit zijn de authentieke bronnen waarop de AI zich voor dit domein baseert. Tik hieronder om je vraag te stellen.",
+ "catDetailDesc": "Dit zijn de bronnen en verwijzingen van dit domein: oorspronkelijke teksten, vindplaatsen en gedocumenteerde oordelen van specialisten. Tik hieronder om je vraag te stellen.",
  "askCatBtn": "Een vraag stellen over dit domein",
  "clickDetail": "Tik voor alle details en de isnad",
  "mTitle": "{n} gebruikte bronnen",
@@ -196,8 +196,8 @@
  "sensNote": "Betekenis vertaald voor Nour Islamia. De Arabische tekst is bepalend.",
  "chaineAbregee": "Ingekorte isnad: niet alle overleveraars worden genoemd.",
  "hadithsTitle": "Fundamentele hadiths",
- "hadithsSub": "{n} authentieke hadiths met isnad",
- "hadithsIntro": "De fundamentele authentieke hadiths — Arabische tekst, vertaling en overleveringsketen (isnad). Meteen zichtbaar.",
+ "hadithsSub": "{n} hadiths met isnad",
+ "hadithsIntro": "De fundamentele hadiths — Arabische tekst, vertaling en overleveringsketen (isnad). Meteen zichtbaar.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Tekstgrootte",
@@ -239,7 +239,7 @@
  "exported": "Geëxporteerd",
  "expQuestion": "Vraag",
  "expAnswer": "Antwoord met bronnen",
- "expFooter": "Authentieke bronnen met overleveringsketens die je kunt nagaan",
+ "expFooter": "Bronnen en verwijzingen die je kunt raadplegen",
  "expVerify": "Antwoord geschreven door een AI. Alleen de verzen en de hadiths met een link naar sunnah.com komen uit gecontroleerde teksten; de rest moet je nagaan bij iemand met kennis.",
  "priere": {
   "title": "Gebedstijden",

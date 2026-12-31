@@ -203,5 +203,10 @@
   "utilNon": "Tidak",
   "langues": "Bahasa"
  },
- "avisContraire": "Salah satunya berbeda arah."
+ "avisContraire": "Salah satunya berbeda arah.",
+ "nonEtabli": "Derajat keautentikan belum ditetapkan dalam basis data kami. Silakan merujuk ke referensi khusus.",
+ "avecReserve": "dengan catatan",
+ "lireReserve": "Lihat catatannya",
+ "arabeSeul": "Penilaian asli, dalam bahasa Arab. Belum ada terjemahan yang ditinjau.",
+ "consulter": "Cari penilaian ini dalam edisi daring, hadis no. {n}"
 }

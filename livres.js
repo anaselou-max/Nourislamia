@@ -6,7 +6,7 @@ import { creerFonds, plier, sonne, situer, extrait, textesDe, parties, lots, REF
 import * as G from './livres-garde.js';
 import { passage as passageCoran, carte, vitrine } from './coran.js';
 import { lire as lireContenu } from './contenus.js';
-import { jugements } from './attributions-hadith.js';
+import { bloc } from './attributions-hadith.js';
 import { fiche as ficheScientifique } from './livres-fiche.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -25,6 +25,8 @@ const unFonds = () => (fonds ||= (async () => {
   try { const x = await fetch('/api/livres', { signal: AbortSignal.timeout(2500) }); if (x.ok) retirer(registre, (await x.json()).retires || []); } catch (e) {}
   return creerFonds({ registre, lireOctets: async f => { for (let essai = 0; ; essai++) { try { const x = await fetch(new URL(f, BASE)); if (x.status === 451) throw Object.assign(new Error('retiré'), { code: 'retire' }); if (!x.ok) throw new Error('HTTP ' + x.status); return await x.arrayBuffer(); } catch (e) { if (essai === 2 || e.code) throw e; await new Promise(ok => setTimeout(ok, 300 * 3 ** essai)); } } } });
 })().catch(e => { fonds = null; throw e; }));
+// Les réserves d'al-Albani en arabe ; sans ce fichier, la mise en garde et le lien restent
+let reserves = {}, sesReserves = null; const lesReserves = () => (sesReserves ||= fetch(new URL('assets/livres/reserves.json', BASE), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : {})).then(x => { reserves = x; }).catch(() => { sesReserves = null; }));
 let sesFiches = null; const lesFiches = () => (sesFiches ||= fetch(new URL('assets/livres/fiches.json', BASE), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error('fiches')))).then(x => x.ouvrages).catch(e => { sesFiches = null; throw e; }));
 // ── TRADUCTIONS À LA DEMANDE ── faites par le serveur (api/_traduire.js), lot par lot, et gardées sur l'appareil
 const DEPOT = 'nour-traductions-1', faites = new Map();
@@ -188,7 +190,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
   // ── LECTEUR ──
   const sourceDe = (e, l) => F.registre.sources[e.l[l]?.s || e.s];
   async function ouvrirLecteur(p, v, retourne, encore) {
-    const e = F.edition(v.id), x = await F.sommaire(v.id), arabe = e.g; let place = await F.trouver(v.id, v.p); if (!encore()) return;
+    const e = F.edition(v.id), [x] = await Promise.all([F.sommaire(v.id), e.g === 'h' && lesReserves()]), arabe = e.g; let place = await F.trouver(v.id, v.p); if (!encore()) return;
     const cible = v.p && v.p === (v.vise ??= v.p) ? v.p : ''; if (!place || cache(v.id, place.id)) { toast(place ? u.retire : u.introuvable, 4200); place = { i: 0, id: x.ids[0], exact: true }; } else if (!place.exact) toast(N.dire(langue, u.correspond, { n: ch(v.p) }), 5200);
     if (!v.p) { const c = x.ids.findIndex(k => k[0] !== 'c'); place = { i: 0, id: x.ids[0], exact: true, premier: c }; }
     const r = () => ({ mode: 'defile', montre: 'deux', taille: 0, ...reglages() }), trad = () => { const l = reglages().trad?.[v.id] || langue; return l !== 'ar' && e.l[l] ? l : ''; }, voulue = () => reglages().trad?.[v.id] || langue;
@@ -218,7 +220,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
       if (s[1] === 'k') return `<article dir="${R.dir}" class="lv-p lv-k" data-i="${i}" data-id="${esc(ref)}">${titreLivre}${tete?.[0] === s[2] ? '' : `<h3 lang="ar" dir="rtl">${esc(s[2])}</h3>`}${s[3] ? paras([s[3]], 'ar lv-intro', 'ar') : ''}${suivi(s, i, au)}</article>`;
       if (s[1] === 'i') return `<article dir="${R.dir}" class="lv-p" data-i="${i}" data-id="${esc(ref)}">${titreLivre}${paras([s[2]], 'ar', 'ar')}${suivi(s, i, au)}</article>`;
       // Seuls les jugements dont l'auteur est établi portent un nom ; les autres restent dans les données, et le lecteur le sait
-      const J = arabe === 'h' && s[5]?.length ? jugements(`${v.id}:${ref}`, s[5]) : null, degres = J ? `<div class="lv-degres">${J.avis.length ? `<strong>${esc(u.degres)}${J.divergence ? ` · ${esc(u.avisDifferents)}` : ''}</strong><ul>${J.avis.map(a => `<li><bdi>${esc(a.nom)}</bdi>${N.deuxPoints(langue)}<bdi>${esc(a.degre)}</bdi>${a.probable ? ` <small>(${esc(u.avisProbable)})</small>` : ''}${a.reserve ? `<br><small>${esc(u.avisReserve)}</small>` : ''}</li>`).join('')}</ul>` : ''}${J.ecartes ? `<p>${esc(u.avisEcartes)}${J.contraire ? ` ${esc(u.avisContraire)}` : ''}</p>` : ''}</div>` : e.j ? `<p class="lv-degres">${esc(u.sansDegre)}</p>` : '';
+      const degres = arabe === 'h' && s[5]?.length ? bloc(`${v.id}:${ref}`, s[5], { u, esc, deuxPoints: N.deuxPoints(langue), virgule: N.virgule(langue), reserves, chiffres: ch }) : e.j ? `<p class="lv-degres">${esc(u.sansDegre)}</p>` : '';
       const orig = arabe === 'h' ? `<div class="ar lv-h" lang="ar" dir="rtl">${[s[2], s[3], s[4]].map((y, k) => y && `<span class="${k === 1 && s[2] ? 'lv-matn' : 'lv-isnad'}">${v.q ? marquer(y, situer(y, v.q)) : esc(y)}</span>`).filter(Boolean).join(' ')}</div>` : montre === 'trad' && textesDe(t || []).length ? '' : paras(textesDe(s), 'ar', 'ar') || renvoi(s);
       const rendu = t && montre !== 'orig' ? (textesDe(t).length ? paras(textesDe(t), 'lv-tr', l) : renvoi(t) || `<p class="ap-aide">${compter(u.manque.vides, 1)}</p>`) : suivi(s, i, au);
       return `<article dir="${R.dir}" class="lv-p${ref === cible ? ' lv-ici' : ''}" data-i="${i}" data-id="${esc(ref)}">${titreLivre}<header><strong>${esc(nomPassage(v.id, ref))}</strong>${marque ? `<span class="lv-marque" role="img" aria-label="${esc(u.signets)}">${I.signet}</span>` : ''}<button class="lv-plus" data-lv="actions" data-p="${esc(ref)}" aria-label="${esc(u.actions)} · ${esc(nomPassage(v.id, ref))}">${I.points}</button></header>${vers ? `<div class="lv-verset">${vers}</div>` : ''}${orig}${coupe(s)}${aComparer(s)}${rendu}${au ? coupe(s) : ''}${degres}${note ? `<aside class="lv-note"><strong>${esc(u.note)}</strong><p dir="auto">${esc(note)}</p></aside>` : ''}</article>`;

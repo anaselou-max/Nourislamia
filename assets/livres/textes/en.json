@@ -208,5 +208,10 @@
   "utilNon": "No",
   "langues": "Languages"
  },
- "avisContraire": "One of them points the other way."
+ "avisContraire": "One of them points the other way.",
+ "nonEtabli": "The degree of authenticity is not established in our database. Please consult specialised references.",
+ "avecReserve": "with a reservation",
+ "lireReserve": "See the reservation",
+ "arabeSeul": "Original ruling, in Arabic. No translation has been reviewed.",
+ "consulter": "Find this ruling in the online edition, hadith no. {n}"
 }

@@ -57,7 +57,7 @@
  "verify": "Kuna iya tabbatar da kowace amsa da kanku",
  "sugLabel": "Inda za ku fara",
  "dom": "Fannoni",
- "status": "Ingantattun madogarai {n}",
+ "status": "Madogarai da nassoshi {n}",
  "ph": "Rubuta tambayarku...",
  "hint": "↵ Aika · ⇧↵ Sabon layi",
  "ouvrirMenu": "Buɗe menu",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "Ingantaccen tarihin rayuwar Annabi ﷺ, tun daga haihuwarsa har zuwa rasuwarsa."
+   "Tarihin rayuwar Annabi ﷺ, tun daga haihuwarsa har zuwa rasuwarsa."
   ],
   "anbiya": [
    "Annabawa",
-   "Ingantattun labarai da aka ɗauko daga Ibn Kathir kaɗai, ba tare da tatsuniyoyi ba."
+   "Labaran annabawa kamar yadda Ibn Kathir ya ruwaito."
   ],
   "hadith": [
    "Hadisai",
@@ -180,7 +180,7 @@
    "Ilimin tantance jerin masu ruwaya."
   ]
  },
- "catDetailDesc": "Ga ingantattun madogaran da AI ke amfani da su a wannan fanni. Ku danna a ƙasa don yin tambayarku.",
+ "catDetailDesc": "Ga madogarai da nassoshin wannan fanni: rubutun asali, wuraren da aka ɗauko su, da hukunce-hukuncen masana da aka rubuta. Ku danna a ƙasa don yin tambayarku.",
  "askCatBtn": "Yi tambaya game da wannan fanni",
  "clickDetail": "Danna don cikakken bayani + isnadi",
  "mTitle": "Madogarai {n} da ake amfani da su",
@@ -196,8 +196,8 @@
  "sensNote": "An fassara ma'anar don Nour Islamia. Rubutun Larabci shi ne abin dogaro.",
  "chaineAbregee": "Gajartaccen isnadi: ba a ambaci dukkan masu ruwaya ba.",
  "hadithsTitle": "Muhimman hadisai",
- "hadithsSub": "Ingantattun hadisai {n} tare da isnadi",
- "hadithsIntro": "Muhimman ingantattun hadisai — rubutun Larabci, fassara da jerin masu ruwaya (isnadi). Suna bayyana nan take.",
+ "hadithsSub": "Hadisai {n} tare da isnadi",
+ "hadithsIntro": "Muhimman hadisai — rubutun Larabci, fassara da jerin masu ruwaya (isnadi). Suna bayyana nan take.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Girman rubutu",
@@ -238,7 +238,7 @@
  "exported": "An fitar",
  "expQuestion": "Tambaya",
  "expAnswer": "Amsa mai madogara",
- "expFooter": "Ingantattun madogarai tare da isnadin da za a iya tabbatarwa",
+ "expFooter": "Madogarai da nassoshin da za a iya dubawa",
  "expVerify": "AI ce ta rubuta wannan amsa. Ayoyi da hadisan da mahaɗin sunnah.com ya biyo bayansu ne kaɗai suka fito daga rubutun da aka bincika; sauran a tabbatar da su wajen mai ilimi.",
  "priere": {
   "title": "Lokutan salla",

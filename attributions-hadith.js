@@ -11,19 +11,31 @@ const SOURCES = new Map(Object.entries({
   ibnmajah: { 'Al-Albani': 'A', 'Shuaib Al Arnaut': 'A', 'Zubair Ali Zai': 'B', 'Muhammad Fouad Abd al-Baqi': 'E' }
 }).map(([b, o]) => [b, new Map(Object.entries(o))]));
 const ranger = s => new Set(String(s || '').split(' ').filter(Boolean)), prets = new Map();
-const liste = (T, b, nom) => { const k = `${T === CONTRAIRES ? 'c' : T === ABSENTS ? 'a' : T === PROBABLES ? 'p' : 'r'}/${b}/${nom || ''}`; if (!prets.has(k)) prets.set(k, ranger(nom ? T[b]?.[nom] : T[b])); return prets.get(k); };
+const liste = (T, b, nom) => { const k = `${T === CONTRAIRES ? 'c' : T === ABSENTS ? 'a' : T === PROBABLES ? 'p' : 'r'}/${b}/${nom}`; if (!prets.has(k)) prets.set(k, ranger(T[b]?.[nom])); return prets.get(k); };
 const lire = ref => { const m = /^([a-z]+):(\d+)/.exec(typeof ref === 'string' ? ref : ''); return m && SOURCES.has(m[1]) ? m.slice(1) : null; };
 export function statut(ref, nom) {
   const r = lire(ref); if (!r) return 'C'; const [b, n] = r, s = SOURCES.get(b).get(nom) || 'C'; if (s !== 'A' && s !== 'B') return s;
   return liste(CONTRAIRES, b, nom).has(n) ? 'D' : liste(ABSENTS, b, nom).has(n) ? 'C' : liste(PROBABLES, b, nom).has(n) ? 'B' : s;
 }
-// Le verdict imprimé d'al-Albani ne vaut pas pour tout le texte, et la base a perdu cette précision
-export const reserve = ref => { const r = lire(ref); return !!r && liste(RESERVES, r[0]).has(r[1]); };
+// Le verdict imprimé ne vaut pas pour tout le texte, et la base a perdu cette précision
+export const reserve = (ref, nom = 'Al-Albani') => { const r = lire(ref); return !!r && liste(RESERVES, r[0], nom).has(r[1]); };
 export const famille = d => (/da.?if|weak|munkar|mawdu|maudu|shadh|batil|maalul/i.test(d) ? 'faible' : /sahih|hasan/i.test(d) ? 'accepte' : '');
 // degres : [[nom, degré], …] tels que la base les donne. « consensus » reste vide : plusieurs avis ne font jamais un accord général.
 export function jugements(ref, degres) {
   const l = (Array.isArray(degres) ? degres : []).filter(x => Array.isArray(x) && typeof x[0] === 'string' && x[0] && typeof x[1] === 'string' && /[a-z]/i.test(x[1])), avis = [], vus = new Set(), doutes = [];
-  for (const [nom, degre] of l) { const s = statut(ref, nom); if (s === 'C' || s === 'D') doutes.push(famille(degre)); if ((s !== 'A' && s !== 'B') || vus.has(nom)) continue; vus.add(nom); avis.push({ nom, degre, probable: s === 'B', reserve: nom === 'Al-Albani' && reserve(ref) }); }
+  for (const [nom, degre] of l) { const s = statut(ref, nom); if (s === 'C' || s === 'D') doutes.push(famille(degre)); if ((s !== 'A' && s !== 'B') || vus.has(nom)) continue; vus.add(nom); avis.push({ nom, degre, probable: s === 'B', reserve: reserve(ref, nom) }); }
   const montres = new Set(avis.map(x => famille(x.degre)).filter(Boolean));      // un avis caché qui allait dans l'autre sens est signalé : son absence ne doit pas ressembler à un accord
   return { avis, contraire: doutes.some(f => f && montres.size && !montres.has(f)), ecartes: new Set(l.map(x => x[0])).size - avis.length, temoins: avis.length, divergence: new Set(avis.map(x => famille(x.degre)).filter(Boolean)).size > 1, reserve: avis.some(x => x.reserve), consensus: null };
+}
+// Où relire le jugement complet : un lien vers l'édition, jamais une copie de son texte
+const EDITIONS = { 'Al-Albani': { abudawud: 1726, tirmidhi: 1435, nasai: 829, ibnmajah: 1198 }, 'Shuaib Al Arnaut': { abudawud: 117359, ibnmajah: 98138 } };
+// Ce que le lecteur voit sous un hadith. u : textes de la langue ; reserves : jugements arabes complets que nous pouvons montrer, { 'abudawud:73': '…' }.
+// Un degré à réserve ne s'écrit jamais sans elle ; une attribution probable le dit avant le degré ; sans avis établi, l'app ne laisse entendre ni force ni faiblesse.
+export function bloc(ref, degres, { u, esc, deuxPoints = ' : ', virgule = ', ', reserves = {}, chiffres = String }) {
+  const J = jugements(ref, degres), r = lire(ref), detail = a => {
+    const ar = a.nom === 'Al-Albani' && r && reserves[r.join(':')], e = r && EDITIONS[a.nom]?.[r[0]];
+    return `<details class="lv-reserve"><summary>${esc(u.lireReserve)}</summary>${ar ? `<p class="ar" lang="ar" dir="rtl">${esc(ar)}</p><p>${esc(u.arabeSeul)}</p>` : `<p>${esc(u.avisReserve)}</p>`}${e ? `<p><a href="https://shamela.ws/book/${e}" target="_blank" rel="noopener noreferrer">${esc(u.consulter.replace('{n}', chiffres(r[1])))}</a></p>` : ''}</details>`;
+  };
+  const avis = J.avis.map(a => `<li><bdi>${esc(a.nom)}</bdi>${a.probable ? ` <small>(${esc(u.avisProbable)})</small>` : ''}${deuxPoints}<bdi>${esc(a.degre)}</bdi>${a.reserve ? `${virgule}${esc(u.avecReserve)}${detail(a)}` : ''}</li>`).join('');
+  return `<div class="lv-degres">${avis ? `<strong>${esc(u.degres)}${J.divergence ? ` · ${esc(u.avisDifferents)}` : ''}</strong><ul>${avis}</ul>` : `<p>${esc(u.nonEtabli)}</p>`}${avis && J.ecartes ? `<p>${esc(u.avisEcartes)}${J.contraire ? ` ${esc(u.avisContraire)}` : ''}</p>` : ''}</div>`;
 }

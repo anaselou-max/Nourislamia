@@ -208,5 +208,10 @@
   "utilNon": "No",
   "langues": "Idiomas"
  },
- "avisContraire": "Uno de ellos va en otro sentido."
+ "avisContraire": "Uno de ellos va en otro sentido.",
+ "nonEtabli": "El grado de autenticidad no está establecido en nuestra base. Consulta las referencias especializadas.",
+ "avecReserve": "con una reserva",
+ "lireReserve": "Ver la reserva",
+ "arabeSeul": "Juicio original, en árabe. Ninguna traducción ha sido revisada.",
+ "consulter": "Buscar este juicio en la edición en línea, hadiz n.º {n}"
 }

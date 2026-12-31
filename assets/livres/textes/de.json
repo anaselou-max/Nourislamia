@@ -208,5 +208,10 @@
   "utilNon": "Nein",
   "langues": "Sprachen"
  },
- "avisContraire": "Eines davon lautet anders."
+ "avisContraire": "Eines davon lautet anders.",
+ "nonEtabli": "Der Grad dieses Hadith ist in unserer Datenbank nicht festgestellt. Bitte zieh Fachwerke zurate.",
+ "avecReserve": "mit einem Vorbehalt",
+ "lireReserve": "Vorbehalt ansehen",
+ "arabeSeul": "Ursprüngliches Urteil auf Arabisch. Keine Übersetzung wurde geprüft.",
+ "consulter": "Dieses Urteil in der Online-Ausgabe finden, Hadith Nr. {n}"
 }

@@ -203,5 +203,10 @@
   "utilNon": "否",
   "langues": "语言"
  },
- "avisContraire": "其中之一看法不同。"
+ "avisContraire": "其中之一看法不同。",
+ "nonEtabli": "本段圣训的等级在我们的资料库中尚未确定。请查阅专门的参考书。",
+ "avecReserve": "附有保留",
+ "lireReserve": "查看保留意见",
+ "arabeSeul": "原始评定，阿拉伯文。尚无经审阅的译文。",
+ "consulter": "在网上版本中查找此评定，圣训第 {n} 段"
 }

@@ -68,5 +68,5 @@ test('avec une IA simulée qui les réclame par leur numéro, les quinze hadiths
 test('cacher un avis douteux ne crée pas une fausse unanimité : le lecteur sait qu’il allait dans un autre sens', async () => {
   const { jugements } = await import('../attributions-hadith.js'); assert.equal(jugements('abudawud:2', [['Al-Albani', 'Sahih'], ['Zubair Ali Zai', 'Daif']]).contraire, true); assert.equal(jugements('abudawud:2', [['Al-Albani', 'Sahih'], ['Zubair Ali Zai', 'Hasan']]).contraire, false);
   assert.equal(jugements('abudawud:2', [['Al-Albani', 'Sahih'], [FAUX[0], 'Daif']]).contraire, false); for (const f of readdirSync(new URL('../assets/livres/textes/', import.meta.url))) assert.ok(J('assets/livres/textes/' + f).avisContraire?.length > 5, f);
-  assert.match(lire('livres.js'), /J\.contraire/); assert.match(lire('livres.js'), /a\.reserve/);
+  const { bloc } = await import('../attributions-hadith.js'), u = J('assets/livres/textes/fr.json'), h = bloc('abudawud:2', [['Al-Albani', 'Sahih'], ['Zubair Ali Zai', 'Daif']], { u, esc: String }); assert.ok(h.includes(u.avisContraire)); assert.match(lire('livres.js'), /bloc\(/);
 });

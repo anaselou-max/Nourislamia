@@ -57,7 +57,7 @@
  "verify": "Setiap jawapan boleh anda semak sendiri",
  "sugLabel": "Mula di sini",
  "dom": "Bidang",
- "status": "{n} sumber sahih",
+ "status": "{n} sumber dan rujukan",
  "ph": "Tulis soalan anda...",
  "hint": "↵ Hantar · ⇧↵ Baris baharu",
  "ouvrirMenu": "Buka menu",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sirah",
-   "Riwayat hidup Nabi ﷺ yang sahih, dari kelahiran hingga kewafatan baginda."
+   "Riwayat hidup Nabi ﷺ, dari kelahiran hingga kewafatan baginda."
   ],
   "anbiya": [
    "Para Nabi",
-   "Kisah-kisah sahih yang diambil daripada Ibnu Kathir sahaja, tanpa cerita dongeng."
+   "Kisah para nabi yang diriwayatkan oleh Ibnu Kathir."
   ],
   "hadith": [
    "Hadis",
@@ -180,7 +180,7 @@
    "Ilmu untuk menyemak rantaian periwayatan."
   ]
  },
- "catDetailDesc": "Inilah sumber-sumber sahih yang digunakan oleh AI untuk bidang ini. Ketik butang di bawah untuk mengajukan soalan.",
+ "catDetailDesc": "Inilah sumber dan rujukan bidang ini: teks asal, rujukannya dan penilaian pakar yang didokumentasikan. Ketik butang di bawah untuk mengajukan soalan.",
  "askCatBtn": "Ajukan soalan tentang bidang ini",
  "clickDetail": "Ketik untuk butiran lengkap + sanad",
  "mTitle": "{n} Sumber yang Digunakan",
@@ -196,8 +196,8 @@
  "sensNote": "Makna diterjemahkan untuk Nour Islamia. Teks Arab menjadi pegangan.",
  "chaineAbregee": "Sanad diringkaskan: tidak semua perawi disebut.",
  "hadithsTitle": "Hadis-hadis utama",
- "hadithsSub": "{n} hadis sahih dengan sanad",
- "hadithsIntro": "Hadis-hadis utama yang sahih — teks Arab, terjemahan dan rantaian periwayatan (sanad). Terus dipaparkan.",
+ "hadithsSub": "{n} hadis dengan sanad",
+ "hadithsIntro": "Hadis-hadis utama — teks Arab, terjemahan dan rantaian periwayatan (sanad). Terus dipaparkan.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Saiz teks",
@@ -238,7 +238,7 @@
  "exported": "Dieksport",
  "expQuestion": "Soalan",
  "expAnswer": "Jawapan dengan rujukan",
- "expFooter": "Sumber sahih dengan rantaian periwayatan yang boleh disemak",
+ "expFooter": "Sumber dan rujukan yang boleh dilihat",
  "expVerify": "Jawapan ini ditulis oleh AI. Hanya ayat dan hadis yang diikuti pautan sunnah.com berasal daripada teks yang telah disemak; selebihnya perlu disemak dengan orang yang berilmu.",
  "priere": {
   "title": "Waktu solat",

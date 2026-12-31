@@ -208,5 +208,10 @@
   "utilNon": "Não",
   "langues": "Idiomas"
  },
- "avisContraire": "Um deles vai em outro sentido."
+ "avisContraire": "Um deles vai em outro sentido.",
+ "nonEtabli": "O grau de autenticidade não está estabelecido em nossa base. Consulte as referências especializadas.",
+ "avecReserve": "com uma ressalva",
+ "lireReserve": "Ver a ressalva",
+ "arabeSeul": "Julgamento original, em árabe. Nenhuma tradução foi revisada.",
+ "consulter": "Encontrar este julgamento na edição on-line, hadith nº {n}"
 }

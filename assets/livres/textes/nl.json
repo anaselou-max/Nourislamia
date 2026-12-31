@@ -208,5 +208,10 @@
   "utilNon": "Nee",
   "langues": "Talen"
  },
- "avisContraire": "Eén daarvan luidt anders."
+ "avisContraire": "Eén daarvan luidt anders.",
+ "nonEtabli": "De graad van deze hadith is in onze databank niet vastgesteld. Raadpleeg gespecialiseerde naslagwerken.",
+ "avecReserve": "met een voorbehoud",
+ "lireReserve": "Bekijk het voorbehoud",
+ "arabeSeul": "Oorspronkelijk oordeel, in het Arabisch. Er is geen vertaling nagekeken.",
+ "consulter": "Dit oordeel opzoeken in de online-uitgave, hadith nr. {n}"
 }

@@ -208,5 +208,10 @@
   "utilNon": "Hapana",
   "langues": "Lugha"
  },
- "avisContraire": "Mojawapo ina mwelekeo tofauti."
+ "avisContraire": "Mojawapo ina mwelekeo tofauti.",
+ "nonEtabli": "Daraja la hadithi hii halijathibitishwa katika hifadhi yetu. Tafadhali angalia marejeo ya kitaalamu.",
+ "avecReserve": "pamoja na sharti",
+ "lireReserve": "Ona sharti hilo",
+ "arabeSeul": "Hukumu asilia, kwa Kiarabu. Hakuna tafsiri iliyokaguliwa.",
+ "consulter": "Tafuta hukumu hii katika toleo la mtandaoni, hadithi na. {n}"
 }

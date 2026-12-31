@@ -57,7 +57,7 @@
  "verify": "Ogni risposta si può verificare di persona",
  "sugLabel": "Da dove iniziare",
  "dom": "Ambiti",
- "status": "{n} fonti autentiche",
+ "status": "{n} fonti e riferimenti",
  "ph": "Scrivi la domanda...",
  "hint": "↵ Invia · ⇧↵ Nuova riga",
  "ouvrirMenu": "Apri il menu",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "La biografia autentica del Profeta ﷺ, dalla nascita alla morte."
+   "La biografia del Profeta ﷺ, dalla nascita alla morte."
   ],
   "anbiya": [
    "Profeti",
-   "Racconti autentici tratti solo da Ibn Kathir, senza leggende."
+   "I racconti dei profeti riportati da Ibn Kathir."
   ],
   "hadith": [
    "Hadith",
@@ -180,7 +180,7 @@
    "La scienza della verifica delle catene di trasmissione."
   ]
  },
- "catDetailDesc": "Ecco le fonti autentiche su cui si basa l'IA per questo ambito. Tocca qui sotto per fare la tua domanda.",
+ "catDetailDesc": "Ecco le fonti e i riferimenti di questo ambito: testi originali, riferimenti e giudizi documentati degli specialisti. Tocca qui sotto per fare la tua domanda.",
  "askCatBtn": "Fai una domanda su questo ambito",
  "clickDetail": "Tocca per i dettagli completi e l'isnad",
  "mTitle": "{n} fonti utilizzate",
@@ -196,8 +196,8 @@
  "sensNote": "Significato tradotto per Nour Islamia. Fa fede il testo arabo.",
  "chaineAbregee": "Isnad abbreviato: non tutti i trasmettitori sono menzionati.",
  "hadithsTitle": "Hadith fondamentali",
- "hadithsSub": "{n} hadith autentici con isnad",
- "hadithsIntro": "Gli hadith autentici fondamentali — testo arabo, traduzione e catena di trasmissione (isnad). Consultazione immediata.",
+ "hadithsSub": "{n} hadith con isnad",
+ "hadithsIntro": "Gli hadith fondamentali — testo arabo, traduzione e catena di trasmissione (isnad). Consultazione immediata.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Dimensione del testo",
@@ -238,7 +238,7 @@
  "exported": "Esportato",
  "expQuestion": "Domanda",
  "expAnswer": "Risposta con le fonti",
- "expFooter": "Fonti autentiche con catene di trasmissione verificabili",
+ "expFooter": "Fonti e riferimenti consultabili",
  "expVerify": "Risposta scritta da un'IA. Solo i versetti e gli hadith seguiti da un link sunnah.com provengono da testi controllati; il resto va verificato con una persona di scienza.",
  "priere": {
   "title": "Orari di preghiera",

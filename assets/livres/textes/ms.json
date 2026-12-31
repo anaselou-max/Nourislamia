@@ -203,5 +203,10 @@
   "utilNon": "Tidak",
   "langues": "Bahasa"
  },
- "avisContraire": "Salah satunya berbeza arah."
+ "avisContraire": "Salah satunya berbeza arah.",
+ "nonEtabli": "Darjat hadis ini belum ditetapkan dalam pangkalan data kami. Sila rujuk sumber rujukan khusus.",
+ "avecReserve": "dengan catatan",
+ "lireReserve": "Lihat catatannya",
+ "arabeSeul": "Penilaian asal, dalam bahasa Arab. Tiada terjemahan yang telah disemak.",
+ "consulter": "Cari penilaian ini dalam edisi dalam talian, hadis no. {n}"
 }
