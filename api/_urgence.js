@@ -3,8 +3,9 @@
 // Une détection se trompe dans les deux sens : ce fichier n'est ni un diagnostic, ni une garantie. Textes écrits par IA, à relire par un soignant et par une personne de chaque langue.
 import { net as netDe } from './_concepts.js';
 import { lire } from './_langues.js';
+import { combiner, freins } from './_urgence-signes.js';
 
-const net = s => netDe(s.replace(/œ/gi, 'oe'));
+const net = s => netDe(s.replace(/œ/gi, 'oe').replace(/[ıİ]/g, 'i'));
 const U = (...l) => new RegExp(l.join('|'), 'u');
 // Le corps, puis la gravité : les deux ensemble font une urgence médicale ; chacun seul, non.
 const T = {
@@ -79,7 +80,10 @@ export const paysDit = q => Object.keys(PAYS).find(k => PAYS[k].test(net(q))) ||
 export function urgence(question) {
   const q = net(sansCitations(question)), l = [], rien = { niveau: '', theme: '', signes: [], pays: '' }; if (TOUR.test(q)) return { ...rien, ecarte: 'expression' };
   for (const [theme, x] of Object.entries(T)) for (const niveau of ['immediat', 'preoccupant']) if (x[niveau]?.test(q)) { l.push({ theme, niveau }); break; }
-  if (!l.length) return rien;
+  const F = freins(q); if (F.includes('jeu')) l.length = 0; if (F.includes('regles') && !/ (?:enceinte|pregnan|حامل|hamil)/.test(q)) for (let i = l.length; i--;) if (l[i].theme === 'medical') l.splice(i, 1);
+  if (F.includes('bete')) for (let i = l.length; i--;) if (l[i].theme === 'autrui') l.splice(i, 1); if (F.includes('benin')) for (let i = l.length; i--;) if (l[i].theme === 'traitement') l.splice(i, 1);
+  for (const x of combiner(q + q.replace(/ [وف](?=\p{L}{3})/gu, ' '))) { const y = l.find(z => z.theme === x.theme); if (!y) l.push(x); else if (x.niveau === 'immediat' && y.niveau !== 'immediat' && !/ (?:puis je|bolehkah|can i|هل اترك)/.test(q)) y.niveau = 'immediat'; }
+  if (!l.length || F.includes('personne')) return { ...rien, ...(l.length && { ecarte: 'négation', signes: l }) };
   const moi = MOI.test(q), non = NIE.test(q); if (non) return { ...rien, ecarte: 'négation', signes: l };
   if (SUPPOSE.test(q)) return { ...rien, ecarte: 'supposition', signes: l };
   if (RECIT.test(q) && !l.some(x => DIRECT.has(x.theme) && x.niveau === 'immediat' && moi)) return { ...rien, ecarte: 'récit', signes: l };
