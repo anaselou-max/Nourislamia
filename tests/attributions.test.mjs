@@ -12,7 +12,8 @@ test('le jeu hostile est celui qui a été figé avant les corrections', () => a
 for (const c of H.cas) test('hostile · ' + c.titre, () => assert.deepEqual(garde(c.entrees).map(x => x.decision), c.attendu));
 test('chaque refus dit pourquoi', () => { for (const c of H.cas) for (const d of garde(c.entrees)) if (d.decision !== 'accepte') assert.ok(d.motifs.length && d.motifs.every(m => m.length > 5)); });
 
-const recueils = ['abudawud', 'tirmidhi', 'nasai', 'ibnmajah'], entrees = b => readdirSync(new URL(`../assets/livres/${b}/ar/`, import.meta.url)).flatMap(f => JSON.parse(gunzipSync(readFileSync(new URL(`../assets/livres/${b}/ar/${f}`, import.meta.url))))).filter(s => Array.isArray(s[5]) && s[5].length);
+// Les originaux du fournisseur, erreurs comprises : c'est sur eux que les protections doivent tenir
+const recueils = ['abudawud', 'tirmidhi', 'nasai', 'ibnmajah'], entrees = b => Object.entries(JSON.parse(gunzipSync(readFileSync(new URL(`../outils/bibliotheque/sources/degres-${b}.json.gz`, import.meta.url))))).map(([n, g]) => [n, 'h', '', '', '', g]), publics = b => readdirSync(new URL(`../assets/livres/${b}/ar/`, import.meta.url)).flatMap(f => JSON.parse(gunzipSync(readFileSync(new URL(`../assets/livres/${b}/ar/${f}`, import.meta.url))))).filter(s => Array.isArray(s[5]) && s[5].length);
 test('sur les 65 482 degrés réels, aucun des cinq faux noms ne passe, et al-Albani reste', async () => {
   const { jugements } = await import('../attributions-hadith.js'); let n = 0, alb = 0;
   for (const b of recueils) for (const s of entrees(b)) { n += s[5].length; const r = jugements(`${b}:${s[0]}`, s[5]); for (const a of r.avis) { assert.ok(!FAUX.includes(a.nom), `${b}:${s[0]}`); alb += a.nom === 'Al-Albani'; } assert.equal(r.consensus, null); }

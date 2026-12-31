@@ -1,4 +1,4 @@
-"""Contre-audit indépendant des degrés affichés. Aucune fonction de outils/biblio01b n'est reprise.
+"""[Historique, 01B.1 : lit les fichiers publics d'avant le 31/12/2026 ; aujourd'hui, les degrés d'origine sont dans outils/bibliotheque/sources/.] Contre-audit indépendant des degrés affichés. Aucune fonction de outils/biblio01b n'est reprise.
 Différence de méthode : on part des fichiers servis par l'app en ligne (et non de la base du fournisseur), et chaque récit est retrouvé par ses mots
 (suites de cinq mots, meilleur recouvrement), jamais par son numéro. Le numéro ne sert qu'à signaler un écart.
 Usage : python3 -I outils/biblio01b1/contre_audit.py <dossier des éditions> <dossier de sortie>

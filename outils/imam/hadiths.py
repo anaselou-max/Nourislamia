@@ -8,7 +8,7 @@ Rien n'est tapé à la main. Un hadith n'entre que si tout est certain ; au moin
   • al-Bukhari et Muslim : hadiths à chaîne complète, jugés authentiques par la base ;
   • les quatre Sunan : al-Albani le juge authentique ou bon, et aucun autre savant de la liste ne le juge faible ;
     les deux bases doivent donner le même texte sous le même numéro."""
-import collections, gzip, json, pathlib, re, sqlite3, sys
+import collections, gzip, json, pathlib, re, sqlite3, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'bibliotheque')); import garde_degres as G      # noms reconnus faux dans hadith-api : jamais réécrits
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
@@ -206,8 +206,10 @@ def main():
         return {'i': f"{livre}:{n.replace(' ', '')}", 't': couper(propre((c or '') + ' ' + t), d, f), 'g': g}
     formules = {'formules': {k: piece(*v) for k, v in FORMULES.items()}, 'regles': {k: piece(*v) for k, v in REGLES.items()}}
     (RACINE / 'assets/imam').mkdir(exist_ok=True)
+    for h in sortie: h['g'] = []                       # les degrés sont posés, et le contrôle fait, par publier-degres.mjs
     brut = json.dumps(sortie, ensure_ascii=False, separators=(',', ':')).encode()
     (RACINE / 'assets/imam/hadiths.json.gz').write_bytes(gzip.compress(brut, 9, mtime=0))
+    subprocess.run(['node', str(RACINE / 'outils/bibliotheque/publier-degres.mjs'), '--remplir'], check=True)
     (RACINE / 'assets/imam/formules.json').write_text(json.dumps(formules, ensure_ascii=False, indent=1) + '\n')
     for k, v in sorted(bilan.items(), key=str): print(k, v)
     print(len(sortie), 'hadiths,', len(brut) // 1024, 'ko,', sum(1 for h in sortie if h.get('m')), 'jamais proposés par l\'IA, nom du compagnon :', sum(1 for h in sortie if h['r'][0]), 'arabe,', sum(1 for h in sortie if h['r'][1]), 'latin')

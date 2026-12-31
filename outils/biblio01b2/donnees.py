@@ -33,7 +33,10 @@ def verdict(ref, qui, j, e, constat):
 # ibnmajah 1852 : la page dit « ضعيف لكن الشطر الأول منه صحيح », Dorar rapporte « صحيح » pour cette première moitié ; un « Daif » seul tromperait
 TEMOIN = {('ibnmajah', '3660'), ('ibnmajah', '1852')}
 if __name__ == '__main__':
-    m = collections.Counter()
+    m = collections.Counter(); W = collections.defaultdict(set); U = list(csv.DictReader(open(REL, encoding='utf-8-sig'))); deux = {(l['recueil'], l['numero'].split('~')[0]) for l in U if '~' in l['numero']}
+    # Un numéro porté par deux récits : la base colle le même degré aux deux. Il ne reste que sur le récit dont la page dit ce jugement ; Zubair Ali Zai, sans page à relire, sur aucun des deux
+    for l in U:
+        if (l['recueil'], l['numero'].split('~')[0]) in deux and l['constat'] not in ('même jugement', 'même sens') and l['nom'] in (ALB, ARN, 'Zubair Ali Zai'): W[l['recueil'], l['nom']].add(l['numero'])
     for l in csv.DictReader(open(REL, encoding='utf-8-sig')):
         b, n, q = l['recueil'], l['numero'].split('~')[0], l['nom']
         if q not in (ALB, ARN): continue
@@ -43,6 +46,6 @@ if __name__ == '__main__':
         if v: J.append({'recueil': b, 'numero': l['numero'], 'nom': q, 'valeur': l['valeur'], 'decision': {'C': 'D contradictoire', 'A': 'C non établie', 'R': 'réserve signalée', 'P': 'B probable'}[v], 'motif': pourquoi, 'nouveau': 'oui' if neuf else ''})
     tri = lambda s: ' '.join(sorted(s, key=lambda n: (int(re.match(r'\d+', n)[0]), n)))
     def js(X): o = {}; [o.setdefault(b, {}).__setitem__(q, tri(s)) for (b, q), s in sorted(X.items()) if s]; return json.dumps(o, ensure_ascii=False)
-    (RAC / 'attributions-donnees.js').write_text('// attributions-donnees.js — Écrit par outils/biblio01b2/donnees.py, jamais à la main. Des numéros de hadiths, aucun jugement.\n// CONTRAIRES : la source dit autre chose, ou le savant s’est tu. ABSENTS : jugement qui n’est pas celui de sa note. RESERVES : le jugement porte une précision que notre base a perdue. PROBABLES : page sans ce nom, ou mot voisin du sien.\n' + ''.join(f'export const {k} = {js(X)};\n' for k, X in (('CONTRAIRES', C), ('ABSENTS', A), ('RESERVES', R), ('PROBABLES', P))))
+    (RAC / 'attributions-donnees.js').write_text('// attributions-donnees.js — Écrit par outils/biblio01b2/donnees.py, jamais à la main. Des numéros de hadiths, aucun jugement.\n// CONTRAIRES : la source dit autre chose, ou le savant s’est tu. ABSENTS : jugement qui n’est pas celui de sa note. RESERVES : le jugement porte une précision que notre base a perdue. PROBABLES : page sans ce nom, ou mot voisin du sien. DOUBLES : ce numéro porte deux récits, et rien ne dit que ce jugement vaut pour celui-ci.\n' + ''.join(f'export const {k} = {js(X)};\n' for k, X in (('CONTRAIRES', C), ('ABSENTS', A), ('RESERVES', R), ('PROBABLES', P), ('DOUBLES', W))))
     with open(JOURNAL, 'w', encoding='utf-8-sig', newline='') as f: w = csv.DictWriter(f, list(J[0])); w.writeheader(); w.writerows(J)
     [print(*k, n) for k, n in sorted(m.items())]; print({k: {' '.join(x): len(s) for x, s in X.items()} for k, X in (('C', C), ('A', A), ('R', R), ('P', P))})

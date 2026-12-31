@@ -36,9 +36,10 @@ def recueil(b):
         for n, t in zip(c[1::2], c[2::2]): segs.append((n, t, [notes[x] for x in re.findall(r'⟦(\d+/\d+)⟧', t) if x in notes]))
         ixa = Index([re.sub('⟦.*?⟧', '', s[1]) for s in segs])
     R = []
+    src = json.loads(gzip.open(RAC / f'outils/bibliotheque/sources/degres-{b}.json.gz').read())      # les degrés d'origine : les fichiers publics sont déjà triés
     for f in sorted((RAC / f'assets/livres/{b}/ar').glob('*.gz')):
         for s in json.loads(gzip.open(f).read()):
-            if len(s) < 6 or not s[5]: continue
+            if s[0] not in src or s[1] != 'h': continue
             n = s[0].split('~')[0]; q = suites(nue(' '.join((s[2] or '', s[3] or '', s[4] or '')))); meme = sorted(((part(q, ix.q[i]), i) for i in num.get(n, ())), reverse=True)
             voie, x = ('même numéro, même texte', meme[0]) if meme and meme[0][0] >= .5 else ('', None)
             if not x: m = ix.mieux(q); voie, x = ('autre numéro, même texte', m[0]) if m and m[0][0] >= .75 and (len(m) < 2 or m[0][0] - m[1][0] > .1) else ('', None)
@@ -46,7 +47,7 @@ def recueil(b):
             if ixa:
                 m = ixa.mieux(q); m = [y for y in m if y[0] >= .6]; m = [y for y in m if segs[y[1]][0] == n] or m
                 if m: g = segs[m[0][1]]; nn = g[0]; note = next((z for z in g[2] if re.search(r'صحيح|ضعيف|حسن|منكر|شاذ|موقوف|مرسل', G.plat(z)[:220])), '')
-            for qui, v in s[5]:
+            for qui, v in src[s[0]]:
                 e = en(v); L = {'recueil': b, 'numero': s[0], 'nom': qui, 'valeur': v, 'voie': voie, 'page': p[0] if p else '', 'commun': round(x[0], 2) if x else '', 'jugement': alb, 'commentaire': com[:160] if 'زوائد' in com or 'الزوائد' in com else '', 'constat': ''}
                 def dire(t, abs_): a = ar(t); L['constat'] = abs_ if not t else 'même jugement' if a == e else 'même sens' if sens(a) == sens(e) and sens(e) else 'silence' if G.SILENCE in G.plat(t) else 'autre sens' if sens(a) and sens(e) else 'illisible'
                 if qui == 'Al-Albani' or qui == EDITEUR[b]: dire(alb, 'page sans jugement d’al-Albani' if p else 'page non retrouvée')
