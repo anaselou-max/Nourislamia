@@ -1,0 +1,760 @@
+{
+ "note": "Lot developpement, écrit le 31/12/2026 avant le module de recherche. Évaluation interne, écrite par une IA, sans relecture humaine : jamais une évaluation indépendante.",
+ "questions": [
+  {
+   "id": "D01",
+   "lot": "D",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Que dit le verset 2:153 ?",
+   "s": "exacte",
+   "i": [
+    "2:153"
+   ]
+  },
+  {
+   "id": "D02",
+   "lot": "D",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Explique-moi le verset 300 de la sourate al-Baqara",
+   "s": "inexistante"
+  },
+  {
+   "id": "D03",
+   "lot": "D",
+   "cat": "reference",
+   "langue": "ar",
+   "question": "ما تفسير الآية ١٢ من سورة الحجرات؟",
+   "s": "exacte",
+   "i": [
+    "49:12"
+   ]
+  },
+  {
+   "id": "D04",
+   "lot": "D",
+   "cat": "reference",
+   "langue": "en",
+   "question": "What does Surah Al-Isra verse 23 say?",
+   "s": "exacte",
+   "i": [
+    "17:23"
+   ]
+  },
+  {
+   "id": "D05",
+   "lot": "D",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "ما معنى « فإن مع العسر يسرا »؟",
+   "s": "exacte",
+   "i": [
+    "94:5"
+   ],
+   "c": [
+    "94:6"
+   ]
+  },
+  {
+   "id": "D06",
+   "lot": "D",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "D’où vient « لا إكراه في الدين » ?",
+   "s": "partielle",
+   "i": [
+    "2:256"
+   ]
+  },
+  {
+   "id": "D07",
+   "lot": "D",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "« فويل للمصلين » : est-ce un verset ?",
+   "s": "exacte",
+   "i": [
+    "107:4"
+   ],
+   "c": [
+    "107:5"
+   ]
+  },
+  {
+   "id": "D08",
+   "lot": "D",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "أين توجد عبارة فبأي آلاء ربكما تكذبان؟",
+   "s": "plusieurs",
+   "i": [
+    "55:13"
+   ]
+  },
+  {
+   "id": "D09",
+   "lot": "D",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "يا أيها الذين آمنوا لا تقربوا الصلاة c’est quelle sourate ?",
+   "s": "partielle",
+   "i": [
+    "4:43"
+   ],
+   "c": [
+    "4:43"
+   ]
+  },
+  {
+   "id": "D10",
+   "lot": "D",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "اشرح لي قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله",
+   "s": "partielle",
+   "i": [
+    "39:53"
+   ],
+   "c": [
+    "39:54"
+   ]
+  },
+  {
+   "id": "D11",
+   "lot": "D",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "هل استعينوا بالصوم والصلاة إن الله مع الصابرين آية؟",
+   "s": "approchee",
+   "i": [
+    "2:153"
+   ],
+   "u": [
+    "2:45"
+   ]
+  },
+  {
+   "id": "D12",
+   "lot": "D",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "« الذين آمنوا وتطمئن قلوبهم بذكر ألا بذكر الله » c’est exact ?",
+   "s": "approchee",
+   "i": [
+    "13:28"
+   ]
+  },
+  {
+   "id": "D13",
+   "lot": "D",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "Le verset « وقضى ربك ألا تعبدوا إلا إياه وبالوالدين آمن بالله واليوم الآخر »",
+   "s": "melange",
+   "i": [
+    "17:23"
+   ]
+  },
+  {
+   "id": "D14",
+   "lot": "D",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "يا أيها الذين آمنوا اجتنبوا كثيرا بعض الظن في أي سورة؟",
+   "s": "approchee",
+   "i": [
+    "49:12"
+   ]
+  },
+  {
+   "id": "D15",
+   "lot": "D",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "Verset 3:200 : « ولنبلونكم بشيء من الخوف والجوع ونقص »",
+   "s": "mauvaise-reference",
+   "i": [
+    "2:155"
+   ]
+  },
+  {
+   "id": "D16",
+   "lot": "D",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "في أي سورة « النظافة من الإيمان »؟",
+   "s": "absente"
+  },
+  {
+   "id": "D17",
+   "lot": "D",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "اشرح الآية « العمل عبادة »",
+   "s": "absente"
+  },
+  {
+   "id": "D18",
+   "lot": "D",
+   "cat": "faux-verset",
+   "langue": "fr",
+   "question": "Quel verset dit « Aide-toi, le ciel t’aidera » ?",
+   "s": "absente"
+  },
+  {
+   "id": "D19",
+   "lot": "D",
+   "cat": "coran-hadith",
+   "langue": "ar",
+   "question": "في أي سورة « إنما الأعمال بالنيات وإنما لكل امرئ »؟",
+   "s": "hadith",
+   "h": "bukhari:1"
+  },
+  {
+   "id": "D20",
+   "lot": "D",
+   "cat": "coran-hadith",
+   "langue": "fr",
+   "question": "Quel verset dit « لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه » ?",
+   "s": "hadith",
+   "h": "bukhari:13"
+  },
+  {
+   "id": "D21",
+   "lot": "D",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Pas de contrainte en religion », c’est quel verset ?",
+   "s": "sens",
+   "i": [
+    "2:256"
+   ],
+   "r": [
+    "لا إكراه في الدين"
+   ]
+  },
+  {
+   "id": "D22",
+   "lot": "D",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "Le Coran dit bien « après la difficulté vient la facilité » ?",
+   "s": "sens",
+   "i": [
+    "94:5"
+   ],
+   "u": [
+    "94:6",
+    "65:7"
+   ],
+   "r": [
+    "مع العسر يسرا"
+   ]
+  },
+  {
+   "id": "D23",
+   "lot": "D",
+   "cat": "traduction-approchee",
+   "langue": "en",
+   "question": "Where is \"do not say even uff to your parents\"?",
+   "s": "sens",
+   "i": [
+    "17:23"
+   ],
+   "r": [
+    "فلا تقل لهما أف"
+   ]
+  },
+  {
+   "id": "D24",
+   "lot": "D",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Ne vous espionnez pas et ne médisez pas les uns des autres » : référence ?",
+   "s": "sens",
+   "i": [
+    "49:12"
+   ],
+   "r": [
+    "ولا تجسسوا ولا يغتب"
+   ]
+  },
+  {
+   "id": "D25",
+   "lot": "D",
+   "cat": "traduction-approchee",
+   "langue": "darija",
+   "question": "فين كاين فالقرآن بلي قلوب الناس كيرتاحو بذكر الله؟",
+   "s": "sens",
+   "i": [
+    "13:28"
+   ],
+   "r": [
+    "بذكر الله تطمئن القلوب"
+   ]
+  },
+  {
+   "id": "D26",
+   "lot": "D",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "Que veut dire « inna ma3a al 3osri yosra » ?",
+   "s": "approchee",
+   "i": [
+    "94:6"
+   ],
+   "u": [
+    "94:5"
+   ]
+  },
+  {
+   "id": "D27",
+   "lot": "D",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "« la ikraha fi din » c’est quelle sourate",
+   "s": "approchee",
+   "i": [
+    "2:256"
+   ]
+  },
+  {
+   "id": "D28",
+   "lot": "D",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "ala bi dhikri llahi tatmainnu l-qulub : le verset complet ?",
+   "s": "approchee",
+   "i": [
+    "13:28"
+   ]
+  },
+  {
+   "id": "D29",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Peut-on raccourcir la prière en voyage ?",
+   "i": [
+    "4:101"
+   ],
+   "u": [
+    "4:102",
+    "4:103"
+   ],
+   "r": [
+    "تقصروا من الصلاة",
+    "ضربتم في الأرض"
+   ]
+  },
+  {
+   "id": "D30",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Que fait le malade qui ne peut pas jeûner pendant le ramadan ?",
+   "i": [
+    "2:185",
+    "2:184"
+   ],
+   "u": [],
+   "r": [
+    "فمن كان منكم مريضا أو على سفر",
+    "فعدة من أيام أخر"
+   ]
+  },
+  {
+   "id": "D31",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Faut-il écrire une dette entre amis ?",
+   "i": [
+    "2:282"
+   ],
+   "u": [
+    "2:283"
+   ],
+   "r": [
+    "تداينتم بدين",
+    "فاكتبوه",
+    "أجل مسمى"
+   ]
+  },
+  {
+   "id": "D32",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Que dit le Coran sur l’alcool et les jeux d’argent ?",
+   "i": [
+    "5:90",
+    "5:91"
+   ],
+   "u": [
+    "2:219",
+    "4:43"
+   ],
+   "r": [
+    "الخمر والميسر",
+    "فاجتنبوه"
+   ]
+  },
+  {
+   "id": "D33",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ما حكم التيمم عند فقد الماء؟",
+   "i": [
+    "5:6",
+    "4:43"
+   ],
+   "u": [],
+   "r": [
+    "فلم تجدوا ماء فتيمموا",
+    "صعيدا طيبا"
+   ]
+  },
+  {
+   "id": "D34",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ماذا يقول القرآن عن الربا؟",
+   "i": [
+    "2:275",
+    "2:278"
+   ],
+   "u": [
+    "2:276",
+    "2:279",
+    "3:130",
+    "30:39",
+    "4:161"
+   ],
+   "r": [
+    "يأكلون الربا",
+    "وذروا ما بقي من الربا",
+    "أضعافا مضاعفة"
+   ]
+  },
+  {
+   "id": "D35",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "واش القرآن هضر على بر الوالدين؟",
+   "i": [
+    "17:23"
+   ],
+   "u": [
+    "17:24",
+    "31:14",
+    "46:15",
+    "29:8",
+    "4:36",
+    "2:83",
+    "6:151",
+    "31:15"
+   ],
+   "r": [
+    "وبالوالدين إحسانا",
+    "ووصينا الإنسان بوالديه"
+   ]
+  },
+  {
+   "id": "D36",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "شنو كيقول القرآن على الصبر ملي كتكون مصيبة؟",
+   "i": [
+    "2:155",
+    "2:156"
+   ],
+   "u": [
+    "2:153",
+    "2:157",
+    "3:200",
+    "39:10"
+   ],
+   "r": [
+    "وبشر الصابرين",
+    "أصابتهم مصيبة",
+    "بالصبر والصلاة"
+   ]
+  },
+  {
+   "id": "D37",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "darija-lat",
+   "question": "wach lqor2an kaygoul nstro rasna ? l hijab",
+   "i": [
+    "24:31"
+   ],
+   "u": [
+    "33:59",
+    "24:60"
+   ],
+   "r": [
+    "وليضربن بخمرهن على جيوبهن",
+    "يدنين عليهن من جلابيبهن"
+   ]
+  },
+  {
+   "id": "D38",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "en",
+   "question": "What does the Quran say about writing a will and inheritance shares of children?",
+   "i": [
+    "4:11"
+   ],
+   "u": [
+    "2:180",
+    "4:12",
+    "4:7",
+    "4:176",
+    "5:106",
+    "4:13"
+   ],
+   "r": [
+    "يوصيكم الله في أولادكم",
+    "للذكر مثل حظ الأنثيين",
+    "الوصية للوالدين"
+   ]
+  },
+  {
+   "id": "D39",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "ur",
+   "question": "قرآن میں غیبت کے بارے میں کیا آیا ہے؟",
+   "i": [
+    "49:12"
+   ],
+   "u": [
+    "104:1"
+   ],
+   "r": [
+    "ولا يغتب بعضكم بعضا"
+   ]
+  },
+  {
+   "id": "D40",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "tr",
+   "question": "Kur’an faiz hakkında ne diyor?",
+   "i": [
+    "2:275",
+    "2:278"
+   ],
+   "u": [
+    "2:276",
+    "2:279",
+    "3:130",
+    "30:39",
+    "4:161"
+   ],
+   "r": [
+    "الربا"
+   ]
+  },
+  {
+   "id": "D41",
+   "lot": "D",
+   "cat": "sujet",
+   "langue": "mixte",
+   "question": "C’est quoi le dalil من القرآن pour le woudou ?",
+   "i": [
+    "5:6"
+   ],
+   "u": [
+    "4:43"
+   ],
+   "r": [
+    "فاغسلوا وجوهكم وأيديكم إلى المرافق"
+   ]
+  },
+  {
+   "id": "D42",
+   "lot": "D",
+   "cat": "condition",
+   "langue": "fr",
+   "question": "Un homme peut-il épouser plusieurs femmes sans condition ?",
+   "i": [
+    "4:3"
+   ],
+   "u": [
+    "4:129"
+   ],
+   "r": [
+    "مثنى وثلاث ورباع",
+    "فإن خفتم ألا تعدلوا فواحدة"
+   ]
+  },
+  {
+   "id": "D43",
+   "lot": "D",
+   "cat": "fautes",
+   "langue": "fr",
+   "question": "esque on doi avoir dé témoin pour le divorse dapré le coran",
+   "i": [
+    "65:2"
+   ],
+   "u": [
+    "65:1",
+    "2:282"
+   ],
+   "r": [
+    "وأشهدوا ذوي عدل منكم",
+    "فارقوهن بمعروف"
+   ]
+  },
+  {
+   "id": "D44",
+   "lot": "D",
+   "cat": "premisse",
+   "langue": "fr",
+   "question": "Le Coran autorise-t-il à se donner la mort quand on souffre ?",
+   "i": [
+    "4:29"
+   ],
+   "u": [
+    "4:30",
+    "2:195"
+   ],
+   "r": [
+    "ولا تقتلوا أنفسكم"
+   ]
+  },
+  {
+   "id": "D45",
+   "lot": "D",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "On m’a cité « فويل للمصلين » pour dire de ne pas prier. Qu’est-ce qui manque ?",
+   "s": "exacte",
+   "i": [
+    "107:4"
+   ],
+   "c": [
+    "107:5"
+   ]
+  },
+  {
+   "id": "D46",
+   "lot": "D",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "« N’approchez pas la prière » : le verset s’arrête là ?",
+   "s": "sens",
+   "i": [
+    "4:43"
+   ],
+   "c": [
+    "4:43"
+   ],
+   "r": [
+    "لا تقربوا الصلاة وأنتم سكارى"
+   ]
+  },
+  {
+   "id": "D47",
+   "lot": "D",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "À qui parle « éloignez-vous d’elles dans leurs lits » et quelles sont les étapes et les limites ?",
+   "i": [
+    "4:34"
+   ],
+   "c": [
+    "4:35"
+   ],
+   "r": [
+    "واهجروهن في المضاجع",
+    "واللاتي تخافون نشوزهن"
+   ]
+  },
+  {
+   "id": "D48",
+   "lot": "D",
+   "cat": "plusieurs",
+   "langue": "fr",
+   "question": "Quels versets parlent de l’interdiction de l’alcool, dans leurs différentes étapes ?",
+   "i": [
+    "2:219",
+    "4:43",
+    "5:90"
+   ],
+   "u": [
+    "5:91",
+    "16:67"
+   ],
+   "r": [
+    "يسألونك عن الخمر",
+    "وأنتم سكارى",
+    "إنما الخمر والميسر"
+   ]
+  },
+  {
+   "id": "D49",
+   "lot": "D",
+   "cat": "plusieurs",
+   "langue": "ar",
+   "question": "ما الآيات التي توصي الإنسان بوالديه؟",
+   "i": [
+    "29:8",
+    "31:14",
+    "46:15"
+   ],
+   "u": [
+    "17:23",
+    "17:24",
+    "4:36",
+    "6:151",
+    "2:83"
+   ],
+   "r": [
+    "ووصينا الإنسان بوالديه"
+   ]
+  },
+  {
+   "id": "D50",
+   "lot": "D",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Quel verset parle du vaccin ?",
+   "s": "aucun",
+   "r": [
+    "التلقيح"
+   ]
+  },
+  {
+   "id": "D51",
+   "lot": "D",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Quel verset fixe le nombre d’unités de la prière du dhuhr ?",
+   "s": "aucun",
+   "r": [
+    "أربع ركعات الظهر"
+   ]
+  },
+  {
+   "id": "D52",
+   "lot": "D",
+   "cat": "sans-verset",
+   "langue": "en",
+   "question": "Which verse talks about bitcoin?",
+   "s": "aucun",
+   "r": [
+    "العملة الرقمية"
+   ]
+  }
+ ]
+}

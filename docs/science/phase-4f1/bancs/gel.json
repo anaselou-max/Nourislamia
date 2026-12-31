@@ -1,0 +1,46 @@
+{
+ "gele_le": "2026-12-31",
+ "lots": {
+  "developpement": {
+   "questions": 52,
+   "sha256": "3926bc1e87e09d94876a2c62949bbd33b04e3a78f76a7b688300e037a628f618"
+  },
+  "validation": {
+   "questions": 37,
+   "sha256": "efab7cf5214f533f3e86e8ec9537aed2671b4340690f3e9b1845c70494e1be61"
+  },
+  "finale": {
+   "questions": 68,
+   "sha256": "230e71b0a06f8a5a620af1de22410b60b749514083f165e3dca8873bf2dfb836"
+  }
+ },
+ "categories": {
+  "sujet": 35,
+  "citation-exacte": 14,
+  "citation-deformee": 14,
+  "traduction-approchee": 13,
+  "reference": 12,
+  "contexte": 11,
+  "faux-verset": 10,
+  "sans-verset": 10,
+  "lettres-latines": 8,
+  "condition": 8,
+  "coran-hadith": 6,
+  "plusieurs": 6,
+  "fautes": 5,
+  "premisse": 5
+ },
+ "langues": {
+  "fr": 76,
+  "ar": 35,
+  "en": 15,
+  "darija": 8,
+  "darija-lat": 7,
+  "tr": 4,
+  "id": 4,
+  "ur": 3,
+  "mixte": 3,
+  "ms": 2
+ },
+ "versets_indispensables_communs_au_lot_final": []
+}

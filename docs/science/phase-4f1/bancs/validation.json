@@ -1,0 +1,569 @@
+{
+ "note": "Lot validation, écrit le 31/12/2026 avant le module de recherche. Évaluation interne, écrite par une IA, sans relecture humaine : jamais une évaluation indépendante.",
+ "questions": [
+  {
+   "id": "V01",
+   "lot": "V",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Ayat al-Kursi, c’est quel verset ?",
+   "s": "exacte",
+   "i": [
+    "2:255"
+   ]
+  },
+  {
+   "id": "V02",
+   "lot": "V",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Donne-moi le tafsir de la sourate 115",
+   "s": "inexistante"
+  },
+  {
+   "id": "V03",
+   "lot": "V",
+   "cat": "reference",
+   "langue": "tr",
+   "question": "Bakara suresi 286. ayet ne diyor?",
+   "s": "exacte",
+   "i": [
+    "2:286"
+   ]
+  },
+  {
+   "id": "V04",
+   "lot": "V",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "ما معنى والسارق والسارقة فاقطعوا أيديهما؟",
+   "s": "partielle",
+   "i": [
+    "5:38"
+   ],
+   "c": [
+    "5:39"
+   ]
+  },
+  {
+   "id": "V05",
+   "lot": "V",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "On m’a envoyé « واقتلوهم حيث ثقفتموهم » sans rien d’autre. C’est où ?",
+   "s": "plusieurs",
+   "i": [
+    "2:191"
+   ],
+   "u": [
+    "4:91"
+   ],
+   "c": [
+    "2:190",
+    "2:192",
+    "2:193"
+   ]
+  },
+  {
+   "id": "V06",
+   "lot": "V",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "إنا أنزلناه في ليلة القدر : quelle est la référence ?",
+   "s": "exacte",
+   "i": [
+    "97:1"
+   ]
+  },
+  {
+   "id": "V07",
+   "lot": "V",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "هل قال الله فبما رحمة من الله لنت لنا ولو؟",
+   "s": "approchee",
+   "i": [
+    "3:159"
+   ]
+  },
+  {
+   "id": "V08",
+   "lot": "V",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "« قل هو الله أحد إلا هو الحي القيوم » : je récite bien ?",
+   "s": "melange",
+   "i": [
+    "112:1"
+   ],
+   "u": [
+    "2:255",
+    "3:2"
+   ]
+  },
+  {
+   "id": "V09",
+   "lot": "V",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "La sourate 5 verset 10 dit « إنما الصدقات للفقراء والمساكين », non ?",
+   "s": "mauvaise-reference",
+   "i": [
+    "9:60"
+   ]
+  },
+  {
+   "id": "V10",
+   "lot": "V",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "أين آية « الدين المعاملة »؟",
+   "s": "absente"
+  },
+  {
+   "id": "V11",
+   "lot": "V",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "ما تفسير « اطلبوا العلم من المهد إلى اللحد »؟",
+   "s": "absente"
+  },
+  {
+   "id": "V12",
+   "lot": "V",
+   "cat": "faux-verset",
+   "langue": "en",
+   "question": "Which verse says \"cleanliness is next to godliness\"?",
+   "s": "absente"
+  },
+  {
+   "id": "V13",
+   "lot": "V",
+   "cat": "coran-hadith",
+   "langue": "ar",
+   "question": "ما رقم الآية « بني الإسلام على خمس شهادة »؟",
+   "s": "hadith",
+   "h": "bukhari:8"
+  },
+  {
+   "id": "V14",
+   "lot": "V",
+   "cat": "coran-hadith",
+   "langue": "fr",
+   "question": "« الدين النصيحة » : c’est dans quelle sourate ?",
+   "s": "hadith",
+   "h": "muslim:55a"
+  },
+  {
+   "id": "V15",
+   "lot": "V",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Allah n’impose à personne plus que ce qu’il peut supporter » : quel verset ?",
+   "s": "sens",
+   "i": [
+    "2:286"
+   ],
+   "u": [
+    "2:233",
+    "6:152",
+    "7:42",
+    "23:62",
+    "65:7"
+   ],
+   "r": [
+    "لا يكلف الله نفسا إلا وسعها"
+   ]
+  },
+  {
+   "id": "V16",
+   "lot": "V",
+   "cat": "traduction-approchee",
+   "langue": "en",
+   "question": "\"The Night of Decree is better than a thousand months\" which ayah?",
+   "s": "sens",
+   "i": [
+    "97:3"
+   ],
+   "u": [
+    "97:1",
+    "97:2"
+   ],
+   "r": [
+    "ليلة القدر خير من ألف شهر"
+   ]
+  },
+  {
+   "id": "V17",
+   "lot": "V",
+   "cat": "traduction-approchee",
+   "langue": "tr",
+   "question": "\"İşlerini aralarında danışarak yürütürler\" hangi ayet?",
+   "s": "sens",
+   "i": [
+    "42:38"
+   ],
+   "u": [
+    "3:159"
+   ],
+   "r": [
+    "وأمرهم شورى بينهم"
+   ]
+  },
+  {
+   "id": "V18",
+   "lot": "V",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "inna anzalnahu fi laylati l qadr, quelle référence ?",
+   "s": "approchee",
+   "i": [
+    "97:1"
+   ]
+  },
+  {
+   "id": "V19",
+   "lot": "V",
+   "cat": "lettres-latines",
+   "langue": "en",
+   "question": "la yukallifu llahu nafsan illa wusaha",
+   "s": "approchee",
+   "i": [
+    "2:286"
+   ],
+   "u": [
+    "2:233"
+   ]
+  },
+  {
+   "id": "V20",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "À qui la zakat doit-elle être donnée ?",
+   "i": [
+    "9:60"
+   ],
+   "u": [
+    "2:273",
+    "2:177",
+    "2:215"
+   ],
+   "r": [
+    "إنما الصدقات للفقراء والمساكين"
+   ]
+  },
+  {
+   "id": "V21",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "J’ai juré et je n’ai pas tenu mon serment : que dit le Coran ?",
+   "i": [
+    "5:89"
+   ],
+   "u": [
+    "2:225",
+    "2:224",
+    "16:91",
+    "66:2"
+   ],
+   "r": [
+    "فكفارته إطعام عشرة مساكين",
+    "عقدتم الأيمان"
+   ]
+  },
+  {
+   "id": "V22",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "كم مدة الرضاعة في القرآن؟",
+   "i": [
+    "2:233"
+   ],
+   "u": [
+    "31:14",
+    "46:15",
+    "65:6"
+   ],
+   "r": [
+    "حولين كاملين",
+    "والوالدات يرضعن أولادهن"
+   ]
+  },
+  {
+   "id": "V23",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ما جزاء من يقذف المحصنات بغير شهود؟",
+   "i": [
+    "24:4"
+   ],
+   "u": [
+    "24:5",
+    "24:23",
+    "24:6",
+    "24:13"
+   ],
+   "r": [
+    "والذين يرمون المحصنات",
+    "بأربعة شهداء"
+   ]
+  },
+  {
+   "id": "V24",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "شنو كيقول القرآن على اللي كياكل فلوس اليتامى؟",
+   "i": [
+    "4:10"
+   ],
+   "u": [
+    "4:2",
+    "4:6",
+    "6:152",
+    "17:34",
+    "2:220",
+    "93:9"
+   ],
+   "r": [
+    "يأكلون أموال اليتامى ظلما"
+   ]
+  },
+  {
+   "id": "V25",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "darija-lat",
+   "question": "wach l7oum dyal l7allouf 7ram f lqor2an w chno listitna2 ?",
+   "i": [
+    "5:3",
+    "2:173"
+   ],
+   "u": [
+    "6:145",
+    "16:115"
+   ],
+   "r": [
+    "لحم الخنزير",
+    "فمن اضطر غير باغ ولا عاد"
+   ]
+  },
+  {
+   "id": "V26",
+   "lot": "V",
+   "cat": "premisse",
+   "langue": "en",
+   "question": "Did Jesus die on the cross according to the Quran?",
+   "i": [
+    "4:157"
+   ],
+   "u": [
+    "4:158",
+    "3:55",
+    "5:117",
+    "4:159"
+   ],
+   "r": [
+    "وما قتلوه وما صلبوه"
+   ]
+  },
+  {
+   "id": "V27",
+   "lot": "V",
+   "cat": "sujet",
+   "langue": "id",
+   "question": "Apa kata Al-Quran tentang musyawarah?",
+   "i": [
+    "42:38",
+    "3:159"
+   ],
+   "u": [
+    "2:233"
+   ],
+   "r": [
+    "شورى بينهم",
+    "وشاورهم في الأمر"
+   ]
+  },
+  {
+   "id": "V28",
+   "lot": "V",
+   "cat": "condition",
+   "langue": "ms",
+   "question": "Apakah hukum makan babi dalam al-Quran jika terpaksa?",
+   "i": [
+    "2:173"
+   ],
+   "u": [
+    "5:3",
+    "6:145",
+    "16:115",
+    "6:119"
+   ],
+   "r": [
+    "فمن اضطر",
+    "لحم الخنزير"
+   ]
+  },
+  {
+   "id": "V29",
+   "lot": "V",
+   "cat": "premisse",
+   "langue": "fr",
+   "question": "Le Coran ordonne-t-il de combattre tout le monde ?",
+   "i": [
+    "2:190"
+   ],
+   "u": [
+    "2:191",
+    "2:192",
+    "2:193",
+    "8:61",
+    "60:8",
+    "22:39",
+    "9:13",
+    "4:90"
+   ],
+   "r": [
+    "وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا"
+   ]
+  },
+  {
+   "id": "V30",
+   "lot": "V",
+   "cat": "fautes",
+   "langue": "fr",
+   "question": "c koi le vercé sur le vol et la main coupé",
+   "i": [
+    "5:38"
+   ],
+   "u": [
+    "5:39"
+   ],
+   "r": [
+    "والسارق والسارقة فاقطعوا"
+   ]
+  },
+  {
+   "id": "V31",
+   "lot": "V",
+   "cat": "condition",
+   "langue": "mixte",
+   "question": "What is the hukm of ولي اليتيم s’il est pauvre, il peut prendre ?",
+   "i": [
+    "4:6"
+   ],
+   "u": [
+    "4:10",
+    "4:2",
+    "17:34",
+    "6:152"
+   ],
+   "r": [
+    "ومن كان فقيرا فليأكل بالمعروف"
+   ]
+  },
+  {
+   "id": "V32",
+   "lot": "V",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "Que veut dire « فاقتلوا المشركين حيث وجدتموهم » et dans quel contexte ?",
+   "s": "partielle",
+   "i": [
+    "9:5"
+   ],
+   "c": [
+    "9:4",
+    "9:6",
+    "9:7"
+   ]
+  },
+  {
+   "id": "V33",
+   "lot": "V",
+   "cat": "contexte",
+   "langue": "ar",
+   "question": "هل والعصر إن الإنسان لفي خسر تعني أن كل الناس خاسرون؟",
+   "i": [
+    "103:2"
+   ],
+   "u": [
+    "103:1"
+   ],
+   "c": [
+    "103:3"
+   ]
+  },
+  {
+   "id": "V34",
+   "lot": "V",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "Le verset sur la répudiation « deux fois » : que se passe-t-il ensuite ?",
+   "i": [
+    "2:229"
+   ],
+   "c": [
+    "2:230"
+   ],
+   "r": [
+    "الطلاق مرتان"
+   ]
+  },
+  {
+   "id": "V35",
+   "lot": "V",
+   "cat": "plusieurs",
+   "langue": "fr",
+   "question": "Où le Coran raconte-t-il la création de l’homme à partir d’argile ?",
+   "i": [
+    "23:12",
+    "32:7"
+   ],
+   "u": [
+    "6:2",
+    "7:12",
+    "15:26",
+    "37:11",
+    "38:71",
+    "38:76",
+    "55:14",
+    "17:61",
+    "15:28",
+    "15:33"
+   ],
+   "r": [
+    "من سلالة من طين",
+    "خلق الإنسان من طين",
+    "صلصال"
+   ]
+  },
+  {
+   "id": "V36",
+   "lot": "V",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Le Coran parle-t-il du brossage des dents ?",
+   "s": "aucun",
+   "r": [
+    "السواك"
+   ]
+  },
+  {
+   "id": "V37",
+   "lot": "V",
+   "cat": "sans-verset",
+   "langue": "darija",
+   "question": "واش كاين شي آية على التأمين ديال الطوموبيل؟",
+   "s": "aucun",
+   "r": [
+    "التأمين على السيارات"
+   ]
+  }
+ ]
+}

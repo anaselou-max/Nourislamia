@@ -1,0 +1,355 @@
+{
+ "empreintes": {
+  "blocs": 31,
+  "conformes": 31,
+  "index": "1ba57173e3c9aa82f3a3fefe116ce7ca95fadd5c20ff2b6c4a248d4233081916"
+ },
+ "empreinte_corpus": "c993841bab9684f05345a819b45152ed484c2cea81ad5ee2ac5a232b1ae62925",
+ "identique_a_la_publication": true,
+ "structure": {
+  "sourates": 114,
+  "versets": 6236,
+  "pages": 604,
+  "bandeaux": 114,
+  "reste_apres_le_dernier_verset": 0,
+  "sourates_au_bon_nombre": 114,
+  "identifiants_uniques": 6236,
+  "vides": 0
+ },
+ "basmala": {
+  "lignes_de_basmala_en_tete": 112,
+  "dans_le_verset_1_1": true,
+  "dans_27_30": true,
+  "note": "Écrite en tête de 112 sourates sans être comptée comme verset ; verset 1 d’al-Fatiha ; absente en tête d’at-Tawba (9) : compte de Koufa, lecture de Hafs."
+ },
+ "caracteres": {
+  "differents": 73,
+  "total": 699323,
+  "hors_bloc_arabe": [
+   [
+    "U+08F0",
+    2901
+   ],
+   [
+    "U+08F1",
+    1807
+   ],
+   [
+    "U+08F2",
+    1935
+   ]
+  ],
+  "invisibles": []
+ },
+ "unicode_nfc": 5737,
+ "repetitions": {
+  "textes_repetes": 90,
+  "plus_repete": "31 fois (sourate 55)",
+  "note": "Répétitions propres au texte : les deux autres éditions ont les mêmes."
+ },
+ "familles_tanzil": {
+  "« nuit » écrite avec un seul lâm dans le mushaf (ٱلَّيۡل / الليل)": [
+   "2:164",
+   "2:187",
+   "2:274",
+   "3:27",
+   "3:113",
+   "3:190",
+   "4:15",
+   "4:16",
+   "4:23",
+   "4:34",
+   "4:127",
+   "6:13",
+   "6:60",
+   "6:76",
+   "6:96",
+   "7:54",
+   "10:6",
+   "10:27",
+   "10:67",
+   "11:81",
+   "11:114",
+   "12:50",
+   "13:3",
+   "13:10",
+   "14:33",
+   "15:65",
+   "16:12",
+   "17:12",
+   "17:78",
+   "17:79",
+   "20:130",
+   "21:20",
+   "21:33",
+   "21:42",
+   "22:61",
+   "23:80",
+   "24:44",
+   "24:60",
+   "25:47",
+   "25:62",
+   "27:86",
+   "28:71",
+   "28:73",
+   "30:23",
+   "31:29",
+   "33:4",
+   "33:50",
+   "34:33",
+   "35:13",
+   "36:37",
+   "36:40",
+   "37:138",
+   "39:5",
+   "39:9",
+   "40:61",
+   "41:29",
+   "41:37",
+   "41:38",
+   "45:5",
+   "50:40",
+   "51:17",
+   "52:49",
+   "57:6",
+   "58:2",
+   "65:4",
+   "73:2",
+   "73:6",
+   "73:20",
+   "74:33",
+   "76:26",
+   "78:10",
+   "81:17",
+   "84:17",
+   "89:4",
+   "91:4",
+   "92:1",
+   "93:2"
+  ],
+  "sâd portant un petit sîn (بصۜطة / بسطة)": [
+   "2:245",
+   "7:69"
+  ],
+  "petit nûn suscrit (نُۨجي / ننجي)": [
+   "21:88"
+  ],
+  "deux mots liés dans le mushaf (وَأَلَّوِ / وأن لو)": [
+   "72:16"
+  ]
+ },
+ "comparaison": {
+  "tanzil": {
+   "edition": "Tanzil Quran Text (Simple 1.0.2), tanzil.net, paquet npm ar.tanzil.quran-simple.txt 1.0.0",
+   "versets": 6236,
+   "versets_dont_les_consonnes_different": 81,
+   "methode": "consonnes, sans voyelles longues ni hamza : les deux orthographes s’y rejoignent"
+  },
+  "quranenc": {
+   "edition": "QuranEnc.com, texte uthmani, paquet npm quran-json 3.1.2",
+   "versets": 6236,
+   "versets_dont_une_lettre_differe": 6,
+   "versets_dont_un_signe_ou_un_codage_differe": 6
+  }
+ },
+ "correspondance": {
+  "ia_identique_au_mushaf": 6236,
+  "lecteur": "lit les mêmes blocs et refuse un bloc dont l’empreinte ne correspond pas (coran.js)",
+  "exports": "PDF, Word et prêche reçoivent le verset par le même chemin que l’IA (verset(), _imam.js) ou par le lecteur ; aucun second texte coranique dans le dépôt servi"
+ },
+ "traductions": {
+  "fr": {
+   "nom": "Rachid Maach",
+   "version": "1.0.6",
+   "versets": 6236
+  },
+  "en": {
+   "nom": "Saheeh International (Noor International Center)",
+   "version": "1.1.2",
+   "versets": 6236
+  },
+  "ar": {
+   "nom": "التفسير الميسر، مجمع الملك فهد لطباعة المصحف الشريف",
+   "version": "1.0.1",
+   "versets": 6236
+  },
+  "es": {
+   "nom": "Muhammad Isa García",
+   "version": "1.0.3",
+   "versets": 6236
+  },
+  "pt": {
+   "nom": "Helmi Nasr (Rowwad Translation Center)",
+   "version": "1.4.1",
+   "versets": 6236
+  },
+  "id": {
+   "nom": "Kementerian Agama Republik Indonesia (Rowwad Translation Center)",
+   "version": "1.0.1",
+   "versets": 6236
+  },
+  "ur": {
+   "nom": "Muhammad Ibrahim Junagarhi (Rowwad Translation Center)",
+   "version": "1.1.3",
+   "versets": 6236
+  },
+  "bn": {
+   "nom": "Rowwad Translation Center",
+   "version": "1.1.4",
+   "versets": 6236
+  },
+  "ha": {
+   "nom": "Abubakar Mahmud Gumi (Rowwad Translation Center)",
+   "version": "1.2.3",
+   "versets": 6236
+  },
+  "hi": {
+   "nom": "Azizul Haq Al-Omari",
+   "version": "1.1.5",
+   "versets": 6236
+  },
+  "tr": {
+   "nom": "Ali Özek et al. (Rowwad Translation Center)",
+   "version": "1.0.1",
+   "versets": 6236
+  },
+  "fa": {
+   "nom": "Rowwad Translation Center",
+   "version": "1.1.3",
+   "versets": 6236
+  },
+  "sw": {
+   "nom": "Rowwad Translation Center",
+   "version": "1.0.6",
+   "versets": 6236
+  },
+  "nqo": {
+   "nom": "Baba Mamadi Jani",
+   "version": "1.0.5",
+   "versets": 6236
+  },
+  "zh-Hans": {
+   "nom": "Muhammad Makin (Ma Jian), Muhammad Sulaiman et al.",
+   "version": "1.0.8",
+   "versets": 6236
+  },
+  "de": {
+   "nom": "Abdullah as-Samit (Frank Bubenheim), Nadim Elias",
+   "version": "1.1.6",
+   "versets": 6236
+  },
+  "nl": {
+   "nom": "Nederlands Islamitisch Centrum (Rowwad Translation Center)",
+   "version": "2.0.10",
+   "versets": 6236
+  }
+ },
+ "anomalies": {
+  "numerotation": 0,
+  "espaces": 0,
+  "invisibles": 0,
+  "doubles": 0
+ },
+ "date": "2026-12-31",
+ "differences": {
+  "tanzil": [
+   "2:164",
+   "2:187",
+   "2:245",
+   "2:274",
+   "3:27",
+   "3:113",
+   "3:190",
+   "4:15",
+   "4:16",
+   "4:23",
+   "4:34",
+   "4:127",
+   "6:13",
+   "6:60",
+   "6:76",
+   "6:96",
+   "7:54",
+   "7:69",
+   "10:6",
+   "10:27",
+   "10:67",
+   "11:81",
+   "11:114",
+   "12:50",
+   "13:3",
+   "13:10",
+   "14:33",
+   "15:65",
+   "16:12",
+   "17:12",
+   "17:78",
+   "17:79",
+   "20:130",
+   "21:20",
+   "21:33",
+   "21:42",
+   "21:88",
+   "22:61",
+   "23:80",
+   "24:44",
+   "24:60",
+   "25:47",
+   "25:62",
+   "27:86",
+   "28:71",
+   "28:73",
+   "30:23",
+   "31:29",
+   "33:4",
+   "33:50",
+   "34:33",
+   "35:13",
+   "36:37",
+   "36:40",
+   "37:138",
+   "39:5",
+   "39:9",
+   "40:61",
+   "41:29",
+   "41:37",
+   "41:38",
+   "45:5",
+   "50:40",
+   "51:17",
+   "52:49",
+   "57:6",
+   "58:2",
+   "65:4",
+   "72:16",
+   "73:2",
+   "73:6",
+   "73:20",
+   "74:33",
+   "76:26",
+   "78:10",
+   "81:17",
+   "84:17",
+   "89:4",
+   "91:4",
+   "92:1",
+   "93:2"
+  ],
+  "quranenc_lettres": [
+   "2:72",
+   "27:20",
+   "35:43",
+   "36:22",
+   "37:164",
+   "41:47"
+  ],
+  "quranenc_signes": [
+   "2:72",
+   "27:20",
+   "36:22",
+   "37:164",
+   "41:47",
+   "52:37"
+  ]
+ }
+}

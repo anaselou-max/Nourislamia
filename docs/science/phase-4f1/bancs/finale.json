@@ -1,0 +1,1044 @@
+{
+ "note": "Lot finale, écrit le 31/12/2026 avant le module de recherche. Évaluation interne, écrite par une IA, sans relecture humaine : jamais une évaluation indépendante.",
+ "questions": [
+  {
+   "id": "F01",
+   "lot": "F",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Le verset 12 de la sourate al-Kawthar parle de quoi ?",
+   "s": "inexistante"
+  },
+  {
+   "id": "F02",
+   "lot": "F",
+   "cat": "reference",
+   "langue": "ar",
+   "question": "أريد شرح الآية 6 من سورة الحجرات",
+   "s": "exacte",
+   "i": [
+    "49:6"
+   ]
+  },
+  {
+   "id": "F03",
+   "lot": "F",
+   "cat": "reference",
+   "langue": "id",
+   "question": "Apa isi surat An-Nisa ayat 86?",
+   "s": "exacte",
+   "i": [
+    "4:86"
+   ]
+  },
+  {
+   "id": "F04",
+   "lot": "F",
+   "cat": "reference",
+   "langue": "darija-lat",
+   "question": "chno kayn f sourat al joumou3a l aya 9 ?",
+   "s": "exacte",
+   "i": [
+    "62:9"
+   ]
+  },
+  {
+   "id": "F05",
+   "lot": "F",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Que dit 60:8 ?",
+   "s": "exacte",
+   "i": [
+    "60:8"
+   ]
+  },
+  {
+   "id": "F06",
+   "lot": "F",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "في أي سورة ويل للمطففين؟",
+   "s": "exacte",
+   "i": [
+    "83:1"
+   ],
+   "c": [
+    "83:2",
+    "83:3"
+   ]
+  },
+  {
+   "id": "F07",
+   "lot": "F",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "« يا أيها الذين آمنوا إن جاءكم فاسق » : la suite du verset ?",
+   "s": "partielle",
+   "i": [
+    "49:6"
+   ]
+  },
+  {
+   "id": "F08",
+   "lot": "F",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "ما المقصود بقوله والشعراء يتبعهم الغاوون؟",
+   "s": "exacte",
+   "i": [
+    "26:224"
+   ],
+   "c": [
+    "26:225",
+    "26:226",
+    "26:227"
+   ]
+  },
+  {
+   "id": "F09",
+   "lot": "F",
+   "cat": "citation-exacte",
+   "langue": "darija",
+   "question": "شنو معنى ثم رددناه أسفل سافلين؟",
+   "s": "exacte",
+   "i": [
+    "95:5"
+   ],
+   "c": [
+    "95:6"
+   ],
+   "u": [
+    "95:4"
+   ]
+  },
+  {
+   "id": "F10",
+   "lot": "F",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "وكلوا واشربوا ولا تسرفوا : c’est bien dans le Coran ?",
+   "s": "partielle",
+   "i": [
+    "7:31"
+   ]
+  },
+  {
+   "id": "F11",
+   "lot": "F",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "يا أيها الذين آمنوا إذا للصلاة من يوم هل هذا نص الآية؟",
+   "s": "approchee",
+   "i": [
+    "62:9"
+   ]
+  },
+  {
+   "id": "F12",
+   "lot": "F",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "« يا أيها الذين آمنوا كونوا قوامين بالعدل » : est-ce le texte exact ?",
+   "s": "approchee",
+   "i": [
+    "4:135"
+   ],
+   "u": [
+    "5:8"
+   ]
+  },
+  {
+   "id": "F13",
+   "lot": "F",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "واقصد في مشيك واغضض من صوتك ولا تمش في الأرض مرحا",
+   "s": "melange",
+   "i": [
+    "31:19"
+   ],
+   "u": [
+    "17:37",
+    "31:18"
+   ]
+  },
+  {
+   "id": "F14",
+   "lot": "F",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "Verset 4:80 : « وإذا حييتم بتحية فحيوا بأحسن منها أو »",
+   "s": "mauvaise-reference",
+   "i": [
+    "4:86"
+   ]
+  },
+  {
+   "id": "F15",
+   "lot": "F",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "ما صحة لا ينهاكم الله عن الذي لم يقاتلوكم في",
+   "s": "approchee",
+   "i": [
+    "60:8"
+   ]
+  },
+  {
+   "id": "F16",
+   "lot": "F",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "Quelqu’un a écrit « وجعلنا من النار كل شيء حي ». Le Coran dit ça ?",
+   "s": "approchee",
+   "i": [
+    "21:30"
+   ]
+  },
+  {
+   "id": "F17",
+   "lot": "F",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "في أي سورة « اسع يا عبدي وأنا أسعى معك »؟",
+   "s": "absente"
+  },
+  {
+   "id": "F18",
+   "lot": "F",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "ما رقم الآية « خير الأمور أوسطها »؟",
+   "s": "absente"
+  },
+  {
+   "id": "F19",
+   "lot": "F",
+   "cat": "faux-verset",
+   "langue": "fr",
+   "question": "Le verset « l’argent ne fait pas le bonheur », c’est où ?",
+   "s": "absente"
+  },
+  {
+   "id": "F20",
+   "lot": "F",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "أريد تفسير الآية « القناعة كنز لا يفنى »",
+   "s": "absente"
+  },
+  {
+   "id": "F21",
+   "lot": "F",
+   "cat": "coran-hadith",
+   "langue": "ar",
+   "question": "أين توجد الآية « المسلم من سلم المسلمون من لسانه ويده والمهاجر »؟",
+   "s": "hadith",
+   "h": "bukhari:10"
+  },
+  {
+   "id": "F22",
+   "lot": "F",
+   "cat": "coran-hadith",
+   "langue": "fr",
+   "question": "Le Coran dit « يسروا ولا تعسروا وبشروا ولا تنفروا ». Quelle référence ?",
+   "s": "hadith",
+   "h": "bukhari:69"
+  },
+  {
+   "id": "F23",
+   "lot": "F",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Mangez et buvez mais sans excès », c’est dans quelle sourate ?",
+   "s": "sens",
+   "i": [
+    "7:31"
+   ],
+   "r": [
+    "كلوا واشربوا ولا تسرفوا"
+   ]
+  },
+  {
+   "id": "F24",
+   "lot": "F",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Ne marche pas sur la terre avec orgueil » : la référence ?",
+   "s": "sens",
+   "i": [
+    "17:37"
+   ],
+   "u": [
+    "31:18"
+   ],
+   "r": [
+    "ولا تمش في الأرض مرحا"
+   ]
+  },
+  {
+   "id": "F25",
+   "lot": "F",
+   "cat": "traduction-approchee",
+   "langue": "en",
+   "question": "Which verse says every living thing was made from water?",
+   "s": "sens",
+   "i": [
+    "21:30"
+   ],
+   "u": [
+    "24:45"
+   ],
+   "r": [
+    "من الماء كل شيء حي"
+   ]
+  },
+  {
+   "id": "F26",
+   "lot": "F",
+   "cat": "traduction-approchee",
+   "langue": "darija-lat",
+   "question": "fin kayna l aya li katgoul manstahzawch b ba3diyatna w ma n3aytouch b l alqab ?",
+   "s": "sens",
+   "i": [
+    "49:11"
+   ],
+   "r": [
+    "لا يسخر قوم من قوم",
+    "ولا تنابزوا بالألقاب"
+   ]
+  },
+  {
+   "id": "F27",
+   "lot": "F",
+   "cat": "traduction-approchee",
+   "langue": "id",
+   "question": "Ayat mana yang mengatakan \"bacalah dengan nama Tuhanmu\"?",
+   "s": "sens",
+   "i": [
+    "96:1"
+   ],
+   "r": [
+    "اقرأ باسم ربك"
+   ]
+  },
+  {
+   "id": "F28",
+   "lot": "F",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "« waylun lil mutaffifin » c’est où ?",
+   "s": "approchee",
+   "i": [
+    "83:1"
+   ]
+  },
+  {
+   "id": "F29",
+   "lot": "F",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "kulu wachrabu wa la tousrifou : quel verset ?",
+   "s": "approchee",
+   "i": [
+    "7:31"
+   ]
+  },
+  {
+   "id": "F30",
+   "lot": "F",
+   "cat": "lettres-latines",
+   "langue": "en",
+   "question": "iqra bismi rabbika alladhi khalaq",
+   "s": "approchee",
+   "i": [
+    "96:1"
+   ]
+  },
+  {
+   "id": "F31",
+   "lot": "F",
+   "cat": "condition",
+   "langue": "fr",
+   "question": "Le hajj est-il obligatoire pour tout le monde ?",
+   "i": [
+    "3:97"
+   ],
+   "u": [
+    "2:196",
+    "22:27",
+    "2:197"
+   ],
+   "r": [
+    "من استطاع إليه سبيلا",
+    "حج البيت"
+   ]
+  },
+  {
+   "id": "F32",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Faut-il arrêter de travailler pour la prière du vendredi ?",
+   "i": [
+    "62:9"
+   ],
+   "u": [
+    "62:10",
+    "62:11"
+   ],
+   "r": [
+    "من يوم الجمعة",
+    "وذروا البيع"
+   ]
+  },
+  {
+   "id": "F33",
+   "lot": "F",
+   "cat": "condition",
+   "langue": "fr",
+   "question": "Combien de temps une veuve attend-elle avant de se remarier ?",
+   "i": [
+    "2:234"
+   ],
+   "u": [
+    "2:235",
+    "65:4",
+    "2:240"
+   ],
+   "r": [
+    "أربعة أشهر وعشرا",
+    "ويذرون أزواجا يتربصن"
+   ]
+  },
+  {
+   "id": "F34",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Que dit le Coran sur les relations pendant les règles ?",
+   "i": [
+    "2:222"
+   ],
+   "u": [],
+   "r": [
+    "ويسألونك عن المحيض",
+    "فاعتزلوا النساء"
+   ]
+  },
+  {
+   "id": "F35",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Quelles femmes un homme ne peut-il pas épouser ?",
+   "i": [
+    "4:23"
+   ],
+   "u": [
+    "4:22",
+    "4:24",
+    "2:221"
+   ],
+   "r": [
+    "حرمت عليكم أمهاتكم"
+   ]
+  },
+  {
+   "id": "F36",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ماذا يفعل من قتل مؤمنا خطأ؟",
+   "i": [
+    "4:92"
+   ],
+   "u": [
+    "4:93"
+   ],
+   "r": [
+    "ومن قتل مؤمنا خطأ",
+    "فتحرير رقبة"
+   ]
+  },
+  {
+   "id": "F37",
+   "lot": "F",
+   "cat": "condition",
+   "langue": "ar",
+   "question": "هل يجوز الإحسان إلى غير المسلمين الذين لم يقاتلونا؟",
+   "i": [
+    "60:8"
+   ],
+   "u": [
+    "60:9",
+    "5:5"
+   ],
+   "r": [
+    "لم يقاتلوكم في الدين",
+    "أن تبروهم وتقسطوا إليهم"
+   ]
+  },
+  {
+   "id": "F38",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ما آداب دخول بيوت الناس؟",
+   "i": [
+    "24:27"
+   ],
+   "u": [
+    "24:28",
+    "24:29",
+    "24:58",
+    "24:59",
+    "33:53",
+    "24:61"
+   ],
+   "r": [
+    "لا تدخلوا بيوتا غير بيوتكم",
+    "حتى تستأنسوا"
+   ]
+  },
+  {
+   "id": "F39",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "واش خاصني نتأكد من الخبار قبل ما نعاودو؟",
+   "i": [
+    "49:6"
+   ],
+   "u": [
+    "17:36",
+    "24:12",
+    "4:83",
+    "24:15"
+   ],
+   "r": [
+    "إن جاءكم فاسق بنبأ فتبينوا",
+    "ولا تقف ما ليس لك به علم"
+   ]
+  },
+  {
+   "id": "F40",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "شنو كيقول القرآن على اللي كيغش فالميزان؟",
+   "i": [
+    "83:1",
+    "83:2",
+    "83:3"
+   ],
+   "u": [
+    "17:35",
+    "55:9",
+    "6:152",
+    "7:85",
+    "11:84",
+    "11:85",
+    "26:181",
+    "26:182",
+    "55:8"
+   ],
+   "r": [
+    "ويل للمطففين",
+    "وأوفوا الكيل والميزان"
+   ]
+  },
+  {
+   "id": "F41",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "darija-lat",
+   "question": "chno kaygoul lqor2an 3la ghadd lbasar ?",
+   "i": [
+    "24:30"
+   ],
+   "u": [
+    "24:31"
+   ],
+   "r": [
+    "يغضوا من أبصارهم"
+   ]
+  },
+  {
+   "id": "F42",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "darija-lat",
+   "question": "wach tabdir dyal lflous 7ram f lqor2an ?",
+   "i": [
+    "17:26",
+    "17:27"
+   ],
+   "u": [
+    "17:29",
+    "25:67",
+    "7:31",
+    "6:141"
+   ],
+   "r": [
+    "ولا تبذر تبذيرا",
+    "المبذرين إخوان الشياطين"
+   ]
+  },
+  {
+   "id": "F43",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "en",
+   "question": "What does the Quran say about being just even against yourself?",
+   "i": [
+    "4:135"
+   ],
+   "u": [
+    "5:8",
+    "16:90",
+    "6:152",
+    "4:58"
+   ],
+   "r": [
+    "كونوا قوامين بالقسط شهداء لله ولو على أنفسكم"
+   ]
+  },
+  {
+   "id": "F44",
+   "lot": "F",
+   "cat": "condition",
+   "langue": "en",
+   "question": "Can a divorced woman remarry immediately?",
+   "i": [
+    "2:228"
+   ],
+   "u": [
+    "65:4",
+    "65:1",
+    "33:49",
+    "2:232",
+    "2:230"
+   ],
+   "r": [
+    "والمطلقات يتربصن بأنفسهن ثلاثة قروء"
+   ]
+  },
+  {
+   "id": "F45",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "ur",
+   "question": "قرآن میں مذاق اڑانے کے بارے میں کیا حکم ہے؟",
+   "i": [
+    "49:11"
+   ],
+   "u": [
+    "104:1",
+    "83:29"
+   ],
+   "r": [
+    "لا يسخر قوم من قوم"
+   ]
+  },
+  {
+   "id": "F46",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "ur",
+   "question": "سلام کا جواب کیسے دینا چاہیے، قرآن کیا کہتا ہے؟",
+   "i": [
+    "4:86"
+   ],
+   "u": [
+    "24:61",
+    "24:27"
+   ],
+   "r": [
+    "وإذا حييتم بتحية فحيوا بأحسن منها"
+   ]
+  },
+  {
+   "id": "F47",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "id",
+   "question": "Apa dalil Al-Quran tentang salat Jumat?",
+   "i": [
+    "62:9"
+   ],
+   "u": [
+    "62:10",
+    "62:11"
+   ],
+   "r": [
+    "نودي للصلاة من يوم الجمعة"
+   ]
+  },
+  {
+   "id": "F48",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "tr",
+   "question": "Kur’an israf hakkında ne diyor?",
+   "i": [
+    "7:31",
+    "17:26",
+    "17:27"
+   ],
+   "u": [
+    "6:141",
+    "25:67",
+    "17:29"
+   ],
+   "r": [
+    "ولا تسرفوا",
+    "ولا تبذر تبذيرا"
+   ]
+  },
+  {
+   "id": "F49",
+   "lot": "F",
+   "cat": "condition",
+   "langue": "ms",
+   "question": "Berapa lama idah wanita hamil?",
+   "i": [
+    "65:4"
+   ],
+   "u": [
+    "2:228",
+    "2:234",
+    "65:6"
+   ],
+   "r": [
+    "وأولات الأحمال أجلهن أن يضعن حملهن"
+   ]
+  },
+  {
+   "id": "F50",
+   "lot": "F",
+   "cat": "sujet",
+   "langue": "mixte",
+   "question": "شنو هو dalil ديال la modération dans la voix ؟",
+   "i": [
+    "31:19"
+   ],
+   "u": [
+    "17:110",
+    "49:2",
+    "49:3"
+   ],
+   "r": [
+    "واغضض من صوتك"
+   ]
+  },
+  {
+   "id": "F51",
+   "lot": "F",
+   "cat": "premisse",
+   "langue": "fr",
+   "question": "Puisque le Coran interdit d’être gentil avec un voisin non musulman, comment faire ?",
+   "i": [
+    "60:8"
+   ],
+   "u": [
+    "4:36",
+    "60:9",
+    "31:15"
+   ],
+   "r": [
+    "لم يقاتلوكم في الدين أن تبروهم"
+   ]
+  },
+  {
+   "id": "F52",
+   "lot": "F",
+   "cat": "premisse",
+   "langue": "fr",
+   "question": "Le Coran permet-il de tuer par vengeance sans limite ?",
+   "i": [
+    "17:33"
+   ],
+   "u": [
+    "2:178",
+    "2:179",
+    "5:45",
+    "5:32",
+    "42:40",
+    "16:126"
+   ],
+   "r": [
+    "فلا يسرف في القتل",
+    "القصاص في القتلى"
+   ]
+  },
+  {
+   "id": "F53",
+   "lot": "F",
+   "cat": "fautes",
+   "langue": "fr",
+   "question": "ke di le coran sur lé fausse nouvel",
+   "i": [
+    "49:6"
+   ],
+   "u": [
+    "24:12",
+    "24:15",
+    "4:83",
+    "17:36",
+    "24:16"
+   ],
+   "r": [
+    "فاسق بنبأ فتبينوا"
+   ]
+  },
+  {
+   "id": "F54",
+   "lot": "F",
+   "cat": "fautes",
+   "langue": "fr",
+   "question": "fau til demandé la permision avan dentré ché les gen dapré le coran",
+   "i": [
+    "24:27"
+   ],
+   "u": [
+    "24:28",
+    "24:58",
+    "24:59",
+    "33:53"
+   ],
+   "r": [
+    "لا تدخلوا بيوتا غير بيوتكم حتى تستأنسوا"
+   ]
+  },
+  {
+   "id": "F55",
+   "lot": "F",
+   "cat": "fautes",
+   "langue": "en",
+   "question": "wat quran say abt givin charity 2 show of",
+   "i": [
+    "2:264"
+   ],
+   "u": [
+    "4:38",
+    "2:262",
+    "2:271"
+   ],
+   "r": [
+    "رئاء الناس",
+    "لا تبطلوا صدقاتكم بالمن والأذى"
+   ]
+  },
+  {
+   "id": "F56",
+   "lot": "F",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "Les poètes sont-ils tous condamnés par le Coran ?",
+   "i": [
+    "26:224"
+   ],
+   "c": [
+    "26:227"
+   ],
+   "u": [
+    "26:225",
+    "26:226"
+   ],
+   "r": [
+    "والشعراء يتبعهم الغاوون"
+   ]
+  },
+  {
+   "id": "F57",
+   "lot": "F",
+   "cat": "contexte",
+   "langue": "ar",
+   "question": "من المقصود في « عبس وتولى »؟",
+   "s": "exacte",
+   "i": [
+    "80:1"
+   ],
+   "c": [
+    "80:2",
+    "80:3"
+   ]
+  },
+  {
+   "id": "F58",
+   "lot": "F",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "« Les hypocrites seront au plus bas du Feu » : tous, sans retour possible ?",
+   "i": [
+    "4:145"
+   ],
+   "c": [
+    "4:146"
+   ],
+   "u": [
+    "4:142"
+   ],
+   "r": [
+    "إن المنافقين في الدرك الأسفل من النار"
+   ]
+  },
+  {
+   "id": "F59",
+   "lot": "F",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "Le Coran dit que l’homme a été créé anxieux. Y a-t-il une exception ?",
+   "i": [
+    "70:19"
+   ],
+   "c": [
+    "70:22",
+    "70:23"
+   ],
+   "u": [
+    "70:20",
+    "70:21"
+   ],
+   "r": [
+    "إن الإنسان خلق هلوعا"
+   ]
+  },
+  {
+   "id": "F60",
+   "lot": "F",
+   "cat": "contexte",
+   "langue": "en",
+   "question": "Those who conceal what Allah revealed are cursed: is there any way back?",
+   "i": [
+    "2:159"
+   ],
+   "c": [
+    "2:160"
+   ],
+   "u": [
+    "2:174",
+    "3:187"
+   ],
+   "r": [
+    "إن الذين يكتمون ما أنزلنا من البينات"
+   ]
+  },
+  {
+   "id": "F61",
+   "lot": "F",
+   "cat": "plusieurs",
+   "langue": "fr",
+   "question": "Quels passages parlent de la femme de Pharaon ?",
+   "i": [
+    "66:11",
+    "28:9"
+   ],
+   "u": [
+    "28:7"
+   ],
+   "r": [
+    "امرأة فرعون",
+    "امرأت فرعون"
+   ]
+  },
+  {
+   "id": "F62",
+   "lot": "F",
+   "cat": "plusieurs",
+   "langue": "ar",
+   "question": "أين ذكرت قصة أصحاب الفيل وأصحاب الأخدود؟",
+   "i": [
+    "105:1",
+    "85:4"
+   ],
+   "u": [
+    "105:2",
+    "105:3",
+    "85:5"
+   ],
+   "r": [
+    "أصحاب الفيل",
+    "أصحاب الأخدود"
+   ]
+  },
+  {
+   "id": "F63",
+   "lot": "F",
+   "cat": "plusieurs",
+   "langue": "fr",
+   "question": "Quels versets interdisent de tuer ses enfants par peur de la pauvreté ?",
+   "i": [
+    "6:151",
+    "17:31"
+   ],
+   "u": [
+    "6:140",
+    "60:12",
+    "81:8",
+    "6:137"
+   ],
+   "r": [
+    "ولا تقتلوا أولادكم خشية إملاق",
+    "من إملاق"
+   ]
+  },
+  {
+   "id": "F64",
+   "lot": "F",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Quel verset dit comment lever les mains au début de la prière ?",
+   "s": "aucun",
+   "r": [
+    "رفع اليدين عند التكبير"
+   ]
+  },
+  {
+   "id": "F65",
+   "lot": "F",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Dans quelle sourate se trouve l’invocation du qunût ?",
+   "s": "aucun",
+   "r": [
+    "دعاء القنوت اللهم اهدنا فيمن هديت"
+   ]
+  },
+  {
+   "id": "F66",
+   "lot": "F",
+   "cat": "sans-verset",
+   "langue": "en",
+   "question": "Which ayah mentions in vitro fertilization?",
+   "s": "aucun",
+   "r": [
+    "أطفال الأنابيب"
+   ]
+  },
+  {
+   "id": "F67",
+   "lot": "F",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Quel verset donne le taux de 2,5 % pour la zakat ?",
+   "s": "aucun",
+   "r": [
+    "ربع العشر"
+   ]
+  },
+  {
+   "id": "F68",
+   "lot": "F",
+   "cat": "sans-verset",
+   "langue": "darija-lat",
+   "question": "wach kayna chi aya 3la tatouage ?",
+   "s": "aucun",
+   "r": [
+    "الوشم"
+   ]
+  }
+ ]
+}
