@@ -2,6 +2,8 @@
 
 31 décembre 2026. Branche `claude/biblio-01b1-correction`, partie du commit exact en ligne (`1174944`, vérifié le jour même). **Rien n'est fusionné ni publié, la base est intacte, 0 $ dépensé.** Aucun livre imprimé n'a été ouvert, aucune personne n'a relu.
 
+> **Depuis** : la version A est en ligne, avec deux ajouts (Ibn Majah 1852 et trois phrases de « consensus »). Chiffres à jour : [01B.3](../biblio-01b3/README.md).
+
 ## Les quinze réponses
 
 1. **Chiffres réconciliés ?** Oui, à la ligne près : 65 482 = 37 987 affichées + 27 495 masquées. Deux chiffres de la 01B.1 étaient trop favorables et ont été corrigés : [01](01_RECONCILIATION.md).
