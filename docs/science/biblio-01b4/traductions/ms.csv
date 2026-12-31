@@ -1,6 +1,6 @@
 ﻿n°,francais,traduction,priorite,defaut_repere_par_ia,etat,remarque,ou,juste ? (oui / non),correction proposée
 ms-001,attribution probable,kemungkinan sandaran,1,maladresse,à trancher,« probable » est rendu par « possible » : plus prudent que le français,assets/livres/textes/avisProbable ; assets/imam/textes/probable,,
-ms-002,{n} sources et références,{n} sumber dan rujukan,2,,,,langues/status,,
+ms-002,{n} sources et références,{n} sumber dan rujukan,2,,,,langues/status ; langues/mTitle,,
 ms-003,"La biographie du Prophète ﷺ, de sa naissance à sa mort.","Riwayat hidup Nabi ﷺ, dari kelahiran hingga kewafatan baginda.",2,,,,langues/catIntros/sira/1,,
 ms-004,Les récits des prophètes rapportés par Ibn Kathir.,Kisah para nabi yang diriwayatkan oleh Ibnu Kathir.,2,,,,langues/catIntros/anbiya/1,,
 ms-005,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","Inilah sumber dan rujukan bidang ini: teks asal, rujukannya dan penilaian pakar yang didokumentasikan. Ketik butang di bawah untuk mengajukan soalan.",2,,,,langues/catDetailDesc,,

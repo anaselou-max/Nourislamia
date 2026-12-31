@@ -1,6 +1,6 @@
 ﻿n°,francais,traduction,priorite,defaut_repere_par_ia,etat,remarque,ou,juste ? (oui / non),correction proposée
 de-001,degré non établi,Grad bei uns nicht festgestellt,1,contresens,"corrigé, à confirmer",« degré non établi » pouvait se lire « hadith non authentique »,assets/imam/textes/degreInconnu,,
-de-002,{n} sources et références,{n} Quellen und Nachweise,2,,,,langues/status,,
+de-002,{n} sources et références,{n} Quellen und Nachweise,2,,,,langues/status ; langues/mTitle,,
 de-003,"La biographie du Prophète ﷺ, de sa naissance à sa mort.","Die Lebensgeschichte des Propheten ﷺ, von der Geburt bis zum Tod.",2,,,,langues/catIntros/sira/1,,
 de-004,Les récits des prophètes rapportés par Ibn Kathir.,"Die Berichte über die Propheten, wie Ibn Kathir sie überliefert.",2,,,,langues/catIntros/anbiya/1,,
 de-005,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","Das sind die Quellen und Nachweise dieses Bereichs: Originaltexte, Fundstellen und belegte Urteile von Fachgelehrten. Tippe unten, um deine Frage zu stellen.",2,,,,langues/catDetailDesc,,

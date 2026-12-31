@@ -3,7 +3,7 @@ bn-001,Ce jugement porte une réserve que notre source n'a pas gardée.,"এই 
 bn-002,attribution probable,সম্ভবত তাঁর রায়,1,contresens,"corrigé, à confirmer",« attribution » était rendu par « lien »,assets/livres/textes/avisProbable ; assets/imam/textes/probable,,
 bn-003,avec une réserve,একটি ব্যতিক্রমসহ,1,réserve réduite,à trancher,« réserve » est rendu par « exception » : plus étroit,assets/livres/textes/avecReserve ; assets/imam/textes/reserve,,
 bn-004,degré non établi,মান আমাদের কাছে নির্ধারিত নেই,1,contresens,"corrigé, à confirmer",« degré non établi » pouvait se lire « hadith non authentique »,assets/imam/textes/degreInconnu,,
-bn-005,{n} sources et références,{n}টি উৎস ও তথ্যসূত্র,2,,,,langues/status,,
+bn-005,{n} sources et références,{n}টি উৎস ও তথ্যসূত্র,2,,,,langues/status ; langues/mTitle,,
 bn-006,"La biographie du Prophète ﷺ, de sa naissance à sa mort.","নবীজির ﷺ জীবনী, জন্ম থেকে ওফাত পর্যন্ত।",2,,,,langues/catIntros/sira/1,,
 bn-007,Les récits des prophètes rapportés par Ibn Kathir.,ইবনে কাসির বর্ণিত নবীদের ঘটনা।,2,,,,langues/catIntros/anbiya/1,,
 bn-008,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","এই বিষয়ের উৎস ও তথ্যসূত্র: মূল পাঠ, সেগুলোর সূত্র এবং বিশেষজ্ঞদের নথিভুক্ত রায়। প্রশ্ন করতে নিচের বোতামে চাপুন।",2,,,,langues/catDetailDesc,,

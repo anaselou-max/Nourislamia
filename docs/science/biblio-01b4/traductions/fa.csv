@@ -3,7 +3,7 @@ fa-001,"Il manque environ {n} % des textes, par rapport à une édition de compa
 fa-002,Ce jugement porte une réserve que notre source n'a pas gardée.,این حکم استثنایی دارد که منبع ما آن را نگه نداشته است.,1,réserve réduite,à trancher,« réserve » est rendu par « exception » : plus étroit,assets/livres/textes/avisReserve,,
 fa-003,avec une réserve,با استثنا,1,réserve réduite,à trancher,« réserve » est rendu par « exception » : plus étroit,assets/livres/textes/avecReserve ; assets/imam/textes/reserve,,
 fa-004,degré non établi,درجه نزد ما مشخص نیست,1,contresens,"corrigé, à confirmer",« degré non établi » pouvait se lire « hadith non authentique »,assets/imam/textes/degreInconnu,,
-fa-005,{n} sources et références,{n} منبع و مرجع,2,,,,langues/status,,
+fa-005,{n} sources et références,{n} منبع و مرجع,2,,,,langues/status ; langues/mTitle,,
 fa-006,"La biographie du Prophète ﷺ, de sa naissance à sa mort.",زندگی‌نامهٔ پیامبر ﷺ، از ولادت تا وفات.,2,,,,langues/catIntros/sira/1,,
 fa-007,Les récits des prophètes rapportés par Ibn Kathir.,سرگذشت پیامبران به روایت ابن کثیر.,2,,,,langues/catIntros/anbiya/1,,
 fa-008,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.",منابع و مراجع این زمینه: متن‌های اصلی، نشانی آن‌ها و احکام مستند متخصصان. برای پرسیدن، دکمهٔ پایین را بزنید.,2,,,,langues/catDetailDesc,,

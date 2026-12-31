@@ -5,7 +5,7 @@ sw-003,attribution probable,uwezekano wa kuwa yake,1,maladresse,à trancher,« p
 sw-004,Degré d'authenticité non établi dans notre base. Consulte les références spécialisées.,Daraja la hadithi hii halijabainishwa katika hifadhi yetu. Tafadhali angalia marejeo ya kitaalamu.,1,contresens,"corrigé, à confirmer",même risque,assets/livres/textes/nonEtabli,,
 sw-005,avec une réserve,pamoja na sharti,1,réserve réduite,à trancher,« réserve » est rendu par « condition »,assets/livres/textes/avecReserve ; assets/imam/textes/reserve,,
 sw-006,degré non établi,daraja halijabainishwa kwetu,1,contresens,"corrigé, à confirmer",« degré non établi » pouvait se lire « hadith non authentique »,assets/imam/textes/degreInconnu,,
-sw-007,{n} sources et références,Vyanzo na marejeo {n},2,,,,langues/status,,
+sw-007,{n} sources et références,Vyanzo na marejeo {n},2,,,,langues/status ; langues/mTitle,,
 sw-008,"La biographie du Prophète ﷺ, de sa naissance à sa mort.","Wasifu wa Mtume ﷺ, tangu kuzaliwa hadi kufariki kwake.",2,,,,langues/catIntros/sira/1,,
 sw-009,Les récits des prophètes rapportés par Ibn Kathir.,Visa vya manabii kama alivyovipokea Ibn Kathir.,2,,,,langues/catIntros/anbiya/1,,
 sw-010,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","Hivi ndivyo vyanzo na marejeo ya uwanja huu: matini asilia, marejeo yake na hukumu za wataalamu zilizoandikwa. Gusa hapa chini kuuliza swali lako.",2,,,,langues/catDetailDesc,,

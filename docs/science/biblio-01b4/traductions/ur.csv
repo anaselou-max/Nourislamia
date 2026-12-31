@@ -2,7 +2,7 @@
 ur-001,"Retrouve les textes originaux, leurs références et les jugements documentés des spécialistes. Ouvrages connus de la tradition islamique. Leur présence ici ne valide pas chaque texte qu'ils rapportent.",یہاں اصل متون، ان کے حوالے اور ماہرین کے درج شدہ احکام دیکھیں۔ اسلامی روایت کی معروف کتابیں۔ ان کا یہاں ہونا ان میں درج ہر متن کی تصدیق نہیں۔,1,exagération de certitude,"corrigé, à confirmer",« documentés » était rendu par « certifiés »,langues/mDesc,,
 ur-002,attribution probable,ممکنہ نسبت,1,maladresse,à trancher,« probable » est rendu par « possible » : plus prudent que le français,assets/livres/textes/avisProbable ; assets/imam/textes/probable,,
 ur-003,degré non établi,درجہ ہمارے ہاں متعین نہیں,1,contresens,"corrigé, à confirmer",« degré non établi » pouvait se lire « hadith non authentique »,assets/imam/textes/degreInconnu,,
-ur-004,{n} sources et références,{n} مصادر اور حوالے,2,,,,langues/status,,
+ur-004,{n} sources et références,{n} مصادر اور حوالے,2,,,,langues/status ; langues/mTitle,,
 ur-005,"La biographie du Prophète ﷺ, de sa naissance à sa mort.",نبی ﷺ کی سیرت، ولادت سے وفات تک۔,2,,,,langues/catIntros/sira/1,,
 ur-006,Les récits des prophètes rapportés par Ibn Kathir.,انبیاء کے واقعات جو ابن کثیر نے نقل کیے۔,2,,,,langues/catIntros/anbiya/1,,
 ur-007,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.",اس شعبے کے مصادر اور حوالے یہ ہیں: اصل متون، ان کے حوالے اور ماہرین کے درج شدہ احکام۔ اپنا سوال پوچھنے کے لیے نیچے کا بٹن دبائیں۔,2,,,,langues/catDetailDesc,,

@@ -1,6 +1,6 @@
 ﻿n°,francais,traduction,priorite,defaut_repere_par_ia,etat,remarque,ou,juste ? (oui / non),correction proposée
 en-001,"Il manque environ {n} % des textes, par rapport à une édition de comparaison.","About {n}% of the texts are missing, compared with a comparison edition.",1,exagération de certitude,"corrigé, à confirmer",« édition de comparaison » était rendu par « édition de référence »,assets/livres/textes/manque/part,,
-en-002,{n} sources et références,{n} sources and references,2,,,,langues/status,,
+en-002,{n} sources et références,{n} sources and references,2,,,,langues/status ; langues/mTitle,,
 en-003,"La biographie du Prophète ﷺ, de sa naissance à sa mort.","The biography of the Prophet ﷺ, from his birth to his death.",2,,,,langues/catIntros/sira/1,,
 en-004,Les récits des prophètes rapportés par Ibn Kathir.,The accounts of the prophets as reported by Ibn Kathir.,2,,,,langues/catIntros/anbiya/1,,
 en-005,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","Here are the sources and references for this field: original texts, references and documented rulings by specialists. Click below to ask your question.",2,,,,langues/catDetailDesc,,

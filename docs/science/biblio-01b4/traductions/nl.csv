@@ -1,6 +1,6 @@
 ﻿n°,francais,traduction,priorite,defaut_repere_par_ia,etat,remarque,ou,juste ? (oui / non),correction proposée
 nl-001,"Il manque environ {n} % des textes, par rapport à une édition de comparaison.",Vergeleken met een referentie-uitgave ontbreekt ongeveer {n}% van de teksten.,1,exagération de certitude,à trancher,« édition de comparaison » est rendu par « édition de référence »,assets/livres/textes/manque/part,,
-nl-002,{n} sources et références,{n} bronnen en verwijzingen,2,,,,langues/status,,
+nl-002,{n} sources et références,{n} bronnen en verwijzingen,2,,,,langues/status ; langues/mTitle,,
 nl-003,"La biographie du Prophète ﷺ, de sa naissance à sa mort.","De levensbeschrijving van de Profeet ﷺ, van geboorte tot overlijden.",2,,,,langues/catIntros/sira/1,,
 nl-004,Les récits des prophètes rapportés par Ibn Kathir.,De verhalen van de profeten zoals Ibn Kathir ze overlevert.,2,,,,langues/catIntros/anbiya/1,,
 nl-005,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","Dit zijn de bronnen en verwijzingen van dit domein: oorspronkelijke teksten, vindplaatsen en gedocumenteerde oordelen van specialisten. Tik hieronder om je vraag te stellen.",2,,,,langues/catDetailDesc,,

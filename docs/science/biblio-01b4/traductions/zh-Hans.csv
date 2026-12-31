@@ -1,6 +1,6 @@
 ﻿n°,francais,traduction,priorite,defaut_repere_par_ia,etat,remarque,ou,juste ? (oui / non),correction proposée
 zh-Hans-001,attribution probable,可能的归属,1,maladresse,à trancher,« probable » est rendu par « possible » : plus prudent que le français,assets/livres/textes/avisProbable ; assets/imam/textes/probable,,
-zh-Hans-002,{n} sources et références,{n} 部典籍与参考,2,,,,langues/status,,
+zh-Hans-002,{n} sources et références,{n} 部典籍与参考,2,,,,langues/status ; langues/mTitle,,
 zh-Hans-003,"La biographie du Prophète ﷺ, de sa naissance à sa mort.",先知 ﷺ 从出生到归真的传记。,2,,,,langues/catIntros/sira/1,,
 zh-Hans-004,Les récits des prophètes rapportés par Ibn Kathir.,伊本·凯西尔所记述的众先知事迹。,2,,,,langues/catIntros/anbiya/1,,
 zh-Hans-005,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.",以下是此领域的典籍与参考：原文、出处，以及专家有据可查的评定。点按下方即可提问。,2,,,,langues/catDetailDesc,,

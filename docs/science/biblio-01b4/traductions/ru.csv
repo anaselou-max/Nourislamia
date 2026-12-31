@@ -1,6 +1,6 @@
 ﻿n°,francais,traduction,priorite,defaut_repere_par_ia,etat,remarque,ou,juste ? (oui / non),correction proposée
 ru-001,"Il manque environ {n} % des textes, par rapport à une édition de comparaison.",По сравнению с эталонным изданием не хватает около {n} % текстов.,1,exagération de certitude,à trancher,« édition de comparaison » est rendu par « édition de référence »,assets/livres/textes/manque/part,,
-ru-002,{n} sources et références,Источники и ссылки: {n},2,,,,langues/status,,
+ru-002,{n} sources et références,Источники и ссылки: {n},2,,,,langues/status ; langues/mTitle,,
 ru-003,"La biographie du Prophète ﷺ, de sa naissance à sa mort.",Жизнеописание Пророка ﷺ от рождения до кончины.,2,,,,langues/catIntros/sira/1,,
 ru-004,Les récits des prophètes rapportés par Ibn Kathir.,Рассказы о пророках в передаче Ибн Касира.,2,,,,langues/catIntros/anbiya/1,,
 ru-005,"Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.","Источники и ссылки этого раздела: оригинальные тексты, ссылки на них и документированные заключения специалистов. Чтобы задать вопрос, нажмите кнопку ниже.",2,,,,langues/catDetailDesc,,
