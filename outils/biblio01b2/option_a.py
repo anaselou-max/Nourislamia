@@ -1,5 +1,5 @@
 """Construit l'OPTION A, le correctif minimal, à partir de la version en ligne : seulement ce qui corrige un nom, un degré ou une réserve visible, et ce que l'IA reçoit.
-Laisse de côté : états des livres, fiches scientifiques, « Sources et références », descriptions, réglage d'al-Mukhtasar.
+Et les trois phrases de « consensus » sans source. Laisse de côté : états des livres, fiches scientifiques, « Sources et références », descriptions, réglage d'al-Mukhtasar.
 Usage : git worktree add --detach <dossier> 1174944 && python3 outils/biblio01b2/option_a.py <dossier>. Ne pousse et ne publie rien."""
 import json, pathlib, re, shutil, subprocess, sys
 B = pathlib.Path(__file__).resolve().parents[2]; A = pathlib.Path(sys.argv[1]).resolve(); assert A != B
@@ -23,6 +23,14 @@ def cles(f, L):
     raise SystemExit(f)
 for p in sorted((A / 'assets/livres/textes').glob('*.json')):
     cles(f'assets/livres/textes/{p.name}', ['avisReserve', 'avisProbable', 'avisEcartes', 'avisContraire', 'nonEtabli', 'avecReserve', 'lireReserve', 'arabeSeul', 'consulter']); cles(f'assets/imam/textes/{p.name}', ['reserve', 'degreInconnu', 'probable'])
-shutil.copy(B / 'tests/imam.test.mjs', A / 'tests/imam.test.mjs'); d = (B / 'tests/documentaire.test.mjs').read_text(); i = d.index("test('aucune promesse excessive"); j = d.index('// Anciennes données de l'); (A / 'tests/documentaire.test.mjs').write_text(d[:i] + d[j:])
+shutil.copy(B / 'tests/imam.test.mjs', A / 'tests/imam.test.mjs'); d = (B / 'tests/documentaire.test.mjs').read_text(); i = d.index("test('aucune promesse excessive"); j = d.index("test('aucun accord général"); (A / 'tests/documentaire.test.mjs').write_text(d[:i] + d[j:])
+# Trois phrases qui affirmaient un accord des savants sans source, et rien d'autre dans ces fichiers
+def valeur(f, chemin):
+    a, b = (A / f).read_text(), json.loads((B / f).read_text()); x = json.loads(a)
+    for k in chemin: x, b = x[k], b[k]
+    if x == b: return
+    v = next(e for e in (json.dumps(x, ensure_ascii=False), json.dumps(x)) if a.count(e) == 1); (A / f).write_text(a.replace(v, json.dumps(b, ensure_ascii=False)))
+for p in sorted((A / 'assets/livres/textes').glob('*.json')):
+    valeur(f'langues/{p.name}', ['mDesc']); valeur(f'contenus/{p.name}', ['sources', 'aqida/Al-Aqida at-Tahawiyya', 1]); valeur(f'contenus/fiches/{p.name}', ['Al-Aqida at-Tahawiyya', 5])
 subprocess.run(['node', 'outils/langues/construire.mjs'], cwd=A, check=True, stdout=subprocess.DEVNULL)
 print(subprocess.run(['git', 'status', '--short'], cwd=A, capture_output=True, text=True).stdout.count('\n'), 'fichiers')

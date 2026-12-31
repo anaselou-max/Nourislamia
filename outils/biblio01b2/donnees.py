@@ -30,7 +30,8 @@ def verdict(ref, qui, j, e, constat):
     if coeur(a) != coeur(e): return ('C' if not (coeur(a) & coeur(e)) else 'P'), 'autre mot'
     return ('', '') if a - {'tresfaible'} == e - {'tresfaible'} else ('P', 'mot voisin')
 # Contredits par un second témoin (Dorar, relayé par hdith.com) quand la page ne porte aucun jugement : ibnmajah 3660, « حسن » dans صحيح ابن ماجه, « Daif » dans notre base
-TEMOIN = {('ibnmajah', '3660')}
+# ibnmajah 1852 : la page dit « ضعيف لكن الشطر الأول منه صحيح », Dorar rapporte « صحيح » pour cette première moitié ; un « Daif » seul tromperait
+TEMOIN = {('ibnmajah', '3660'), ('ibnmajah', '1852')}
 if __name__ == '__main__':
     m = collections.Counter()
     for l in csv.DictReader(open(REL, encoding='utf-8-sig')):

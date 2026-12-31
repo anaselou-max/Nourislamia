@@ -9,7 +9,7 @@ const lire = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), J =
 const ALB = 'Al-Albani', ARN = 'Shuaib Al Arnaut', u = J('assets/livres/textes/fr.json'), esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 const bloc = (ref, l, R = {}) => A.bloc(ref, l, { u, esc, deuxPoints: ' : ', reserves: R });
 
-test('tirmidhi 1378 : la page dit صحيح, notre base dit Daif, rien n’est donc écrit sous le nom d’al-Albani', () => { assert.equal(A.statut('tirmidhi:1378', ALB), 'D'); assert.ok(!bloc('tirmidhi:1378', [[ALB, 'Daif']]).includes(ALB)); assert.equal(A.statut('ibnmajah:3660', ALB), 'D', 'contredit par un second témoin'); });
+test('tirmidhi 1378 : la page dit صحيح, notre base dit Daif, rien n’est donc écrit sous le nom d’al-Albani', () => { assert.equal(A.statut('tirmidhi:1378', ALB), 'D'); assert.ok(!bloc('tirmidhi:1378', [[ALB, 'Daif']]).includes(ALB)); for (const k of ['ibnmajah:3660', 'ibnmajah:1852']) assert.equal(A.statut(k, ALB), 'D', 'contredit par un second témoin'); assert.ok(!bloc('ibnmajah:1852', [[ALB, 'Daif'], ['Zubair Ali Zai', 'Daif']]).includes(ALB)); });
 test('une page qui ne porte pas le nom d’al-Albani ne donne jamais une attribution certaine', () => { for (const n of [664, 1671, 2156, 3660]) assert.notEqual(A.statut('ibnmajah:' + n, ALB), 'A', String(n)); });
 test('une attribution probable le dit juste après le nom, avant le degré', () => { const h = bloc('ibnmajah:664', [[ALB, 'Daif']]); assert.ok(h.indexOf(u.avisProbable) > h.indexOf(ALB) && h.indexOf(u.avisProbable) < h.indexOf('Daif'), h); });
 test('un degré à réserve n’est jamais écrit seul : la réserve le touche, et le détail se déplie', () => {
@@ -45,6 +45,10 @@ test('aucune promesse excessive dans les textes communs, dans les 20 langues', (
   assert.deepEqual(Object.keys(MOTS).sort(), [...LANGUES].sort());
   for (const l of LANGUES) { const d = J(`langues/${l}.json`); for (const t of [d.status, d.catDetailDesc, d.hadithsSub, d.hadithsIntro, d.expFooter, d.catIntros.sira[1], d.catIntros.anbiya[1]]) assert.ok(!MOTS[l].test(t), l + ' ' + t); for (const k of ['status', 'hadithsSub']) assert.ok(d[k].includes('{n}'), l + k); }
   const i = lire('index.html'); assert.ok(!/réponses authentiques|82 sources authentiques/.test(i)); assert.ok(!/Sources authentiques/.test(lire('export.js'))); assert.ok(!/plus grand muhaddith/.test(lire('contenus/fr.json') + lire('contenus/fiches/fr.json')));
+});
+test('aucun accord général des savants n’est affirmé sans source : page des sources, al-Aqida at-Tahawiyya, 20 langues', () => {
+  const L = readdirSync(new URL('../assets/livres/textes/', import.meta.url)); assert.equal(L.length, 20);
+  for (const f of L) for (const t of [J('contenus/fiches/' + f)['Al-Aqida at-Tahawiyya'][5], J('langues/' + f).mDesc, J('contenus/' + f).sources['aqida/Al-Aqida at-Tahawiyya'][1]]) assert.ok(!/consens|ijma|ijmak|icm|إجماع|اجماع|সর্বসম্মত|इजमा|makubaliano|公议|公議|единоглас/i.test(t), f + t);
 });
 // Anciennes données de l'appareil
 const vieux = (ref, d) => `Texte.\n\n> \u2067«\u00a0نص\u00a0»\u2069\n\n- **Chaîne :** \u2067حدثنا\u2069\n- **Degré :** ${d}\n- **Référence :** Recueil, n° 1 (sunnah.com/${ref})\n\nSuite.`;
