@@ -129,7 +129,10 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
       for (const k of Object.keys(p.refs)) if (k.startsWith('v|') && !(p.refs[k]?.ref === k.slice(2) && await m.conforme(p.refs[k]))) delete p.refs[k];
       // Les phrases écrites avant la protection : la vue, l'impression, le partage et le minbar montrent une copie contrôlée ; le texte de l'imam n'est pas modifié
       for (const s of D.TOUTES) for (const b of p.corps[s] || []) for (const c of ['x', 'sens']) if (b[c]) { const y = await m.proteger(b[c], p.lang, avis); surs.set(b[c], y.texte); }
-    } catch (e) { for (const k of Object.keys(p.refs || {})) if (k.startsWith('v|')) delete p.refs[k]; }
+    } catch (e) {      // contrôle impossible : rien n'est tenu pour vérifié
+      for (const k of Object.keys(p.refs || {})) if (k.startsWith('v|')) delete p.refs[k];
+      const g = await import('./coran-garde.js').catch(() => null); for (const s of D.TOUTES) for (const b of p.corps[s] || []) for (const c of ['x', 'sens']) if (b[c]) surs.set(b[c], g ? g.secours(b[c], { lang: p.lang, avis: '…' }) : /[\u0600-\u06ff]/.test(b[c]) ? '…' : b[c]);
+    }
     // Prêche ancien, écrit quand les versets fixes étaient autres : leurs textes contrôlés sont redemandés
     if (D.TOUTES.some(s => p.corps[s].length) && D.manquantes(p, p.refs).length) try { Object.assign(p.refs, (await (await appel({ action: 'resoudre', preche: envoi(p) })).json()).refs); } catch (e) {}
     return p;

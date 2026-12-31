@@ -62,6 +62,10 @@ test('l\'explication des savants : retenue avant l\'affichage, et une ancienne e
   assert.equal(await relue(bon, 'fr'), bon); const r = await relue(mauvais, 'fr'); assert.ok(!r.includes(FAUX) && r.includes('"c"') && r.endsWith('{"fin":1}\n'));
 });
 test('une traduction gardée est relue ; ses repères restent', async () => { const a = { t: [`Il a dit ⟦1⟧ puis ﴿${FAUX}﴾`, 'Rien.'], versets: [['x', '1:1']] }, r = await protegee(a, 'fr'); assert.equal(r.t[0], `Il a dit ⟦1⟧ puis ${await avisDe('fr')}`); assert.equal(r.t[1], 'Rien.'); assert.ok(a.t[0].includes(FAUX)); });
+test('ce qui n\'est pas du Coran reste : salutation du Prophète, récit rapporté, vers d\'un poète', async () => {
+  for (const [lang, x] of [['fr', 'La première chose que Jibrîl apporta de la part d\'Allah : à Muhammad ﷺ.'], ['sw', 'Abu Hurayra, Allah amridhie; amesema: Mtume wa Allah - ﷺ - alisema.'], ['fr', 'Dans ce vers de Labîd, le sens est : « puis que la paix soit sur vous deux ».'], ['fr', 'On veut dire par « Au nom d\'Allah » : « Je me lève au nom d\'Allah ».'],
+    ['ur', 'ہمیں عبداللہ نے خبر دی، انہوں نے ابن عباس سے روایت کیا، انہوں نے کہا: رسول اللہ ﷺ لوگوں میں سب سے زیادہ سخی تھے۔']]) assert.equal((await gardien({ lang })).proteger(x).texte, x);
+});
 test('le prêche : phrase par phrase, et le contrôle bloque aussi un verset court altéré', async () => {
   const l = [], L = creerLecteur(new Map([['v|2:153', {}]]), o => l.push(o), (await gardien({ lang: 'fr' })).suivre()); for (const x of ['@intro', 'Allah dit :', '[[2:153]]', 'Ce verset nous parle.', `Allah dit : ${FAUX}`]) L.ligne(x);
   assert.deepEqual(l.map(x => x.b.k), ['texte', 'v', 'texte', 'texte']); assert.ok(!JSON.stringify(l).includes(FAUX) && L.retires === 1);

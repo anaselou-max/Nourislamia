@@ -3,11 +3,11 @@
 // Tout ce qui est écrit ou présenté comme du Coran sans passer par une référence est retiré, même exact : ici, « exact » ne se devine pas.
 // L'écriture simplifiée ci-dessous sert à RECONNAÎTRE un passage. Elle n'est jamais affichée, et ne prouve jamais qu'une voyelle est juste.
 
-// ── LES NEUF SORTES DE CONTENU ── (attribut data-contenu à l'écran ; champ « sorte » ici)
+// ── LES HUIT SORTES DE CONTENU ── (attribut data-contenu à l'écran ; champ « sorte » ici)
 export const SORTES = { coran: 'texte coranique arabe, tiré du corpus protégé', sens: 'traduction du sens, éditeur nommé', tafsir: 'commentaire d’un savant', citation: 'citation du Coran telle que l’écrit un ouvrage', savant: 'parole d’un savant', hadith: 'hadith du recueil contrôlé', question: 'texte écrit par la personne', ia: 'explication écrite par l’IA' };
 
 // ── ÉCRITURE SIMPLIFIÉE, POUR RECONNAÎTRE ──
-const INVISIBLES = '\\u00ad\\u034f\\u061c\\u200b-\\u200f\\u2060-\\u2064\\ufeff', LETTRE = '\\u0620-\\u065f\\u066e-\\u06d3\\u06d5-\\u06dc\\u06df-\\u06ed\\u06fa-\\u06ff\\u0750-\\u077f\\u0870-\\u08ff\\ufb50-\\ufd3d\\ufd50-\\ufdfc\\ufe70-\\ufefc';
+const INVISIBLES = '\\u00ad\\u034f\\u061c\\u200b-\\u200f\\u2060-\\u2064\\ufeff', LETTRE = '\\u0620-\\u065f\\u066e-\\u06d3\\u06d5-\\u06dc\\u06df-\\u06ed\\u06fa-\\u06ff\\u0750-\\u077f\\u0870-\\u08ff\\ufb50-\\ufd3d\\ufd50-\\ufdf9\\ufdfc\\ufe70-\\ufefc';
 const MOT = new RegExp(`[${LETTRE}](?:[${LETTRE}${INVISIBLES}*_]*[${LETTRE}])?`, 'g'), SANS = new RegExp(`[${INVISIBLES}*_]`, 'g'), ARABE = new RegExp(`[${LETTRE}]`);
 const MEMES = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ٲ': 'ا', 'ٳ': 'ا', 'ى': 'ي', 'ی': 'ي', 'ې': 'ي', 'ے': 'ي', 'ک': 'ك', 'ڪ': 'ك', 'ہ': 'ه', 'ھ': 'ه', 'ۃ': 'ه', 'ۀ': 'ه', 'ة': 'ه', 'ە': 'ه' };
 const lie = s => (/[\ufb50-\ufdfc\ufe70-\ufefc]/.test(s) ? s.normalize('NFKC') : s).replace(SANS, '');
@@ -36,9 +36,9 @@ const COURANTES = ['بسم الله الرحمن الرحيم', 'بسم الله
   'على كل شيء قدير', 'في سبيل الله', 'يوم القيامة', 'بإذن الله', 'يا أيها الناس', 'يا أيها الذين آمنوا', 'الذين آمنوا', 'السلام عليكم', 'ذي الجلال والإكرام', 'ذا الجلال والإكرام', 'رحمة الله', 'رحمة الله وبركاته', 'من الشيطان الرجيم', 'في الدنيا والآخرة', 'الدنيا والآخرة', 'السماوات والأرض', 'بالله واليوم الآخر', 'الأمر بالمعروف والنهي عن المنكر', 'أهل الكتاب', 'شهر رمضان', 'صلاة الفجر', 'المسجد الحرام', 'من دون الله', 'إلا بالله', 'من عند الله', 'هو الله'].map(x => x.split(' ').map(squelette).join('')).sort((a, b) => b.length - a.length);
 
 // ── CE QUI ANNONCE UNE PAROLE DU CORAN ──
-const DIEU = "Allah?|Alá|Alah|Dieu|God|Dios|Deus|Gott|Dio|Tanrı|Rabbimiz|Mungu|Mwenyezi|Ubangiji|Аллах\\p{L}*|Всевышн\\p{L}*|Господ\\p{L}*|اللہ|خداوند|خدا|پروردگار|আল্লাহ\\p{M}*|আল্লাহর?|अल्लाह|安拉|真主|Lord|Seigneur|Herr|Heer", LIVRE = "Qur['’ʼ]?[aā]n\\p{L}*|Coran|Cor[aá]n|Corano|Alcor[aã]o|Kur['’]?[aâ]n\\p{L}*|Koran\\p{L}*|Alƙur['’]?ani|Коран\\p{L}*|القرآن|قرآن|القران|কুরআন\\p{M}*\\p{L}*|क़?ुरआन|कुरआन|क़ुरआन|古兰经|古蘭經|可兰经|versets?|verses?|vers[ií]culos?|versett[oi]|ayat|ayet\\p{L}*|аят\\p{L}*|Verse?s?|আয়াত\\p{L}*|आयत\\p{L}*|经文|經文|节|節|الآية|الاية|آیت|آیه";
+const DIEU = "Allah?|Alá|Alah|Dieu|God|Dios|Deus|Gott|Dio|Tanrı|Rabbimiz|Mungu|Mwenyezi|Ubangiji|Аллах\\p{L}*|Всевышн\\p{L}*|Господ\\p{L}*|اللہ|خداوند|خدا|پروردگار|আল্লাহ\\p{M}*|আল্লাহর?|अल्लाह|Lord|Seigneur|Herr|Heer", LIVRE = "Qur['’ʼ]?[aā]n\\p{L}*|Coran|Cor[aá]n|Corano|Alcor[aã]o|Kur['’]?[aâ]n\\p{L}*|Koran\\p{L}*|Alƙur['’]?ani|Коран\\p{L}*|القرآن|قرآن|القران|কুরআন\\p{M}*\\p{L}*|क़?ुरआन|कुरआन|क़ुरआन|古兰经|古蘭經|可兰经|versets?|verses?|vers[ií]culos?|versett[oi]|ayat|ayet\\p{L}*|аят\\p{L}*|Verse?s?|আয়াত\\p{L}*|आयत\\p{L}*|经文|經文|节|節|الآية|الاية|آیت|آیه";
 const PROPHETE = /ﷺ|proph|messag|mensaj|mensag|bote\b|boodschapper|gesandt|rasul|nabi\b|nabii|mtume|manzo|annab|peygamb|пророк|посланник|رسول|النبي|النبی|نبی|পয়গম্বর|নবী|রাসূল|রাসুল|नबी|रसूल|पैग़?म्बर|使者|先知|hadith|hadis|хадис|حديث|حدیث|হাদিস|हदीस|圣训|聖訓/iu;
-const ANNONCE = new RegExp(`(?:${DIEU}|(?<!\\p{L})(?:${LIVRE}))[^.!?。؟۔\\n:：«“„"「『‹﴿{]{0,90}(?:[:：،,-]?\\s*(?=[«“„"「『‹﴿{])|[:：][\\s*_]*)`, 'giu');
+const ANNONCE = new RegExp(`(?:安拉|真主|(?<!\\p{L})(?:${DIEU}|${LIVRE}))[^.!?。؟۔\\n:：«»“”„"「」『』‹›﴿{]{0,90}(?:[:：،,-]?\\s*(?=[«“„"「『‹﴿{])|[:：][\\s*_]*)`, 'giu');
 // « قال تعالى », « قوله تعالى », « ارشادِ باری »… : la parole suit, avec ou sans deux points
 const PAROLE = /(?:(?:قال|يقول|قول|قوله|بقوله|لقوله|كقوله|وقوله|فقال|وقال|ويقول)\s+(?:الله|ربنا|ربكم|المولى|الحق|العزيز|سبحانه|تعالى|تبارك|عز|جل|جلّ|عزّ)|(?:قوله|بقوله|لقوله|كقوله|قال)\s*(?:تعالى|سبحانه|جل|عز)|ارشاد[ِ]?\s*(?:باری|ربانی|خداوندی)|فرمان\s+الہی|الله\s+(?:[^\s:.]+\s+){0,3}(?:يقول|قال|أنزل)(?=[^\n.]{0,40}[:：«“"﴿{])|(?:فرمایا|فرماتا ہے|فرماتے ہیں|می[\u200c ]?فرماید|فرموده|فرمود))(?:\s*(?:و?تعالى|سبحانه|و?تبارك|عز|و?جل|في\s+(?:كتابه|محكم\s+(?:كتابه|تنزيله)|القرآن|سورة\s+\S+)(?:\s+(?:الكريم|العزيز))?|تعالیٰ|ہے|ہیں))*/gu;
 
@@ -135,7 +135,7 @@ export function creerGarde({ textes, comptes }) {
     for (let i = 0; i < t.length; i++) { const o = t[i]; if (!'﴿﴾{'.includes(o) || permis(i, i + 1)) continue; let f = t.slice(i + 1).search(o === '{' ? /\}/ : /[﴿﴾]/); const b = f < 0 ? t.length : i + 1 + f + 1, x = t.slice(i + 1, f < 0 ? b : b - 1); if (o === '{' && !arabe(x)) continue; const exact = cadres && o === '﴿' && f >= 0 && cadreExact(x); if (exact) { const e = /^\{[\w-]+\}/.exec(t.slice(b)); libre.push([i, b + (e ? e[0].length : 0)]); } else retirer(i, b, 'cadre'); i = b - 1; }
     // Une parole annoncée comme venant d'Allah ou du Coran
     const annonces = []; let suite = false;
-    const tc = cacher(t); for (const m of tc.matchAll(ANNONCE)) { const avant = t.slice(Math.max(0, m.index - 30), m.index + m[0].length); if (!PROPHETE.test(avant)) annonces.push([m.index + m[0].length, true]); }
+    const tc = cacher(t); for (const m of tc.matchAll(ANNONCE)) { const avant = t.slice(Math.max(0, m.index - 30), m.index + m[0].length); if (!PROPHETE.test(avant) && !(lang === 'fr' && /^vers(?!\p{L})/iu.test(m[0]))) annonces.push([m.index + m[0].length, true]); }
     for (const m of tc.matchAll(PAROLE)) { if (/رسول|النبي|النبی/.test(t.slice(Math.max(0, m.index - 24), m.index + m[0].length))) continue; const q = /^[^.!?。؟۔\n:：«“"﴿{]{0,60}[:：«“"﴿{]/.exec(t.slice(m.index + m[0].length, m.index + m[0].length + 80)), b = m.index + m[0].length; annonces.push(q && !/[.!?؟۔]/.test(q[0]) ? [b + q[0].length - (/[:：]$/.test(q[0]) ? 0 : 1), true] : [b, false]); }
     if (c.annonce && t.trim()) annonces.push([0, true]);
     const fait = [0, 0], LOIN = 3000;      // un même endroit n'est relu qu'une fois ; une citation annoncée s'arrête au plus à 3 000 signes, ce qui suit est relu comme le reste

@@ -1,0 +1,14 @@
+# MODÈLE NON ACTIF. Pour l'activer, avec l'accord du propriétaire : le copier dans .github/workflows/coran.yml,
+# créer les variables NOUR_CORAN_SCEAU et NOUR_CORAN_SCEAU_CODE, puis rendre « coran » obligatoire sur main.
+name: coran
+on: { pull_request: {}, push: { branches: [main] } }
+permissions: { contents: read }
+jobs:
+  coran:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 outils/coran-protection/controle.py verifier --production
+        env:
+          NOUR_CORAN_SCEAU: ${{ vars.NOUR_CORAN_SCEAU }}
+          NOUR_CORAN_SCEAU_CODE: ${{ vars.NOUR_CORAN_SCEAU_CODE }}

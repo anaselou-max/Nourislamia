@@ -99,6 +99,13 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - `NOUR_SANS=mukhtasar`, éteint : retire al-Mukhtasar à l'IA, droit à confirmer.
 - À décider : mise en ligne de cette branche ; « sources authentiques » ; al-Mukhtasar.
 
+## Protection du Coran
+- CORAN 02 et 03 (31/12/2026, à sa demande, 0 $, **pas en ligne**) : branche `claude/dreamy-planck-zptgz7`. « Le texte coranique original est intouchable » : aucun outil ni IA ne modifie les 31 fichiers ni la police ; tout écart se signale, ne se corrige jamais. Bilans : `docs/science/coran-02/README.md` et `coran-03/README.md`.
+- Une IA ne donne qu'une référence (`[[2:255]]`) ; un verset écrit par elle est retiré, même exact. Tout module où une IA écrit passe par `gardien()` (`api/_coran.js`, règles dans `coran-garde.js`), en dernier.
+- `deployer.py` refuse de publier si le corpus, la police ou une protection diffère de la référence. Après un changement voulu d'une protection : `controle.py figer-code`, dire pourquoi, donner le nouveau sceau. La référence du corpus ne se refait jamais depuis les fichiers courants. Une production demande les deux sceaux, réglés hors du dépôt par le propriétaire.
+- Lot d'essai final (`tests/coran-hostile/`) : figé, ne pas le modifier ; ne jamais publier un texte altéré.
+- À décider : mise en ligne ; copies de la référence chez lui ; protection de `main` et clé Vercel ; CORAN 04 (2 422 passages des livres) ; 52:37 et relecture par un spécialiste ; avis « Passage retiré » écrit par IA en 20 langues.
+
 ## Mémoriser
 - Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.
 - Écouter Al-Husary, réciter avec des mots cachés, réciter de mémoire, enchaîner avec le verset d'avant, se juger. Révisions à 1, 3, 7, 14, 30 puis 60 jours. Ni IA, ni chronomètre, ni points, ni série. L'app n'écoute pas la récitation, et le dit.
