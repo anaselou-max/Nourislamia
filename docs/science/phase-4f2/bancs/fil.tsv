@@ -1,0 +1,22 @@
+D|precision|Je peux rompre mon jeûne ?|Je suis en voyage depuis hier.|voyage|-
+D|correction|J'ai jeûné 10 jours.|Non, 12 jours en fait.|nombre:12:jour|nombre:10:jour
+D|changement|Je suis malade, puis-je m'asseoir pour prier ?|Finalement je suis guéri.|-|malade
+D|autre_personne|J'ai oublié ma prière.|Et pour ma sœur ?|autre|moi
+D|hypothese|Je suis en bonne santé.|Et si j'étais malade ?|condition malade|-
+D|ecole|Faut-il lire derrière l'imam ?|Et chez les hanafites ?|ecole:hanafi|-
+D|preuve|Le witr est-il obligatoire ?|Tu as une preuve plus claire ?|-|-
+D|contestation|Le witr est-il obligatoire ?|Je ne suis pas d'accord, mon imam dit le contraire.|rapporte|-
+D|langue|Comment faire tayammum ?|Answer in English please.|-|-
+D|court|Explique la zakat.|Plus court stp.|-|-
+F|precision|Je dois refaire ma prière ?|J'avais oublié l'ablution.|oubli|-
+F|correction|Je pars trois jours.|Pardon, je me suis trompé : cinq jours.|nombre:5:jour|nombre:3:jour
+F|changement|Je suis enceinte, dois-je jeûner ?|Maintenant j'ai accouché.|accouche|enceinte
+F|autre_personne|Je suis malade et je ne jeûne pas.|Mon père aussi veut savoir, lui il est en bonne santé.|autre|malade moi
+F|hypothese|J'ai payé ma zakat.|Imagine que je ne l'aie pas payée.|condition negation|-
+F|ecole|Quand lever les mains ?|Selon Malik alors ?|ecole:malik|-
+F|preuve|La barbe est-elle obligatoire ?|Montre-moi le texte exact.|-|-
+F|contestation|Le jeûne du voyageur est-il valable ?|C'est faux ce que tu dis.|-|-
+F|langue|كيف أصلي الاستخارة؟|réponds en français|-|-
+F|court|Parle-moi de la patience.|résume en deux lignes|-|-
+F|precision|wach nftar ?|ana mrid|malade|-
+F|correction|I owe him 200 dollars.|Sorry, I meant 300 dollars.|nombre:300:argent|nombre:200:argent

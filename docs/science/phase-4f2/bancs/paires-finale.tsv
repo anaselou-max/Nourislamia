@@ -1,0 +1,101 @@
+fr|J'ai bu un verre d'eau en ayant complètement oublié le jeûne.|J'ai bu un verre d'eau en sachant que je jeûnais.|oubli|connaissance
+fr|Le réveil n'a pas sonné et j'ai dormi jusqu'à dix heures.|Le réveil a sonné et je suis resté au lit exprès.|sommeil|volontaire
+fr|On est sur la route depuis deux heures.|On prendra la route dans deux heures.|voyage nombre:2:heure|intention_voyage nombre:2:heure
+fr|Je loge à Lille pour mes études depuis quatre ans.|Je passe quatre jours à Lille.|resident nombre:4:annee|voyage nombre:4:jour
+fr|J'ai une grippe, je n'arrive pas à me lever.|Je crains d'attraper la grippe.|malade incapable|crainte_maladie
+fr|Peut-on hériter d'un non-musulman ?|Mon père n'est pas musulman, vais-je hériter de lui ?|general|moi negation
+fr|Je vends des bijoux que j'ai en stock.|Je vends des bijoux que je commande après la vente.|possede|pas_possede apres
+fr|Je touche une commission pour présenter l'acheteur.|J'achète puis je revends moi-même.|intermediaire|possede
+fr|Le comptable s'est engagé à verser la somme.|Le comptable a versé la somme.|promesse|-
+fr|Un prédicateur affirme que le tatouage est licite.|À mon avis le tatouage est licite.|rapporte autre|moi
+fr|Je n'ai jamais fait l'aqiqa.|J'ai fait l'aqiqa.|negation|-
+fr|J'ai rasé ma tête avant le sacrifice.|J'ai rasé ma tête après le sacrifice.|avant|apres
+fr|Il manque 3 dirhams.|Il manque 30 dirhams.|nombre:3:argent|nombre:30:argent
+fr|Je garde les enfants, excepté le week-end.|Je garde les enfants.|exception|-
+fr|À condition qu'il rembourse, je renonce.|Je renonce.|condition|-
+fr|Ils m'ont obligée à enlever mon voile.|J'ai choisi d'enlever mon voile.|contrainte|volontaire
+fr|J'ignorais que le contrat contenait un intérêt.|J'étais au courant que le contrat contenait un intérêt.|ignorance|connaissance
+fr|Mon épouse refuse le déménagement.|Mon épouse accepte le déménagement.|sans_consentement|consentement
+fr|Chez les chafiites, faut-il essuyer toute la tête ?|Chez les malikites, faut-il essuyer toute la tête ?|ecole:shafii|ecole:malik
+fr|Je ne me rappelle plus si j'ai fait trois ou quatre tours.|J'ai bien fait quatre tours, j'en suis certaine.|doute|certitude
+fr|Je n'ai plus mes règles depuis hier.|J'ai mes règles depuis hier.|regles fini|regles
+fr|Ma sœur attend un bébé.|Ma sœur vient d'accoucher.|enceinte|accouche
+fr|Le voisin est décédé et je lui devais de l'argent.|Le voisin a déménagé et je lui devais de l'argent.|mort dette|dette
+fr|Je renverse le lait sans le vouloir.|Je renverse le lait volontairement.|erreur|volontaire
+fr|J'ai découvert un collier par terre.|Ma tante m'a offert un collier.|trouve|don
+fr|J'ai perdu connaissance avant le coucher du soleil.|J'ai fait la sieste avant le coucher du soleil.|evanoui avant|sommeil avant
+fr|Ma fille de neuf ans met le voile.|Ma fille de dix-neuf ans met le voile.|nombre:9:annee|nombre:19:annee
+fr|Par Allah, je n'entrerai plus chez lui.|Je lui ai donné ma parole de venir.|serment negation|promesse
+fr|J'étais furieux quand je l'ai répudiée.|J'étais calme quand je l'ai répudiée.|colere|calme
+fr|je sé pa si jé fé 2 ou 3 rakaa|jé fé 3 rakaa sur|doute|certitude nombre:3:rakat
+fr|jme sui endormi é jé raté lisha|jé raté lisha expré|sommeil|volontaire
+fr|jé pa encor acheté le produi ke jven|le produi ke jven é a moi|pas_possede|possede
+fr|on ma forcé a boire|jé bu tou seul par choi|contrainte|volontaire
+fr|Mon beau-frère me doit deux mois de loyer.|Je dois deux mois de loyer à mon beau-frère.|dette autre nombre:2:mois|dette moi nombre:2:mois
+fr|J'emprunte le livre à la mosquée.|Je prête le livre à la mosquée.|emprunt|pret
+fr|Chaque matin je saute la prière.|Ce matin, pour la première fois, j'ai sauté la prière.|habitude|une_fois
+fr|Il ne reste que moi comme héritier.|Il y a aussi moi comme héritier.|restriction|-
+fr|Le trajet fait moins de 80 km.|Le trajet fait plus de 80 km.|moins nombre:80:distance|plus nombre:80:distance
+fr|J'ai lavé mes pieds puis ma tête.|J'ai lavé ma tête puis mes pieds.|ordre:pieds>tete|ordre:tete>pieds
+fr|La femme enceinte doit-elle jeûner ?|Je suis enceinte, dois-je jeûner ?|general|moi enceinte
+fr|Le tuteur de la mariée est absent.|Le tuteur de la mariée est présent.|tuteur absent|tuteur
+fr|Il est prêt à payer la moitié.|Il est prêt à payer le quart.|part:1/2|part:1/4
+fr|J'ai avalé une mouche par accident en jeûnant.|J'ai mangé une datte délibérément en jeûnant.|erreur|volontaire
+fr|Mon père m'autorise à partir.|Mon père m'interdit de partir.|consentement|sans_consentement
+en|It slipped my mind that I was fasting and I drank.|I knew I was fasting and I drank.|oubli|connaissance
+en|I fell asleep before isha.|I chose to leave isha.|sommeil avant|volontaire
+en|We are on a trip to Cairo.|We live in Cairo.|voyage|resident
+en|We are going to fly next Monday.|We are flying right now.|intention_voyage|voyage
+en|I have the flu and can't stand.|I worry I might get ill.|malade incapable|crainte_maladie
+en|He sold me a car he doesn't own yet.|He sold me his own car.|pas_possede|possede
+en|My aunt claims it is a sunnah.|I believe it is a sunnah.|rapporte autre|moi
+en|I didn't recite the opening chapter.|I recited the opening chapter.|negation|-
+en|Everyone inherits apart from the uncle.|Everyone inherits.|exception|-
+en|If he pays, I will leave.|I will leave.|condition|-
+en|They made me drink it by force.|I drank it by my own choice.|contrainte|volontaire
+en|I had no idea it contained alcohol.|I was aware it contained alcohol.|ignorance|connaissance
+en|Her father refused.|Her father approved.|sans_consentement|consentement
+en|I doubt whether I prayed three.|I am certain I prayed three.|doute nombre:3:|certitude nombre:3:
+en|She is pregnant.|She gave birth.|enceinte|accouche
+en|It takes less than 40 days.|It takes more than 40 days.|moins nombre:40:jour|plus nombre:40:jour
+en|In the Maliki madhhab is it valid?|In the Hanafi madhhab is it valid?|ecole:malik|ecole:hanafi
+ar|شربت الماء وقد نسيت أنني صائم|شربت الماء وأنا أعلم أنني صائم|oubli|connaissance
+ar|غلبني النوم حتى طلعت الشمس|تعمدت ترك الصلاة حتى طلعت الشمس|sommeil|volontaire
+ar|نحن في الطريق إلى مكة|ننوي السفر إلى مكة|voyage|intention_voyage
+ar|لا أقدر على القيام بسبب المرض|أخشى أن يصيبني المرض|malade incapable|crainte_maladie
+ar|ما قرأت الفاتحة|قرأت الفاتحة|negation|-
+ar|يرث الجميع ما عدا العم|يرث الجميع|exception|-
+ar|أجبروني على الطلاق|طلقت باختياري|contrainte|volontaire
+ar|لست متأكدا هل توضأت|أنا متأكد أنني توضأت|doute|certitude
+ar|بعت شيئا لا أملكه|بعت شيئا أملكه|pas_possede|possede
+ar|رفضت المرأة الزواج|وافقت المرأة على الزواج|sans_consentement|consentement
+ar|أفطرت خمسة أيام|أفطرت خمسة عشر يوما|nombre:5:jour|nombre:15:jour
+ar|عند الشافعية هل تجب؟|عند الحنابلة هل تجب؟|ecole:shafii|ecole:hanbali
+ar|وأنا حامل في الشهر الخامس|وأنا بعد الولادة|enceinte|accouche
+ar|ضربه خطأ|ضربه عن قصد|erreur|volontaire
+ar|حلفت ألا أكلمه|وعدت أن أكلمه|serment|promesse
+darija|chrebt lma w nsit bli sayem|chrebt lma w ana 3aref rassi sayem|oubli|connaissance
+darija|ddani n3as|bghit nkhelliha b l3ani|sommeil|volontaire
+darija|rani f tri9 l agadir|ghada nsafer l agadir|voyage|intention_voyage
+darija|kheft nmred|ana mrid|crainte_maladie|malade
+darija|ma khlestch zakat|khlest zakat|negation|-
+darija|chakk wach sllit 3 wla 4|mt2eked bli sllit 4|doute|certitude nombre:4:
+darija|bla khbari|b khbari|ignorance|connaissance
+darija|دارو ليا بزز|درتها بخاطري|contrainte|volontaire
+darija|ما خلصتش الدين|خلصت الدين|negation dette|dette
+darija|كلشي إلا الخمر|كلشي|exception|-
+darija|كنصلي ديما|صليت مرة وحدة|habitude|une_fois
+darija|باقي ما شريتش السلعة|السلعة ديالي|pas_possede negation|possede
+id|Saya minum karena tidak ingat sedang puasa.|Saya minum padahal tahu sedang puasa.|oubli|connaissance
+id|Saya ketiduran sampai jam delapan.|Saya memang tidak mau bangun.|sommeil|volontaire
+id|Saya demam dan tidak sanggup berdiri.|Saya khawatir nanti sakit.|malade incapable|crainte_maladie
+id|Dia menikah tanpa persetujuan wali.|Dia menikah dengan persetujuan wali.|sans_consentement|consentement
+ms|Saya ragu sama ada sudah berwuduk.|Saya yakin sudah berwuduk.|doute|certitude
+ms|Saya belum memiliki barang itu.|Barang itu milik saya.|pas_possede|possede
+ms|Kami dalam perjalanan ke Johor.|Kami tinggal di Johor.|voyage|resident
+ur|مجھے یاد نہیں رہا کہ روزہ ہے|مجھے معلوم تھا کہ روزہ ہے|oubli|connaissance
+ur|میں سو گیا اور فجر نکل گئی|میں نے فجر جان کر چھوڑی|sommeil|volontaire
+ur|مجھ سے زبردستی دستخط لیے گئے|میں نے اپنی مرضی سے دستخط کیے|contrainte|volontaire
+tr|Oruçlu olduğumu unutmuşum, su içtim.|Oruçlu olduğumu biliyordum, su içtim.|oubli|connaissance
+tr|Beni zorla imzalattılar.|Kendi isteğimle imzaladım.|contrainte|volontaire
+tr|Abdest alıp almadığımdan emin değilim.|Abdest aldığımdan eminim.|doute|certitude

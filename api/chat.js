@@ -13,7 +13,7 @@ import { analyser, decouper, retirer, publier, reporter, verifier } from './_ver
 import { controleTraduction, nonAffichees, registre } from './_integrite.js';
 import { sujetSensible, blocSensible, orienter } from './_sensible.js';
 import { phase2, planifie, planComplet, fondue, planSimple, niveauDe, NIVEAUX } from './_niveaux.js';
-import { controle4c, contexteCible, selection4d, audit4d4, coran4f1 } from './_version.js';
+import { controle4c, contexteCible, selection4d, audit4d4, coran4f1, urgence4f2 } from './_version.js';
 import { commentaires, trieur } from './_selection.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000, DELAI = 240000;
@@ -105,7 +105,8 @@ export async function repondre({ messages, lang, rubrique, req, signal, s, dire,
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   let lang = 'fr';
-  const refuser = async (statut, code) => res.status(statut).json({ error: { type: code, message: await message(lang, code) } });
+  let refuser = async (statut, code) => res.status(statut).json({ error: { type: code, message: await message(lang, code) } });
+  const seule = t => { res.status(200); res.setHeader('Content-Type', 'text/event-stream; charset=utf-8'); for (const e of [{ type: 'content_block_delta', delta: { type: 'text_delta', text: t } }, { type: 'message_delta', delta: { stop_reason: 'end_turn' }, usage: { output_tokens: 0 } }]) res.write(`data: ${JSON.stringify(e)}\n\n`); return res.end(); };
 
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return refuser(405, 'forme'); }
   if (!origineAdmise(req)) return refuser(403, 'origine');
@@ -122,6 +123,15 @@ export default async function handler(req, res) {
   if (process.env.VERCEL_ENV === 'preview' && body?.mode === 'audit' && body.essai > 0 && process.env.ANTHROPIC_API_KEY) { const R = await import('./_auditeur4e.js'); try { R.verifierEntree(body.entree); } catch (e) { return refuser(400, 'forme'); } return mesurer({ mode: 'audit', langue: lang }, async s => { s.plafond = Math.min(1, +body.essai); const rendu = o => res.status(200).json({ ...o, engage: s.engage(), appels: s.appels }); try { const fiches = await R.lireIA(body.entree, AbortSignal.timeout(150000)); await s.finir('audit'); return rendu({ fiches }); } catch (e) { await s.finir('panne'); return rendu({ faute: e.message }); } }); }
   const { messages, erreur } = controler(body);
   if (erreur) return refuser(erreur === 'long' ? 413 : 400, erreur);
+
+  // Un danger passe avant tout le reste (4F.2, éteint sans NOUR_URGENCE) : ni clé, ni compte, ni limite, ni IA ne peuvent retenir ce message. Rien n'est compté, rien n'est écrit au journal.
+  let alerte = '';
+  if (urgence4f2() && body.mode === 'chat') try {
+    const G = await import('./_urgence.js'), u = G.urgence(messages.at(-1).content);
+    if (u.niveau) { alerte = await G.messageUrgence(u, lang); if (u.niveau === 'immediat') return seule(alerte); }
+  } catch (e) { console.error('[chat] urgence', e.message); }
+  // Une situation préoccupante garde son message même si la réponse habituelle est refusée
+  if (alerte) refuser = () => seule(alerte);
 
   const KEY = process.env.ANTHROPIC_API_KEY;
   if (!KEY) { console.error('[chat] ANTHROPIC_API_KEY absente'); return refuser(500, 'panne'); }
@@ -152,7 +162,7 @@ export default async function handler(req, res) {
       const etapes = body.etapes === 1; if (etapes) souffle = setInterval(() => { if (res.headersSent) res.write(': \n\n'); }, 15000);      // le réseau d'un téléphone coupe une attente muette
       const r = await repondre({ messages, lang, rubrique: body.rubrique || '', req, signal, s, planFixe: s.plafond && body.plan || null, dire: etape => { if (etapes) ecrire({ type: 'nour_etape', etape }); } });
       clearInterval(souffle); const t = s.total(); ecrire({ type: 'message_start', message: { usage: { input_tokens: t.entree + t.cache + t.ecriture } } });
-      dire(r.texte); ecrire({ type: 'nour_preuves', ...r.preuves });      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
+      dire((alerte ? alerte + '\n\n---\n\n' : '') + r.texte); ecrire({ type: 'nour_preuves', ...r.preuves });      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
       if (s.plafond) ecrire({ type: 'nour_essai', ...s.trace, engage: s.engage(), appels: s.appels, etapes: s.etapes });
       ecrire({ type: 'message_delta', delta: { stop_reason: 'end_turn' }, usage: { output_tokens: t.sortie } }); await s.finir(r.controle.abstention ? 'abstention' : 'reponse'); return res.end();
     }
@@ -183,7 +193,7 @@ export default async function handler(req, res) {
     // Une réponse non contrôlée n'est jamais montrée. La question est rendue ; si la réponse a été écrite, elle reste comptée dans le total du service
     if (actif && (question || !envoye)) await rendre(s.appels.some(a => a.role !== 'analyse' && a.usd) ? liste.filter(r => r.nom !== 'total') : liste);
     await s.finir(code);
-    if (envoye) { if (question) ecrire({ type: 'nour_erreur', message: await message(lang, code) }); return res.end(); }
+    if (envoye) { if (alerte) { dire(alerte); ecrire({ type: 'message_delta', delta: { stop_reason: 'end_turn' }, usage: { output_tokens: 0 } }); } else if (question) ecrire({ type: 'nour_erreur', message: await message(lang, code) }); return res.end(); }
     return refuser(e.statut ? 503 : 502, code);
   } });
 }

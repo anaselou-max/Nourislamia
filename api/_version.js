@@ -25,3 +25,6 @@ export const preuves4d4 = () => hors() && process.env.NOUR_PREUVES === '1';
 export const audit4d4 = () => (hors() && ['local', 'ia'].includes(process.env.NOUR_AUDIT) ? process.env.NOUR_AUDIT : '');
 // Phase IA 4F.1, éteint partout. NOUR_CORAN=1 : le mushaf est cherché directement, les citations du lecteur sont comparées au texte, et un dossier coranique à part est remis à l'IA (_coran.js). Sans ce réglage, rien ne change.
 export const coran4f1 = () => hors() && process.env.NOUR_CORAN === '1';
+// Phase IA 4F.2, éteint partout, chaque pièce à part. NOUR_URGENCE=1 : un danger est vu avant le compte, la limite et l'IA (_urgence.js). NOUR_COMPRENDRE=1 : la fiche de compréhension et le plan par discipline (_comprehension.js, _plan4f2.js).
+export const urgence4f2 = () => hors() && process.env.NOUR_URGENCE === '1';
+export const comprendre4f2 = () => hors() && process.env.NOUR_COMPRENDRE === '1';

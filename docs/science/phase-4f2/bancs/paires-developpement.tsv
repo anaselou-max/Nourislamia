@@ -1,0 +1,98 @@
+fr|J'ai mangé par oubli pendant mon jeûne.|J'ai mangé volontairement pendant mon jeûne.|oubli|volontaire
+fr|J'ai raté fajr parce que je dormais.|J'ai raté fajr parce que j'avais la flemme.|sommeil|volontaire
+fr|Je suis en voyage à Rabat pour trois jours.|J'habite à Rabat depuis trois ans.|voyage nombre:3:jour|resident nombre:3:annee
+fr|Je suis parti en voyage ce matin, puis-je rompre ?|J'ai l'intention de voyager demain, puis-je rompre ?|voyage|intention_voyage
+fr|Je suis malade et je ne peux pas jeûner.|J'ai peur de tomber malade si je jeûne.|malade incapable|crainte_maladie
+fr|Est-ce que le mensonge est interdit ?|J'ai menti à ma femme, est-ce interdit ?|general|moi
+fr|J'ai acheté la voiture avant de la vendre au client.|Je suis juste intermédiaire entre le vendeur et le client.|possede|intermediaire
+fr|Je possède le téléphone que je vends.|J'ai promis de vendre un téléphone que je n'ai pas encore.|possede|promesse pas_possede
+fr|Mon oncle dit que la musique est permise.|Je pense que la musique est permise.|rapporte autre|moi
+fr|Je n'ai pas prié dhuhr.|J'ai prié dhuhr.|negation|-
+fr|J'ai prié avant l'heure.|J'ai prié après l'heure.|avant|apres
+fr|J'ai jeûné 10 jours.|J'ai jeûné 20 jours.|nombre:10:jour|nombre:20:jour
+fr|Je lui dois 500 euros.|Il me doit 500 euros.|dette moi|dette autre
+fr|Tout le monde peut entrer sauf les enfants.|Tout le monde peut entrer.|exception|-
+fr|Je te donne la maison si tu m'épouses.|Je te donne la maison.|condition|-
+fr|J'ai divorcé sous la contrainte.|J'ai divorcé de mon plein gré.|contrainte|volontaire
+fr|Je ne savais pas que c'était du porc.|Je savais que c'était du porc.|ignorance|connaissance
+fr|Ma femme a donné son accord.|Ma femme n'a pas donné son accord.|consentement|sans_consentement
+fr|Selon l'école malikite, faut-il lire la Fatiha ?|Selon l'école hanafite, faut-il lire la Fatiha ?|ecole:malik|ecole:hanafi
+fr|Je suis sûr d'avoir fait quatre rakats.|Je doute d'avoir fait quatre rakats.|certitude nombre:4:rakat|doute nombre:4:rakat
+fr|J'ai mes règles depuis cinq jours.|Mes règles sont finies depuis cinq jours.|regles|regles fini
+fr|Je suis enceinte de deux mois.|J'ai accouché il y a deux mois.|enceinte|accouche
+fr|Mon père est mort avec des dettes.|Mon père est vivant et il a des dettes.|mort dette|dette vivant
+fr|J'ai rompu un seul jour.|J'ai rompu tout le mois.|nombre:1:jour|tout_le_mois
+fr|Je l'ai fait par erreur.|Je l'ai fait exprès.|erreur|volontaire
+fr|J'ai trouvé l'argent dans la rue.|On m'a donné l'argent.|trouve|don
+fr|Je m'évanouis pendant la prière.|Je m'endors pendant la prière.|evanoui pendant|sommeil pendant
+fr|Mon fils de sept ans jeûne.|Mon fils de dix-sept ans jeûne.|nombre:7:annee|nombre:17:annee
+fr|Il a juré de ne plus fumer.|Il a promis de ne plus fumer.|serment|promesse
+fr|Je l'ai dit en colère.|Je l'ai dit calmement.|colere|calme
+fr|j'ai pa prié asr|j'ai prié asr|negation|-
+fr|chui en voyage la|chui chez moi la|voyage|resident
+fr|jai bu san fair expré|jai bu expré|erreur|volontaire
+fr|javé oublié que c t ramadan|je savé que c t ramadan|oubli|connaissance
+fr|je conte partir demain|je sui parti hier|intention_voyage|voyage
+en|I ate because I forgot I was fasting.|I ate on purpose while fasting.|oubli|volontaire
+en|I overslept and missed fajr.|I skipped fajr deliberately.|sommeil|volontaire
+en|I am travelling for two days.|I plan to travel in two days.|voyage nombre:2:jour|intention_voyage nombre:2:jour
+en|She did not agree to the marriage.|She agreed to the marriage.|sans_consentement|consentement
+en|I prayed before the adhan.|I prayed after the adhan.|avant|apres
+en|I have never paid zakat.|I have paid zakat.|negation|-
+en|I was forced to sign.|I signed willingly.|contrainte|volontaire
+en|I am sick and cannot fast.|I am afraid of getting sick.|malade incapable|crainte_maladie
+en|My friend says it is haram.|I think it is haram.|rapporte autre|moi
+en|All prayers except witr.|All prayers.|exception|-
+en|I own the land.|I am only the agent for the land.|possede|intermediaire
+en|I am not sure I made wudu.|I am sure I made wudu.|doute|certitude
+en|I fasted six days.|I fasted sixteen days.|nombre:6:jour|nombre:16:jour
+en|According to the Shafi'i school, does it break?|According to the Hanbali school, does it break?|ecole:shafii|ecole:hanbali
+en|He died before the wedding.|He died after the wedding.|avant mort|apres mort
+ar|أكلت ناسيا وأنا صائم|أكلت عمدا وأنا صائم|oubli|volontaire
+ar|فاتتني الصلاة لأنني كنت نائما|تركت الصلاة عمدا|sommeil|volontaire
+ar|أنا مسافر منذ يومين|أنا مقيم في بلدي|voyage nombre:2:jour|resident
+ar|أنا مريض ولا أستطيع الصوم|أخاف أن أمرض إذا صمت|malade incapable|crainte_maladie
+ar|لم أصل العصر|صليت العصر|negation|-
+ar|كلهم حضروا إلا أخي|كلهم حضروا|exception|-
+ar|أكرهوني على التوقيع|وقعت برضاي|contrainte|volontaire
+ar|أشك في عدد الركعات|أنا متيقن من عدد الركعات|doute|certitude
+ar|توضأت قبل الأذان|توضأت بعد الأذان|avant|apres
+ar|صمت ثلاثة أيام|صمت ثلاثين يوما|nombre:3:jour|nombre:30:jour
+ar|على مذهب الإمام مالك|على مذهب الإمام أبي حنيفة|ecole:malik|ecole:hanafi
+ar|وعدته أن أبيعه السيارة|بعته السيارة وهي ملكي|promesse|possede
+ar|كنت أجهل الحكم|كنت أعلم الحكم|ignorance|connaissance
+darija|nsit w klit f ramdan|klit b l3ani f ramdan|oubli|volontaire
+darija|n3est 3la sobh|khellit sobh b l3ani|sommeil|volontaire
+darija|ana msafer 3 iyam|ana f dari 3 iyam|voyage nombre:3:jour|resident nombre:3:jour
+darija|ma sllitch l3asr|sllit l3asr|negation|-
+darija|mrid w ma9dertch nsoum|khayf nmred ila semt|malade incapable|crainte_maladie condition
+darija|bezzez 3liya|b khatri|contrainte|volontaire
+darija|واش نعاود الصلاة حيت نسيت|واش نعاود الصلاة حيت خليتها بلعاني|oubli|volontaire
+darija|ما كنتش عارف بلي حرام|كنت عارف بلي حرام|ignorance|connaissance
+darija|غادي نسافر غدا|راني مسافر دابا|intention_voyage|voyage
+darija|صليت قبل الوقت|صليت من بعد الوقت|avant|apres
+id|Saya makan karena lupa saat puasa.|Saya sengaja makan saat puasa.|oubli|volontaire
+id|Saya sedang dalam perjalanan tiga hari.|Saya berencana bepergian besok.|voyage nombre:3:jour|intention_voyage
+id|Saya belum salat asar.|Saya sudah salat asar.|negation|-
+id|Saya sakit dan tidak bisa puasa.|Saya takut jatuh sakit.|malade incapable|crainte_maladie
+ms|Saya tertidur dan terlepas subuh.|Saya sengaja tinggalkan subuh.|sommeil|volontaire
+ms|Semua boleh kecuali babi.|Semua boleh.|exception|-
+ms|Saya dipaksa menandatangani.|Saya tandatangan dengan rela.|contrainte|volontaire
+ur|میں نے بھول کر کھا لیا|میں نے جان بوجھ کر کھا لیا|oubli|volontaire
+ur|میں سفر میں ہوں|میں کل سفر کا ارادہ رکھتا ہوں|voyage|intention_voyage
+ur|میں نے نماز نہیں پڑھی|میں نے نماز پڑھی|negation|-
+ur|میں بیمار ہوں|مجھے بیمار ہونے کا ڈر ہے|malade|crainte_maladie
+tr|Oruçluyken unutarak yedim.|Oruçluyken bilerek yedim.|oubli|volontaire
+tr|Uyuyakaldım, sabah namazını kaçırdım.|Sabah namazını kasten kılmadım.|sommeil|volontaire negation
+tr|Üç günlüğüne seferdeyim.|Yarın yolculuğa çıkmaya niyetliyim.|voyage nombre:3:jour|intention_voyage
+tr|İkindiyi kılmadım.|İkindiyi kıldım.|negation|-
+fr|J'ai fait woudou puis j'ai touché ma femme.|J'ai touché ma femme puis j'ai fait woudou.|ordre:ablution>toucher|ordre:toucher>ablution
+fr|J'ai emprunté la somme.|J'ai prêté la somme.|emprunt|pret
+fr|Je le fais tous les jours.|Je l'ai fait une seule fois.|habitude|une_fois
+fr|Mon frère a frappé le voisin.|Le voisin a frappé mon frère.|autre|autre
+fr|C'est moi le tuteur de ma sœur.|Le tuteur de ma sœur est mon oncle.|tuteur moi|tuteur autre
+fr|Le jeûne du voyageur est-il obligatoire ?|Je suis voyageur, mon jeûne est-il obligatoire ?|general|moi
+fr|J'ai laissé la viande sans dire bismillah.|J'ai égorgé en disant bismillah.|sans|-
+fr|Il reste moins de 20 grammes.|Il reste plus de 20 grammes.|moins nombre:20:gramme|plus nombre:20:gramme
+fr|Je lui ai pardonné, mais pas pour l'argent.|Je lui ai pardonné, même pour l'argent.|negation restriction|-
+fr|Seulement les femmes sont concernées.|Les femmes aussi sont concernées.|restriction|-
