@@ -3,7 +3,7 @@
 *Écrit par une IA, mesuré par programme. Aucune personne qualifiée n'a relu. Rien n'est en ligne.*
 
 ## La fiche
-`api/_comprehension.js`, sans IA : demande, faits dits, inconnus, école nommée, affirmation à vérifier, sous-questions, clarification. `api/_marques.js` : 40 faits qui changent une réponse, sous la même étiquette dans toutes les langues (oubli, sommeil, voyage prévu, contrainte, nombre, négation…). Une marque dit ce qui est écrit, jamais une règle.
+`api/_comprehension.js`, sans IA : demande, faits dits, inconnus, école nommée, affirmation à vérifier, sous-questions, clarification. `api/_marques.js` : une quarantaine de faits qui changent une réponse, sous la même étiquette dans toutes les langues (oubli, sommeil, voyage prévu, contrainte, nombre, négation…). Une marque dit ce qui est écrit, jamais une règle.
 
 Dans le plan de l'IA, les mêmes faits sont choisis dans une liste fermée. Le programme compare et **remet** ce que le plan a oublié.
 
@@ -24,8 +24,8 @@ Dans le plan de l'IA, les mêmes faits sont choisis dans une liste fermée. Le p
 
 ## Avec la vraie IA, sur douze questions
 - Reformulations relues une à une : aucune négation, aucun nombre, aucune condition perdus.
-- Disciplines justes 12/12. Clarification dite « indispensable » : aucune, à raison. Cinq « utiles », portant sur ce qui change la réponse.
-- Français très fautif, darija latine, darija arabe et question en trois langues : compris. **Cinq questions seulement** : cela ne prouve pas que la darija est comprise en général.
+- Disciplines justes 12/12. Clarification dite « indispensable » : aucune, à raison. Quatre « utiles », portant sur ce qui change la réponse.
+- Français très fautif, darija latine, darija arabe et question en trois langues : compris. **Quatre questions seulement** : cela ne prouve pas que la darija est comprise en général.
 - Défaut : tutoiement et vouvoiement mêlés dans les clarifications.
 
 ## Contrôle de la reformulation
