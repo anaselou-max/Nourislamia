@@ -29,7 +29,7 @@
   "verset": "Qur'ani {v}",
   "sahih": "Hadithi sahihi",
   "hasan": "Hadithi hasan",
-  "selon": "{d}, kwa mujibu wa {p}",
+  "selon": "{d}, kwa mujibu wa {p}", "sansJuge": "{d}, kwa mujibu wa chanzo chetu cha kidijitali. Aliyetoa hukumu hii hajabainishwa.",
   "traduit": "Maana imetafsiriwa kutoka Kiarabu kwa ajili ya Nour Islamia. Matini ya Kiarabu ndiyo rejea.",
   "traduction": "Tafsiri ya maana: {t}.",
   "ouvrir": "Hakiki kwenye sunnah.com",
@@ -60,8 +60,7 @@
   "ibnmajah": "Ibn Majah"
  },
  "juges": {
-  "Al-Albani": "Al-Albani",
-  "Darussalam": "toleo la Darussalam"
+  "Al-Albani": "Al-Albani"
  },
  "compteurs": {
   "tours": [

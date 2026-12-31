@@ -536,7 +536,7 @@ export async function ouvrirRites({ langue: choisie = 'fr', L, entree }) {
   }
   function source(cles) {
     const l = cles.split(','), h = src.hadiths[l[0]], pied = h
-      ? `<p class="hj-degre">${esc(h.p ? dire(u.selon, { d: u[h.d], p: t.juges[h.p] }) : u.sahih)}</p><a class="cr-clair" href="https://sunnah.com/${h.r}:${h.u || h.n}" target="_blank" rel="noopener">${ICONES.lien}<span>${esc(u.ouvrir)}</span></a><button type="button" class="lire-livre" data-action="lireLivre" data-arg="${h.r}/${h.u || h.n}">${esc(L.livre.lire)}</button><p class="cr-credit">${esc(u.traduit)}</p>`
+      ? `<p class="hj-degre">${esc(h.p ? dire(u.selon, { d: u[h.d], p: t.juges[h.p] }) : h.d ? dire(u.sansJuge, { d: u[h.d] }) : u.sahih)}</p><a class="cr-clair" href="https://sunnah.com/${h.r}:${h.u || h.n}" target="_blank" rel="noopener">${ICONES.lien}<span>${esc(u.ouvrir)}</span></a><button type="button" class="lire-livre" data-action="lireLivre" data-arg="${h.r}/${h.u || h.n}">${esc(L.livre.lire)}</button><p class="cr-credit">${esc(u.traduit)}</p>`
       : src.traducteurs[langue] ? `<p class="cr-credit">${esc(dire(u.traduction, { t: src.traducteurs[langue] }))}</p>` : '';
     if (!h) policeCoran(); return [reference(l[0]), `<div class="hj-extraits">${l.map(extrait).join('<hr>')}</div>${pied}`];
   }

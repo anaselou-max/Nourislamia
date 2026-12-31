@@ -29,7 +29,7 @@
   "verset": "Kur'an {v}",
   "sahih": "Sahih hadis",
   "hasan": "Hasen hadis",
-  "selon": "{d}, değerlendirme: {p}",
+  "selon": "{d}, değerlendirme: {p}", "sansJuge": "{d}, dijital kaynağımıza göre. Bu hükmü kimin verdiği belirlenmemiştir.",
   "traduit": "Anlam, Arapçadan Nour Islamia için çevrilmiştir. Esas olan Arapça metindir.",
   "traduction": "Meal: {t}.",
   "ouvrir": "sunnah.com'da kontrol edin",
@@ -60,8 +60,7 @@
   "ibnmajah": "İbn Mâce"
  },
  "juges": {
-  "Al-Albani": "el-Elbânî",
-  "Darussalam": "Dârüsselâm baskısı"
+  "Al-Albani": "el-Elbânî"
  },
  "compteurs": {
   "tours": [

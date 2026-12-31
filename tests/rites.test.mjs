@@ -39,7 +39,7 @@ test('huit étapes pour la Omra, neuf pour le Hajj ; chaque geste a au moins une
 test('chaque hadith a son recueil, son degré et son sens', () => {
   for (const [k, h] of Object.entries(src.hadiths)) {
     assert.ok(T.fr.livres[h.r] && /^\d+$/.test(h.n), k); assert.ok(/[\u064b-\u0652]/.test(h.ar), k + ' : texte sans signes');
-    if (/bukhari|muslim/.test(h.r)) assert.equal(h.d, undefined, k); else assert.ok(['sahih', 'hasan'].includes(h.d) && T.fr.juges[h.p], k + ' : degré');
+    if (/bukhari|muslim/.test(h.r)) assert.equal(h.d, undefined, k); else assert.ok(['sahih', 'hasan'].includes(h.d) && (T.fr.juges[h.p] || (!h.p && T.fr.ui.sansJuge)), k + ' : degré');
   }
   for (const l of LANGUES.filter(l => l !== 'ar')) assert.deepEqual(Object.keys(T[l].sens).sort(), Object.keys(src.hadiths).sort(), l);
   // Ces textes arabes sont découpés par outils/rites/extraire.py. S'ils changent, relire les nouveaux avant de changer cette empreinte.

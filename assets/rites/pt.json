@@ -5,7 +5,7 @@
   "suivante": "Próxima etapa", "precedente": "Etapa anterior", "terminer": "Terminar", "masquer": "Ocultar", "retour": "Voltar", "taille": "Ampliar ou reduzir",
   "ou": "Onde", "quand": "Quando", "fais": "O que você faz", "evite": "O que você evita", "dis": "O que você diz", "savoir": "Bom saber", "lequel": "Qual é o seu miqat?",
   "avis": "Opinião dos sábios", "pratique": "Conselho prático", "voir": "Rever “{t}”",
-  "source": "A fonte", "sens": "O sentido", "hadith": "{l} {n}", "verset": "Alcorão {v}", "sahih": "Hadith autêntico", "hasan": "Hadith bom", "selon": "{d}, segundo {p}",
+  "source": "A fonte", "sens": "O sentido", "hadith": "{l} {n}", "verset": "Alcorão {v}", "sahih": "Hadith autêntico", "hasan": "Hadith bom", "selon": "{d}, segundo {p}", "sansJuge": "{d}, segundo nossa fonte digital. O autor deste julgamento não está estabelecido.",
   "traduit": "Sentido traduzido do árabe para o Nour Islamia. O texto árabe é o que vale.", "traduction": "Tradução do sentido: {t}.", "ouvrir": "Conferir em sunnah.com",
   "tour": "Gire a maquete com o dedo", "echelle": "Imagens ilustrativas, sem escala", "maquette": "Maquete em relevo dos lugares sagrados",
   "annuler": "Desfazer", "recommencer": "Recomeçar", "sur": "{n} de 7",
@@ -14,7 +14,7 @@
   "methode": ["Cada gesto mostra a sua fonte: um versículo do Alcorão ou um hadith. Toque nela para ler o texto árabe e o seu sentido.", "Os hadiths vêm de Bukhari e de Muslim, e de outras quatro coletâneas quando um sábio do hadith os julgou autênticos ou bons.", "O que não se apoia em um texto direto está indicado: “Opinião dos sábios” ou “Conselho prático”.", "Para o seu caso particular, pergunte a um sábio."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },
-"juges": { "Al-Albani": "Al-Albani", "Darussalam": "a edição Darussalam" },
+"juges": { "Al-Albani": "Al-Albani" },
 "compteurs": {
   "tours": ["Suas sete voltas", "Volta terminada", "Sete voltas: o seu tawaf está completo."],
   "say": ["Seus sete percursos", "Percurso terminado", "Sete percursos: o seu sa'y está completo."],

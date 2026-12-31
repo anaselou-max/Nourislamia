@@ -29,7 +29,7 @@
   "verset": "Corano {v}",
   "sahih": "Hadith autentico (sahih)",
   "hasan": "Hadith buono (hasan)",
-  "selon": "{d}, secondo {p}",
+  "selon": "{d}, secondo {p}", "sansJuge": "{d}, secondo la nostra fonte digitale. L’autore di questo giudizio non è accertato.",
   "traduit": "Significato tradotto dall'arabo per Nour Islamia. Il testo arabo resta il riferimento.",
   "traduction": "Traduzione del significato: {t}.",
   "ouvrir": "Verifica su sunnah.com",
@@ -60,8 +60,7 @@
   "ibnmajah": "Ibn Majah"
  },
  "juges": {
-  "Al-Albani": "al-Albani",
-  "Darussalam": "l'edizione Darussalam"
+  "Al-Albani": "al-Albani"
  },
  "compteurs": {
   "tours": [

@@ -29,7 +29,7 @@
   "verset": "古蘭經 {v}",
   "sahih": "健全聖訓（sahih）",
   "hasan": "良好聖訓（hasan）",
-  "selon": "{d}，據{p}",
+  "selon": "{d}，據{p}", "sansJuge": "{d}，據我們的電子資料。作出此評定的人尚未確定。",
   "traduit": "大意由阿拉伯文譯出，專為 Nour Islamia 翻譯。以阿拉伯文原文為準。",
   "traduction": "經文大意譯本：{t}。",
   "ouvrir": "在 sunnah.com 上核對",
@@ -60,8 +60,7 @@
   "ibnmajah": "伊本·馬哲"
  },
  "juges": {
-  "Al-Albani": "艾勒巴尼",
-  "Darussalam": "達魯薩蘭版"
+  "Al-Albani": "艾勒巴尼"
  },
  "compteurs": {
   "tours": [

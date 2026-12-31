@@ -29,7 +29,7 @@
   "verset": "Alƙur'ani {v}",
   "sahih": "Hadisi ingantacce",
   "hasan": "Hadisi hasan",
-  "selon": "{d}, a cewar {p}",
+  "selon": "{d}, a cewar {p}", "sansJuge": "{d}, bisa ga madogararmu ta dijital. Ba a san wanda ya ba da wannan hukunci ba.",
   "traduit": "An fassara ma'anar daga Larabci domin Nour Islamia. Rubutun Larabci shi ne abin dogaro.",
   "traduction": "Fassarar ma'ana: {t}.",
   "ouvrir": "Tabbatar a sunnah.com",
@@ -60,8 +60,7 @@
   "ibnmajah": "Ibn Majah"
  },
  "juges": {
-  "Al-Albani": "Al-Albani",
-  "Darussalam": "bugun Darussalam"
+  "Al-Albani": "Al-Albani"
  },
  "compteurs": {
   "tours": [

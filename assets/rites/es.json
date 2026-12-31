@@ -5,7 +5,7 @@
   "suivante": "Paso siguiente", "precedente": "Paso anterior", "terminer": "Terminar", "masquer": "Ocultar", "retour": "Volver", "taille": "Ampliar o reducir",
   "ou": "Dónde", "quand": "Cuándo", "fais": "Lo que haces", "evite": "Lo que evitas", "dis": "Lo que dices", "savoir": "Conviene saber", "lequel": "¿Cuál es tu miqat?",
   "avis": "Opinión de los sabios", "pratique": "Consejo práctico", "voir": "Repasar «{t}»",
-  "source": "La fuente", "sens": "El sentido", "hadith": "{l} {n}", "verset": "Corán {v}", "sahih": "Hadiz auténtico", "hasan": "Hadiz bueno", "selon": "{d}, según {p}",
+  "source": "La fuente", "sens": "El sentido", "hadith": "{l} {n}", "verset": "Corán {v}", "sahih": "Hadiz auténtico", "hasan": "Hadiz bueno", "selon": "{d}, según {p}", "sansJuge": "{d}, según nuestra fuente digital. No está establecido quién emitió este juicio.",
   "traduit": "Sentido traducido del árabe para Nour Islamia. El texto árabe es el que vale.", "traduction": "Traducción del sentido: {t}.", "ouvrir": "Comprobar en sunnah.com",
   "tour": "Gira la maqueta con el dedo", "echelle": "Imágenes ilustrativas, sin escala", "maquette": "Maqueta en relieve de los lugares sagrados",
   "annuler": "Deshacer", "recommencer": "Empezar de nuevo", "sur": "{n} de 7",
@@ -14,7 +14,7 @@
   "methode": ["Cada gesto muestra su fuente: un versículo del Corán o un hadiz. Tócala para leer el texto árabe y su sentido.", "Los hadices vienen de Bukhari y de Muslim, y de otras cuatro colecciones cuando un sabio del hadiz los ha juzgado auténticos o buenos.", "Lo que no se apoya en un texto directo está señalado: «Opinión de los sabios» o «Consejo práctico».", "Para tu caso particular, pregunta a un sabio."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },
-"juges": { "Al-Albani": "Al-Albani", "Darussalam": "la edición Darussalam" },
+"juges": { "Al-Albani": "Al-Albani" },
 "compteurs": {
   "tours": ["Tus siete vueltas", "Vuelta terminada", "Siete vueltas: tu tawaf está completo."],
   "say": ["Tus siete recorridos", "Recorrido terminado", "Siete recorridos: tu sa'y está completo."],

@@ -1,0 +1,76 @@
+﻿id,titre_arabe,auteur,mort_hegire,ecole_de_l_auteur,texte_dans_l_app,integralite,unites,identite_edition,etat_provenance,compare_a_l_imprime,droits,lu_par_l_ia,source
+bukhari,صحيح البخاري,محمد بن إسماعيل بن إبراهيم بن المغيرة بن بردزبة الجعفي مولاهم أبو عبد الله البخاري,256,,oui,probable,7283,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilExtraits,npm-hadith
+muslim,صحيح مسلم,مسلم بن الحجاج بن مسلم القشيري أبو الحسين النيسابوري الحافظ,261,,oui,probable,7391,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilExtraits,npm-hadith
+abudawud,سنن أبي داود,سليمان بن الأشعث بن إسحاق بن بشير بن شداد الأزدي السجستاني أبو داود الحافظ,275,,oui,probable,5276,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilExtraits,npm-hadith
+tirmidhi,جامع الترمذي,محمد بن عيسى بن سورة بن موسى بن الضحاك السلمي الترمذي,279,,oui,partielle,4053,partie,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilExtraits,npm-hadith
+nasai,سنن النسائي,أحمد بن شعيب بن علي بن سنان بن بحر بن دينار أبو عبد الرحمن النسائي الحافظ,303,,oui,probable,5768,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilExtraits,npm-hadith
+ibnmajah,سنن ابن ماجه,محمد بن يزيد الربعي القزويني أبو عبد الله بن ماجه,273,,oui,probable,4345,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilExtraits,npm-hadith
+malik,موطأ مالك,مالك بن أنس بن مالك بن أبى عامر بن عمرو الأصبحى الحميرى ، أبو عبد الله المدنى الفقيه,179,maliki,oui,partielle,1861,partie,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,npm-hadith
+riyad,رياض الصالحين,أبو زكريا يحيى بن شرف النووي,676,,oui,partielle,1896,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,npm-hadith
+adab,الأدب المفرد,محمد بن إسماعيل بن إبراهيم بن المغيرة بن بردزبة الجعفي مولاهم أبو عبد الله البخاري,256,,oui,probable,1326,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,npm-hadith
+shamail,الشمائل المحمدية,محمد بن عيسى بن سورة بن موسى بن الضحاك السلمي الترمذي,279,,oui,probable,402,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,npm-hadith
+nawawi,الأربعون النووية,أبو زكريا يحيى بن شرف النووي,676,,oui,probable,43,la,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,npm-hadith
+bulugh,بلوغ المرام,أبو الفضل شهاب الدين بن أحمد بن حجر العسقلاني,852,,oui,partielle,1770,partie,partie,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,npm-hadith
+mukhtasar,المختصر في التفسير,Centre Tafsir pour les études coraniques,,,oui,probable,6236,la,partie,non,lecture oui ; partage oui ; traduction non ; ia confirmer,utilOui,quranenc
+muyassar,التفسير الميسر,Complexe du Roi Fahd,,,oui,probable,6236,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,tafsir-center
+sadi,تفسير السعدي,'Abd ar-Rahman as-Sa'di,1376,,oui,partielle,6236,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilOui,tafsir-center
+ibnkathir,تفسير ابن كثير,أبو الفداء إسماعيل بن عمر بن كثير القرشي البصري ثم الدمشقي,774,,oui,partielle,6236,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilOui,tafsir-center
+tabari,تفسير الطبري,محمد بن جرير‌ بن يزيد بن كثير,310,,oui,partielle,6236,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,tafsir-center
+baghawi,تفسير البغوي,Al-Husayn ibn Mas'ud al-Baghawi,516,,oui,partielle,6236,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,tafsir-center
+nukhba,نخبة الفكر في مصطلح أهل الأثر,أبو الفضل شهاب الدين بن أحمد بن حجر العسقلاني,852,,oui,probable,28,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+ibnsalah,معرفة أنواع علوم الحديث,أبو عمرو عثمان بن عبد الرحمن الشهرزوري,643,,oui,probable,488,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+tahawiyya,العقيدة الطحاوية,أبو جعفر أحمد بن محمد بن سلامة الأزدي الطحاوي,321,,oui,probable,38,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+wasitiyya,العقيدة الواسطية,Ibn Taymiyya,728,,oui,probable,36,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+tibb,الطب النبوي,أبو عبد الله محمد بن أبي بكر بن قيم الجوزية,751,,oui,probable,680,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+mughni,المغني,Ibn Qudama,620,hanbali,oui,partielle,6278,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+mabsut,المبسوط,As-Sarakhsi,483,hanafi,oui,probable,6577,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+umm,الأم,Imam ash-Shafi'i,204,shafii,oui,inconnue,7050,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+bidayamujtahid,بداية المجتهد ونهاية المقتصد,Ibn Rushd / Averroès,595,maliki,oui,probable,1713,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+muhalla,المحلى بالآثار,أبو محمد علي بن أحمد بن سعيد بن حزم الأندلسي القرطبي الظاهري,456,zahiri,oui,probable,8625,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+ilam,إعلام الموقعين عن رب العالمين,أبو عبد الله محمد بن أبي بكر بن قيم الجوزية,751,hanbali,oui,probable,2883,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+zadmaad,زاد المعاد في هدي خير العباد,أبو عبد الله محمد بن أبي بكر بن قيم الجوزية,751,,oui,probable,4225,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+fatawa,مجموع الفتاوى,Ibn Taymiyya,728,hanbali,oui,probable,22761,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+ahmad,مسند الإمام أحمد بن حنبل,أحمد بن محمد بن حنبل بن هلال بن أسد الشيباني المروزي أبو عبد الله,241,,oui,partielle,26349,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+bidaya,البداية والنهاية,أبو الفداء إسماعيل بن عمر بن كثير القرشي البصري ثم الدمشقي,774,,oui,probable,19953,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+qurtubi,الجامع لأحكام القرآن,Al-Qurtubi,671,,oui,partielle,4636,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+ihya,إحياء علوم الدين,Imam al-Ghazali,505,,oui,partielle,2659,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+taqrib,تقريب التهذيب,أبو الفضل شهاب الدين بن أحمد بن حجر العسقلاني,852,,oui,probable,1965,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+darimi,سنن الدارمي,عبد الله بن عبد الرحمن بن الفضل بن بهرام بن عبد الله الحافظ أبو محمد التميمي الدارمي السمرقندي,255,,oui,probable,3368,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+ibnkhuzayma,صحيح ابن خزيمة,محمد بن إسحاق بن خزيمة بن المغيرة بن صالح بن بكر أبو بكر السلمي النيسابوري الشافعي,311,,oui,partielle,3448,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+ibnhibban,صحيح ابن حبان,أبو حاتم محمد بن حبان بن أحمد بن حبان بن معاذ بن معبد التميمي الدارمي البستي,354,,oui,partielle,838,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+abdrazzaq,المصنف,"عبد الرزاق بن همام بن نافع الحميري مولاهم اليماني , أبو بكر الصنعاني",211,,oui,partielle,9793,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+qisas,قصص الأنبياء,أبو الفداء إسماعيل بن عمر بن كثير القرشي البصري ثم الدمشقي,774,,oui,probable,1223,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+risalashafii,الرسالة,Ash-Shafi'i,204,shafii,oui,probable,457,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+muwafaqat,الموافقات في أصول الشريعة,Ash-Shatibi,790,maliki,oui,probable,1313,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+tawhid,كتاب التوحيد,Muhammad ibn Abd al-Wahhab,1206,,oui,probable,167,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+luma,لمعة الاعتقاد,Ibn Qudama,620,,oui,probable,55,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+lalikai,شرح أصول اعتقاد أهل السنة والجماعة,Al-Lalika'i,418,,oui,partielle,1638,partie,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+barbahari,شرح السنة,Al-Barbahari,329,,oui,probable,50,la,partie,non,lecture oui ; partage oui ; traduction oui ; ia oui,utilNon,wikisource
+jalalayn,تفسير الجلالين,Al-Mahalli et as-Suyuti,911,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+asbab,أسباب النزول,Al-Wahidi,468,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+jassas,أحكام القرآن,Al-Jassas,370,hanafi,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+ibnhicham,السيرة النبوية,أبو محمد عبد الملك بن هشام بن أيوب المعافري,218,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+rahiq,الرحيق المختوم,Safi ar-Rahman al-Mubarakfuri,,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+shifa,الشفا بتعريف حقوق المصطفى,أبو الفضل القاضي عياض بن موسى اليحصبي,544,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+irwa,إرواء الغليل في تخريج أحاديث منار السبيل,Al-Albani,1420,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+hakim,المستدرك على الصحيحين,محمد بن عبد الله بن محمد بن حمدويه بن نعيم بن الحكم أبو عبد الله بن البيع الضبي الطهماني النيسابوري الشافعي,405,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+bayhaqi,السنن الكبرى,أبو بكر أحمد بن الحسين بن علي بن عبد الله بن موسى البيهقي الخسروجردي القاضي,458,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+ibnabishayba,المصنف,عبد الله بن محمد بن القاضي أبي شيبة إبراهيم بن عثمان بن خواستى,235,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+hidaya,الهداية في شرح بداية المبتدي,Al-Marghinani,593,hanafi,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+mudawwana,المدونة,Sahnun,240,maliki,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+majmu,المجموع شرح المهذب,أبو زكريا يحيى بن شرف النووي,676,shafii,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+risala,الرسالة,Ibn Abi Zayd al-Qayrawani,386,maliki,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+minhaj,منهاج الطالبين وعمدة المفتين,أبو زكريا يحيى بن شرف النووي,676,shafii,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+mustaqni,زاد المستقنع في اختصار المقنع,Al-Hajjawi,968,hanbali,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+ashbah,الأشباه والنظائر,جلال الدين عبد الرحمن بن أبي بكر بن محمد السيوطي,911,shafii,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+sanusiyya,أم البراهين,As-Sanusi,895,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+ibana,الإبانة عن أصول الديانة,Abu al-Hasan al-Ash'ari,324,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+sunna,السنة,Abdullah ibn Ahmad ibn Hanbal,290,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+tawhidkhuzayma,كتاب التوحيد وإثبات صفات الرب,محمد بن إسحاق بن خزيمة بن المغيرة بن صالح بن بكر أبو بكر السلمي النيسابوري الشافعي,311,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+makarim,مكارم الأخلاق,أبو القاسم، سليمان بن أحمد بن أيوب بن مطير اللخمي الشامي الطبراني,360,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+zuhd,الزهد,أحمد بن محمد بن حنبل بن هلال بن أسد الشيباني المروزي أبو عبد الله,241,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+tibbdhahabi,الطب النبوي,أبو عبد الله الذهبي محمد بن أحمد بن عثمان بن قايماز,748,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+tahdhib,تهذيب الكمال في أسماء الرجال,جمال الدين أبو الحجاج يوسف بن الزكي عبد الرحمن القضاعي,742,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+mizan,ميزان الاعتدال,أبو عبد الله الذهبي محمد بن أحمد بن عثمان بن قايماز,748,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+kifaya,الكفاية في علم الرواية,أبو بكر أحمد بن علي بن ثابت البغدادي,463,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,
+sahiha,سلسلة الأحاديث الصحيحة,Al-Albani,1420,,non,,,non,inconnue,non,lecture confirmer ; partage confirmer ; traduction confirmer ; ia confirmer,utilNon,

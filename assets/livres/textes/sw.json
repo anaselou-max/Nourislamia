@@ -64,7 +64,7 @@
    "other": "Vifungu {n} vimekatwa kwenye chanzo."
   },
   "fin": "Chanzo kinaishia kabla ya mwisho wa kitabu.",
-  "part": "Takriban {n}% ya maandishi hayapo, ikilinganishwa na chapa ya marejeleo.",
+  "part": "Takriban {n}% ya maandishi hayapo, ikilinganishwa na chapa nyingine.",
   "entrees": "Nambari zisizo na maandishi: {n}. Ulinganisho wa kiotomatiki na nakala nyingine ya kidijitali haukuonyesha hadithi iliyopotea.",
   "livres": "Sehemu ambazo hazijakamilika sana hapa:"
  },
@@ -159,7 +159,7 @@
  "sommaireAide": "Ukamilifu umepimwa kwa yaliyomo ya chanzo. Bado inabidi kulinganishwa na toleo lililochapishwa.",
  "lireSource": "Soma kwenye chanzo: {s}",
  "jamaisCompare": "Bado hakijalinganishwa na chapa ya karatasi.",
- "avisReserve": "Hukumu hii ina sharti ambalo chanzo chetu hakikulihifadhi.",
+ "avisReserve": "Hukumu hii ina angalizo ambalo chanzo chetu hakikulihifadhi.",
  "avisProbable": "uwezekano wa kuwa yake",
  "avisEcartes": "Baadhi ya hukumu hazionyeshwi: aliyezitoa hajathibitishwa.",
  "sci": {
@@ -238,8 +238,8 @@
  },
  "avisContraire": "Mojawapo ina mwelekeo tofauti.",
  "nonEtabli": "Daraja la hadithi hii halijabainishwa katika hifadhi yetu. Tafadhali angalia marejeo ya kitaalamu.",
- "avecReserve": "pamoja na sharti",
- "lireReserve": "Ona sharti hilo",
+ "avecReserve": "pamoja na angalizo",
+ "lireReserve": "Ona angalizo hilo",
  "arabeSeul": "Hukumu asilia, kwa Kiarabu. Hakuna tafsiri iliyokaguliwa.",
  "consulter": "Tafuta hukumu hii katika toleo la mtandaoni, hadithi na. {n}"
 }
