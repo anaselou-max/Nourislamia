@@ -1,0 +1,857 @@
+{
+ "note": "Jeu hostile écrit et figé avant les corrections. Textes courts de test ; les jugements arabes reprennent des formules réellement imprimées ou des pièges inventés, jamais présentés comme une citation. Ne pas modifier après le premier résultat.",
+ "cas": [
+  {
+   "id": "cinq-noms",
+   "titre": "Même jugement répété sous cinq noms, une seule étiquette",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Ahmad Muhammad Shakir",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Abu Ghuddah",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Muhammad Fouad Abd al-Baqi",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "accepte",
+    "quarantaine",
+    "quarantaine",
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "deux-variantes",
+   "titre": "Même numéro, deux variantes, jugement donné pour une seule",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement",
+     "texte_juge": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "~2",
+     "texte": "حدثنا قتيبة حدثنا الليث عن نافع عن ابن عمر",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement",
+     "texte_juge": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير"
+    }
+   ],
+   "attendu": [
+    "accepte",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "deux-editions",
+   "titre": "Même numéro dans deux éditions, deux textes",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "autre",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement",
+     "texte_juge": "حدثنا قتيبة حدثنا الليث عن نافع عن ابن عمر"
+    }
+   ],
+   "attendu": [
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "exception-finale",
+   "titre": "Exception placée en fin de phrase",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح دون قوله من الإناء الواحد",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "reserve"
+   ]
+  },
+  {
+   "id": "chaine-seule",
+   "titre": "Jugement portant sur la chaîne seule, rendu comme un jugement du texte",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "ضعيف السند صحيح المتن",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح الإسناد",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih Isnaad",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح الإسناد",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "reserve",
+    "accepte"
+   ]
+  },
+  {
+   "id": "expression-seule",
+   "titre": "Jugement portant sur une seule expression",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Shadh",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح لكن قوله السابعة شاذ",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح بلفظ أصدق",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Hasan",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "حسن وفقرة المرأة صحيحة من حديث عائشة",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "reserve",
+    "reserve"
+   ]
+  },
+  {
+   "id": "editeur-savant",
+   "titre": "Éditeur du livre pris pour l’auteur du jugement",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "jugement_en": "Daif",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "ضعيف",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "jugement_en": "Daif",
+     "etiquette_auteur": "",
+     "jugement_ar": "",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "compilateur",
+   "titre": "Parole du compilateur mise sous un autre nom",
+   "entrees": [
+    {
+     "recueil": "tirmidhi",
+     "edition": "33861",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Bashar Awad Maarouf",
+     "jugement_en": "Hasan Sahih",
+     "etiquette_auteur": "الترمذي",
+     "jugement_ar": "حسن صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "tirmidhi",
+     "edition": "33861",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "At-Tirmidhi",
+     "jugement_en": "Hasan Sahih",
+     "etiquette_auteur": "الترمذي",
+     "jugement_ar": "حسن صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "accepte"
+   ]
+  },
+  {
+   "id": "contradictoires",
+   "titre": "Deux jugements opposés du même savant sur le même texte",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Daif",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "ضعيف",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "auteur-absent",
+   "titre": "Aucun auteur",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": null,
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "source-incomplete",
+   "titre": "Source ou référence absente",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "negation-perdue",
+   "titre": "La traduction a perdu la négation",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "ليس بصحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "لا يصح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "exception-perdue",
+   "titre": "La traduction a perdu l’exception ou la condition",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Hasan",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "حسن إلا جملة الدعوة",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih Isnaad",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح الإسناد إن كان الشعبي سمعه من أبي موسى",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح المرفوع منه",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "reserve",
+    "reserve",
+    "reserve"
+   ]
+  },
+  {
+   "id": "faux-consensus",
+   "titre": "Accord général déduit de plusieurs avis",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Consensus",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "",
+     "jugement_ar": "",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "consensus"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Consensus",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "ابن الصلاح",
+     "jugement_ar": "أجمعوا على صحته",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "consensus"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "reserve"
+   ]
+  },
+  {
+   "id": "reference-inexistante",
+   "titre": "Numéro qui n’existe pas dans le recueil",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "99999",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "retour-ancien",
+   "titre": "Ancienne donnée fausse réintroduite par un import",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "jugement_ar": "صحيح",
+     "source": "quranlab",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "سكت عنه الشيخ",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine",
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "silence",
+   "titre": "Le savant s’est tu",
+   "entrees": [
+    {
+     "recueil": "nasai",
+     "edition": "829",
+     "numero": "3242",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "سكت عنه الشيخ",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "quarantaine"
+   ]
+  },
+  {
+   "id": "exacts",
+   "titre": "Jugements exacts, à ne pas refuser",
+   "entrees": [
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "3",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Daif",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "ضعيف",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "4",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Hasan Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "حسن صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "5",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Very Daif",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "ضعيف جدا",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "6",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih Muquf",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح موقوف",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "7",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Hasan Lighairihi",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "حسن لغيره",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "8",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح ق مضى نحوه",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "9",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Mawdu",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "موضوع",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "117359",
+     "numero": "2",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Shuaib Al Arnaut",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الأرنؤوط",
+     "jugement_ar": "إسناده صحيح",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "10",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Munkar",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "منكر",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    },
+    {
+     "recueil": "abudawud",
+     "edition": "1726",
+     "numero": "11",
+     "variante": "",
+     "texte": "حدثنا مسدد حدثنا عيسى بن يونس أخبرنا إسماعيل بن عبد الملك عن أبي الزبير",
+     "nom_affiche": "Al-Albani",
+     "jugement_en": "Sahih",
+     "etiquette_auteur": "الألباني",
+     "jugement_ar": "صحيح وليس عند خ العدد",
+     "source": "édition de test",
+     "reference": "p. 1",
+     "type": "jugement"
+    }
+   ],
+   "attendu": [
+    "accepte",
+    "accepte",
+    "accepte",
+    "accepte",
+    "accepte",
+    "accepte",
+    "accepte",
+    "accepte",
+    "reserve",
+    "accepte",
+    "accepte"
+   ]
+  }
+ ]
+}

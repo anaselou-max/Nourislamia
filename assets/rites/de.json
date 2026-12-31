@@ -29,7 +29,7 @@
   "verset": "Koran {v}",
   "sahih": "Authentischer Hadith (sahih)",
   "hasan": "Guter Hadith (hasan)",
-  "selon": "{d}, laut {p}",
+  "selon": "{d}, laut {p}", "sansJuge": "{d}, laut unserer digitalen Quelle. Von wem dieses Urteil stammt, ist nicht festgestellt.",
   "traduit": "Bedeutung für Nour Islamia aus dem Arabischen übersetzt. Maßgeblich bleibt der arabische Text.",
   "traduction": "Übersetzung der Bedeutung: {t}.",
   "ouvrir": "Auf sunnah.com prüfen",
@@ -60,8 +60,7 @@
   "ibnmajah": "Ibn Madscha"
  },
  "juges": {
-  "Al-Albani": "Al-Albani",
-  "Darussalam": "der Ausgabe Darussalam"
+  "Al-Albani": "Al-Albani"
  },
  "compteurs": {
   "tours": [

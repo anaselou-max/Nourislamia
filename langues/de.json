@@ -53,11 +53,11 @@
  "ritesPanne": "Der Leitfaden konnte nicht geöffnet werden. Prüfe deine Verbindung und versuche es noch einmal.",
  "subT": "عِلْم — Wissen",
  "wAr": "عِلْم — authentisches Wissen",
- "desc": "Stelle deine Frage zum Islam. <strong>Nour</strong> antwortet mit genauen Quellen, Echtheitsgraden und <strong>vollständigen Überlieferungsketten</strong> — die du selbst nachprüfen kannst.",
+ "desc": "Entdecke die Quellen der islamischen Tradition. Lies die <strong>Originaltexte</strong>, ihre Belege und die verfügbaren Einschätzungen von Fachleuten, mit möglichen Abweichungen und Vorbehalten.",
  "verify": "Jede Antwort kannst du selbst nachprüfen",
  "sugLabel": "Womit anfangen",
  "dom": "Themenbereiche",
- "status": "{n} authentische Quellen",
+ "status": "{n} Quellen und Nachweise",
  "ph": "Stelle deine Frage...",
  "hint": "↵ Senden · ⇧↵ Neue Zeile",
  "ouvrirMenu": "Menü öffnen",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "Die authentische Lebensgeschichte des Propheten ﷺ, von der Geburt bis zum Tod."
+   "Die Lebensgeschichte des Propheten ﷺ, von der Geburt bis zum Tod."
   ],
   "anbiya": [
    "Propheten",
-   "Authentische Berichte ausschließlich nach Ibn Kathir, ohne Legenden."
+   "Die Berichte über die Propheten, wie Ibn Kathir sie überliefert."
   ],
   "hadith": [
    "Hadithe",
@@ -180,11 +180,11 @@
    "Die Wissenschaft von der Prüfung der Überlieferungsketten."
   ]
  },
- "catDetailDesc": "Das sind die authentischen Quellen, auf die sich die KI in diesem Bereich stützt. Tippe unten, um deine Frage zu stellen.",
+ "catDetailDesc": "Das sind die Quellen und Nachweise dieses Bereichs: Originaltexte, Fundstellen und belegte Urteile von Fachgelehrten. Tippe unten, um deine Frage zu stellen.",
  "askCatBtn": "Eine Frage zu diesem Bereich stellen",
  "clickDetail": "Für alle Einzelheiten und den Isnad tippen",
- "mTitle": "{n} einbezogene Quellen",
- "mDesc": "Bekannte Werke der islamischen Tradition. Ihre Aufnahme hier bestätigt nicht jeden Text, den sie überliefern.",
+ "mTitle": "{n} Quellen und Nachweise",
+ "mDesc": "Hier findest du die Originaltexte, ihre Belege und die dokumentierten Urteile der Fachleute. Bekannte Werke der islamischen Tradition. Ihre Aufnahme hier bestätigt nicht jeden Text, den sie überliefern.",
  "dPresentation": "Vorstellung",
  "dMethod": "Methode & Echtheit",
  "dChain": "Überlieferungskette (Isnad)",
@@ -196,8 +196,8 @@
  "sensNote": "Bedeutung für Nour Islamia übersetzt. Maßgeblich ist der arabische Text.",
  "chaineAbregee": "Gekürzter Isnad: Nicht alle Überlieferer sind genannt.",
  "hadithsTitle": "Grundlegende Hadithe",
- "hadithsSub": "{n} authentische Hadithe mit Isnad",
- "hadithsIntro": "Die grundlegenden authentischen Hadithe — arabischer Text, Übersetzung und Überlieferungskette (Isnad). Sofort verfügbar.",
+ "hadithsSub": "{n} Hadithe mit Isnad",
+ "hadithsIntro": "Die grundlegenden Hadithe — arabischer Text, Übersetzung und Überlieferungskette (Isnad). Sofort verfügbar.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Textgröße",
@@ -238,7 +238,7 @@
  "exported": "Exportiert",
  "expQuestion": "Frage",
  "expAnswer": "Antwort mit Quellen",
- "expFooter": "Authentische Quellen mit nachprüfbaren Überlieferungsketten",
+ "expFooter": "Quellen und Nachweise zum Nachschlagen",
  "expVerify": "Antwort einer KI. Nur die Verse und die Hadithe mit einem Link zu sunnah.com stammen aus geprüften Texten; alles andere ist bei einer Person des Wissens zu prüfen.",
  "priere": {
   "title": "Gebetszeiten",

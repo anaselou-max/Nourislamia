@@ -1,0 +1,429 @@
+﻿dossier,reference,gravite,motif,jugement_lu_par_le_programme,cause_proposee,ancien_dossier
+E001,ibnmajah:664,haute,attribution probable · Al-Albani,aucun,page sans jugement d’al-Albani ; la valeur vient peut-être d’une autre édition,D365
+E002,ibnmajah:1671,haute,cas étudié un par un,aucun,page sans jugement d’al-Albani ; la valeur vient peut-être d’une autre édition,
+E003,ibnmajah:2156,haute,cas étudié un par un,aucun,page sans jugement d’al-Albani ; la valeur vient peut-être d’une autre édition,
+E004,ibnmajah:3660,haute,cas étudié un par un,aucun,page sans jugement d’al-Albani ; la valeur vient peut-être d’une autre édition,
+E005,abudawud:322,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا قوله إلى نصف الذراع فإنه شاذ,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D024
+E006,abudawud:1177,haute,"jugement de sens contraire, silence ou type illisible",صحيح م لكن قوله ثلاث ركعات شاذ والمحفوظ ركوعان كما في الصحيحين,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D027
+E007,abudawud:1526,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق دون قوله إن الذي تدعونه بينكم وبين أعناق ركائبكم وهو منكر,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D033
+E008,abudawud:1794,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا النهي عن القران فهو شاذ,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D038
+E009,abudawud:2851,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا قوله أو باز فإنه منكر,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D051
+E010,abudawud:3034,haute,cas étudié un par un,موقوف,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E011,abudawud:3274,haute,"jugement de sens contraire, silence ou type illisible",حسن إلا قوله ومن حلف فهو منكر,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D055
+E012,ibnmajah:790,haute,donné à l’IA avec un jugement tronqué,صحيح دون قوله أربعا وعشرين,,D002
+E013,ibnmajah:1581,haute,donné à l’IA avec un jugement tronqué,صحيح م بلفظ ودرع من جرب,,D003
+E014,ibnmajah:1640,haute,donné à l’IA avec un jugement tronqué,صحيح ق دون جملة الظمأ,,D004
+E015,ibnmajah:2044,haute,cas étudié un par un,صحيح ق دون قوله وما استكرهوا عليه فإنه شاذ وإنما صح في حديث ابن عباس,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",
+E016,ibnmajah:3340,haute,cas étudié un par un,منكر الإسناد,la base a gardé un mot voisin ou incomplet du jugement imprimé,
+E017,ibnmajah:3906,haute,donné à l’IA avec un jugement tronqué,صحيح دون قوله فإذا رأى,,D005
+E018,ibnmajah:3995,haute,cas étudié un par un,صحيح,la base a gardé un mot voisin ou incomplet du jugement imprimé,
+E019,nasai:217,haute,cas étudié un par un,صحيح الأسناد,la base a gardé un mot voisin ou incomplet du jugement imprimé,
+E020,nasai:879,haute,sources contradictoires · Al-Albani,صحيح,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,D263
+E021,nasai:1270,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن زيادة ولا يحركها شاذة,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D081
+E022,nasai:1343,haute,cas étudié un par un,شاذ بزيادة الثلاث,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E023,nasai:1457,haute,cas étudié un par un,حسن صحيح لغيره,la base a gardé un mot voisin ou incomplet du jugement imprimé,
+E024,nasai:1481,haute,attribution probable · Al-Albani,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,D376
+E025,nasai:2265,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E026,nasai:2626,haute,donné à l’IA avec un jugement tronqué,حسن وفقرة المرأة صحيحة من حديث عائشة,,D006
+E027,nasai:2715,haute,cas étudié un par un,ضعيف شاذ,la base a gardé un mot voisin ou incomplet du jugement imprimé,
+E028,nasai:2751,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E029,nasai:3242,haute,donné à l’IA avec un jugement tronqué,سكت عنه الشيخ,,D001
+E030,nasai:3261,haute,donné à l’IA avec un jugement tronqué,صحيح م وهو أصح من اللفظ الأول تستأذن,,D007
+E031,nasai:4092,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E032,nasai:4233,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E033,nasai:4281,haute,donné à l’IA avec un jugement tronqué,صحيح ق دون قوله ولا جنب,,D008
+E034,nasai:4968,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E035,nasai:4970,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E036,tirmidhi:356,haute,donné à l’IA avec un jugement tronqué,صحيح دون قصة مالك,,D009
+E037,tirmidhi:765,haute,donné à l’IA avec un jugement tronqué,صحيح ق دون جملة الظمأ,,D010
+E038,tirmidhi:782,haute,donné à l’IA avec un jugement tronqué,صحيح ق دون ذكر رمضان,,D011
+E039,tirmidhi:887,haute,cas étudié un par un,صحيح ق ولفظ م بإقامة واحدة وهو شاذ ولفظ خ كل واحدة منها بإقامة وهو المحفوظ,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",
+E040,tirmidhi:966,haute,donné à l’IA avec un jugement tronqué,حسن صحيح م خ مختصرا وقالا من سيئاته وهو المحفوظ,,D012
+E041,tirmidhi:1166,haute,"jugement de sens contraire, silence ou type illisible",ضعيف ولفظه أتم لكن الشطر الثاني صحيح بما بعده,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D100
+E042,tirmidhi:1378,haute,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,صحيح,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,D330
+E043,tirmidhi:1881,haute,cas étudié un par un,صحيح لغيره,premier programme trompé de page ; la bonne page donne le jugement placé sous le nom de l’éditeur,
+E044,tirmidhi:2070,haute,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف الاسناد مع وقفه,la base a gardé un mot voisin ou incomplet du jugement imprimé,D179
+E045,tirmidhi:2326,haute,donné à l’IA avec un jugement tronqué,صحيح بلفظ يموت عاجل أو غني عاجل,,D013
+E046,tirmidhi:2331,haute,donné à l’IA avec un jugement tronqué,حسن صحيح بلفظ أعمار أمتي ما بين,,D014
+E047,tirmidhi:2849,haute,donné à l’IA avec un jugement tronqué,صحيح بلفظ أصدق,,D015
+E048,tirmidhi:2886,haute,"jugement de sens contraire, silence ou type illisible",صحيح بلفظ من حفظ عشر آيات وهو بلفظ الكتاب شاذ,"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",D110
+E049,tirmidhi:2952,haute,cas étudié un par un,صحيح الإسناد مقطوع (يعني أثر قتادة وأثر مجاهد كليهما أما الحديث المرفوع فقد قال: ضعيف),"les deux valeurs sont deux moitiés du même jugement, qui porte une réserve",
+E050,abudawud:27,haute,"jugement de sens contraire, silence ou type illisible","صحيح دون قول: "" قال أحمد …. الخ """,,D022
+E051,abudawud:73,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن قوله السابعة شاذ والأرجح الأولى بالتراب,,D023
+E052,abudawud:505,haute,"jugement de sens contraire, silence ou type illisible",صحيح بتربيع التكبير,,D025
+E053,abudawud:992,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا بلفظ ابن عبد الملك فإنه منكر,,D026
+E054,abudawud:1015,haute,"jugement de sens contraire, silence ou type illisible",شاذ السهو,,D116
+E055,abudawud:1212,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن قوله قبل غيوب الشفق شاذ والمحفوظ بعد غياب الشفق نافع نحو هذا بإسناده,,D028
+E056,abudawud:1262,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن ذكر الحديث والاضطجاع قبل ركعتي الصبح شاذ,,D029
+E057,abudawud:1272,haute,"jugement de sens contraire, silence ou type illisible",حسن لكن بلفظ أربع ركعات,,D030
+E058,abudawud:1387,haute,"jugement de sens contraire, silence ou type illisible",ضعيف والصحيح موقوف,,D031
+E059,abudawud:1395,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا قوله لم ينزل من سبع شاذ لمخالفته لقوله اقرأه في ثلاث,,D032
+E060,abudawud:1556,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق لكن قوله ع,,D034
+E061,abudawud:1557,haute,"jugement de sens contraire, silence ou type illisible",صحيح ولكنه شاذ بهذا اللفظ,,D035
+E062,abudawud:1632,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله فذاك المرحوم فإنه مقطوع من كلام الزهري ق,,D036
+E063,abudawud:1648,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق ورواية المتعففة شاذة,,D037
+E064,abudawud:1803,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله أو لحجته فإنه شاذ,,D039
+E065,abudawud:1805,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق لكن قوله وبدأ رسول الله صلى الله عليه وسلم فأهل بالعمرة ثم أهل بالحج شاذ,,D040
+E066,abudawud:1820,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله ومن رأسه فإنه منكر,,D041
+E067,abudawud:1860,haute,"jugement de sens contraire, silence ou type illisible",حسن لكن ذكر الزبيب منكر والمحفوظ التمر كما في أحاديث العباس,,D042
+E068,abudawud:1931,haute,"jugement de sens contraire, silence ou type illisible",صحيح م لكن قوله بإقامة واحدة شاذ إلا أن يزاد لكل صلاة,,D043
+E069,abudawud:1932,haute,"jugement de sens contraire, silence ou type illisible",صحيح م وفيه الشذوذ المذكور في الذي قبله,,D117
+E070,abudawud:1933,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن قوله ف,,D044
+E071,abudawud:1973,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا قوله حين صلى الظهر فهو منكر,,D045
+E072,abudawud:1996,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون ركوعه في المسجد فإنه منكر,,D046
+E073,abudawud:2037,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن قوله يصيد منكر والمحفوظ ما في الحديث التالي يقطعون,,D047
+E074,abudawud:2140,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون جملة القبر,,D048
+E075,abudawud:2423,haute,"jugement de sens contraire, silence ou type illisible",مقطوع مرفوض,,D118
+E076,abudawud:2559,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق لكن ذكر الحمار شاذ,,D049
+E077,abudawud:2819,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن ذكر اليهود فيه منكر والمحفوظ أنهم المشركون,,D050
+E078,abudawud:2857,haute,"jugement de sens contraire, silence ou type illisible",حسن لكن قوله وإن أكل منه منكر,,D052
+E079,abudawud:3182,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن قوله عثمان ابن أبي العاص شاذ والمحفوظ عبد الرحمن بن سمرة,,D053
+E080,abudawud:3191,haute,"jugement de sens contraire, silence ou type illisible",حسن لكن بلفظ فلا شيء له,,D054
+E081,abudawud:3252,haute,"jugement de sens contraire, silence ou type illisible",شاذ وهو قطعة من حديث تقدم في أول الصلاة ليس فيه وأبيه,,D119
+E082,abudawud:3360,haute,"jugement de sens contraire, silence ou type illisible",صحيح ليس فيه نسيئة,,D056
+E083,abudawud:3893,haute,"jugement de sens contraire, silence ou type illisible",حسن دون قوله وكان عبد الله,,D057
+E084,abudawud:3922,haute,"jugement de sens contraire, silence ou type illisible",شاذ والمحفوظ إن كان الشؤم,,D058
+E085,abudawud:4571,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون زيادة هارون ق,,D059
+E086,abudawud:4704,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا مسح الظهر,,D060
+E087,abudawud:5117,haute,"jugement de sens contraire, silence ou type illisible",صحيح موقوف مرفوع,,D120
+E088,ibnmajah:86,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله ذلكم القدر,,D061
+E089,ibnmajah:224,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله وواضع العلم الخ فإنه ضعيف جدا,,D062
+E090,ibnmajah:345,haute,"jugement de sens contraire, silence ou type illisible",صحيح بلفظ الماء الدائم,,D063
+E091,ibnmajah:458,haute,"jugement de sens contraire, silence ou type illisible",حسن دون فقال ابن عباس فإنه منكر,,D064
+E092,ibnmajah:462,haute,"jugement de sens contraire, silence ou type illisible",حسن دون الأمر,,D065
+E093,ibnmajah:570,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون رواية مرفقيه فإنها منكرة,,D066
+E094,ibnmajah:798,haute,"jugement de sens contraire, silence ou type illisible",حسن دون قوله لا تفوته الركعة الأولى من صلاة العشاء,,D067
+E095,ibnmajah:1114,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله قبل أن تجيء فإنه شاذ,,D068
+E096,ibnmajah:1168,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله هي خير لكم من حمر النعم,,D069
+E097,ibnmajah:1251,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا قوله جوف الليل الأسود فإنه منكر والصحيح جوف الليل الآخر,,D070
+E098,ibnmajah:1511,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون جملة العتق,,D071
+E099,ibnmajah:1575,haute,"jugement de sens contraire, silence ou type illisible",حسن وروى بلفظ زائرات وهو ضعيف,,D072
+E100,ibnmajah:1682,haute,"jugement de sens contraire, silence ou type illisible",صحيح بلفظ واحتجم وهو محرم,,D073
+E101,ibnmajah:1882,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون جملة الزانية,,D074
+E102,ibnmajah:2127,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله ولم يسمه,,D075
+E103,ibnmajah:3102,haute,"jugement de sens contraire, silence ou type illisible",ضعيف الإسناد موقوف على ابن عمر والصحيح أن النبي صلى الله عليه وسلم ساق هديه من ذي الحليفة الحج الكبير,,D121
+E104,ibnmajah:4074,haute,"jugement de sens contraire, silence ou type illisible","ضعيف السند صحيح المتن دون الجمل التالية منعني القيلولة من الفرح وقرة العين فأحببت أن أنشر عليكم فرح نبيكم , ما أنا بمخبرتكم شيئا ولا سائلتكم , يظهر الحزن شديد ا",,D076
+E105,ibnmajah:4311,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله لأنها,,D077
+E106,nasai:36,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله فإن عامة الوسواس منه,,D078
+E107,nasai:316,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون الذراعين والصواب كفيه، كما في الرواية التالية,,D079
+E108,nasai:415,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله فما أدري إلخ فإنه شاذ ولعله من أوهام عبد الملك فقد صح من طرق عن أم هانىء أنه صلى ثمان ركعات بعضها في الصحيحين,,D080
+E109,nasai:1477,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون ذكر الصفة فإنه شاذ مخالف لكل الروايات السابقة واللاحقة,,D082
+E110,nasai:1580,haute,"jugement de sens contraire, silence ou type illisible",صحيح المرفوع منه,,D083
+E111,nasai:1696,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق لكن ذكر الاضطجاع بعد الوتر شاذ والمحفوظ بعد سنة الفجر,,D084
+E112,nasai:1726,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن ذكر الاضطجاع بعد الوتر شاذ,,D085
+E113,nasai:2383,haute,"jugement de sens contraire, silence ou type illisible",سكت عنه الشيخ,,D016
+E114,nasai:2513,haute,"jugement de sens contraire, silence ou type illisible",سكت عنه الشيخ,,D017
+E115,nasai:2636,haute,"jugement de sens contraire, silence ou type illisible",سكت عنه الشيخ,,D018
+E116,nasai:2668,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله ثم أحدث إحراما فإنه شاذ والمحفوظ دونها,,D086
+E117,nasai:2679,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون وليقطعهما فإنه شاذ,,D087
+E118,nasai:2732,haute,"jugement de sens contraire, silence ou type illisible",صحيح ق لكن قوله وبدأ رسول الله صلى الله عليه وسلم فأهل بالعمرة ثم أهل بالحج شاذ,,D088
+E119,nasai:2942,haute,"jugement de sens contraire, silence ou type illisible",سكت عنه الشيخ,,D019
+E120,nasai:3264,haute,"jugement de sens contraire, silence ou type illisible",صحيح م لكن قوله أبوها غير محفوظ,,D089
+E121,nasai:3449,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله وكان زوجها حرا فإنه شاذ,,D090
+E122,nasai:4532,haute,"jugement de sens contraire, silence ou type illisible",سكت عنه الشيخ,,D020
+E123,nasai:4642,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله وكان زوجها حرا فإنه شاذ والمحفوظ أنه كان عبدا,,D091
+E124,nasai:4686,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله في الدنيا,,D092
+E125,nasai:4924,haute,"jugement de sens contraire, silence ou type illisible",صحيح موقوف ولا ينافي المرفوع,,D122
+E126,nasai:4953,haute,"jugement de sens contraire, silence ou type illisible",ضعيف مقطوع مخالف للمرفوع,,D093
+E127,nasai:4959,haute,"jugement de sens contraire, silence ou type illisible",سكت عنه الشيخ,,D021
+E128,nasai:5218,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله ولا يلبسه فإنه شاذ,,D094
+E129,nasai:5292,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله ولا يلبسه فإنه شاذ,,D095
+E130,nasai:5621,haute,"jugement de sens contraire, silence ou type illisible",صحيح خ بلفظ لا لم يذكر أدري وهو شاذ,,D096
+E131,nasai:5726,haute,"jugement de sens contraire, silence ou type illisible",حسن الإسناد موقوف وهو بالإسرائيليات أشبه,,D123
+E132,tirmidhi:112,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله في الاحتلام,,D097
+E133,tirmidhi:137,haute,"jugement de sens contraire, silence ou type illisible",ضعيف والصحيح عنه بهذا التفصيل موقوف,,D124
+E134,tirmidhi:410,haute,"jugement de sens contraire, silence ou type illisible",ضعيف الإسناد والتهليل عشرا فيه منكر,,D125
+E135,tirmidhi:440,haute,"jugement de sens contraire, silence ou type illisible",صحيح إلا الاضطجاع فإنه شاذ,,D098
+E136,tirmidhi:758,haute,"jugement de sens contraire, silence ou type illisible",ضعيف مع بعض الاختلاف في الألفاظ,,D126
+E137,tirmidhi:799,haute,"jugement de sens contraire, silence ou type illisible",صحيح تصحيح حديث افطار قبل سفره بعد الفجر,,D127
+E138,tirmidhi:919,haute,"jugement de sens contraire, silence ou type illisible",ضعيف والصحيح موقوف على ابن عباس,,D099
+E139,tirmidhi:1191,haute,"jugement de sens contraire, silence ou type illisible",ضعيف جدا والصحيح موقوف,,D101
+E140,tirmidhi:1217,haute,"jugement de sens contraire, silence ou type illisible",ضعيف والصحيح موقوف,,D102
+E141,tirmidhi:1384,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن الدراهم شاذ,,D103
+E142,tirmidhi:1786,haute,"jugement de sens contraire, silence ou type illisible",صحيح بلفظ في هذه أو هذه,,D104
+E143,tirmidhi:2167,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون ومن شذ,,D105
+E144,tirmidhi:2355,haute,"jugement de sens contraire, silence ou type illisible",صحيح بلفظ فقراء المهاجرين,,D106
+E145,tirmidhi:2386,haute,"jugement de sens contraire, silence ou type illisible",صحيح بلفظ أنت مع من أحببت ولك ما احتسبت,,D107
+E146,tirmidhi:2444,haute,"jugement de sens contraire, silence ou type illisible",صحيح المرفوع منه,,D108
+E147,tirmidhi:2558,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قوله فلو أن أحدا,,D109
+E148,tirmidhi:2893,haute,"jugement de sens contraire, silence ou type illisible",حسن دون فضل زلزلت,,D111
+E149,tirmidhi:3258,haute,"jugement de sens contraire, silence ou type illisible","صحيح دون جملة "" اسم الله "" و "" علف لدوابكم """,,D112
+E150,tirmidhi:3601,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون قول مكحول فمن قال فإنه مقطوع,,D113
+E151,tirmidhi:3605,haute,"jugement de sens contraire, silence ou type illisible",صحيح دون الاصطفاء الأول,,D114
+E152,tirmidhi:3620,haute,"jugement de sens contraire, silence ou type illisible",صحيح لكن ذكر بلال فيه منكر,,D115
+E153,abudawud:137,moyenne,réserve · contradiction interne,حسن لكن مسح القدم شاذ,,D209
+E154,abudawud:710,moyenne,réserve · partie du texte,صحيح دون قوله وأنا حائض,,D225
+E155,abudawud:1049,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف والمحفوظ موقوف,,D155
+E156,abudawud:1056,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف والصحيح وقفه,,D160
+E157,abudawud:1127,moyenne,réserve · partie du texte,صحيح ق المرفوع منه,,D219
+E158,abudawud:1128,moyenne,réserve · partie du texte,صحيح ق المرفوع منه,,D221
+E159,abudawud:1323,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف والصحيح وقفه,,D157
+E160,abudawud:1325,moyenne,réserve · ajout ou expression,صحيح بلفظ أي الصلاة,,D133
+E161,abudawud:1487,moyenne,réserve · ajout ou expression,صحيح بلفظ جعل ظاهر كفيه مما يلي وجهه وباطنهما مما يلي الأرض,,D131
+E162,abudawud:1859,moyenne,réserve · ajout ou expression,ضعيف وقوله بقرة منكر,,D132
+E163,abudawud:1872,moyenne,réserve · partie du texte,صحيح م دون قوله والأنصار تحته,,D224
+E164,abudawud:1902,moyenne,réserve · partie du texte,صحيح خ ول م جملة الدخول فقط,,D220
+E165,abudawud:1929,moyenne,réserve · ajout ou expression,صحيح بزيادة لكل صلاة,,D134
+E166,abudawud:1995,moyenne,réserve · partie du texte,صحيح ق دون قوله فإذا هبطت,,D223
+E167,abudawud:2004,moyenne,réserve · contradiction interne,صحيح ولكنه منسوخ بما قبله,,D206
+E168,abudawud:2072,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ زمن الفتح,,D158
+E169,abudawud:3093,moyenne,réserve · contradiction interne,ضعيف الإسناد لكن شطر من حوسب عذب الخ صحيح ق,,D207
+E170,abudawud:3166,moyenne,réserve · contradiction interne,ضعيف لكن الموقوف حسن,,D208
+E171,abudawud:3507,moyenne,réserve · chaîne,ضعيف وسنده إلى قتادة صحيح,,D182
+E172,abudawud:3605,moyenne,réserve · conditionnel,صحيح الإسناد إن كان الشعبي سمعه من أبي موسى,,D197
+E173,abudawud:3809,moyenne,réserve · chaîne,ضعيف الإسناد مضطرب,,D183
+E174,abudawud:3987,moyenne,réserve · ajout ou expression,ضعيف وصح بلفظ آخر,,D129
+E175,abudawud:4227,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ في يمينه,,D161
+E176,abudawud:4360,moyenne,réserve · ajout ou expression,ضعيف وصح بلفظ فقد برئت منه الذمة م,,D130
+E177,abudawud:4379,moyenne,réserve · partie du texte,حسن دون قوله ارجموه والأرجح أنه لم يرجم,,D222
+E178,abudawud:4522,moyenne,réserve · chaîne,ضعيف معضل,,D181
+E179,abudawud:4567,moyenne,réserve · conditionnel,حسن إحتمالا,,D196
+E180,abudawud:4885,moyenne,réserve · ajout ou expression,ضعيف بزيادة ف,,D128
+E181,abudawud:5034,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",حسن موقوف ومرفوع,,D156
+E182,abudawud:5200,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",صحيح موقوفا ومرفوعا,,D159
+E183,abudawud:5230,moyenne,réserve · contradiction interne,ضعيف لكن النهي عن فعل فارس في م,,D210
+E184,abudawud:5251,moyenne,réserve · conditionnel,صحيح إن كان ابن سابط سمع من العباس,,D195
+E185,ibnmajah:19,moyenne,réserve · chaîne,ضعيف منقطع,,D185
+E186,ibnmajah:51,moyenne,réserve · chaîne,سنده ضعيف,,D184
+E187,ibnmajah:337,moyenne,réserve · contradiction interne,ضعيف لكن عند ق من الأمر بايتار الاستجمار,,D215
+E188,ibnmajah:520,moyenne,réserve · partie du texte,صحيح دون قصة الجيفة,,D226
+E189,ibnmajah:752,moyenne,réserve · chaîne,ضعيف مضطرب,,D186
+E190,ibnmajah:833,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ أنه كان يقرأ بهما في سنة المغرب,,D162
+E191,ibnmajah:1072,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",منكر مخالف للحديث,,D167
+E192,ibnmajah:1142,moyenne,réserve · ajout ou expression,ضعيف والحديث صحيح بلفظ وأربع ركعات قبل الظهر,,D135
+E193,ibnmajah:1143,moyenne,réserve · contradiction interne,صحيح لكن المحفوظ عن ابن عمر عن حفصة,,D213
+E194,ibnmajah:1323,moyenne,réserve · partie du texte,منكر بزيادة التسليم والمحفوظ دونها,,D230
+E195,ibnmajah:1359,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ احدى عشرة ركعة,,D166
+E196,ibnmajah:1433,moyenne,réserve · partie du texte,ضعيف هو صحيح دون زيادة وحب وهي ثابتة في حديث آخر,,D228
+E197,ibnmajah:1524,moyenne,réserve · ajout ou expression,منكر بذكر الوصية,,D137
+E198,ibnmajah:1633,moyenne,réserve · conditionnel,صحيح إن كان الحسن سمعه من أبي,,D198
+E199,ibnmajah:1637,moyenne,réserve · contradiction interne,ضعيف لكن غالبه فيما قبله,,D214
+E200,ibnmajah:1647,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف مع مخالفته لحديث أبي هريرة,,D163
+E201,ibnmajah:1901,moyenne,réserve · ajout ou expression,صحيح بلفظ زمارة راع,,D136
+E202,ibnmajah:1995,moyenne,réserve · conditionnel,شاذ ق وفي لفظ لهما إن كان الشؤم ففي فذكر الثلاث دون السيف وهو المحفوظ,,D200
+E203,ibnmajah:2316,moyenne,réserve · ajout ou expression,صحيح باللفظ الأول,,D139
+E204,ibnmajah:2442,moyenne,réserve · contradiction interne,ضعيف خ لكن فيه يحيى بن سليم قال الحافظ ابن حجر صدوق سيء الحفظ,,D211
+E205,ibnmajah:2472,moyenne,réserve · partie du texte,صحيح دون وثمنه حرام,,D229
+E206,ibnmajah:2503,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف والمرفوع صحيح,,D164
+E207,ibnmajah:2827,moyenne,réserve · contradiction interne,ضعيف جدا لكن شطره الثاني خير صحيح من وجه آخر,,D212
+E208,ibnmajah:3074,moyenne,réserve · ajout ou expression,صحيح، م بلفظ «أبدأ» ، وهو الصواب,,D140
+E209,ibnmajah:3492,moyenne,réserve · partie du texte,حسن دون ميتة سوء,,D227
+E210,ibnmajah:3598,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ أم كلثوم مكان زينب,,D165
+E211,ibnmajah:3781,moyenne,réserve · conditionnel,ضعيف يحتمل التحسين,,D199
+E212,ibnmajah:4039,moyenne,réserve · partie du texte,ضعيف جدا إلا جملة الساعة فصحيحة,,D231
+E213,ibnmajah:4249,moyenne,réserve · ajout ou expression,منكر بهذا اللفظ,,D138
+E214,nasai:204,moyenne,réserve · partie du texte,صحيح م دون قوله وتخرج فتصلي,,D232
+E215,nasai:365,moyenne,réserve · silence,سكت عنه الشيخ,,D246
+E216,nasai:483,moyenne,réserve · ajout ou expression,صحيح ق بلفظ ثم أقام فصلى العشاء وهو المحفوظ,,D145
+E217,nasai:575,moyenne,réserve · silence,سكت عنه الشيخ,,D247
+E218,nasai:612,moyenne,réserve · conditionnel,صحيح الإسناد إن كان محمد بن المنتشر سمع ابن مسعود وقصة النوم صحيحة,,D204
+E219,nasai:625,moyenne,réserve · ajout ou expression,منكر بزيادة وهي صلاة الوسطى,,D144
+E220,nasai:902,moyenne,réserve · silence,سكت عنه الشيخ,,D249
+E221,nasai:949,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ أن ذلك كان في خطبة الجمعة,,D168
+E222,nasai:1064,moyenne,réserve · partie du texte,صحيح م دون قوله سبع,,D233
+E223,nasai:1135,moyenne,réserve · conditionnel,حسن الإسناد إن شاء الله,,D203
+E224,nasai:1353,moyenne,réserve · ajout ou expression,منكر بتعشير التهليل,,D143
+E225,nasai:1419,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ أن ذلك كان في صلاة العشاء,,D172
+E226,nasai:2120,moyenne,réserve · silence,سكت عنه الشيخ,,D251
+E227,nasai:2401,moyenne,réserve · partie du texte,صحيح الإسناد ق نحوه دون قوله قال ومن لي,,D236
+E228,nasai:2514,moyenne,réserve · partie du texte,حسن صحيح دون ذكر الدقيق,,D237
+E229,nasai:2515,moyenne,réserve · partie du texte,ضعيف الإسناد صحيح المرفوع منه,,D238
+E230,nasai:2640,moyenne,réserve · ajout ou expression,شاذ أو منكر بذكر الرجل والمحفوظ أن السائل امرأة,,D146
+E231,nasai:2938,moyenne,réserve · ajout ou expression,ضعيف الإسناد منكر بهذا السياق,,D141
+E232,nasai:3030,moyenne,réserve · ajout ou expression,صحيح بزيادة لكل منهما,,D142
+E233,nasai:3149,moyenne,réserve · conditionnel,حسن من قوله فقطعت أصابعه وما قبله يحتمل التحسين وهو على شرط مسلم,,D205
+E234,nasai:3216,moyenne,réserve · conditionnel,صحيح إن كان الحسن سمعه من سعد موقوف,,D201
+E235,nasai:3568,moyenne,réserve · conditionnel,شاذ والمحفوظ بلفظ إن كان الشؤم في شيء ففي,,D202
+E236,nasai:3810,moyenne,réserve · partie du texte,صحيح خ دون قوله إنه نذر,,D234
+E237,nasai:3988,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",صحيح موقوف وهو في حكم المرفوع,,D174
+E238,nasai:3993,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",صحيح موقوف وهو في حكم المرفوع,,D171
+E239,nasai:3994,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",صحيح موقوف وهو في حكم المرفوع,,D175
+E240,nasai:4276,moyenne,réserve · ajout ou expression,صحيح بلفظ يقتل كلب الحائط الصغير ويترك كلب الحائط الكبير,,D147
+E241,nasai:4381,moyenne,réserve · silence,سكت عنه الشيخ,,D250
+E242,nasai:4640,moyenne,réserve · chaîne,ضعيف الإسناد منكر المتن,,D188
+E243,nasai:4971,moyenne,réserve · chaîne,صحيح لم يسمعه سفيان من أبي الزبير,,D187
+E244,nasai:4972,moyenne,réserve · chaîne,صحيح ولم يسمعه أيضا ابن جريج من أبي الزبير,,D189
+E245,nasai:4976,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف والصحيح مرفوع,,D173
+E246,nasai:5123,moyenne,réserve · silence,سكت عنه الشيخ,,D252
+E247,nasai:5296,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ أم كلثوم مكان زينب,,D169
+E248,nasai:5393,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ مضطرب والمحفوظ أن السائل امرأة والمسؤول عنه أبوها,,D170
+E249,nasai:5483,moyenne,réserve · silence,سكت عنه الشيخ,,D248
+E250,nasai:5622,moyenne,réserve · partie du texte,صحيح دون قوله والأبيض فإنه مدرج,,D235
+E251,tirmidhi:21,moyenne,réserve · partie du texte,صحيح إلا الشطر الثاني منه,,D244
+E252,tirmidhi:395,moyenne,réserve · ajout ou expression,شاذ بذكر التشهد,,D150
+E253,tirmidhi:517,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",شاذ والمحفوظ الذي بعده,,D178
+E254,tirmidhi:632,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",صحيح الإسناد موقوف وهو في حكم المرفوع,,D177
+E255,tirmidhi:658,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",ضعيف والصحيح من فعله صلى الله عليه وسلم,,D180
+E256,tirmidhi:777,moyenne,réserve · ajout ou expression,منكر بهذا اللفظ,,D152
+E257,tirmidhi:942,moyenne,réserve · partie du texte,صحيح مختصرا دون الاشتراط,,D241
+E258,tirmidhi:1057,moyenne,réserve · contradiction interne,ضعيف لكن موضع الشاهد منه حسن,,D218
+E259,tirmidhi:1178,moyenne,réserve · ajout ou expression,ضعيف لكنه عن الحسن قوله صحيح,,D153
+E260,tirmidhi:1528,moyenne,réserve · partie du texte,ضعيف وهو صحيح دون قوله إذا لم يسم,,D245
+E261,tirmidhi:1622,moyenne,réserve · ajout ou expression,صحيح باللفظ الأول,,D151
+E262,tirmidhi:1670,moyenne,réserve · partie du texte,صحيح دون قوله أو اللوح,,D243
+E263,tirmidhi:1680,moyenne,réserve · partie du texte,صحيح دون قوله مربعة,,D239
+E264,tirmidhi:1916,moyenne,réserve · ajout ou expression,ضعيف بهذا اللفظ,,D154
+E265,tirmidhi:2191,moyenne,réserve · contradiction interne,ضعيف لكن بعض فقراته صحيح,,D216
+E266,tirmidhi:2419,moyenne,réserve · ajout ou expression,ضعيف بهذا اللفظ والصحيح بلفظ من كانت عنده مظلمة لأخيه فليتحلله,,D149
+E267,tirmidhi:2520,moyenne,réserve · partie du texte,ضعيف ما عدا الجزء الأخير,,D242
+E268,tirmidhi:2726,moyenne,réserve · chaîne,صحيح المتن,,D193
+E269,tirmidhi:2808,moyenne,réserve · chaîne,صحيح المتن,,D190
+E270,tirmidhi:2934,moyenne,réserve · chaîne,صحيح المتن,,D191
+E271,tirmidhi:2940,moyenne,réserve · chaîne,صحيح المتن,,D192
+E272,tirmidhi:3160,moyenne,"réserve · arrêt ou élévation (mawquf, marfu‘)",صحيح موقوف وهو في حكم المرفوع,,D176
+E273,tirmidhi:3350,moyenne,réserve · chaîne,ضعيف الإسناد مضطرب ومتنه منكر,,D194
+E274,tirmidhi:3500,moyenne,réserve · contradiction interne,ضعيف لكن الدعاء حسن,,D217
+E275,tirmidhi:3528,moyenne,réserve · partie du texte,حسن دون قوله فكان عبد الله,,D240
+E276,tirmidhi:3587,moyenne,réserve · ajout ou expression,منكر بهذا السياق,,D148
+E277,abudawud:95,moyenne,provenance insuffisante · Shuaib Al Arnaut,1. =وأخرج البخاري (201)، ومسلم (325) (51) من طريق مسعر بن كدام، عن عبد الله بن عبد الله بن,,D299
+E278,abudawud:228,moyenne,provenance insuffisante · Zubair Ali Zai,صحيح,,D310
+E279,abudawud:295,basse,attribution probable · Al-Albani,,,D358
+E280,abudawud:301,basse,attribution probable · Al-Albani,,,D359
+E281,abudawud:728,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. = وهو بتمامه في ""مسند أحمد"" (18870). وأخرج وضع اليمين على الشمال ابن ماجه (810) من طريق",,D300
+E282,abudawud:783,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D352
+E283,abudawud:865,basse,attribution probable · Al-Albani,,,D363
+E284,abudawud:905,moyenne,provenance insuffisante · Zubair Ali Zai,حسن,,D314
+E285,abudawud:937,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D356
+E286,abudawud:1443,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D353
+E287,abudawud:1651,moyenne,provenance insuffisante · Zubair Ali Zai,صحيح,,D316
+E288,abudawud:2112,moyenne,provenance insuffisante · Zubair Ali Zai,ضعيف,,D313
+E289,abudawud:2299,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D355
+E290,abudawud:2358,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. إسناده حسن كما قال الدارقطني في ""سننه"" 3/ 156، والحافظ في ""تلخيص الحبير"" 2/ 202، مروان ",,D295
+E291,abudawud:2573,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. وهو في ""مسند أحمد"" (22992)،و""صحيح ابن حبان"" (4735) من طريق زيد ابن الحباب عن الحسين بن ",,D297
+E292,abudawud:2718,moyenne,provenance insuffisante · Zubair Ali Zai,صحيح,,D312
+E293,abudawud:3111,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. حديث صحيح، عتيك بن الحارث بن عتيك ذكره ابن حبان في ""الثقات"" وصحح حديثه هذا، ورواية مالك",,D294
+E294,abudawud:3250,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D354
+E295,abudawud:3390,moyenne,provenance insuffisante · Shuaib Al Arnaut,1. = قال الخطابي: خبر رافع بن خديج من هذا الطريق خبر مجمل يفسره الأخبار التي رويت عن رافع ,,D298
+E296,abudawud:3944,basse,attribution probable · Al-Albani,,,D357
+E297,abudawud:4021,basse,attribution probable · Al-Albani,,,D360
+E298,abudawud:4108,basse,attribution probable · Al-Albani,,,D364
+E299,abudawud:4272,moyenne,provenance insuffisante · Shuaib Al Arnaut,1. أثر حسن، وهذا إسناد وهم فيه حماد -وهو ابن سلمة- إذ رواه عن عبد الرحمن بن إسحاق -وهو الم,,D293
+E300,abudawud:4317,basse,attribution probable · Al-Albani,,,D362
+E301,abudawud:4476,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D350
+E302,abudawud:4508,moyenne,provenance insuffisante · Shuaib Al Arnaut,1. إسناده صحيح. هشام بن زيد: هو ابن أنس بن مالك. وأخرجه البخاري (2617)، ومسلم (2190) من طر,,D296
+E303,abudawud:4636,moyenne,provenance insuffisante · Zubair Ali Zai,ضعيف,,D309
+E304,abudawud:4740,moyenne,provenance insuffisante · Zubair Ali Zai,صحيح,,D315
+E305,abudawud:4823,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D349
+E306,abudawud:4946,moyenne,provenance insuffisante · Zubair Ali Zai,صحيح,,D311
+E307,abudawud:5178,basse,attribution probable · Al-Albani,,,D361
+E308,abudawud:5224,basse,faux nom non prouvé ligne à ligne · Muhammad Muhyi Al-Din Abdul Hamid,,,D351
+E309,ibnmajah:100,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. = وهو في ""مصنف ابن أبي شيبة"" 12/ 6 - 7. وأخرجه النسائي في ""الكبرى"" (8056) من طريق أبي م",,D306
+E310,ibnmajah:147,basse,attribution probable · Zubair Ali Zai,صحيح,,D391
+E311,ibnmajah:338,basse,attribution probable · Al-Albani,,,D371
+E312,ibnmajah:390,basse,attribution probable · Al-Albani,,,D369
+E313,ibnmajah:512,basse,attribution probable · Zubair Ali Zai,ضعيف,,D387
+E314,ibnmajah:613,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D346
+E315,ibnmajah:651,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D343
+E316,ibnmajah:1075,basse,attribution probable · Zubair Ali Zai,صحيح,,D390
+E317,ibnmajah:1177,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D345
+E318,ibnmajah:1414,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D341
+E319,ibnmajah:1579,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D347
+E320,ibnmajah:1662,basse,attribution probable · Zubair Ali Zai,صحيح,,D385
+E321,ibnmajah:1797,basse,attribution probable · Zubair Ali Zai,موضوع,,D386
+E322,ibnmajah:1860,basse,attribution probable · Zubair Ali Zai,صحيح,,D392
+E323,ibnmajah:1952,moyenne,provenance insuffisante · Shuaib Al Arnaut,,,D305
+E324,ibnmajah:2192,moyenne,provenance insuffisante · Shuaib Al Arnaut,1. = وأخرجه أحمد (17349)، والبيهقي 7/ 139 من طريق أبان العطار، عن قتادة، عن الحسن، عن عقبة,,D308
+E325,ibnmajah:2204,moyenne,provenance insuffisante · Shuaib Al Arnaut,1. (1) يعقوب بن حميد بن كاسب -وإن كان فيه ضعف- متابع، وعبد الله بن عثمان بن خثيم: قال المز,,D304
+E326,ibnmajah:2332,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. = ""ويرجع المشتري"" أي: الذي وجد في يده إن كان اشتراه من غيره، فليرجع بالثمن عليه. قاله ا",,D303
+E327,ibnmajah:2448,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D344
+E328,ibnmajah:2551,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. (1) في (ذ) ومطبوعة محمد فؤاد عبد الباقي: ""خذوا عني"" مرة واحدة. 2. حديث صحيح، إلا أن بكر",,D307
+E329,ibnmajah:2734,moyenne,provenance insuffisante · Shuaib Al Arnaut,"1. = وأخرجه أبو داود (2902)، والترمذي (2237)، والنسائي في ""الكبرى"" (6358 - 6360) من طريق ع",,D302
+E330,ibnmajah:2894,basse,attribution probable · Al-Albani,,,D367
+E331,ibnmajah:3086,basse,attribution probable · Al-Albani,,,D366
+E332,ibnmajah:3244,basse,attribution probable · Al-Albani,,,D368
+E333,ibnmajah:3423,basse,attribution probable · Zubair Ali Zai,صحيح,,D388
+E334,ibnmajah:3698,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D342
+E335,ibnmajah:3930,basse,attribution probable · Al-Albani,,,D370
+E336,ibnmajah:4077,moyenne,provenance insuffisante · Shuaib Al Arnaut,None 1. (1) إسناده ضعيف لانقطاعه فإن السيباني لم يسمع من أبي أمامة، بينهما في الإسناد عمرو,,D301
+E337,ibnmajah:4127,basse,faux nom non prouvé ligne à ligne · Muhammad Fouad Abd al-Baqi,,,D348
+E338,ibnmajah:4309,basse,attribution probable · Zubair Ali Zai,صحيح,,D389
+E339,nasai:50,basse,attribution probable · Zubair Ali Zai,حسن,,D399
+E340,nasai:278,basse,attribution probable · Al-Albani,,,D374
+E341,nasai:463,basse,attribution probable · Zubair Ali Zai,صحيح,,D400
+E342,nasai:506,basse,attribution probable · Zubair Ali Zai,صحيح,,D397
+E343,nasai:1576,basse,attribution probable · Al-Albani,,,D372
+E344,nasai:1803,basse,attribution probable · Zubair Ali Zai,ضعيف الإسناد,,D393
+E345,nasai:1834,basse,attribution probable · Zubair Ali Zai,صحيح,,D398
+E346,nasai:1990,basse,attribution probable · Al-Albani,,,D373
+E347,nasai:2641,basse,attribution probable · Al-Albani,,,D378
+E348,nasai:3154,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D317
+E349,nasai:3423,basse,attribution probable · Zubair Ali Zai,صحيح,,D395
+E350,nasai:3650,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D319
+E351,nasai:3655,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D318
+E352,nasai:3657,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D322
+E353,nasai:3659,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D324
+E354,nasai:3819,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D320
+E355,nasai:4049,basse,attribution probable · Zubair Ali Zai,صحيح,,D394
+E356,nasai:4065,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D323
+E357,nasai:4399,basse,attribution probable · Al-Albani,,,D375
+E358,nasai:5182,basse,attribution probable · Zubair Ali Zai,سكت عنه الشيخ,,D396
+E359,nasai:5392,basse,faux nom non prouvé ligne à ligne · Abu Ghuddah,,,D321
+E360,nasai:5595,basse,attribution probable · Al-Albani,,,D377
+E361,tirmidhi:189,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,,,D335
+E362,tirmidhi:289,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D329
+E363,tirmidhi:428,basse,attribution probable · Zubair Ali Zai,صحيح,,D405
+E364,tirmidhi:542,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,غريب,,D334
+E365,tirmidhi:644,basse,attribution probable · Al-Albani,,,D380
+E366,tirmidhi:669,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D332
+E367,tirmidhi:928,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D325
+E368,tirmidhi:971,basse,attribution probable · Al-Albani,,,D383
+E369,tirmidhi:972,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D328
+E370,tirmidhi:1163,basse,attribution probable · Zubair Ali Zai,حسن,,D404
+E371,tirmidhi:1185,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,صحيح,,D337
+E372,tirmidhi:1211,basse,attribution probable · Zubair Ali Zai,صحيح,,D403
+E373,tirmidhi:1234,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D326
+E374,tirmidhi:1441,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D327
+E375,tirmidhi:1693,basse,attribution probable · Al-Albani,,,D379
+E376,tirmidhi:1758,basse,attribution probable · Zubair Ali Zai,صحيح,,D401
+E377,tirmidhi:1826,basse,attribution probable · Zubair Ali Zai,صحيح,,D408
+E378,tirmidhi:2192,basse,attribution probable · Al-Albani,,,D381
+E379,tirmidhi:2370,basse,attribution probable · Zubair Ali Zai,صحيح,,D406
+E380,tirmidhi:2403,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,,,D338
+E381,tirmidhi:2519,basse,faux nom non prouvé ligne à ligne · Ahmad Muhammad Shakir,,,D331
+E382,tirmidhi:2601,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,ضعيف,,D340
+E383,tirmidhi:2842,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,,,D339
+E384,tirmidhi:2851,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,,,D336
+E385,tirmidhi:3140,basse,attribution probable · Zubair Ali Zai,صحيح الإسناد,,D407
+E386,tirmidhi:3259,basse,attribution probable · Al-Albani,,,D384
+E387,tirmidhi:3487,basse,attribution probable · Zubair Ali Zai,صحيح,,D402
+E388,tirmidhi:3662,basse,attribution probable · Al-Albani,,,D382
+E389,tirmidhi:3905,basse,faux nom non prouvé ligne à ligne · Bashar Awad Maarouf,غريب,,D333
+E390,abudawud:518,moyenne,sources contradictoires · Al-Albani,صحيح,,D255
+E391,abudawud:1027,moyenne,sources contradictoires · Al-Albani,صحيح,,D256
+E392,abudawud:3554,moyenne,sources contradictoires · Al-Albani,صحيح,,D254
+E393,abudawud:4118,moyenne,sources contradictoires · Al-Albani,صحيح,,D253
+E394,ibnmajah:121,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D270
+E395,ibnmajah:126,moyenne,sources contradictoires · Zubair Ali Zai,حسن,,D273
+E396,ibnmajah:215,moyenne,sources contradictoires · Al-Albani,صحيح,,D261
+E397,ibnmajah:808,moyenne,sources contradictoires · Al-Albani,صحيح,,D260
+E398,ibnmajah:995,moyenne,sources contradictoires · Al-Albani,صحيح,,D259
+E399,ibnmajah:1269,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D271
+E400,ibnmajah:2236,moyenne,sources contradictoires · Al-Albani,صحيح,,D258
+E401,ibnmajah:2387,moyenne,sources contradictoires · Zubair Ali Zai,ضعيف,,D274
+E402,ibnmajah:2754,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D275
+E403,ibnmajah:3041,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D269
+E404,ibnmajah:3231,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D272
+E405,ibnmajah:3452,moyenne,sources contradictoires · Al-Albani,ضعيف,,D257
+E406,ibnmajah:4031,moyenne,sources contradictoires · Zubair Ali Zai,حسن,,D276
+E407,nasai:174,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D284
+E408,nasai:1341,moyenne,sources contradictoires · Al-Albani,صحيح,,D264
+E409,nasai:1552,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D280
+E410,nasai:2639,moyenne,sources contradictoires · Al-Albani,ضعيف الإسناد,,D262
+E411,nasai:3490,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D277
+E412,nasai:3776,moyenne,sources contradictoires · Zubair Ali Zai,ضعيف,,D282
+E413,nasai:4012,moyenne,sources contradictoires · Zubair Ali Zai,حسن,,D283
+E414,nasai:4056,moyenne,sources contradictoires · Zubair Ali Zai,ضعيف الإسناد,,D279
+E415,nasai:5322,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D281
+E416,nasai:5372,moyenne,sources contradictoires · Zubair Ali Zai,حسن,,D278
+E417,tirmidhi:155,moyenne,sources contradictoires · Zubair Ali Zai,ضعيف الإسناد,,D286
+E418,tirmidhi:787,moyenne,sources contradictoires · Zubair Ali Zai,صحيح ق وليس عند خ ذكر الصلاة,,D285
+E419,tirmidhi:823,moyenne,sources contradictoires · Al-Albani,ضعيف الإسناد,,D268
+E420,tirmidhi:1125,moyenne,sources contradictoires · Al-Albani,صحيح,,D267
+E421,tirmidhi:2408,moyenne,sources contradictoires · Al-Albani,صحيح,,D266
+E422,tirmidhi:2587,moyenne,sources contradictoires · Zubair Ali Zai,ضعيف,,D288
+E423,tirmidhi:2835,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D289
+E424,tirmidhi:2860,moyenne,sources contradictoires · Zubair Ali Zai,ضعيف الإسناد,,D290
+E425,tirmidhi:2935,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D292
+E426,tirmidhi:3153,moyenne,sources contradictoires · Zubair Ali Zai,صحيح,,D287
+E427,tirmidhi:3194,moyenne,sources contradictoires · Al-Albani,حسن,,D265
+E428,tirmidhi:3401,moyenne,sources contradictoires · Zubair Ali Zai,حسن,,D291

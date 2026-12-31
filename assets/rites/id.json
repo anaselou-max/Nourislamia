@@ -29,7 +29,7 @@
   "verset": "Al-Qur'an {v}",
   "sahih": "Hadis sahih",
   "hasan": "Hadis hasan",
-  "selon": "{d}, menurut {p}",
+  "selon": "{d}, menurut {p}", "sansJuge": "{d}, menurut sumber digital kami. Siapa yang memberi penilaian ini belum dipastikan.",
   "traduit": "Arti diterjemahkan dari bahasa Arab untuk Nour Islamia. Teks Arab yang menjadi acuan.",
   "traduction": "Terjemahan makna: {t}.",
   "ouvrir": "Periksa di sunnah.com",
@@ -60,8 +60,7 @@
   "ibnmajah": "Ibnu Majah"
  },
  "juges": {
-  "Al-Albani": "Al-Albani",
-  "Darussalam": "edisi Darussalam"
+  "Al-Albani": "Al-Albani"
  },
  "compteurs": {
   "tours": [

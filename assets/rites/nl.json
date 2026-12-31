@@ -29,7 +29,7 @@
   "verset": "Koran {v}",
   "sahih": "Authentieke hadith (sahih)",
   "hasan": "Goede hadith (hasan)",
-  "selon": "{d}, volgens {p}",
+  "selon": "{d}, volgens {p}", "sansJuge": "{d}, volgens onze digitale bron. Wie dit oordeel gaf, is niet vastgesteld.",
   "traduit": "Betekenis uit het Arabisch vertaald voor Nour Islamia. De Arabische tekst blijft leidend.",
   "traduction": "Vertaling van de betekenis: {t}.",
   "ouvrir": "Controleren op sunnah.com",
@@ -60,8 +60,7 @@
   "ibnmajah": "Ibn Madja"
  },
  "juges": {
-  "Al-Albani": "Al-Albani",
-  "Darussalam": "de uitgave Darussalam"
+  "Al-Albani": "Al-Albani"
  },
  "compteurs": {
   "tours": [

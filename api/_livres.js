@@ -7,9 +7,11 @@ import { gunzipSync } from 'node:zlib';
 import { creerFonds, textesDe } from '../livres-donnees.js';
 import { lire, N } from './_langues.js';
 
-const POUR_NOUR = ['mukhtasar', 'sadi', 'ibnkathir'], MAX_VERSETS = 5, LONG = 1500;      // registre.json dit « transmis » pour ces trois tafsirs
+const TROIS = ['mukhtasar', 'sadi', 'ibnkathir'], MAX_VERSETS = 5, LONG = 1500;      // registre.json dit « transmis » pour ces trois tafsirs
 // L'adresse vient de Vercel, jamais de la demande : personne ne peut faire lire un autre site au serveur
 const adresse = () => { const h = process.env.VERCEL_ENV === 'production' && process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL; return h && 'https://' + h + '/'; };
+// NOUR_SANS=mukhtasar : ce livre n'est plus transmis à l'IA (droit à confirmer). Sans ce réglage, rien ne change ; les lecteurs, eux, le lisent toujours.
+export const pourNour = (env = process.env) => TROIS.filter(id => !String(env.NOUR_SANS || '').split(/[\s,]+/).includes(id));
 let fonds; const passe = { cookie: '' };
 export const unFonds = () => (fonds ||= (async () => {
   const [registre, { retires }] = await Promise.all([lire('assets/livres/registre.json'), lire('assets/livres/retraits.json')]);
@@ -28,7 +30,7 @@ export const laisserPasser = req => { if (process.env.VERCEL_ENV === 'preview') 
 const REF = /^(\d{1,3}):(\d{1,3})$/;
 export async function versetExiste(ref) { const m = REF.exec(ref); if (!m) return false; const s = (await lire('assets/coran/index.json')).sourates[m[1] - 1]; return !!s && m[2] >= 1 && +m[2] <= s.v; }
 export async function passages(versets, lang) {
-  const f = await unFonds(), P = new Map(), bons = []; for (const v of versets) { const r = v.replace(/\s/g, ''); if (bons.length < MAX_VERSETS && !bons.includes(r) && await versetExiste(r)) bons.push(r); }
+  const POUR_NOUR = pourNour(), f = await unFonds(), P = new Map(), bons = []; for (const v of versets) { const r = v.replace(/\s/g, ''); if (bons.length < MAX_VERSETS && !bons.includes(r) && await versetExiste(r)) bons.push(r); }
   await Promise.all(bons.flatMap(v => POUR_NOUR.filter(id => f.registre.editions[id] && !f.retires.has(id) && !f.retires.has(`${id}/${v}`)).map(async id => {
     const e = f.registre.editions[id], l = e.l[lang] ? lang : 'ar', p = await f.trouver(id, v); if (!p) return;
     let [s] = await f.tranche(id, l, p.i, p.i + 1); if (l !== 'ar' && !textesDe(s).length) [s] = await f.tranche(id, 'ar', p.i, p.i + 1);      // expliqué avec un autre verset dans cette langue : l'original
@@ -40,7 +42,7 @@ export const fichesLivres = P => [...P].map(([k, p]) => `[[p:${k.replace('/', ':
 // Une réponse à traduire revient de la page : ses passages doivent exister eux aussi
 export async function connusLivres(s) {
   const r = await lire('assets/livres/registre.json'), { retires } = await lire('assets/livres/retraits.json'), P = new Map();
-  for (const [, id, v] of s.matchAll(/\[\[p:([a-z]+):(\d+:\d+)\]\]/g)) if (POUR_NOUR.includes(id) && !retires.includes(id) && !retires.includes(`${id}/${v}`) && await versetExiste(v)) P.set(`${id}/${v}`, { nom: r.editions[id].nom });
+  for (const [, id, v] of s.matchAll(/\[\[p:([a-z]+):(\d+:\d+)\]\]/g)) if (TROIS.includes(id) && !retires.includes(id) && !retires.includes(`${id}/${v}`) && await versetExiste(v)) P.set(`${id}/${v}`, { nom: r.editions[id].nom });
   return P;
 }
 const noms = new Map();

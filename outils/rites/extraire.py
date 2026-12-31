@@ -213,7 +213,9 @@ def hadiths(base, liste):
         u = numero.replace(' ', '') if livre == 'muslim' else s['n']
         if u != s['n']: s['u'] = u
         if livre not in ('bukhari', 'muslim'):
-            s['d'] = d; s['p'] = 'Al-Albani' if re.search('الألباني|Albani', degre) else 'Darussalam' if 'Darussalam' in degre else sys.exit(f'{cle} : juge « {degre} »')
+            s['d'] = d      # « Darussalam » est un éditeur : le degré reste, sans nom, et la fiche dit que son auteur n'est pas établi
+            if re.search('الألباني|Albani', degre): s['p'] = 'Al-Albani'
+            elif 'Darussalam' not in degre: sys.exit(f'{cle} : juge « {degre} »')
         sortie[cle] = s
     return sortie
 

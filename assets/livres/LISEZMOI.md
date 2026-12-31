@@ -20,5 +20,8 @@ Relancer l'outil redonne les mêmes fichiers. Sources, versions et droits : `out
 - Nukhba, Ibn as-Salah, at-Tahawiyya, al-Wasitiyya, at-Tibb an-Nabawi (Ibn al-Qayyim) et l'introduction de Muslim : Wikisource en arabe, CC BY-SA 4.0, révisions notées dans `imports.json`. Saisie de contributeurs, sans relecture signalée ; les intertitres peuvent venir d'eux. Leurs « § » sont comptés ici, ce ne sont pas des numéros d'édition.
 - `vues/` : images tirées de la 3D par `outils/bibliotheque/vues.mjs`.
 
+## Degrés des quatre Sunan
+Ces fichiers ne portent que les degrés affichables, tirés de `outils/bibliotheque/sources/` par `node outils/bibliotheque/publier-degres.mjs`. Jamais à la main : la publication s'arrête à toute différence.
+
 ## Retirer un texte
 `python3 outils/bibliotheque/retirer.py sadi/14:7` (un passage) ou `sadi` (le livre entier), puis publier. La page, la recherche et Nour l'oublient ensemble ; `middleware.js` refuse les fichiers d'un livre retiré.

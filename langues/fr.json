@@ -53,11 +53,11 @@
  "ritesPanne": "Le guide n'a pas pu s'ouvrir. Vérifie ta connexion, puis réessaie.",
  "subT": "عِلْم — le savoir",
  "wAr": "عِلْم — le savoir authentique",
- "desc": "Pose ta question sur l'Islam. <strong>Nour</strong> répond avec les sources exactes, les degrés d'authenticité et les <strong>chaînes de transmission complètes</strong> — que tu peux vérifier toi-même.",
+ "desc": "Explore les sources de la tradition islamique. Consulte les <strong>textes originaux</strong>, leurs références et les évaluations disponibles des spécialistes, avec leurs éventuelles divergences et réserves.",
  "verify": "Chaque réponse est vérifiable par toi-même",
  "sugLabel": "Par où commencer",
  "dom": "Domaines",
- "status": "{n} sources authentiques",
+ "status": "{n} sources et références",
  "ph": "Pose ta question sur l'Islam...",
  "hint": "↵ Envoyer · ⇧↵ Saut de ligne",
  "ouvrirMenu": "Ouvrir le menu",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "La biographie authentique du Prophète ﷺ, de sa naissance à sa mort."
+   "La biographie du Prophète ﷺ, de sa naissance à sa mort."
   ],
   "anbiya": [
    "Les Prophètes",
-   "Les récits authentiques tirés uniquement d'Ibn Kathir, sans légendes."
+   "Les récits des prophètes rapportés par Ibn Kathir."
   ],
   "hadith": [
    "Hadiths",
@@ -180,11 +180,11 @@
    "La science de vérification des chaînes de transmission."
   ]
  },
- "catDetailDesc": "Voici les sources authentiques que l'IA utilise pour ce domaine. Clique en bas pour poser ta question.",
+ "catDetailDesc": "Voici les sources et références de ce domaine : textes originaux, références et jugements documentés des spécialistes. Clique en bas pour poser ta question.",
  "askCatBtn": "Poser une question sur ce domaine",
  "clickDetail": "Cliquer pour le détail complet + Isnad",
- "mTitle": "Les {n} Sources Intégrées",
- "mDesc": "Ouvrages connus de la tradition islamique. Leur présence ici ne valide pas chaque texte qu'ils rapportent.",
+ "mTitle": "{n} sources et références",
+ "mDesc": "Retrouve les textes originaux, leurs références et les jugements documentés des spécialistes. Ouvrages connus de la tradition islamique. Leur présence ici ne valide pas chaque texte qu'ils rapportent.",
  "dPresentation": "Présentation",
  "dMethod": "Méthode & Authenticité",
  "dChain": "Chaîne de transmission (Isnad)",
@@ -196,8 +196,8 @@
  "sensNote": "Sens traduit pour Nour Islamia. Le texte arabe fait foi.",
  "chaineAbregee": "Chaîne abrégée : tous les rapporteurs ne sont pas cités.",
  "hadithsTitle": "Hadiths essentiels",
- "hadithsSub": "{n} hadiths authentiques avec Isnad",
- "hadithsIntro": "Hadiths essentiels authentiques — texte arabe, traduction et chaîne de transmission (Isnad). Affichage instantané.",
+ "hadithsSub": "{n} hadiths avec Isnad",
+ "hadithsIntro": "Hadiths essentiels — texte arabe, traduction et chaîne de transmission (Isnad). Affichage instantané.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Taille du texte",
@@ -239,7 +239,7 @@
  "exported": "Exporté",
  "expQuestion": "Question",
  "expAnswer": "Réponse avec sources",
- "expFooter": "Sources authentiques avec chaînes de transmission vérifiables",
+ "expFooter": "Sources et références consultables",
  "expVerify": "Réponse rédigée par une IA. Seuls les versets et les hadiths suivis d'un lien sunnah.com viennent de textes contrôlés ; le reste est à vérifier auprès d'une personne de science.",
  "priere": {
   "title": "Horaires de prière",

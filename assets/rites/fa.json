@@ -29,7 +29,7 @@
   "verset": "قرآن {v}",
   "sahih": "حدیث صحیح",
   "hasan": "حدیث حسن",
-  "selon": "{d}، به گفته {p}",
+  "selon": "{d}، به گفته {p}", "sansJuge": "{d}، بنا بر منبع دیجیتال ما. گویندهٔ این حکم برای ما مشخص نیست.",
   "traduit": "معنا برای Nour Islamia از عربی ترجمه شده است. ملاک، متن عربی است.",
   "traduction": "ترجمهٔ معنا: {t}.",
   "ouvrir": "بررسی در sunnah.com",
@@ -60,8 +60,7 @@
   "ibnmajah": "ابن ماجه"
  },
  "juges": {
-  "Al-Albani": "آلبانی",
-  "Darussalam": "چاپ دارالسلام"
+  "Al-Albani": "آلبانی"
  },
  "compteurs": {
   "tours": [

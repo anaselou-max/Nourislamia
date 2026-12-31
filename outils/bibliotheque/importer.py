@@ -11,7 +11,7 @@
 Avec « --simuler », dit ce qui serait fait pour chaque édition, sans rien écrire.
 Un import interrompu se relance : une édition n'est remplacée qu'une fois entière, et la relancer donne les mêmes octets.
 Seules les espaces, les marques de direction et les balises sont retirées. Aucune lacune n'est comblée : elle est notée."""
-import collections, concurrent.futures, gzip, hashlib, html, json, pathlib, re, shutil, sqlite3, sys, zipfile
+import collections, concurrent.futures, gzip, hashlib, html, json, pathlib, re, shutil, sqlite3, subprocess, sys, zipfile
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))        # « -I » n'y met pas le dossier du script
@@ -111,7 +111,7 @@ def hadiths(cle, e, src):
         lignes[float(r[0])].append(r[1:])
     reprises = reperes(e, src, lignes)
     seg, toc, vus, sous = [], [], collections.Counter(), []
-    grades = avis(e, src)
+    avis(e, src)                                       # contrôle seulement : les degrés sont posés ensuite par publier-degres.mjs, d'après sources/
     for id_, titre, en, intro in livres:
         if e.get('livre') and id_ != e['livre']:
             continue
@@ -140,8 +140,7 @@ def hadiths(cle, e, src):
             vus[num] += 1
             i = num if vus[num] == 1 else f'{num}~{vus[num]}'
             s = [i, 'h', propre(h[3]), propre(h[4]), propre(h[5])]
-            g = grades.get(num)
-            seg.append(s + [g] if g else s)
+            seg.append(s)
         if courant is not None and propre(reste[courant][4]):
             seg.append([f'f{id_}-{courant:g}'.replace('.', '_'), 'i', propre(reste[courant][4])])
         for o in ordre:
@@ -442,6 +441,9 @@ def main():
 def une(cle, e, src):
     langues, toc, sous, ctl = (grands.lire if 'grand' in e else hadiths if 'recueil' in e else textes if e['source'] == 'wikisource' else tafsir)(cle, e, src, *([propre] if 'grand' in e else []))
     h = ecrire(cle, langues, toc, sous)
+    if e.get('reference') in ('abudawud', 'tirmidhi', 'nasai', 'ibnmajah'):        # sans eux, ou au moindre écart avec les originaux, l'import s'arrête
+        subprocess.run(['node', str(pathlib.Path(__file__).with_name('publier-degres.mjs')), '--remplir', cle], check=True)
+        hs = [hashlib.sha256(gzip.decompress(f.read_bytes())).hexdigest() for f in sorted((SORTIE / cle / 'ar').glob('*.gz'))]; h = hashlib.sha256(''.join(hs).encode() + gzip.decompress((SORTIE / cle / 'index.json.gz').read_bytes())).hexdigest()
     fichiers = [src / 'wikisource' / (t.replace('/', '__') + '.json') for t in ctl.get('revisions', {})]
     if 'grand' in e:
         fichiers = [src / 'wikisource-grands' / f'{cle}.json']

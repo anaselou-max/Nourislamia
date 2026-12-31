@@ -1,0 +1,802 @@
+[
+{
+"ref": "abudawud:2422",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:2435",
+"groupe": "certain",
+"valeur": "Hasan Sahih"
+},
+{
+"ref": "abudawud:106",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:4025",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:2364",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:537",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:5202",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:2752",
+"groupe": "certain",
+"valeur": "Hasan Sahih"
+},
+{
+"ref": "abudawud:1727",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1172",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1116",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:143",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:2354",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:3258",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:4657",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:4538",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:5252",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:2207",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:2864",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:4689",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1072",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:4738",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1290",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:519",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "abudawud:4424",
+"groupe": "certain",
+"valeur": "Sahih Maqtu"
+},
+{
+"ref": "abudawud:1635",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1708",
+"groupe": "probable",
+"valeur": "Hasan Sahih"
+},
+{
+"ref": "abudawud:4501",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:19",
+"groupe": "probable",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:3721",
+"groupe": "probable",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:1906",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:2097",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:3552",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:3487",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:3291",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:135",
+"groupe": "réserve",
+"valeur": "Hasan Sahih"
+},
+{
+"ref": "abudawud:4857",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1848",
+"groupe": "réserve",
+"valeur": "Daif"
+},
+{
+"ref": "abudawud:1396",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "abudawud:1346",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:225",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:270",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:2862",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:3821",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:1668",
+"groupe": "certain",
+"valeur": "Very Daif"
+},
+{
+"ref": "ibnmajah:1262",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:1286",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:869",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:3410",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:3217",
+"groupe": "certain",
+"valeur": "Very Daif"
+},
+{
+"ref": "ibnmajah:2668",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:2625",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:237",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "ibnmajah:1393",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:2148",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:74",
+"groupe": "certain",
+"valeur": "Very Daif"
+},
+{
+"ref": "ibnmajah:404",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:4222",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:2404",
+"groupe": "certain",
+"valeur": "Sahih Hadith"
+},
+{
+"ref": "ibnmajah:3785",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:849",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:1016",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:2088",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "ibnmajah:1055",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:216",
+"groupe": "certain",
+"valeur": "Very Daif"
+},
+{
+"ref": "ibnmajah:387",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:3172",
+"groupe": "probable",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:822",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:3826",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:1113",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:3650",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:2746",
+"groupe": "retiré",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:120",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:2658",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:1576",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:3988",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:1852",
+"groupe": "réserve",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:1962",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "ibnmajah:4014",
+"groupe": "réserve",
+"valeur": "Daif"
+},
+{
+"ref": "ibnmajah:1815",
+"groupe": "réserve",
+"valeur": "Very Daif"
+},
+{
+"ref": "nasai:1444",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:4683",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:2377",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:776",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:4513",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:5332",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:1617",
+"groupe": "certain",
+"valeur": "Hasan Sahih"
+},
+{
+"ref": "nasai:4175",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:14",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:1664",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:163",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:621",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:2934",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:4069",
+"groupe": "certain",
+"valeur": "Sahih Isnaad"
+},
+{
+"ref": "nasai:4993",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:5463",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:4169",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:4373",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:1843",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:3617",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:471",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:2359",
+"groupe": "certain",
+"valeur": "Hasan Sahih"
+},
+{
+"ref": "nasai:5489",
+"groupe": "certain",
+"valeur": "Sahih Isnaad"
+},
+{
+"ref": "nasai:1134",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:229",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:2105",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:5056",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:4794",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:3269",
+"groupe": "probable",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:3486",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:5682",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:5519",
+"groupe": "retiré",
+"valeur": "Hasan"
+},
+{
+"ref": "nasai:319",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:2516",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:4646",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:5394",
+"groupe": "réserve",
+"valeur": "Shadh"
+},
+{
+"ref": "nasai:1343",
+"groupe": "réserve",
+"valeur": "Daif"
+},
+{
+"ref": "nasai:123",
+"groupe": "réserve",
+"valeur": "Sahih Isnaad"
+},
+{
+"ref": "nasai:3608",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "nasai:4372",
+"groupe": "réserve",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:3938",
+"groupe": "certain",
+"valeur": "Sahih Isnaad Mauquf"
+},
+{
+"ref": "tirmidhi:2243",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:3817",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "tirmidhi:798",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:1494",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:1535",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:1176",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:15",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:1297",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:1887",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "tirmidhi:1729",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:620",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:552",
+"groupe": "certain",
+"valeur": "Daif Isnaad"
+},
+{
+"ref": "tirmidhi:3724",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:2779",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:1288",
+"groupe": "certain",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:2304",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:727",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:3225",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:225",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:2992",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:2458",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "tirmidhi:1184",
+"groupe": "certain",
+"valeur": "Hasan"
+},
+{
+"ref": "tirmidhi:534",
+"groupe": "certain",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:3090",
+"groupe": "certain",
+"valeur": "Hasan Isnaad"
+},
+{
+"ref": "tirmidhi:2846",
+"groupe": "probable",
+"valeur": "Hasan"
+},
+{
+"ref": "tirmidhi:1955",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:3035",
+"groupe": "probable",
+"valeur": "Hasan Isnaad"
+},
+{
+"ref": "tirmidhi:3311",
+"groupe": "probable",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:278",
+"groupe": "probable",
+"valeur": "Hasan"
+},
+{
+"ref": "tirmidhi:3553",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:824",
+"groupe": "retiré",
+"valeur": "Daif Isnaad"
+},
+{
+"ref": "tirmidhi:3723",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:628",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:2662",
+"groupe": "retiré",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:195",
+"groupe": "réserve",
+"valeur": "Very Daif"
+},
+{
+"ref": "tirmidhi:1155",
+"groupe": "réserve",
+"valeur": "Daif"
+},
+{
+"ref": "tirmidhi:2460",
+"groupe": "réserve",
+"valeur": "Very Daif"
+},
+{
+"ref": "tirmidhi:3599",
+"groupe": "réserve",
+"valeur": "Sahih"
+},
+{
+"ref": "tirmidhi:2526",
+"groupe": "réserve",
+"valeur": "Sahih"
+}
+]

@@ -5,7 +5,7 @@
   "suivante": "Étape suivante", "precedente": "Étape précédente", "terminer": "Terminer", "masquer": "Masquer", "retour": "Retour", "taille": "Agrandir ou réduire",
   "ou": "Où", "quand": "Quand", "fais": "Ce que tu fais", "evite": "Ce que tu évites", "dis": "Ce que tu dis", "savoir": "À savoir", "lequel": "Quel est ton miqat ?",
   "avis": "Avis des savants", "pratique": "Conseil pratique", "voir": "Revoir « {t} »",
-  "source": "La source", "sens": "Le sens", "hadith": "{l} {n}", "verset": "Coran {v}", "sahih": "Hadith authentique", "hasan": "Hadith bon", "selon": "{d}, selon {p}",
+  "source": "La source", "sens": "Le sens", "hadith": "{l} {n}", "verset": "Coran {v}", "sahih": "Hadith authentique", "hasan": "Hadith bon", "selon": "{d}, selon {p}", "sansJuge": "{d}, selon notre source numérique. L'auteur de ce jugement n'est pas établi.",
   "traduit": "Sens traduit de l'arabe pour Nour Islamia. Le texte arabe fait foi.", "traduction": "Traduction du sens : {t}.", "ouvrir": "Vérifier sur sunnah.com",
   "tour": "Tourne la maquette avec le doigt", "echelle": "Images d'illustration, sans échelle", "maquette": "Maquette en relief des lieux saints",
   "annuler": "Annuler", "recommencer": "Recommencer", "sur": "{n} sur 7",
@@ -14,7 +14,7 @@
   "methode": ["Chaque geste montre sa source : un verset du Coran ou un hadith. Touche-la pour lire le texte arabe et son sens.", "Les hadiths viennent de Bukhari et de Muslim, et de quatre autres recueils quand un savant du hadith les a jugés authentiques ou bons.", "Ce qui ne repose pas sur un texte direct est signalé : « Avis des savants » ou « Conseil pratique ».", "Pour ton cas particulier, demande à un savant."]
 },
 "livres": { "bukhari": "Bukhari", "muslim": "Muslim", "nasai": "Nasa'i", "abudawud": "Abu Dawud", "tirmidhi": "Tirmidhi", "ibnmajah": "Ibn Majah" },
-"juges": { "Al-Albani": "Al-Albani", "Darussalam": "l'édition Darussalam" },
+"juges": { "Al-Albani": "Al-Albani" },
 "compteurs": {
   "tours": ["Tes sept tours", "Tour terminé", "Sept tours : ton tawaf est complet."],
   "say": ["Tes sept trajets", "Trajet terminé", "Sept trajets : ton sa'y est complet."],

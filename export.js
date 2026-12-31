@@ -176,7 +176,7 @@ function nourDocument({hist,L,lang,date,iso,css,entete,rosace,note='',imprime=tr
   return `<!DOCTYPE html><html lang="${lang}" dir="${L.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titreDoc((hist.find(m=>m.role==='user')||{content:''}).content))}</title>${css}</head><body><div class="page">
 <header class="tete"><img src="${entete}" alt="Nour Islamia" width="1326" height="240"><time datetime="${iso}">${esc(date)}</time></header>
 <main>${blocs}</main>
-<footer class="pied"><img src="${rosace}" alt="" width="512" height="512"><p><strong>Nour Islamia</strong> — ${esc(L.expFooter||'Sources authentiques avec chaînes de transmission vérifiables')}</p><p>${esc(sansPicto(L.expVerify||"Réponse rédigée par une IA, à vérifier."))}</p></footer>
+<footer class="pied"><img src="${rosace}" alt="" width="512" height="512"><p><strong>Nour Islamia</strong> — ${esc(L.expFooter||'Sources et références consultables')}</p><p>${esc(sansPicto(L.expVerify||"Réponse rédigée par une IA, à vérifier."))}</p></footer>
 </div>
 ${imprime?`<script>
 // Imprime une fois le logo et les polices réellement chargés (4 s au plus)

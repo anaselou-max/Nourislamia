@@ -40,6 +40,12 @@ test('les hadiths retirés ne portent plus de jugement dans aucun document', asy
   for (const [b, o] of Object.entries(CONTRAIRES)) for (const n of (o[ALB] || '').split(' ')) { const h = par.get(`${b}:${n}`); if (h) { assert.equal(degre(h, t), t.degreInconnu, h.i); assert.ok(!/authentique/.test(lieu({ k: 'h', ref: h.i, r: h }, 'fr', t)), h.i); } }
   for (const h of [...par.values()].filter(h => h.m).slice(0, 60)) for (const x of await chercherHadiths(h.t.split(' ').slice(0, 8).join(' '), 8, true)) assert.ok(!x.m, x.i);
 });
+test('aucune promesse excessive dans les textes communs, dans les 20 langues', () => {
+  const MOTS = { fr: /authenti|garanti|certifi/i, en: /authentic|guarant|certified/i, ar: /أصيل|صحيح/, es: /auténtic/i, pt: /autêntic/i, id: /autentik|sahih/i, ur: /مستند|صحیح/, bn: /নির্ভরযোগ্য|সহিহ/, ms: /sahih/i, ha: /ingantatt/i, hi: /प्रामाणिक|सहीह/, tr: /sahih|güvenilir/i, fa: /معتبر|صحیح/, sw: /sahihi/i, 'zh-Hans': /可靠/, 'zh-Hant': /可靠/, ru: /достоверн/i, de: /authentisch/i, nl: /authentiek/i, it: /autentic/i };
+  assert.deepEqual(Object.keys(MOTS).sort(), [...LANGUES].sort());
+  for (const l of LANGUES) { const d = J(`langues/${l}.json`); for (const t of [d.status, d.catDetailDesc, d.hadithsSub, d.hadithsIntro, d.expFooter, d.catIntros.sira[1], d.catIntros.anbiya[1]]) assert.ok(!MOTS[l].test(t), l + ' ' + t); for (const k of ['status', 'hadithsSub']) assert.ok(d[k].includes('{n}'), l + k); }
+  const i = lire('index.html'); assert.ok(!/réponses authentiques|82 sources authentiques/.test(i)); assert.ok(!/Sources authentiques/.test(lire('export.js'))); assert.ok(!/plus grand muhaddith/.test(lire('contenus/fr.json') + lire('contenus/fiches/fr.json')));
+});
 test('aucun accord général des savants n’est affirmé sans source : page des sources, al-Aqida at-Tahawiyya, 20 langues', () => {
   const L = readdirSync(new URL('../assets/livres/textes/', import.meta.url)); assert.equal(L.length, 20);
   for (const f of L) for (const t of [J('contenus/fiches/' + f)['Al-Aqida at-Tahawiyya'][5], J('langues/' + f).mDesc, J('contenus/' + f).sources['aqida/Al-Aqida at-Tahawiyya'][1]]) assert.ok(!/consens|ijma|ijmak|icm|إجماع|اجماع|সর্বসম্মত|इजमा|makubaliano|公议|公議|единоглас/i.test(t), f + t);

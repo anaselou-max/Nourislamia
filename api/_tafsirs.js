@@ -63,6 +63,9 @@ const PROPRES = {
 // Haoussa, swahili, allemand, néerlandais : l'arabe, et Ibn Kathir en anglais
 export const SOURCES = Object.fromEntries(LANGUES.map(c => [c, PROPRES[c] || [ARABE, ANGLAIS, ...CLASSIQUES]]));
 
+// NOUR_SANS=mukhtasar : Al-Mukhtasar n'est plus transmis à l'IA (droit à confirmer). Une explication déjà écrite et gardée reste lisible.
+export const lues = (langue, env = process.env) => SOURCES[langue].filter(s => !(s.nom === MUKHTASAR[0] && /(?:^|[\s,])mukhtasar(?:$|[\s,])/.test(env.NOUR_SANS || '')));
+
 // ── COMMENT LES DÉCOUPER ──────────────────────────
 const SIGNES = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', laquo: '«', raquo: '»', hellip: '…', ndash: '–', mdash: '—', zwnj: '\u200c', zwj: '\u200d', rlm: '\u200f', lrm: '\u200e' };
 const MAX = 600;
@@ -106,7 +109,7 @@ export function choisir(passages, rtl, budget) {
 
 // Réunit les tafsirs d'une sourate. complet : toutes les sources ont répondu.
 export async function reunir(n, langue) {
-  const repondu = (await Promise.all(SOURCES[langue].map(async s => {
+  const repondu = (await Promise.all(lues(langue).map(async s => {
     try { return { s, ...await s.lire(n) }; }
     catch (e) { console.error('[savants]', s.nom, e.message); return null; }
   }))).filter(Boolean), lus = repondu.filter(r => r.passages.length);
@@ -115,5 +118,5 @@ export async function reunir(n, langue) {
     const c = choisir(passages, s.rtl, i ? reste / (lus.length - i) : Math.min(CONCIS, reste)); reste -= c.poids;
     if (c.blocs.length) documents.push({ nom: N.rtl(langue) ? s.arabe : s.nom, source: s.site, version, rtl: s.rtl, langue: s.langue, extraits: c.extraits, blocs: c.blocs });
   });
-  return { documents, complet: repondu.length === SOURCES[langue].length };
+  return { documents, complet: repondu.length === lues(langue).length };
 }

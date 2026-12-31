@@ -1,7 +1,7 @@
 // sw.js — Ouvre l'app sans connexion : ce qui a déjà été ouvert, le Coran une fois feuilleté, et les prêches enregistrés.
 // En ligne, rien ne change : le réseau répond toujours en premier. La copie ne sert que s'il manque ou tarde trop.
 // Inscrit par index.html (Nour.horsLigne). Aucune réponse de /api/ n'est copiée, ni aucun enregistrement sonore, ni les livres de la bibliothèque (trop lourds, et un livre peut être retiré).
-const CACHE = 'nour-imam-1', ATTENTE = 5000, SANS = /\/(api|assets\/arabe\/voix|assets\/livres\/(?!registre|textes))/;
+const CACHE = 'nour-imam-1', ATTENTE = 5000, SANS = /\/(api|assets\/arabe\/voix|assets\/livres\/(?!registre|textes|fiches|reserves))/;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 const marque = r => r.headers.get('etag') || r.headers.get('last-modified') || '';

@@ -69,7 +69,7 @@
   "Al-Umm (Shafi'ite)": "Al-Umm (Shafi'i)",
   "Al-Mughni (Hanbalite)": "Al-Mughni (Hanbali)",
   "Al-Majmu' (Shafi'ite)": "Al-Majmu' (Shafi'i)",
-  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid (Maliki)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid",
   "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (Juzuu ya 4)",
   "Al-Mahalli et as-Suyuti": "Al-Mahalli na as-Suyuti",
   "Ibn Rushd / Averroès": "Ibn Rushd / Averroes"
@@ -501,7 +501,7 @@
   ],
   "sira/Zad al-Ma'ad": [
    "Huchunguza uongofu wa Mtume ﷺ katika nyanja zote: ibada, tiba, mahusiano, vita. Si sira tu bali ni mwongozo wa maisha ya Mtume.",
-   "Kazi bora inayotambuliwa na wanachuoni wote"
+   "Kitabu mashuhuri cha kale"
   ],
   "sira/Ash-Shifa": [
    "Kitabu kuhusu sifa, tabia na haki za Mtume ﷺ. Kazi mashuhuri kuhusu upendo na heshima kwa Mtume wa Allah.",
@@ -512,16 +512,16 @@
    "Rejea kuu ya kihistoria"
   ],
   "sira/Ash-Shama'il al-Muhammadiyya": [
-   "Maelezo ya kina kuhusu umbo, tabia na mazoea ya kila siku ya Mtume ﷺ. Mkusanyiko wa hadithi sahihi kumhusu.",
-   "Sahihi — cha mwanahadithi mkubwa Tirmidhi"
+   "Maelezo ya kina ya umbo, tabia na mazoea ya kila siku ya Mtume ﷺ. Mkusanyiko wa riwaya zenye daraja tofauti.",
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
-   "Visa vya manabii vilivyotolewa TU katika Qur'ani na hadithi sahihi. Ibn Kathir hukataa vikali visa vya kubuni vya Israiliyat.",
-   "Rejea ya kuaminika ZAIDI — huepuka visa vya uongo"
+   "Visa vya manabii kutoka kwenye Qurani, hadithi na riwaya za kale. Ibn Kathir anakosoa ndani yake visa vingi vya Kiisraeli.",
+   "Kitabu mashuhuri cha kale"
   ],
   "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
    "Sehemu ya ensaiklopidia yake ya historia kuhusu manabii waliotangulia Uislamu, pamoja na uchambuzi wa vyanzo.",
-   "Makini na iliyothibitishwa"
+   "Kitabu mashuhuri cha kale"
   ],
   "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
    "Maelezo ya aya za Qur'ani zinazosimulia visa vya manabii (Musa, Ibrahim, Isa...), pamoja na muktadha na mafunzo.",
@@ -553,43 +553,43 @@
   ],
   "hadith/Musnad Ahmad": [
    "Mkusanyiko mkubwa sana wa hadithi zaidi ya 27,000, uliopangwa kwa Sahaba aliyepokea. Hazina kwa watafiti.",
-   "Mpana — daraja tofauti, zimehakikiwa na al-Arna'ut"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Muwatta' Malik": [
    "Mkusanyiko kongwe zaidi wa hadithi na fiqhi uliohifadhiwa. Msingi wa madhehebu ya Maliki. Huakisi matendo ya watu wa Madina.",
-   "Sahihi mno — kongwe zaidi"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Riyad as-Salihin": [
    "Mkusanyiko wa hadithi sahihi kwa mada kuhusu tabia, ibada na maadili. Maarufu zaidi kwa malezi ya kiroho.",
-   "Sahihi na rahisi — unapendekezwa sana"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Bulugh al-Maram": [
    "Mkusanyiko wa hadithi za hukumu unaotaja wazi daraja na chanzo. Rejea ya kujifunza fiqhi kwa ushahidi.",
-   "Imehakikiwa na mwanachuoni mkubwa Ibn Hajar"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Al-Adab al-Mufrad": [
    "Mkusanyiko wa Bukhari mahususi kuhusu adabu, mwenendo wa kijamii na maadili ya Muislamu ya kila siku.",
-   "Sahihi — cha imam al-Bukhari"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Nukhbat al-Fikr": [
    "Kitabu cha rejea cha elimu ya hadithi (Mustalah): namna ya kupanga, kuhakiki na kuelewa daraja za usahihi.",
    "Rejea kuu ya mbinu"
   ],
   "hadith/Irwa al-Ghalil": [
-   "Uhakiki wa kisasa wa hadithi pamoja na hukumu wazi ya usahihi. Al-Albani ndiye mwanahadithi mkubwa zaidi wa zama hizi.",
+   "Uhakiki wa kisasa wa hadithi pamoja na hukumu wazi ya usahihi.",
    "Rejea ya uhakiki wa kisasa"
   ],
   "hadith/Sahih Ibn Khuzayma": [
-   "Mkusanyiko wa hadithi zilizosahihishwa kwa umakini, unaojulikana kwa ukali wa uteuzi. Mwandishi hupewa jina la imam wa maimamu.",
-   "Sahihi sana - vigezo vya juu"
+   "Mkusanyiko wa hadithi ambazo mwandishi alizikubali kuwa sahihi. Wanazuoni wengine wanajadili baadhi yake.",
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Sahih Ibn Hibban": [
-   "Mkusanyiko mpana wa hadithi sahihi uliopangwa kwa njia ya kipekee kwa mada za imani na matendo.",
-   "Sahihi - rejea inayotambuliwa"
+   "Mkusanyiko wa hadithi ambazo mwandishi alizikubali kuwa sahihi. Wanazuoni wengine wanajadili baadhi yake.",
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Mustadrak al-Hakim": [
-   "Mkusanyiko wa hadithi zilizo sahihi kwa masharti ya Bukhari na Muslim ambazo hawakuzijumuisha. Zilinganishwe na uhakiki.",
-   "Sahihi, ihakikiwe moja moja"
+   "Hadithi ambazo mwandishi aliona zinatimiza masharti ya Bukhari na Muslim lakini wao hawakuziweka. Wanazuoni wamepinga baadhi yake.",
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
    "Mkusanyiko mkubwa sana wa hadithi za hukumu unaounga mkono madhehebu ya Shafi'i, wenye isnadi nyingi.",
@@ -609,7 +609,7 @@
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "Hadithi 40 (42) zinazofupisha misingi ya Uislamu, huhifadhiwa duniani kote. Kila hadithi ni nguzo.",
-   "Sahihi - rejea ya ulimwengu mzima"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "fiqh/Al-Hidaya (Hanafite)": [
    "Kitabu cha rejea cha madhehebu ya Hanafi, yaliyoenea zaidi duniani (Uturuki, Asia ya Kati, bara dogo la India).",
@@ -709,7 +709,7 @@
   ],
   "akhlaq/Al-Adab al-Mufrad": [
    "Mkusanyiko wa hadithi kuhusu mwenendo, kuwaheshimu wazazi, wema kwa jirani, kuzuia hasira, n.k.",
-   "Sahihi — cha al-Bukhari"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "akhlaq/Ihya' Ulum ad-Din": [
    "Kazi bora kuhusu kiroho na kutakasa nafsi. Huunganisha ibada ya nje na ikhlasi ya ndani. Kisomwe kwa umakini kwa sababu ya baadhi ya hadithi dhaifu.",
@@ -721,11 +721,11 @@
   ],
   "akhlaq/Kitab az-Zuhd": [
    "Mkusanyiko kuhusu kutojishughulisha na dunia na uchamungu, kwa mifano ya Mtume ﷺ na Masahaba.",
-   "Sahihi — cha imam Ahmad"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "akhlaq/Riyad as-Salihin (Akhlaq)": [
    "Milango ya mwenendo na maadili kutoka katika mkusanyiko mashuhuri wa hadithi sahihi wa an-Nawawi.",
-   "Sahihi na inapendekezwa sana"
+   "Daraja hutofautiana kwa kila hadithi"
   ],
   "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
    "Sehemu ya Zad al-Ma'ad kuhusu tiba ya Mtume: dawa za asili, asali, habat soda, usafi, uponyaji wa kiroho.",
@@ -733,7 +733,7 @@
   ],
   "tibb/Zad al-Ma'ad (Tome 4)": [
    "Juzuu ya uongofu wa Mtume katika afya, lishe na matibabu ya maradhi ya mwili na moyo.",
-   "Sahihi na kamili"
+   "Kitabu mashuhuri cha kale"
   ],
   "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
    "Kitabu cha mwanahistoria mkubwa adh-Dhahabi kinachounganisha hadithi za afya na elimu ya tiba ya zama zake.",

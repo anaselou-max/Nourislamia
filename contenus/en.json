@@ -67,7 +67,7 @@
   "Al-Umm (Shafi'ite)": "Al-Umm (Shafi'i)",
   "Al-Mughni (Hanbalite)": "Al-Mughni (Hanbali)",
   "Al-Majmu' (Shafi'ite)": "Al-Majmu' (Shafi'i)",
-  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid (Maliki)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid",
   "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (Volume 4)",
   "Al-Mahalli et as-Suyuti": "Al-Mahalli and as-Suyuti",
   "Ibn Hicham": "Ibn Hisham",
@@ -500,7 +500,7 @@
   ],
   "sira/Zad al-Ma'ad": [
    "Studies the guidance of the Prophet ﷺ in all areas: worship, medicine, relationships, war. Not just a biography but a guide to prophetic living.",
-   "Masterpiece recognized by all scholars"
+   "Classic work"
   ],
   "sira/Ash-Shifa": [
    "Work on the qualities, character and rights of the Prophet ﷺ. A classic on the love and respect due to the Messenger of Allah.",
@@ -511,16 +511,16 @@
    "Major historical reference"
   ],
   "sira/Ash-Shama'il al-Muhammadiyya": [
-   "Detailed description of the physical appearance, character and daily habits of the Prophet ﷺ. Collection of authentic hadiths about his person.",
-   "Authentic — by the great muhaddith Tirmidhi"
+   "A detailed description of the Prophet’s ﷺ appearance, character and daily habits. A collection of reports whose gradings vary.",
+   "Gradings vary from hadith to hadith"
   ],
   "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
-   "The stories of the prophets taken ONLY from the Quran and authentic hadiths. Ibn Kathir rigorously rejects invented Israelite narrations.",
-   "THE reliable reference — avoids false stories"
+   "The stories of the prophets, from the Quran, hadiths and early reports. Ibn Kathir criticises many Israelite accounts in it.",
+   "Classic work"
   ],
   "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
    "The section of his historical encyclopedia devoted to the prophets before Islam, with critical analysis of sources.",
-   "Rigorous and authenticated"
+   "Classic work"
   ],
   "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
    "The explanations of the Quranic verses recounting the prophets (Musa, Ibrahim, Isa...), with context and lessons.",
@@ -552,23 +552,23 @@
   ],
   "hadith/Musnad Ahmad": [
    "Immense collection of over 27,000 hadiths, organized by narrating Companion. A goldmine for researchers.",
-   "Vast — variable degrees, verified by al-Arnaout"
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Muwatta' Malik": [
    "The oldest preserved collection of hadiths and Fiqh. Foundation of the Maliki school. Reflects the practice of Medina.",
-   "Extremely authentic — the oldest"
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Riyad as-Salihin": [
    "Thematic collection of authentic hadiths on behavior, worship and ethics. The most popular for spiritual education.",
-   "Authentic and accessible — highly recommended"
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Bulugh al-Maram": [
    "Collection of legal hadiths with precise mention of degree and source. Reference tool for learning Fiqh through evidence.",
-   "Authenticated by the great Ibn Hajar"
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Al-Adab al-Mufrad": [
    "Bukhari's collection specifically on good manners, social behavior and everyday Muslim ethics.",
-   "Authentic — by al-Bukhari"
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Nukhbat al-Fikr": [
    "Reference manual on the science of hadith (Mustalah): how to classify, verify and understand degrees of authenticity.",
@@ -579,16 +579,16 @@
    "Contemporary verification reference"
   ],
   "hadith/Sahih Ibn Khuzayma": [
-   "Collection of rigorously authentic hadiths, renowned for its great selectivity. The author was nicknamed Imam of imams.",
-   "Very authentic — high standards"
+   "A collection of hadiths its author accepted as authentic. Other scholars dispute some of them.",
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Sahih Ibn Hibban": [
-   "Vast collection of authentic hadiths organized according to a unique method by themes of faith and practice.",
-   "Authentic — recognized reference"
+   "A collection of hadiths its author accepted as authentic. Other scholars dispute some of them.",
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Mustadrak al-Hakim": [
-   "Collection of authentic hadiths according to the criteria of Bukhari and Muslim that they did not include. To cross-check with verifications.",
-   "Authentic, to verify case by case"
+   "Hadiths the author judged to meet the criteria of Bukhari and Muslim, which they did not include. Scholars have contested some of them.",
+   "Gradings vary from hadith to hadith"
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
    "Immense collection of legal hadiths supporting the Shafi'i school, well documented with chains.",
@@ -608,7 +608,7 @@
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "The 40 (42) hadiths that summarize the foundations of Islam, memorized worldwide. Each hadith is a pillar.",
-   "Authentic — universal reference"
+   "Gradings vary from hadith to hadith"
   ],
   "fiqh/Al-Hidaya (Hanafite)": [
    "The reference manual of the Hanafi school, the most widespread in the world (Turkey, Central Asia, Indian subcontinent).",
@@ -708,7 +708,7 @@
   ],
   "akhlaq/Al-Adab al-Mufrad": [
    "Collection of hadiths on behavior, respect for parents, kindness to neighbors, anger management, etc.",
-   "Authentic — by al-Bukhari"
+   "Gradings vary from hadith to hadith"
   ],
   "akhlaq/Ihya' Ulum ad-Din": [
    "Masterpiece on spirituality and purification of the soul. Links outward worship to inner sincerity. To be read with discernment for some weak hadiths.",
@@ -720,11 +720,11 @@
   ],
   "akhlaq/Kitab az-Zuhd": [
    "Collection on detachment from the material world and piety, through the examples of the Prophet ﷺ and the Companions.",
-   "Authentic — by Imam Ahmad"
+   "Gradings vary from hadith to hadith"
   ],
   "akhlaq/Riyad as-Salihin (Akhlaq)": [
    "The chapters on behavior and ethics taken from the famous collection of authentic hadiths by an-Nawawi.",
-   "Authentic and highly recommended"
+   "Gradings vary from hadith to hadith"
   ],
   "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
    "Part of Zad al-Ma'ad devoted to prophetic medicine: natural remedies, honey, black seed, hygiene, spiritual healing.",
@@ -732,7 +732,7 @@
   ],
   "tibb/Zad al-Ma'ad (Tome 4)": [
    "The volume dedicated to prophetic guidance on health, nutrition and treatment of diseases of body and heart.",
-   "Authentic and complete"
+   "Classic work"
   ],
   "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
    "Work by the great historian adh-Dhahabi combining hadiths on health with the medical knowledge of his time.",

@@ -53,11 +53,11 @@
  "ritesPanne": "The guide could not be opened. Check your connection, then try again.",
  "subT": "عِلْم — knowledge",
  "wAr": "عِلْم — authentic knowledge",
- "desc": "Ask your question about Islam. <strong>Nour</strong> answers with exact sources, authenticity degrees and <strong>complete transmission chains</strong> — that you can verify yourself.",
+ "desc": "Explore the sources of the Islamic tradition. Read the <strong>original texts</strong>, their references and the available assessments of specialists, with any differences and reservations.",
  "verify": "You can verify every answer yourself",
  "sugLabel": "Where to begin",
  "dom": "Domains",
- "status": "{n} authentic sources",
+ "status": "{n} sources and references",
  "ph": "Ask your question about Islam...",
  "hint": "↵ Send · ⇧↵ New line",
  "ouvrirMenu": "Open the menu",
@@ -149,11 +149,11 @@
   ],
   "sira": [
    "Sira",
-   "The authentic biography of the Prophet ﷺ, from his birth to his death."
+   "The biography of the Prophet ﷺ, from his birth to his death."
   ],
   "anbiya": [
    "The Prophets",
-   "Authentic accounts from Ibn Kathir only, without legends."
+   "The accounts of the prophets as reported by Ibn Kathir."
   ],
   "hadith": [
    "Hadiths",
@@ -180,11 +180,11 @@
    "The science of verifying transmission chains."
   ]
  },
- "catDetailDesc": "Here are the authentic sources the AI uses for this field. Click below to ask your question.",
+ "catDetailDesc": "Here are the sources and references for this field: original texts, references and documented rulings by specialists. Click below to ask your question.",
  "askCatBtn": "Ask a question about this field",
  "clickDetail": "Click for full detail + Isnad",
- "mTitle": "The {n} Integrated Sources",
- "mDesc": "Well-known works of the Islamic tradition. Being listed here does not validate every text they report.",
+ "mTitle": "{n} sources and references",
+ "mDesc": "Find the original texts, their references and the documented gradings of specialists. Well-known works of the Islamic tradition. Being listed here does not validate every text they report.",
  "dPresentation": "Presentation",
  "dMethod": "Method & Authenticity",
  "dChain": "Transmission chain (Isnad)",
@@ -196,8 +196,8 @@
  "sensNote": "Meaning translated for Nour Islamia. The Arabic text prevails.",
  "chaineAbregee": "Abridged chain: not every narrator is named.",
  "hadithsTitle": "Essential Hadiths",
- "hadithsSub": "{n} authentic hadiths with Isnad",
- "hadithsIntro": "Essential authentic hadiths — Arabic text, translation and chain of transmission (Isnad). Instant display.",
+ "hadithsSub": "{n} hadiths with Isnad",
+ "hadithsIntro": "Essential hadiths — Arabic text, translation and chain of transmission (Isnad). Instant display.",
  "aiName": "Nour Islamia",
  "taille": {
   "titre": "Text size",
@@ -239,7 +239,7 @@
  "exported": "Exported",
  "expQuestion": "Question",
  "expAnswer": "Answer with sources",
- "expFooter": "Authentic sources with verifiable chains of transmission",
+ "expFooter": "Sources and references you can consult",
  "expVerify": "Answer written by an AI. Only the verses and the hadiths followed by a sunnah.com link come from checked texts; please verify the rest with a person of knowledge.",
  "priere": {
   "title": "Prayer Times",
