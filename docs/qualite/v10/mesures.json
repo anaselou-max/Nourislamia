@@ -319,8 +319,9 @@
  "bibliotheque": {
   "total": 75,
   "etats": {
-   "complet": 32,
-   "incomplet": 15,
+   "complet": 30,
+   "incomplet": 16,
+   "intégralité non établie": 1,
    "sans texte": 28
   },
   "relies_ia": [

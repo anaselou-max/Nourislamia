@@ -560,16 +560,16 @@
    "Wichtiges Geschichtswerk"
   ],
   "sira/Ash-Shama'il al-Muhammadiyya": [
-   "Ausführliche Beschreibung der Erscheinung, des Charakters und der täglichen Gewohnheiten des Propheten ﷺ. Sammlung authentischer Hadithe über seine Person.",
-   "Authentisch — vom großen Hadithgelehrten at-Tirmidhi"
+   "Ausführliche Beschreibung von Aussehen, Charakter und Alltagsgewohnheiten des Propheten ﷺ. Sammlung von Berichten unterschiedlichen Grades.",
+   "Grade je nach Hadith verschieden"
   ],
   "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
-   "Die Geschichten der Propheten, AUSSCHLIESSLICH aus dem Koran und authentischen Hadithen. Ibn Kathir weist erfundene Isra'iliyyat streng zurück.",
-   "DAS zuverlässige Standardwerk — ohne falsche Geschichten"
+   "Die Geschichten der Propheten nach dem Koran, Hadithen und alten Berichten. Ibn Kathir kritisiert darin viele israelitische Erzählungen.",
+   "Klassisches Werk"
   ],
   "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
    "Der Teil seiner Geschichtsenzyklopädie über die Propheten vor dem Islam, mit kritischer Prüfung der Quellen.",
-   "Sorgfältig und geprüft"
+   "Klassisches Werk"
   ],
   "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
    "Erklärungen der Koranverse über die Propheten (Musa, Ibrahim, Isa...), mit Zusammenhang und Lehren.",
@@ -601,23 +601,23 @@
   ],
   "hadith/Musnad Ahmad": [
    "Gewaltige Sammlung von über 27.000 Hadithen, geordnet nach dem überliefernden Gefährten. Eine Fundgrube für Forschende.",
-   "Umfangreich — unterschiedliche Grade, geprüft von al-Arna'ut"
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Muwatta' Malik": [
    "Die älteste erhaltene Sammlung von Hadith und Rechtslehre. Grundlage der malikitischen Rechtsschule. Spiegelt die Praxis Medinas wider.",
-   "Äußerst authentisch — das älteste"
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Riyad as-Salihin": [
    "Thematische Sammlung authentischer Hadithe über Verhalten, Gottesdienst und Ethik. Die beliebteste für die geistige Erziehung.",
-   "Authentisch und zugänglich — sehr empfohlen"
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Bulugh al-Maram": [
    "Sammlung von Rechtshadithen mit genauer Angabe von Grad und Quelle. Standardwerk, um die Rechtslehre anhand der Belege zu lernen.",
-   "Geprüft vom großen Ibn Hadschar"
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Al-Adab al-Mufrad": [
    "Bukharis Sammlung eigens über gutes Benehmen, Umgang miteinander und die Ethik des Muslims im Alltag.",
-   "Authentisch — von Imam al-Bukhari"
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Nukhbat al-Fikr": [
    "Lehrbuch der Hadithwissenschaft (Mustalah): wie man die Grade der Authentizität bestimmt, prüft und versteht.",
@@ -628,16 +628,16 @@
    "Maßgebliche Prüfung der Gegenwart"
   ],
   "hadith/Sahih Ibn Khuzayma": [
-   "Sammlung sorgfältig als authentisch eingestufter Hadithe, bekannt für ihre strenge Auswahl. Der Verfasser trägt den Beinamen Imam der Imame.",
-   "Sehr authentisch - hohe Ansprüche"
+   "Sammlung von Hadithen, die ihr Autor als authentisch aufnahm. Andere Gelehrte bestreiten einige davon.",
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Sahih Ibn Hibban": [
-   "Umfangreiche Sammlung authentischer Hadithe, auf einzigartige Weise nach Themen von Glauben und Praxis geordnet.",
-   "Authentisch - anerkanntes Standardwerk"
+   "Sammlung von Hadithen, die ihr Autor als authentisch aufnahm. Andere Gelehrte bestreiten einige davon.",
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Mustadrak al-Hakim": [
-   "Sammlung von Hadithen, die nach den Kriterien von Bukhari und Muslim authentisch sind, von ihnen aber nicht aufgenommen wurden. Mit Prüfungen abgleichen.",
-   "Authentisch, im Einzelfall zu prüfen"
+   "Hadithe, die der Autor nach den Kriterien von Bukhari und Muslim für gültig hielt und die diese nicht aufnahmen. Gelehrte haben einen Teil davon beanstandet.",
+   "Grade je nach Hadith verschieden"
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
    "Gewaltige Sammlung von Rechtshadithen zur Stützung der schafiitischen Rechtsschule, reich mit Überlieferungsketten belegt.",
@@ -657,7 +657,7 @@
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "Die 40 (42) Hadithe, die die Grundlagen des Islam zusammenfassen und weltweit auswendig gelernt werden. Jeder Hadith ist eine Säule.",
-   "Authentisch - weltweites Standardwerk"
+   "Grade je nach Hadith verschieden"
   ],
   "fiqh/Al-Hidaya (Hanafite)": [
    "Das Lehrbuch der hanafitischen Rechtsschule, der weltweit verbreitetsten (Türkei, Zentralasien, indischer Subkontinent).",
@@ -725,7 +725,7 @@
   ],
   "aqida/Al-Aqida at-Tahawiyya": [
    "Zusammenfassung des sunnitischen Glaubens, über Jahrhunderte von der großen Mehrheit der Gelehrten anerkannt. Überall gelehrter Grundtext.",
-   "Fast einhelliger Konsens der Gelehrten"
+   "Klassisches Werk"
   ],
   "aqida/As-Sanusiyya": [
    "Glaubenslehre der ascharitischen Schule, in Nord- und Westafrika sehr verbreitet. Behandelt die Eigenschaften Allahs mit Vernunft und Offenbarung.",
@@ -757,7 +757,7 @@
   ],
   "akhlaq/Al-Adab al-Mufrad": [
    "Sammlung von Hadithen über Verhalten, Achtung vor den Eltern, Güte zum Nachbarn, Beherrschung des Zorns und mehr.",
-   "Authentisch — von al-Bukhari"
+   "Grade je nach Hadith verschieden"
   ],
   "akhlaq/Ihya' Ulum ad-Din": [
    "Meisterwerk über Spiritualität und die Läuterung der Seele. Verbindet den äußeren Gottesdienst mit innerer Aufrichtigkeit. Wegen einiger schwacher Hadithe mit Bedacht zu lesen.",
@@ -769,11 +769,11 @@
   ],
   "akhlaq/Kitab az-Zuhd": [
    "Sammlung über die Loslösung vom Weltlichen und die Frömmigkeit, anhand von Beispielen des Propheten ﷺ und der Gefährten.",
-   "Authentisch — von Imam Ahmad"
+   "Grade je nach Hadith verschieden"
   ],
   "akhlaq/Riyad as-Salihin (Akhlaq)": [
    "Die Kapitel über Verhalten und Ethik aus der berühmten Sammlung authentischer Hadithe von an-Nawawi.",
-   "Authentisch und sehr empfohlen"
+   "Grade je nach Hadith verschieden"
   ],
   "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
    "Der Teil von Zad al-Ma'ad über die prophetische Medizin: natürliche Heilmittel, Honig, Schwarzkümmel, Hygiene, geistige Heilung.",
@@ -781,7 +781,7 @@
   ],
   "tibb/Zad al-Ma'ad (Tome 4)": [
    "Der Band über die prophetische Rechtleitung bei Gesundheit, Ernährung und der Behandlung von Krankheiten des Körpers und des Herzens.",
-   "Authentisch und vollständig"
+   "Klassisches Werk"
   ],
   "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
    "Werk des großen Historikers adh-Dhahabi, das Hadithe über Gesundheit mit dem medizinischen Wissen seiner Zeit verbindet.",

@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { N, lire } from './_langues.js';
+import { jugements, reserve } from '../attributions-hadith.js';
 import { TOUTES, INVOCATIONS, RYTHMES, VERSETS_FIXES, REF_VERSET, REF_HADITH, cle, citations, duree } from '../imam-document.js';
 
 // ── ÉCRITURE ARABE ── pour chercher et comparer seulement ; le texte montré reste celui de la source
@@ -21,7 +22,8 @@ const jetons = s => nu(s).split(' ').filter(x => x.length > 1 && !VIDES.has(x)).
 // ── RECUEILS ──
 const unefois = f => { let p; return () => (p ||= f().catch(e => { p = null; throw e; })); };
 const chemin = f => join(process.cwd(), f);
-export const recueil = unefois(async () => { const l = JSON.parse(gunzipSync(await readFile(chemin('assets/imam/hadiths.json.gz')))), par = new Map(l.map(h => [h.i, h])); return { l, par }; });
+// Le fichier reste entier ; à la lecture, seuls restent les jugements dont l'auteur est établi, et un hadith jugé avec une réserve perdue n'est plus proposé par l'IA
+export const recueil = unefois(async () => { const l = JSON.parse(gunzipSync(await readFile(chemin('assets/imam/hadiths.json.gz')))).map(h => (h.g?.length ? { ...h, g: jugements(h.i, h.g).avis.map(x => [x.nom, x.degre]), ...(reserve(h.i) && { m: 1 }) } : h)), par = new Map(l.map(h => [h.i, h])); return { l, par }; });
 export const formules = () => lire('assets/imam/formules.json');
 const deux = n => String(n).padStart(2, '0');
 const coran = unefois(async () => {

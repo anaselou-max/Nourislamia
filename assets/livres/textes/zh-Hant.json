@@ -18,7 +18,7 @@
  "sourcesNourAide": "Nour 回答時會收到這些書中的段落。",
  "filtres": {
   "tout": "全部",
-  "complet": "可全文閱讀",
+  "complet": "未發現缺漏",
   "langue": "我的語言",
   "externe": "尚未收錄"
  },
@@ -40,11 +40,12 @@
  "sommaire": "目錄",
  "chapitres": "章節",
  "etat": {
-  "complet": "全文",
-  "sans_preface": "正文完整，缺作者序言",
+  "complet": "未發現缺漏",
+  "sans_preface": "缺作者序言",
   "partiel": "正文不完整",
   "externe": "正文尚未收錄",
-  "verif": "核查中"
+  "verif": "核查中",
+  "incertain": "完整性尚未確定"
  },
  "manque": {
   "preface": "缺少作者序言。",
@@ -57,7 +58,10 @@
   "coupes": {
    "other": "來源中有 {n} 個段落被截斷。"
   },
-  "fin": "來源在全書結束之前就中斷了。"
+  "fin": "來源在全書結束之前就中斷了。",
+  "part": "與對照版本相比，約缺 {n}% 的內容。",
+  "entrees": "沒有條目的編號：{n}。與另一電子文本的程式比對未發現遺失的聖訓。",
+  "livres": "此處嚴重不完整的部分："
  },
  "edition": "版本",
  "voirEdition": "查看版本",
@@ -69,7 +73,7 @@
  "transcription": "文字錄入",
  "transcriptionAide": "已由程式檢查，尚未經人工審閱。印刷頁碼不詳。",
  "religieux": "宗教評定",
- "religieuxAide": "完整的書可能載有不同意見或羸弱的傳述。所示等級出自列名的學者，NourIslamia 不作任何評定。",
+ "religieuxAide": "一本書可能載有不同意見或羸弱的傳述。只有在評定者得到確認時才顯示等級。NourIslamia 不作任何評定。",
  "traductions": "譯本",
  "traductionsAide": "出版方譯本，版本 {v}。NourIslamia 未審閱。",
  "sansTraduction": "目前沒有已出版的譯本。每段都可以按需翻譯。",
@@ -148,5 +152,55 @@
  "extraitDe": "摘自",
  "transcriptionPages": "已由程式檢查，尚未經人工審閱。頁碼為來源所標註的印刷版頁碼。",
  "sommaireAide": "完整性依據來源的目錄判斷，仍需與印刷版對照。",
- "lireSource": "在來源處閱讀：{s}"
+ "lireSource": "在來源處閱讀：{s}",
+ "jamaisCompare": "尚未與印刷版本核對。",
+ "avisReserve": "此評定附有保留，我們的來源未予保存。",
+ "avisProbable": "可能的歸屬",
+ "avisEcartes": "部分評定未顯示：其評定者尚未確認。",
+ "sci": {
+  "titre": "學術資訊",
+  "aide": "供研究者參考。我們不知道的內容標為「未知」。",
+  "inconnu": "未知",
+  "dispo": "可用性",
+  "la": "可閱讀",
+  "partie": "部分可閱讀",
+  "non": "不可閱讀",
+  "verifiee": "已與確定的印刷版本核對",
+  "probable": "可能完整，尚未核對",
+  "partielle": "部分",
+  "indeterminee": "未確定",
+  "documentee": "有據可查",
+  "provPartie": "部分有據可查",
+  "droits": "權利",
+  "oui": "允許",
+  "limite": "有限制",
+  "confirmer": "有待確認",
+  "nonAutorise": "不允許",
+  "lecture": "閱讀",
+  "partage": "分享",
+  "traduction": "翻譯",
+  "ia": "傳送給人工智慧",
+  "relecture": "人工審閱",
+  "aucune": "未經人工審閱",
+  "relPartielle": "部分審閱",
+  "relDocumentaire": "文獻核查",
+  "relScientifique": "學術認可",
+  "titres": "其他書名",
+  "naissance": "出生（回曆）",
+  "deces": "去世（回曆）",
+  "discipline": "學科",
+  "saisie": "電子文本所據版本",
+  "comparaison": "對照版本",
+  "chapitres": "章節",
+  "comptes": "現有：{p} · 缺失：{a}",
+  "passages": "段落",
+  "modif": "文本最近修改",
+  "controles": "檢查",
+  "programme": "僅由程式檢查",
+  "nour": "Nour 是否使用",
+  "utilOui": "是",
+  "utilExtraits": "僅摘錄",
+  "utilNon": "否",
+  "langues": "語言"
+ }
 }

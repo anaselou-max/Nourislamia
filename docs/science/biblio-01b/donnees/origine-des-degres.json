@@ -1,0 +1,144 @@
+{
+ "base_identique_au_fournisseur": {
+  "abudawud": "5272 / 5272",
+  "tirmidhi": "3924 / 3924",
+  "nasai": "5679 / 5679",
+  "ibnmajah": "4338 / 4338"
+ },
+ "editeurs": [
+  {
+   "recueil": "abudawud",
+   "nom_affiche": "Muhammad Muhyi Al-Din Abdul Hamid",
+   "livre_shamela": 1726,
+   "degres sous ce nom": 5169,
+   "étiquette « حكم الألباني » à cet endroit": 5163,
+   "verdict lu": 5156,
+   "verdict = nom affiché": 5078,
+   "même famille que le nom affiché": 5128,
+   "cas où la base distingue ce nom d’al-Albani": 169,
+   "  … la page donne la valeur mise sous ce nom, étiquetée al-Albani": 163,
+   "  … la page donne l’autre valeur": 0,
+   "page non retrouvée par programme": 6,
+   "etiquettes_dans_le_livre": 5174
+  },
+  {
+   "recueil": "tirmidhi",
+   "nom_affiche": "Ahmad Muhammad Shakir",
+   "livre_shamela": 1435,
+   "degres sous ce nom": 3667,
+   "étiquette « حكم الألباني » à cet endroit": 3614,
+   "verdict lu": 3614,
+   "verdict = nom affiché": 3575,
+   "même famille que le nom affiché": 3605,
+   "cas où la base distingue ce nom d’al-Albani": 121,
+   "  … la page donne la valeur mise sous ce nom, étiquetée al-Albani": 116,
+   "  … la page donne l’autre valeur": 3,
+   "page non retrouvée par programme": 53,
+   "etiquettes_dans_le_livre": 3740
+  },
+  {
+   "recueil": "nasai",
+   "nom_affiche": "Abu Ghuddah",
+   "livre_shamela": 829,
+   "degres sous ce nom": 5609,
+   "étiquette « حكم الألباني » à cet endroit": 5608,
+   "verdict lu": 5571,
+   "verdict = nom affiché": 5481,
+   "même famille que le nom affiché": 5558,
+   "cas où la base distingue ce nom d’al-Albani": 253,
+   "  … la page donne la valeur mise sous ce nom, étiquetée al-Albani": 248,
+   "  … la page donne l’autre valeur": 2,
+   "page non retrouvée par programme": 1,
+   "etiquettes_dans_le_livre": 5700
+  },
+  {
+   "recueil": "ibnmajah",
+   "nom_affiche": "Muhammad Fouad Abd al-Baqi",
+   "livre_shamela": 1198,
+   "degres sous ce nom": 4309,
+   "étiquette « حكم الألباني » à cet endroit": 4292,
+   "verdict lu": 4287,
+   "verdict = nom affiché": 4263,
+   "même famille que le nom affiché": 4279,
+   "cas où la base distingue ce nom d’al-Albani": 216,
+   "  … la page donne la valeur mise sous ce nom, étiquetée al-Albani": 213,
+   "  … la page donne l’autre valeur": 3,
+   "page non retrouvée par programme": 17,
+   "etiquettes_dans_le_livre": 4299
+  }
+ ],
+ "bashar": {
+  "degres sous ce nom": 2384,
+  "parole d’at-Tirmidhi lisible": 2217,
+  "égal à la parole d’at-Tirmidhi": 2052,
+  "égal à al-Albani": 348,
+  "valeur Hasan Sahih": 1721,
+  "égal, valeur Hasan Sahih": 1641,
+  "valeur Hasan": 429,
+  "égal, valeur Hasan": 349,
+  "valeur Daif": 107,
+  "égal, valeur Daif": 0,
+  "valeur Sahih": 125,
+  "égal, valeur Sahih": 62,
+  "valeur Mauquf": 1,
+  "égal, valeur Mauquf": 0,
+  "valeur Batil": 1,
+  "égal, valeur Batil": 0,
+  "sans valeur sous ce nom": 1540,
+  "  … dont at-Tirmidhi se prononce": 681
+ },
+ "arnaut": [
+  {
+   "recueil": "abudawud",
+   "livre_shamela": "117359",
+   "degres sous ce nom": 3170,
+   "page retrouvée": 3161,
+   "verdict présent dans la note": 3127,
+   "formule rare": 252,
+   "  … formule rare retrouvée dans la note": 251,
+   "contredit al-Albani": 236,
+   "  … et la note porte bien ce verdict": 233,
+   "page non retrouvée": 9,
+   "valeur rare, non comparée": 23
+  },
+  {
+   "recueil": "ibnmajah",
+   "livre_shamela": "98138",
+   "degres sous ce nom": 3239,
+   "page retrouvée": 3237,
+   "verdict présent dans la note": 3225,
+   "formule rare": 535,
+   "  … formule rare retrouvée dans la note": 535,
+   "contredit al-Albani": 246,
+   "  … et la note porte bien ce verdict": 244,
+   "valeur rare, non comparée": 9,
+   "page non retrouvée": 2
+  }
+ ],
+ "etiquette_en_ligne_le_31_12_2026": {
+  "1726": {
+   "pages lues": 787,
+   "dont « حكم الألباني »": 588
+  },
+  "7895": {
+   "pages lues": 538,
+   "dont « حكم الألباني »": 0
+  },
+  "1198": {
+   "pages lues": 882,
+   "dont « حكم الألباني »": 657
+  },
+  "1435": {
+   "pages lues": 832,
+   "dont « حكم الألباني »": 510
+  },
+  "117359": {
+   "pages lues": 106,
+   "dont « حكم الألباني »": 0
+  },
+  "98138": {
+   "pages lues": 20,
+   "dont « حكم الألباني »": 0
+  }
+ }
+}

@@ -2,10 +2,10 @@
 bukhari,صحيح البخاري,Muhammad ibn Isma'il al-Bukhari,hadith,inconnu,complet,7277,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
 muslim,صحيح مسلم,Muslim ibn al-Hajjaj,hadith,inconnu,complet,7368,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
 abudawud,سنن أبي داود,Abu Dawud as-Sijistani,hadith,inconnu,complet,5276,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
-tirmidhi,جامع الترمذي,Muhammad ibn 'Isa at-Tirmidhi,hadith,inconnu,incomplet,4053,"{""numeros"": 1}",non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Trouver une édition autorisée qui comble le manque
+tirmidhi,جامع الترمذي,Muhammad ibn 'Isa at-Tirmidhi,hadith,inconnu,incomplet,4053,"{""fin"": 1}",non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Trouver une édition autorisée qui comble le manque
 nasai,سنن النسائي,Ahmad ibn Shu'ayb an-Nasa'i,hadith,inconnu,complet,5768,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
 ibnmajah,سنن ابن ماجه,Muhammad ibn Yazid Ibn Majah,hadith,inconnu,complet,4345,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
-malik,موطأ مالك,Malik ibn Anas,hadith_fiqh,maliki,complet,1861,aucune connue,par mots,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
+malik,موطأ مالك,Malik ibn Anas,hadith_fiqh,maliki,incomplet,1861,parties très incomplètes ici : كتاب القراض، كتاب المدبر، كتاب المكاتب، كتاب الوصية، كتاب الفرائض,par mots,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
 riyad,رياض الصالحين,Yahya ibn Sharaf an-Nawawi,ethique,inconnu,incomplet,1896,"{""preface"": 1}",non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Trouver une édition autorisée qui comble le manque
 adab,الأدب المفرد,Muhammad ibn Isma'il al-Bukhari,ethique,inconnu,complet,1326,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
 shamail,الشمائل المحمدية,Muhammad ibn 'Isa at-Tirmidhi,sira,inconnu,complet,402,aucune connue,non,Paquet npm « hadith » 1.3.0 (faressoft),"MIT, déclarée par le dépôt",oui,Relecture humaine de la transcription
@@ -15,7 +15,7 @@ mukhtasar,المختصر في التفسير,Centre Tafsir pour les études cora
 muyassar,التفسير الميسر,Complexe du Roi Fahd,tafsir,inconnu,complet,6236,aucune connue,non,"Centre Tafsir pour les études coraniques, données de tafsir-mcp",CC BY 4.0,oui,Relecture humaine de la transcription
 sadi,تفسير السعدي,'Abd ar-Rahman as-Sa'di,tafsir,inconnu,incomplet,6236,"{""preface"": 1}",par verset,"Centre Tafsir pour les études coraniques, données de tafsir-mcp",CC BY 4.0,oui,Trouver une édition autorisée qui comble le manque
 ibnkathir,تفسير ابن كثير,Isma'il ibn 'Umar Ibn Kathir,tafsir,inconnu,incomplet,6236,"{""preface"": 1}",par verset,"Centre Tafsir pour les études coraniques, données de tafsir-mcp",CC BY 4.0,oui,Trouver une édition autorisée qui comble le manque
-tabari,تفسير الطبري,Muhammad ibn Jarir at-Tabari,tafsir,inconnu,incomplet,6236,"{""preface"": 1}",non,"Centre Tafsir pour les études coraniques, données de tafsir-mcp",CC BY 4.0,oui,Trouver une édition autorisée qui comble le manque
+tabari,تفسير الطبري,Muhammad ibn Jarir at-Tabari,tafsir,inconnu,incomplet,6236,"{""preface"": 1, ""vides"": 7}",non,"Centre Tafsir pour les études coraniques, données de tafsir-mcp",CC BY 4.0,oui,Trouver une édition autorisée qui comble le manque
 baghawi,تفسير البغوي,Al-Husayn ibn Mas'ud al-Baghawi,tafsir,inconnu,incomplet,6236,"{""coupes"": 4, ""preface"": 1}",non,"Centre Tafsir pour les études coraniques, données de tafsir-mcp",CC BY 4.0,oui,Trouver une édition autorisée qui comble le manque
 nukhba,نخبة الفكر في مصطلح أهل الأثر,Ibn Hajar al-Asqalani,mustalah,inconnu,complet,28,aucune connue,par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 ibnsalah,معرفة أنواع علوم الحديث,Ibn as-Salah,mustalah,inconnu,complet,488,aucune connue,par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
@@ -24,7 +24,7 @@ wasitiyya,العقيدة الواسطية,Ibn Taymiyya,aqida,inconnu,complet,36,
 tibb,الطب النبوي,Ibn al-Qayyim,sira,inconnu,complet,680,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 mughni,المغني,Ibn Qudama,fiqh,hanbali,incomplet,6278,"{""tomes"": 32}",par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
 mabsut,المبسوط,As-Sarakhsi,fiqh,hanafi,complet,6577,aucune connue,par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
-umm,الأم,Imam ash-Shafi'i,fiqh,shafii,complet,7050,aucune connue,par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
+umm,الأم,Imam ash-Shafi'i,fiqh,shafii,intégralité non établie,7050,des traités parfois imprimés avec ce livre n’ont pas été trouvés,par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 bidayamujtahid,بداية المجتهد ونهاية المقتصد,Ibn Rushd / Averroès,fiqh_compare,maliki,complet,1713,aucune connue,par mots,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 muhalla,المحلى بالآثار,Ibn Hazm,fiqh,zahiri,complet,8625,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 ilam,إعلام الموقعين عن رب العالمين,Ibn al-Qayyim,fiqh,hanbali,complet,2883,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
@@ -38,13 +38,13 @@ taqrib,تقريب التهذيب,Ibn Hajar al-Asqalani,hadith,inconnu,complet,19
 darimi,سنن الدارمي,Ad-Darimi,hadith,inconnu,complet,3368,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 ibnkhuzayma,صحيح ابن خزيمة,Ibn Khuzayma,hadith,inconnu,incomplet,3448,"{""numeros"": 3, ""fin"": 1}",non,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
 ibnhibban,صحيح ابن حبان,Ibn Hibban,hadith,inconnu,incomplet,838,"{""tomes"": 53}",non,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
-abdrazzaq,المصنف,Abd ar-Razzaq as-San'ani,hadith,inconnu,incomplet,9793,"{""numeros"": 6, ""fin"": 1}",non,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
+abdrazzaq,المصنف,Abd ar-Razzaq as-San'ani,hadith,inconnu,incomplet,9793,environ 54 % des textes manquent,non,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
 qisas,قصص الأنبياء,Ibn Kathir,sira,inconnu,complet,1223,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 risalashafii,الرسالة,Ash-Shafi'i,fiqh,shafii,complet,457,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 muwafaqat,الموافقات في أصول الشريعة,Ash-Shatibi,fiqh,maliki,complet,1313,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 tawhid,كتاب التوحيد,Muhammad ibn Abd al-Wahhab,aqida,inconnu,complet,167,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 luma,لمعة الاعتقاد,Ibn Qudama,aqida,inconnu,complet,55,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
-lalikai,شرح أصول اعتقاد أهل السنة والجماعة,Al-Lalika'i,aqida,inconnu,incomplet,1638,"{""numeros"": 34, ""fin"": 1}",non,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
+lalikai,شرح أصول اعتقاد أهل السنة والجماعة,Al-Lalika'i,aqida,inconnu,incomplet,1638,environ 34 % des textes manquent,non,Wikisource en arabe,CC BY-SA 4.0,oui,Trouver une édition autorisée qui comble le manque
 barbahari,شرح السنة,Al-Barbahari,aqida,inconnu,complet,50,aucune connue,non,Wikisource en arabe,CC BY-SA 4.0,oui,Relecture humaine de la transcription
 jalalayn,تفسير الجلالين,Al-Mahalli et as-Suyuti,tafsir,inconnu,sans texte,0,tout le texte,non,"contenus/commun.json, api/_consignes.js",inconnu,inconnu,Trouver un fac-similé libre ou une transcription sous licence ouverte
 asbab,أسباب النزول,Al-Wahidi,tafsir,inconnu,sans texte,0,tout le texte,non,"contenus/commun.json, api/_consignes.js",inconnu,inconnu,Trouver un fac-similé libre ou une transcription sous licence ouverte

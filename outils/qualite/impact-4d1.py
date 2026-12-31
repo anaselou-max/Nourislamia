@@ -69,7 +69,7 @@ def bibliotheque():
     inv = {x['id']: x for x in csv.DictReader(open(os.path.join(R, 'docs/bibliotheque/inventaire.csv'), encoding='utf-8-sig'))}
     reg = lire('assets/corpus/registre.json')['ouvrages']; L = []
     for i, r in reg.items():
-        e = inv[i]['etat']; etat = 'complet' if e == 'complet' else 'sans texte' if e == 'absent' else 'incomplet'
+        e = inv[i]['etat']; c = r['completude']; etat = 'sans texte' if e == 'absent' else 'complet' if c.startswith('complet') else 'incomplet' if c.startswith('incomplet') else c
         L.append(dict(id=i, titre=r['titre'], auteur=r['auteur_affiche'], discipline=r['discipline'], ecole=r['ecole'], etat=etat, passages=r.get('passages') or 0,
             manque=str(r.get('parties_absentes') or ''), relie_ia='par mots' if r.get('connecte') else 'par verset' if i in PAR_VERSET else 'non', provenance=r['provenance'], licence=r['licence'],
             droit_ia=r['droits']['transmission_ia'], action=inv[i]['action']))

@@ -18,7 +18,7 @@
  "sourcesNourAide": "Kitab-kitab yang bagiannya diterima Nour untuk menjawab.",
  "filtres": {
   "tout": "Semua",
-  "complet": "Bisa dibaca lengkap",
+  "complet": "Tidak ada kekurangan yang diketahui",
   "langue": "Dalam bahasaku",
   "externe": "Belum ada di sini"
  },
@@ -40,11 +40,12 @@
  "sommaire": "Daftar isi",
  "chapitres": "Bab",
  "etat": {
-  "complet": "Teks lengkap",
-  "sans_preface": "Teks lengkap, tanpa mukadimah penulis",
+  "complet": "Tidak ada kekurangan yang diketahui",
+  "sans_preface": "Tanpa mukadimah penulis",
   "partiel": "Teks belum lengkap",
   "externe": "Teks belum tersedia di sini",
-  "verif": "Sedang diperiksa"
+  "verif": "Sedang diperiksa",
+  "incertain": "Kelengkapan belum dipastikan"
  },
  "manque": {
   "preface": "Mukadimah penulis tidak ada.",
@@ -57,7 +58,10 @@
   "coupes": {
    "other": "{n} bagian terpotong di sumbernya."
   },
-  "fin": "Sumber berhenti sebelum akhir kitab."
+  "fin": "Sumber berhenti sebelum akhir kitab.",
+  "part": "Sekitar {n}% teks tidak ada, dibandingkan dengan edisi pembanding.",
+  "entrees": "Nomor tanpa isi: {n}. Perbandingan otomatis dengan salinan digital lain tidak menunjukkan hadis yang hilang.",
+  "livres": "Bagian yang sangat tidak lengkap di sini:"
  },
  "edition": "Edisi",
  "voirEdition": "Lihat edisi",
@@ -69,7 +73,7 @@
  "transcription": "Transkripsi",
  "transcriptionAide": "Diperiksa oleh program, belum ditinjau oleh manusia. Halaman cetaknya tidak diketahui.",
  "religieux": "Penilaian agama",
- "religieuxAide": "Kitab yang lengkap bisa memuat pendapat yang berbeda atau riwayat yang lemah. Derajat yang ditampilkan berasal dari ulama yang disebut namanya. NourIslamia tidak memberi penilaian.",
+ "religieuxAide": "Sebuah kitab bisa memuat pendapat yang berbeda atau riwayat yang lemah. Derajat hanya ditampilkan jika ulama yang menilainya sudah dipastikan. NourIslamia tidak memberi penilaian.",
  "traductions": "Terjemahan",
  "traductionsAide": "Terjemahan penerbit, versi {v}. Belum ditinjau oleh NourIslamia.",
  "sansTraduction": "Saat ini belum ada terjemahan terbitan. Setiap bagian dapat diterjemahkan sesuai permintaan.",
@@ -148,5 +152,55 @@
  "extraitDe": "Cuplikan dari",
  "transcriptionPages": "Diperiksa oleh program, belum ditinjau oleh seseorang. Nomor halaman mengikuti edisi cetak yang dicatat oleh sumber.",
  "sommaireAide": "Kelengkapan dinilai dari daftar isi sumber. Masih perlu dibandingkan dengan edisi cetak.",
- "lireSource": "Baca di sumbernya: {s}"
+ "lireSource": "Baca di sumbernya: {s}",
+ "jamaisCompare": "Belum dibandingkan dengan edisi cetak.",
+ "avisReserve": "Penilaian ini memiliki catatan yang tidak disimpan oleh sumber kami.",
+ "avisProbable": "kemungkinan penisbatan",
+ "avisEcartes": "Sebagian penilaian tidak ditampilkan: pemberinya belum dipastikan.",
+ "sci": {
+  "titre": "Informasi ilmiah",
+  "aide": "Untuk peneliti. Hal yang tidak kami ketahui ditulis “Tidak diketahui”.",
+  "inconnu": "Tidak diketahui",
+  "dispo": "Ketersediaan",
+  "la": "Tersedia",
+  "partie": "Tersedia sebagian",
+  "non": "Tidak tersedia",
+  "verifiee": "Diperiksa dengan edisi cetak tertentu",
+  "probable": "Kemungkinan lengkap, belum diperiksa",
+  "partielle": "Sebagian",
+  "indeterminee": "Belum ditentukan",
+  "documentee": "Terdokumentasi",
+  "provPartie": "Terdokumentasi sebagian",
+  "droits": "Hak",
+  "oui": "Diizinkan",
+  "limite": "Terbatas",
+  "confirmer": "Perlu dipastikan",
+  "nonAutorise": "Tidak diizinkan",
+  "lecture": "Membaca",
+  "partage": "Berbagi",
+  "traduction": "Terjemahan",
+  "ia": "Pengiriman ke AI",
+  "relecture": "Pemeriksaan manusia",
+  "aucune": "Belum ada pemeriksaan manusia",
+  "relPartielle": "Pemeriksaan sebagian",
+  "relDocumentaire": "Pemeriksaan dokumen",
+  "relScientifique": "Pengesahan ilmiah",
+  "titres": "Judul lain",
+  "naissance": "Lahir (Hijriah)",
+  "deces": "Wafat (Hijriah)",
+  "discipline": "Bidang ilmu",
+  "saisie": "Edisi asal teks digital",
+  "comparaison": "Edisi pembanding",
+  "chapitres": "Bab",
+  "comptes": "ada: {p} · tidak ada: {a}",
+  "passages": "Bagian teks",
+  "modif": "Perubahan terakhir pada teks",
+  "controles": "Pemeriksaan",
+  "programme": "Hanya dengan program",
+  "nour": "Digunakan oleh Nour",
+  "utilOui": "Ya",
+  "utilExtraits": "Hanya kutipan",
+  "utilNon": "Tidak",
+  "langues": "Bahasa"
+ }
 }

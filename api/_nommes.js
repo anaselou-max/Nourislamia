@@ -36,7 +36,7 @@ export async function classer(id, plan, { synonymes = false } = {}) {
 export async function etat(id) {
   const f = await unFonds(), o = await C.fiche(id), e = Object.hasOwn(f.registre.editions, id); if (!o && !e) return { ouvrage: id, identifiant: null, statut: 'absent de la bibliothèque', autorise: false };
   const identifiant = o?.edition || `${id}@${f.registre.editions[id].h}`; if (f.retires.has(id)) return { ouvrage: id, identifiant, statut: 'retiré', autorise: false };
-  if (await C.generable(id)) return { ouvrage: id, identifiant, statut: o.completude.startsWith('complet') ? 'texte complet, sans partie manquante connue' : 'texte incomplet : ' + (o.parties_absentes || 'parties manquantes'), autorise: true };
+  if (await C.generable(id)) return { ouvrage: id, identifiant, statut: o.completude.startsWith('complet') ? 'texte sans partie manquante connue, jamais comparé à un imprimé' : `${o.completude.startsWith('incomplet') ? 'texte incomplet' : o.completude} : ` + (typeof o.parties_absentes === 'string' ? o.parties_absentes : 'parties manquantes'), autorise: true };
   return { ouvrage: id, identifiant, statut: o && !o.connecte ? 'lisible dans l’app, non relié à la recherche' : 'droit de transmission à l’IA non établi', autorise: false };
 }
 
