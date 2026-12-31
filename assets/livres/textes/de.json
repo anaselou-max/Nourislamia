@@ -153,5 +153,14 @@
  "extraitDe": "Auszug aus",
  "transcriptionPages": "Per Programm geprüft, noch nicht von einer Person durchgesehen. Die Seiten sind die einer gedruckten Ausgabe, wie in der Quelle vermerkt.",
  "sommaireAide": "Die Vollständigkeit wird nach dem Inhaltsverzeichnis der Quelle beurteilt. Der Vergleich mit einer gedruckten Ausgabe steht noch aus.",
- "lireSource": "An der Quelle lesen: {s}"
+ "lireSource": "An der Quelle lesen: {s}",
+ "avisReserve": "Dieses Urteil enthält einen Vorbehalt, den unsere Quelle nicht bewahrt hat.",
+ "avisProbable": "wahrscheinliche Zuschreibung",
+ "avisEcartes": "Einige Urteile werden nicht angezeigt: Ihr Urheber ist nicht gesichert.",
+ "avisContraire": "Eines davon lautet anders.",
+ "nonEtabli": "Der Grad dieses Hadith ist in unserer Datenbank nicht festgestellt. Bitte zieh Fachwerke zurate.",
+ "avecReserve": "mit einem Vorbehalt",
+ "lireReserve": "Vorbehalt ansehen",
+ "arabeSeul": "Ursprüngliches Urteil auf Arabisch. Keine Übersetzung wurde geprüft.",
+ "consulter": "Dieses Urteil in der Online-Ausgabe finden, Hadith Nr. {n}"
 }

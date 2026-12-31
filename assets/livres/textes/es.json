@@ -153,5 +153,14 @@
  "extraitDe": "Extracto de",
  "transcriptionPages": "Comprobada por programa, aún no revisada por una persona. Las páginas son las de una edición impresa, anotadas por la fuente.",
  "sommaireAide": "La integridad se juzga según el índice de la fuente. Falta compararla con una edición impresa.",
- "lireSource": "Leer en la fuente: {s}"
+ "lireSource": "Leer en la fuente: {s}",
+ "avisReserve": "Este juicio lleva una reserva que nuestra fuente no conservó.",
+ "avisProbable": "atribución probable",
+ "avisEcartes": "Algunos juicios no se muestran: su autor no está establecido.",
+ "avisContraire": "Uno de ellos va en otro sentido.",
+ "nonEtabli": "El grado de autenticidad no está establecido en nuestra base. Consulta las referencias especializadas.",
+ "avecReserve": "con una reserva",
+ "lireReserve": "Ver la reserva",
+ "arabeSeul": "Juicio original, en árabe. Ninguna traducción ha sido revisada.",
+ "consulter": "Buscar este juicio en la edición en línea, hadiz n.º {n}"
 }

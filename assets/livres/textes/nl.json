@@ -153,5 +153,14 @@
  "extraitDe": "Fragment uit",
  "transcriptionPages": "Gecontroleerd door een programma, nog niet nagelezen door een persoon. De pagina's zijn die van een gedrukte uitgave, zoals de bron ze vermeldt.",
  "sommaireAide": "De volledigheid is beoordeeld aan de hand van de inhoudsopgave van de bron. Vergelijking met een gedrukte uitgave moet nog gebeuren.",
- "lireSource": "Lezen bij de bron: {s}"
+ "lireSource": "Lezen bij de bron: {s}",
+ "avisReserve": "Bij dit oordeel hoort een voorbehoud dat onze bron niet heeft bewaard.",
+ "avisProbable": "waarschijnlijke toeschrijving",
+ "avisEcartes": "Sommige oordelen worden niet getoond: het staat niet vast wie ze gaf.",
+ "avisContraire": "Eén daarvan luidt anders.",
+ "nonEtabli": "De graad van deze hadith is in onze databank niet vastgesteld. Raadpleeg gespecialiseerde naslagwerken.",
+ "avecReserve": "met een voorbehoud",
+ "lireReserve": "Bekijk het voorbehoud",
+ "arabeSeul": "Oorspronkelijk oordeel, in het Arabisch. Er is geen vertaling nagekeken.",
+ "consulter": "Dit oordeel opzoeken in de online-uitgave, hadith nr. {n}"
 }

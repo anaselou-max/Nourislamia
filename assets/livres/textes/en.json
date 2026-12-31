@@ -153,5 +153,14 @@
  "extraitDe": "Excerpt from",
  "transcriptionPages": "Checked by software, not yet reviewed by a person. The pages are those of a printed edition, as marked by the source.",
  "sommaireAide": "Completeness is judged from the source's table of contents. It still has to be compared with a printed edition.",
- "lireSource": "Read at the source: {s}"
+ "lireSource": "Read at the source: {s}",
+ "avisReserve": "This ruling carries a reservation that our source did not keep.",
+ "avisProbable": "probable attribution",
+ "avisEcartes": "Some rulings are not shown: their author is not established.",
+ "avisContraire": "One of them points the other way.",
+ "nonEtabli": "The degree of authenticity is not established in our database. Please consult specialised references.",
+ "avecReserve": "with a reservation",
+ "lireReserve": "See the reservation",
+ "arabeSeul": "Original ruling, in Arabic. No translation has been reviewed.",
+ "consulter": "Find this ruling in the online edition, hadith no. {n}"
 }

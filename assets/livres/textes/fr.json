@@ -153,5 +153,14 @@
  "extraitDe": "Extrait de",
  "transcriptionPages": "Contrôlée par programme, pas encore relue par une personne. Les pages sont celles d'une édition imprimée, notées par la source.",
  "sommaireAide": "L'intégralité est jugée d'après le sommaire de la source. Elle reste à comparer à une édition imprimée.",
- "lireSource": "Lire à la source : {s}"
+ "lireSource": "Lire à la source : {s}",
+ "avisReserve": "Ce jugement porte une réserve que notre source n'a pas gardée.",
+ "avisProbable": "attribution probable",
+ "avisEcartes": "Certains jugements ne sont pas affichés : leur auteur n'est pas établi.",
+ "avisContraire": "L'un d'eux va dans un autre sens.",
+ "nonEtabli": "Degré d'authenticité non établi dans notre base. Consulte les références spécialisées.",
+ "avecReserve": "avec une réserve",
+ "lireReserve": "Voir la réserve",
+ "arabeSeul": "Jugement d'origine, en arabe. Aucune traduction n'a été relue.",
+ "consulter": "Retrouver ce jugement dans l'édition en ligne, hadith n° {n}"
 }

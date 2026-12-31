@@ -153,5 +153,14 @@
  "extraitDe": "Imetolewa katika",
  "transcriptionPages": "Imekaguliwa na programu, bado haijapitiwa na mtu. Kurasa ni za toleo lililochapishwa, kama chanzo kilivyoonyesha.",
  "sommaireAide": "Ukamilifu umepimwa kwa yaliyomo ya chanzo. Bado inabidi kulinganishwa na toleo lililochapishwa.",
- "lireSource": "Soma kwenye chanzo: {s}"
+ "lireSource": "Soma kwenye chanzo: {s}",
+ "avisReserve": "Hukumu hii ina sharti ambalo chanzo chetu hakikulihifadhi.",
+ "avisProbable": "uwezekano wa kuwa yake",
+ "avisEcartes": "Baadhi ya hukumu hazionyeshwi: aliyezitoa hajathibitishwa.",
+ "avisContraire": "Mojawapo ina mwelekeo tofauti.",
+ "nonEtabli": "Daraja la hadithi hii halijathibitishwa katika hifadhi yetu. Tafadhali angalia marejeo ya kitaalamu.",
+ "avecReserve": "pamoja na sharti",
+ "lireReserve": "Ona sharti hilo",
+ "arabeSeul": "Hukumu asilia, kwa Kiarabu. Hakuna tafsiri iliyokaguliwa.",
+ "consulter": "Tafuta hukumu hii katika toleo la mtandaoni, hadithi na. {n}"
 }

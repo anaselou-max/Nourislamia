@@ -153,5 +153,14 @@
  "extraitDe": "Alındığı eser",
  "transcriptionPages": "Programla kontrol edildi, henüz bir kişi tarafından incelenmedi. Sayfalar, kaynağın belirttiği basılı baskıya aittir.",
  "sommaireAide": "Eksiksizlik, kaynağın içindekiler listesine göre değerlendirildi. Basılı bir baskıyla karşılaştırılması gerekiyor.",
- "lireSource": "Kaynağında oku: {s}"
+ "lireSource": "Kaynağında oku: {s}",
+ "avisReserve": "Bu hükümde, kaynağımızın korumadığı bir kayıt var.",
+ "avisProbable": "muhtemel nispet",
+ "avisEcartes": "Bazı hükümler gösterilmiyor: sahipleri kesinleşmedi.",
+ "avisContraire": "Bunlardan biri farklı yönde.",
+ "nonEtabli": "Bu hadisin derecesi veri tabanımızda belirlenmemiştir. Lütfen uzmanlık kaynaklarına başvurun.",
+ "avecReserve": "bir kayıtla",
+ "lireReserve": "Kaydı gör",
+ "arabeSeul": "Özgün hüküm, Arapça. Hiçbir çeviri gözden geçirilmedi.",
+ "consulter": "Bu hükmü çevrimiçi baskıda bul, hadis no. {n}"
 }
