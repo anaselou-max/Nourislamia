@@ -17,7 +17,7 @@ test('chaque bloc de chaque livre porte l\'empreinte annoncée, et chaque passag
   }
 });
 test('un livre dit complet n\'a aucun manque connu ; un livre incomplet dit lequel', () => {
-  for (const [id, e] of Object.entries(R.editions)) { const q = Object.keys(e.q || {}); if (e.e === 'complet') assert.deepEqual(q, [], id); else if (e.e === 'sans_preface') assert.deepEqual(q, ['preface'], id); else assert.ok(q.length, id); assert.ok(R.sources[e.s].u && R.sources[e.s].l, id); assert.equal(R.sources[e.s].d.lecture, 'oui', id); }
+  for (const [id, e] of Object.entries(R.editions)) { const q = Object.keys(e.q || {}); if (e.e === 'complet') assert.deepEqual(q, [], id); else if (e.e === 'incertain') assert.deepEqual(q, [], id); else if (e.e === 'sans_preface') assert.deepEqual(q, ['preface'], id); else assert.ok(q.length, id); assert.ok(R.sources[e.s].u && R.sources[e.s].l, id); assert.equal(R.sources[e.s].d.lecture, 'oui', id); }
 });
 test('un tafsir complet explique les 6 236 versets, dans l\'ordre du mushaf', async () => {
   const S = json('assets/coran/index.json').sourates, tous = S.flatMap((s, i) => Array.from({ length: s.v }, (_, v) => `${i + 1}:${v + 1}`));

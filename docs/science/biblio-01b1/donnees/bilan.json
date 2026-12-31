@@ -1,0 +1,63 @@
+{
+ "degres": 65482,
+ "certitude": {
+  "A": [
+   24677,
+   "documentée"
+  ],
+  "B": [
+   13585,
+   "probable"
+  ],
+  "C": [
+   5281,
+   "provenance insuffisante"
+  ],
+  "D": [
+   807,
+   "sources contradictoires, ou silence"
+  ],
+  "E1": [
+   20339,
+   "fausse, démontrée à cette ligne"
+  ],
+  "E2": [
+   233,
+   "fausse par le lot, page de cette ligne non retrouvée"
+  ],
+  "E3": [
+   560,
+   "non établie : ni sa note, ni une autre source retrouvée"
+  ]
+ },
+ "jugements_distincts": {
+  "Al-Albani": 18992,
+  "Shuaib Al Arnaut": 6409,
+  "Zubair Ali Zai": 19024,
+  "nom non établi : Bashar Awad Maarouf": 560,
+  "At-Tirmidhi": 1823
+ },
+ "recoupements_en_recits": {
+  "E (faux nom) ∩ E (faux nom)": 18836,
+  "E (faux nom) ∩ C": 5143,
+  "E (faux nom) ∩ D": 783,
+  "E (faux nom) ∩ réserve": 628,
+  "E (faux nom) ∩ A ou B": 18771,
+  "C ∩ C": 5245,
+  "C ∩ D": 110,
+  "C ∩ réserve": 225,
+  "C ∩ A ou B": 5193,
+  "D ∩ D": 792,
+  "D ∩ réserve": 127,
+  "D ∩ A ou B": 728,
+  "réserve ∩ réserve": 628,
+  "réserve ∩ A ou B": 603,
+  "A ou B ∩ A ou B": 19076
+ },
+ "recits": 19160,
+ "recits_avec_un_temoin_en_trop": 18959,
+ "recits_ou_un_seul_savant_paraissait_plusieurs": 91,
+ "recits_sans_jugement_apres": 71,
+ "recits_avec_divergence_visible_apres": 1405,
+ "affiches_apres": 38262
+}

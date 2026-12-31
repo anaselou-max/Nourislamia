@@ -83,6 +83,10 @@ Ce dépôt est **public** : n'écris jamais ici un secret, un email, une donnée
 - Chiffres, droits, traductions et contrôles : `docs/bibliotheque/`. Les compteurs de l'app (82 sources) n'ont pas été changés : 82 lignes, 71 œuvres.
 - À décider : accord de sunnah.com pour la numérotation, relecteurs. Aucune relecture humaine.
 - Écartés : la base Shamela (usage personnel seulement) et deux dépôts GitHub dont l'accès a été refusé.
+- BIBLIO 01B.1 (31/12/2026, à sa demande, 0 $, **pas en ligne**) : branche isolée `claude/biblio-01b1-correction`, partie du commit en ligne `1174944`. 20 339 faux noms démontrés sur 65 482 degrés, 628 réserves perdues (pas 463), 15 hadiths donnés à l'IA sans leur réserve (pas 11). Aucun imprimé ouvert, aucune relecture humaine. Bilan : `docs/science/biblio-01b1/README.md`.
+- Un degré n'a un nom que si son auteur est établi (`attributions-hadith.js` ; données écrites par `outils/biblio01b1/donnees.py`). Un import de degrés passe par `garde_degres.py`. Après un import, relancer `outils/biblio01b/appliquer.py`, puis `construire.mjs`.
+- `NOUR_SANS=mukhtasar`, éteint : retire al-Mukhtasar à l'IA, droit à confirmer.
+- À décider : mise en ligne de cette branche ; « sources authentiques » ; al-Mukhtasar.
 
 ## Mémoriser
 - Demande du 26/12/2026 : rubrique « Mémoriser », sous le Coran dans la colonne : « apprendre des versets et ne plus les oublier ». Parcours et choix : `docs/superpowers/specs/2026-12-26-memoriser-design.md`. Mise en ligne le 26/12/2026, avec son accord.

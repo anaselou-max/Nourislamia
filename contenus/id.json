@@ -72,7 +72,7 @@
   "Al-Umm (Shafi'ite)": "Al-Umm (Syafi'i)",
   "Al-Mughni (Hanbalite)": "Al-Mughni (Hanbali)",
   "Al-Majmu' (Shafi'ite)": "Al-Majmu' (Syafi'i)",
-  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid (Maliki)",
+  "Bidayat al-Mujtahid (Malikite)": "Bidayat al-Mujtahid",
   "Zad al-Ma'ad (Tome 4)": "Zad al-Ma'ad (Jilid 4)",
   "Al-Mahalli et as-Suyuti": "Al-Mahalli dan as-Suyuthi",
   "Ibn Rushd / Averroès": "Ibnu Rusyd / Averroes",
@@ -569,7 +569,7 @@
   ],
   "sira/Zad al-Ma'ad": [
    "Mempelajari petunjuk Nabi ﷺ di semua bidang: ibadah, pengobatan, pergaulan, perang. Bukan sekadar biografi, tetapi panduan hidup menurut Nabi.",
-   "Mahakarya yang diakui semua ulama"
+   "Kitab klasik"
   ],
   "sira/Ash-Shifa": [
    "Karya tentang sifat, akhlak, dan hak-hak Nabi ﷺ. Sebuah karya klasik tentang cinta dan hormat kepada Rasulullah.",
@@ -580,16 +580,16 @@
    "Rujukan sejarah utama"
   ],
   "sira/Ash-Shama'il al-Muhammadiyya": [
-   "Gambaran rinci tentang rupa, akhlak, dan kebiasaan harian Nabi ﷺ. Kumpulan hadis sahih tentang diri beliau.",
-   "Autentik — oleh ahli hadis besar at-Tirmidzi"
+   "Gambaran rinci tentang rupa, akhlak, dan kebiasaan harian Nabi ﷺ. Kumpulan riwayat dengan derajat yang beragam.",
+   "Derajat berbeda pada tiap hadis"
   ],
   "anbiya/Qisas al-Anbiya (Ibn Kathir)": [
-   "Kisah para nabi yang diambil HANYA dari Al-Qur'an dan hadis sahih. Ibnu Katsir dengan tegas menolak kisah Israiliyat yang dibuat-buat.",
-   "Rujukan UTAMA yang tepercaya — terhindar dari kisah palsu"
+   "Kisah para nabi dari Al-Qur'an, hadis, dan riwayat lama. Ibnu Katsir mengkritik banyak kisah Israiliyat di dalamnya.",
+   "Kitab klasik"
   ],
   "anbiya/Al-Bidaya wa an-Nihaya (partie Prophètes)": [
    "Bagian dari ensiklopedia sejarahnya tentang para nabi sebelum Islam, dengan analisis kritis atas sumbernya.",
-   "Teliti dan telah diverifikasi"
+   "Kitab klasik"
   ],
   "anbiya/Tafsir Ibn Kathir (versets des Prophètes)": [
    "Penjelasan ayat-ayat Al-Qur'an yang mengisahkan para nabi (Musa, Ibrahim, Isa...), beserta konteks dan pelajarannya.",
@@ -621,23 +621,23 @@
   ],
   "hadith/Musnad Ahmad": [
    "Kumpulan sangat besar berisi lebih dari 27.000 hadis, disusun menurut Sahabat yang meriwayatkan. Sumber berharga bagi peneliti.",
-   "Luas — derajat beragam, diverifikasi oleh al-Arna'uth"
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Muwatta' Malik": [
    "Kumpulan hadis dan fikih tertua yang masih ada. Dasar mazhab Maliki. Mencerminkan amalan penduduk Madinah.",
-   "Sangat autentik — yang tertua"
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Riyad as-Salihin": [
    "Kumpulan tematik hadis sahih tentang akhlak, ibadah, dan etika. Yang paling populer untuk pendidikan rohani.",
-   "Autentik dan mudah — sangat direkomendasikan"
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Bulugh al-Maram": [
    "Kumpulan hadis hukum dengan keterangan derajat dan sumber yang tepat. Rujukan untuk belajar fikih melalui dalil.",
-   "Disahihkan oleh Ibnu Hajar yang agung"
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Al-Adab al-Mufrad": [
    "Kumpulan Bukhari yang khusus membahas adab, pergaulan, dan etika muslim sehari-hari.",
-   "Autentik — oleh imam al-Bukhari"
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Nukhbat al-Fikr": [
    "Buku rujukan ilmu hadis (Mustalah): cara menggolongkan, memeriksa, dan memahami derajat keautentikan.",
@@ -648,16 +648,16 @@
    "Rujukan verifikasi masa kini"
   ],
   "hadith/Sahih Ibn Khuzayma": [
-   "Kumpulan hadis yang disahihkan dengan teliti, terkenal karena seleksinya yang ketat. Penulisnya dijuluki imam para imam.",
-   "Sangat autentik - syarat tinggi"
+   "Kumpulan hadis yang diterima penulisnya sebagai sahih. Ulama lain memperdebatkan sebagiannya.",
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Sahih Ibn Hibban": [
-   "Kumpulan luas hadis sahih yang disusun dengan metode unik menurut tema iman dan amal.",
-   "Autentik - rujukan yang diakui"
+   "Kumpulan hadis yang diterima penulisnya sebagai sahih. Ulama lain memperdebatkan sebagiannya.",
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Mustadrak al-Hakim": [
-   "Kumpulan hadis yang sahih menurut kriteria Bukhari dan Muslim tetapi tidak mereka cantumkan. Perlu dibandingkan dengan hasil verifikasi.",
-   "Autentik, diperiksa satu per satu"
+   "Hadis yang dinilai penulis memenuhi syarat Bukhari dan Muslim tetapi tidak mereka muat. Sebagian dikritik oleh para ulama.",
+   "Derajat berbeda pada tiap hadis"
   ],
   "hadith/Sunan al-Kubra (al-Bayhaqi)": [
    "Kumpulan sangat besar hadis hukum yang mendukung mazhab Syafi'i, terdokumentasi baik beserta sanadnya.",
@@ -677,7 +677,7 @@
   ],
   "hadith/Al-Arba'in an-Nawawiyya": [
    "40 (42) hadis yang merangkum dasar-dasar Islam, dihafal di seluruh dunia. Setiap hadis adalah sebuah tiang.",
-   "Autentik - rujukan universal"
+   "Derajat berbeda pada tiap hadis"
   ],
   "fiqh/Al-Hidaya (Hanafite)": [
    "Buku rujukan mazhab Hanafi, yang paling tersebar di dunia (Turki, Asia Tengah, anak benua India).",
@@ -745,7 +745,7 @@
   ],
   "aqida/Al-Aqida at-Tahawiyya": [
    "Ringkasan akidah Sunni yang diterima sebagian besar ulama sepanjang abad. Teks rujukan yang diajarkan di mana-mana.",
-   "Hampir disepakati seluruh ulama"
+   "Kitab klasik"
   ],
   "aqida/As-Sanusiyya": [
    "Risalah akidah mazhab Asy'ari, sangat tersebar di Afrika Utara dan Barat. Membahas sifat-sifat Allah melalui akal dan wahyu.",
@@ -777,7 +777,7 @@
   ],
   "akhlaq/Al-Adab al-Mufrad": [
    "Kumpulan hadis tentang akhlak, berbakti kepada orang tua, berbuat baik kepada tetangga, menahan marah, dan lainnya.",
-   "Autentik — oleh al-Bukhari"
+   "Derajat berbeda pada tiap hadis"
   ],
   "akhlaq/Ihya' Ulum ad-Din": [
    "Mahakarya tentang kerohanian dan penyucian jiwa. Menghubungkan ibadah lahir dengan keikhlasan batin. Perlu dibaca dengan cermat karena ada beberapa hadis lemah.",
@@ -789,11 +789,11 @@
   ],
   "akhlaq/Kitab az-Zuhd": [
    "Kumpulan tentang zuhud dan ketakwaan, melalui teladan Nabi ﷺ dan para Sahabat.",
-   "Autentik — oleh imam Ahmad"
+   "Derajat berbeda pada tiap hadis"
   ],
   "akhlaq/Riyad as-Salihin (Akhlaq)": [
    "Bab-bab tentang akhlak dan etika dari kumpulan hadis sahih yang terkenal karya an-Nawawi.",
-   "Autentik dan sangat direkomendasikan"
+   "Derajat berbeda pada tiap hadis"
   ],
   "tibb/At-Tibb an-Nabawi (Ibn Qayyim)": [
    "Bagian Zad al-Ma'ad tentang pengobatan Nabi: obat alami, madu, jintan hitam, kebersihan, dan penyembuhan rohani.",
@@ -801,7 +801,7 @@
   ],
   "tibb/Zad al-Ma'ad (Tome 4)": [
    "Jilid tentang petunjuk Nabi dalam kesehatan, makanan, serta pengobatan penyakit badan dan hati.",
-   "Autentik dan lengkap"
+   "Kitab klasik"
   ],
   "tibb/At-Tibb an-Nabawi (adh-Dhahabi)": [
    "Karya sejarawan besar adz-Dzahabi yang memadukan hadis tentang kesehatan dan ilmu kedokteran pada zamannya.",

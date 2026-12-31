@@ -9,6 +9,7 @@ Rien n'est tapé à la main. Un hadith n'entre que si tout est certain ; au moin
   • les quatre Sunan : al-Albani le juge authentique ou bon, et aucun autre savant de la liste ne le juge faible ;
     les deux bases doivent donner le même texte sous le même numéro."""
 import collections, gzip, json, pathlib, re, sqlite3, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'bibliotheque')); import garde_degres as G      # noms reconnus faux dans hadith-api : jamais réécrits
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 LIVRES = {1: 'bukhari', 2: 'muslim', 10: 'abudawud', 30: 'tirmidhi', 3: 'nasai', 38: 'ibnmajah'}
@@ -172,7 +173,7 @@ def main():
                 if col == 10 and not re.match(r'(صحيح|حسن)( صحيح)?( الإسناد| لغيره)? \(الألباني\)\s*$', arabe or ''): continue
                 a, b = set(nu(t).split()), set(nu(autre.get(n, '')).split())
                 if len(a & b) < .9 * len(a): bilan[livre, 'numéro incertain'] += 1; continue
-                g = sorted(([x['name'], x['grade']] for x in l if x['name'] == 'Al-Albani' or x['grade'] in BONS), key=lambda x: x[0] != 'Al-Albani')
+                g = sorted(([x['name'], x['grade']] for x in l if x['name'] not in G.RETIRES[livre] and (x['name'] == 'Al-Albani' or x['grade'] in BONS)), key=lambda x: x[0] != 'Al-Albani')
             ici = compagnon(chaine)
             k = chapitres.get((col, float(lv or 0), float(ch or 0)), '')
             if not re.fullmatch(r'\d{1,4}[a-z]{0,2}', n.replace(' ', '')): bilan['numéro double'] += 1; continue
@@ -185,7 +186,7 @@ def main():
         if codes[livre] > 2:
             l = [x for h in info[livre]['hadiths'] if str(h['arabicnumber']) == n for x in h['grades']]; a = [x['grade'] for x in l if x['name'] == 'Al-Albani']
             if len(a) != 1 or a[0] not in BONS or any(DOUTE.search(x['grade']) for x in l): print('degré refusé', cle, l); continue
-            g = sorted(([x['name'], x['grade']] for x in l if x['name'] == 'Al-Albani' or x['grade'] in BONS), key=lambda x: x[0] != 'Al-Albani')
+            g = sorted(([x['name'], x['grade']] for x in l if x['name'] not in G.RETIRES[livre] and (x['name'] == 'Al-Albani' or x['grade'] in BONS)), key=lambda x: x[0] != 'Al-Albani')
         else: assert (avis or '').strip() == 'صحيح', cle
         tout = propre((c or '') + ' ' + t); m = propre(re.sub(r'\s*["{}]\s*', ' ', couper(tout, d, f))); i = f"{livre}:{n.split(',')[0].replace(' ', '')}"
         chaine = propre(tout[:tout.index(couper(tout, d, f)[:12])]).rstrip(' "')

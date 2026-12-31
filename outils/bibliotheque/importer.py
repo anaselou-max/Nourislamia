@@ -15,7 +15,7 @@ import collections, concurrent.futures, gzip, hashlib, html, json, pathlib, re, 
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))        # « -I » n'y met pas le dossier du script
-import grands
+import garde_degres, grands
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
 SORTIE = RACINE / 'assets/livres'
@@ -168,6 +168,7 @@ def avis(e, src):
     for n, l in zip(q.hadith_number.astype(str), q.grades):
         if l is not None and len(l):
             r[n] = [[g['grader'], g['grade']] for g in l if g['grade']]
+    garde_degres.exiger(e['reference'], r)      # un nom ou une valeur a changé : l'import s'arrête, quelqu'un doit relire
     return r
 
 
