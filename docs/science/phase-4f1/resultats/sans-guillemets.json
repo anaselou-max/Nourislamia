@@ -1,0 +1,29 @@
+{
+ "note": "Versets du mushaf changés en mémoire, écrits sans guillemets dans une question. « dit à la lettre » : états exacte, partielle ou plusieurs.",
+ "cas": {
+  "tel quel": {
+   "essais": 100,
+   "dit_a_la_lettre": 100,
+   "bon_verset": 100,
+   "exemples": []
+  },
+  "un mot retiré": {
+   "essais": 100,
+   "dit_a_la_lettre": 0,
+   "bon_verset": 99,
+   "exemples": []
+  },
+  "deux mots échangés": {
+   "essais": 100,
+   "dit_a_la_lettre": 0,
+   "bon_verset": 98,
+   "exemples": []
+  },
+  "un mot étranger": {
+   "essais": 100,
+   "dit_a_la_lettre": 0,
+   "bon_verset": 99,
+   "exemples": []
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "note": "Évaluation interne : questions et réponses attendues écrites par IA avant le module, sans relecture humaine. Les « mots arabes » imitent un plan ; ce ne sont pas des plans de la vraie IA.",
  "lot": "developpement",
  "sha256": "3926bc1e87e09d94876a2c62949bbd33b04e3a78f76a7b688300e037a628f618",
- "code": "32002cb3cace2947",
+ "code": "188688fedb90db63",
  "bilan": {
   "questions": 52,
   "indispensables": {
@@ -62,8 +62,8 @@
    "attendus": 5,
    "joints": 4
   },
-  "ms_median": 26,
-  "ms_max": 1826,
+  "ms_median": 24,
+  "ms_max": 1615,
   "volume_median": 1980,
   "volume_max": 8722
  },
@@ -802,7 +802,7 @@
     "2:153"
    ],
    "avant": [],
-   "ms": 124,
+   "ms": 151,
    "volume": 1029,
    "n_avant": {
     "rang": 0,
@@ -904,7 +904,7 @@
     "15:80",
     "89:5"
    ],
-   "ms": 187,
+   "ms": 159,
    "volume": 1400,
    "n_avant": {
     "rang": 0,
@@ -974,7 +974,7 @@
     "17:23"
    ],
    "avant": [],
-   "ms": 9,
+   "ms": 5,
    "volume": 1607,
    "n_avant": {
     "rang": 0,
@@ -1057,7 +1057,7 @@
     "18:73",
     "54:8"
    ],
-   "ms": 5,
+   "ms": 4,
    "volume": 2075,
    "n_avant": {
     "rang": 1,
@@ -1339,7 +1339,7 @@
     "55:18",
     "55:21"
    ],
-   "ms": 4,
+   "ms": 3,
    "volume": 2833,
    "n_avant": {
     "rang": 1,
@@ -1581,7 +1581,7 @@
     "79:20",
     "8:66"
    ],
-   "ms": 38,
+   "ms": 36,
    "volume": 1370,
    "n_avant": {
     "rang": 1,
@@ -1657,7 +1657,7 @@
     "21:36",
     "33:12"
    ],
-   "ms": 63,
+   "ms": 39,
    "volume": 1987,
    "n_avant": {
     "rang": 1,
@@ -1741,7 +1741,7 @@
     "11:26",
     "16:114"
    ],
-   "ms": 26,
+   "ms": 27,
    "volume": 3523,
    "n_avant": {
     "rang": 1,
@@ -1818,7 +1818,7 @@
     "9:127",
     "39:17"
    ],
-   "ms": 20,
+   "ms": 16,
    "volume": 1740,
    "n_avant": {
     "rang": 1,
@@ -1896,7 +1896,7 @@
     "16:112",
     "88:7"
    ],
-   "ms": 14,
+   "ms": 6,
    "volume": 2192,
    "n_avant": {
     "rang": 1,
@@ -1957,7 +1957,7 @@
     "80:18",
     "82:8"
    ],
-   "ms": 19,
+   "ms": 14,
    "volume": 507,
    "n_avant": null,
    "n_apres": null,
@@ -1991,7 +1991,7 @@
     "55:31",
     "42:23"
    ],
-   "ms": 19,
+   "ms": 13,
    "volume": 500,
    "n_avant": null,
    "n_apres": null,
@@ -2020,7 +2020,7 @@
    "complement": [],
    "sans_plan": [],
    "avant": [],
-   "ms": 168,
+   "ms": 131,
    "volume": 575,
    "n_avant": null,
    "n_apres": null,
@@ -2054,7 +2054,7 @@
     "82:8",
     "18:12"
    ],
-   "ms": 48,
+   "ms": 41,
    "volume": 521,
    "n_avant": null,
    "n_apres": null,
@@ -2088,7 +2088,7 @@
     "6:98",
     "18:6"
    ],
-   "ms": 39,
+   "ms": 28,
    "volume": 526,
    "n_avant": null,
    "n_apres": null,
@@ -2132,7 +2132,7 @@
     "1:4",
     "51:6"
    ],
-   "ms": 1826,
+   "ms": 1615,
    "volume": 1782,
    "n_avant": {
     "rang": 1,
@@ -2215,7 +2215,7 @@
     "18:73",
     "54:8"
    ],
-   "ms": 17,
+   "ms": 19,
    "volume": 2280,
    "n_avant": {
     "rang": 1,
@@ -2288,7 +2288,7 @@
     "21:67",
     "7:20"
    ],
-   "ms": 114,
+   "ms": 102,
    "volume": 1891,
    "n_avant": {
     "rang": 1,
@@ -2361,7 +2361,7 @@
     "25:3",
     "35:20"
    ],
-   "ms": 18,
+   "ms": 14,
    "volume": 1916,
    "n_avant": {
     "rang": 1,
@@ -2433,7 +2433,7 @@
     "21:36",
     "9:110"
    ],
-   "ms": 79,
+   "ms": 76,
    "volume": 1860,
    "n_avant": {
     "rang": 1,
@@ -2727,7 +2727,7 @@
     "25:39",
     "2:273"
    ],
-   "ms": 36,
+   "ms": 26,
    "volume": 1378,
    "n_avant": {
     "rang": 1,
@@ -2810,7 +2810,7 @@
     "41:16",
     "69:24"
    ],
-   "ms": 37,
+   "ms": 33,
    "volume": 4358,
    "n_avant": {
     "rang": 1,
@@ -2973,7 +2973,7 @@
     "2:219",
     "2:280"
    ],
-   "ms": 29,
+   "ms": 30,
    "volume": 5207,
    "n_avant": {
     "rang": 1,
@@ -3054,7 +3054,7 @@
     "71:6",
     "48:23"
    ],
-   "ms": 48,
+   "ms": 44,
    "volume": 5541,
    "n_avant": {
     "rang": 1,
@@ -3157,7 +3157,7 @@
     "7:180",
     "62:9"
    ],
-   "ms": 29,
+   "ms": 28,
    "volume": 6745,
    "n_avant": {
     "rang": 5,
@@ -3267,7 +3267,7 @@
     "29:8",
     "19:14"
    ],
-   "ms": 29,
+   "ms": 26,
    "volume": 8722,
    "n_avant": {
     "rang": 1,
@@ -3377,7 +3377,7 @@
     "4:72",
     "3:165"
    ],
-   "ms": 105,
+   "ms": 95,
    "volume": 6074,
    "n_avant": {
     "rang": 1,
@@ -3463,7 +3463,7 @@
     "42:6",
     "55:26"
    ],
-   "ms": 22,
+   "ms": 17,
    "volume": 4449,
    "n_avant": {
     "rang": 1,
@@ -3551,7 +3551,7 @@
     "6:143",
     "2:180"
    ],
-   "ms": 51,
+   "ms": 49,
    "volume": 3518,
    "n_avant": {
     "rang": 1,
@@ -3624,7 +3624,7 @@
     "3:64",
     "34:42"
    ],
-   "ms": 257,
+   "ms": 241,
    "volume": 1569,
    "n_avant": {
     "rang": 1,
@@ -3719,7 +3719,7 @@
    "complement": [],
    "sans_plan": [],
    "avant": [],
-   "ms": 157,
+   "ms": 151,
    "volume": 7787,
    "n_avant": {
     "rang": 0,
@@ -3869,7 +3869,7 @@
     "2:163",
     "38:65"
    ],
-   "ms": 26,
+   "ms": 23,
    "volume": 2631,
    "n_avant": {
     "rang": 2,
@@ -3946,7 +3946,7 @@
     "2:263",
     "47:21"
    ],
-   "ms": 56,
+   "ms": 42,
    "volume": 3146,
    "n_avant": {
     "rang": 1,
@@ -4018,7 +4018,7 @@
     "6:151",
     "7:192"
    ],
-   "ms": 26,
+   "ms": 16,
    "volume": 1427,
    "n_avant": {
     "rang": 1,
@@ -4178,7 +4178,7 @@
     "17:34",
     "4:43"
    ],
-   "ms": 12,
+   "ms": 8,
    "volume": 3067,
    "n_avant": {
     "rang": 4,
@@ -4352,7 +4352,7 @@
     "53:61",
     "36:15"
    ],
-   "ms": 43,
+   "ms": 39,
    "volume": 6396,
    "n_avant": {
     "rang": 1,
@@ -4441,7 +4441,7 @@
     "46:15",
     "19:14"
    ],
-   "ms": 65,
+   "ms": 52,
    "volume": 5125,
    "n_avant": {
     "rang": 1,
@@ -4497,7 +4497,7 @@
    "complement": [],
    "sans_plan": [],
    "avant": [],
-   "ms": 6,
+   "ms": 8,
    "volume": 337,
    "n_avant": null,
    "n_apres": null,
@@ -4531,7 +4531,7 @@
     "22:26",
     "42:33"
    ],
-   "ms": 25,
+   "ms": 31,
    "volume": 337,
    "n_avant": null,
    "n_apres": null,
@@ -4565,7 +4565,7 @@
     "10:41",
     "29:9"
    ],
-   "ms": 23,
+   "ms": 16,
    "volume": 337,
    "n_avant": null,
    "n_apres": null,

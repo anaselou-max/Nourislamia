@@ -82,7 +82,7 @@ export async function lireCitation(question) {
   if (faux.length) return { etat: 'inexistante', dite: faux[0].ref, refs: [], versets: faux[0].versets };
   // Sans guillemets, une phrase arabe n'est tenue pour une citation que si elle se lit vraiment dans un texte, ou si la question demande où elle se trouve
   for (const c of ar) {
-    let r = await reconnaitre(c.t); if (!c.guillemets && r.etat === 'absente') { const t = await dansLaPhrase(c.t); if (t) { r = await reconnaitre(t); c.t = t; } }      // une phrase proche d'un verset, mais changée, reste « approchée »
+    let r = await reconnaitre(c.t); if (!c.guillemets && r.etat === 'absente') { const { t, changee } = await dansLaPhrase(c.t); if (changee) r = { etat: 'approchee', refs: [changee] }; else if (t) { r = await reconnaitre(t); c.t = t; } }      // une phrase proche d'un verset, mais changée, reste « approchée »
     const demande = c.guillemets || /(?:سورة|سوره|آية|الآية|اية|عبارة|sourate|verset)/i.test(question);
     if (!c.guillemets && !demande && !['exacte', 'partielle', 'plusieurs', 'approchee', 'melange'].includes(r.etat)) continue; if (!c.guillemets && r.etat === 'absente' && (!demande || bons.length || langueDe(question).langue === 'darija')) continue; if (!c.guillemets && simple(c.t).split(' ').length < 3 && r.etat !== 'exacte' && r.etat !== 'partielle' && r.etat !== 'plusieurs') continue;
     r.citee = c.t; if (bons.length && r.refs?.length && !r.refs.some(x => { const [s, n] = x.split(':'), [a, b = a] = n.split('-'); return bons.some(y => y.sourate === +s && y.verset >= +a && y.verset <= +b); })) return { ...r, etat: 'mauvaise-reference', dite: bons[0].ref, lu: r.etat }; return r;

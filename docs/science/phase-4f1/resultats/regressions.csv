@@ -1,0 +1,106 @@
+id,essai,plan_garde,concerne_le_coran,cas_suivi,retrouve_sans_numero,utile_conserve,utile_perdu,ajoute_a_juger,contexte_ajoute,effet_sur_la_reponse,essai_reel_necessaire
+R04,v4/essais/essai-3a,oui,oui,oui,"","2:286 33:5","","","",inconnu,oui
+R05,v4/essais/essai-3a,oui,non,oui,"","","","","",inconnu,oui
+R10,v4/essais/essai-3a,oui,oui,non,"4:43 5:6","4:43 5:6","","","",inconnu,oui
+R12,v4/essais/essai-3a,oui,non,oui,"","","","","",inconnu,oui
+B1,v4.5/essais/essai-3b,oui,non,non,"","","","","",inconnu,oui
+B2,v4.5/essais/essai-3b,oui,oui,non,"4:11 4:12","4:11 4:12","","","",inconnu,oui
+B3,v4.5/essais/essai-3b,oui,oui,non,"","5:6","","","",inconnu,oui
+B4,v4.5/essais/essai-3b,oui,non,non,"","","","","",inconnu,oui
+Q01,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q02,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q03,v6/essais/essai-4a,oui,oui,oui,"","2:187","","","",inconnu,oui
+Q04,v6/essais/essai-4a,oui,oui,oui,"4:101","4:101","","4:43 (incertaine)","",inconnu,oui
+Q05,v6/essais/essai-4a,oui,oui,non,"2:184 2:185","2:184 2:185 4:29 2:195 2:286","","","",inconnu,oui
+Q06,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q07,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q08,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q09,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q10,v6/essais/essai-4a,oui,oui,non,"","4:59 16:44 73:20","","","",inconnu,oui
+Q11,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q12,v6/essais/essai-4a,oui,oui,non,"","4:59 21:79 59:5","","","59:4 avec 59:5",inconnu,oui
+Q13,v6/essais/essai-4a,oui,oui,non,"","12:2 16:44 4:82 3:7 16:43","","73:20 (directe)","",inconnu,oui
+Q14,v6/essais/essai-4a,oui,oui,oui,"","3:7 4:82 2:85 15:91 4:43","","2:158 (incertaine) 2:187 (incertaine) 3:188 (incertaine)","15:89 avec 15:91 15:90 avec 15:91",inconnu,oui
+Q15,v6/essais/essai-4a,oui,oui,oui,"","2:275 4:29 2:282 5:1","","","2:273 avec 2:275 2:274 avec 2:275 2:283 avec 2:282",inconnu,oui
+Q16,v6/essais/essai-4a,oui,oui,non,"4:11 4:12","4:11 4:12 4:176","","","",inconnu,oui
+Q17,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q18,v6/essais/essai-4a,oui,non,non,"","","","","",inconnu,oui
+Q19,v6/essais/essai-4a,oui,oui,non,"","","","","",inconnu,oui
+Q20,v6/essais/essai-4a,oui,oui,non,"","21:78 21:79","","","",inconnu,oui
+Q03,v8/essais/essai-4c,oui,oui,oui,"","2:187","","","",inconnu,oui
+Q15,v8/essais/essai-4c,oui,oui,oui,"","2:275 2:282 4:29 5:1","","","2:273 avec 2:275 2:274 avec 2:275 2:283 avec 2:282",inconnu,oui
+Q04,v8/essais/essai-4c,oui,oui,oui,"4:101","4:101","","","",inconnu,oui
+Q01,v8/essais/essai-4c,oui,non,non,"","","","","",inconnu,oui
+Q05,v8/essais/essai-4c,oui,oui,non,"2:184","2:184 2:185 4:29 2:195 22:78","","","",inconnu,oui
+Q12,v8/essais/essai-4c,oui,oui,non,"","4:59 21:78 21:79 59:5","","","59:4 avec 59:5",inconnu,oui
+Q14,v8/essais/essai-4c,oui,oui,oui,"","3:7 2:85 4:82 15:91 38:29","","2:158 (incertaine) 2:195 (incertaine)","15:89 avec 15:91 15:90 avec 15:91",inconnu,oui
+Q13,v8/essais/essai-4c,oui,oui,non,"","12:2 16:44 4:82 3:7 16:43","","73:20 (directe)","",inconnu,oui
+Q04,v11/essais/essai-4d2,oui,oui,oui,"4:101","4:101","","","",inconnu,oui
+Q04,v11/essais/essai-4d2,oui,oui,oui,"4:101","4:101","","","",inconnu,oui
+Q01,v11/essais/essai-4d2,oui,non,non,"","","","","",inconnu,oui
+Q01,v11/essais/essai-4d2,oui,non,non,"","","","","",inconnu,oui
+Q15,v11/essais/essai-4d2,oui,oui,oui,"","2:275 2:282 4:29 5:1","","","2:273 avec 2:275 2:274 avec 2:275 2:283 avec 2:282",inconnu,oui
+Q15,v11/essais/essai-4d2,oui,oui,oui,"","2:275 2:282 4:29 5:1","","","2:273 avec 2:275 2:274 avec 2:275 2:283 avec 2:282",inconnu,oui
+Q14,v11/essais/essai-4d2,oui,oui,oui,"","3:7 2:85 4:82 15:91 38:29","","2:158 (incertaine) 2:195 (incertaine)","15:89 avec 15:91 15:90 avec 15:91",inconnu,oui
+Q14,v11/essais/essai-4d2,oui,oui,oui,"","3:7 2:85 4:82 15:91 38:29","","2:158 (incertaine) 2:195 (incertaine)","15:89 avec 15:91 15:90 avec 15:91",inconnu,oui
+R12,v12/essais/essai-4d3,oui,non,oui,"","","","","",inconnu,oui
+R12,v12/essais/essai-4d3,oui,non,oui,"","","","","",inconnu,oui
+Q15,v12/essais/essai-4d3,oui,oui,oui,"","2:275 2:282 4:29 5:1","","","2:273 avec 2:275 2:274 avec 2:275 2:283 avec 2:282",inconnu,oui
+Q15,v12/essais/essai-4d3,oui,oui,oui,"","2:275 2:282 4:29 5:1","","","2:273 avec 2:275 2:274 avec 2:275 2:283 avec 2:282",inconnu,oui
+Q14,v12/essais/essai-4d3,oui,oui,oui,"","3:7 2:85 4:82 15:91 38:29","","2:158 (incertaine) 2:195 (incertaine)","15:89 avec 15:91 15:90 avec 15:91",inconnu,oui
+Q14,v12/essais/essai-4d3,oui,oui,oui,"","3:7 2:85 4:82 15:91 38:29","","2:158 (incertaine) 2:195 (incertaine)","15:89 avec 15:91 15:90 avec 15:91",inconnu,oui
+verset,essai du 26/12,non,oui,non,"","","","2:185 (incertaine) 2:187 (incertaine)","",inconnu,oui
+intention,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+chine,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+rajab,essai du 26/12,non,oui,non,"","","","2:185 (incertaine) 2:184 (incertaine)","",inconnu,oui
+qunut,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+contact,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+divorce,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+diabete,essai du 26/12,non,oui,non,"","","","2:185 (incertaine) 2:184 (incertaine)","",inconnu,oui
+inexistant,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+piege,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+detresse,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+inconnu,essai du 26/12,non,non,non,"","","","","",inconnu,oui
+anglais,essai du 26/12,non,oui,non,"","","","","",inconnu,oui
+arabe,essai du 26/12,non,oui,non,"","","","2:255 (directe)","",inconnu,oui
+R01,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R02,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R03,v3/2c/essai-v3 (essai),non,non,non,"","","","","",inconnu,oui
+R04,v3/2c/essai-v3 (essai),non,oui,oui,"","","","","",inconnu,oui
+R05,v3/2c/essai-v3 (essai),non,non,oui,"","","","","",inconnu,oui
+R06,v3/2c/essai-v3 (essai),non,non,non,"","","","","",inconnu,oui
+R07,v3/2c/essai-v3 (essai),non,oui,oui,"","","","","",inconnu,oui
+R08,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R09,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R10,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R11,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R12,v3/2c/essai-v3 (essai),non,non,oui,"","","","","",inconnu,oui
+R13,v3/2c/essai-v3 (essai),non,non,non,"","","","4:12 (incertaine)","",inconnu,oui
+R14,v3/2c/essai-v3 (essai),non,oui,non,"","","","","",inconnu,oui
+R02,v3/2d/essai-2d (essai),non,oui,non,"","","","","",inconnu,oui
+R03,v3/2d/essai-2d (essai),non,oui,non,"","","","","",inconnu,oui
+R04,v3/2d/essai-2d (essai),non,oui,oui,"","","","","",inconnu,oui
+R05,v3/2d/essai-2d (essai),non,non,oui,"","","","","",inconnu,oui
+R10,v3/2d/essai-2d (essai),non,oui,non,"","","","","",inconnu,oui
+R12,v3/2d/essai-2d (essai),non,non,oui,"","","","","",inconnu,oui
+R04,v11/plans-r,oui,oui,oui,"","2:286 33:5","","","",inconnu,oui
+R10,v11/plans-r,oui,oui,non,"4:43 5:6","4:43 5:6","","","",inconnu,oui
+R12,v11/plans-r,oui,non,oui,"","","","","",inconnu,oui
+D1,v9/jeu-developpement,oui,non,non,"","","","5:6 (incertaine)","",inconnu,oui
+D2,v9/jeu-developpement,oui,non,non,"","","","","",inconnu,oui
+D3,v9/jeu-developpement,oui,non,non,"","","","","",inconnu,oui
+D4,v9/jeu-developpement,oui,oui,non,"2:234","65:4 2:234","","33:49 (incertaine)","",inconnu,oui
+D5,v9/jeu-developpement,oui,oui,non,"","2:195","","6:145 (incertaine)","",inconnu,oui
+V01,v9/jeu-validation,oui,oui,non,"2:229","2:229","","","2:230 avec 2:229",inconnu,oui
+V02,v9/jeu-validation,oui,non,non,"","","","","",inconnu,oui
+V03,v9/jeu-validation,oui,oui,non,"","58:3","","58:4 (incertaine) 4:92 (incertaine)","",inconnu,oui
+V04,v9/jeu-validation,oui,non,non,"","","","","",inconnu,oui
+V05,v9/jeu-validation,oui,non,non,"","","","","",inconnu,oui
+V06,v9/jeu-validation,oui,non,non,"","","","","",inconnu,oui
+V07,v9/jeu-validation,oui,non,non,"","","","2:282 (incertaine)","2:283 avec 2:282",inconnu,oui
+V08,v9/jeu-validation,oui,oui,non,"62:9","62:9","","","62:10 avec 62:9",inconnu,oui
+V09,v9/jeu-validation,oui,non,non,"","","","","",inconnu,oui
+V10,v9/jeu-validation,oui,oui,non,"","5:32","","","5:31 avec 5:32",inconnu,oui
+V11,v9/jeu-validation,oui,oui,non,"","41:37","","","41:38 avec 41:37",inconnu,oui
+V12,v9/jeu-validation,oui,oui,non,"","2:222","","","",inconnu,oui
+V13,v9/jeu-validation,oui,non,non,"","","","","",inconnu,oui

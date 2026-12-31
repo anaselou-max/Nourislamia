@@ -22,6 +22,10 @@ test('4F.1 : une phrase changée ou étrangère n’est jamais dite coranique', 
   for (const q of ['Explique-moi le verset « [PHRASE TÉMOIN, absente du Coran] »', 'Quel verset dit « [PHRASE TÉMOIN] » ?']) { const D = await P(q); assert.equal(D.citation.etat, 'absente', q); assert.equal(D.versets.length, 0); }
   const latin = await P('« inna ma3a al 3osri yosra » c’est quel verset ?'); assert.equal(latin.citation.etat, 'approchee'); assert.ok(latin.versets.every(v => v.nature !== 'directe'), 'une ressemblance n’est pas une preuve directe');
 });
+test('4F.1 : sans guillemets, un verset changé est « approché », jamais « partiel »', async () => {
+  const D = await C.lireCitation('يا أيها الذين آمنوا إذا للصلاة من يوم هل هذا نص الآية؟'); assert.equal(D.etat, 'approchee'); assert.deepEqual(D.refs, ['62:9']);
+  assert.equal((await C.lireCitation('أين توجد عبارة فبأي آلاء ربكما تكذبان؟')).etat, 'plusieurs');
+});
 test('4F.1 : une parole de recueil n’est pas prise pour un verset', async () => {
   const D = await P('Dans quelle sourate est « إنما الأعمال بالنيات » ?'); assert.equal(D.citation.etat, 'hadith'); assert.equal(D.versets.length, 0); assert.ok(D.citation.hadiths.length);
 });

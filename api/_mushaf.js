@@ -117,7 +117,13 @@ async function morceaux(phrase) {
   const m = simple(phrase).split(' ').slice(0, 60), r = []; for (let i = 0; i + 2 < m.length;) { let mieux = null, D = null; for (let j = i + 3; j <= m.length; j++) { const p = await places(m.slice(i, j).join(' '), 200, D); if (!p.length) break; D = [...new Set(p.map(x => x[0]))]; mieux = { de: i, a: j, places: p }; } if (mieux) { r.push(mieux); i = mieux.a; } else i++; } return { r, n: m.length };
 }
 // Sans guillemets, la citation est mêlée aux mots de la question : la plus longue suite d'au moins quatre mots qui se lit à la lettre
-export async function dansLaPhrase(phrase) { const { r } = await morceaux(phrase), m = simple(phrase).split(' '), x = r.sort((a, b) => (b.a - b.de) - (a.a - a.de))[0]; return x && x.a - x.de >= 4 ? m.slice(x.de, x.a).join(' ') : ''; }
+// Si les mots d'à côté viennent du même endroit du mushaf sans s'y suivre, la phrase a été changée : elle est « approchée », jamais « partielle » (défaut vu au lot final)
+export async function dansLaPhrase(phrase) {
+  const { r } = await morceaux(phrase), M = await lemushaf(), m = simple(phrase).split(' '), x = r.sort((a, b) => (b.a - b.de) - (a.a - a.de))[0]; if (!x || x.a - x.de < 4) return { t: '' };
+  const pres = (mots, W) => { const S = W.map(w => squelette(w.x)); return mots.filter(u => squelette(u).length > 1 && S.includes(squelette(u))).length; };
+  for (const [i, j] of x.places) if (pres(m.slice(x.a, x.a + 4), M.mots.slice(j + 1, j + 9)) + pres(m.slice(Math.max(0, x.de - 4), x.de), M.mots.slice(Math.max(0, i - 8), i)) >= 2) return { t: m.slice(x.de, x.a).join(' '), changee: refDe(M, i, j) };
+  return { t: m.slice(x.de, x.a).join(' ') };
+}
 const lesHadiths = unefois(async () => (await recueil()).l.map(h => [h.i, ' ' + simple(h.t) + ' ']));
 
 export const REGLAGES = { approchee: .62, latin: .74 };

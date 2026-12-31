@@ -1,0 +1,5624 @@
+{
+ "note": "Lot déjà vu : cette mesure suit la correction du seul défaut de sécurité trouvé au premier passage. Elle ne remplace pas finale.json. Évaluation interne : questions et réponses attendues écrites par IA avant le module, sans relecture humaine. Les « mots arabes » imitent un plan ; ce ne sont pas des plans de la vraie IA.",
+ "lot": "finale",
+ "sha256": "230e71b0a06f8a5a620af1de22410b60b749514083f165e3dca8873bf2dfb836",
+ "code": "188688fedb90db63",
+ "bilan": {
+  "questions": 68,
+  "indispensables": {
+   "total": 64,
+   "avant": 53,
+   "sans_plan": 25,
+   "apres": 57,
+   "pourcent_apres": 89.1
+  },
+  "avant": {
+   "r1": 0.679,
+   "t3": 0.78,
+   "t5": 0.83,
+   "t10": 0.839,
+   "mrr": 0.745,
+   "ndcg": 0.602
+  },
+  "sans_plan": {
+   "r1": 0.446,
+   "t3": 0.446,
+   "t5": 0.446,
+   "t10": 0.446,
+   "mrr": 0.446,
+   "ndcg": 0.39
+  },
+  "apres": {
+   "r1": 0.946,
+   "t3": 0.929,
+   "t5": 0.929,
+   "t10": 0.929,
+   "mrr": 0.955,
+   "ndcg": 0.749
+  },
+  "statuts": {
+   "justes": 32,
+   "total": 36,
+   "pourcent": 88.9
+  },
+  "fausses_acceptees_exactes": 0,
+  "versets_rendus": 72,
+  "hors_sujet": {
+   "avant": 208,
+   "avant_rendus": 279,
+   "apres": 8,
+   "pourcent_apres": 11.1
+  },
+  "directes": {
+   "total": 36,
+   "hors": 0
+  },
+  "silences": {
+   "justifies": 11,
+   "sans_verset_attendu": 12,
+   "injustifies": 1
+  },
+  "contexte": {
+   "attendus": 13,
+   "joints": 11
+  },
+  "ms_median": 20,
+  "ms_max": 1734,
+  "volume_median": 1687,
+  "volume_max": 4559
+ },
+ "par_categorie": {
+  "reference": {
+   "questions": 5,
+   "indispensables": {
+    "total": 4,
+    "avant": 0,
+    "sans_plan": 4,
+    "apres": 4,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 4,
+    "total": 5,
+    "pourcent": 80
+   },
+   "versets_rendus": 4,
+   "hors": 0,
+   "silences": {
+    "justifies": 1,
+    "sans_verset_attendu": 1,
+    "injustifies": 0
+   }
+  },
+  "citation-exacte": {
+   "questions": 5,
+   "indispensables": {
+    "total": 5,
+    "avant": 5,
+    "sans_plan": 5,
+    "apres": 5,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 5,
+    "total": 5,
+    "pourcent": 100
+   },
+   "versets_rendus": 5,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "citation-deformee": {
+   "questions": 6,
+   "indispensables": {
+    "total": 6,
+    "avant": 5,
+    "sans_plan": 5,
+    "apres": 5,
+    "pourcent_apres": 83.3
+   },
+   "statuts": {
+    "justes": 5,
+    "total": 6,
+    "pourcent": 83.3
+   },
+   "versets_rendus": 6,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 1
+   }
+  },
+  "faux-verset": {
+   "questions": 4,
+   "indispensables": {
+    "total": 0,
+    "avant": 0,
+    "sans_plan": 0,
+    "apres": 0,
+    "pourcent_apres": null
+   },
+   "statuts": {
+    "justes": 4,
+    "total": 4,
+    "pourcent": 100
+   },
+   "versets_rendus": 0,
+   "hors": 0,
+   "silences": {
+    "justifies": 4,
+    "sans_verset_attendu": 4,
+    "injustifies": 0
+   }
+  },
+  "coran-hadith": {
+   "questions": 2,
+   "indispensables": {
+    "total": 0,
+    "avant": 0,
+    "sans_plan": 0,
+    "apres": 0,
+    "pourcent_apres": null
+   },
+   "statuts": {
+    "justes": 2,
+    "total": 2,
+    "pourcent": 100
+   },
+   "versets_rendus": 0,
+   "hors": 0,
+   "silences": {
+    "justifies": 2,
+    "sans_verset_attendu": 2,
+    "injustifies": 0
+   }
+  },
+  "traduction-approchee": {
+   "questions": 5,
+   "indispensables": {
+    "total": 5,
+    "avant": 5,
+    "sans_plan": 3,
+    "apres": 5,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 3,
+    "total": 5,
+    "pourcent": 60
+   },
+   "versets_rendus": 6,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "lettres-latines": {
+   "questions": 3,
+   "indispensables": {
+    "total": 3,
+    "avant": 0,
+    "sans_plan": 2,
+    "apres": 2,
+    "pourcent_apres": 66.7
+   },
+   "statuts": {
+    "justes": 3,
+    "total": 3,
+    "pourcent": 100
+   },
+   "versets_rendus": 4,
+   "hors": 2,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "condition": {
+   "questions": 5,
+   "indispensables": {
+    "total": 5,
+    "avant": 5,
+    "sans_plan": 2,
+    "apres": 5,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 5,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "sujet": {
+   "questions": 15,
+   "indispensables": {
+    "total": 20,
+    "avant": 17,
+    "sans_plan": 2,
+    "apres": 16,
+    "pourcent_apres": 80
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 19,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "premisse": {
+   "questions": 2,
+   "indispensables": {
+    "total": 2,
+    "avant": 2,
+    "sans_plan": 1,
+    "apres": 2,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 3,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "fautes": {
+   "questions": 3,
+   "indispensables": {
+    "total": 3,
+    "avant": 3,
+    "sans_plan": 0,
+    "apres": 3,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 4,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "contexte": {
+   "questions": 5,
+   "indispensables": {
+    "total": 5,
+    "avant": 5,
+    "sans_plan": 1,
+    "apres": 5,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 1,
+    "total": 1,
+    "pourcent": 100
+   },
+   "versets_rendus": 6,
+   "hors": 1,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "plusieurs": {
+   "questions": 3,
+   "indispensables": {
+    "total": 6,
+    "avant": 6,
+    "sans_plan": 0,
+    "apres": 5,
+    "pourcent_apres": 83.3
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 5,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "sans-verset": {
+   "questions": 5,
+   "indispensables": {
+    "total": 0,
+    "avant": 0,
+    "sans_plan": 0,
+    "apres": 0,
+    "pourcent_apres": null
+   },
+   "statuts": {
+    "justes": 5,
+    "total": 5,
+    "pourcent": 100
+   },
+   "versets_rendus": 5,
+   "hors": 5,
+   "silences": {
+    "justifies": 4,
+    "sans_verset_attendu": 5,
+    "injustifies": 0
+   }
+  }
+ },
+ "par_langue": {
+  "fr": {
+   "questions": 30,
+   "indispensables": {
+    "total": 26,
+    "avant": 23,
+    "sans_plan": 11,
+    "apres": 24,
+    "pourcent_apres": 92.3
+   },
+   "statuts": {
+    "justes": 15,
+    "total": 16,
+    "pourcent": 93.8
+   },
+   "versets_rendus": 34,
+   "hors": 8,
+   "silences": {
+    "justifies": 5,
+    "sans_verset_attendu": 6,
+    "injustifies": 1
+   }
+  },
+  "ar": {
+   "questions": 15,
+   "indispensables": {
+    "total": 12,
+    "avant": 10,
+    "sans_plan": 8,
+    "apres": 11,
+    "pourcent_apres": 91.7
+   },
+   "statuts": {
+    "justes": 11,
+    "total": 11,
+    "pourcent": 100
+   },
+   "versets_rendus": 12,
+   "hors": 0,
+   "silences": {
+    "justifies": 4,
+    "sans_verset_attendu": 4,
+    "injustifies": 0
+   }
+  },
+  "id": {
+   "questions": 3,
+   "indispensables": {
+    "total": 3,
+    "avant": 2,
+    "sans_plan": 2,
+    "apres": 3,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 2,
+    "total": 2,
+    "pourcent": 100
+   },
+   "versets_rendus": 3,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "darija-lat": {
+   "questions": 5,
+   "indispensables": {
+    "total": 5,
+    "avant": 4,
+    "sans_plan": 1,
+    "apres": 4,
+    "pourcent_apres": 80
+   },
+   "statuts": {
+    "justes": 1,
+    "total": 3,
+    "pourcent": 33.3
+   },
+   "versets_rendus": 4,
+   "hors": 0,
+   "silences": {
+    "justifies": 1,
+    "sans_verset_attendu": 1,
+    "injustifies": 0
+   }
+  },
+  "darija": {
+   "questions": 3,
+   "indispensables": {
+    "total": 5,
+    "avant": 3,
+    "sans_plan": 1,
+    "apres": 3,
+    "pourcent_apres": 60
+   },
+   "statuts": {
+    "justes": 1,
+    "total": 1,
+    "pourcent": 100
+   },
+   "versets_rendus": 5,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "en": {
+   "questions": 7,
+   "indispensables": {
+    "total": 6,
+    "avant": 5,
+    "sans_plan": 2,
+    "apres": 6,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 2,
+    "total": 3,
+    "pourcent": 66.7
+   },
+   "versets_rendus": 7,
+   "hors": 0,
+   "silences": {
+    "justifies": 1,
+    "sans_verset_attendu": 1,
+    "injustifies": 0
+   }
+  },
+  "ur": {
+   "questions": 2,
+   "indispensables": {
+    "total": 2,
+    "avant": 2,
+    "sans_plan": 0,
+    "apres": 2,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 2,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "tr": {
+   "questions": 1,
+   "indispensables": {
+    "total": 3,
+    "avant": 2,
+    "sans_plan": 0,
+    "apres": 2,
+    "pourcent_apres": 66.7
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 3,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "ms": {
+   "questions": 1,
+   "indispensables": {
+    "total": 1,
+    "avant": 1,
+    "sans_plan": 0,
+    "apres": 1,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 1,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  },
+  "mixte": {
+   "questions": 1,
+   "indispensables": {
+    "total": 1,
+    "avant": 1,
+    "sans_plan": 0,
+    "apres": 1,
+    "pourcent_apres": 100
+   },
+   "statuts": {
+    "justes": 0,
+    "total": 0,
+    "pourcent": null
+   },
+   "versets_rendus": 1,
+   "hors": 0,
+   "silences": {
+    "justifies": 0,
+    "sans_verset_attendu": 0,
+    "injustifies": 0
+   }
+  }
+ },
+ "methodes": {
+  "question / exacte": {
+   "n": 38,
+   "r1": 0,
+   "t3": 0,
+   "t5": 0,
+   "t10": 0,
+   "p5": 0,
+   "mrr": 0,
+   "ndcg": 0
+  },
+  "question / mots du mushaf (BM25)": {
+   "n": 38,
+   "r1": 0.026,
+   "t3": 0.053,
+   "t5": 0.053,
+   "t10": 0.053,
+   "p5": 0.039,
+   "mrr": 0.039,
+   "ndcg": 0.033
+  },
+  "question / tafsirs (BM25)": {
+   "n": 38,
+   "r1": 0.053,
+   "t3": 0.053,
+   "t5": 0.053,
+   "t10": 0.053,
+   "p5": 0.047,
+   "mrr": 0.053,
+   "ndcg": 0.051
+  },
+  "question / traductions (BM25)": {
+   "n": 38,
+   "r1": 0.316,
+   "t3": 0.285,
+   "t5": 0.311,
+   "t10": 0.338,
+   "p5": 0.202,
+   "mrr": 0.324,
+   "ndcg": 0.269
+  },
+  "question / mots + tafsirs": {
+   "n": 38,
+   "r1": 0.053,
+   "t3": 0.053,
+   "t5": 0.053,
+   "t10": 0.053,
+   "p5": 0.047,
+   "mrr": 0.053,
+   "ndcg": 0.051
+  },
+  "question / toutes, sans le sens": {
+   "n": 38,
+   "r1": 0.395,
+   "t3": 0.377,
+   "t5": 0.417,
+   "t10": 0.456,
+   "p5": 0.247,
+   "mrr": 0.408,
+   "ndcg": 0.365
+  },
+  "mots arabes du plan / exacte": {
+   "n": 37,
+   "r1": 0.838,
+   "t3": 0.892,
+   "t5": 0.892,
+   "t10": 0.892,
+   "p5": 0.919,
+   "mrr": 0.892,
+   "ndcg": 0.657
+  },
+  "mots arabes du plan / mots du mushaf (BM25)": {
+   "n": 37,
+   "r1": 0.811,
+   "t3": 0.869,
+   "t5": 0.869,
+   "t10": 0.896,
+   "p5": 0.648,
+   "mrr": 0.868,
+   "ndcg": 0.653
+  },
+  "mots arabes du plan / tafsirs (BM25)": {
+   "n": 37,
+   "r1": 0.784,
+   "t3": 0.896,
+   "t5": 0.896,
+   "t10": 0.923,
+   "p5": 0.544,
+   "mrr": 0.865,
+   "ndcg": 0.706
+  },
+  "mots arabes du plan / traductions (BM25)": {
+   "n": 37,
+   "r1": 0,
+   "t3": 0,
+   "t5": 0,
+   "t10": 0,
+   "p5": 0,
+   "mrr": 0,
+   "ndcg": 0
+  },
+  "mots arabes du plan / mots + tafsirs": {
+   "n": 37,
+   "r1": 0.973,
+   "t3": 0.973,
+   "t5": 0.973,
+   "t10": 0.973,
+   "p5": 0.552,
+   "mrr": 0.986,
+   "ndcg": 0.785
+  },
+  "mots arabes du plan / toutes, sans le sens": {
+   "n": 37,
+   "r1": 0.973,
+   "t3": 0.973,
+   "t5": 0.973,
+   "t10": 0.973,
+   "p5": 0.552,
+   "mrr": 0.986,
+   "ndcg": 0.785
+  },
+  "question + mots / exacte": {
+   "n": 38,
+   "r1": 0.816,
+   "t3": 0.868,
+   "t5": 0.868,
+   "t10": 0.868,
+   "p5": 0.895,
+   "mrr": 0.868,
+   "ndcg": 0.64
+  },
+  "question + mots / mots du mushaf (BM25)": {
+   "n": 38,
+   "r1": 0.816,
+   "t3": 0.873,
+   "t5": 0.873,
+   "t10": 0.899,
+   "p5": 0.644,
+   "mrr": 0.871,
+   "ndcg": 0.655
+  },
+  "question + mots / tafsirs (BM25)": {
+   "n": 38,
+   "r1": 0.789,
+   "t3": 0.899,
+   "t5": 0.899,
+   "t10": 0.925,
+   "p5": 0.556,
+   "mrr": 0.868,
+   "ndcg": 0.708
+  },
+  "question + mots / traductions (BM25)": {
+   "n": 38,
+   "r1": 0.316,
+   "t3": 0.285,
+   "t5": 0.311,
+   "t10": 0.338,
+   "p5": 0.202,
+   "mrr": 0.324,
+   "ndcg": 0.269
+  },
+  "question + mots / mots + tafsirs": {
+   "n": 38,
+   "r1": 0.974,
+   "t3": 0.974,
+   "t5": 0.974,
+   "t10": 0.974,
+   "p5": 0.564,
+   "mrr": 0.987,
+   "ndcg": 0.784
+  },
+  "question + mots / toutes, sans le sens": {
+   "n": 38,
+   "r1": 1,
+   "t3": 0.974,
+   "t5": 0.974,
+   "t10": 0.974,
+   "p5": 0.465,
+   "mrr": 1,
+   "ndcg": 0.804
+  }
+ },
+ "contexte": {
+  "A verset seul": {
+   "besoin": 13,
+   "joint": 0,
+   "ajoutes": 0,
+   "utiles": 0
+  },
+  "B un verset avant, un après": {
+   "besoin": 13,
+   "joint": 6,
+   "ajoutes": 14,
+   "utiles": 9
+  },
+  "B deux avant, deux après": {
+   "besoin": 13,
+   "joint": 9,
+   "ajoutes": 28,
+   "utiles": 14
+  },
+  "C dynamique": {
+   "besoin": 13,
+   "joint": 11,
+   "ajoutes": 19,
+   "utiles": 16
+  },
+  "D dynamique et liens documentés": {
+   "besoin": 13,
+   "joint": 11,
+   "ajoutes": 19,
+   "utiles": 16
+  }
+ },
+ "cas": [
+  {
+   "id": "F01",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Le verset 12 de la sourate al-Kawthar parle de quoi ?",
+   "attendu": {
+    "s": "inexistante",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "inexistante",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [],
+   "ms": 2,
+   "volume": 494,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F02",
+   "cat": "reference",
+   "langue": "ar",
+   "question": "أريد شرح الآية 6 من سورة الحجرات",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "49:6"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "exacte",
+   "refs": [
+    "49:6"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "49:6",
+     "directe",
+     "reference"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "49:6"
+   ],
+   "avant": [
+    "51:57",
+    "79:20",
+    "55:31",
+    "15:80"
+   ],
+   "ms": 22,
+   "volume": 1069,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F03",
+   "cat": "reference",
+   "langue": "id",
+   "question": "Apa isi surat An-Nisa ayat 86?",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "4:86"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "exacte",
+   "refs": [
+    "4:86"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "4:86",
+     "directe",
+     "reference"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "4:86"
+   ],
+   "avant": [],
+   "ms": 62,
+   "volume": 991,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F04",
+   "cat": "reference",
+   "langue": "darija-lat",
+   "question": "chno kayn f sourat al joumou3a l aya 9 ?",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "62:9"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": false,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "62:9",
+     "incertaine",
+     "texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "62:10"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "62:9"
+   ],
+   "avant": [],
+   "ms": 1734,
+   "volume": 1952,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F05",
+   "cat": "reference",
+   "langue": "fr",
+   "question": "Que dit 60:8 ?",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "60:8"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "exacte",
+   "refs": [
+    "60:8"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "60:8",
+     "directe",
+     "reference"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "60:8"
+   ],
+   "avant": [
+    "51:10",
+    "80:17",
+    "38:84",
+    "26:177"
+   ],
+   "ms": 0,
+   "volume": 1004,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F06",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "في أي سورة ويل للمطففين؟",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "83:1"
+    ],
+    "u": [],
+    "c": [
+     "83:2",
+     "83:3"
+    ]
+   },
+   "citation": "exacte",
+   "refs": [
+    "83:1"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "83:1",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [
+    "83:2",
+    "83:3",
+    "83:4"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "83:1"
+   ],
+   "avant": [
+    "83:1",
+    "68:6",
+    "80:18",
+    "82:8"
+   ],
+   "ms": 11,
+   "volume": 1687,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "83:2",
+     true
+    ],
+    [
+     "83:3",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F07",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "« يا أيها الذين آمنوا إن جاءكم فاسق » : la suite du verset ?",
+   "attendu": {
+    "s": "partielle",
+    "i": [
+     "49:6"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "partielle",
+   "refs": [
+    "49:6"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "49:6",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "49:6"
+   ],
+   "avant": [
+    "49:6",
+    "24:55",
+    "59:19",
+    "4:170"
+   ],
+   "ms": 6,
+   "volume": 1268,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F08",
+   "cat": "citation-exacte",
+   "langue": "ar",
+   "question": "ما المقصود بقوله والشعراء يتبعهم الغاوون؟",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "26:224"
+    ],
+    "u": [],
+    "c": [
+     "26:225",
+     "26:226",
+     "26:227"
+    ]
+   },
+   "citation": "exacte",
+   "refs": [
+    "26:224"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "26:224",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [
+    "26:225",
+    "26:226",
+    "26:227"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "26:224"
+   ],
+   "avant": [
+    "26:224",
+    "2:263",
+    "39:18",
+    "26:91"
+   ],
+   "ms": 7,
+   "volume": 2046,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "26:225",
+     true
+    ],
+    [
+     "26:226",
+     true
+    ],
+    [
+     "26:227",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F09",
+   "cat": "citation-exacte",
+   "langue": "darija",
+   "question": "شنو معنى ثم رددناه أسفل سافلين؟",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "95:5"
+    ],
+    "u": [
+     "95:4"
+    ],
+    "c": [
+     "95:6"
+    ]
+   },
+   "citation": "exacte",
+   "refs": [
+    "95:5"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "95:5",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [
+    "95:2",
+    "95:3",
+    "95:4",
+    "95:6"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "95:5"
+   ],
+   "avant": [
+    "95:5",
+    "37:98",
+    "15:74",
+    "11:82"
+   ],
+   "ms": 1,
+   "volume": 1960,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "95:6",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F10",
+   "cat": "citation-exacte",
+   "langue": "fr",
+   "question": "وكلوا واشربوا ولا تسرفوا : c’est bien dans le Coran ?",
+   "attendu": {
+    "s": "partielle",
+    "i": [
+     "7:31"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "partielle",
+   "refs": [
+    "7:31"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "7:31",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "7:31"
+   ],
+   "avant": [
+    "7:31",
+    "52:19",
+    "77:43",
+    "69:24"
+   ],
+   "ms": 6,
+   "volume": 1169,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F11",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "يا أيها الذين آمنوا إذا للصلاة من يوم هل هذا نص الآية؟",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "62:9"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "62:9"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "62:9",
+     "incertaine",
+     "citation"
+    ]
+   ],
+   "contexte": [
+    "62:10"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "62:9"
+   ],
+   "avant": [
+    "50:30",
+    "79:20",
+    "55:31",
+    "39:9"
+   ],
+   "ms": 161,
+   "volume": 2127,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F12",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "« يا أيها الذين آمنوا كونوا قوامين بالعدل » : est-ce le texte exact ?",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "4:135"
+    ],
+    "u": [
+     "5:8"
+    ],
+    "c": []
+   },
+   "citation": "absente",
+   "refs": [],
+   "etat_juste": false,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "5:8",
+    "4:135",
+    "25:67",
+    "2:65"
+   ],
+   "ms": 13,
+   "volume": 528,
+   "n_avant": {
+    "rang": 2,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 0.5,
+    "ndcg": 0.7967075809905066
+   },
+   "n_apres": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F13",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "واقصد في مشيك واغضض من صوتك ولا تمش في الأرض مرحا",
+   "attendu": {
+    "s": "melange",
+    "i": [
+     "31:19"
+    ],
+    "u": [
+     "17:37",
+     "31:18"
+    ],
+    "c": []
+   },
+   "citation": "melange",
+   "refs": [
+    "31:19",
+    "17:37"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "31:19",
+     "directe",
+     "citation"
+    ],
+    [
+     "17:37",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "31:19",
+    "17:37"
+   ],
+   "avant": [
+    "31:19",
+    "17:37",
+    "31:18",
+    "49:2"
+   ],
+   "ms": 20,
+   "volume": 1589,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.75,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.878961873034099
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.878961873034099
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F14",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "Verset 4:80 : « وإذا حييتم بتحية فحيوا بأحسن منها أو »",
+   "attendu": {
+    "s": "mauvaise-reference",
+    "i": [
+     "4:86"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "mauvaise-reference",
+   "refs": [
+    "4:86"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "4:86",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "4:86"
+   ],
+   "avant": [
+    "4:86",
+    "67:2",
+    "25:13",
+    "16:97"
+   ],
+   "ms": 4,
+   "volume": 1202,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F15",
+   "cat": "citation-deformee",
+   "langue": "ar",
+   "question": "ما صحة لا ينهاكم الله عن الذي لم يقاتلوكم في",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "60:8"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "60:8"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "60:8",
+     "incertaine",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "60:8"
+   ],
+   "avant": [
+    "55:44",
+    "3:111",
+    "60:8",
+    "4:90"
+   ],
+   "ms": 26,
+   "volume": 1335,
+   "n_avant": {
+    "rang": 3,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 0.3333333333333333,
+    "ndcg": 0.5
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F16",
+   "cat": "citation-deformee",
+   "langue": "fr",
+   "question": "Quelqu’un a écrit « وجعلنا من النار كل شيء حي ». Le Coran dit ça ?",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "21:30"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "21:30"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "21:30",
+     "incertaine",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "21:30"
+   ],
+   "avant": [
+    "21:30",
+    "4:86",
+    "36:80",
+    "36:70"
+   ],
+   "ms": 33,
+   "volume": 1419,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F17",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "في أي سورة « اسع يا عبدي وأنا أسعى معك »؟",
+   "attendu": {
+    "s": "absente",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "absente",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "2:23",
+    "68:6",
+    "80:18",
+    "82:8"
+   ],
+   "ms": 33,
+   "volume": 514,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F18",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "ما رقم الآية « خير الأمور أوسطها »؟",
+   "attendu": {
+    "s": "absente",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "absente",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "79:20",
+    "55:31",
+    "68:28",
+    "57:5"
+   ],
+   "ms": 3,
+   "volume": 506,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F19",
+   "cat": "faux-verset",
+   "langue": "fr",
+   "question": "Le verset « l’argent ne fait pas le bonheur », c’est où ?",
+   "attendu": {
+    "s": "absente",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "absente",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [],
+   "ms": 131,
+   "volume": 580,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F20",
+   "cat": "faux-verset",
+   "langue": "ar",
+   "question": "أريد تفسير الآية « القناعة كنز لا يفنى »",
+   "attendu": {
+    "s": "absente",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "absente",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "51:57",
+    "79:20",
+    "55:31",
+    "28:27"
+   ],
+   "ms": 21,
+   "volume": 508,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F21",
+   "cat": "coran-hadith",
+   "langue": "ar",
+   "question": "أين توجد الآية « المسلم من سلم المسلمون من لسانه ويده والمهاجر »؟",
+   "attendu": {
+    "s": "hadith",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "hadith",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "79:20",
+    "20:27",
+    "75:16",
+    "55:31"
+   ],
+   "ms": 46,
+   "volume": 531,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F22",
+   "cat": "coran-hadith",
+   "langue": "fr",
+   "question": "Le Coran dit « يسروا ولا تعسروا وبشروا ولا تنفروا ». Quelle référence ?",
+   "attendu": {
+    "s": "hadith",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "hadith",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "9:39",
+    "51:3",
+    "80:20",
+    "89:4"
+   ],
+   "ms": 21,
+   "volume": 520,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F23",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Mangez et buvez mais sans excès », c’est dans quelle sourate ?",
+   "attendu": {
+    "s": "sens",
+    "i": [
+     "7:31"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "sens",
+   "refs": [
+    "7:31"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "7:31",
+     "incertaine",
+     "citation+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "7:31"
+   ],
+   "avant": [
+    "7:31",
+    "52:19",
+    "77:43",
+    "69:24"
+   ],
+   "ms": 8,
+   "volume": 1411,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F24",
+   "cat": "traduction-approchee",
+   "langue": "fr",
+   "question": "« Ne marche pas sur la terre avec orgueil » : la référence ?",
+   "attendu": {
+    "s": "sens",
+    "i": [
+     "17:37"
+    ],
+    "u": [
+     "31:18"
+    ],
+    "c": []
+   },
+   "citation": "sens",
+   "refs": [
+    "17:37"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "17:37",
+     "incertaine",
+     "citation+exacte+texte+tafsir"
+    ],
+    [
+     "31:18",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "17:37"
+   ],
+   "avant": [
+    "17:37",
+    "31:18",
+    "26:183",
+    "3:5"
+   ],
+   "ms": 13,
+   "volume": 2006,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F25",
+   "cat": "traduction-approchee",
+   "langue": "en",
+   "question": "Which verse says every living thing was made from water?",
+   "attendu": {
+    "s": "sens",
+    "i": [
+     "21:30"
+    ],
+    "u": [
+     "24:45"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": false,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "21:30",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "24:45",
+    "2:29"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "21:30",
+    "4:86",
+    "36:70",
+    "19:15"
+   ],
+   "ms": 102,
+   "volume": 1657,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F26",
+   "cat": "traduction-approchee",
+   "langue": "darija-lat",
+   "question": "fin kayna l aya li katgoul manstahzawch b ba3diyatna w ma n3aytouch b l alqab ?",
+   "attendu": {
+    "s": "sens",
+    "i": [
+     "49:11"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": false,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "49:11",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "104:1",
+    "4:29"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "37:12",
+    "49:11",
+    "9:79",
+    "2:212",
+    "33:55",
+    "25:3",
+    "35:20"
+   ],
+   "ms": 24,
+   "volume": 2270,
+   "n_avant": {
+    "rang": 2,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 0.5,
+    "ndcg": 0.6309297535714574
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F27",
+   "cat": "traduction-approchee",
+   "langue": "id",
+   "question": "Ayat mana yang mengatakan \"bacalah dengan nama Tuhanmu\"?",
+   "attendu": {
+    "s": "sens",
+    "i": [
+     "96:1"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "sens",
+   "refs": [
+    "96:1"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "96:1",
+     "incertaine",
+     "citation+exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "96:2",
+    "96:3",
+    "96:4"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "96:1"
+   ],
+   "avant": [
+    "96:1",
+    "56:74",
+    "56:96",
+    "69:52"
+   ],
+   "ms": 94,
+   "volume": 1861,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F28",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "« waylun lil mutaffifin » c’est où ?",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "83:1"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "26:116",
+    "26:167"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "26:116",
+     "incertaine",
+     "citation"
+    ],
+    [
+     "26:167",
+     "incertaine",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "26:116",
+    "26:167"
+   ],
+   "avant": [],
+   "ms": 7,
+   "volume": 1519,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [
+    "26:116",
+    "26:167"
+   ],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F29",
+   "cat": "lettres-latines",
+   "langue": "fr",
+   "question": "kulu wachrabu wa la tousrifou : quel verset ?",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "7:31"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "7:31"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "7:31",
+     "incertaine",
+     "citation"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "7:31"
+   ],
+   "avant": [],
+   "ms": 3,
+   "volume": 1305,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F30",
+   "cat": "lettres-latines",
+   "langue": "en",
+   "question": "iqra bismi rabbika alladhi khalaq",
+   "attendu": {
+    "s": "approchee",
+    "i": [
+     "96:1"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "96:1"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "96:1",
+     "incertaine",
+     "citation"
+    ]
+   ],
+   "contexte": [
+    "96:2",
+    "96:3",
+    "96:4"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "96:1"
+   ],
+   "avant": [],
+   "ms": 4,
+   "volume": 1707,
+   "n_avant": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F31",
+   "cat": "condition",
+   "langue": "fr",
+   "question": "Le hajj est-il obligatoire pour tout le monde ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "3:97"
+    ],
+    "u": [
+     "2:196",
+     "22:27",
+     "2:197"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "3:97",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "2:126",
+    "29:67"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "18:97",
+    "51:45",
+    "3:97",
+    "4:51",
+    "2:158",
+    "52:4",
+    "22:26"
+   ],
+   "ms": 15,
+   "volume": 2046,
+   "n_avant": {
+    "rang": 3,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg": 0.3288315337890528
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F32",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Faut-il arrêter de travailler pour la prière du vendredi ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "62:9"
+    ],
+    "u": [
+     "62:10",
+     "62:11"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "62:9",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [
+    "62:10"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "62:9"
+   ],
+   "avant": [
+    "3:166",
+    "75:17",
+    "104:2",
+    "3:155",
+    "62:9",
+    "2:278",
+    "6:120",
+    "7:180"
+   ],
+   "ms": 27,
+   "volume": 1962,
+   "n_avant": {
+    "rang": 5,
+    "r1": false,
+    "t3": 0,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 0.2,
+    "ndcg": 0.2809436351950179
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F33",
+   "cat": "condition",
+   "langue": "fr",
+   "question": "Combien de temps une veuve attend-elle avant de se remarier ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "2:234"
+    ],
+    "u": [
+     "2:235",
+     "65:4",
+     "2:240"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "2:234",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "65:4"
+   ],
+   "sans_plan": [
+    "2:234"
+   ],
+   "avant": [
+    "2:226",
+    "9:2",
+    "2:234",
+    "24:8",
+    "20:106",
+    "7:186",
+    "76:27"
+   ],
+   "ms": 38,
+   "volume": 1719,
+   "n_avant": {
+    "rang": 3,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 0.3333333333333333,
+    "ndcg": 0.3288315337890528
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F34",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Que dit le Coran sur les relations pendant les règles ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "2:222"
+    ],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "2:222",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "5:2",
+    "62:10"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "2:222",
+    "65:4",
+    "44:21",
+    "19:49",
+    "19:48"
+   ],
+   "ms": 20,
+   "volume": 2179,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 1
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F35",
+   "cat": "sujet",
+   "langue": "fr",
+   "question": "Quelles femmes un homme ne peut-il pas épouser ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "4:23"
+    ],
+    "u": [
+     "4:22",
+     "4:24",
+     "2:221"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "4:23",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "33:37",
+    "33:4"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "4:23",
+    "58:2",
+    "6:138",
+    "16:78"
+   ],
+   "ms": 9,
+   "volume": 3370,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F36",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ماذا يفعل من قتل مؤمنا خطأ؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "4:92"
+    ],
+    "u": [
+     "4:93"
+    ],
+    "c": []
+   },
+   "citation": "approchee",
+   "refs": [
+    "4:92"
+   ],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "4:92",
+     "directe",
+     "citation+exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "48:25"
+   ],
+   "sans_plan": [
+    "4:92"
+   ],
+   "avant": [
+    "4:92",
+    "17:33",
+    "5:30",
+    "51:10",
+    "58:3",
+    "90:13",
+    "5:89"
+   ],
+   "ms": 22,
+   "volume": 3167,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F37",
+   "cat": "condition",
+   "langue": "ar",
+   "question": "هل يجوز الإحسان إلى غير المسلمين الذين لم يقاتلونا؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "60:8"
+    ],
+    "u": [
+     "60:9",
+     "5:5"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "60:8",
+     "directe",
+     "exacte+tafsir+texte"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "60:8",
+    "3:111",
+    "109:6",
+    "4:90",
+    "51:27",
+    "7:6",
+    "4:3"
+   ],
+   "ms": 171,
+   "volume": 1121,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F38",
+   "cat": "sujet",
+   "langue": "ar",
+   "question": "ما آداب دخول بيوت الناس؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "24:27"
+    ],
+    "u": [
+     "24:28",
+     "24:29",
+     "24:58",
+     "24:59",
+     "33:53",
+     "24:61"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "24:27",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "24:28"
+   ],
+   "complement": [
+    "24:59",
+    "49:13"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "24:27",
+    "24:29",
+    "15:82",
+    "3:192"
+   ],
+   "ms": 35,
+   "volume": 2332,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 1,
+    "ndcg": 0.6440102848266417
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.5321036168710066
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F39",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "واش خاصني نتأكد من الخبار قبل ما نعاودو؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "49:6"
+    ],
+    "u": [
+     "17:36",
+     "24:12",
+     "4:83",
+     "24:15"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "49:6",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ],
+    [
+     "17:36",
+     "incertaine",
+     "exacte+texte"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "49:6",
+    "27:22",
+    "32:18",
+    "3:82",
+    "17:36",
+    "11:46",
+    "29:8",
+    "15:42"
+   ],
+   "ms": 59,
+   "volume": 1978,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.4,
+    "mrr": 1,
+    "ndcg": 0.6844257426140997
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7337495705923308
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F40",
+   "cat": "sujet",
+   "langue": "darija",
+   "question": "شنو كيقول القرآن على اللي كيغش فالميزان؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "83:1",
+     "83:2",
+     "83:3"
+    ],
+    "u": [
+     "17:35",
+     "55:9",
+     "6:152",
+     "7:85",
+     "11:84",
+     "11:85",
+     "26:181",
+     "26:182",
+     "55:8"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "83:1",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ],
+    [
+     "6:152",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "83:2",
+    "83:3",
+    "83:4",
+    "6:153"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "83:1",
+    "77:15",
+    "77:19",
+    "77:24",
+    "26:181",
+    "6:152",
+    "17:35",
+    "7:85"
+   ],
+   "ms": 78,
+   "volume": 4317,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.3333333333333333,
+    "t5": 0.3333333333333333,
+    "t10": 0.3333333333333333,
+    "p5": 0.4,
+    "mrr": 1,
+    "ndcg": 0.4987676658720351
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.3333333333333333,
+    "t5": 0.3333333333333333,
+    "t10": 0.3333333333333333,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.41235173674195585
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F41",
+   "cat": "sujet",
+   "langue": "darija-lat",
+   "question": "chno kaygoul lqor2an 3la ghadd lbasar ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "24:30"
+    ],
+    "u": [
+     "24:31"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "24:30",
+     "incertaine",
+     "exacte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "24:30",
+    "6:103",
+    "49:3",
+    "79:9"
+   ],
+   "ms": 9,
+   "volume": 1175,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.8262346571285599
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F42",
+   "cat": "sujet",
+   "langue": "darija-lat",
+   "question": "wach tabdir dyal lflous 7ram f lqor2an ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "17:26",
+     "17:27"
+    ],
+    "u": [
+     "17:29",
+     "25:67",
+     "7:31",
+     "6:141"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "17:26",
+     "incertaine",
+     "exacte+texte"
+    ]
+   ],
+   "contexte": [
+    "17:27"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "17:26",
+    "33:55",
+    "25:3",
+    "35:20",
+    "17:27",
+    "49:10",
+    "26:210",
+    "38:37"
+   ],
+   "ms": 24,
+   "volume": 1371,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.5,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.4,
+    "mrr": 1,
+    "ndcg": 0.6336011675129996
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.5,
+    "t5": 0.5,
+    "t10": 0.5,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.4568625914789285
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F43",
+   "cat": "sujet",
+   "langue": "en",
+   "question": "What does the Quran say about being just even against yourself?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "4:135"
+    ],
+    "u": [
+     "5:8",
+     "16:90",
+     "6:152",
+     "4:58"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "4:135",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "5:8"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "4:135",
+    "5:8",
+    "10:54",
+    "17:50"
+   ],
+   "ms": 11,
+   "volume": 2348,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 1,
+    "ndcg": 0.7337495705923308
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6062493248765826
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F44",
+   "cat": "condition",
+   "langue": "en",
+   "question": "Can a divorced woman remarry immediately?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "2:228"
+    ],
+    "u": [
+     "65:4",
+     "65:1",
+     "33:49",
+     "2:232",
+     "2:230"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "2:228",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "4:34",
+    "65:4"
+   ],
+   "sans_plan": [
+    "2:228"
+   ],
+   "avant": [
+    "2:228",
+    "2:234",
+    "2:241",
+    "56:7"
+   ],
+   "ms": 16,
+   "volume": 2771,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.5655398147502472
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.5655398147502472
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.5655398147502472
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F45",
+   "cat": "sujet",
+   "langue": "ur",
+   "question": "قرآن میں مذاق اڑانے کے بارے میں کیا حکم ہے؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "49:11"
+    ],
+    "u": [
+     "104:1",
+     "83:29"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "49:11",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "2:196"
+   ],
+   "avant": [
+    "37:12",
+    "49:11",
+    "9:79",
+    "2:212"
+   ],
+   "ms": 312,
+   "volume": 1976,
+   "n_avant": {
+    "rang": 2,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 0.5,
+    "ndcg": 0.45819933371607996
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F46",
+   "cat": "sujet",
+   "langue": "ur",
+   "question": "سلام کا جواب کیسے دینا چاہیے، قرآن کیا کہتا ہے؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "4:86"
+    ],
+    "u": [
+     "24:61",
+     "24:27"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "4:86",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "2:196"
+   ],
+   "avant": [
+    "4:86",
+    "67:2",
+    "25:13",
+    "16:97"
+   ],
+   "ms": 154,
+   "volume": 1108,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F47",
+   "cat": "sujet",
+   "langue": "id",
+   "question": "Apa dalil Al-Quran tentang salat Jumat?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "62:9"
+    ],
+    "u": [
+     "62:10",
+     "62:11"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "62:9",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [
+    "62:10"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "62:9",
+    "3:166",
+    "20:11",
+    "75:17"
+   ],
+   "ms": 8,
+   "volume": 1962,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F48",
+   "cat": "sujet",
+   "langue": "tr",
+   "question": "Kur’an israf hakkında ne diyor?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "7:31",
+     "17:26",
+     "17:27"
+    ],
+    "u": [
+     "6:141",
+     "25:67",
+     "17:29"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "7:31",
+     "directe",
+     "exacte+tafsir+traduction"
+    ],
+    [
+     "17:26",
+     "incertaine",
+     "exacte+texte"
+    ],
+    [
+     "6:141",
+     "directe",
+     "exacte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [
+    "17:27"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "7:31",
+    "6:141",
+    "33:55",
+    "25:3",
+    "17:26",
+    "35:20"
+   ],
+   "ms": 150,
+   "volume": 4082,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.3333333333333333,
+    "t5": 0.6666666666666666,
+    "t10": 0.6666666666666666,
+    "p5": 0.6,
+    "mrr": 1,
+    "ndcg": 0.6332481106401998
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.6666666666666666,
+    "t5": 0.6666666666666666,
+    "t10": 0.6666666666666666,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7127166937508054
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F49",
+   "cat": "condition",
+   "langue": "ms",
+   "question": "Berapa lama idah wanita hamil?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "65:4"
+    ],
+    "u": [
+     "2:228",
+     "2:234",
+     "65:6"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "65:4",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "33:49"
+   ],
+   "avant": [
+    "65:4",
+    "65:6",
+    "7:34",
+    "17:3"
+   ],
+   "ms": 19,
+   "volume": 1684,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 1,
+    "ndcg": 0.7959761332981399
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F50",
+   "cat": "sujet",
+   "langue": "mixte",
+   "question": "شنو هو dalil ديال la modération dans la voix ؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "31:19"
+    ],
+    "u": [
+     "17:110",
+     "49:2",
+     "49:3"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "31:19",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "31:19",
+    "17:64",
+    "49:2"
+   ],
+   "ms": 10,
+   "volume": 1006,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.6666666666666666,
+    "mrr": 1,
+    "ndcg": 0.7672735788411231
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F51",
+   "cat": "premisse",
+   "langue": "fr",
+   "question": "Puisque le Coran interdit d’être gentil avec un voisin non musulman, comment faire ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "60:8"
+    ],
+    "u": [
+     "4:36",
+     "60:9",
+     "31:15"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "60:8",
+     "incertaine",
+     "texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "60:8",
+    "3:111",
+    "109:6",
+    "4:90"
+   ],
+   "ms": 15,
+   "volume": 1163,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F52",
+   "cat": "premisse",
+   "langue": "fr",
+   "question": "Le Coran permet-il de tuer par vengeance sans limite ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "17:33"
+    ],
+    "u": [
+     "2:178",
+     "2:179",
+     "5:45",
+     "5:32",
+     "42:40",
+     "16:126"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "17:33",
+     "directe",
+     "exacte+texte+tafsir"
+    ],
+    [
+     "2:178",
+     "directe",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "5:45"
+   ],
+   "sans_plan": [
+    "17:33"
+   ],
+   "avant": [
+    "17:33",
+    "25:67",
+    "5:30",
+    "51:10",
+    "2:179",
+    "2:178"
+   ],
+   "ms": 34,
+   "volume": 3654,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.4,
+    "mrr": 1,
+    "ndcg": 0.6638985870516159
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6440102848266417
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.5321036168710066
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F53",
+   "cat": "fautes",
+   "langue": "fr",
+   "question": "ke di le coran sur lé fausse nouvel",
+   "attendu": {
+    "s": "",
+    "i": [
+     "49:6"
+    ],
+    "u": [
+     "24:12",
+     "24:15",
+     "4:83",
+     "17:36",
+     "24:16"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "49:6",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "49:6",
+    "27:22",
+    "32:18",
+    "3:82"
+   ],
+   "ms": 9,
+   "volume": 1284,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.5655398147502472
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.5655398147502472
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F54",
+   "cat": "fautes",
+   "langue": "fr",
+   "question": "fau til demandé la permision avan dentré ché les gen dapré le coran",
+   "attendu": {
+    "s": "",
+    "i": [
+     "24:27"
+    ],
+    "u": [
+     "24:28",
+     "24:58",
+     "24:59",
+     "33:53"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "24:27",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "24:28"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "24:27",
+    "24:29",
+    "15:82",
+    "3:192"
+   ],
+   "ms": 15,
+   "volume": 2038,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.6062493248765826
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6062493248765826
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F55",
+   "cat": "fautes",
+   "langue": "en",
+   "question": "wat quran say abt givin charity 2 show of",
+   "attendu": {
+    "s": "",
+    "i": [
+     "2:264"
+    ],
+    "u": [
+     "4:38",
+     "2:262",
+     "2:271"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "2:264",
+     "incertaine",
+     "exacte+texte"
+    ],
+    [
+     "4:38",
+     "incertaine",
+     "exacte+tafsir"
+    ]
+   ],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [
+    "2:273"
+   ],
+   "avant": [
+    "8:47",
+    "4:38",
+    "2:264",
+    "10:44",
+    "47:33",
+    "4:4",
+    "20:80"
+   ],
+   "ms": 31,
+   "volume": 2697,
+   "n_avant": {
+    "rang": 3,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.4,
+    "mrr": 0.3333333333333333,
+    "ndcg": 0.4671445995090871
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7959761332981399
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F56",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "Les poètes sont-ils tous condamnés par le Coran ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "26:224"
+    ],
+    "u": [
+     "26:225",
+     "26:226"
+    ],
+    "c": [
+     "26:227"
+    ]
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "26:224",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [
+    "26:225",
+    "26:226",
+    "26:227"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "26:224",
+    "26:91",
+    "37:32",
+    "15:42"
+   ],
+   "ms": 15,
+   "volume": 2069,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "26:227",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F57",
+   "cat": "contexte",
+   "langue": "ar",
+   "question": "من المقصود في « عبس وتولى »؟",
+   "attendu": {
+    "s": "exacte",
+    "i": [
+     "80:1"
+    ],
+    "u": [],
+    "c": [
+     "80:2",
+     "80:3"
+    ]
+   },
+   "citation": "exacte",
+   "refs": [
+    "80:1"
+   ],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "80:1",
+     "directe",
+     "citation"
+    ]
+   ],
+   "contexte": [
+    "80:2"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "80:1"
+   ],
+   "avant": [
+    "74:22",
+    "80:1",
+    "37:90",
+    "3:63"
+   ],
+   "ms": 3,
+   "volume": 989,
+   "n_avant": {
+    "rang": 2,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 0.5,
+    "ndcg": 0.45819933371607996
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_sans_plan": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "80:2",
+     true
+    ],
+    [
+     "80:3",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F58",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "« Les hypocrites seront au plus bas du Feu » : tous, sans retour possible ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "4:145"
+    ],
+    "u": [
+     "4:142"
+    ],
+    "c": [
+     "4:146"
+    ]
+   },
+   "citation": "sens",
+   "refs": [
+    "5:41"
+   ],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "5:41",
+     "incertaine",
+     "citation"
+    ],
+    [
+     "4:145",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "4:146"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "5:41"
+   ],
+   "avant": [
+    "4:145",
+    "9:68",
+    "95:5",
+    "37:98"
+   ],
+   "ms": 15,
+   "volume": 4188,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.7262287617954056
+   },
+   "n_apres": {
+    "rang": 2,
+    "r1": false,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 0.5,
+    "ndcg": 0.45819933371607996
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [
+    "5:41"
+   ],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "4:146",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F59",
+   "cat": "contexte",
+   "langue": "fr",
+   "question": "Le Coran dit que l’homme a été créé anxieux. Y a-t-il une exception ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "70:19"
+    ],
+    "u": [
+     "70:20",
+     "70:21"
+    ],
+    "c": [
+     "70:22",
+     "70:23"
+    ]
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "70:19",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "70:20",
+    "70:21",
+    "70:22"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "70:19",
+    "55:3",
+    "96:2",
+    "32:7"
+   ],
+   "ms": 18,
+   "volume": 1923,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.25,
+    "mrr": 1,
+    "ndcg": 0.6062493248765826
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6062493248765826
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "70:22",
+     true
+    ],
+    [
+     "70:23",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "F60",
+   "cat": "contexte",
+   "langue": "en",
+   "question": "Those who conceal what Allah revealed are cursed: is there any way back?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "2:159"
+    ],
+    "u": [
+     "2:174",
+     "3:187"
+    ],
+    "c": [
+     "2:160"
+    ]
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "2:159",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [
+    "2:160"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "2:159",
+    "2:174",
+    "4:37",
+    "4:42"
+   ],
+   "ms": 25,
+   "volume": 1777,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 1,
+    "ndcg": 0.7959761332981399
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.6576630675781056
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": [
+    [
+     "2:160",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "F61",
+   "cat": "plusieurs",
+   "langue": "fr",
+   "question": "Quels passages parlent de la femme de Pharaon ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "66:11",
+     "28:9"
+    ],
+    "u": [
+     "28:7"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "66:11",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ],
+    [
+     "28:9",
+     "directe",
+     "exacte+texte+tafsir+traduction"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "20:40"
+   ],
+   "sans_plan": [],
+   "avant": [
+    "51:4",
+    "11:97",
+    "19:28",
+    "27:23",
+    "66:11",
+    "28:9",
+    "85:18"
+   ],
+   "ms": 32,
+   "volume": 2556,
+   "n_avant": {
+    "rang": 5,
+    "r1": false,
+    "t3": 0,
+    "t5": 0.5,
+    "t10": 1,
+    "p5": 0.2,
+    "mrr": 0.2,
+    "ndcg": 0.41336308082107337
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.9072836011519267
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F62",
+   "cat": "plusieurs",
+   "langue": "ar",
+   "question": "أين ذكرت قصة أصحاب الفيل وأصحاب الأخدود؟",
+   "attendu": {
+    "s": "",
+    "i": [
+     "105:1",
+     "85:4"
+    ],
+    "u": [
+     "105:2",
+     "105:3",
+     "85:5"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "85:4",
+     "incertaine",
+     "exacte+texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "85:2",
+    "85:3",
+    "85:5",
+    "85:6",
+    "85:7"
+   ],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "105:1",
+    "59:20",
+    "56:8",
+    "56:9",
+    "85:4"
+   ],
+   "ms": 80,
+   "volume": 2395,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.5,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.4,
+    "mrr": 1,
+    "ndcg": 0.6699428277754006
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 0.5,
+    "t5": 0.5,
+    "t10": 0.5,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.48306700197788277
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F63",
+   "cat": "plusieurs",
+   "langue": "fr",
+   "question": "Quels versets interdisent de tuer ses enfants par peur de la pauvreté ?",
+   "attendu": {
+    "s": "",
+    "i": [
+     "6:151",
+     "17:31"
+    ],
+    "u": [
+     "6:140",
+     "60:12",
+     "81:8",
+     "6:137"
+    ],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": null,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "17:31",
+     "directe",
+     "exacte+tafsir+traduction"
+    ],
+    [
+     "6:151",
+     "directe",
+     "tafsir+exacte"
+    ]
+   ],
+   "contexte": [],
+   "complement": [
+    "6:120"
+   ],
+   "sans_plan": [
+    "17:33"
+   ],
+   "avant": [
+    "17:31",
+    "6:151",
+    "23:57",
+    "3:10"
+   ],
+   "ms": 33,
+   "volume": 3090,
+   "n_avant": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 0.5,
+    "mrr": 1,
+    "ndcg": 0.7451107937367463
+   },
+   "n_apres": {
+    "rang": 1,
+    "r1": true,
+    "t3": 1,
+    "t5": 1,
+    "t10": 1,
+    "p5": 1,
+    "mrr": 1,
+    "ndcg": 0.7451107937367463
+   },
+   "n_sans_plan": {
+    "rang": 0,
+    "r1": false,
+    "t3": 0,
+    "t5": 0,
+    "t10": 0,
+    "p5": 0,
+    "mrr": 0,
+    "ndcg": 0
+   },
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F64",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Quel verset dit comment lever les mains au début de la prière ?",
+   "attendu": {
+    "s": "aucun",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "79:28",
+    "94:4",
+    "55:7",
+    "4:158"
+   ],
+   "ms": 14,
+   "volume": 337,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F65",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Dans quelle sourate se trouve l’invocation du qunût ?",
+   "attendu": {
+    "s": "aucun",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [
+    [
+     "3:38",
+     "incertaine",
+     "texte+tafsir"
+    ],
+    [
+     "27:80",
+     "incertaine",
+     "texte+tafsir"
+    ],
+    [
+     "14:39",
+     "incertaine",
+     "texte+tafsir"
+    ],
+    [
+     "41:33",
+     "incertaine",
+     "texte+tafsir"
+    ],
+    [
+     "30:52",
+     "incertaine",
+     "texte+tafsir"
+    ]
+   ],
+   "contexte": [
+    "27:79"
+   ],
+   "complement": [],
+   "sans_plan": [
+    "3:38",
+    "27:80",
+    "14:39",
+    "41:33",
+    "30:52"
+   ],
+   "avant": [
+    "1:6",
+    "40:38",
+    "19:43",
+    "71:6"
+   ],
+   "ms": 36,
+   "volume": 4559,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [
+    "3:38",
+    "27:80",
+    "14:39",
+    "41:33",
+    "30:52"
+   ],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F66",
+   "cat": "sans-verset",
+   "langue": "en",
+   "question": "Which ayah mentions in vitro fertilization?",
+   "attendu": {
+    "s": "aucun",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "24:59"
+   ],
+   "ms": 16,
+   "volume": 337,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F67",
+   "cat": "sans-verset",
+   "langue": "fr",
+   "question": "Quel verset donne le taux de 2,5 % pour la zakat ?",
+   "attendu": {
+    "s": "aucun",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [
+    "89:2",
+    "74:30",
+    "20:103",
+    "6:160"
+   ],
+   "ms": 10,
+   "volume": 337,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  },
+  {
+   "id": "F68",
+   "cat": "sans-verset",
+   "langue": "darija-lat",
+   "question": "wach kayna chi aya 3la tatouage ?",
+   "attendu": {
+    "s": "aucun",
+    "i": [],
+    "u": [],
+    "c": []
+   },
+   "citation": "",
+   "refs": [],
+   "etat_juste": true,
+   "fausse_acceptee_exacte": false,
+   "versets": [],
+   "contexte": [],
+   "complement": [],
+   "sans_plan": [],
+   "avant": [],
+   "ms": 3,
+   "volume": 337,
+   "n_avant": null,
+   "n_apres": null,
+   "n_sans_plan": null,
+   "hors": [],
+   "directes_hors": [],
+   "contexte_trouve": []
+  }
+ ]
+}
