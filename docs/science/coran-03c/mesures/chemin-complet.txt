@@ -1,0 +1,25 @@
+                                  prod 1.23 ms par texte  b3 8.34 ms par texte    A 5.97 ms par texte     B 6.58 ms par texte   
+annonce                           158 / 420               0 / 420                 0 / 420                 0 / 420               
+annonce_faible                    128 / 210               0 / 210                 0 / 210                 2 / 210               
+cache                             418 / 630               59 / 630                119 / 630               51 / 630              
+juste ar                          55 / 813                94 / 813                86 / 813                90 / 813              
+juste autres                      363 / 404               363 / 404               363 / 404               363 / 404             
+juste, vrais mots du Coran ar     2 / 63                  58 / 63                 49 / 63                 57 / 63               
+juste, vrais mots du Coran autres 34 / 36                 36 / 36                 36 / 36                 36 / 36               
+lecture                           2 / 12                  8 / 12                  4 / 12                  8 / 12                
+reference                         0 / 18                  0 / 18                  0 / 18                  0 / 18                
+reference_fausse                  42 / 42                 0 / 42                  0 / 42                  0 / 42                
+· caché 10-18                     110 / 210               6 / 210                 8 / 210                 5 / 210               
+· caché 4-5                       193 / 210               49 / 210                97 / 210                43 / 210              
+· caché 6-9                       115 / 210               4 / 210                 14 / 210                3 / 210               
+· commentaire ar                  0 / 228                 23 / 228                16 / 228                21 / 228              
+· commentaire autres              107 / 111               107 / 111               107 / 111               107 / 111             
+· courant ar                      0 / 12                  0 / 12                  0 / 12                  0 / 12                
+· courant autres                  11 / 24                 11 / 24                 11 / 24                 11 / 24               
+· hadith ar                       26 / 266                27 / 266                26 / 266                26 / 266              
+· hadith autres                   119 / 132               119 / 132               119 / 132               119 / 132             
+· hadith_ou_recit ar              16 / 52                 18 / 52                 18 / 52                 17 / 52               
+· invocation ar                   0 / 6                   0 / 6                   0 / 6                   0 / 6                 
+· invocation autres               3 / 12                  3 / 12                  3 / 12                  3 / 12                
+· savant ar                       13 / 249                26 / 249                26 / 249                26 / 249              
+· savant autres                   123 / 125               123 / 125               123 / 125               123 / 125             
