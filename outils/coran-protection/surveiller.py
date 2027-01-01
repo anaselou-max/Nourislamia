@@ -85,6 +85,11 @@ def versets(octets):
     return v, s
 
 
+def absent(e):
+    """Un programme de protection qui n'existe pas est une protection absente ; une panne passagère reste une panne."""
+    return 7 if e.etat == 2 and '(404)' in str(e) else e.etat
+
+
 def surveiller(site, protections=None, cookie='', pause=2):
     """Rend (état, détails). Une altération n'est annoncée que si trois lectures séparées rendent les mêmes octets différents."""
     site = site.rstrip('/')
@@ -103,14 +108,14 @@ def surveiller(site, protections=None, cookie='', pause=2):
                 if vus == {sha(o)}: etats.add(7 if taille is None else 1); d.append(f'{n} : différent de la référence, trois lectures identiques ({len(o)} octets, {sha(o)})')
                 else: etats.add(6); d.append(f'{n} : les lectures ne donnent pas toutes la même chose')
             octets[n] = o
-        except Souci as e: etats.add(e.etat); d.append(str(e))
+        except Souci as e: etats.add(absent(e) if taille is None else e.etat); d.append(str(e))
         if 3 in etats and len(d) >= 3: d.append('arrêt : le réseau ne répond pas'); break
     for n, l in MARQUES.items():
         try:
             o = lire(site, n, cookie, pause=pause)
             for x in l:
                 if x.encode() not in o: etats.add(7); d.append(f'{n} : protection absente ({x})')
-        except Souci as e: etats.add(7 if e.etat == 2 else e.etat); d.append(str(e))
+        except Souci as e: etats.add(absent(e)); d.append(str(e))
         if 3 in etats: break
     if not etats:
         try:
