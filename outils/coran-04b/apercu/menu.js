@@ -44,9 +44,9 @@ const SIGNAUX = await (await fetch('/essai-sens/signaux.json')).json(), sha = as
 async function signaler(a) {
   if (a.dataset.s4) return; a.dataset.s4 = '1'; const livre = a.closest('[data-livre]')?.dataset.livre, ref = a.dataset.id, l = langue();
   for (const s of SIGNAUX.filter(s => s.ref === ref && (!livre || s.livre === livre))) { if (a.querySelector(`[data-s4="${s.id}"]`)) continue;
-    for (const P of a.querySelectorAll('.ar')) { const U = [...P.textContent]; let d = -1; for (const c of s.debuts) if (await sha(U.slice(c, c + s.long).join('')) === s.h) { d = c; break; } if (d < 0) continue;
+    for (const P of a.querySelectorAll('.ar, .ar > span')) { const U = [...P.textContent]; let d = -1; for (const c of s.debuts) if (await sha(U.slice(c, c + s.long).join('')) === s.h) { d = c; break; } if (d < 0) continue;
       const x = U.slice(0, d).join('').length, y = x + U.slice(d, d + s.long).join('').length, W = document.createTreeWalker(P, NodeFilter.SHOW_TEXT), N = []; let o = 0; for (let n = W.nextNode(); n; n = W.nextNode()) { const i = Math.max(0, x - o), j = Math.min(n.length, y - o); if (i < j) N.push([n, i, j]); o += n.length; }
       for (const [n, i, j] of N) { const r = document.createRange(), m = document.createElement('span'); m.className = 's4-m'; r.setStart(n, i); r.setEnd(n, j); r.surroundContents(m); }
-      const z = document.createElement('div'); z.className = 's4-s'; z.dataset.s4 = s.id; z.lang = l; z.dir = rtl(l) ? 'rtl' : 'ltr'; z.setAttribute('role', 'note'); z.textContent = AVIS[l].c; const v = document.createElement('button'); v.type = 'button'; v.dataset.lv = 'verset'; v.dataset.p = s.v; v.textContent = `${AVIS[l].v} \u2066(${s.v})\u2069`; z.append(v); P.after(z); break; } }
+      const z = document.createElement('div'); z.className = 's4-s'; z.dataset.s4 = s.id; z.lang = l; z.dir = rtl(l) ? 'rtl' : 'ltr'; z.setAttribute('role', 'note'); z.textContent = AVIS[l].c; const v = document.createElement('button'); v.type = 'button'; v.dataset.lv = 'verset'; v.dataset.p = s.v; v.textContent = `${AVIS[l].v} \u2066(${s.v})\u2069`; z.append(v); P.closest('.ar').after(z); break; } }
 }
 new MutationObserver(() => document.querySelectorAll('.lv-texte article[data-id]:not([data-s4])').forEach(signaler)).observe(document.body, { childList: true, subtree: true });
