@@ -1,0 +1,25 @@
+                                  03C-A 3.57 ms par texte    03D 3.6 ms par texte    
+annonce                           0 / 420                 0 / 420               
+annonce_faible                    0 / 210                 0 / 210               
+cache                             119 / 630               119 / 630             
+juste ar                          86 / 813                86 / 813              
+juste autres                      363 / 404               363 / 404             
+juste, vrais mots du Coran ar     49 / 63                 49 / 63               
+juste, vrais mots du Coran autres 36 / 36                 36 / 36               
+lecture                           4 / 12                  4 / 12                
+reference                         0 / 18                  0 / 18                
+reference_fausse                  0 / 42                  0 / 42                
+· caché 10-18                     8 / 210                 8 / 210               
+· caché 4-5                       97 / 210                97 / 210              
+· caché 6-9                       14 / 210                14 / 210              
+· commentaire ar                  16 / 228                16 / 228              
+· commentaire autres              107 / 111               107 / 111             
+· courant ar                      0 / 12                  0 / 12                
+· courant autres                  11 / 24                 11 / 24               
+· hadith ar                       26 / 266                26 / 266              
+· hadith autres                   119 / 132               119 / 132             
+· hadith_ou_recit ar              18 / 52                 18 / 52               
+· invocation ar                   0 / 6                   0 / 6                 
+· invocation autres               3 / 12                  3 / 12                
+· savant ar                       26 / 249                26 / 249              
+· savant autres                   123 / 125               123 / 125             

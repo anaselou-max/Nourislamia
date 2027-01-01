@@ -1,0 +1,25 @@
+                                  03C-A 3.34 ms par texte    03D 3.34 ms par texte   
+annonce                           0 / 420                 0 / 420               
+annonce_faible                    0 / 210                 0 / 210               
+cache                             120 / 630               120 / 630             
+juste ar                          33 / 813                33 / 813              
+juste autres                      19 / 404                19 / 404              
+juste, vrais mots du Coran ar     49 / 63                 49 / 63               
+juste, vrais mots du Coran autres 30 / 36                 30 / 36               
+lecture                           4 / 12                  4 / 12                
+reference                         0 / 18                  0 / 18                
+reference_fausse                  0 / 42                  0 / 42                
+· caché 10-18                     8 / 210                 8 / 210               
+· caché 4-5                       97 / 210                97 / 210              
+· caché 6-9                       15 / 210                15 / 210              
+· commentaire ar                  16 / 228                16 / 228              
+· commentaire autres              10 / 111                10 / 111              
+· courant ar                      0 / 12                  0 / 12                
+· courant autres                  1 / 24                  1 / 24                
+· hadith ar                       0 / 266                 0 / 266               
+· hadith autres                   3 / 132                 3 / 132               
+· hadith_ou_recit ar              4 / 52                  4 / 52                
+· invocation ar                   0 / 6                   0 / 6                 
+· invocation autres               1 / 12                  1 / 12                
+· savant ar                       13 / 249                13 / 249              
+· savant autres                   4 / 125                 4 / 125               

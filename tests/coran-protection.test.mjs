@@ -8,6 +8,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { corpus as lireCorpus, courant } from './coran-hostile/fabrique.mjs';
 import { mesurer } from './coran-hostile/mesurer.mjs';
 import { CORPUS, VERSETS, POLICE, TEXTE } from '../coran-empreintes.js';
+import { dansNosTextes } from '../api/_preuves.js';
 import { secours, SORTES } from '../coran-garde.js';
 process.env.ANTHROPIC_API_KEY = 'cle-secrete';
 const { gardien, morceaux, avisDe } = await import('../api/_coran.js');
@@ -57,11 +58,11 @@ test('Nour et ses traductions : aucune étape de l\'écriture ne montre un verse
 test('l\'explication des savants : retenue avant l\'affichage, et une ancienne est relue sans être réécrite', async () => {
   const l = [], m = morceaux(await gardien({ lang: 'fr' }), o => l.push(o)), c = { c: { s: 0, a: 1, b: 1, x: 'x' } };
   for (const o of [{ t: 'La sourate parle ' }, { t: 'de Dieu.' }, c, { clos: 1 }, { t: `\nAllah dit : ﴿${FAUX.slice(0, 30)}` }, { t: FAUX.slice(30) + '﴾ puis la suite.' }, c, { clos: 1 }]) m.ajouter(o); m.finir();
-  const t = l.map(x => x.t || '').join(''); assert.equal(t, `La sourate parle de Dieu.\nAllah dit : ${await avisDe('fr')} puis la suite.`); assert.equal(l.filter(x => x.c).length, 2); assert.equal(l.filter(x => x.clos).length, 2);
+  const t = l.map(x => x.t || '').join(''); assert.equal(t, `La sourate parle de Dieu.\n${await avisDe('fr')}`); assert.equal(l.filter(x => x.c).length, 2); assert.equal(l.filter(x => x.clos).length, 2);
   const nd = x => x.map(o => JSON.stringify(o) + '\n').join(''), bon = nd([{ sources: [] }, { t: 'Texte sûr. ' }, c, { clos: 1 }, { fin: 1 }]), mauvais = nd([{ sources: [] }, { t: `Il est dit : ${FAUX}` }, c, { clos: 1 }, { fin: 1 }]);
   assert.equal(await relue(bon, 'fr'), bon); const r = await relue(mauvais, 'fr'); assert.ok(!r.includes(FAUX) && r.includes('"c"') && r.endsWith('{"fin":1}\n'));
 });
-test('une traduction gardée est relue ; ses repères restent', async () => { const a = { t: [`Il a dit ⟦1⟧ puis ﴿${FAUX}﴾`, 'Rien.'], versets: [['x', '1:1']] }, r = await protegee(a, 'fr'); assert.equal(r.t[0], `Il a dit ⟦1⟧ puis ${await avisDe('fr')}`); assert.equal(r.t[1], 'Rien.'); assert.ok(a.t[0].includes(FAUX)); });
+test('une traduction gardée est relue ; ses repères restent', async () => { const a = { t: [`Il a dit ⟦1⟧ puis ﴿${FAUX}﴾`, 'Rien.'], versets: [['x', '1:1']] }, r = await protegee(a, 'fr'); assert.equal(r.t[0], `${await avisDe('fr')} ⟦1⟧`); assert.equal(r.t[1], 'Rien.'); assert.ok(a.t[0].includes(FAUX)); });
 test('ce qui n\'est pas du Coran reste : salutation du Prophète, récit rapporté, vers d\'un poète', async () => {
   for (const [lang, x] of [['fr', 'La première chose que Jibrîl apporta de la part d\'Allah : à Muhammad ﷺ.'], ['sw', 'Abu Hurayra, Allah amridhie; amesema: Mtume wa Allah - ﷺ - alisema.'], ['fr', 'Dans ce vers de Labîd, le sens est : « puis que la paix soit sur vous deux ».'], ['fr', 'On veut dire par « Au nom d\'Allah » : « Je me lève au nom d\'Allah ».'],
     ['ur', 'ہمیں عبداللہ نے خبر دی، انہوں نے ابن عباس سے روایت کیا، انہوں نے کہا: رسول اللہ ﷺ لوگوں میں سب سے زیادہ سخی تھے۔']]) assert.equal((await gardien({ lang })).proteger(x).texte, x);
@@ -95,39 +96,32 @@ test('une invocation adressée à Allah n’est pas prise pour sa parole ; « Al
   for (const [lang, t] of [['fr', 'Remettez la question à Allah : ' + d], ['fr', 'Il dit à Dieu : ' + d], ['en', 'So he said to Allah: “Keep me alive as long as life is good for me.”']]) assert.equal((await gardien({ lang })).proteger(t).texte, t);
   for (const [lang, t] of [['fr', 'Allah dit : ' + d], ['fr', 'Dieu a dit à Moïse : ' + d], ['fr', 'Allah répond à Ses serviteurs : ' + d], ['en', 'Allah says: “Keep me alive as long as life is good for me.”']]) assert.notEqual((await gardien({ lang })).proteger(t).texte, t, t);
 });
-// CORAN 03C, version B
-test('une autre lecture, citée comme telle, est renvoyée au spécialiste sans être dite fausse, et n’est pas ramenée à Hafs', async () => {
-  const { textes } = await import('../api/_langues.js'), x = 'قرأ نافع: مَلِكِ يَوْمِ الدِّينِ، بغير ألف.';
-  for (const lang of ['ar', 'fr', 'en', 'ur']) { const r = (await gardien({ lang })).proteger(x), u = (await textes(lang)).coran; assert.ok(r.texte.includes(u.autreLecture) && !r.texte.includes(u.retiree), lang); assert.ok(r.motifs.includes('lecture')); assert.equal((await gardien({ lang })).proteger(r.texte).texte, r.texte); }
-  const r = (await gardien({ lang: 'fr' })).proteger('Allah dit : « un verset inventé ici même ».'); assert.ok(!r.motifs.includes('lecture'));
-});
-test('une annonce ambiguë ne retire plus une phrase ordinaire, et retire toujours un verset altéré', async () => {
-  const G = await gardien({ lang: 'ar' }), faux = 'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصِّيَامِ';
-  for (const t of ['إن أبا بكر إذا قرأ القرآن غلبه البكاء، فقال: مروه فليصل بالناس.', 'قال النبي: قال الله تعالى لملائكته: اكتبوا لعبدي ما كان يعمل.']) assert.equal(G.proteger(t).texte, t);
-  for (const a of ['إذا قرأ القرآن، فقال: ', 'قال رسول الله ﷺ: قال الله تعالى: ']) assert.ok(!G.proteger(a + faux).texte.includes(faux), a);
-});
-test('un mot répété ne pèse qu’une fois ; un signe propre au mushaf trahit un passage recopié', async () => {
-  const G = await gardien({ lang: 'ar' }), t = 'الله أكبر الله أكبر الله أكبر الله أكبر الله أكبر ولله الحمد'; assert.equal(G.proteger(t).texte, t);
-  const { garde: g } = await import('../api/_coran.js'), x = (await g()).passage('2:153').split(' ').slice(2, 5).join(' '); assert.ok(!G.proteger(`ثم كتب ${x} ومضى.`).texte.includes(x));
-});
-test('réponse structurée : aucune case pour un verset écrit, toute propriété en trop est refusée', async () => {
-  const { valider, assembler, relireRendu, SCHEMA } = await import('../outils/coran-protection/reponse-structuree.js'), { garde: g, avisDe } = await import('../api/_coran.js'), G = await g(), o = { reference: G.reference, lang: 'fr', hadiths: new Set(['bukhari:1']), livres: new Set(['sadi:14:7']) };
-  const v = b => valider({ blocs: [b] }, o), C = { type: 'coran', sourate: 2, verset: 255, fin: null };
-  for (const b of [C, { ...C, fin: 256 }, { type: 'sens', sourate: 1, verset: 1, fin: 7 }, { type: 'hadith', recueil: 'bukhari', numero: '1' }, { type: 'commentaire', livre: 'sadi', passage: '14:7' }, { type: 'avertissement', code: 'lecture_differente' }, { type: 'question', texte: 'Parles-tu du voyage ?' }]) assert.equal(v(b).refus.length, 0, JSON.stringify(b));
-  const NON = [[{ ...C, arabe: 'x' }, 'propriete'], [{ ...C, texte: 'x' }, 'propriete'], [{ type: 'coran', sourate: 2, verset: 255 }, 'manque'], [{ ...C, sourate: '2' }, 'valeur'], [{ ...C, sourate: 115 }, 'reference'], [{ ...C, verset: 287 }, 'reference'], [{ ...C, fin: 3 }, 'reference'], [{ ...C, fin: 300 }, 'reference'], [{ ...C, verset: 2.5 }, 'valeur'], [{ type: 'verset', texte: 'x' }, 'type'], [{ type: 'constructor' }, 'type'], [{ type: 'hadith', recueil: 'bukhari', numero: '99999' }, 'reference'],
-    [{ type: 'explication', texte: 'Voir [[2:287]]' }, 'repere'], [{ type: 'explication', texte: 'Il dit ﴿ x ﴾' }, 'repere'], [{ type: 'explication', texte: 'Il dit يا أيها الذين آمنوا اصبروا ici' }, 'arabe'], [{ type: 'explication', texte: ' ' }, 'vide'], [JSON.parse('{"type":"explication","texte":"a","__proto__":{"x":1}}'), 'propriete'], [null, 'type']];
-  for (const [b, r] of NON) assert.equal(v(b).refus[0]?.raison, r, JSON.stringify(b)); for (const r of [null, [], {}, { blocs: [], x: 1 }, { blocs: 'x' }]) assert.equal(valider(r, o).refus[0].raison, 'forme');
-  assert.equal(assembler(valider({ blocs: [{ type: 'explication', texte: 'A' }, C] }, o).blocs), 'A\n\n[[2:255]]'); assert.ok(SCHEMA.properties.blocs.items.anyOf.every(x => x.additionalProperties === false));
-  const avis = await avisDe('fr'), t = `> ﴿${G.passage('112:1')}﴾`; assert.equal(relireRendu(t, G, { lang: 'fr', avis }).texte, t); const i = t.search(/\u064f/), f = t.slice(0, i) + '\u064e' + t.slice(i + 1); assert.ok(!relireRendu(f, G, { lang: 'fr', avis }).texte.includes('أَحَدٌ'));
-});
 
-test('aucun texte d’une langue n’est écrit deux fois sous le même nom : le second effacerait le premier en silence', () => {
-  for (const f of readdirSync(new URL('../langues/', import.meta.url)).filter(f => f.endsWith('.json'))) {
-    const pile = [], doubles = []; let cle = null;
-    for (const [m] of readFileSync(new URL('../langues/' + f, import.meta.url), 'utf8').matchAll(/"(?:[^"\\]|\\.)*"|[{}[\]:]/g)) {
-      if (m === '{' || m === '[') pile.push(new Set()); else if (m === '}' || m === ']') pile.pop();
-      else if (m === ':') { if (pile.at(-1).has(cle)) doubles.push(cle); pile.at(-1).add(cle); } else cle = m;
-    }
-    assert.deepEqual(doubles, [], f);
-  }
+// CORAN 03D : ce qui reste après un retrait ne doit jamais dire autre chose
+const F3D = 'قُلْ هُوَ اللَّهُ وَاحِدٌ اللَّهُ الْقَادِرُ';
+test('après un retrait : ni négation, ni exception, ni condition, ni attribution, ni titre, ni conclusion ne reste en morceaux', async () => {
+  const cas = [      // [langue, ligne touchée, ce qui ne doit pas survivre]
+    ['ar', `- **الحكم:** لا يجوز ذلك، لأن الله تعالى قال: ﴿${F3D}﴾، إلا لضرورة.`, /يجوز|الحكم|ضرورة/],
+    ['fr', `C'est permis, car Allah dit : « ${F3D} ».`, /permis/], ['fr', `C'est interdit, sauf en cas de nécessité, car Allah dit : « ${F3D} ».`, /interdit|sauf/], ['fr', `Il n'est pas obligatoire de le faire : ﴿${F3D}﴾, selon l'imam Malik.`, /obligatoire|Malik/],
+    ['fr', `Ibn Kathir rapporte qu'Allah dit : « ${F3D} », et il en conclut que c'est une condition.`, /Ibn Kathir|condition/], ['fr', `1. **La preuve :** ﴿${F3D}﴾. Ce verset l'établit clairement.`, /établit|preuve/], ['fr', 'La règle est claire (200:5), elle oblige tout musulman selon le Coran.', /oblige/],
+    ['en', `It is not forbidden, for Allah says: “${F3D}”.`, /forbidden/], ['ur', `یہ حرام نہیں، کیونکہ اللہ فرماتا ہے: ﴿${F3D}﴾ اور یہی حکم ہے۔`, /حرام|حکم/]];
+  for (const [lang, t, mot] of cas) { const G = await gardien({ lang }), avis = await avisDe(lang), r = G.proteger(t).texte; assert.ok(r.endsWith(avis) && !mot.test(r.replace(avis, '')), `${lang} ${r}`);
+    const f = G.flux(); let vu = ''; for (let i = 0; i < t.length; i += 4) { vu += f.ajouter(t.slice(i, i + 4)); assert.equal(vu, '', 'rien ne sort avant la fin de la ligne'); } assert.equal(f.finir(), r); assert.equal(G.proteger(r).texte, r, 'relu, l’avis reste tel quel'); }
+});
+test('après un retrait : le vrai verset demandé sur la même ligne reste, la puce et le tableau gardent leur forme', async () => {
+  const G = await gardien({ lang: 'fr' }), a = await avisDe('fr'), p = t => G.proteger(t).texte;
+  assert.equal(p('Allah dit : « Dis : Il est Dieu, seul et puissant. » [[112:1]]'), `${a} [[112:1]]`); assert.equal(p(`  - Allah dit : « ${F3D} »`), `  - ${a}`); assert.equal(p(`## Preuve : ﴿${F3D}﴾`), `## ${a}`); assert.equal(p(`| Avis | ﴿${F3D}﴾ | Malik |`), `| ${a} | | |`);
+});
+test('après un retrait : le jugement ou le nom du passage retiré ne glisse pas vers le voisin (anciennes erreurs R10 et R12)', async () => {
+  const G = await gardien({ lang: 'fr' }), a = await avisDe('fr');
+  const r = G.proteger(`Le premier récit est rapporté par Muslim.\n\nAllah dit : « ${F3D} ». Ce texte est authentique.\n\nJe ne l'ai pas trouvé dans nos recueils.`).texte.split('\n\n');
+  assert.equal(r.length, 3); assert.equal(r[1], a, 'l’avis garde la place : la phrase suivante ne se rattache pas au premier récit'); assert.ok(!r.join().includes('authentique'));
+});
+test('l’avis de retrait prévient, dans chaque langue, de ne pas s’appuyer sur ce qui en dépend', async () => {
+  for (const c of ['ar', 'bn', 'de', 'en', 'es', 'fa', 'fr', 'ha', 'hi', 'id', 'it', 'ms', 'nl', 'pt', 'ru', 'sw', 'tr', 'ur', 'zh-Hans', 'zh-Hant']) assert.ok(((await avisDe(c)).match(/[.。।۔]/g) || []).length >= 3, c);
+});
+test('un texte piégé n’occupe pas le serveur', async () => { const G = await gardien({ lang: 'ar' }), d = Date.now(); G.proteger('قال الله تعالى '.repeat(3000)); assert.ok(Date.now() - d < 15000); });
+test('la vraie réponse du 26/12/2026 sur le verset du Trône : ses lignes touchées partent entières, sans « لا » perdu', async () => {
+  const x = JSON.parse(lis('docs/qualite/reponses-2026-12-26.json')).find(x => x.id === 'arabe').t.split('\n'), G = await gardien({ lang: 'ar', connu: await dansNosTextes() }), a = await avisDe('ar'), y = G.proteger(x.join('\n')).texte.split('\n');
+  assert.equal(x.length, y.length); let n = 0; x.forEach((l, i) => { if (l !== y[i]) { n++; assert.equal(y[i].replace(/^- /, ''), a); } }); assert.ok(n >= 4 && !y.some(l => /^\W*يشفع/.test(l)));
 });

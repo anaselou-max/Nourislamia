@@ -161,7 +161,7 @@ export async function controler(p, refs, u) {
   }
   // La protection commune : signes du Coran, verset annoncé, même court, mot ou voyelle changés, référence qui n'existe pas
   const garde = (await gardien({ lang: p.lang })).suivre(), connu = b => l.some(x => x.gravite === 'bloquer' && x.extrait === b.slice(0, 240));
-  for (const s of TOUTES) for (const b of p.corps[s]) { const x = b.k === 'texte' ? b.x : b.k === 'h' ? b.sens : ''; if (b.k !== 'texte') garde.oublier(); for (const t of (x || '').split('\n')) { const m = garde.ligne(t).motifs; if (m.some(y => ['cadre', 'annoncee', 'proche', 'coupee', 'corpus', 'signes'].includes(y)) && !connu(x)) dit('coranLibre', 'bloquer', s, x); else if (m.includes('reference')) dit('referenceLibre', 'verifier', s, x); } if (b.k !== 'texte') garde.oublier(); }
+  for (const s of TOUTES) for (const b of p.corps[s]) { const x = b.k === 'texte' ? b.x : b.k === 'h' ? b.sens : ''; if (b.k !== 'texte') garde.oublier(); for (const t of (x || '').split('\n')) { const m = garde.ligne(t).motifs; if (m.some(y => ['cadre', 'annoncee', 'proche', 'coupee', 'corpus'].includes(y)) && !connu(x)) dit('coranLibre', 'bloquer', s, x); else if (m.includes('reference')) dit('referenceLibre', 'verifier', s, x); } if (b.k !== 'texte') garde.oublier(); }
   // Un verset coupé en petites lignes : les paragraphes voisins sont relus ensemble, d'une partie à l'autre aussi
   let suite = []; const deja = new Set(l.filter(x => x.gravite === 'bloquer').map(x => x.partie + x.extrait));
   for (const s of TOUTES) for (const b of p.corps[s]) {
