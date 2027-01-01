@@ -58,7 +58,12 @@ let prete; const gardeCoran = () => (prete ||= (async () => {
   for (const p of (await Promise.all(TEXTE.map((_, i) => lireTexte(i + 1)))).flat()) for (const l of p) if (l[0] === '#') comptes.push(0); else if (l !== '*') for (const m of l.split(' ')) if (/^[٠-٩]+$/.test(m)) { textes.push(mots.join(' ')); comptes[comptes.length - 1]++; mots = []; } else mots.push(m);
   return { ...creerGarde({ textes, comptes }), rang: (s, a) => comptes.slice(0, s - 1).reduce((x, y) => x + y, 0) + a - 1, textes };
 })().catch(e => { prete = null; throw e; }));
-export async function proteger(texte, lang, avis) { try { return (await gardeCoran()).proteger(texte, { lang, avis }); } catch (e) { const t = secours(texte, { lang, avis }); return { texte: t, retires: +(t !== texte), motifs: ['corpus'] }; } }
+export async function proteger(texte, lang, avis, avisLecture = '') { try { return (await gardeCoran()).proteger(texte, { lang, avis, avisLecture }); } catch (e) { const t = secours(texte, { lang, avis }); return { texte: t, retires: +(t !== texte), motifs: ['corpus'] }; } }
+// Dernière relecture, une fois la page écrite : chaque cadre de verset affiché est comparé au mushaf, signe pour signe. Un écart est remplacé par l'avis, jamais corrigé. Rend le nombre d'écarts.
+export async function relirePage(zone, avis) {
+  let n = 0; for (const e of zone.querySelectorAll('.verset-ar')) { const b = e.closest('[data-ref][data-langue]'), vu = e.textContent; let juste = false; try { juste = b ? vu === `﴿${(await passage(b.dataset.ref, b.dataset.langue)).versets.map(v => `${v.arabe} ${v.numero}`).join(' ')}﴾` : !!(await gardeCoran()).cadreExact(vu.slice(1, -1)); } catch (x) {} if (!juste) { n++; e.textContent = avis; e.dataset.ecart = '1'; } }
+  return n;
+}
 // Un passage déjà reçu (prêche gardé) est-il, signe pour signe, celui du corpus ?
 export async function conforme(r) { const g = await gardeCoran(), x = g.reference(r.ref); return !!x && r.versets.length === x.b - x.a + 1 && r.versets.every((v, i) => v.ar === g.textes[g.rang(x.s, x.a) + i] && v.num === String(x.a + i).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c])); }
 function lire(chemin, empreinte) {

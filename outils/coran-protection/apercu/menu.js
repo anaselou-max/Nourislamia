@@ -22,6 +22,14 @@ const LISTE = [
   ['Traduction', 'Traduction publiée de la page, avec son édition.', async () => { menuCoran('112:1'); (await quand('.cr-bas [data-cr=traduire]'))?.click(); }],
   ['PDF de démonstration', 'Prépare le PDF de la réponse valide.', async () => { exemple('une référence valide', VALIDE); await attendre(1800); $('.m-pdf')?.click(); }]
 ];
+// Version B : réponses structurées SIMULÉES, écrites ici. Aucun modèle n'est appelé.
+const mur = async (q, blocs, suite = '') => { const S = await import('/essai-coran/reponse-structuree.js'), comptes = (await (await fetch('/assets/coran/index.json')).json()).sourates.map(s => s.v), reference = x => { const r = /^(\d+):(\d+)(?:-(\d+))?$/.exec(x); return !!r && +r[1] >= 1 && +r[1] <= 114 && +r[2] >= 1 && +(r[3] || r[2]) >= +r[2] && +(r[3] || r[2]) <= comptes[r[1] - 1]; };
+  const v = S.valider({ blocs }, { reference, lang: 'fr' }), t = S.assembler(v.blocs, { mots: { lecture_differente: 'À vérifier par un spécialiste des lectures du Coran.' } }); exemple(q, t + suite + (v.refus.length ? `\n\nMorceaux refusés avant affichage : ${v.refus.map(x => x.raison).join(', ')}.` : '\n\nAucun morceau refusé.')); };
+if (VERSION === 'B') LISTE.push(
+  ['Réponse structurée simulée', 'Une case « référence », jamais de case pour le texte du verset.', () => mur('une réponse structurée simulée', [{ type: 'explication', texte: 'Réponse simulée, écrite à la main. Le verset n’est donné que par son numéro :' }, { type: 'coran', sourate: 94, verset: 5, fin: 6 }, { type: 'question', texte: 'Veux-tu lire la sourate entière ?' }])],
+  ['Morceaux refusés', 'Un texte arabe glissé dans une case, une sourate qui n’existe pas.', async () => mur('des morceaux refusés', [{ type: 'explication', texte: 'Réponse simulée : trois morceaux fautifs ont été préparés exprès.' }, { type: 'coran', sourate: 112, verset: 1, fin: null, texte: await verset('112:1') }, { type: 'coran', sourate: 115, verset: 1, fin: null }, { type: 'explication', texte: await verset('112:1') + ' ' + await verset('112:2') }])],
+  ['Autre lecture du Coran', 'Renvoyée au spécialiste, sans être dite fausse.', () => exemple('une autre lecture', 'Texte écrit à la main pour cet essai, sans IA.\n\nقرأ نافع: مَلِكِ يَوْمِ الدِّينِ، بغير ألف.\n\nL’app n’a que le mushaf de Hafs : elle ne juge pas cette lecture.')]
+);
 async function ancienPreche() {
   const G = await import('/imam-garde.js'), D = await import('/imam-document.js'), id = 'essaicoran', corps = Object.fromEntries(D.TOUTES.map(s => [s, []]));
   corps[D.TOUTES[1]] = [{ k: 'texte', x: 'Exemple d’essai, écrit sans IA. Allah dit : « ' + await verset('2:153') + ' »' }];

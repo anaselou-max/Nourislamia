@@ -25,7 +25,7 @@ const signaler = (ou, n) => { if (n) console.warn(`[coran] ${ou} : ${n} citation
 
 // Une protection prête pour une langue : { proteger, flux, suivre }. connu(t, exact) : ce passage se lit dans nos hadiths et invocations contrôlés (ils citent parfois quelques mots du Coran)
 export async function gardien({ lang = 'fr', ou = '', ...plus } = {}) {
-  const avis = await avisDe(lang), o = { lang, avis, ...plus }; let G; try { G = await garde(); } catch (e) { console.error('[coran]', e.message); }
+  const { retiree: avis, autreLecture: avisLecture } = (await textes(lang)).coran, o = { lang, avis, avisLecture, ...plus }; let G; try { G = await garde(); } catch (e) { console.error('[coran]', e.message); }
   if (G) return { suivre: () => G.suivre(o), flux: () => G.flux(o), elider: G.elider, proteger: t => { const r = G.proteger(t, o); signaler(ou, r.retires); return r; }, signaler: n => signaler(ou, n) };
   // Corpus absent ou altéré : rien n'est tenu pour vérifié
   const net = t => secours(t, { avis, lang }), suivre = () => { let retires = 0; return { ligne(t) { const x = net(t), n = +(x !== t); retires += n; return { t: x, n, motifs: n ? ['corpus'] : [], etat: {} }; }, oublier() {}, get retires() { return retires; } }; };

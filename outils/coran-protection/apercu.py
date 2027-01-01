@@ -12,10 +12,13 @@ def construire(version):
     a = tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', commit, *deployer.FICHIERS]))); c = {m.name: a.extractfile(m).read() for m in a if m.isfile()}
     deployer.controler_coran(c, False); origine = dict(c)
     for n in COUPE: c[n] += b"\n// Version d'essai privee : l'IA payante est coupee\ndelete process.env.ANTHROPIC_API_KEY;\n"
-    c['essai-coran/menu.js'] = open(ICI + '/apercu/menu.js', 'rb').read().replace(b'@@COMMIT@@', commit[:7].encode()).replace(b'@@VERSION@@', version.encode()); tete, fin = b'<meta charset="UTF-8">', b'</body>'
+    c['essai-coran/menu.js'] = open(ICI + '/apercu/menu.js', 'rb').read().replace(b'@@COMMIT@@', commit[:7].encode()).replace(b'@@VERSION@@', version.encode())
+    plus = ['essai-coran/menu.js'] + (['essai-coran/reponse-structuree.js'] if version == 'B' else [])      # prototype : dans la version d'essai seulement
+    if version == 'B': c[plus[1]] = subprocess.check_output(['git', 'show', commit + ':outils/coran-protection/reponse-structuree.js'])
+    tete, fin = b'<meta charset="UTF-8">', b'</body>'
     assert c['index.html'].count(tete) == 1 and c['index.html'].count(fin) == 1
     c['index.html'] = c['index.html'].replace(tete, tete + b'\n<meta name="nour-apercu" content="1">').replace(fin, b'<script type="module" src="/essai-coran/menu.js"></script>\n' + fin)
-    ecarts = sorted(n for n in c if origine.get(n) != c[n]); assert ecarts == sorted([*COUPE, 'index.html', 'essai-coran/menu.js']) and not set(origine) - set(c)
+    ecarts = sorted(n for n in c if origine.get(n) != c[n]); assert ecarts == sorted([*COUPE, 'index.html', *plus]) and not set(origine) - set(c)
     return commit, c, ecarts
 
 
