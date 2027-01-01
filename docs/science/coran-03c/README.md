@@ -21,6 +21,7 @@ L'IA y est coupée ; le bouton rouge « Vérifier » n'existe que dans ces essai
 | 7. Incident de clé | `07-INCIDENT-CLE.md` |
 | 8. Deux fichiers | `08-DEUX-FICHIERS.md`, `references/` |
 | 12. Publication | `12-PUBLICATION.md` |
+| 11. Captures | `captures/` |
 | 13. CORAN 04 | `13-CORAN-04.md`, `priorites-coran-04.csv` |
 
 ## Les 20 réponses
@@ -39,7 +40,7 @@ L'IA y est coupée ; le bouton rouge « Vérifier » n'existe que dans ces essai
 13. **Une modification du contrôle peut-elle échapper ?** **Oui**, au contrôle du dépôt : trois attaques sur neuf. Aucune n'a échappé au contrôle du dehors, dans ces simulations.
 14. **Protection indépendante avant publication possible ?** Oui, gratuite : la porte est faite, 7 cas sur 7. Elle ne retient rien tant que la clé Vercel permet de passer à côté.
 15. **Que configurer toi-même ?** Ranger les deux fichiers, protéger `main`, créer le dépôt de la porte, y mettre la clé de production, me la retirer. Étapes dans `06-…md`.
-16. **Les deux versions fonctionnent ?** Android et iPhone simulés : tous les contrôles passent. Petit écran, ordinateur, tablette et 20 langues : essais en cours.
+16. **Les deux versions fonctionnent ?** Oui : 24 séries d'essais chacune (quatre tailles d'écran et un petit écran, 20 langues), toutes réussies, PDF et ancien prêche compris ; 31 fichiers, 604 pages et 6 236 versets relus sur les adresses hébergées. Appareils **simulés** seulement. Accès temporaire révoqué et refus vérifié.
 17. **Laquelle publier ?** **A**, sans attendre la protection extérieure.
 18. **Risques après publication de A ?** Fragments cachés sans annonce (119 sur 630), 31 textes arabes justes de plus retirés sur 813, avis général pour les autres lectures, publication à côté possible avec la clé.
 19. **Les 2 422 passages sont prêts ?** Oui, classés en cinq rangs, aucun jugé faux à part les quatre déjà démontrés.
