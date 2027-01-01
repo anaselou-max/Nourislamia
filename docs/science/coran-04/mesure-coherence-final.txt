@@ -1,0 +1,28 @@
+Première version du contrôle, lot final ouvert une fois
+
+Version corrigée, même lot, désormais connu
+┌─────────────────────────┬─────┬─────────────┬──────────┬────────────┬───────────────┬───────────────┬─────────┬───────────────────────┐
+│ (index)                 │ cas │ dependantes │ laissees │ a_signaler │ non_signalees │ independantes │ perdues │ signalees_sans_raison │
+├─────────────────────────┼─────┼─────────────┼──────────┼────────────┼───────────────┼───────────────┼─────────┼───────────────────────┤
+│ règle et condition      │ 11  │ 11          │ 0        │ 0          │ 0             │ 11            │ 0       │ 0                     │
+│ langue fr               │ 38  │ 29          │ 0        │ 6          │ 0             │ 61            │ 0       │ 0                     │
+│ règle et exception      │ 12  │ 12          │ 0        │ 0          │ 0             │ 12            │ 0       │ 0                     │
+│ négation                │ 2   │ 2           │ 0        │ 0          │ 0             │ 2             │ 0       │ 0                     │
+│ conclusion              │ 17  │ 17          │ 0        │ 0          │ 0             │ 18            │ 0       │ 0                     │
+│ avis et auteur          │ 4   │ 4           │ 1        │ 0          │ 0             │ 4             │ 0       │ 0                     │
+│ affirmation et preuve   │ 5   │ 0           │ 0        │ 5          │ 0             │ 5             │ 0       │ 0                     │
+│ citation et commentaire │ 2   │ 3           │ 0        │ 0          │ 0             │ 3             │ 0       │ 0                     │
+│ titre et contenu        │ 2   │ 1           │ 0        │ 0          │ 0             │ 6             │ 0       │ 0                     │
+│ liste                   │ 2   │ 0           │ 0        │ 2          │ 0             │ 7             │ 0       │ 0                     │
+│ résumé                  │ 5   │ 4           │ 0        │ 0          │ 0             │ 10            │ 0       │ 0                     │
+│ tableau                 │ 1   │ 0           │ 0        │ 1          │ 0             │ 3             │ 0       │ 0                     │
+│ chaîne                  │ 2   │ 4           │ 0        │ 0          │ 0             │ 2             │ 0       │ 0                     │
+│ reste de phrase         │ 2   │ 2           │ 0        │ 0          │ 0             │ 2             │ 0       │ 0                     │
+│ opposition              │ 3   │ 3           │ 0        │ 0          │ 0             │ 3             │ 0       │ 0                     │
+│ pronom et antécédent    │ 5   │ 5           │ 0        │ 0          │ 0             │ 5             │ 0       │ 0                     │
+│ indépendance            │ 5   │ 0           │ 0        │ 0          │ 0             │ 13            │ 0       │ 0                     │
+│ langue ar               │ 11  │ 9           │ 1        │ 1          │ 0             │ 13            │ 0       │ 0                     │
+│ langue en               │ 6   │ 5           │ 0        │ 1          │ 0             │ 7             │ 0       │ 0                     │
+│ dix-sept autres langues │ 25  │ 25          │ 0        │ 0          │ 0             │ 25            │ 0       │ 0                     │
+└─────────────────────────┴─────┴─────────────┴──────────┴────────────┴───────────────┴───────────────┴─────────┴───────────────────────┘
+Réponses où une ligne trompeuse reste : avant 65 / 80, avec le contrôle 1 / 80

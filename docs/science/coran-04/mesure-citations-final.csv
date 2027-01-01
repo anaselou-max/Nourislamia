@@ -1,0 +1,16 @@
+sorte,total,en_ligne_fautes,en_ligne_protection_seule,version_B_fautes,version_B_protection_seule
+annonce,210,0,0,0,0
+annonce_faible,105,0,0,0,0
+cache,315,61,61,26,26
+exception_retiree_annonce,30,0,0,0,0
+exception_retiree_cache,30,3,3,0,0
+juste (vrais mots du Coran) ar,9,4,4,6,6
+juste (vrais mots du Coran) autres,4,4,4,4,4
+juste ar,450,26,8,27,11
+juste autres,210,192,4,192,4
+negation_retiree_annonce,29,0,0,0,0
+negation_retiree_cache,29,1,1,0,0
+reference,18,0,0,0,0
+reference_ambigue,5,5,5,5,5
+reference_fausse,42,0,0,0,0
+traduction_fausse,8,2,2,2,2

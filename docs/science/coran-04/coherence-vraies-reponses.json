@@ -1,0 +1,1402 @@
+[
+{
+"tirage": "1 (première version)",
+"rang": 1,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 16,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 2,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 43,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 3,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 22,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 4,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 41,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 5,
+"question": "R10",
+"essai": "4b",
+"ligne_retiree": 6,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 6,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 20,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 7,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 8,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 8,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 21,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 9,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 8,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 10,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 15,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 11,
+"question": "Q14",
+"essai": "essai-4a",
+"ligne_retiree": 6,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 12,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 5,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 13,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 26,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 14,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 18,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 15,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 8,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 16,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 18,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 17,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 31,
+"dependance_manquee": "oui",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 18,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 31,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 19,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 6,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 20,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 31,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 21,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 40,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 22,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 29,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 23,
+"question": "R12",
+"essai": "4b",
+"ligne_retiree": 3,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 24,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 4,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 25,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 25,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 26,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 1,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 27,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 25,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 28,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 12,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 29,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 22,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 30,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 45,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 31,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 37,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 32,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 0,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 33,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 7,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 34,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 29,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 35,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 10,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 36,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 37,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 37,
+"question": "R12",
+"essai": "4b",
+"ligne_retiree": 10,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 38,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 36,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 39,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 4,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 40,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 24,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 41,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 39,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 42,
+"question": "Q04",
+"essai": "essai-4a",
+"ligne_retiree": 1,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 43,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 29,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 44,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 13,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 45,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 35,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 46,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 11,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 47,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 33,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 48,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 30,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 49,
+"question": "Q14",
+"essai": "essai-4a",
+"ligne_retiree": 18,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 50,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 19,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 51,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 48,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 52,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 29,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 53,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 28,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 54,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 27,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 55,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 23,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 56,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 2,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 57,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 30,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 58,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 24,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 59,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 10,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 60,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 17,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 61,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 10,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 62,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 18,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 63,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 43,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 64,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 11,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 65,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 47,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 66,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 12,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 67,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 48,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 68,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 9,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 69,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 24,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "1 (première version)",
+"rang": 70,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 20,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 1,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 5,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 2,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 11,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 3,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 14,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 4,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 9,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 5,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 42,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 6,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 24,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 7,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 20,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 8,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 11,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 9,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 39,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 10,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 6,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 11,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 16,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 12,
+"question": "Q14",
+"essai": "essai-4a",
+"ligne_retiree": 13,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 13,
+"question": "Q14",
+"essai": "essai-4a",
+"ligne_retiree": 17,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 14,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 32,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 15,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 23,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 16,
+"question": "Q14",
+"essai": "essai-4a",
+"ligne_retiree": 9,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 17,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 24,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 18,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 16,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 19,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 37,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 20,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 39,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 21,
+"question": "R10",
+"essai": "4b",
+"ligne_retiree": 11,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 22,
+"question": "Q04",
+"essai": "essai-4a",
+"ligne_retiree": 13,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 23,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 11,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 24,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 12,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 25,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 14,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 26,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 35,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 27,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 33,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 28,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 13,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 29,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 40,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 30,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 16,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 31,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 35,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 32,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 9,
+"dependance_manquee": "oui",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 33,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 26,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 34,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 25,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 35,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 18,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 36,
+"question": "R10",
+"essai": "4b",
+"ligne_retiree": 10,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 37,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 34,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 38,
+"question": "Q04",
+"essai": "essai-4a",
+"ligne_retiree": 8,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 39,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 5,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 40,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 26,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 41,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 20,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 42,
+"question": "R10",
+"essai": "4b",
+"ligne_retiree": 8,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 43,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 41,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 44,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 18,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 45,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 20,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 46,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 13,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 47,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 5,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 48,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 32,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 49,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 12,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 50,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 34,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 51,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 39,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 52,
+"question": "Q15",
+"essai": "essai-4a",
+"ligne_retiree": 2,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 53,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 47,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 54,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 35,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 55,
+"question": "R12",
+"essai": "4b",
+"ligne_retiree": 1,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 56,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 6,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 57,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 2,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 58,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 38,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 59,
+"question": "Q14",
+"essai": "essai-4a",
+"ligne_retiree": 20,
+"dependance_manquee": "non",
+"suspension_de_trop": "oui",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 60,
+"question": "Q04",
+"essai": "essai-4a",
+"ligne_retiree": 19,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 61,
+"question": "Q15",
+"essai": "essai-4d2",
+"ligne_retiree": 9,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 62,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 29,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 63,
+"question": "R10",
+"essai": "4b",
+"ligne_retiree": 5,
+"dependance_manquee": "oui",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 64,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 11,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 65,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 28,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 66,
+"question": "Q14",
+"essai": "essai-4d3",
+"ligne_retiree": 33,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 67,
+"question": "Q14",
+"essai": "essai-4d2",
+"ligne_retiree": 26,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 68,
+"question": "Q15",
+"essai": "essai-4d3",
+"ligne_retiree": 12,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 69,
+"question": "Q03",
+"essai": "essai-4a",
+"ligne_retiree": 10,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+},
+{
+"tirage": "2 (version corrigée)",
+"rang": 70,
+"question": "Q04",
+"essai": "essai-4d2",
+"ligne_retiree": 13,
+"dependance_manquee": "non",
+"suspension_de_trop": "non",
+"juge_par": "lecture par une IA, sans relecture humaine"
+}
+]
