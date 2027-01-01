@@ -3,6 +3,8 @@ Version de prévisualisation, à une adresse à part : python3 outils/deployer.p
 Elle propose aussi les langues qui attendent une relecture, avec leur état ; le site en ligne ne montre que les langues publiées.
 L'accès à api.vercel.com est fourni par l'environnement ; aucune clé ici."""
 import concurrent.futures, hashlib, io, json, os, subprocess, sys, tarfile, tempfile, time, urllib.error, urllib.request
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'coran-protection'))
+import masque; masque.activer()      # aucune clé dans ce qui est affiché, même dans une erreur
 
 FICHIERS = ['index.html', 'account.js', 'bibliotheque.js', 'theme.css', 'theme.js', 'export.js', 'export.css',
             'coran.js', 'coran-garde.js', 'coran-empreintes.js', 'coran-voix.js', 'coran-page.js', 'coran.css', 'hajj.js', 'hajj.css', 'relief.js', 'visite.js', 'arabe.js', 'arabe.css', 'memoire.js', 'memoire.css', 'memoire-calcul.js', 'memoire-garde.js', 'imam.js', 'imam.css', 'imam-garde.js', 'imam-document.js', 'imam-plus.js', 'salle.js', 'sw.js', 'manifest.webmanifest', 'priere.js', 'boussole.js', 'magnetisme.js',
@@ -46,7 +48,6 @@ def creer(corps):
 
 def controler_coran(contenus, production):
     """Rien ne part si le Coran, sa police ou ses protections diffèrent de la référence. NOUR_CORAN_REFERENCE : un dossier gardé hors du dépôt."""
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'coran-protection'))
     import controle
     ecarts = controle.verifier(controle.Source(fichiers=contenus), os.environ.get('NOUR_CORAN_REFERENCE'), production)
     if ecarts:

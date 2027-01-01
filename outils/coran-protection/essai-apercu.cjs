@@ -1,6 +1,7 @@
 // Ouvre la version d'essai dans un vrai navigateur : NODE_PATH=$(npm root -g) [CLE=<fichier de la clé temporaire>] node outils/coran-protection/essai-apercu.cjs <adresse> <captures> <profil> [langue] [liste|divers]
 // Appareils ÉMULÉS par Chromium : ce n'est pas un essai sur un vrai téléphone. La clé n'est jamais affichée.
-const { chromium, devices } = require('playwright'), fs = require('fs'), [U, S, PROFIL = 'android', LANG = 'fr', PART = ''] = process.argv.slice(2), O = new URL(U).origin, cle = process.env.CLE ? fs.readFileSync(process.env.CLE, 'utf8').trim() : '';
+const masque = require('./masque.cjs'); masque.activer();
+const { chromium, devices } = require('playwright'), fs = require('fs'), [U, S, PROFIL = 'android', LANG = 'fr', PART = ''] = process.argv.slice(2), O = new URL(U).origin, cle = process.env.CLE ? fs.readFileSync(process.env.CLE, 'utf8').trim() : ''; masque.connaitre(cle);
 const P = { android: devices['Galaxy S24'] || devices['Pixel 7'], petit: { viewport: { width: 320, height: 640 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }, iphone: devices['iPhone 15'], tablette: devices['Galaxy Tab S9'] || devices['Galaxy Tab S4'], ordinateur: { viewport: { width: 1280, height: 800 }, deviceScaleFactor: 2 } }[PROFIL];
 (async () => {
   const nav = await chromium.launch(O.includes('localhost') ? {} : { proxy: { server: process.env.HTTPS_PROXY, bypass: 'localhost,127.0.0.1' } }), { defaultBrowserType, ...o } = P, c = await nav.newContext({ ...o, locale: LANG, acceptDownloads: true }), R = [], err = [], mal = new Set(), ia = [];

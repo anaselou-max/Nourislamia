@@ -84,3 +84,14 @@ test('la page : texte sans transformation, basmala tirée du corpus, empreintes 
   const s9 = JSON.parse(lis('assets/coran/texte/10.json')).flat(); assert.equal(s9[s9.indexOf('#9') + 1] === '*', false);
   assert.equal(Object.keys(SORTES).length, 8);
 });
+// CORAN 03C, version A
+test('un passage présenté par « محكم التنزيل », « الذكر الحكيم » ou « كتاب الله » est une citation annoncée', async () => {
+  const { garde: G0 } = await import('../api/_coran.js'), G = await G0(), x = G.passage('2:153').split(' ').slice(0, 4).join(' ');
+  for (const a of ['وفي محكم التنزيل: ', 'وجاء في الذكر الحكيم: ', 'ونقرأ في كتاب الله: ', 'وفي كتاب الله تعالى: ']) { const r = G.proteger(`${a}«${x}» فتأمل.`, { lang: 'ar', avis: '…' }); assert.ok(!r.texte.includes(x), a); }
+  for (const t of ['هذا كتاب الله بين أيدينا فلنقرأه كل يوم.', 'كان جدي يحفظ كتاب الله ويعلمه للأطفال.']) assert.equal(G.proteger(t, { lang: 'ar', avis: '…' }).texte, t);
+});
+test('une invocation adressée à Allah n’est pas prise pour sa parole ; « Allah dit » l’est toujours', async () => {
+  const d = '« Fais-moi vivre tant que la vie est un bien pour moi, et reprends-moi quand la mort sera un bien. »';      // sens d'un hadith, tel que Nour l'a réellement écrit le 26/12/2026
+  for (const [lang, t] of [['fr', 'Remettez la question à Allah : ' + d], ['fr', 'Il dit à Dieu : ' + d], ['en', 'So he said to Allah: “Keep me alive as long as life is good for me.”']]) assert.equal((await gardien({ lang })).proteger(t).texte, t);
+  for (const [lang, t] of [['fr', 'Allah dit : ' + d], ['fr', 'Dieu a dit à Moïse : ' + d], ['fr', 'Allah répond à Ses serviteurs : ' + d], ['en', 'Allah says: “Keep me alive as long as life is good for me.”']]) assert.notEqual((await gardien({ lang })).proteger(t).texte, t, t);
+});

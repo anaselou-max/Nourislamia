@@ -1,6 +1,6 @@
-// Menu de vérification CORAN 03B. Version d'essai privée seulement : ajouté par outils/coran-protection/apercu.py, jamais par deployer.py.
+// Menu de vérification du Coran. Version d'essai privée seulement : ajouté par outils/coran-protection/apercu.py, jamais par deployer.py.
 // Exemples écrits ici, sans IA. Aucun verset n'est recopié : tous viennent du corpus contrôlé de l'app.
-const COMMIT = '@@COMMIT@@', $ = (s, d = document) => d.querySelector(s), attendre = ms => new Promise(o => setTimeout(o, ms));
+const COMMIT = '@@COMMIT@@', VERSION = '@@VERSION@@', $ = (s, d = document) => d.querySelector(s), attendre = ms => new Promise(o => setTimeout(o, ms));
 const quand = async (s, ms = 20000) => { for (let t = 0; t < ms; t += 200) { const e = $(s); if (e && e.getClientRects().length) return e; await attendre(200); } return null; };
 const verset = async r => (await (await import('/coran.js')).passage(r, 'fr')).versets[0].arabe;
 function exemple(q, r) {
@@ -23,7 +23,7 @@ const LISTE = [
   ['PDF de démonstration', 'Prépare le PDF de la réponse valide.', async () => { exemple('une référence valide', VALIDE); await attendre(1800); $('.m-pdf')?.click(); }]
 ];
 async function ancienPreche() {
-  const G = await import('/imam-garde.js'), D = await import('/imam-document.js'), id = 'essai03b', corps = Object.fromEntries(D.TOUTES.map(s => [s, []]));
+  const G = await import('/imam-garde.js'), D = await import('/imam-document.js'), id = 'essaicoran', corps = Object.fromEntries(D.TOUTES.map(s => [s, []]));
   corps[D.TOUTES[1]] = [{ k: 'texte', x: 'Exemple d’essai, écrit sans IA. Allah dit : « ' + await verset('2:153') + ' »' }];
   await G.garder({ id, lang: 'fr', titre: 'Exemple d’essai', sujet: 'La patience', public: 'tous', contexte: '', date: '2026-12-25', duree: 15, rythme: 'normal', corps, refs: {}, maj: Date.now(), cree: Date.now() });
   entrer('imam'); (await quand('[data-im=entrer]'))?.click(); await attendre(900); $('.im-portes button')?.click(); (await quand(`[data-im=ouvrir][data-id=${id}]`))?.click();
@@ -42,7 +42,7 @@ const css = document.createElement('style'); css.textContent = `.v3{position:fix
 .v3-f{position:fixed;inset:0;z-index:260;background:#FCFBF9;color:#211F1B;overflow:auto;padding:16px max(16px,calc(50vw - 300px)) 40px;font-size:1rem;line-height:1.45}.v3-f[hidden]{display:none}.v3-f h2{font-size:1.35rem;margin:8px 0}.v3-f p{margin:6px 0 14px}
 .v3-f button{display:block;width:100%;min-height:52px;text-align:start;border:1px solid #C9C2B4;border-radius:12px;background:#fff;color:inherit;font:inherit;padding:12px 14px;margin:0 0 10px}.v3-f button b{display:block}.v3-f button.x{width:auto;background:#1F4A3A;color:#fff;border:0}.v3-f output{display:block;background:#EFEBE1;border-radius:12px;padding:12px 14px;margin:0 0 16px}`; document.head.append(css);
 const b = document.createElement('button'), f = document.createElement('section'); b.className = 'v3'; b.type = 'button'; b.textContent = 'Vérifier'; f.className = 'v3-f'; f.hidden = true; f.lang = 'fr'; f.dir = 'ltr'; f.setAttribute('role', 'dialog'); f.setAttribute('aria-label', 'Vérification');
-f.innerHTML = `<button type="button" class="x">Fermer</button><h2>Vérification du Coran</h2><p>Version d’essai privée. L’IA est coupée ; les exemples sont écrits à la main. Code testé : ${COMMIT}.</p><button type="button" class="c"><b>Contrôler les 31 fichiers</b></button><output aria-live="polite">Pas encore lancé.</output>${LISTE.map(([t, d], i) => `<button type="button" data-i="${i}"><b>${i + 1}. ${t}</b>${d}</button>`).join('')}<p>« Retour » ramène à l’accueil ; « Vérifier » rouvre cette liste.</p>`;
+f.innerHTML = `<button type="button" class="x">Fermer</button><h2>Vérification du Coran, version ${VERSION}</h2><p>Version d’essai privée. L’IA est coupée ; les exemples sont écrits à la main. Code testé : ${COMMIT}.</p><button type="button" class="c"><b>Contrôler les 31 fichiers</b></button><output aria-live="polite">Pas encore lancé.</output>${LISTE.map(([t, d], i) => `<button type="button" data-i="${i}"><b>${i + 1}. ${t}</b>${d}</button>`).join('')}<p>« Retour » ramène à l’accueil ; « Vérifier » rouvre cette liste.</p>`;
 const fermer = () => { f.hidden = true; b.focus({ preventScroll: true }); };
 b.onclick = () => { f.hidden = false; f.scrollTop = 0; $('.x', f).focus({ preventScroll: true }); }; $('.x', f).onclick = fermer; $('.c', f).onclick = () => controler($('output', f));
 f.addEventListener('click', e => { const x = e.target.closest('[data-i]'); if (x) { fermer(); Promise.resolve(LISTE[x.dataset.i][2]()).catch(e => console.error('[essai]', e)); } }); f.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); fermer(); } });

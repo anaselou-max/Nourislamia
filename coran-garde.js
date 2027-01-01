@@ -36,7 +36,7 @@ const COURANTES = ['بسم الله الرحمن الرحيم', 'بسم الله
   'على كل شيء قدير', 'في سبيل الله', 'يوم القيامة', 'بإذن الله', 'يا أيها الناس', 'يا أيها الذين آمنوا', 'الذين آمنوا', 'السلام عليكم', 'ذي الجلال والإكرام', 'ذا الجلال والإكرام', 'رحمة الله', 'رحمة الله وبركاته', 'من الشيطان الرجيم', 'في الدنيا والآخرة', 'الدنيا والآخرة', 'السماوات والأرض', 'بالله واليوم الآخر', 'الأمر بالمعروف والنهي عن المنكر', 'أهل الكتاب', 'شهر رمضان', 'صلاة الفجر', 'المسجد الحرام', 'من دون الله', 'إلا بالله', 'من عند الله', 'هو الله'].map(x => x.split(' ').map(squelette).join('')).sort((a, b) => b.length - a.length);
 
 // ── CE QUI ANNONCE UNE PAROLE DU CORAN ──
-const DIEU = "Allah?|Alá|Alah|Dieu|God|Dios|Deus|Gott|Dio|Tanrı|Rabbimiz|Mungu|Mwenyezi|Ubangiji|Аллах\\p{L}*|Всевышн\\p{L}*|Господ\\p{L}*|اللہ|خداوند|خدا|پروردگار|আল্লাহ\\p{M}*|আল্লাহর?|अल्लाह|Lord|Seigneur|Herr|Heer", LIVRE = "Qur['’ʼ]?[aā]n\\p{L}*|Coran|Cor[aá]n|Corano|Alcor[aã]o|Kur['’]?[aâ]n\\p{L}*|Koran\\p{L}*|Alƙur['’]?ani|Коран\\p{L}*|القرآن|قرآن|القران|কুরআন\\p{M}*\\p{L}*|क़?ुरआन|कुरआन|क़ुरआन|古兰经|古蘭經|可兰经|versets?|verses?|vers[ií]culos?|versett[oi]|ayat|ayet\\p{L}*|аят\\p{L}*|Verse?s?|আয়াত\\p{L}*|आयत\\p{L}*|经文|經文|节|節|الآية|الاية|آیت|آیه";
+const DIEU = "Allah?|Alá|Alah|Dieu|God|Dios|Deus|Gott|Dio|Tanrı|Rabbimiz|Mungu|Mwenyezi|Ubangiji|Аллах\\p{L}*|Всевышн\\p{L}*|Господ\\p{L}*|اللہ|خداوند|خدا|پروردگار|আল্লাহ\\p{M}*|আল্লাহর?|अल्लाह|Lord|Seigneur|Herr|Heer", LIVRE = "Qur['’ʼ]?[aā]n\\p{L}*|Coran|Cor[aá]n|Corano|Alcor[aã]o|Kur['’]?[aâ]n\\p{L}*|Koran\\p{L}*|Alƙur['’]?ani|Коран\\p{L}*|القرآن|قرآن|القران|محكم\\s+التنزيل|الذكر\\s+الحكيم|كتاب\\s+(?:الله|ربنا)(?=\\s*(?:تعالى|عز|العزيز|الكريم)?\\s*[:：«“\"﴿])|الكتاب\\s+العزيز|কুরআন\\p{M}*\\p{L}*|क़?ुरआन|कुरआन|क़ुरआन|古兰经|古蘭經|可兰经|versets?|verses?|vers[ií]culos?|versett[oi]|ayat|ayet\\p{L}*|аят\\p{L}*|Verse?s?|আয়াত\\p{L}*|आयत\\p{L}*|经文|經文|节|節|الآية|الاية|آیت|آیه";
 const PROPHETE = /ﷺ|proph|messag|mensaj|mensag|bote\b|boodschapper|gesandt|rasul|nabi\b|nabii|mtume|manzo|annab|peygamb|пророк|посланник|رسول|النبي|النبی|نبی|পয়গম্বর|নবী|রাসূল|রাসুল|नबी|रसूल|पैग़?म्बर|使者|先知|hadith|hadis|хадис|حديث|حدیث|হাদিস|हदीस|圣训|聖訓/iu;
 const ANNONCE = new RegExp(`(?:安拉|真主|(?<!\\p{L})(?:${DIEU}|${LIVRE}))[^.!?。؟۔\\n:：«»“”„"「」『』‹›﴿{]{0,90}(?:[:：،,-]?\\s*(?=[«“„"「『‹﴿{])|[:：][\\s*_]*)`, 'giu');
 // « قال تعالى », « قوله تعالى », « ارشادِ باری »… : la parole suit, avec ou sans deux points
@@ -82,7 +82,8 @@ export function creerGarde({ textes, comptes }) {
 
   // Les suites de mots qui se lisent dans le mushaf : exactes (mêmes consonnes), puis proches (un mot changé, ajouté, oublié ou déplacé)
   // Un texte très long est lu par tranches de 120 mots qui se recouvrent : la durée reste proportionnelle à sa longueur
-  function ressemblances(l, fort, large) {
+  const ressemblances = (l, fort, large) => retenir(`p ${fort} ${large ? 1 : 0} ${l.map(m => m.x).join(' ')}`, () => comparer(l, fort, large));
+  function comparer(l, fort, large) {
     if (l.length <= 140) return tranche(l, fort, large);
     const r = [], vus = new Map(); for (let i = 0; i < l.length; i += 100) { const x = l.slice(i, i + 120), k = x.map(m => m.x).join(' '); if (!vus.has(k)) vus.set(k, tranche(x, fort, large)); for (const [a, b, m] of vus.get(k)) r.push([a + i, b + i, m]); } return r;
   }
@@ -114,12 +115,16 @@ export function creerGarde({ textes, comptes }) {
   // Chaque mot du mushaf apporte donc le poids de sa rareté ; un mot changé, ajouté ou oublié en retire. Un passage est retenu si le total de sa suite de mots dépasse un seuil.
   const combien = new Map(); for (const m of mots) if (m.q) combien.set(m.q, (combien.get(m.q) || 0) + 1);
   const poids = q => Math.log2(mots.length / (combien.get(q) || .25)), PERTE = 5;
-  function rares(l, seuil) {
+  // Un texte piégé (la même annonce des milliers de fois) ne doit pas occuper le serveur : un passage déjà lu n'est pas relu, et seules les 400 places les plus lourdes sont comparées
+  const lus = new Map(), retenir = (k, f) => { let x = lus.get(k); if (!x) { if (lus.size > 400) lus.clear(); lus.set(k, x = f()); } return x; };
+  const rares = (l, seuil) => retenir(`r ${seuil} ${l.map(m => m.x).join(' ')}`, () => peser(l, seuil));
+  function peser(l, seuil) {
     if (l.length > 140) { const r = []; for (let i = 0; i < l.length; i += 100) for (const [a, b, s] of rares(l.slice(i, i + 120), seuil)) r.push([a + i, b + i, s]); return r; }
     const k = l.map((m, i) => i).filter(i => l[i].q), n = k.length, vote = new Map(), r = [];
     k.forEach((i, j) => { const P = place.get(l[i].q); if (!P || P.length > 1500) return; const w = poids(l[i].q); for (const p of P) { const c = (p - j + 256) >> 1; for (const b of [c, c - 1]) { const v = vote.get(b); if (!v) vote.set(b, [w, j]); else if (v[1] !== j) { v[0] += w; v[1] = j; } } } });
-    for (const [b, [somme]] of vote) {
-      if (somme < seuil * .55) continue; const d = b * 2 - 256; let s = 0, deb = 0, haut = 0, A = 0, Z = 0;
+    let places = [...vote].filter(x => x[1][0] >= seuil * .55); if (places.length > 400) places = places.sort((x, y) => y[1][0] - x[1][0]).slice(0, 400);
+    for (const [b] of places) {
+      const d = b * 2 - 256; let s = 0, deb = 0, haut = 0, A = 0, Z = 0;
       for (let j = 0; j < n; j++) { let ok = false; for (let e = 0; e < 4 && !ok; e++) ok = mots[d + j + e]?.q === l[k[j]].q && !/^ب[\u064b-\u0652]?ن[\u064b-\u0652]?$/.test(l[k[j]].x); if (ok) { if (!s) deb = j; s += poids(l[k[j]].q); if (s > haut) { haut = s; A = deb; Z = j; } } else { s = Math.max(0, s - PERTE); if (haut >= seuil && s === 0) { r.push([k[A], k[Z] + 1, haut]); haut = 0; } } }
       if (haut >= seuil) r.push([k[A], k[Z] + 1, haut]);
     }
@@ -164,8 +169,9 @@ export function creerGarde({ textes, comptes }) {
     // Les signes du Coran : ﴿ ﴾, dans un sens ou dans l'autre, et les accolades
     for (let i = 0; i < t.length; i++) { const o = t[i]; if (!'﴿﴾{'.includes(o) || permis(i, i + 1)) continue; let f = t.slice(i + 1).search(o === '{' ? /\}/ : /[﴿﴾]/); const b = f < 0 ? t.length : i + 1 + f + 1, x = t.slice(i + 1, f < 0 ? b : b - 1); if (o === '{' && !arabe(x)) continue; const exact = cadres && o === '﴿' && f >= 0 && cadreExact(x); if (exact) { const e = /^\{[\w-]+\}/.exec(t.slice(b)); libre.push([i, b + (e ? e[0].length : 0)]); } else retirer(i, b, 'cadre'); i = b - 1; }
     // Une parole annoncée comme venant d'Allah ou du Coran
-    const annonces = []; let suite = false;
-    const tc = cacher(t); for (const m of tc.matchAll(ANNONCE)) { const avant = t.slice(Math.max(0, m.index - 30), m.index + m[0].length); if (!PROPHETE.test(avant) && !(lang === 'fr' && /^vers(?!\p{L})/iu.test(m[0]))) annonces.push([m.index + m[0].length, true]); }
+    // « Demande à Allah : « … » », « Ô Allah : » : une invocation, pas une parole d'Allah. Le passage reste relu comme un texte sans annonce.
+    const annonces = []; let suite = false; const adresse = (i, m) => /^\p{L}+[\s*_]*[:：]?[\s*_]*$/u.test(m) && /(?:^|[^\p{L}])(?:à|ô|to|unto|o|oh|ó|ao|a|ad|zu|an|aan|tot|kepada|ya|wahai|kwa|ewe|ga|к|о)\s+[*_]*$/iu.test(t.slice(Math.max(0, i - 12), i));
+    const tc = cacher(t); for (const m of tc.matchAll(ANNONCE)) { const avant = t.slice(Math.max(0, m.index - 30), m.index + m[0].length); if (!PROPHETE.test(avant) && !adresse(m.index, m[0]) && !(lang === 'fr' && /^vers(?!\p{L})/iu.test(m[0]))) annonces.push([m.index + m[0].length, true]); }
     for (const m of tc.matchAll(PAROLE)) { if (/رسول|النبي|النبی/.test(t.slice(Math.max(0, m.index - 24), m.index + m[0].length))) continue; const q = /^[^.!?。؟۔\n:：«“"﴿{]{0,60}[:：«“"﴿{]/.exec(t.slice(m.index + m[0].length, m.index + m[0].length + 80)), b = m.index + m[0].length; annonces.push(q && !/[.!?؟۔]/.test(q[0]) ? [b + q[0].length - (/[:：]$/.test(q[0]) ? 0 : 1), true] : [b, false]); }
     if (c.annonce && t.trim()) annonces.push([0, true]);
     const fait = [0, 0], LOIN = 3000;      // un même endroit n'est relu qu'une fois ; une citation annoncée s'arrête au plus à 3 000 signes, ce qui suit est relu comme le reste
@@ -185,7 +191,8 @@ export function creerGarde({ textes, comptes }) {
     // Du texte coranique sans aucune annonce, guillemets ou non
     const l = decoupe(t, 0).filter(m => !permis(m.i, m.f) && !R.some(x => m.i < x[1] && m.f > x[0]));
     if (R.length > 300) return { retraits: [[0, t.length, 'cadre']], etat: { annonce: false, queue: [] } };
-    for (const g of groupes(l, t)) for (const [a, b, motif] of cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
+    // En arabe, tout le texte est arabe : le poids de rareté y retirait trop de phrases justes (30 au lieu de 17 sur le lot 03B). L'ancienne règle y reste, l'autre sert partout ailleurs.
+    for (const g of groupes(l, t)) for (const [a, b, motif] of lang === 'ar' ? ressemblances(g, fort) : cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
     // Un verset coupé en petites lignes : les derniers mots de la ligne d'avant sont relus avec les premiers de celle-ci
     const queue = c.queue || []; if (queue.length && l.length) { const j = [...queue, ...l.slice(0, 14)], q = queue.length; for (const [a, b] of ressemblances(j, c.coupe ? '' : fort, c.coupe)) if (a < q && b > q) retirer(l[0].i, l[b - q - 1].f, 'coupee'); }
     const etat = { annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
