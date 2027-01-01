@@ -48,7 +48,6 @@ const cacher = t => t.replace(FORMULES, x => '\u0001'.repeat(x.length));
 const OUVRE = { '«': '»', '“': '”', '„': '“”', '"': '"', '「': '」', '『': '』', '‹': '›', '﴿': '﴾', '﴾': '﴿', '{': '}', '(': ')' };
 export const chiffres = s => s.replace(/[\p{Nd}]/gu, c => { const n = c.codePointAt(0), z = [0x660, 0x6f0, 0x966, 0x9e6, 0x7c0, 0xff10].find(z => n >= z && n < z + 10); return z ? n - z : c; });
 const FORT = ['ar', 'ur', 'fa'];
-export const ATTEND = new RegExp(`[${LETTRE}«“„"「『‹﴿﴾{(\\[]`, 'u');       // à partir de là, une ligne attend d'être finie et contrôlée
 
 export const SEUILS = { seul: 40, forme: 28, voyelles: 22 };
 
@@ -205,28 +204,25 @@ export function creerGarde({ textes, comptes }) {
   function suites(t, a, b) { const l = decoupe(t.slice(a, b), a), r = []; for (const m of l) { const d = r.at(-1); if (d && !/\p{Script=Latin}|\p{Script=Cyrillic}|\p{Script=Han}|\p{Script=Bengali}|\p{Script=Devanagari}/u.test(t.slice(d[1], m.i))) d[1] = m.f; else r.push([m.i, m.f]); } return r; }
   function groupes(l, t) { const r = [], tc = cacher(t); for (const m of l) { if (tc[m.i] === '\u0001') { r.push([]); continue; } const d = r.at(-1); if (d?.length && !/[\p{Script=Latin}\p{Script=Cyrillic}\p{Script=Han}\p{Script=Bengali}\p{Script=Devanagari}.!؟?۔|]/u.test(t.slice(d.at(-1).f, m.i))) d.push(m); else r.push([m]); } return r.filter(x => x.length); }
 
-  // Retire, et met l'avis à la place : un seul par endroit, jamais un verset ressemblant
-  function poserAvis(t, R, avis) {
-    const l = R.map(x => [x[0], x[1]]).sort((a, b) => a[0] - b[0]), u = []; for (let [a, b] of l) { while (/[«“„"「『‹(﴿﴾{]/.test(t[a - 1] || '') && (OUVRE[t[a - 1]] || t[a - 1]).includes(t[b] || '\0')) { a--; b++; } const d = u.at(-1); if (d && a <= d[1] + 3) d[1] = Math.max(d[1], b); else u.push([a, b]); }
-    let r = '', k = 0; for (const [a, b] of u) { r += t.slice(k, a) + avis; k = b; } return r + t.slice(k);
-  }
+  // La ligne entière part, jamais un morceau : sans lui, le reste de la phrase peut perdre sa négation, son exception ou son auteur et dire autre chose.
+  // Seules restent les références exactes du Coran, [[2:255]] ou le repère ⟦1⟧ d'une traduction : elles ouvrent le vrai verset.
+  const poserAvis = (t, avis) => retirerLigne(t, avis, [...new Set([...normaliser(t).matchAll(/\[\[(\d[^[\]\n]{0,80})\]\]|⟦\d+⟧/g)].filter(m => !m[1] || reference(m[1])).map(m => m[0]))].join(' '));
   const normaliser = t => t.replace(/\[\[([^[\]\n]{1,80})\]\]|\[\s*(qur['’]?an\s*:[^[\]\n]{1,40})\]/gi, (m, a, b) => { const x = !/^\s*[hpda]\s*:/i.test(a || '') && reference(a || b); return x ? `[[${x.ref}]]` : m; });
-  function ligne(t, o, c) { const { retraits, etat } = analyser(t, o, c); return { t: normaliser(retraits.length ? poserAvis(t, retraits, o.avis) : t), n: retraits.length, motifs: retraits.map(x => x[2]), etat }; }
+  function ligne(t, o, c) { const { retraits, etat } = analyser(t, o, c); return { t: normaliser(retraits.length ? poserAvis(t, o.avis) : t), n: retraits.length, motifs: retraits.map(x => x[2]), etat }; }
   // Ligne après ligne, en se souvenant de ce qui précède : une annonce, un verset coupé en morceaux
   // Dans un PDF ou une copie, les lignes « > » qui suivent un verset exact sont l'édition publiée de son sens, posée par l'app : elles restent telles quelles
   function suivre(o) { let c = {}, retires = 0, edition = false; return { ligne(t) { if (o.cadres) { if (edition && /^>/.test(t) && !/[﴿﴾{}]/.test(t)) return { t, n: 0, motifs: [], etat: c }; const m = /^\s*>?\s*﴿([^﴿﴾]*)﴾(?:\{[\w-]+\})?\s*$/.exec(t); edition = !!m && !!cadreExact(m[1]); if (edition) { c = {}; return { t, n: 0, motifs: [], etat: c }; } } const y = ligne(t, o, c); c = y.etat; retires += y.n; return y; }, oublier() { c = {}; }, get retires() { return retires; } }; }
   // Un texte entier. Rend { texte, retires, motifs } ; l'original n'est jamais modifié
   function proteger(texte, o) { const s = suivre(o), l = String(texte).split('\n').map(x => s.ligne(x)); return { texte: l.map(y => y.t).join('\n'), retires: s.retires, motifs: l.flatMap(y => y.motifs) }; }
-  // Au fil de l'écriture : rien d'arabe, de cité ou de référencé ne sort avant que sa ligne soit finie et contrôlée
+  // Au fil de l'écriture : rien ne sort avant que sa ligne soit finie et contrôlée. Une conclusion déjà montrée ne pourrait plus être retirée avec sa preuve.
   function flux(o) {
-    let reste = '', sorti = ''; const s = suivre(o), finirLigne = t => { const y = s.ligne(sorti + t).t, r = y.slice(commun(y, sorti)); sorti = ''; return r; };
+    let reste = ''; const s = suivre(o);
     return {
       get retires() { return s.retires; },
-      ajouter(t) { let r = ''; const l = (reste + t).split('\n'); reste = l.pop(); for (const x of l) r += finirLigne(x) + '\n'; const p = reste.search(ATTEND), n = p < 0 ? reste.length : p; r += reste.slice(0, n); sorti += reste.slice(0, n); reste = reste.slice(n); return r; },
-      finir() { const r = reste ? finirLigne(reste) : ''; reste = ''; return r; }
+      ajouter(t) { let r = ''; const l = (reste + t).split('\n'); reste = l.pop(); for (const x of l) r += s.ligne(x).t + '\n'; return r; },
+      finir() { const r = reste ? s.ligne(reste).t : ''; reste = ''; return r; }
     };
   }
-  const commun = (a, b) => { let i = 0; while (i < a.length && a[i] === b[i]) i++; return i; };
   // Un livre donné à l'IA pour lecture : ses citations du Coran qui s'écartent du mushaf sont cachées à l'IA. Le livre montré au lecteur, lui, n'est pas touché.
   function elider(t) {
     let n = 0; const texte = t.replace(/[{﴿]([^{}﴿﴾]+)[}﴾]/g, (m, x) => { const l = decoupe(x, 0); if (!l.length) return m; const s = l.map(y => y.q).join(''); if (s && plat.includes(s) && !contredite(l, 0, l.length)) return m; if (l.length < 3 && !contredite(l, 0, l.length)) return m; n++; return '[…]'; });
@@ -234,7 +230,12 @@ export function creerGarde({ textes, comptes }) {
   }
   return { reference, passage, analyser, proteger, flux, suivre, elider, cadreExact };
 }
+// L'avis prend la place de la ligne ; la puce, le titre, le retrait ou la rangée du tableau restent en forme
+export function retirerLigne(t, avis, refs = '') {
+  const x = avis + (refs && ' ' + refs); if (/^\s*\|/.test(t)) return `| ${x} |` + ' |'.repeat(Math.max(0, t.trim().replace(/\|$/, '').split('|').length - 2));
+  return /^\s*(?:(?:[>*•–-]|\d{1,3}[.)]|#{1,6})\s+)*/.exec(t)[0] + x;
+}
 // Sans corpus contrôlé, rien n'est tenu pour vérifié : tout arabe présenté comme du Coran, ou long de quatre mots, est retiré
 export function secours(texte, { avis, lang = 'fr' }) {
-  return String(texte).split('\n').map(t => t.replace(/\u2067[^\u2067\u2069\n]*\u2069|[﴿﴾][^\n]*?(?:[﴿﴾]|$)|\{[^{}\n]*[\u0621-\u064a][^{}\n]*\}|\[\[\s*\d[^\]\n]*\]\]/g, x => (x[0] === '\u2067' ? x : avis)).replace(FORT.includes(lang) ? /[«“"][^»”"\n]*[\u064b-\u0652][^»”"\n]*[»”"]/g : new RegExp(`(?<!\u2067[^\u2069\\n]*)[${LETTRE}]+(?:[\\s،,]+[${LETTRE}]+){3,}`, 'g'), avis)).join('\n');
+  return String(texte).split('\n').map(t => { const x = t.replace(/\u2067[^\u2067\u2069\n]*\u2069|[﴿﴾][^\n]*?(?:[﴿﴾]|$)|\{[^{}\n]*[\u0621-\u064a][^{}\n]*\}|\[\[\s*\d[^\]\n]*\]\]/g, x => (x[0] === '\u2067' ? x : avis)).replace(FORT.includes(lang) ? /[«“"][^»”"\n]*[\u064b-\u0652][^»”"\n]*[»”"]/g : new RegExp(`(?<!\u2067[^\u2069\\n]*)[${LETTRE}]+(?:[\\s،,]+[${LETTRE}]+){3,}`, 'g'), avis); return x === t ? t : retirerLigne(t, avis); }).join('\n');
 }

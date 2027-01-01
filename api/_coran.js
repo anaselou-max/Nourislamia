@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { TEXTE } from '../coran-empreintes.js';
-import { creerGarde, secours, ATTEND } from '../coran-garde.js';
+import { creerGarde, secours } from '../coran-garde.js';
 import { textes } from './_langues.js';
 
 const unefois = f => { let p; return () => (p ||= f().catch(e => { p = null; throw e; })); };
@@ -32,18 +32,18 @@ export async function gardien({ lang = 'fr', ou = '', ...plus } = {}) {
   return { suivre, elider: texte => ({ texte: texte.replace(/[{﴿][^{}﴿﴾]+[}﴾]/g, '[…]'), n: 1 }), proteger: t => { const x = net(t); return { texte: x, retires: +(x !== t), motifs: x !== t ? ['corpus'] : [] }; }, signaler: n => signaler(ou, n),
     flux: () => { let r = '', n = 0; const f = t => { const x = net(t); n += +(x !== t); return x; }; return { get retires() { return n; }, ajouter(t) { const l = (r + t).split('\n'); r = l.pop(); return l.map(x => f(x) + '\n').join(''); }, finir() { const x = f(r); r = ''; return x; } }; } };
 }
-// L'explication d'une sourate arrive en morceaux { t } suivis de leurs sources { c }, puis { clos } : une ligne à contrôler est retenue avec ses sources
+// L'explication d'une sourate arrive en morceaux { t } suivis de leurs sources { c }, puis { clos } : chaque ligne est retenue, avec ses sources, jusqu'à son contrôle
 export function morceaux(gardien, emettre) {
-  const s = gardien.suivre(); let sorti = '', tenus = [];
+  const s = gardien.suivre(); let tenus = [];
   const finir = () => {
-    const brut = tenus.map(x => x.t || '').join(''), y = s.ligne(sorti + brut);
-    if (y.t === sorti + brut) tenus.forEach(emettre); else { let i = 0; while (i < sorti.length && y.t[i] === sorti[i]) i++; if (y.t.length > i) emettre({ t: y.t.slice(i) }); tenus.filter(x => x.c).forEach(emettre); if (tenus.some(x => x.clos)) emettre({ clos: 1 }); }
-    sorti = ''; tenus = [];
+    const brut = tenus.map(x => x.t || '').join(''), y = s.ligne(brut);
+    if (y.t === brut) tenus.forEach(emettre); else { emettre({ t: y.t }); tenus.filter(x => x.c).forEach(emettre); if (tenus.some(x => x.clos)) emettre({ clos: 1 }); }
+    tenus = [];
   };
   return {
     ajouter(o) {
       if (typeof o.t !== 'string') return tenus.length ? void tenus.push(o) : emettre(o);
-      const l = o.t.split('\n'); l.forEach((x, i) => { if (x) { if (!tenus.length && !ATTEND.test(x)) { sorti += x; emettre({ t: x }); } else tenus.push({ t: x }); } if (i < l.length - 1) { finir(); emettre({ t: '\n' }); } });
+      const l = o.t.split('\n'); l.forEach((x, i) => { if (x) tenus.push({ t: x }); if (i < l.length - 1) { finir(); emettre({ t: '\n' }); } });
     },
     finir() { finir(); gardien.signaler(s.retires); }, get retires() { return s.retires; }
   };

@@ -205,6 +205,8 @@ test('une longue réponse sans aucune preuve le dit, mot pour mot, dans la langu
   for (const [lang, fin] of [['fr', "Je n'ai pas trouvé de référence vérifiable pour cette affirmation dans la bibliothèque."], ['en', json('langues/en.json').livre.sansPreuve]]) {
     repondre = () => new Response(flux('Une affirmation sans source. '.repeat(20)), { status: 200 }); assert.ok(lu(await appeler({ ...Q, lang })).endsWith(fin));
     repondre = () => new Response(flux('Une affirmation. '.repeat(30) + '[[14:7]]'), { status: 200 }); assert.ok(!lu(await appeler({ ...Q, lang })).includes(fin));
-    repondre = () => new Response(flux('Une affirmation. '.repeat(30) + '[[14:99]]'), { status: 200 }); assert.ok(lu(await appeler({ ...Q, lang })).endsWith(fin));
+    repondre = () => new Response(flux('Une affirmation. '.repeat(30) + '\n\n[[14:99]]'), { status: 200 }); assert.ok(lu(await appeler({ ...Q, lang })).endsWith(fin));
+    // Sur la même ligne, l'affirmation part avec sa fausse référence : il ne reste que l'avis
+    repondre = () => new Response(flux('Une affirmation. '.repeat(30) + '[[14:99]]'), { status: 200 }); assert.equal(lu(await appeler({ ...Q, lang })).trim(), json(`langues/${lang}.json`).coran.retiree);
   }
 });
