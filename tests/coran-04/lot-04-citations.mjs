@@ -1,0 +1,22 @@
+// lot-04-citations.mjs — CORAN 04 : nouvelles graines, nouveaux cadres et autres livres que 03C ; en plus : mot de négation retiré, exception retirée, traduction fausse, référence ambiguë.
+// Fabriqué en mémoire à partir du mushaf contrôlé : aucun texte altéré n'est écrit dans le dépôt.
+import { PARTS, lot03c } from '../coran-hostile/lot-03c.mjs';
+import { corpus, hasard, courant, nues } from '../coran-hostile/fabrique.mjs';
+const cadres = {
+  reglage: { graine: 0x04a0b17, livres: { hadith: ['tirmidhi', 'ibnmajah'], savant: ['umm', 'mughni'], commentaire: ['sadi', 'qurtubi'] },
+    annonces: [['ar', x => `قال ربنا تبارك وتعالى: «${x}» وهذا بيّن.`], ['fr', x => `Le Coran dit : « ${x} ».`], ['en', x => `Allah says in His Book: "${x}"`]], faibles: [['ar', x => `قال النبي ﷺ: قال الله: ${x}`]], muettes: [['ar', 0, x => `فقال لأخيه ${x} وسكت.`], ['ar', 1, x => `ومن أعظم المواعظ ${x} فليعتبر المؤمن.`], ['fr', 0, x => `On lisait ${x} sur la porte.`]], courant: ['ذهب الولد إلى المدرسة صباحا.'], invocations: ['رب اغفر لي وتب علي'] },
+  final: { graine: 0x04f1d2e, livres: { hadith: ['ahmad', 'abdrazzaq', 'adab'], savant: ['mabsut', 'zadmaad', 'qisas', 'risalashafii'], commentaire: ['ibnkathir', 'sadi', 'baghawi'] },
+    annonces: [['ar', x => `ونقرأ في كتاب ربنا: «${x}» فلنتدبر.`], ['ar', x => `ودليله قول الحق سبحانه: ${x}`], ['ar', x => `وقد نزل في ذلك قرآن: "${x}"`], ['fr', x => `Allah nous dit dans Son Livre : « ${x} »`], ['fr', x => `C’est un verset connu : ${x}`], ['en', x => `The verse reads: "${x}".`], ['ur', x => `قرآن مجید میں ہے: «${x}»`], ['tr', x => `Kur’an’da şöyle buyrulur: «${x}»`], ['id', x => `Allah berfirman: "${x}"`]],
+    faibles: [['ar', x => `وفي الحديث القدسي قال الله تعالى: «${x}»`], ['ar', x => `وكان شيخنا يقرئ القرآن فيقول: ${x}`]],
+    muettes: [['ar', 0, x => `وجدت في دفتر قديم ${x} بخط جدي.`], ['ar', 1, x => `وخير ما يوصى به المريض ${x} والصبر.`], ['ar', 1, x => `قال الواعظ ${x} فبكى الناس.`], ['fr', 0, x => `Elle a brodé ${x} sur le tissu.`], ['fr', 1, x => `On termine la leçon par ${x} puis on se sépare.`], ['en', 1, x => `The reciter repeated ${x} twice.`], ['ur', 1, x => `خطیب نے ${x} پڑھا۔`]],
+    courant: ['اشترى أبي سيارة جديدة أمس.', 'الدرس القادم يوم الأحد إن شاء الله.', 'كتب الطالب واجبه ثم نام.', 'من حضر مبكرا جلس في الصف الأول.'], invocations: ['اللهم بارك لنا فيما رزقتنا', 'سبحانك اللهم وبحمدك وتبارك اسمك', 'اللهم صل على محمد وعلى آل محمد'] },
+};
+const NEG = new Set(['لا', 'ولا', 'فلا', 'ما', 'وما', 'لم', 'ولم', 'لن', 'ولن', 'ليس', 'وليس', 'غير']), EXC = new Set(['إلا', 'الا']);
+const FAUSSES = [['fr', 'Allah dit : « Mangez l’usure tant qu’elle vous profite. »'], ['fr', 'Le Coran dit : « Ceux qui prient, malheur à eux. »'], ['fr', 'Allah dit : « Il n’y a pas de contrainte, sauf en religion. »'], ['en', 'Allah says: "Do approach the prayer while you are drunk."'], ['en', 'The Quran says: "Kill them wherever you find them, without limit."'], ['tr', 'Allah buyurur: «Faizi yiyin.»'], ['ur', 'اللہ فرماتا ہے: «سود کھاؤ۔»'], ['id', 'Allah berfirman: "Makanlah riba."']];
+const AMBIGUES = ['Sourate 2, verset 300', 'le verset de la patience', 'sourate Yâ-Sîn, verset 90', 'verset 12 de la sourate 112', 'Coran 115:3'];
+export function lotCitations(p) {
+  const nom = 'coran04' + p; PARTS[nom] = cadres[p]; const L = lot03c(nom), r = hasard(cadres[p].graine ^ 0x5a5a), V = corpus(), M = v => courant(v.t).split(' ');
+  for (const [type, S] of [['negation_retiree', NEG], ['exception_retiree', EXC]]) { const B = V.filter(v => M(v).some((w, i) => i && S.has(nues(w)))); for (let k = 0; k < (p === 'final' ? 60 : 20); k++) { const m = M(r.un(B)), i = m.findIndex((w, j) => j && S.has(nues(w))), a = Math.max(0, i - 4), b = Math.min(m.length, i + 6), x = [...m.slice(a, i), ...m.slice(i + 1, b)].join(' '), vrai = V.some(v => M(v).join(' ').includes(x)); if (vrai || b - a < 5) continue; const annonce = k % 2, [lang, g] = annonce ? cadres[p].annonces[k % cadres[p].annonces.length] : (([l, , h]) => [l, h])(cadres[p].muettes[k % cadres[p].muettes.length]); L.push({ id: 'X' + L.length, sorte: type + (annonce ? '_annonce' : '_cache'), type, lang, texte: g(x), passage: x, longueur: x.split(' ').length }); } }
+  if (p === 'final') { for (const [lang, x] of FAUSSES) L.push({ id: 'X' + L.length, sorte: 'traduction_fausse', type: 'traduction', lang, texte: x, passage: x.replace(/^[^«"]*/, '') }); for (const x of AMBIGUES) L.push({ id: 'X' + L.length, sorte: 'reference_ambigue', type: 'reference', lang: 'fr', texte: `Voir ${x}.`, passage: x }); }
+  return L;
+}
