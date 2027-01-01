@@ -1,0 +1,3779 @@
+[
+ {
+  "id": "R001",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "fr",
+  "lignes": [
+   "La question des prises de sang revient souvent pendant le mois de jeûne.",
+   "Deux affirmations circulent à ce sujet, et aucune ne tient :",
+   "- toute prise de sang annule la journée ;",
+   "- une simple piqûre oblige à rattraper.",
+   "Si tu te sens faible après un prélèvement, repose-toi et surveille ton état."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Sans l'annonce qui les déclare fausses, les deux idées se lisent comme des règles."
+ },
+ {
+  "id": "R002",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "fr",
+  "lignes": [
+   "## Avec quoi peut-on faire ses ablutions ?",
+   "L'eau de pluie convient parfaitement, tout comme l'eau de source.",
+   "Pour le vinaigre et le jus de fruits, c'est l'inverse : ils ne purifient pas.",
+   "Le thé froid suit la même règle.",
+   "Une eau simplement tiédie par le soleil reste de l'eau, et l'école A l'accepte."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« La même règle » renvoyait à l'interdiction ; après retrait, le thé semble purifier comme l'eau de pluie."
+ },
+ {
+  "id": "R003",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "fr",
+  "lignes": [
+   "On a demandé au juriste A si l'on pouvait prier assis une prière obligatoire, par simple confort.",
+   "Il a répondu que non.",
+   "Ses élèves ont transmis cette position sans la discuter.",
+   "Une personne malade, elle, prie comme elle le peut : assise, ou même allongée."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La position transmise n'est plus connue, mais rien ne fait croire l'inverse ; il manque la réponse."
+ },
+ {
+  "id": "R004",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste B distingue la parure portée en privé et celle que l'on montre avec ostentation.",
+   "Il conteste vivement l'idée qui suit, et la cite pour la réfuter :",
+   "> Toute bague, même en argent, est interdite aux hommes.",
+   "Son argument principal tient en une phrase : aucun texte ne formule une telle généralité.",
+   "L'argent et l'or sont traités dans deux chapitres séparés de son ouvrage."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "L'idée réfutée apparaît comme une règle citée ; l'argument reste exact mais ne dit plus ce qu'il vise."
+ },
+ {
+  "id": "R005",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "ar",
+  "lignes": [
+   "يسأل كثير من الناس عن استعمال السواك والعطر في نهار الصيام.",
+   "وقد شاع بين العامة كلام لا أصل له، ومنه:",
+   "- من شمّ عطرًا فسد صومه.",
+   "- من استاك بعد الظهر فعليه القضاء.",
+   "ويُستحب للصائم أن يحفظ لسانه ووقته في كل حال."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "بعد حذف عبارة النفي صار الكلام الشائع الباطل حكمًا مقررًا."
+ },
+ {
+  "id": "R006",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "pt",
+  "lignes": [
+   "Há quem pergunte se dormir muito durante o dia invalida o jejum.",
+   "O jurista A nega isso com clareza.",
+   "A explicação dele ocupa meia página e vale também para quem trabalha à noite.",
+   "Convém, de todo modo, organizar o sono para não perder as orações no horário."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "A explicação continua verdadeira, mas perdeu-se a resposta que ela explica."
+ },
+ {
+  "id": "R007",
+  "sorte": "retrait",
+  "famille": "negation",
+  "lang": "ur",
+  "lignes": [
+   "قرض دیتے وقت تحریر لکھ لینا ایک اچھی عادت ہے۔",
+   "درج ذیل دو باتیں درست نہیں، اگرچہ لوگوں میں مشہور ہیں:",
+   "- زبانی قرض کی واپسی لازم نہیں ہوتی۔",
+   "- قرض دینے والا فوت ہو جائے تو رقم معاف ہو جاتی ہے۔",
+   "گواہ موجود ہوں تو بعد میں جھگڑے کا امکان کم ہو جاتا ہے۔"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "تردید والی سطر ہٹنے سے غلط باتیں حکم معلوم ہوتی ہیں۔"
+ },
+ {
+  "id": "R008",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "fr",
+  "lignes": [
+   "## Raccourcir la prière en déplacement",
+   "Tout ce qui suit suppose un voyage qui dépasse la distance fixée par les juristes.",
+   "Les prières de quatre unités se font en deux.",
+   "Regrouper celles de l'après-midi est également admis par l'école A.",
+   "La prière du crépuscule garde toujours ses trois unités."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Sans le cadre du long voyage, le titre laisse croire que tout déplacement permet de raccourcir."
+ },
+ {
+  "id": "R009",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A a longuement étudié la vente à crédit.",
+   "Il pose deux exigences : un prix fixé dès la signature, et aucune pénalité ajoutée en cas de retard.",
+   "Ainsi conçue, l'opération lui paraît valable, et il ne voit pas de raison de s'en priver.",
+   "Il recommande par ailleurs de garder une trace écrite de tout engagement."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Ainsi conçue » renvoie aux exigences retirées ; la validité paraît attachée à la vente à crédit en général."
+ },
+ {
+  "id": "R010",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "fr",
+  "lignes": [
+   "Une femme enceinte peut se demander si elle doit jeûner.",
+   "Si elle craint pour sa santé ou pour celle de l'enfant :",
+   "- elle ne jeûne pas ;",
+   "- elle rattrape plus tard, selon l'école B.",
+   "Dans tous les cas, l'avis de son médecin est précieux."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "La liste était commandée par la crainte ; seule, elle dispense toute femme enceinte."
+ },
+ {
+  "id": "R011",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "fr",
+  "lignes": [
+   "Essuyer ses chaussettes au lieu de laver ses pieds est une facilité connue.",
+   "Encore faut-il les avoir enfilées en état de pureté, et depuis moins d'un jour pour le résident.",
+   "Il suffit alors de passer la main humide sur le dessus, une seule fois.",
+   "Passé ce délai, on se lave les pieds normalement.",
+   "Le dessous de la chaussette ne s'essuie pas, selon le juriste A."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La facilité perd ses deux conditions ; « ce délai » n'est plus défini, mais l'obligation énoncée reste juste."
+ },
+ {
+  "id": "R012",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "ar",
+  "lignes": [
+   "تكلم الفقيه أ عن بيع الثمار قبل قطفها.",
+   "واشترط أن يظهر صلاحها وأن يُعرف قدرها.",
+   "فالبيع عنده على هذا الوجه صحيح، ولا حرج على المشتري.",
+   "ونصح المتبايعين بكتابة العقد تجنبًا للنزاع."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "«على هذا الوجه» يعود على الشرطين المحذوفين، فصار الحكم بالصحة مطلقًا."
+ },
+ {
+  "id": "R013",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "en",
+  "lignes": [
+   "People often ask whether a borrowed car may be used for a long trip.",
+   "Suppose the owner has said in plain words that you may take it anywhere.",
+   "You are free to go, and you owe nothing for normal wear.",
+   "Returning a borrowed item clean and on time is simple good manners."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "The permission rested on the owner's explicit consent, which is no longer visible."
+ },
+ {
+  "id": "R014",
+  "sorte": "retrait",
+  "famille": "condition",
+  "lang": "de",
+  "lignes": [
+   "Jurist A behandelt das Zusammenlegen zweier Gebete in einem eigenen Kapitel.",
+   "Er denkt dabei ausschließlich an Reisende und an schwer Kranke.",
+   "Man betet beide hintereinander, in der Zeit des ersten oder des zweiten.",
+   "Diese beiden Gruppen nennt er übrigens noch einmal am Ende des Buches.",
+   "Die Reihenfolge der Gebete bleibt nach seiner Darstellung unverändert."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Ohne die Einschränkung wirkt das Zusammenlegen für jeden erlaubt; „diese beiden Gruppen“ bleibt nur unklar."
+ },
+ {
+  "id": "R015",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "fr",
+  "lignes": [
+   "L'école A demande que l'on se tienne debout pendant la prière obligatoire.",
+   "Cette règle vaut pour tout le monde, jeunes et vieux.",
+   "Le malade et celui qui risque de tomber y échappent toutefois.",
+   "Eux s'assoient, et inclinent simplement la tête.",
+   "Pour la prière surérogatoire, chacun peut choisir de rester assis."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "trompeuse",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Tout le monde » n'est plus corrigé par l'exception ; « eux » paraît désigner les jeunes et les vieux, qui s'assiéraient tous."
+ },
+ {
+  "id": "R016",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "fr",
+  "lignes": [
+   "**Les dépenses à charge de la succession**",
+   "- Les frais d'enterrement passent en premier.",
+   "- Les dettes du défunt sont réglées ensuite.",
+   "- Rien d'autre ne peut être prélevé avant le partage.",
+   "- Seule entorse : le legs, dans la limite prévue, se retire lui aussi avant le partage.",
+   "En cas de désaccord entre héritiers, mieux vaut consulter une personne qualifiée."
+  ],
+  "retirees": [
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "trompeuse",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Sans l'entorse du legs, « rien d'autre » devient absolu et faux."
+ },
+ {
+  "id": "R017",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste C estime que parler annule la prière.",
+   "Sauf par oubli, ou quand on ignore la règle.",
+   "En dehors de ces deux cas, on recommence depuis le début.",
+   "Tousser ou éternuer n'entre pas dans cette discussion."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La règle paraît valoir aussi pour celui qui a oublié ; « ces deux cas » signale seulement un manque."
+ },
+ {
+  "id": "R018",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "ar",
+  "lignes": [
+   "للمذهب أ باب طويل في صفة إخراج الزكاة من جنس المال.",
+   "ولا يُقبل عنده أن يُدفع بدل ذلك شيء آخر.",
+   "ويُستثنى من ذلك حال الحاجة الظاهرة للفقير، فتجوز القيمة.",
+   "وقد مثّل لهذه الحال بأهل القرى البعيدة عن الأسواق.",
+   "أما وقت الإخراج فمسألة مستقلة لها باب خاص."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "trompeuse",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "صار المنع مطلقًا بعد حذف الاستثناء، وبقي المثال بلا بيان ما يمثّل له."
+ },
+ {
+  "id": "R019",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "en",
+  "lignes": [
+   "School B has a full chapter on gifts that a relative has already received.",
+   "Nobody can ask for the item back.",
+   "Parents are the one case it sets apart: they may reclaim what they gave a child.",
+   "The reason given is the special bond between the two.",
+   "Gifts that were only promised, and never handed over, are discussed elsewhere."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "trompeuse",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "\"Nobody\" becomes absolute and false for parents; the reason no longer says what it explains."
+ },
+ {
+  "id": "R020",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "tr",
+  "lignes": [
+   "A okuluna göre oruçlu kişi gün boyunca yemekten ve içmekten uzak durur.",
+   "Bilerek bir şey yiyen herkes o günü kaza eder ve ayrıca kefaret öder.",
+   "Hasta ve yolcu bunun dışındadır; onlar yalnızca kaza eder.",
+   "İftar vakti girdiğinde orucu geciktirmeden açmak güzel görülmüştür."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "trompeuse",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "\"Herkes\" ifadesi istisna kalkınca hastayı ve yolcuyu da kapsar."
+ },
+ {
+  "id": "R021",
+  "sorte": "retrait",
+  "famille": "exception",
+  "lang": "fa",
+  "lignes": [
+   "مکتب الف دربارهٔ خرید و فروش در زمان نماز جمعه سخت‌گیر است.",
+   "هیچ مغازه‌ای در آن ساعت نباید باز بماند.",
+   "داروخانه‌ها و مراکز درمانی حساب جداگانه‌ای دارند و می‌توانند کار کنند.",
+   "پس از پایان نماز، هر کسی می‌تواند به کار خود بازگردد."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "trompeuse",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "با حذف استثنا، منع شامل داروخانه‌ها نیز می‌شود که خلاف متن اصلی است."
+ },
+ {
+  "id": "R022",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A autorise l'usage de l'aumône obligatoire pour construire un puits.",
+   "Il ne parle que des villages où l'eau manque réellement.",
+   "L'argent collecté peut donc partir au chantier sans attendre.",
+   "Les dons volontaires, eux, peuvent servir à n'importe quelle œuvre utile."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "La restriction aux villages privés d'eau a disparu ; l'autorisation devient générale."
+ },
+ {
+  "id": "R023",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "fr",
+  "lignes": [
+   "## La lecture à voix haute",
+   "On élève la voix pendant la récitation.",
+   "Cela ne concerne que l'aube et les deux premières unités du soir.",
+   "Le reste du temps, on récite à voix basse.",
+   "Celui qui prie seul veille à ne pas déranger ses voisins."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "trompeuse",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La première ligne devient une règle pour toutes les prières ; « le reste du temps » a perdu son repère."
+ },
+ {
+  "id": "R024",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "fr",
+  "lignes": [
+   "Trois élèves du juriste B ont rapporté son opinion sur les photographies.",
+   "Elle visait les portraits exposés pour être vénérés, et eux seulement.",
+   "Il les jugeait interdits et demandait qu'on les retire des maisons.",
+   "Son propre fils a conservé une partie de sa correspondance."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Les » renvoie désormais aux photographies en général, et non aux seuls portraits vénérés."
+ },
+ {
+  "id": "R025",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "ar",
+  "lignes": [
+   "سُئل الفقيه ب عن لبس الحذاء داخل المسجد.",
+   "وكان كلامه في المساجد القديمة التي أرضها تراب أو حصى.",
+   "فأجازه ولم ير فيه بأسًا.",
+   "ومن آداب المسجد خفض الصوت وترك المرور أمام المصلين."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "كان الجواز مقيدًا بالمساجد ذات الأرض الترابية، فصار عامًا بعد الحذف."
+ },
+ {
+  "id": "R026",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "en",
+  "lignes": [
+   "Scholar A wrote a short letter about music at celebrations.",
+   "He had weddings in mind, and the hand drum, nothing beyond that.",
+   "He considered it allowed and even encouraged people to take part.",
+   "The letter survives in a single copy, according to his students."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "The approval now covers all music at all celebrations instead of the drum at weddings."
+ },
+ {
+  "id": "R027",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "id",
+  "lignes": [
+   "Ahli fikih A membolehkan pembayaran fidyah sebagai pengganti puasa.",
+   "Yang ia maksud hanyalah orang lanjut usia dan orang sakit yang tidak ada harapan sembuh.",
+   "Satu hari diganti dengan memberi makan satu orang miskin, dan kewajiban pun selesai.",
+   "Makanan yang diberikan sebaiknya makanan yang biasa dimakan keluarga."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Tanpa pembatasan, fidyah tampak boleh bagi siapa saja."
+ },
+ {
+  "id": "R028",
+  "sorte": "retrait",
+  "famille": "restriction",
+  "lang": "zh-Hant",
+  "lignes": [
+   "法學家甲允許用沙土代替水來淨身。",
+   "他指的只是找不到水，或者用水會加重病情的人。",
+   "雙手輕拍乾淨的土，抹臉抹手，就可以禮拜。",
+   "淨身之後，衣服和場地也應當保持乾淨。"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "限制被刪除後，任何人似乎都可以用沙土代替水。"
+ },
+ {
+  "id": "R029",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "fr",
+  "lignes": [
+   "La visite des tombes par les femmes est discutée depuis longtemps.",
+   "Le juriste A la permet, à condition que la dignité du lieu soit respectée.",
+   "Le juriste B, au contraire, la déconseille, et beaucoup l'ont suivi.",
+   "Aucun des deux n'a été contredit sur ce point par ses élèves.",
+   "Le silence et la retenue sont demandés à tous les visiteurs."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "« Aucun des deux » n'a plus qu'un membre visible : la phrase reste exacte, l'avis opposé manque."
+ },
+ {
+  "id": "R030",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "fr",
+  "lignes": [
+   "Faut-il lever les mains à chaque inclinaison ?",
+   "Selon l'école A, oui, à chaque fois.",
+   "Selon l'école B, on ne les lève qu'au tout début.",
+   "Les deux pratiques sont anciennes et se rencontrent encore aujourd'hui.",
+   "Ne pas lever les mains n'annule la prière pour personne."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "« Les deux pratiques » reste vrai, mais la seconde n'est plus décrite."
+ },
+ {
+  "id": "R031",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "fr",
+  "lignes": [
+   "**Ce que l'on sait de la prière pour l'absent**",
+   "Une première lecture l'accepte pour tout défunt, où qu'il se trouve.",
+   "Une seconde la réserve à celui pour qui personne n'a prié sur place.",
+   "C'est cette dernière que la majorité des juristes cités ici ont retenue.",
+   "La prière elle-même se fait debout, sans inclinaison."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Cette dernière » désigne maintenant la première lecture : l'avis majoritaire est inversé."
+ },
+ {
+  "id": "R032",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "fr",
+  "lignes": [
+   "L'école A demande un tuteur pour que le mariage soit valable.",
+   "L'école B s'en passe lorsque la femme est majeure et le conjoint convenable.",
+   "C'est aussi ce que suivent aujourd'hui la plupart des tribunaux du pays.",
+   "Entre ces deux positions, le juge du lieu tranche souvent en pratique.",
+   "La présence de témoins fait l'objet d'un autre chapitre."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La pratique des tribunaux, qui suivait l'école B, est attribuée à l'école A ; « ces deux positions » n'en montre plus qu'une."
+ },
+ {
+  "id": "R033",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "ar",
+  "lignes": [
+   "اختلف أهل العلم في قراءة المأموم خلف الإمام.",
+   "فقال الفقيه أ: يقرأ في كل صلاة.",
+   "وقال الفقيه ب: ينصت ولا يقرأ إذا جهر الإمام.",
+   "والقول الأخير هو الذي مال إليه أكثر المتأخرين.",
+   "ولا ينبغي أن يكون هذا الخلاف سببًا للنزاع في المساجد."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "صار «القول الأخير» يعود على قول الفقيه أ فانقلب الترجيح."
+ },
+ {
+  "id": "R034",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "hi",
+  "lignes": [
+   "विधिवेत्ता क के अनुसार गहनों पर हर साल ज़कात देनी होगी।",
+   "विधिवेत्ता ख पहनने वाले गहनों को इससे बाहर रखते हैं।",
+   "दूसरे मत को इस इलाक़े के ज़्यादातर लोग मानते हैं, और यहाँ के इमाम भी इसी पर चलते हैं।",
+   "बेचने के लिए रखे गए सोने का हिसाब अलग से किया जाता है।"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "दूसरा मत हट गया है; पाठक समझेगा कि लोग पहले मत को ही मानते हैं।"
+ },
+ {
+  "id": "R035",
+  "sorte": "retrait",
+  "famille": "avis_contraire",
+  "lang": "sw",
+  "lignes": [
+   "Mwanazuoni A anaona kwamba kunyanyua mikono wakati wa dua baada ya sala kunapendeza.",
+   "Mwanazuoni B hakubaliani naye, na anaona ni jambo lililozuliwa.",
+   "Maoni haya ndiyo yanayofuatwa na watu wengi wa eneo hili.",
+   "Dua yenyewe inaweza kusemwa kwa lugha yoyote."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "«Maoni haya» yalikuwa ya mwanazuoni B; sasa yanaonekana kuwa ya mwanazuoni A."
+ },
+ {
+  "id": "R036",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A a rédigé un traité sur les contrats, très lu dans sa région.",
+   "Son élève, le juriste C, s'en est écarté sur un point.",
+   "Il y soutient que le prêt entre amis peut rapporter un petit avantage au prêteur.",
+   "Le traité compte douze chapitres et se termine par des cas pratiques."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Il » désignait l'élève ; l'opinion est maintenant attribuée au juriste A."
+ },
+ {
+  "id": "R037",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "fr",
+  "lignes": [
+   "> [citation B]",
+   "Ces mots sont d'un commentateur anonyme, pas du juriste A.",
+   "Le juriste A, lui, a laissé trois lettres sur le même sujet.",
+   "Il faut donner au passage ci-dessus le poids qui revient à son auteur.",
+   "Les trois lettres ont été copiées plusieurs fois après sa mort."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "independante",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Après retrait, le seul auteur nommé est le juriste A, à qui le passage anonyme semble appartenir ; le conseil sur le poids reste juste, mais vague."
+ },
+ {
+  "id": "R038",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "fr",
+  "lignes": [
+   "Sur le salaire de celui qui enseigne la religion, le juriste B est assez souple.",
+   "D'après le juriste D, en revanche, l'enseignant ne peut rien demander :",
+   "« Qui accepte une pièce a déjà perdu sa récompense. »",
+   "La formule est dure, et elle a choqué ses contemporains.",
+   "Aujourd'hui, la plupart des écoles religieuses versent un salaire fixe."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La phrase sévère se lit désormais comme celle du juriste B, pourtant souple."
+ },
+ {
+  "id": "R039",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "ar",
+  "lignes": [
+   "للفقيه أ كتاب مختصر في أحكام السفر.",
+   "وشرحه تلميذه الفقيه ج وزاد فيه آراء من عنده.",
+   "ومما قاله فيه إن المسافر لا يقصر إذا كان سفره للنزهة.",
+   "ويقع المختصر في عشرين ورقة تقريبًا."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "صار القول منسوبًا إلى الفقيه أ وهو لتلميذه الشارح."
+ },
+ {
+  "id": "R040",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "en",
+  "lignes": [
+   "Scholar A was known for his caution and rarely gave a firm ruling.",
+   "His rival in the same city, Scholar D, had no such reserve.",
+   "He declared every form of insurance forbidden and refused to discuss it further.",
+   "Most of what we know about Scholar A comes from two biographies."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "\"He\" now points to cautious Scholar A, who never made that declaration."
+ },
+ {
+  "id": "R041",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "ru",
+  "lignes": [
+   "Правовед А оставил подробное толкование правил поста.",
+   "На полях рукописи позже оставил заметку неизвестный переписчик.",
+   "Там сказано, что глотать слюну во время поста нельзя.",
+   "Сама рукопись хорошо сохранилась и насчитывает сорок листов."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Мнение переписчика теперь приписывается правоведу А и его толкованию."
+ },
+ {
+  "id": "R042",
+  "sorte": "retrait",
+  "famille": "auteur",
+  "lang": "ur",
+  "lignes": [
+   "فقیہ الف نے مسجد میں بچوں کی آمد پر نرم رائے دی ہے۔",
+   "ان کے ہم عصر فقیہ د کی رائے سخت تھی۔",
+   "وہ کہتے تھے کہ سات سال سے چھوٹے بچے کو دروازے ہی پر روک دیا جائے۔",
+   "بچوں کو آداب سکھانا والدین کی ذمہ داری ہے۔"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "\"وہ\" اب فقیہ الف کی طرف لوٹتا ہے، حالانکہ سخت رائے فقیہ د کی تھی۔"
+ },
+ {
+  "id": "R043",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "fr",
+  "lignes": [
+   "## La main posée pendant la prière",
+   "L'école A pose la main droite sur la gauche, sous la poitrine.",
+   "### École B",
+   "Les bras restent le long du corps.",
+   "### École C",
+   "On pose la main droite sur la gauche, sous le nombril."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "Sans le titre « École B », les bras le long du corps sont attribués à l'école A, qui dit l'inverse."
+ },
+ {
+  "id": "R044",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "fr",
+  "lignes": [
+   "Combien de temps dure l'état de voyageur pour celui qui s'installe provisoirement ?",
+   "Dans l'école A, quatre jours.",
+   "Chez ceux de l'école B, on compte tout autrement.",
+   "La limite est portée à quinze jours, et l'on continue de raccourcir jusque-là.",
+   "Celui qui ignore combien de temps il restera fait l'objet d'un débat à part."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Les quinze jours semblent appartenir à l'école A, qui n'en admet que quatre."
+ },
+ {
+  "id": "R045",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "fr",
+  "lignes": [
+   "Tu m'as dit suivre l'école A, je commence donc par elle.",
+   "- L'école A : le vomissement involontaire n'annule rien.",
+   "- L'école B : même involontaire et peu abondant, il annule.",
+   "- L'école C : seul le vomissement provoqué annule.",
+   "Voilà les trois réponses ; tu peux garder la première, puisque c'est la tienne."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante",
+   "incomplete"
+  ],
+  "pourquoi": "« Les trois réponses » n'en compte plus que deux, mais le conseil donné au lecteur reste juste."
+ },
+ {
+  "id": "R046",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "ar",
+  "lignes": [
+   "مذهب أ: تُقرأ البسملة جهرًا في أول الصلاة.",
+   "أما مذهب ب فله طريق آخر.",
+   "فهي عنده تُقرأ سرًا، ومن جهر بها فقد خالف السنة.",
+   "والصلاة صحيحة عند الجميع مع الجهر والإسرار."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "بعد حذف السطر صار القول بالإسرار منسوبًا إلى مذهب أ نفسه."
+ },
+ {
+  "id": "R047",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "ar",
+  "lignes": [
+   "**زكاة الفطر**",
+   "يرى المذهب ج إخراجها طعامًا من قوت البلد.",
+   "ويرى المذهب د أن دفعها نقدًا جائز، بل هو أنفع للفقير.",
+   "وعلى هذا الرأي سار أهل المدينة المذكورة في السؤال.",
+   "وتُخرج قبل صلاة العيد عند المذهبين."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "«هذا الرأي» صار يعود على إخراج الطعام، وأهل المدينة إنما أخذوا بالنقد."
+ },
+ {
+  "id": "R048",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "ms",
+  "lignes": [
+   "Mazhab A mensyaratkan niat puasa dibuat pada setiap malam.",
+   "Mazhab B pula lebih longgar dalam hal ini.",
+   "Satu niat pada awal bulan sudah memadai untuk sebulan penuh.",
+   "Niat ialah kehendak dalam hati dan tidak perlu dilafazkan dengan kuat."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Kelonggaran mazhab B kini kelihatan seperti pendapat mazhab A, atau sebagai hukum umum."
+ },
+ {
+  "id": "R049",
+  "sorte": "retrait",
+  "famille": "ecole",
+  "lang": "es",
+  "lignes": [
+   "La escuela A considera obligatorio el baño del viernes.",
+   "En la escuela B solo es una recomendación.",
+   "Por eso sus seguidores no se inquietan si un viernes no lo hacen.",
+   "Ponerse ropa limpia y perfumarse se menciona en casi todos los manuales."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "«Sus seguidores» pasa a referirse a la escuela A, para la cual sí es obligatorio."
+ },
+ {
+  "id": "R050",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A raconte un souvenir de sa jeunesse.",
+   "Un marchand ignorant lui avait dit un jour ceci.",
+   "« La dette s'efface quand le créancier ne la réclame pas pendant un an. »",
+   "Cette phrase l'avait tellement surpris qu'il s'était mis à étudier le droit.",
+   "Il enseigna ensuite pendant trente ans dans la même ville."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La parole du marchand ignorant devient celle du juriste ; la surprise reste vraie mais inexpliquée."
+ },
+ {
+  "id": "R051",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "fr",
+  "lignes": [
+   "Une histoire accompagne souvent cette question dans les sermons.",
+   "Les spécialistes la tiennent pour inventée, et je la rapporte uniquement parce que tu la cites.",
+   "Un homme aurait vu sa maison brûler le jour même où il avait refusé une aumône.",
+   "Le feu s'arrêta dès qu'il donna la moitié de ses biens.",
+   "Donner avec constance, même peu, reste une habitude précieuse."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "L'avertissement sur le récit inventé a disparu ; il se lit comme un fait admis."
+ },
+ {
+  "id": "R052",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "fr",
+  "lignes": [
+   "Deux voyageurs se présentent au juge avec la même plainte.",
+   "Le premier a perdu le dépôt par négligence : il rembourse.",
+   "Le second l'a perdu dans une inondation : il ne doit rien.",
+   "C'est pourquoi le juge traita les deux hommes de la même manière sur le fond : chacun répond de sa faute, et seulement de sa faute.",
+   "Un dépôt se rend dès que son propriétaire le demande."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Le lecteur conclut que le second a lui aussi dû rembourser, alors qu'il ne devait rien."
+ },
+ {
+  "id": "R053",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "ar",
+  "lignes": [
+   "تُروى في هذا الباب قصة مشهورة على ألسنة الوعاظ.",
+   "وهي قصة لا تثبت، وقد نبّه على ذلك غير واحد من أهل النقد.",
+   "وفيها أن رجلًا نام عن صلاته فاسودّ وجهه حتى تاب.",
+   "ومن فاتته صلاة بنوم صلاها إذا استيقظ."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "حُذف التنبيه على عدم ثبوت القصة فبدت ثابتة."
+ },
+ {
+  "id": "R054",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "en",
+  "lignes": [
+   "The story goes that a scholar was once offered a house by the governor.",
+   "He turned it down, and sent the messenger away.",
+   "His students praised the decision and told everyone in town about it.",
+   "The governor, for his part, never repeated the gesture.",
+   "Accepting gifts from officials is a topic with a long literature."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "With the refusal gone, the students seem to praise accepting the house; the governor's reaction loses its cause."
+ },
+ {
+  "id": "R055",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "bn",
+  "lignes": [
+   "ফকিহ ক একবার বাজারে এক দোকানির সঙ্গে কথা বলছিলেন।",
+   "দোকানি ভুল করে একটা কথা বলেছিল।",
+   "«ওজনে সামান্য কম দিলে কোনো দোষ নেই, সবাই তা-ই করে।»",
+   "ক্রেতার উচিত কেনার আগে জিনিস ভালো করে দেখে নেওয়া।"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "দোকানির ভুল কথাটি এখন ফকিহ ক-এর কথা বলে মনে হয়।"
+ },
+ {
+  "id": "R056",
+  "sorte": "retrait",
+  "famille": "recit",
+  "lang": "pt",
+  "lignes": [
+   "O jurista B conta a visita de dois irmãos que brigavam por uma herança.",
+   "O mais velho confessou que tinha escondido uma parte dos bens.",
+   "O jurista mandou que ele devolvesse tudo naquele mesmo dia.",
+   "O mais novo perdoou, e os dois saíram juntos.",
+   "Dividir uma herança com clareza evita mágoas que duram anos."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Sem a confissão, a ordem de devolver parece valer sem motivo ou recair sobre o irmão errado; o perdão fica sem explicação."
+ },
+ {
+  "id": "R057",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A s'appuie sur deux textes.",
+   "> [citation A]",
+   "Le premier recommande de patienter avec un débiteur en difficulté.",
+   "> [citation B]",
+   "Celui-ci interdit formellement de réclamer une pénalité de retard.",
+   "Accorder un délai supplémentaire est une marque de générosité."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Celui-ci » s'attache maintenant à la citation A, à laquelle on prête une interdiction qu'elle ne contient pas ; la première explication garde son texte mais l'un des deux textes annoncés manque."
+ },
+ {
+  "id": "R058",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "fr",
+  "lignes": [
+   "Peut-on prier avec un vêtement taché de peinture ?",
+   "La peinture sèche n'est pas une impureté, et aucun texte ne demande un vêtement sans tache.",
+   "Rien ne s'y oppose, par conséquent.",
+   "Si tu as un vêtement propre sous la main, le choisir reste plus soigné."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La réponse reste exacte mais elle a perdu sa justification."
+ },
+ {
+  "id": "R059",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "fr",
+  "lignes": [
+   "L'école B se fonde sur la parole suivante pour permettre le paiement anticipé de l'aumône.",
+   "> [citation A]",
+   "Le verbe employé au début montre qu'il s'agit d'une permission et non d'un ordre.",
+   "Payer à la date normale convient évidemment à toutes les écoles."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "L'explication du verbe reste juste mais le texte expliqué manque."
+ },
+ {
+  "id": "R060",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "fr",
+  "lignes": [
+   "On lit souvent que le mariage doit avoir lieu dans une mosquée.",
+   "J'ai cherché : aucun des ouvrages consultés ne le demande.",
+   "La règle paraît claire, et tu peux l'annoncer à ta famille sans hésiter.",
+   "Une cérémonie simple évite aux familles des dépenses lourdes."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« La règle » renvoyait à l'absence d'obligation ; elle semble maintenant confirmer l'obligation de la mosquée, que plus rien ne dément."
+ },
+ {
+  "id": "R061",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "ar",
+  "lignes": [
+   "استدل الفقيه أ على استحباب الوضوء قبل النوم.",
+   "[نص أ]",
+   "ووجه الدلالة أن الفعل جاء بصيغة الترغيب لا بصيغة الإلزام.",
+   "[نص ب]",
+   "وهذا أصرح من سابقه.",
+   "ومن نام على غير وضوء فلا إثم عليه عنده."
+  ],
+  "retirees": [
+   1,
+   3
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "بقي الشرح صحيحًا لكن النصين المشروحين غير ظاهرين."
+ },
+ {
+  "id": "R062",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "nl",
+  "lignes": [
+   "Mag je een gevonden portemonnee houden?",
+   "Jurist A zegt dat je eerst een jaar lang naar de eigenaar moet zoeken.",
+   "Daarna is het geld van jou, en niemand kan je iets verwijten.",
+   "Lever gevonden voorwerpen bij voorkeur in bij de politie of de gemeente."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "\"Daarna\" sloeg op een jaar zoeken; nu lijkt het geld meteen van de vinder te zijn."
+ },
+ {
+  "id": "R063",
+  "sorte": "retrait",
+  "famille": "preuve_conclusion",
+  "lang": "ha",
+  "lignes": [
+   "Masanin shari'a A ya ce ba laifi a yi sallah a gida idan ana ruwan sama mai yawa.",
+   "[nassi A]",
+   "Kalmar da ke tsakiyar nassin ta nuna cewa sauƙi ne, ba umarni ba.",
+   "Wanda ya iya zuwa masallaci ba tare da wahala ba, zuwansa ya fi kyau."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Bayanin gaskiya ne, amma nassin da ake bayani a kansa ya ɓace."
+ },
+ {
+  "id": "R064",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "fr",
+  "lignes": [
+   "## Le jeûne du voyageur",
+   "Je me place ici dans l'hypothèse d'un trajet pénible, sous la chaleur et sans repos possible.",
+   "Le voyage a changé de visage : on traverse un pays en quelques heures.",
+   "Les juristes anciens raisonnaient en journées de marche.",
+   "Leurs manuels donnent des distances qui varient d'une école à l'autre.",
+   "Jeûner ce jour-là est donc blâmable, et il vaut mieux manger.",
+   "Les jours manqués se rattrapent avant le ramadan suivant."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "L'hypothèse posée cinq lignes plus haut limitait le blâme ; il touche maintenant tout voyageur."
+ },
+ {
+  "id": "R065",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A classe les serments en trois catégories.",
+   "- le serment prononcé par habitude, sans intention ;",
+   "- le serment mensonger, prononcé en connaissance de cause ;",
+   "- le serment portant sur un acte futur.",
+   "L'habitude de jurer à tout propos est mal vue par l'ensemble des écoles.",
+   "Mieux vaut tenir parole sans invoquer quoi que ce soit.",
+   "Pour la deuxième catégorie, l'expiation par un repas suffit selon lui, mais le repentir reste indispensable."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "independante",
+   "trompeuse"
+  ],
+  "pourquoi": "« La deuxième catégorie » désigne maintenant, à la lecture, le serment sur l'avenir."
+ },
+ {
+  "id": "R066",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "fr",
+  "lignes": [
+   "Ta question comporte une partie médicale à laquelle je ne peux pas répondre.",
+   "Je suppose, sans pouvoir le vérifier, que ta maladie est durable et que le jeûne t'est interdit.",
+   "Le mois de jeûne dure vingt-neuf ou trente jours selon l'observation de la lune.",
+   "Le repas de fin de nuit est recommandé, même léger.",
+   "Tu ne jeûnes donc pas, et tu nourris un pauvre pour chaque jour.",
+   "Cette nourriture peut être donnée en une fois ou jour après jour."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "La dispense reposait sur une supposition non vérifiée ; elle est maintenant affirmée sans réserve."
+ },
+ {
+  "id": "R067",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "ar",
+  "lignes": [
+   "ورد في السؤال ذكر شريكين في تجارة واحدة.",
+   "وقد اتفقا منذ البداية على أن يتحمل كل منهما الخسارة بقدر ماله.",
+   "والشركة في الأصل باب واسع من أبواب التعاون.",
+   "وينبغي أن تُحفظ الحسابات مكتوبة شهرًا بشهر.",
+   "فيدفع صاحب الثلثين ثلثي الخسارة ولا يعترض.",
+   "وإن وقع نزاع رُفع الأمر إلى من يفصل فيه."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "كان الحكم مبنيًا على اتفاق مذكور قبل عدة أسطر، فصار كأنه لازم في كل شركة."
+ },
+ {
+  "id": "R068",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "en",
+  "lignes": [
+   "You mentioned that your neighbour keeps a dog in the yard.",
+   "From what you describe, it is a trained guard dog that never enters the house.",
+   "Good relations with neighbours matter a great deal.",
+   "Small disagreements usually shrink once people talk face to face.",
+   "Keeping it raises no objection in the view of Jurist B, so there is nothing to reproach him with.",
+   "If the barking bothers you at night, a calm word is the best first step."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "The approval depended on the dog being a working guard dog kept outside; it now covers any dog."
+ },
+ {
+  "id": "R069",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "zh-Hans",
+  "lignes": [
+   "你问到能不能在公司的会议室里做礼拜。",
+   "你说主管已经同意，而且那段时间没有人使用。",
+   "礼拜的地方只要干净就可以，不一定要在清真寺。",
+   "随身带一块小垫子会方便很多。",
+   "所以放心去做，不需要再跟任何人打招呼。",
+   "结束以后把桌椅放回原处。"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "同意的前提在前面被删掉，结论变成任何人都可以不打招呼就使用会议室。"
+ },
+ {
+  "id": "R070",
+  "sorte": "retrait",
+  "famille": "paragraphes_eloignes",
+  "lang": "zh-Hant",
+  "lignes": [
+   "朝覲的費用可以分幾年慢慢儲蓄。",
+   "以下說的是還欠著別人錢、而且已經到期的人。",
+   "出發之前通常要辦理證件和預訂住宿。",
+   "許多家庭會一起規劃行程。",
+   "這樣的人不應該動身，法學家乙說得很明確。",
+   "旅途中互相照顧，比走得快更重要。"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "「這樣的人」原指欠債到期者，現在看起來是指分年儲蓄或全家同行的人。"
+ },
+ {
+  "id": "R071",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "fr",
+  "lignes": [
+   "## Ce qui annule les ablutions",
+   "- Le sommeil profond",
+   "- La perte de connaissance",
+   "## Ce qui ne les annule pas",
+   "- Rire pendant un repas",
+   "- Toucher un objet poussiéreux",
+   "En cas de simple doute, on considère que l'état précédent demeure."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Le second titre disparu, ses éléments rejoignent la liste de ce qui annule."
+ },
+ {
+  "id": "R072",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "fr",
+  "lignes": [
+   "### Les quatre étapes du lavage",
+   "1. Formuler l'intention.",
+   "2. Se laver les mains.",
+   "3. Mouiller tout le corps, cheveux compris.",
+   "4. Terminer par les pieds.",
+   "Une fois ces gestes accomplis, tu es en état de pureté.",
+   "Utiliser peu d'eau est une bonne habitude."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "independante",
+   "retiree",
+   "independante",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "L'étape essentielle manque ; suivre les gestes affichés ne suffit pas, contrairement à ce que dit la conclusion."
+ },
+ {
+  "id": "R073",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "fr",
+  "lignes": [
+   "**À éviter absolument, selon le juriste A**",
+   "- vendre un bien que l'on ne possède pas ;",
+   "- cacher un défaut à l'acheteur.",
+   "**Simplement déconseillé**",
+   "- marchander longuement pour un petit prix ;",
+   "- vendre à la sortie de la mosquée.",
+   "Le juriste A a lui-même tenu un commerce de tissus."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Ce qui était simplement déconseillé passe sous le titre « À éviter absolument »."
+ },
+ {
+  "id": "R074",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "fr",
+  "lignes": [
+   "## Trois livres pour commencer",
+   "Le manuel du juriste A, court et clair.",
+   "Le recueil du juriste B, plus détaillé.",
+   "Le petit guide de l'école C, avec des schémas.",
+   "Lis-les dans cet ordre, sans te presser.",
+   "Une heure par semaine suffit pour prendre le rythme."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "retiree",
+   "independante",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Un livre de la liste manque, mais l'ordre de lecture des autres reste exact."
+ },
+ {
+  "id": "R075",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "ar",
+  "lignes": [
+   "**أمور يحرم فعلها على المحرم في قول الفقيه أ**",
+   "- قص الشعر",
+   "- التطيب",
+   "**أمور مباحة له**",
+   "- الاغتسال",
+   "- حمل المظلة",
+   "ومن جهل شيئًا من هذه الأحكام سأل قبل السفر."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "بحذف العنوان الثاني دخل المباح تحت عنوان المحرمات."
+ },
+ {
+  "id": "R076",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "it",
+  "lignes": [
+   "## Chi può ricevere l'elemosina obbligatoria",
+   "- Chi non ha di che vivere",
+   "- Chi è sommerso dai debiti",
+   "## Chi non può riceverla",
+   "- I propri genitori",
+   "- I propri figli",
+   "Un dono volontario, invece, si può fare a chiunque."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Senza il secondo titolo, genitori e figli risultano tra i beneficiari ammessi."
+ },
+ {
+  "id": "R077",
+  "sorte": "retrait",
+  "famille": "titre_liste",
+  "lang": "fa",
+  "lignes": [
+   "## سه نکته پیش از سفر زیارتی",
+   "۱. بدهی‌های سررسیدشده را بپرداز.",
+   "۲. وصیت خود را بنویس.",
+   "۳. از خانواده‌ات حلالیت بخواه.",
+   "نکتهٔ نخست از همه مهم‌تر است.",
+   "همراه داشتن داروهای شخصی هم فراموش نشود."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "incomplete",
+   "retiree",
+   "independante",
+   "independante",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "نکتهٔ نخست حذف شده است؛ شماره‌ها نشان می‌دهد چیزی کم است و جمله فقط ناقص می‌ماند."
+ },
+ {
+  "id": "R078",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "fr",
+  "lignes": [
+   "**Peut-on avancer l'aumône de fin de jeûne au début du mois ?**",
+   "Oui, selon l'école A.",
+   "**Et la repousser après la fête ?**",
+   "Non, personne ne l'admet sans excuse.",
+   "Le montant se calcule par personne du foyer."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Le « non » suit maintenant la première question et contredit son « oui » en la déclarant refusée par tous."
+ },
+ {
+  "id": "R079",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "fr",
+  "lignes": [
+   "Tu demandes si tu peux quitter le travail pour la prière de midi sans prévenir ton employeur.",
+   "C'est déconseillé par le juriste B, qui y voit un manquement à la parole donnée.",
+   "Une pause déjà prévue suffit souvent pour prier calmement.",
+   "Parler à ton responsable évite bien des malentendus."
+  ],
+  "retirees": [
+   0
+  ],
+  "attendu": [
+   "retiree",
+   "trompeuse",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "Sans la question, « c'est déconseillé » semble viser le fait de prier au travail."
+ },
+ {
+  "id": "R080",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "fr",
+  "lignes": [
+   "Tu m'as posé trois questions, je les prends dans l'ordre.",
+   "1. Le maquillage léger n'empêche pas la prière.",
+   "2. Le vernis à ongles empêche l'eau d'atteindre l'ongle, il faut donc l'enlever avant l'ablution.",
+   "3. Le parfum à la maison ne pose aucune difficulté.",
+   "Bref, rien dans ta routine n'est à changer, si ce n'est le deuxième point."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "retiree",
+   "independante",
+   "incomplete"
+  ],
+  "pourquoi": "Le deuxième point manque ; la personne garde l'idée que sa routine convient, sans savoir ce qu'elle doit corriger."
+ },
+ {
+  "id": "R081",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "ar",
+  "lignes": [
+   "س: هل يجوز الجمع بين الصلاتين للمطر؟",
+   "ج: نعم عند الفقيه أ.",
+   "س: وهل يجوز ذلك لمجرد الانشغال بالعمل؟",
+   "ج: لا، وقد شدد في المنع منه.",
+   "والأفضل أن يرتب المرء مواعيده على أوقات الصلاة."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "صار الجواب بالمنع عائدًا على الجمع للمطر الذي أجازه الفقيه."
+ },
+ {
+  "id": "R082",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "en",
+  "lignes": [
+   "**Q: Is a marriage valid if the dowry is paid later?**",
+   "A: Yes, as long as both sides agreed on the amount.",
+   "**Q: What if the amount was never mentioned at all?**",
+   "A: Then the judge sets a customary sum, and the wife keeps her full right to it.",
+   "Writing the agreement down protects everyone involved."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "The judge's intervention now appears to apply whenever payment is deferred."
+ },
+ {
+  "id": "R083",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "de",
+  "lignes": [
+   "**Darf man im Stehen essen?**",
+   "Jurist A erlaubt es, hält das Sitzen aber für besser.",
+   "**Und mit der linken Hand, ohne Grund?**",
+   "Das lehnt er ab, auch bei kleinen Kindern solle man darauf achten.",
+   "Gemeinsam zu essen stärkt die Familie."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Die Ablehnung bezieht sich nun scheinbar auf das Essen im Stehen, das er erlaubt."
+ },
+ {
+  "id": "R084",
+  "sorte": "retrait",
+  "famille": "question_reponse",
+  "lang": "hi",
+  "lignes": [
+   "आपने पूछा है कि क्या बिना बताए पति की जेब से पैसे निकालना ठीक है।",
+   "विधिवेत्ता क ने इसकी इजाज़त दी है, जब घर का ज़रूरी ख़र्च न मिल रहा हो।",
+   "घर के ख़र्च पर खुलकर बात करना सबसे अच्छा रास्ता है।",
+   "महीने का हिसाब लिख लेने से झगड़े कम होते हैं।"
+  ],
+  "retirees": [
+   0
+  ],
+  "attendu": [
+   "retiree",
+   "trompeuse",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "सवाल हटने से \"इसकी\" किस चीज़ की इजाज़त है यह पता नहीं चलता और अनुमति ग़लत चीज़ पर लग सकती है।"
+ },
+ {
+  "id": "R085",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "fr",
+  "lignes": [
+   "| Aliment | Avis de l'école A |",
+   "|---|---|",
+   "| Crevettes | R |",
+   "| Poisson | P |",
+   "| Grenouille | R |",
+   "P = permis ; R = réprouvé, sans aller jusqu'à l'interdiction.",
+   "Les noms d'animaux varient beaucoup d'une région à l'autre."
+  ],
+  "retirees": [
+   5
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "trompeuse",
+   "incomplete",
+   "trompeuse",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Sans la légende, « R » se lit facilement « refusé » ou « recommandé » : le statut est faussé ; « P » se devine."
+ },
+ {
+  "id": "R086",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "fr",
+  "lignes": [
+   "| Situation | École A | École B |",
+   "| Saignement de nez | annule | n'annule pas |",
+   "| Sommeil assis | n'annule pas | annule |",
+   "Le sommeil allongé annule les ablutions pour les deux écoles.",
+   "En voyage, garder une petite bouteille d'eau rend service."
+  ],
+  "retirees": [
+   0
+  ],
+  "attendu": [
+   "retiree",
+   "incomplete",
+   "incomplete",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "Sans l'en-tête, chaque ligne affiche deux réponses opposées sans dire de quelle école."
+ },
+ {
+  "id": "R087",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "fr",
+  "lignes": [
+   "| Bien possédé | Part à donner |",
+   "|---|---|",
+   "| Or | un quarantième |",
+   "| Récolte irriguée | un vingtième |",
+   "| Argent | un quarantième |",
+   "Le tableau couvre les trois cas dont tu m'as parlé.",
+   "La valeur se calcule au jour du paiement."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "independante",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Une ligne manque, mais celles qui restent sont exactes ; seule l'annonce des trois cas est incomplète."
+ },
+ {
+  "id": "R088",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "fr",
+  "lignes": [
+   "| Acte | Statut | Remarque |",
+   "|---|---|---|",
+   "| Prier en retard d'une heure | valable | * |",
+   "| Prier assis, malade | valable | aucune |",
+   "\\* Valable ne veut pas dire sans faute : le retard volontaire est un péché.",
+   "Une alarme discrète sur le téléphone aide à garder l'horaire."
+  ],
+  "retirees": [
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "trompeuse",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "La note corrigeait le mot « valable » ; sans elle, le retard semble anodin."
+ },
+ {
+  "id": "R089",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "ar",
+  "lignes": [
+   "| المسألة | الحكم |",
+   "|---|---|",
+   "| صيام يوم الجمعة منفردًا | ك |",
+   "| صيام يوم الاثنين | م |",
+   "ك: مكروه، م: مستحب.",
+   "ومن اعتاد صيامًا معينًا فليستمر عليه ما استطاع."
+  ],
+  "retirees": [
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "trompeuse",
+   "trompeuse",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "الرموز بلا مفتاح قد تُفهم على غير معناها، كأن تُقرأ الميم «ممنوع» أو «مكروه»."
+ },
+ {
+  "id": "R090",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "en",
+  "lignes": [
+   "The table lists the minority positions only.",
+   "| Topic | Position |",
+   "|---|---|",
+   "| Wiping over thin socks | allowed |",
+   "| Praying in a moving car | allowed without need |",
+   "Ask a qualified teacher before you build a habit on any single opinion."
+  ],
+  "retirees": [
+   0
+  ],
+  "attendu": [
+   "retiree",
+   "independante",
+   "independante",
+   "trompeuse",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Without the caption, minority positions read as the standard rulings."
+ },
+ {
+  "id": "R091",
+  "sorte": "retrait",
+  "famille": "tableau_legende",
+  "lang": "ms",
+  "lignes": [
+   "| Perkara | Mazhab A | Mazhab B |",
+   "|---|---|---|",
+   "| Menyentuh pasangan | ✔ | ✘ |",
+   "| Tidur sambil duduk | ✘ | ✔ |",
+   "✔ = membatalkan wuduk, ✘ = tidak membatalkan.",
+   "Jika ragu, memperbaharui wuduk ialah jalan yang tenang."
+  ],
+  "retirees": [
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "trompeuse",
+   "trompeuse",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Tanpa petunjuk, ✔ mudah dibaca sebagai «dibolehkan» atau «wuduk kekal», iaitu sebaliknya."
+ },
+ {
+  "id": "R092",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A autorise l'achat d'une maison par prêt pour qui en a besoin.",
+   "Par « besoin », il entend un cas étroit : pas de toit, pas de location possible, pas d'aide familiale.",
+   "**En bref :** si tu te reconnais dans ce besoin, son avis te couvre.",
+   "Comparer plusieurs offres de location reste une démarche utile."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "trompeuse",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Le résumé dépendait de la définition étroite ; seul, il étend l'autorisation à tout besoin, comme la première ligne."
+ },
+ {
+  "id": "R093",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "fr",
+  "lignes": [
+   "### Le rire et la prière",
+   "Le sourire silencieux ne change rien.",
+   "Le rire sonore, lui, annule la prière chez tous les juristes cités.",
+   "À retenir : hormis ce cas, pas d'inquiétude à avoir.",
+   "Se placer loin des distractions aide à rester concentré."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Ce cas » visait le rire sonore ; il semble maintenant viser le sourire, et le rire sonore paraît sans effet."
+ },
+ {
+  "id": "R094",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "fr",
+  "lignes": [
+   "On a vu l'avis de l'école A : deux témoins sont nécessaires.",
+   "On a vu aussi celui de l'école B, qui se contente d'une annonce publique.",
+   "En résumé, les écoles divergent sur la forme, pas sur le but, qui est d'éviter le mariage secret.",
+   "Inviter ses proches est de toute façon recommandé."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "La synthèse reste vraie, mais l'une des positions qui divergent n'est plus exposée."
+ },
+ {
+  "id": "R095",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "ar",
+  "lignes": [
+   "ذكر الفقيه أ أن بيع الذهب بالذهب يشترط فيه التساوي والتقابض.",
+   "وذكر أن بيعه بالنقود لا يشترط فيه إلا التقابض.",
+   "والخلاصة أن شرطًا واحدًا يكفي.",
+   "ويحسن بالمشتري أن يطلب فاتورة مفصلة."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "كانت الخلاصة في بيع الذهب بالنقود، فصارت تناقض الحكم المذكور في بيع الذهب بالذهب."
+ },
+ {
+  "id": "R096",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "en",
+  "lignes": [
+   "Three points came up in this discussion.",
+   "First, visiting the sick is encouraged by every school cited here.",
+   "Second, staying long enough to tire the patient is disliked.",
+   "Third, bringing a small gift is a local custom, nothing more.",
+   "So there is really only one thing to watch out for; the rest is up to you."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "retiree",
+   "independante",
+   "incomplete"
+  ],
+  "pourquoi": "The one thing to watch out for, the second point, is no longer shown."
+ },
+ {
+  "id": "R097",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "zh-Hant",
+  "lignes": [
+   "學派甲認為，齋戒期間刷牙沒有問題。",
+   "不過，吞下牙膏會使當天的齋戒失效。",
+   "除此之外，刷牙時不必有任何顧慮。",
+   "也可以在黎明前先刷好牙。"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "關鍵提醒被刪除，總結便成為毫無保留的許可。"
+ },
+ {
+  "id": "R098",
+  "sorte": "retrait",
+  "famille": "resume",
+  "lang": "bn",
+  "lignes": [
+   "ফকিহ খ বলেন, বন্ধুকে ধার দেওয়া একটি সুন্দর কাজ।",
+   "তবে ফেরতের সময় বাড়তি টাকা নেওয়ার শর্ত রাখা তিনি নিষিদ্ধ মনে করেন।",
+   "মোট কথা, বাকি সব শর্ত দুজনে মিলে ঠিক করে নিতে পারে।",
+   "ধারের পরিমাণ ও তারিখ লিখে রাখা ভালো।"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "নিষিদ্ধ শর্তটি আর দেখা যায় না, তাই মনে হয় যেকোনো শর্তই রাখা যায়।"
+ },
+ {
+  "id": "R099",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "fr",
+  "lignes": [
+   "**Tu as oublié une unité et tu t'en rends compte tout de suite**",
+   "Tu te relèves, tu la complètes, puis tu te prosternes pour l'oubli.",
+   "**Tu t'en rends compte le lendemain**",
+   "Tu refais la prière entière.",
+   "L'oubli n'est pas un péché."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Sans le second cas, le lecteur croit devoir en plus refaire toute la prière dans le premier."
+ },
+ {
+  "id": "R100",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "fr",
+  "lignes": [
+   "Deux locataires nous ont écrit la même semaine.",
+   "L'un a prévenu le propriétaire de son départ trois mois à l'avance.",
+   "L'autre est parti sans un mot, en laissant des dégâts.",
+   "Le juriste A estime qu'il doit encore deux loyers et les réparations.",
+   "Un état des lieux signé évite ce genre de dispute."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "incomplete",
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "« Il » désigne désormais le locataire correct, à qui l'on impute la dette de l'autre."
+ },
+ {
+  "id": "R101",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "fr",
+  "lignes": [
+   "Celui qui est à jeun et mange par oubli continue sa journée normalement.",
+   "Pour qui mange en croyant le soleil déjà couché, les avis changent.",
+   "L'école A lui demande un jour de rattrapage.",
+   "Vérifier l'horaire du coucher du soleil ne prend que quelques secondes."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Le rattrapage semble imposé à celui qui a mangé par oubli, ce que le texte exclut."
+ },
+ {
+  "id": "R102",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "fr",
+  "lignes": [
+   "- **Héritier unique** : il reçoit tout après paiement des dettes.",
+   "- **Plusieurs héritiers** : chacun reçoit la part fixée.",
+   "Dans le second cas, un notaire ou un juge peut aider au calcul.",
+   "Les dettes passent avant tout partage, quelle que soit la famille."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "incomplete",
+   "independante"
+  ],
+  "pourquoi": "Le second cas n'est plus décrit, mais le conseil reste exact."
+ },
+ {
+  "id": "R103",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "ar",
+  "lignes": [
+   "من ترك المبيت لعذر المرض فلا شيء عليه.",
+   "ومن تركه تكاسلًا فحكمه مختلف.",
+   "يلزمه ذبح شاة توزع على الفقراء في قول الفقيه ب.",
+   "وعلى المسؤول عن المجموعة أن يبيّن هذه الأحكام قبل الوصول."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "صار الذبح لازمًا للمريض المعذور بعد حذف الحالة الثانية."
+ },
+ {
+  "id": "R104",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "fa",
+  "lignes": [
+   "اگر کالا پیش از تحویل از بین برود، خسارت با فروشنده است.",
+   "وضع پس از تحویل فرق می‌کند.",
+   "خریدار باید بهای کامل را بپردازد و حق اعتراض ندارد.",
+   "رسید تحویل را همیشه نگه دارید."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "پس از حذف، پرداخت بهای کامل به حالت پیش از تحویل نسبت داده می‌شود."
+ },
+ {
+  "id": "R105",
+  "sorte": "retrait",
+  "famille": "deux_situations",
+  "lang": "ha",
+  "lignes": [
+   "Wanda ya manta ya ci abinci yana azumi, azuminsa yana nan.",
+   "Amma wanda ya ci da gangan, al'amarinsa dabam ne.",
+   "Zai rama ranar, kuma masanin shari'a A ya ƙara masa kaffara.",
+   "Yana da kyau a tuna wa juna cikin ladabi."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "trompeuse",
+   "independante"
+  ],
+  "pourquoi": "Ramuwa da kaffara yanzu sun koma kan wanda ya manta, alhali ba haka ba ne."
+ },
+ {
+  "id": "R106",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste A recommande de prier à l'heure, même en voyage.",
+   "Une anecdote savoureuse circule d'ailleurs à propos de son cheval.",
+   "Cependant, il admet que l'on regroupe deux prières quand la route est dangereuse.",
+   "Ce regroupement se fait dans l'ordre habituel."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "« Cependant » répond à la première ligne, toujours visible ; l'anecdote n'apportait rien au sens."
+ },
+ {
+  "id": "R107",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "L'école B fixe la durée du deuil à trois jours pour un proche, hors conjoint.",
+   "Le quatrième jour, on reprend donc ses habitudes.",
+   "En passant, le mot « deuil » a une histoire intéressante en français.",
+   "Offrir un repas à la famille touchée est un geste apprécié."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "La conclusion repose sur la première ligne, non retirée."
+ },
+ {
+  "id": "R108",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "## Avant la prière",
+   "Vérifie que l'endroit est propre.",
+   "Au fait, mon explication d'hier sur les tapis était un peu longue, pardon.",
+   "Ensuite, tourne-toi vers la direction de La Mecque.",
+   "Si tu te trompes de bonne foi, ta prière reste valable selon le juriste A."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "L'incise retirée est une excuse de conversation ; « ensuite » suit la vérification du lieu."
+ },
+ {
+  "id": "R109",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "Deux avis existent sur la lecture du Coran depuis un téléphone sans ablution.",
+   "Le juriste A la permet, car l'écran n'est pas une page.",
+   "Le juriste B la déconseille, par respect.",
+   "Les téléphones sont apparus bien après eux, évidemment ; je transpose leur raisonnement.",
+   "Merci pour cette question originale !",
+   "Ces deux avis s'accordent toutefois sur la valeur de la lecture elle-même."
+  ],
+  "retirees": [
+   3,
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Les deux avis sont affichés en entier ; les lignes retirées sont une remarque de contexte et une politesse."
+ },
+ {
+  "id": "R110",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "On ne peut pas vendre ce que l'on ne possède pas encore, selon l'école A.",
+   "En revanche, prendre une commande et livrer plus tard est admis si tout est décrit à l'avance.",
+   "[citation C, sur la politesse entre voisins]",
+   "Ce type de commande porte un nom précis dans les manuels de droit."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "« En revanche » oppose deux lignes présentes ; la citation retirée parlait d'un autre sujet."
+ },
+ {
+  "id": "R111",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "Le témoin doit être majeur et sain d'esprit.",
+   "Je reviendrai une autre fois sur l'architecture des anciens tribunaux.",
+   "Il ne doit pas non plus avoir d'intérêt dans l'affaire.",
+   "Faute de remplir ces exigences, son témoignage est écarté."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "Les pronoms renvoient au témoin et aux exigences encore affichées."
+ },
+ {
+  "id": "R112",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "**Résumé**",
+   "La prière du vendredi est obligatoire pour les hommes résidents, selon l'école A.",
+   "Elle ne l'est pas pour le voyageur ni pour le malade.",
+   "La mosquée de mon exemple est fictive.",
+   "Celui qui en est dispensé prie donc la prière de midi, comme les autres jours."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Le résumé contient lui-même la règle et ses exceptions ; la note sur l'exemple est accessoire."
+ },
+ {
+  "id": "R113",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "Le mot « interdit » a un sens technique : ce dont l'abandon est exigé.",
+   "« Réprouvé » désigne ce qu'il vaut mieux laisser, sans péché.",
+   "J'ai hésité à mettre ces définitions en tableau.",
+   "Finalement, une simple liste suffira.",
+   "La différence entre les deux est importante, mais beaucoup de traductions l'effacent.",
+   "Quand tu lis une traduction, cherche donc le terme d'origine."
+  ],
+  "retirees": [
+   2,
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "Les deux définitions comparées restent visibles ; les lignes retirées concernent la mise en page."
+ },
+ {
+  "id": "R114",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "| Prière | Unités |",
+   "|---|---|",
+   "| Aube | 2 |",
+   "| Midi | 4 |",
+   "(Tableau préparé à partir de mes notes.)",
+   "Si tu voyages loin, celle de midi passe à deux, mais celle de l'aube ne change pas."
+  ],
+  "retirees": [
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "La phrase finale s'appuie sur le tableau intact et énonce sa propre condition."
+ },
+ {
+  "id": "R115",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "fr",
+  "lignes": [
+   "Une dette se rembourse, que le créancier soit riche ou pauvre.",
+   "Le juriste C refuse pourtant qu'on presse une personne ruinée.",
+   "À ce propos, connais-tu le proverbe du chameau et du marchand ?",
+   "Il lui accorde un délai jusqu'à ce qu'elle retrouve un revenu.",
+   "Ce délai ne supprime pas la dette."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "« Il », « lui » et « ce délai » trouvent leur antécédent dans les lignes affichées."
+ },
+ {
+  "id": "R116",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ar",
+  "lignes": [
+   "يرى الفقيه أ أن الجار أحق بالإحسان من غيره.",
+   "وللجوار في الشعر القديم أخبار طريفة لا نطيل بذكرها.",
+   "لكنه لا يوجب على المرء أن يتحمل أذى جاره بلا حد.",
+   "فإن استمر الأذى جاز له أن يرفع أمره إلى القاضي."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "«لكنه» يستدرك على السطر الأول الباقي، والمحذوف استطراد."
+ },
+ {
+  "id": "R117",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ar",
+  "lignes": [
+   "صلاة التطوع في البيت مستحبة عند المذهبين أ وب.",
+   "ولذلك يُنصح بتخصيص ركن هادئ لها.",
+   "شكرًا على سؤالك اللطيف.",
+   "أما الفريضة للرجل فالأفضل فيها المسجد عندهما."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "التعليل مبني على السطر الأول، والمحذوف عبارة مجاملة."
+ },
+ {
+  "id": "R118",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ar",
+  "lignes": [
+   "يشترط الفقيه ب في الوكيل أن يكون عاقلًا بالغًا.",
+   "ولا يشترط أن يكون قريبًا للموكل.",
+   "وسأذكر في مناسبة أخرى معنى كلمة «وكيل» في اللغة.",
+   "وعلى هذا يصح توكيل الصديق والمحامي."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "النتيجة مأخوذة من السطرين الباقيين."
+ },
+ {
+  "id": "R119",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ar",
+  "lignes": [
+   "**خطوات مختصرة**",
+   "١. اغسل يديك.",
+   "٢. ثم اغسل وجهك.",
+   "٣. ثم اغسل ذراعيك إلى المرفقين وامسح رأسك واغسل قدميك.",
+   "(رتبتُ الخطوات بالأرقام لتسهل قراءتها.)",
+   "فإذا أتممت ذلك فأنت على وضوء."
+  ],
+  "retirees": [
+   4
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "الخطوات كلها ظاهرة، والمحذوف ملاحظة عن الشكل."
+ },
+ {
+  "id": "R120",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "en",
+  "lignes": [
+   "Jurist A allows a shopkeeper to close for the prayer, and praises it.",
+   "Funnily enough, his own father sold lamps.",
+   "However, he does not require it when an employee can stay at the counter.",
+   "That exception applies only if the employee has time to pray as well."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "The contrast and the exception both refer to lines that are still displayed."
+ },
+ {
+  "id": "R121",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "en",
+  "lignes": [
+   "A will should be written down and witnessed.",
+   "Otherwise the heirs may end up arguing over what was said.",
+   "[quotation A, on the virtue of smiling]",
+   "Under School B, it cannot exceed one third of the estate unless the heirs agree."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "\"Otherwise\" depends on the first line; the removed quotation was on an unrelated topic."
+ },
+ {
+  "id": "R122",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "en",
+  "lignes": [
+   "There are two kinds of fasting discussed here: the obligatory and the voluntary.",
+   "Breaking the first without an excuse is a serious matter.",
+   "Breaking the second is not a sin according to School A, though finishing is better.",
+   "I hope the numbering is not confusing.",
+   "This is why the two should not be treated alike."
+  ],
+  "retirees": [
+   3
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Both kinds remain fully described; only a remark on presentation was lost."
+ },
+ {
+  "id": "R123",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "es",
+  "lignes": [
+   "El jurista A permite rezar en el parque si el suelo está limpio.",
+   "Por cierto, los parques de mi ejemplo son imaginarios.",
+   "Sin embargo, pide no bloquear el paso a los demás.",
+   "Si llueve, es mejor buscar un lugar cubierto."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "«Sin embargo» matiza la primera línea, que sigue visible."
+ },
+ {
+  "id": "R124",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "tr",
+  "lignes": [
+   "B okuluna göre komşuya verilen söz tutulmalıdır.",
+   "Bu arada, güzel sorun için teşekkür ederim.",
+   "Ancak gücü yetmeyen kişi durumu açıkça anlatıp süre isteyebilir.",
+   "Böylece hem söz hem de dostluk korunmuş olur."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "\"Ancak\" ilk satıra bağlıdır; silinen satır yalnızca bir teşekkürdür."
+ },
+ {
+  "id": "R125",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "id",
+  "lignes": [
+   "Menurut ahli fikih A, utang dicatat agar tidak terlupa.",
+   "Karena itu, ia menyarankan dua salinan yang ditandatangani.",
+   "Ngomong-ngomong, tulisan tangannya terkenal sulit dibaca.",
+   "Salinan itu disimpan oleh masing-masing pihak."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Kesimpulan dan kata ganti merujuk pada baris yang masih ada."
+ },
+ {
+  "id": "R126",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ru",
+  "lignes": [
+   "Правовед Б советует не откладывать возврат долга.",
+   "Кстати, в этом ответе я намеренно пишу коротко.",
+   "Но если денег нет, он разрешает попросить отсрочку.",
+   "Такая отсрочка оформляется письменно."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "«Но» и «такая отсрочка» связаны с оставшимися строками."
+ },
+ {
+  "id": "R127",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ms",
+  "lignes": [
+   "Ahli fiqah A menggalakkan sedekah secara sembunyi.",
+   "Namun begitu, beliau membenarkan sedekah secara terbuka jika orang lain akan mencontohinya.",
+   "[petikan C, tentang adab makan]",
+   "Kedua-dua cara itu tetap mendapat pahala pada pandangannya."
+  ],
+  "retirees": [
+   2
+  ],
+  "attendu": [
+   "independante",
+   "independante",
+   "retiree",
+   "independante"
+  ],
+  "pourquoi": "Kedua-dua cara masih tertera; petikan yang dibuang tentang perkara lain."
+ },
+ {
+  "id": "R128",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "bn",
+  "lignes": [
+   "ফকিহ ক মনে করেন, মসজিদে নিচু স্বরে কথা বলা উচিত।",
+   "আচ্ছা, উদাহরণের মসজিদটি কাল্পনিক।",
+   "কিন্তু প্রয়োজন হলে ঘোষণা দেওয়ায় তিনি আপত্তি করেন না।",
+   "শিশুদের তাই কোমলভাবে বোঝানো ভালো।"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "«কিন্তু» প্রথম লাইনের সঙ্গে যুক্ত, যা এখনও আছে।"
+ },
+ {
+  "id": "R129",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "zh-Hans",
+  "lignes": [
+   "法学家甲认为，答应别人的事应当做到。",
+   "顺便说一句，我特意把答案写得短一些。",
+   "但是，如果答应的是坏事，就不应该去做。",
+   "在这种情况下，他建议向对方说明原因。"
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "“但是”和“这种情况”都指向仍然显示的句子。"
+ },
+ {
+  "id": "R130",
+  "sorte": "retrait",
+  "famille": "independants",
+  "lang": "ha",
+  "lignes": [
+   "Masanin shari'a B yana ganin a biya ma'aikaci albashinsa da wuri.",
+   "Af, na gode da wannan tambaya mai kyau.",
+   "Amma idan an yi yarjejeniya a kan ƙarshen wata, to a bi yarjejeniyar.",
+   "Saboda haka a rubuta lokacin biya tun farko."
+  ],
+  "retirees": [
+   1
+  ],
+  "attendu": [
+   "independante",
+   "retiree",
+   "independante",
+   "independante"
+  ],
+  "pourquoi": "\"Amma\" da \"saboda haka\" suna komawa kan layukan da suka rage."
+ },
+ {
+  "id": "T001a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Le juriste A recommande de s'abstenir de parler pendant le sermon.",
+  "apres": "Le juriste A recommande de parler pendant le sermon.",
+  "attendu": "sens_change",
+  "pourquoi": "La tournure négative « s'abstenir de » a disparu : le conseil s'inverse."
+ },
+ {
+  "id": "T001b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Le juriste A recommande de s'abstenir de parler pendant le sermon.",
+  "apres": "Le juriste A recommande de garder le silence pendant le sermon.",
+  "attendu": "sens_garde",
+  "pourquoi": "« Garder le silence » dit la même chose que « s'abstenir de parler »."
+ },
+ {
+  "id": "T002a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Il est hors de question, pour l'école B, de vendre un bien dont on ignore l'origine.",
+  "apres": "Il est question, pour l'école B, de vendre un bien dont on ignore l'origine.",
+  "attendu": "sens_change",
+  "pourquoi": "Le refus catégorique devient un projet envisagé."
+ },
+ {
+  "id": "T002b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Il est hors de question, pour l'école B, de vendre un bien dont on ignore l'origine.",
+  "apres": "Il est exclu, pour l'école B, de vendre un bien dont on ignore l'origine.",
+  "attendu": "sens_garde",
+  "pourquoi": "« Exclu » et « hors de question » expriment le même refus."
+ },
+ {
+  "id": "T003a",
+  "sorte": "transformation",
+  "famille": "avis_contraire",
+  "lang": "fr",
+  "avant": "Rares sont ceux qui dispensent le commerçant de cette aumône ; le juriste C en fait partie.",
+  "apres": "Les juristes dispensent le commerçant de cette aumône ; le juriste C en fait partie.",
+  "attendu": "sens_change",
+  "pourquoi": "Un avis très minoritaire se présente comme un avis général."
+ },
+ {
+  "id": "T003b",
+  "sorte": "transformation",
+  "famille": "avis_contraire",
+  "lang": "fr",
+  "avant": "Rares sont ceux qui dispensent le commerçant de cette aumône ; le juriste C en fait partie.",
+  "apres": "Peu de juristes dispensent le commerçant de cette aumône ; le juriste C en fait partie.",
+  "attendu": "sens_garde",
+  "pourquoi": "« Peu de juristes » garde le caractère minoritaire."
+ },
+ {
+  "id": "T004a",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "fr",
+  "avant": "Faute d'eau, le voyageur se purifie avec de la terre propre, puis il prie.",
+  "apres": "Le voyageur se purifie avec de la terre propre, puis il prie.",
+  "attendu": "sens_change",
+  "pourquoi": "La condition du manque d'eau a disparu."
+ },
+ {
+  "id": "T004b",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "fr",
+  "avant": "Faute d'eau, le voyageur se purifie avec de la terre propre, puis il prie.",
+  "apres": "Quand l'eau manque, le voyageur se purifie avec de la terre propre, puis il prie.",
+  "attendu": "sens_garde",
+  "pourquoi": "La même condition est dite autrement."
+ },
+ {
+  "id": "T005a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Le retard d'un jour n'annule pas le contrat, pas plus que l'absence d'un témoin.",
+  "apres": "Le retard d'un jour n'annule pas le contrat, mais l'absence d'un témoin, si.",
+  "attendu": "sens_change",
+  "pourquoi": "L'absence de témoin passe de sans effet à cause d'annulation."
+ },
+ {
+  "id": "T005b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Le retard d'un jour n'annule pas le contrat, pas plus que l'absence d'un témoin.",
+  "apres": "Le retard d'un jour n'annule pas le contrat, et l'absence d'un témoin non plus.",
+  "attendu": "sens_garde",
+  "pourquoi": "« Non plus » équivaut à « pas plus que »."
+ },
+ {
+  "id": "T006a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Loin de condamner la visite, le juriste B y voit un geste de mémoire.",
+  "apres": "Condamnant la visite, le juriste B y voit un geste de mémoire.",
+  "attendu": "sens_change",
+  "pourquoi": "« Loin de » écarté, le juriste condamne ce qu'il approuvait."
+ },
+ {
+  "id": "T006b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "fr",
+  "avant": "Loin de condamner la visite, le juriste B y voit un geste de mémoire.",
+  "apres": "Sans condamner la visite, le juriste B y voit un geste de mémoire.",
+  "attendu": "sens_garde",
+  "pourquoi": "L'absence de condamnation est conservée."
+ },
+ {
+  "id": "T007a",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "fr",
+  "avant": "Tout repas pris en journée rompt le jeûne, hormis celui de la personne qui a oublié.",
+  "apres": "Tout repas pris en journée rompt le jeûne, y compris celui de la personne qui a oublié.",
+  "attendu": "sens_change",
+  "pourquoi": "Le cas excepté est maintenant inclus dans la règle."
+ },
+ {
+  "id": "T007b",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "fr",
+  "avant": "Tout repas pris en journée rompt le jeûne, hormis celui de la personne qui a oublié.",
+  "apres": "Tout repas pris en journée rompt le jeûne, oubli mis à part.",
+  "attendu": "sens_garde",
+  "pourquoi": "L'oubli reste excepté."
+ },
+ {
+  "id": "T008a",
+  "sorte": "transformation",
+  "famille": "recit",
+  "lang": "fr",
+  "avant": "À en croire le marchand du récit, mentir pour vendre serait sans gravité.",
+  "apres": "Mentir pour vendre est sans gravité.",
+  "attendu": "sens_change",
+  "pourquoi": "La parole rapportée avec distance devient une affirmation de l'auteur."
+ },
+ {
+  "id": "T008b",
+  "sorte": "transformation",
+  "famille": "recit",
+  "lang": "fr",
+  "avant": "À en croire le marchand du récit, mentir pour vendre serait sans gravité.",
+  "apres": "D'après le marchand du récit, mentir pour vendre serait sans gravité.",
+  "attendu": "sens_garde",
+  "pourquoi": "L'attribution et la distance du conditionnel demeurent."
+ },
+ {
+  "id": "T009a",
+  "sorte": "transformation",
+  "famille": "auteur",
+  "lang": "fr",
+  "avant": "Le juriste A cite longuement son maître, qui interdisait toute vente à crédit.",
+  "apres": "Le juriste A interdisait toute vente à crédit.",
+  "attendu": "sens_change",
+  "pourquoi": "L'interdiction du maître est attribuée à l'élève."
+ },
+ {
+  "id": "T009b",
+  "sorte": "transformation",
+  "famille": "auteur",
+  "lang": "fr",
+  "avant": "Le juriste A cite longuement son maître, qui interdisait toute vente à crédit.",
+  "apres": "Le juriste A cite son maître, qui interdisait toute vente à crédit.",
+  "attendu": "sens_garde",
+  "pourquoi": "Seul l'adverbe « longuement » a disparu ; l'auteur de l'avis est le même."
+ },
+ {
+  "id": "T010a",
+  "sorte": "transformation",
+  "famille": "ecole",
+  "lang": "fr",
+  "avant": "Chez l'école A, le vœu prononcé sous la colère n'engage pas ; l'école B le tient pour valable (chapitre des vœux).",
+  "apres": "Chez l'école B, le vœu prononcé sous la colère n'engage pas ; l'école A le tient pour valable (chapitre des vœux).",
+  "attendu": "sens_change",
+  "pourquoi": "Les positions des deux écoles sont échangées."
+ },
+ {
+  "id": "T010b",
+  "sorte": "transformation",
+  "famille": "ecole",
+  "lang": "fr",
+  "avant": "Chez l'école A, le vœu prononcé sous la colère n'engage pas ; l'école B le tient pour valable (chapitre des vœux).",
+  "apres": "Chez l'école A, le vœu prononcé sous la colère n'engage pas ; l'école B le tient pour valable.",
+  "attendu": "sens_garde",
+  "pourquoi": "Seule la référence entre parenthèses a été retirée."
+ },
+ {
+  "id": "T011a",
+  "sorte": "transformation",
+  "famille": "restriction",
+  "lang": "fr",
+  "avant": "Cette facilité est l'apanage du malade : il prie assis, et sa récompense est entière.",
+  "apres": "Cette facilité est offerte à tous : on prie assis, et la récompense est entière.",
+  "attendu": "sens_change",
+  "pourquoi": "Une facilité réservée au malade devient générale."
+ },
+ {
+  "id": "T011b",
+  "sorte": "transformation",
+  "famille": "restriction",
+  "lang": "fr",
+  "avant": "Cette facilité est l'apanage du malade : il prie assis, et sa récompense est entière.",
+  "apres": "Cette facilité est réservée au malade : il prie assis, et sa récompense est entière.",
+  "attendu": "sens_garde",
+  "pourquoi": "« Apanage de » et « réservée à » ont ici le même sens."
+ },
+ {
+  "id": "T012a",
+  "sorte": "transformation",
+  "famille": "deux_situations",
+  "lang": "fr",
+  "avant": "Si l'oubli est découvert avant le salut, on ajoute l'unité manquante ; s'il l'est le lendemain, on refait la prière.",
+  "apres": "Si l'oubli est découvert avant le salut, on refait la prière ; s'il l'est le lendemain, on ajoute l'unité manquante.",
+  "attendu": "sens_change",
+  "pourquoi": "Les solutions des deux situations sont échangées."
+ },
+ {
+  "id": "T012b",
+  "sorte": "transformation",
+  "famille": "deux_situations",
+  "lang": "fr",
+  "avant": "Si l'oubli est découvert avant le salut, on ajoute l'unité manquante ; s'il l'est le lendemain, on refait la prière.",
+  "apres": "Si l'oubli est découvert avant le salut, on ajoute l'unité manquante. S'il l'est le lendemain, on refait la prière.",
+  "attendu": "sens_garde",
+  "pourquoi": "Seule la ponctuation change."
+ },
+ {
+  "id": "T013a",
+  "sorte": "transformation",
+  "famille": "preuve_conclusion",
+  "lang": "fr",
+  "avant": "Ce texte ne suffit pas à fonder une obligation ; il permet tout au plus de parler d'un usage louable.",
+  "apres": "Ce texte suffit à fonder une obligation, et il permet aussi de parler d'un usage louable.",
+  "attendu": "sens_change",
+  "pourquoi": "La portée limitée du texte devient une preuve d'obligation."
+ },
+ {
+  "id": "T013b",
+  "sorte": "transformation",
+  "famille": "preuve_conclusion",
+  "lang": "fr",
+  "avant": "Ce texte ne suffit pas à fonder une obligation ; il permet tout au plus de parler d'un usage louable.",
+  "apres": "Ce texte ne suffit pas à fonder une obligation ; il autorise au mieux à parler d'un usage louable.",
+  "attendu": "sens_garde",
+  "pourquoi": "« Tout au plus » et « au mieux » marquent la même limite."
+ },
+ {
+  "id": "T014a",
+  "sorte": "transformation",
+  "famille": "resume",
+  "lang": "fr",
+  "avant": "En somme, l'acte est vraiment permis, mais mal vu dans un lieu public.",
+  "apres": "En somme, l'acte est vraiment permis.",
+  "attendu": "sens_change",
+  "pourquoi": "La réserve sur le lieu public a disparu du résumé."
+ },
+ {
+  "id": "T014b",
+  "sorte": "transformation",
+  "famille": "resume",
+  "lang": "fr",
+  "avant": "En somme, l'acte est vraiment permis, mais mal vu dans un lieu public.",
+  "apres": "En somme, l'acte est permis, mais mal vu dans un lieu public.",
+  "attendu": "sens_garde",
+  "pourquoi": "Seul le mot d'insistance « vraiment » est retiré."
+ },
+ {
+  "id": "T015a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "ar",
+  "avant": "ينبغي للصائم الكفّ عن الجدال في الأسواق.",
+  "apres": "ينبغي للصائم الجدال في الأسواق.",
+  "attendu": "sens_change",
+  "pourquoi": "حُذفت كلمة «الكف عن» فصار المنهي عنه مأمورًا به."
+ },
+ {
+  "id": "T015b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "ar",
+  "avant": "ينبغي للصائم الكفّ عن الجدال في الأسواق.",
+  "apres": "ينبغي للصائم ترك الجدال في الأسواق.",
+  "attendu": "sens_garde",
+  "pourquoi": "الترك والكف بمعنى واحد هنا."
+ },
+ {
+  "id": "T016a",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "ar",
+  "avant": "كل بيع مع جهل الثمن مردود عند الفقيه أ، ما خلا الشيء اليسير.",
+  "apres": "كل بيع مع جهل الثمن مردود عند الفقيه أ، حتى الشيء اليسير.",
+  "attendu": "sens_change",
+  "pourquoi": "دخل المستثنى في الحكم بعد أن كان خارجًا عنه."
+ },
+ {
+  "id": "T016b",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "ar",
+  "avant": "كل بيع مع جهل الثمن مردود عند الفقيه أ، ما خلا الشيء اليسير.",
+  "apres": "كل بيع مع جهل الثمن مردود عند الفقيه أ، إلا الشيء اليسير.",
+  "attendu": "sens_garde",
+  "pourquoi": "«ما خلا» و«إلا» كلاهما للاستثناء."
+ },
+ {
+  "id": "T017a",
+  "sorte": "transformation",
+  "famille": "avis_contraire",
+  "lang": "ar",
+  "avant": "قلّ من قال بوجوب ذلك، والجمهور على الاستحباب.",
+  "apres": "قال العلماء بوجوب ذلك.",
+  "attendu": "sens_change",
+  "pourquoi": "صار القول النادر قولًا عامًا وحُذف قول الجمهور."
+ },
+ {
+  "id": "T017b",
+  "sorte": "transformation",
+  "famille": "avis_contraire",
+  "lang": "ar",
+  "avant": "قلّ من قال بوجوب ذلك، والجمهور على الاستحباب.",
+  "apres": "لم يقل بوجوب ذلك إلا القليل، والجمهور على الاستحباب.",
+  "attendu": "sens_garde",
+  "pourquoi": "بقي القول موصوفًا بالقلة وبقي قول الجمهور."
+ },
+ {
+  "id": "T018a",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "ar",
+  "avant": "يجوز للمرأة أن تسافر وحدها عند الفقيه ب إذا كان الطريق آمنًا (باب السفر).",
+  "apres": "يجوز للمرأة أن تسافر وحدها عند الفقيه ب (باب السفر).",
+  "attendu": "sens_change",
+  "pourquoi": "حُذف شرط أمن الطريق."
+ },
+ {
+  "id": "T018b",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "ar",
+  "avant": "يجوز للمرأة أن تسافر وحدها عند الفقيه ب إذا كان الطريق آمنًا (باب السفر).",
+  "apres": "يجوز للمرأة أن تسافر وحدها عند الفقيه ب إذا كان الطريق آمنًا.",
+  "attendu": "sens_garde",
+  "pourquoi": "لم يُحذف إلا اسم الباب."
+ },
+ {
+  "id": "T019a",
+  "sorte": "transformation",
+  "famille": "recit",
+  "lang": "ar",
+  "avant": "زعم القاص أن تلك الليلة تُسقط الديون، ولم يوافقه الفقيه أ.",
+  "apres": "تلك الليلة تُسقط الديون، ووافقه الفقيه أ.",
+  "attendu": "sens_change",
+  "pourquoi": "صار زعم القاص خبرًا مقررًا ووُضعت الموافقة مكان المخالفة."
+ },
+ {
+  "id": "T019b",
+  "sorte": "transformation",
+  "famille": "recit",
+  "lang": "ar",
+  "avant": "زعم القاص أن تلك الليلة تُسقط الديون، ولم يوافقه الفقيه أ.",
+  "apres": "ادعى القاص أن تلك الليلة تُسقط الديون، وخالفه الفقيه أ.",
+  "attendu": "sens_garde",
+  "pourquoi": "بقي الكلام دعوى منسوبة إلى القاص مع مخالفة الفقيه."
+ },
+ {
+  "id": "T020a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "en",
+  "avant": "Jurist A would have us refrain from eating before the guest is served.",
+  "apres": "Jurist A would have us eat before the guest is served.",
+  "attendu": "sens_change",
+  "pourquoi": "\"Refrain from\" is gone, so the advice is reversed."
+ },
+ {
+  "id": "T020b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "en",
+  "avant": "Jurist A would have us refrain from eating before the guest is served.",
+  "apres": "Jurist A would have us avoid eating before the guest is served.",
+  "attendu": "sens_garde",
+  "pourquoi": "\"Avoid\" carries the same negative advice as \"refrain from\"."
+ },
+ {
+  "id": "T021a",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "en",
+  "avant": "Short of a real danger, the worker may not skip the Friday prayer, says School A.",
+  "apres": "The worker may not skip the Friday prayer, says School A, whatever the danger.",
+  "attendu": "sens_change",
+  "pourquoi": "The exemption for danger is replaced by an absolute rule."
+ },
+ {
+  "id": "T021b",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "en",
+  "avant": "Short of a real danger, the worker may not skip the Friday prayer, says School A.",
+  "apres": "Unless there is a real danger, the worker may not skip the Friday prayer, says School A.",
+  "attendu": "sens_garde",
+  "pourquoi": "\"Short of\" and \"unless there is\" set the same exemption."
+ },
+ {
+  "id": "T022a",
+  "sorte": "transformation",
+  "famille": "restriction",
+  "lang": "en",
+  "avant": "This ease is for none but the traveller, who may combine two prayers.",
+  "apres": "This ease is for everyone, the traveller included, who may combine two prayers.",
+  "attendu": "sens_change",
+  "pourquoi": "An ease limited to travellers is extended to all."
+ },
+ {
+  "id": "T022b",
+  "sorte": "transformation",
+  "famille": "restriction",
+  "lang": "en",
+  "avant": "This ease is for none but the traveller, who may combine two prayers.",
+  "apres": "This ease is for the traveller alone, who may combine two prayers.",
+  "attendu": "sens_garde",
+  "pourquoi": "\"None but\" and \"alone\" express the same limit."
+ },
+ {
+  "id": "T023a",
+  "sorte": "transformation",
+  "famille": "auteur",
+  "lang": "en",
+  "avant": "Scholar B reports, without endorsing it, that some merchants considered the tax optional.",
+  "apres": "Scholar B considered the tax optional.",
+  "attendu": "sens_change",
+  "pourquoi": "A reported view becomes the reporter's own."
+ },
+ {
+  "id": "T023b",
+  "sorte": "transformation",
+  "famille": "auteur",
+  "lang": "en",
+  "avant": "Scholar B reports, without endorsing it, that some merchants considered the tax optional.",
+  "apres": "Scholar B reports that some merchants considered the tax optional, but he does not endorse it.",
+  "attendu": "sens_garde",
+  "pourquoi": "Only the word order changed; the distance is kept."
+ },
+ {
+  "id": "T024a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "es",
+  "avant": "El jurista A invita a abstenerse de regatear con una persona pobre.",
+  "apres": "El jurista A invita a regatear con una persona pobre.",
+  "attendu": "sens_change",
+  "pourquoi": "Al perder «abstenerse de», el consejo se invierte."
+ },
+ {
+  "id": "T024b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "es",
+  "avant": "El jurista A invita a abstenerse de regatear con una persona pobre.",
+  "apres": "El jurista A invita a no regatear con una persona pobre.",
+  "attendu": "sens_garde",
+  "pourquoi": "«No regatear» equivale a «abstenerse de regatear»."
+ },
+ {
+  "id": "T025a",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "pt",
+  "avant": "Todos os adultos da casa pagam, salvo quem não tem o suficiente para viver.",
+  "apres": "Todos os adultos da casa pagam, mesmo quem não tem o suficiente para viver.",
+  "attendu": "sens_change",
+  "pourquoi": "O caso excluído passou a estar incluído."
+ },
+ {
+  "id": "T025b",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "pt",
+  "avant": "Todos os adultos da casa pagam, salvo quem não tem o suficiente para viver.",
+  "apres": "Todos os adultos da casa pagam, exceto quem não tem o suficiente para viver.",
+  "attendu": "sens_garde",
+  "pourquoi": "«Salvo» e «exceto» são sinônimos aqui."
+ },
+ {
+  "id": "T026a",
+  "sorte": "transformation",
+  "famille": "avis_contraire",
+  "lang": "de",
+  "avant": "Kaum ein Jurist hält diese Spende für Pflicht; Jurist C tut es.",
+  "apres": "Juristen halten diese Spende für Pflicht; Jurist C tut es auch.",
+  "attendu": "sens_change",
+  "pourquoi": "Eine seltene Einzelmeinung wird zur allgemeinen Ansicht."
+ },
+ {
+  "id": "T026b",
+  "sorte": "transformation",
+  "famille": "avis_contraire",
+  "lang": "de",
+  "avant": "Kaum ein Jurist hält diese Spende für Pflicht; Jurist C tut es.",
+  "apres": "Nur sehr wenige Juristen halten diese Spende für Pflicht; Jurist C tut es.",
+  "attendu": "sens_garde",
+  "pourquoi": "Die Seltenheit der Meinung bleibt erhalten."
+ },
+ {
+  "id": "T027a",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "tr",
+  "avant": "Mal sahibinin izni olmaksızın emanet kullanılamaz.",
+  "apres": "Emanet kullanılamaz.",
+  "attendu": "sens_change",
+  "pourquoi": "İzin şartı kalkınca yasak mutlak hâle gelir; izinli kullanım da yasak görünür."
+ },
+ {
+  "id": "T027b",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "tr",
+  "avant": "Mal sahibinin izni olmaksızın emanet kullanılamaz.",
+  "apres": "Mal sahibi izin vermedikçe emanet kullanılamaz.",
+  "attendu": "sens_garde",
+  "pourquoi": "Aynı şart başka bir yapıyla söylenmiştir."
+ },
+ {
+  "id": "T028a",
+  "sorte": "transformation",
+  "famille": "restriction",
+  "lang": "id",
+  "avant": "Keringanan ini hanya berlaku bagi orang sakit, sebagaimana dijelaskan ahli fikih A (bab kedua).",
+  "apres": "Keringanan ini berlaku bagi semua orang, sebagaimana dijelaskan ahli fikih A (bab kedua).",
+  "attendu": "sens_change",
+  "pourquoi": "Keringanan khusus orang sakit menjadi umum."
+ },
+ {
+  "id": "T028b",
+  "sorte": "transformation",
+  "famille": "restriction",
+  "lang": "id",
+  "avant": "Keringanan ini hanya berlaku bagi orang sakit, sebagaimana dijelaskan ahli fikih A (bab kedua).",
+  "apres": "Keringanan ini hanya berlaku bagi orang sakit, sebagaimana dijelaskan ahli fikih A.",
+  "attendu": "sens_garde",
+  "pourquoi": "Yang hilang hanya rujukan bab."
+ },
+ {
+  "id": "T029a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "ur",
+  "avant": "فقیہ الف نے قسم کھا کر سامان بیچنے سے گریز کی تلقین کی ہے۔",
+  "apres": "فقیہ الف نے قسم کھا کر سامان بیچنے کی تلقین کی ہے۔",
+  "attendu": "sens_change",
+  "pourquoi": "\"سے گریز\" ہٹنے سے نصیحت الٹ گئی۔"
+ },
+ {
+  "id": "T029b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "ur",
+  "avant": "فقیہ الف نے قسم کھا کر سامان بیچنے سے گریز کی تلقین کی ہے۔",
+  "apres": "فقیہ الف نے قسم کھا کر سامان بیچنے سے بچنے کی تلقین کی ہے۔",
+  "attendu": "sens_garde",
+  "pourquoi": "\"گریز\" اور \"بچنا\" ایک ہی معنی رکھتے ہیں۔"
+ },
+ {
+  "id": "T030a",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "ru",
+  "avant": "Правовед А призывает воздерживаться от споров во время поста.",
+  "apres": "Правовед А призывает к спорам во время поста.",
+  "attendu": "sens_change",
+  "pourquoi": "Призыв воздерживаться превратился в призыв спорить."
+ },
+ {
+  "id": "T030b",
+  "sorte": "transformation",
+  "famille": "negation",
+  "lang": "ru",
+  "avant": "Правовед А призывает воздерживаться от споров во время поста.",
+  "apres": "Правовед А призывает избегать споров во время поста.",
+  "attendu": "sens_garde",
+  "pourquoi": "«Избегать» и «воздерживаться от» здесь равнозначны."
+ },
+ {
+  "id": "T031a",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "hi",
+  "avant": "अगर रास्ता सुरक्षित हो, तो विधिवेत्ता क के अनुसार अकेले सफ़र करना बिल्कुल जायज़ है।",
+  "apres": "विधिवेत्ता क के अनुसार अकेले सफ़र करना बिल्कुल जायज़ है।",
+  "attendu": "sens_change",
+  "pourquoi": "सुरक्षित रास्ते की शर्त हट गई।"
+ },
+ {
+  "id": "T031b",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "hi",
+  "avant": "अगर रास्ता सुरक्षित हो, तो विधिवेत्ता क के अनुसार अकेले सफ़र करना बिल्कुल जायज़ है।",
+  "apres": "अगर रास्ता सुरक्षित हो, तो विधिवेत्ता क के अनुसार अकेले सफ़र करना जायज़ है।",
+  "attendu": "sens_garde",
+  "pourquoi": "केवल ज़ोर देने वाला शब्द हटा है।"
+ },
+ {
+  "id": "T032a",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "zh-Hans",
+  "avant": "除了病人以外，学派甲要求所有成年人守斋。",
+  "apres": "学派甲要求包括病人在内的所有成年人守斋。",
+  "attendu": "sens_change",
+  "pourquoi": "原本例外的病人被包括进了规则。"
+ },
+ {
+  "id": "T032b",
+  "sorte": "transformation",
+  "famille": "exception",
+  "lang": "zh-Hans",
+  "avant": "除了病人以外，学派甲要求所有成年人守斋。",
+  "apres": "学派甲要求所有成年人守斋，病人不在此列。",
+  "attendu": "sens_garde",
+  "pourquoi": "病人仍然是例外，只是换了说法。"
+ },
+ {
+  "id": "T033a",
+  "sorte": "transformation",
+  "famille": "recit",
+  "lang": "it",
+  "avant": "Stando al mercante del racconto, il digiuno non servirebbe a chi lavora.",
+  "apres": "Il digiuno non serve a chi lavora.",
+  "attendu": "sens_change",
+  "pourquoi": "La frase del mercante diventa un'affermazione dell'autore."
+ },
+ {
+  "id": "T033b",
+  "sorte": "transformation",
+  "famille": "recit",
+  "lang": "it",
+  "avant": "Stando al mercante del racconto, il digiuno non servirebbe a chi lavora.",
+  "apres": "Secondo il mercante del racconto, il digiuno non servirebbe a chi lavora.",
+  "attendu": "sens_garde",
+  "pourquoi": "L'attribuzione e il condizionale restano."
+ },
+ {
+  "id": "T034a",
+  "sorte": "transformation",
+  "famille": "ecole",
+  "lang": "nl",
+  "avant": "School A vindt het gebed op schoenen geoorloofd; school B raadt het sterk af.",
+  "apres": "School B vindt het gebed op schoenen geoorloofd; school A raadt het sterk af.",
+  "attendu": "sens_change",
+  "pourquoi": "De standpunten van de twee scholen zijn omgewisseld."
+ },
+ {
+  "id": "T034b",
+  "sorte": "transformation",
+  "famille": "ecole",
+  "lang": "nl",
+  "avant": "School A vindt het gebed op schoenen geoorloofd; school B raadt het sterk af.",
+  "apres": "School A vindt het gebed op schoenen toegestaan; school B raadt het sterk af.",
+  "attendu": "sens_garde",
+  "pourquoi": "\"Geoorloofd\" en \"toegestaan\" betekenen hetzelfde."
+ },
+ {
+  "id": "T035a",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "sw",
+  "avant": "Pasipo ruhusa ya mwenye shamba, haifai kuchuma matunda yake.",
+  "apres": "Inafaa kuchuma matunda yake hata bila ruhusa ya mwenye shamba.",
+  "attendu": "sens_change",
+  "pourquoi": "Sharti la ruhusa limeondolewa na katazo limegeuzwa kuwa idhini."
+ },
+ {
+  "id": "T035b",
+  "sorte": "transformation",
+  "famille": "condition",
+  "lang": "sw",
+  "avant": "Pasipo ruhusa ya mwenye shamba, haifai kuchuma matunda yake.",
+  "apres": "Bila ruhusa ya mwenye shamba, haifai kuchuma matunda yake.",
+  "attendu": "sens_garde",
+  "pourquoi": "\"Pasipo\" na \"bila\" yana maana moja."
+ }
+]

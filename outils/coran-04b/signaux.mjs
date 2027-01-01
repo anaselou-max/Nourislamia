@@ -1,0 +1,7 @@
+// node outils/coran-04b/signaux.mjs > signaux.json — place exacte des 74 écarts dans ce que le lecteur affiche. Aucun texte n'est écrit : numéros, positions et empreintes.
+import { readFileSync } from 'node:fs'; import { gunzipSync } from 'node:zlib'; import { createHash } from 'node:crypto'; import { registre, citations } from '../coran-citations/prototype/citations.mjs'; import { textesDe } from '../../livres-donnees.js';
+const L = registre.filter(x => [12, 13, 14].includes(+x.categorie)), R = [], manque = [];
+for (const x of L) { const brut = gunzipSync(readFileSync(new URL('../../assets/livres/' + x.fichier, import.meta.url))).toString(), c = citations(x.fichier, brut).find(c => c.id === x.identifiant); if (!c) { manque.push(x.identifiant); continue; }
+  const t = JSON.parse('"' + c.citation + '"'), B = JSON.parse(brut), S = (Array.isArray(B) ? B : Object.values(B)).flat(0).filter(s => Array.isArray(s) && String(s[0]) === x.repere), debuts = []; for (const s of S) for (const p of textesDe(s)) for (let i = p.indexOf(t); i >= 0; i = p.indexOf(t, i + 1)) debuts.push([...p.slice(0, i)].length);
+  if (!debuts.length) { manque.push(x.identifiant); continue; } R.push({ id: x.identifiant, livre: x.livre, ref: x.repere, debuts: [...new Set(debuts)], long: [...t].length, h: createHash('sha256').update(t).digest('hex').slice(0, 16), v: c.verset.split('–')[0] }); }
+console.error(`${R.length} placés sur ${L.length}`, manque.join(' ')); process.stdout.write(JSON.stringify(R));
