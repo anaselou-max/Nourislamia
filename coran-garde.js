@@ -3,6 +3,8 @@
 // Tout ce qui est écrit ou présenté comme du Coran sans passer par une référence est retiré, même exact : ici, « exact » ne se devine pas.
 // L'écriture simplifiée ci-dessous sert à RECONNAÎTRE un passage. Elle n'est jamais affichée, et ne prouve jamais qu'une voyelle est juste.
 
+import { CITATIONS } from './coran-citations.js';
+
 // ── LES HUIT SORTES DE CONTENU ── (attribut data-contenu à l'écran ; champ « sorte » ici)
 export const SORTES = { coran: 'texte coranique arabe, tiré du corpus protégé', sens: 'traduction du sens, éditeur nommé', tafsir: 'commentaire d’un savant', citation: 'citation du Coran telle que l’écrit un ouvrage', savant: 'parole d’un savant', hadith: 'hadith du recueil contrôlé', question: 'texte écrit par la personne', ia: 'explication écrite par l’IA' };
 
@@ -13,6 +15,29 @@ const MEMES = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ٲ': 'ا', 'ٳ'
 const lie = s => (/[\ufb50-\ufdfc\ufe70-\ufefc]/.test(s) ? s.normalize('NFKC') : s).replace(SANS, '');
 // Sans voyelles, sans hamza, sans lettres d'allongement : le mushaf et l'orthographe courante se rejoignent
 export const squelette = m => lie(m).replace(/[^\u0621-\u064a\u0671-\u06d5]/g, '').replace(/[أإآٱٲٳىیېےکڪہھۃۀةە]/g, c => MEMES[c]).replace(/[اويءؤئ]/g, '').replace(/ل+/g, 'ل');
+
+// ── COPIES FAUTIVES CONNUES ── (CORAN 04D) 87 citations de livres portent une faute de copie démontrée. Reconnues par l'empreinte de trois mots qui ne se lisent que là, avec ou sans voyelles.
+// Les lettres d'allongement comptent ici : « نهاكما » et la même suite sans son alif ne se confondent pas. Une empreinte n'est jamais une preuve religieuse, seulement un repère.
+const nue = m => lie(m).replace(/[^\u0621-\u064a\u0671-\u06d5]/g, '').replace(/\u0640/g, '').replace(/[أإآٱٲٳىیېےکڪہھۃۀةە]/g, (c, i, s) => (c === 'أ' && i && i === s.length - 1 ? 'ء' : MEMES[c]));      // une hamza finale compte : « لهأ » n'est pas « لها »
+export const motsNus = t => [...t.matchAll(MOT)].map(m => nue(m[0])).filter(Boolean);
+export const empreinte = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); } a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909); return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36); };
+// Deux citations aux mêmes mots (at-Tabari, 30:39, deux endroits) gardent chacune leur numéro : seule leur place dans le livre les distingue.
+const FAUTIVES = new Map(); for (const [id, lieu, v, ...E] of CITATIONS) for (const e of E) FAUTIVES.set(e, FAUTIVES.has(e) ? { ...FAUTIVES.get(e), ids: [...FAUTIVES.get(e).ids, id] } : { id, ids: [id], lieu, v });
+/** Les copies fautives connues dans un texte : [{ a, b, id, lieu, v }]. Rien n'est corrigé. */
+export function fautives(t) {
+  const M = [...t.matchAll(MOT)].map(m => ({ n: nue(m[0]), a: m.index, b: m.index + m[0].length })).filter(m => m.n), R = [];
+  for (let i = 0; i + 2 < M.length; i++) for (const n of [3, 4]) { const f = M[i + n - 1], x = f && FAUTIVES.get(empreinte(M.slice(i, i + n).map(m => m.n).join(' '))); if (!x) continue; const d = R.at(-1); if (d && d.id === x.id && M[i].a <= d.b) d.b = Math.max(d.b, f.b); else R.push({ a: M[i].a, b: f.b, ...x }); }
+  return R;
+}
+/** Les mêmes, étendues à la citation entière (jusqu'à ses accolades) : [{ a, b, ids, lieu, v }]. Deux citations qui se touchent restent deux numéros. */
+export function citationsFautives(t) {
+  const R = []; for (const x of fautives(t)) { let { a, b } = x; const g = Math.max(t.lastIndexOf('{', a), t.lastIndexOf('﴿', a)), d = /[}﴾]/.exec(t.slice(b)); if (g >= 0 && d && !/[}﴾]/.test(t.slice(g, a)) && !/[{﴿]/.test(t.slice(b, b + d.index))) { a = g; b += d.index + 1; } const p = R.at(-1); if (p && (a <= p.b || (p.id === x.id && !/[.؟!\n}﴾]/.test(t.slice(p.b, a))))) { p.b = Math.max(p.b, b); p.ids = [...new Set([...p.ids, ...x.ids])]; } else R.push({ ...x, a, b }); }
+  return R;
+}
+/** Pour un texte donné à une IA : la citation laisse la place au repère du verset officiel. Le reste de l'explication est transmis tel quel. */
+export function sansFautives(t) {
+  const R = citationsFautives(t); let r = '', k = 0; for (const x of R) { r += t.slice(k, x.a) + `[citation non transmise, copie fautive : lire [[${x.v}]]]`; k = x.b; } return { texte: r + t.slice(k), ids: [...new Set(R.flatMap(x => x.ids))] };
+}
 
 // ── VOYELLES ── (repris de la phase 4F.2) pour refuser une formule courante écrite avec une voyelle contraire au mushaf
 const VOYELLES = { '\u064e': 'a', '\u064f': 'u', '\u0650': 'i', '\u064b': 'A', '\u064c': 'U', '\u064d': 'I', '\u0652': '0', '\u06e1': '0', '\u0651': 'w', '\u0657': 'A', '\u065e': 'U', '\u0656': 'I', '\u08f0': 'A', '\u08f1': 'U', '\u08f2': 'I' };
@@ -165,6 +190,8 @@ export function creerGarde({ textes, comptes }) {
     for (const m of t.matchAll(/\[\[([^[\]\n]{1,80})\]\]|\[\s*(qur['’]?an\s*:[^[\]\n]{1,40})\]/gi)) { if (/^\s*[hpda]\s*:/i.test(m[1] || '')) { libre.push([m.index, m.index + m[0].length]); continue; } if (reference(m[1] || m[2])) libre.push([m.index, m.index + m[0].length]); else retirer(m.index, m.index + m[0].length, 'reference'); }
     // Une référence écrite dans la phrase, qui n'existe pas
     for (const m of chiffres(t).matchAll(/\((\d{1,3})\s?:\s?(\d{1,3})(?:\s?[-–—]\s?(\d{1,3}))?\)/g)) if (!reference(m[0].slice(1, -1)) && t.length === chiffres(t).length && !permis(m.index, m.index + 1) && ((+m[1] > 23 || +m[2] > 59) || new RegExp(LIVRE, 'iu').test(t))) retirer(m.index, m.index + m[0].length, 'reference');
+    // Une copie fautive connue, même sans guillemets ni annonce
+    for (const x of fautives(t)) if (!permis(x.a, x.b)) retirer(x.a, x.b, 'fautive');
     // Les signes du Coran : ﴿ ﴾, dans un sens ou dans l'autre, et les accolades
     for (let i = 0; i < t.length; i++) { const o = t[i]; if (!'﴿﴾{'.includes(o) || permis(i, i + 1)) continue; let f = t.slice(i + 1).search(o === '{' ? /\}/ : /[﴿﴾]/); const b = f < 0 ? t.length : i + 1 + f + 1, x = t.slice(i + 1, f < 0 ? b : b - 1); if (o === '{' && !arabe(x)) continue; const exact = cadres && o === '﴿' && f >= 0 && cadreExact(x); if (exact) { const e = /^\{[\w-]+\}/.exec(t.slice(b)); libre.push([i, b + (e ? e[0].length : 0)]); } else retirer(i, b, 'cadre'); i = b - 1; }
     // Une parole annoncée comme venant d'Allah ou du Coran
@@ -225,7 +252,7 @@ export function creerGarde({ textes, comptes }) {
   }
   // Un livre donné à l'IA pour lecture : ses citations du Coran qui s'écartent du mushaf sont cachées à l'IA. Le livre montré au lecteur, lui, n'est pas touché.
   function elider(t) {
-    let n = 0; const texte = t.replace(/[{﴿]([^{}﴿﴾]+)[}﴾]/g, (m, x) => { const l = decoupe(x, 0); if (!l.length) return m; const s = l.map(y => y.q).join(''); if (s && plat.includes(s) && !contredite(l, 0, l.length)) return m; if (l.length < 3 && !contredite(l, 0, l.length)) return m; n++; return '[…]'; });
+    const F = sansFautives(t); let n = F.ids.length; const texte = F.texte.replace(/[{﴿]([^{}﴿﴾]+)[}﴾]/g, (m, x) => { const l = decoupe(x, 0); if (!l.length) return m; const s = l.map(y => y.q).join(''); if (s && plat.includes(s) && !contredite(l, 0, l.length)) return m; if (l.length < 3 && !contredite(l, 0, l.length)) return m; n++; return '[…]'; });
     return { texte, n };
   }
   return { reference, passage, analyser, proteger, flux, suivre, elider, cadreExact };

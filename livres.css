@@ -137,3 +137,5 @@
 .lv.nuit .verset-note summary,.lv.nuit .verset-note{color:#9CCBB9}.lv.nuit .verset-note div{color:#E9E3D6}
 /* Un passage que la source coupe : dit là où le texte s'arrête */
 .lv-coupe{margin:12px 0;padding:10px 14px;border:1px solid var(--or);border-radius:12px;font-size:.94rem;line-height:1.55;color:var(--ink)}
+/* Une citation dont la copie numérique s'écarte du mushaf : soulignée finement, dite dessous */
+.lv-copie{text-decoration:underline dotted var(--or) 1.5px;text-underline-offset:.34em}.lv-copie-dit{margin:0 0 1em;padding-inline-start:12px;border-inline-start:2px solid var(--or)}

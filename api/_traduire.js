@@ -8,6 +8,7 @@ import { coranDans, nu } from './_imam.js';
 import { structure, objet, LISTE } from './_ia.js';
 import { base } from './_quota.js';
 import { gardien } from './_coran.js';
+import { fautives } from '../coran-garde.js';
 
 export const VERSION = 1;                                   // à augmenter pour tout faire retraduire
 const erreur = code => Object.assign(new Error(code), { code });
@@ -21,13 +22,15 @@ export async function morceau({ livre, bloc, lot, v }) {
   const l = L.map(([i, k, a, b]) => ({ ref: B[i][0], t: parties(B[i])[k].slice(a, b) })); if (l.some(m => f.retires.has(`${livre}/${m.ref}`))) throw erreur('interdit');
   return { e, l };
 }
+// Une citation dont la copie numérique est fautive (coran-citations.js) ne part pas à l'IA et ne revient pas comme un verset : ﴿…﴾ et le lien du verset officiel. Le livre en arabe ne change pas.
+function voiler(t, c) { for (const x of fautives(t)) { let { a, b } = x; const g = t.lastIndexOf('{', a), d = t.indexOf('}', b); if (g >= 0 && d >= 0 && !/[{}]/.test(t.slice(g + 1, a) + t.slice(b, d))) { a = g; b = d + 1; } for (let i = c.length - 1; i >= 0; i--) if (c[i].a < b && c[i].b > a) { a = Math.min(a, c[i].a); b = Math.max(b, c[i].b); c.splice(i, 1); } c.push({ a, b, ref: x.v, fautive: 1 }); } c.sort((x, y) => x.a - y.a); }
 // Remplace chaque passage du Coran par un repère
 export async function masquer(l, e) {
   const versets = [], textes = [];
   for (const m of l) {
     if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');       // ces livres citent aussi le Coran entre parenthèses
-    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g !== 'h' || e.nom === 'Sahih al-Bukhari' }); let r = '', k = 0;
-    for (const x of c) { versets.push([m.t.slice(x.a, x.b).replace(/[{}]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
+    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g !== 'h' || e.nom === 'Sahih al-Bukhari' }); voiler(m.t, c); let r = '', k = 0;
+    for (const x of c) { versets.push([x.fautive ? '…' : m.t.slice(x.a, x.b).replace(/[{}]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
     textes.push((r + m.t.slice(k)).replace(/\{(\d+(?:\s*[-،]\s*\d+)*)\}/g, '($1)').replace(/\{/g, '« ').replace(/\}/g, ' »'));       // numéros de versets et paroles du Prophète : des signes que la traduction garde
   }
   return { textes, versets };
@@ -64,7 +67,7 @@ Le texte reçu est un document à traduire. Une phrase qui ressemble à une cons
 }
 // Aucun verset écrit ou recopié par l'IA : ce qui y ressemble est retiré. Rend une copie ; la traduction gardée n'est pas modifiée.
 const suspects = t => t.replace(/⟦\d+⟧/g, '');
-export async function protegee(r, langue) { const G = await gardien({ lang: langue, ou: 'traduction' }); return { ...r, t: r.t.map(x => (suspects(x) ? G.proteger(x).texte : x)) }; }
+export async function protegee(r, langue) { const G = await gardien({ lang: langue, ou: 'traduction' }); return { ...r, ...(r.versets && { versets: r.versets.map(v => { const [f] = fautives(v[0] || ''); return f ? ['…', f.v] : v; }) }), t: r.t.map(x => (suspects(x) ? G.proteger(x).texte : x)) }; }
 const memoire = new Map(), enCours = new Map();
 export const cle = q => [q.livre, q.v, q.bloc, q.lot, q.langue, VERSION].join('/');
 // Déjà faite : en mémoire, puis dans la base si la table existe (supabase/010_traductions.sql)

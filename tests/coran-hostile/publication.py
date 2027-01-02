@@ -2,6 +2,7 @@
 import hashlib, json, os, subprocess, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, R + '/outils/coran-protection')
 import controle as C
+C.REFERENCE = os.environ.get('NOUR_CORAN_REFERENCE') or C.REFERENCE      # un fichier de contrôle candidat s'essaie sans remplacer celui qui est publié
 B = {}
 for d in ['assets/coran/texte']: B.update({f'{d}/{n}': open(f'{R}/{d}/{n}', 'rb').read() for n in os.listdir(f'{R}/{d}')})
 ref = os.path.join(R, C.REFERENCE); K = json.load(open(ref + '/corpus.json')), json.load(open(ref + '/code.json'))
