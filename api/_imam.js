@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { N, lire } from './_langues.js';
 import { TOUTES, INVOCATIONS, RYTHMES, VERSETS_FIXES, REF_VERSET, REF_HADITH, cle, citations, duree } from '../imam-document.js';
 import { corpus, gardien } from './_coran.js';
+import { fautives } from '../coran-garde.js';
 import { jugements, reserve, statut } from '../attributions-hadith.js';
 
 // ── ÉCRITURE ARABE ── pour chercher et comparer seulement ; le texte montré reste celui de la source
@@ -161,7 +162,9 @@ export async function controler(p, refs, u) {
   }
   // La protection commune : signes du Coran, verset annoncé, même court, mot ou voyelle changés, référence qui n'existe pas
   const garde = (await gardien({ lang: p.lang })).suivre(), connu = b => l.some(x => x.gravite === 'bloquer' && x.extrait === b.slice(0, 240));
-  for (const s of TOUTES) for (const b of p.corps[s]) { const x = b.k === 'texte' ? b.x : b.k === 'h' ? b.sens : ''; if (b.k !== 'texte') garde.oublier(); for (const t of (x || '').split('\n')) { const m = garde.ligne(t).motifs; if (m.some(y => ['cadre', 'annoncee', 'proche', 'coupee', 'corpus', 'fautive'].includes(y)) && !connu(x)) dit('coranLibre', 'bloquer', s, x); else if (m.includes('reference')) dit('referenceLibre', 'verifier', s, x); } if (b.k !== 'texte') garde.oublier(); }
+  for (const s of TOUTES) for (const b of p.corps[s]) { const x = b.k === 'texte' ? b.x : b.k === 'h' ? b.sens : ''; if (b.k !== 'texte') garde.oublier(); for (const t of (x || '').split('\n')) { const m = garde.ligne(t).motifs; if (m.some(y => ['cadre', 'annoncee', 'proche', 'coupee', 'corpus', 'fautive'].includes(y)) && !connu(x)) dit('coranLibre', 'bloquer', s, x); else if (fautives(t).length && !l.some(y => y.code === 'coranLibre' && y.gravite === 'bloquer' && y.extrait === x.slice(0, 240))) dit('coranLibre', 'bloquer', s, x); else if (m.includes('reference')) dit('referenceLibre', 'verifier', s, x); } if (b.k !== 'texte') garde.oublier(); }
+  // Une des 87 copies fautives ne se garde jamais : ni sous une parole déjà signalée (ci-dessus), ni dans le titre
+  if (fautives(p.titre).length) dit('coranLibre', 'bloquer', '', p.titre);
   // Un verset coupé en petites lignes : les paragraphes voisins sont relus ensemble, d'une partie à l'autre aussi
   let suite = []; const deja = new Set(l.filter(x => x.gravite === 'bloquer').map(x => x.partie + x.extrait));
   for (const s of TOUTES) for (const b of p.corps[s]) {

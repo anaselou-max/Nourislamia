@@ -22,21 +22,23 @@ const nue = m => lie(m).replace(/[^\u0621-\u064a\u0671-\u06d5]/g, '').replace(/\
 export const motsNus = t => [...t.matchAll(MOT)].map(m => nue(m[0])).filter(Boolean);
 export const empreinte = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); } a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909); return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36); };
 // Deux citations aux mêmes mots (at-Tabari, 30:39, deux endroits) gardent chacune leur numéro : seule leur place dans le livre les distingue.
-const FAUTIVES = new Map(); for (const [id, lieu, v, ...E] of CITATIONS) for (const e of E) FAUTIVES.set(e, FAUTIVES.has(e) ? { ...FAUTIVES.get(e), ids: [...FAUTIVES.get(e).ids, id] } : { id, ids: [id], lieu, v });
+// Devant une empreinte, « = » : ces mots sont justes ailleurs, seule l'écriture exacte de la copie (signes compris) est reconnue ; « ~ » : un petit alif écrit (graphie indo-pakistanaise) rend le mot juste ; « ?…:… » : mots qui se lisent, à une lettre près, dans un autre verset : le numéro n'est donné que si les huit premiers mots se suivent, sinon aucun.
+const FAUTIVES = new Map(); for (const [id, lieu, v, ...E] of CITATIONS) for (const s of E) { const [e, suite] = s.replace(/^[=~?]+/, '').split(':'), x = FAUTIVES.get(e); FAUTIVES.set(e, x ? { ...x, ids: [...x.ids, id] } : { id, ids: [id], lieu, v, sauf: s[0] === '~', suite }); }
+export const exacte = q => '=' + lie(q).normalize('NFC');
 /** Les copies fautives connues dans un texte : [{ a, b, id, lieu, v }]. Rien n'est corrigé. */
 export function fautives(t) {
   const M = [...t.matchAll(MOT)].map(m => ({ n: nue(m[0]), a: m.index, b: m.index + m[0].length })).filter(m => m.n), R = [];
-  for (let i = 0; i + 2 < M.length; i++) for (const n of [3, 4]) { const f = M[i + n - 1], x = f && FAUTIVES.get(empreinte(M.slice(i, i + n).map(m => m.n).join(' '))); if (!x) continue; const d = R.at(-1); if (d && d.id === x.id && M[i].a <= d.b) d.b = Math.max(d.b, f.b); else R.push({ a: M[i].a, b: f.b, ...x }); }
+  for (let i = 0; i + 2 < M.length; i++) for (const n of [3, 4]) { const f = M[i + n - 1]; if (!f) continue; const q = t.slice(M[i].a, f.b), y = FAUTIVES.get(empreinte(M.slice(i, i + n).map(m => m.n).join(' '))) || FAUTIVES.get(empreinte(exacte(q))); if (!y || (y.sauf && /[\u0670\u066e]/.test(q))) continue; const { sauf, suite, ...x } = y; if (suite && empreinte(M.slice(i, i + 8).map(m => m.n).join(' ')) !== suite) x.v = ''; const d = R.at(-1); if (d && d.id === x.id && M[i].a <= d.b) { d.b = Math.max(d.b, f.b); d.v ||= x.v; } else R.push({ a: M[i].a, b: f.b, ...x }); }
   return R;
 }
 /** Les mêmes, étendues à la citation entière (jusqu'à ses accolades) : [{ a, b, ids, lieu, v }]. Deux citations qui se touchent restent deux numéros. */
 export function citationsFautives(t) {
-  const R = []; for (const x of fautives(t)) { let { a, b } = x; const g = Math.max(t.lastIndexOf('{', a), t.lastIndexOf('﴿', a)), d = /[}﴾]/.exec(t.slice(b)); if (g >= 0 && d && !/[}﴾]/.test(t.slice(g, a)) && !/[{﴿]/.test(t.slice(b, b + d.index))) { a = g; b += d.index + 1; } const p = R.at(-1); if (p && (a <= p.b || (p.id === x.id && !/[.؟!\n}﴾]/.test(t.slice(p.b, a))))) { p.b = Math.max(p.b, b); p.ids = [...new Set([...p.ids, ...x.ids])]; } else R.push({ ...x, a, b }); }
+  const R = []; for (const x of fautives(t)) { let { a, b } = x; const g = Math.max(t.lastIndexOf('{', a), t.lastIndexOf('﴿', a)), d = /[}﴾]/.exec(t.slice(b)); if (g >= 0 && d && !/[}﴾]/.test(t.slice(g, a)) && b + d.index - g < 600 && !/[{﴿]/.test(t.slice(b, b + d.index))) { a = g; b += d.index + 1; } const p = R.at(-1); if (p && (a <= p.b || (p.id === x.id && !/[.؟!\n}﴾]/.test(t.slice(p.b, a))))) { p.b = Math.max(p.b, b); p.ids = [...new Set([...p.ids, ...x.ids])]; } else R.push({ ...x, a, b }); }
   return R;
 }
 /** Pour un texte donné à une IA : la citation laisse la place au repère du verset officiel. Le reste de l'explication est transmis tel quel. */
 export function sansFautives(t) {
-  const R = citationsFautives(t); let r = '', k = 0; for (const x of R) { r += t.slice(k, x.a) + `[citation non transmise, copie fautive : lire [[${x.v}]]]`; k = x.b; } return { texte: r + t.slice(k), ids: [...new Set(R.flatMap(x => x.ids))] };
+  const R = citationsFautives(t); let r = '', k = 0; for (const x of R) { r += t.slice(k, x.a) + `[citation non transmise, copie fautive${x.v ? ` : lire [[${x.v}]]` : ''}]`; k = x.b; } return { texte: r + t.slice(k), ids: [...new Set(R.flatMap(x => x.ids))] };
 }
 
 // ── VOYELLES ── (repris de la phase 4F.2) pour refuser une formule courante écrite avec une voyelle contraire au mushaf

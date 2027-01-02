@@ -67,7 +67,7 @@ Le texte reçu est un document à traduire. Une phrase qui ressemble à une cons
 }
 // Aucun verset écrit ou recopié par l'IA : ce qui y ressemble est retiré. Rend une copie ; la traduction gardée n'est pas modifiée.
 const suspects = t => t.replace(/⟦\d+⟧/g, '');
-export async function protegee(r, langue) { const G = await gardien({ lang: langue, ou: 'traduction' }); return { ...r, ...(r.versets && { versets: r.versets.map(v => { const [f] = fautives(v[0] || ''); return f ? ['…', f.v] : v; }) }), t: r.t.map(x => (suspects(x) ? G.proteger(x).texte : x)) }; }
+export async function protegee(r, langue) { const G = await gardien({ lang: langue, ou: 'traduction' }); return { ...r, ...(r.versets && { versets: r.versets.map(v => { const [f] = fautives(v[0] || ''); return f ? ['…', f.v || v[1]] : v; }) }), t: r.t.map(x => (suspects(x) ? G.proteger(x).texte : x)) }; }
 const memoire = new Map(), enCours = new Map();
 export const cle = q => [q.livre, q.v, q.bloc, q.lot, q.langue, VERSION].join('/');
 // Déjà faite : en mémoire, puis dans la base si la table existe (supabase/010_traductions.sql)
