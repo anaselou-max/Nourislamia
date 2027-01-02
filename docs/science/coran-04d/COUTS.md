@@ -1,3 +1,7 @@
+# Coûts
+
+Tarif : 2 $ le million de jetons lus, 10 $ le million écrits. **Mesuré** = payé lors d'un ancien essai. **Calculé** = tailles réelles × tarif, jamais payé.
+
 | Architecture | Appels | Entrée / sortie (jetons) | Coût bas / moyen / haut | Durée (s) | Nature | Ce qui manque |
 |---|---|---|---|---|---|---|
 | A. Version publiée | 2 | 9 700 / 2 900 | 0,0155 / **0,0487** / 0,1225 $ | 15 à 40 (estimé) | calculé | plan pauvre, aucun contrôle du raisonnement, rien ne prévient quand une phrase retirée change le sens |
@@ -7,6 +11,13 @@
 | D. 4F.2 + liens | 4 à 7 | 75 300 / 10 400 | 0,136 / **0,295** / 0,545 $ | 50 à 135 | calculé | comme B ; les liens rendent une partie de la relecture inutile, non prouvé |
 | E. 4F.2 + auditeur 4E | 6 à 10 | 112 000 / 24 000 | 0,23 / **0,51** / 0,85 $ | 70 à 165 | mesuré puis projeté | hors de prix ; 5 passages trompeurs sur 44 non vus par l’auditeur |
 | F. C+ et auditeur si besoin (6 %) | 2 à 5 | 14 300 / 4 400 | 0,024 / **0,073** / 0,345 $ | + 3 ; + 25 si audité | calculé | la règle qui décide « cas complexe » n’a pas d’essai réel |
+
+- Ce qui coûte, mesuré autrefois : plan 0,015 $ ; vérificateur et réécriture, environ la moitié d'une réponse du moteur 4F.2 ; auditeur 4E 0,22 $ par question, projeté.
+- **Gratuit dans toutes les architectures** : recherche dans le Coran, les hadiths, les tafsirs, les livres de fiqh, et tous les contrôles 04D (moins de 3 ms). Le fiqh comparé coûte par la longueur des textes lus, pas par un appel de plus.
+- À fonctions égales (plan riche, liens, contrôles gratuits) : **environ 0,06 $**, contre 0,29 à 0,39 $ pour les anciens moteurs. Ce n'est **pas** la même chose : le vérificateur et l'auditeur n'y sont pas, et leur perte n'est pas mesurée.
+- La règle « 6 % de cas complexes » vient d'un essai sur 100 questions ; la vraie part est inconnue.
+
+## Facture par mois
 
 | Personnes | Questions par mois | A | B | C | C+ | D | E | F |
 |---|---|---|---|---|---|---|---|---|
@@ -25,3 +36,5 @@
 | 100 000 | 10 | 48 700 $ | 290 000 $ | 52 700 $ | 60 000 $ | 295 000 $ | 510 000 $ | 73 000 $ |
 | 100 000 | 20 | 97 400 $ | 580 000 $ | 105 400 $ | 120 000 $ | 590 000 $ | 1 020 000 $ | 146 000 $ |
 | 100 000 | 40 | 194 800 $ | 1 160 000 $ | 210 800 $ | 240 000 $ | 1 180 000 $ | 2 040 000 $ | 292 000 $ |
+
+Chiffres calculés sur le coût moyen, sans hébergement, PDF ni email. Le fort écart entre bas et haut (×8) rend ces totaux indicatifs.
