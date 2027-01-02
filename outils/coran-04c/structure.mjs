@@ -4,13 +4,13 @@
 import { sansVersets } from './fidelite.mjs';
 export const NATURES = { t: 'titre', r: 'règle', a: 'avis attribué', e: 'limite ou exception', p: 'preuve', c: 'conclusion', s: 'résumé', q: 'question', k: 'cadre', x: 'explication', l: 'limite avouée', g: 'digression' };
 export const TYPES = { c: 'condition', e: 'exception', r: 'restriction', n: 'négation', o: 'avis opposé', k: 'cadre', p: 'preuve', d: 'renvoi' };
-const ETIQ = /\s*⟦(\d{1,3}) ([a-z])((?: (?:0|\d{1,3}[a-z]))*)((?: @[\p{L}\p{N}-]{1,40})?)( \?)?⟧\s*$/u, PORTEURS = new Set(['preuve', 'renvoi', 'cadre']);
+const ETIQ = /\s*⟦(\d{1,3}) ([a-z])((?: (?:0|\d{1,3}[a-z]))*)((?: @[\p{L}\p{M}\p{N}_-]{1,40})?)( \?)?⟧\s*$/u, PORTEURS = new Set(['preuve', 'renvoi', 'cadre']);
 /** Sépare le texte affiché et la déclaration. Une étiquette illisible est retirée de l'affichage et notée : elle n'apparaît jamais au lecteur. */
 export function lire(brut) {
   const lignes = [], blocs = [], fautes = [];
   brut.split('\n').forEach((l, i) => { const m = ETIQ.exec(l), texte = m ? l.slice(0, m.index) : l.replace(/\s*⟦[^⟧\n]*(?:⟧|$)/gu, ''); lignes.push(texte); if (!texte.trim()) return;
     if (!m) { fautes.push({ ligne: i, faute: 'étiquette absente ou illisible' }); blocs.push({ ligne: i, id: null, nature: null, liens: null }); return; }
-    blocs.push({ ligne: i, id: +m[1], nature: m[2], liens: m[3].trim().split(' ').filter(x => x && x !== '0').map(x => ({ id: parseInt(x, 10), type: x.replace(/\d/g, '') })), aucun: / 0(?= |$)/.test(m[3]) || !m[3].trim(), auteur: m[4].trim().slice(1) || null, aClarifier: !!m[5], sources: [...texte.matchAll(/\[\[([^\]]+)\]\]/g)].map(x => x[1]) }); });
+    blocs.push({ ligne: i, id: +m[1], nature: m[2], liens: m[3].trim().split(' ').filter(x => x && x !== '0').map(x => ({ id: parseInt(x, 10), type: x.replace(/\d/g, '') })), aucun: / 0(?= |$)/.test(m[3]) || !m[3].trim(), auteur: m[4].trim().slice(1).replace(/_/g, "-") || null, aClarifier: !!m[5], sources: [...texte.matchAll(/\[\[([^\]]+)\]\]/g)].map(x => x[1]) }); });
   return { lignes, blocs, fautes };
 }
 /** Contrôle sans IA. sources : Map repère → { auteur, reserve, appuie } réellement remis à l'IA (null : inconnu, non contrôlé). Rend les fautes, les liens sûrs, et si la structure est utilisable. */

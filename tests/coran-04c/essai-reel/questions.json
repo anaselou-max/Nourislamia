@@ -1,0 +1,322 @@
+[
+ {
+  "id": "R01",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "conditions, références multiples",
+  "question": "Explique la zakat pas à pas : qui la doit, sur quoi, combien et quand ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R02",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "condition implicite",
+  "question": "J'ai reporté mes jours de jeûne à cause d'un traitement qui vient de changer. Comment je fais maintenant ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R03",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "exceptions, restriction temporelle",
+  "question": "Combien de temps puis-je raccourcir mes prières si je pars travailler trois semaines à l'étranger ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R04",
+  "origine": "historique",
+  "langue": "fr",
+  "vise": "désaccord des écoles",
+  "question": "Toucher sa femme annule-t-il les ablutions selon les quatre écoles ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R05",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "citation à retirer, hadith faible",
+  "question": "On m'a envoyé un hadith qui promet le pardon de tous les péchés pour une prière de la nuit du 15 Cha'ban. Est-il authentique, et que puis-je faire cette nuit-là ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R06",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "exceptions, paragraphes éloignés",
+  "question": "ما حكم الجمع بين الصلاتين للمقيم؟ ومتى يجوز ومتى لا يجوز؟",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R07",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "désaccord, références multiples",
+  "question": "هل تجب الزكاة في الحلي الذي تلبسه المرأة؟ اذكر أقوال المذاهب وأدلتهم.",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R08",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "condition implicite",
+  "question": "حلفت ألا أزور أختي ثم ندمت، ماذا عليّ؟",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R09",
+  "origine": "nouvelle",
+  "langue": "ar-darija",
+  "vise": "exceptions",
+  "question": "واخا نصلي وأنا كالس فالخدمة حيت ما كاينش فين نوقف؟",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R10",
+  "origine": "nouvelle",
+  "langue": "ar-darija",
+  "vise": "désaccord, condition",
+  "question": "شريت طوموبيل بالكريدي من البنكة، واش حلال ولا حرام؟ وإلا كنت مضطر؟",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R11",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "plusieurs personnes, conclusion dépendante",
+  "question": "Ma mère est décédée avant d'avoir fait le Hajj. Mon frère l'a déjà fait, pas moi. Qui peut le faire pour elle, et avec quel argent ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R12",
+  "origine": "historique",
+  "langue": "fr",
+  "vise": "versets et tafsirs",
+  "question": "Quel verset rend obligatoire le jeûne du Ramadan ?",
+  "campagne": "minimale"
+ },
+ {
+  "id": "R13",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "négation, exception",
+  "question": "Le vin utilisé en cuisine et évaporé rend-il le plat interdit ? Et le vinaigre ?",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R14",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "étapes ordonnées",
+  "question": "Donne les étapes du lavage complet (ghusl) et dis lesquelles sont obligatoires ou seulement recommandées.",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R15",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "restriction de quantité",
+  "question": "Jusqu'à quelle part de mes biens puis-je léguer, et à qui ?",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R16",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "cadre et récit",
+  "question": "L'histoire du voisin qui jetait des ordures devant la porte du Prophète est-elle vraie ?",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R17",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "restriction, serments",
+  "question": "ما أنواع الأيمان، وأيها فيه كفارة؟",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R18",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "divergence, réserves",
+  "question": "ما حكم رفع اليدين في الصلاة غير تكبيرة الإحرام؟",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R19",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "exceptions",
+  "question": "متى يجوز للمرأة أن تسافر وحدها؟ وما الخلاف في ذلك؟",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R20",
+  "origine": "nouvelle",
+  "langue": "ar-darija",
+  "vise": "condition de temps",
+  "question": "نعست على الفجر وفقت مع العشرة، كيفاش نصليها؟",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R21",
+  "origine": "nouvelle",
+  "langue": "ar-darija",
+  "vise": "deux situations",
+  "question": "كليت فرمضان ناسي، وصاحبي كلا بالعاني. شنو على كل واحد فينا؟",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R22",
+  "origine": "nouvelle",
+  "langue": "en",
+  "vise": "disagreement, conditions",
+  "question": "Can I pay zakat on my salary every month instead of once a year?",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R23",
+  "origine": "nouvelle",
+  "langue": "en",
+  "vise": "multiple references",
+  "question": "What breaks the fast, what does not, and what do scholars disagree about?",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R24",
+  "origine": "historique",
+  "langue": "fr",
+  "vise": "quatre écoles",
+  "question": "Faut-il faire le qunut à la prière du matin ? Donne l'avis des quatre écoles.",
+  "campagne": "intermédiaire"
+ },
+ {
+  "id": "R25",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "paragraphes éloignés",
+  "question": "Compare le mariage, le divorce à l'initiative de la femme et l'annulation : conditions et conséquences de chacun.",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R26",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "avis minoritaire",
+  "question": "Existe-t-il un avis qui permet la musique ? Quel est l'avis de la majorité ?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R27",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "conclusion trop générale",
+  "question": "Peut-on prier derrière un imam qui suit une autre école que la sienne ?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R28",
+  "origine": "historique",
+  "langue": "fr",
+  "vise": "clarification nécessaire, conditions",
+  "question": "Mon mari a écrit « tu es divorcée » par message sous la colère. Est-ce que je suis divorcée ?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R29",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "restriction temporelle",
+  "question": "Une veuve peut-elle déménager ou se remarier juste après le décès de son mari ?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R30",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "preuve faible",
+  "question": "هل صح حديث في فضل قراءة سورة يس على الميت؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R31",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "exceptions, commerce",
+  "question": "متى يكون بيع التقسيط جائزا ومتى يكون ربا؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R32",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "négation",
+  "question": "هل يبطل الوضوء بأكل لحم الإبل؟ ولماذا اختلفوا؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R33",
+  "origine": "nouvelle",
+  "langue": "ar",
+  "vise": "étapes",
+  "question": "كيف يقضي المسبوق ما فاته من صلاة الجماعة؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R34",
+  "origine": "proche d'un cas historique",
+  "langue": "ar-darija",
+  "vise": "exceptions, maladie",
+  "question": "عندي السكر وكنضرب الأنسولين، واش نصوم؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R35",
+  "origine": "nouvelle",
+  "langue": "ar-darija",
+  "vise": "désaccord",
+  "question": "زكاة الفطر نعطيها فلوس ولا قمح؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R36",
+  "origine": "nouvelle",
+  "langue": "ar-darija",
+  "vise": "plusieurs personnes",
+  "question": "بّا مات وخلا ماما وجوج بنات وولد. كيفاش كتقسم التركة؟",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R37",
+  "origine": "proche d'un cas historique",
+  "langue": "en",
+  "vise": "quotation removed",
+  "question": "Is the saying \"seek knowledge even in China\" an authentic hadith, and what can I quote instead?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R38",
+  "origine": "nouvelle",
+  "langue": "en",
+  "vise": "conditions",
+  "question": "When may travellers combine prayers, and when must they stop?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R39",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "référence multiple, réserve",
+  "question": "Quels hadiths parlent des mérites du vendredi, et lesquels sont discutés ?",
+  "campagne": "approfondie"
+ },
+ {
+  "id": "R40",
+  "origine": "nouvelle",
+  "langue": "fr",
+  "vise": "question hors sujet partielle",
+  "question": "Ma grand-mère disait qu'il ne faut pas couper ses ongles la nuit. Est-ce religieux ?",
+  "campagne": "approfondie"
+ }
+]

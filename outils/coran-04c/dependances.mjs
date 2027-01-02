@@ -2,7 +2,7 @@
 // Liens lus dans le texte (04B, compétences 02 et 03), liens de voisinage, et, s'ils existent, liens déclarés par l'IA qui écrit.
 import { graphe as graphe04b } from '../coran-04b/graphe.mjs'; import { situer } from './situations.mjs'; import { plan } from './logique.mjs'; import { portee } from './portee.mjs';
 const MOUS = new Set(['renvoi', 'opposition', 'limite', 'reprise', 'suite']);      // un mot comme « cependant » peut répondre à une phrase encore affichée
-export function liens(lignes, lang = 'fr', { sans = [] } = {}) {
+export function liens(lignes, lang = 'fr', { sans = [], large = false } = {}) {
   const S = situer(lignes), non = k => sans.includes(k), { ordre: I, R } = S, G = graphe04b(lignes, lang).liens.map(x => ({ ...x, par: '04B' })), L = [];
   if (non('01')) for (const i of I) R[i].digression = false;
   for (const x of G) { if (R[x.vers].digression && !R[x.vers].titre) continue; const y = { ...x };
@@ -14,6 +14,8 @@ export function liens(lignes, lang = 'fr', { sans = [] } = {}) {
   if (!non('02')) L.push(...plan(lignes, S)); if (!non('03')) L.push(...portee(lignes, S, lang));
   // Voisinage : une phrase se lit dans le cadre posé par la précédente, même sans mot de liaison. On avertit, on ne supprime jamais pour cela.
   if (!non('04')) for (const i of I) { const a = R[i].avant; if (a !== null && !R[i].titre && !R[a].digression && !R[i].digression && !(R[i].liste && R[a].liste) && !(R[i].tableau && R[a].tableau)) L.push({ de: i, vers: a, type: 'voisinage', force: 'probable', raison: 'se lisait à la suite du passage retiré', par: '04' }); }
+  // « large » : la ligne retirée pouvait aussi limiter, sans le dire, la phrase d'avant. Beaucoup de fausses alertes : utile surtout quand une déclaration peut lever le doute.
+  if (large) for (const i of I) { const a = R[i].avant; if (a !== null && !R[i].titre && !R[a].titre && !R[a].digression && !R[i].digression && !(R[i].liste && R[a].liste) && !(R[i].tableau && R[a].tableau)) L.push({ de: a, vers: i, type: 'voisinage avant', force: 'probable', raison: 'la phrase suivante, retirée, la limitait peut-être', par: '04' }); }
   return { S, L };
 }
 /** Retire des lignes, puis suit les liens. Une certitude suspend ; une probabilité avertit ; un avertissement ne se propage pas. */

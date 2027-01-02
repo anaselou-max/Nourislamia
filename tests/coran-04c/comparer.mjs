@@ -1,6 +1,6 @@
 // node tests/coran-04c/comparer.mjs <lot.json> [etiquettes.json] — les six architectures, et les trois qualités de liens déclarés.
-import { readFileSync, existsSync } from 'node:fs'; import { aplatir, compter, ARCHI } from './mesurer.mjs'; import { consolider } from '../../outils/coran-04c/consolider.mjs'; import { parfaite, declaree, abimee } from './declarations.mjs';
-const X = aplatir(JSON.parse(readFileSync(process.argv[2]))), T = process.argv[3] && existsSync(process.argv[3]) && JSON.parse(readFileSync(process.argv[3])), R = { 'A publiée': ARCHI.A, 'B 04B': ARCHI.B, 'C règles': ARCHI.C };
+import { readFileSync, existsSync } from 'node:fs'; import { aplatir, compter, ARCHI } from './mesurer.mjs'; import { consolider } from '../../outils/coran-04c/consolider.mjs'; import { regles } from '../../outils/coran-04c/dependances.mjs'; import { parfaite, declaree, abimee } from './declarations.mjs';
+const X = aplatir(JSON.parse(readFileSync(process.argv[2]))), T = process.argv[3] && existsSync(process.argv[3]) && JSON.parse(readFileSync(process.argv[3])), R = { 'A publiée': ARCHI.A, 'B 04B': ARCHI.B, 'C règles': ARCHI.C, 'C large': x => regles(x.lignes, new Set(x.retirees), x.lang, { large: true }) };
 const S = { parfaits: parfaite, ...(T ? { 'déclarés par IA': x => declaree(x, T), 'abîmés': x => abimee(x, T) } : {}) };
 for (const m of 'DEF') for (const [n, f] of Object.entries(S)) R[`${m} liens ${n}`] = x => consolider(x.lignes, new Set(x.retirees), x.lang, f(x), m);
 console.log(X.length + ' retraits, ' + new Set(X.map(x => x.id)).size + ' textes'); console.table(Object.fromEntries(Object.entries(R).map(([k, f]) => [k, compter(X, f, process.argv[4] && k.startsWith(process.argv[4]) && process.argv[5] || undefined)])));
