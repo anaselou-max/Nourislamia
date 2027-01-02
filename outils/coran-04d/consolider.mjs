@@ -15,8 +15,9 @@ export function declares(V, g = REGLAGE) {
   if (g.cadre) for (const x of V.liens) if (x.type === 'cadre' && nat(x.vers) !== 't' && V.liens.some(y => y.type === 'avis opposé' && (y.de === x.de || y.vers === x.de) && V.liens.some(z => z.type === 'cadre' && z.vers === x.vers && z.de === (y.de === x.de ? y.vers : y.de)))) plus(x.vers, x.de, 'limite', 'un des cas annoncés a disparu');
   return L;
 }
+// La compétence 01 (situations) est coupée : son retrait ne change aucun résultat, ni avec de bons liens, ni avec 30 % d'altération ; sans liens, un seul avis inutile de plus (DECISIONS.md)
 export function consolider(lignes, retirees, lang, structure, o = {}) {
-  const g = { ...REGLAGE, ...o.reglage }, { S, L } = liens(lignes, lang, { large: true, ...o }), R = S.R;
+  o = { ...o, sans: ['01', ...(o.sans || [])] }; const g = { ...REGLAGE, ...o.reglage }, { S, L } = liens(lignes, lang, { large: true, ...o }), R = S.R;
   if (!structure) return appliquer(lignes, retirees, liens(lignes, lang, o));
   const V = valider(structure, L.filter(x => x.force === 'certaine' && x.type !== 'titre'), o); if (!V.utilisable) return appliquer(lignes, retirees, liens(lignes, lang, o));
   const D = declares(V, g), par = new Map(V.blocs.map(b => [b.ligne, b])), lie = new Set(D.map(x => x.de + '>' + x.vers)), fiable = V.part <= g.confiance, nat = i => par.get(i)?.nature, sur = i => par.get(i)?.liens && !V.douteux.has(i);
