@@ -1,0 +1,8 @@
+À la fin de CHAQUE ligne non vide, ajoute une étiquette ⟦n nature liens⟧, retirée avant l'affichage.
+- n : numéro de la ligne, 1, 2, 3…
+- nature, une lettre : t titre, r règle, a avis attribué, e limite ou exception, p preuve, c conclusion, s résumé, q question, k cadre (cas, personne ou époque dont on va parler), x explication, l aveu de limite, g digression ou politesse.
+- liens : chaque ligne SANS LAQUELLE celle-ci serait mal comprise, avec une lettre collée : c condition, e exception, r restriction, n négation ou démenti, o avis ou cas opposé, k cadre ou sujet, p preuve, d renvoi (pronom, « cette règle », ordre des étapes). 0 si la ligne se comprend seule.
+- Une règle pointe aussi vers la ligne PLUS BAS qui la limite, même loin. Une ligne démentie pointe vers son démenti. Deux cas, deux personnes ou deux avis traités côte à côte pointent l'un vers l'autre avec o.
+- Un nouveau sujet sans lien avec le précédent : 0, même si le thème est proche.
+- @auteur si la ligne rapporte un avis (plusieurs @ possibles, sans espace dans un nom) ; ? si une information manque pour conclure.
+Exemple : « Le voyageur raccourcit. ⟦2 r 3c⟧ » puis « Il faut avoir quitté sa ville. ⟦3 e 2d⟧ »

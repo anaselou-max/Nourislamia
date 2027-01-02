@@ -1,0 +1,19 @@
+// CORAN 04D — les 87 copies fautives : jamais données à une IA, jamais reproduites ; les livres et les citations justes ne bougent pas.
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
+import { les87, textesArabes } from '../outils/coran-04d/registre.mjs'; import { CITATIONS } from '../coran-citations.js'; import { fautives, sansFautives, motsNus } from '../coran-garde.js';
+import { gardien } from '../api/_coran.js'; import { passages } from '../api/_livres.js'; import { masquer, protegee } from '../api/_traduire.js'; import { demande } from '../api/savants.js'; import { controler as controlerPreche } from '../api/_imam.js';
+const X = les87(), nu = s => motsNus(s).join(' '), G = { fr: await gardien({ lang: 'fr' }), ar: await gardien({ lang: 'ar' }), ur: await gardien({ lang: 'ur' }) };
+const FORMES = { fr: [q => `{${q}}`, q => `﴿${q}﴾`, q => `Allah dit : « ${q} »`, q => `Le texte porte « ${q} » ici.`, q => `On lit ${q} ici.`, q => `On lit ${nu(q)} ici.`, q => `> **${nu(q)}**`, q => `| cas | ${q} |`], ar: [q => `قال تعالى: «${q}»`, q => `وفي هذا الموضع ${nu(q)} كما ترى`], ur: [q => `یہاں ${q} لکھا ہے`] };
+test('87 numéros uniques, chacun avec sa provenance, son verset et au moins une empreinte ; aucun texte en clair', () => {
+  assert.equal(CITATIONS.length, 87); assert.equal(new Set(CITATIONS.map(x => x[0])).size, 87); assert.deepEqual(new Set(X.map(x => x.id)), new Set(CITATIONS.map(x => x[0])));
+  for (const [id, lieu, v, ...e] of CITATIONS) { assert.match(id, /^C[PM]-[0-9a-f]{12}$/); assert.match(lieu, /^[a-z]+\/\S+$/); assert.match(v, /^\d+:\d+$/); assert.ok(e.length, id); } assert.ok(!/[\u0600-\u06ff]/.test(readFileSync(new URL('../coran-citations.js', import.meta.url), 'utf8')));
+});
+test('les 87 ne ressortent sous aucune forme, dans aucun parcours d’affichage', () => { for (const x of X) for (const l in FORMES) for (const f of FORMES[l]) { const s = f(x.brut), r = G[l].proteger(s); assert.ok(r.retires, `${x.id} ${l} ${f}`); assert.ok(!nu(r.texte).includes(nu(x.brut)), x.id); } });
+test('les 87 ne sont jamais données à une IA, et le repère officiel les remplace', () => { for (const x of X) { const r = G.fr.elider(`قال: {${x.brut}} أي كذا`); assert.ok(!nu(r.texte).includes(nu(x.brut)), x.id); assert.ok(r.texte.includes('أي كذا') && r.texte.includes(`[[${x.v}]]`), x.id); } });
+test('as-Sa’di 4:33 et 7:20 : seule la citation fautive part, l’explication reste', async () => {
+  for (const ref of ['4:33', '7:20']) { const x = X.find(x => x.livre === 'sadi' && x.ref === ref), P = await passages([ref], 'fr'), t = P.get('sadi/' + ref).t; assert.ok(!nu(t).includes(nu(x.brut))); assert.ok(t.includes(`[[${ref}]]`)); assert.ok(t.includes(ref === '4:33' ? 'وهذا يشملُ سائر الأقارب' : 'من جنس الملائكة')); assert.ok(P.has('ibnkathir/' + ref)); } });
+test('explication d’une sourate et traduction à la demande : rien ne part vers l’IA', async () => {
+  for (const x of X) { const d = JSON.stringify(await demande(4, 'fr', [{ nom: 'x', blocs: [{ a: 1, b: 1, x: `{${x.brut}} شرح` }] }])); assert.ok(!nu(d).includes(nu(x.brut)), x.id);
+    const m = await masquer([{ ref: x.ref, t: `قال {${x.brut}} ثم شرح ذلك.` }], { g: 't', nom: 'x' }); assert.ok(!nu(m.textes.join(' ')).includes(nu(x.brut)), x.id); assert.ok(!nu(m.versets.map(v => v[0]).join(' ')).includes(nu(x.brut)), x.id + ' dans les versets remis');
+    const g = await protegee({ t: ['⟦1⟧ texte'], versets: [[x.brut, x.v]] }, 'fr'); assert.ok(!nu(g.versets[0][0]).includes(nu(x.brut)), x.id + ' dans une traduction déjà gardée'); } });
+test('aucune autre ligne de la bibliothèque n’est prise pour une copie fautive', () => { const lieux = new Set(CITATIONS.map(x => x[1])), L = new Set(); for (const p of textesArabes()) for (const f of fautives(p.t)) L.add(`${p.livre}/${p.ref}`); assert.deepEqual([...L].filter(x => !lieux.has(x)), []); assert.equal(L.size, lieux.size); });
