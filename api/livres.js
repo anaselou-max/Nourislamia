@@ -18,7 +18,7 @@ async function traduction(req, res, p, refuser) {
   if (!/^[a-z]+$/.test(q.livre) || !/^\d{1,3}$/.test(p.get('bloc')) || !/^\d{1,4}$/.test(p.get('lot')) || !/^[0-9a-f]{12}$/.test(q.v) || !admise(q.langue) || q.langue === 'ar') return refuser(400, 'forme');
   laisserPasser(req); let m, liste;
   const rendu = r => { res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=31536000'); return res.status(200).json(r); };      // gardée par le réseau de Vercel : le lecteur suivant ne la paie pas
-  try { m = await morceau(q); } catch (e) { if (e.code === 'interdit' || e.code === 'perime') return refuser(404, 'forme'); console.error('[livres] morceau', e.message); return refuser(503, 'panne'); }
+  try { m = await morceau(q); q.copies = m.copies; } catch (e) { if (e.code === 'interdit' || e.code === 'perime') return refuser(404, 'forme'); console.error('[livres] morceau', e.message); return refuser(503, 'panne'); }
   const deja = await connue(q); if (deja) return rendu(await protegee(deja, q.langue));
   if (!lectureAdmise(req)) return refuser(403, 'origine');
   if (!process.env.ANTHROPIC_API_KEY) return refuser(503, 'panne');

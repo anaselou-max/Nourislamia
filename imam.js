@@ -121,9 +121,14 @@ export async function ouvrirImam({ langue: choisie = 'fr', L, toast, entetes, ou
   }
   const echec = e => { if (!e.muet && !fini && e.name !== 'AbortError') toast(e.dit || u.erreurs.panneImam); };
   const envoi = p => ({ titre: p.titre, sujet: p.sujet, public: p.public, contexte: p.contexte, date: p.date, duree: p.duree, rythme: p.rythme, lang: p.lang, corps: p.corps });
-  const surs = new Map(), sur = t => surs.get(t) ?? t, vueSure = p => ({ ...p, corps: Object.fromEntries(D.TOUTES.map(s => [s, (p.corps[s] || []).map(b => ({ ...b, ...(b.x && { x: sur(b.x) }), ...(b.sens && { sens: sur(b.sens) }) }))])) });
+  const surs = new Map(), sur = t => surs.get(t) ?? t, vueSure = p => {
+    const corps = Object.fromEntries(D.TOUTES.map(s => [s, (p.corps[s] || []).map(b => ({ ...b, ...(b.x && { x: sur(b.x) }), ...(b.sens && { sens: sur(b.sens) }) }))]));
+    // Une copie fautive coupée entre deux paragraphes ne se reforme pas non plus à l'affichage (CORAN 04G)
+    const l = joint ? D.TOUTES.flatMap(s => corps[s]).filter(b => b.x) : []; if (l.length) joint(l.map(b => b.x)).forEach((t, i) => { l[i].x = t; }); return { ...p, corps };
+  };
+  let joint = null;
   async function charger(p) {
-    T[p.lang] = await textes(p.lang);
+    T[p.lang] = await textes(p.lang); joint ||= (await import('./coran-garde.js').catch(() => null))?.sansJointes;
     // Un verset gardé sur l'appareil est comparé au mushaf contrôlé ; s'il s'en écarte d'un signe, il est redemandé, jamais montré
     try { const m = await import('./coran.js'), avis = (await (await fetch(new URL(N.chemin(`langues/${N.disponible('textes', p.lang)}.json`), BASE))).json()).coran.retiree; p.refs ||= {};
       for (const k of Object.keys(p.refs)) if (k.startsWith('v|') && !(p.refs[k]?.ref === k.slice(2) && await m.conforme(p.refs[k]))) delete p.refs[k];

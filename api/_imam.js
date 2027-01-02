@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { N, lire } from './_langues.js';
 import { TOUTES, INVOCATIONS, RYTHMES, VERSETS_FIXES, REF_VERSET, REF_HADITH, cle, citations, duree } from '../imam-document.js';
 import { corpus, gardien } from './_coran.js';
-import { fautives } from '../coran-garde.js';
+import { fautives, fautivesJointes } from '../coran-garde.js';
 import { jugements, reserve, statut } from '../attributions-hadith.js';
 
 // ── ÉCRITURE ARABE ── pour chercher et comparer seulement ; le texte montré reste celui de la source
@@ -165,6 +165,8 @@ export async function controler(p, refs, u) {
   for (const s of TOUTES) for (const b of p.corps[s]) { const x = b.k === 'texte' ? b.x : b.k === 'h' ? b.sens : ''; if (b.k !== 'texte') garde.oublier(); for (const t of (x || '').split('\n')) { const m = garde.ligne(t).motifs; if (m.some(y => ['cadre', 'annoncee', 'proche', 'coupee', 'corpus', 'fautive'].includes(y)) && !connu(x)) dit('coranLibre', 'bloquer', s, x); else if (fautives(t).length && !l.some(y => y.code === 'coranLibre' && y.gravite === 'bloquer' && y.extrait === x.slice(0, 240))) dit('coranLibre', 'bloquer', s, x); else if (m.includes('reference')) dit('referenceLibre', 'verifier', s, x); } if (b.k !== 'texte') garde.oublier(); }
   // Une des 87 copies fautives ne se garde jamais : ni sous une parole déjà signalée (ci-dessus), ni dans le titre
   if (fautives(p.titre).length) dit('coranLibre', 'bloquer', '', p.titre);
+  // … ni coupée entre le titre, les paragraphes et les parties : chaque morceau est signalé
+  { const M = [['', p.titre], ...TOUTES.flatMap(s => p.corps[s].filter(b => b.k === 'texte' || b.sens).map(b => [s, b.k === 'texte' ? b.x : b.sens]))]; for (const x of fautivesJointes(M.map(m => m[1] || ''))) for (const { i } of x.morceaux) if (!l.some(y => y.code === 'coranLibre' && y.gravite === 'bloquer' && y.partie === M[i][0] && y.extrait === M[i][1].slice(0, 240))) dit('coranLibre', 'bloquer', ...M[i]); }
   // Un verset coupé en petites lignes : les paragraphes voisins sont relus ensemble, d'une partie à l'autre aussi
   let suite = []; const deja = new Set(l.filter(x => x.gravite === 'bloquer').map(x => x.partie + x.extrait));
   for (const s of TOUTES) for (const b of p.corps[s]) {

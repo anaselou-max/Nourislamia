@@ -8,7 +8,7 @@ import { passage as passageCoran, carte, vitrine } from './coran.js';
 import { lire as lireContenu } from './contenus.js';
 import { bloc } from './attributions-hadith.js';
 import { signesDe, souligner, noteSignes, texteSigne } from './livres-signes.js';
-import { fautives, citationsFautives } from './coran-garde.js';
+import { marqueCopies, recoller, fautives, sansCopie } from './coran-garde.js';
 import { fiche as ficheScientifique } from './livres-fiche.js';
 const N = globalThis.NOUR_LANGUES, BASE = new URL('./', import.meta.url);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -32,7 +32,7 @@ let reserves = {}, sesReserves = null; const lesReserves = () => (sesReserves ||
 let sesFiches = null; const lesFiches = () => (sesFiches ||= fetch(new URL('assets/livres/fiches.json', BASE), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error('fiches')))).then(x => x.ouvrages).catch(e => { sesFiches = null; throw e; }));
 // ── TRADUCTIONS À LA DEMANDE ── faites par le serveur (api/_traduire.js), lot par lot, et gardées sur l'appareil
 const DEPOT = 'nour-traductions-1', faites = new Map();
-const adresse = (id, bloc, lot, l, v) => `/api/livres?traduire=${id}&bloc=${bloc}&lot=${lot}&langue=${l}&v=${v}`;
+const adresse = (id, bloc, lot, l, v, copies) => `/api/livres?traduire=${id}&bloc=${bloc}&lot=${lot}&langue=${l}&v=${v}${copies ? `&copies=${copies}` : ''}`;
 async function lotTraduit(u, demander, entetes) {
   if (faites.has(u)) return faites.get(u); let c = null; try { c = await caches.open(DEPOT); const x = await c.match(u); if (x) { const r = await x.json(); faites.set(u, r); return r; } } catch (e) {}
   if (!demander) return null;
@@ -202,12 +202,11 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
     // Ce qui est traduit du passage i : un texte par paragraphe, ou null tant qu'il en manque un morceau ; demander : va le chercher
     async function traduit(i, demander) {
       const l = auto(), [n, j] = placeDe(i), B = await F.bloc(v.id, 'ar', n), P = parties(B[j]), r = P.map(() => ''); if (!l || !P.length) return null;
-      for (const [k, lot] of lots(B).entries()) { if (!lot.some(m => m[0] === j)) continue; const t = await lotTraduit(adresse(v.id, n, k, l, x.blocs.ar[n]), demander); if (!t) return null; lot.forEach((m, q) => { if (m[0] === j) r[m[1]] += (r[m[1]] ? ' ' : '') + rendre(t.t[q], t.versets); }); }
+      for (const [k, lot] of lots(B).entries()) { if (!lot.some(m => m[0] === j)) continue; const brut = await lotTraduit(adresse(v.id, n, k, l, x.blocs.ar[n], marqueCopies(lot.map(([i, c, a, b]) => parties(B[i])[c].slice(a, b)))), demander); if (!brut) return null; const t = recoller(brut); lot.forEach((m, q) => { if (m[0] === j) r[m[1]] += (r[m[1]] ? ' ' : '') + rendre(t.t[q], t.versets); }); }
       return r;
     }
     // Une traduction gardée sur l'appareil avant ce contrôle repasse ici : la copie fautive y laisse « … » et le lien du verset
-    const nette = t => { let r = '', k = 0; for (const x of citationsFautives(t)) { r += t.slice(k, x.a) + `… (${x.v})`; k = x.b; } return r + t.slice(k); };
-    const rendre = (t, versets) => esc(nette(t)).replace(/⟦(\d+)⟧/g, (_, k) => { let [ar, ref] = versets[k - 1] || []; const [f] = fautives(ar || ''); if (f) { ar = '…'; ref = f.v; } return ar ? `<span class="lv-cit" data-contenu="citation"><span lang="ar" dir="rtl">﴿${esc(ar)}﴾</span>${ref ? ` <button data-lv="verset" data-p="${esc(ref)}">\u2066(${ch(ref)})\u2069</button>` : ''}</span>` : ''; });
+    const rendre = (t, versets) => esc(sansCopie(t)).replace(/⟦(\d+)⟧/g, (_, k) => { let [ar, ref] = versets[k - 1] || []; const [f] = fautives(ar || ''); if (f) { ar = '…'; ref = f.v; } return ar ? `<span class="lv-cit" data-contenu="citation"><span lang="ar" dir="rtl">﴿${esc(ar)}﴾</span>${ref ? ` <button data-lv="verset" data-p="${esc(ref)}">\u2066(${ch(ref)})\u2069</button>` : ''}</span>` : ''; });
     let a = 0, b = 0, plein = false, minuterie = 0, page = 0, sens = 1, colle = place.i;
     p.innerHTML = `<div class="lv-lecture"><div class="lv-avis"></div><div class="lv-texte"></div></div>`; const zone = p.firstChild, T = zone.querySelector('.lv-texte');
     const verset = async (ref, l) => { try { const q = await passageCoran(ref, l); return carte(q, { langue: l, L }); } catch (x) { return ''; } };

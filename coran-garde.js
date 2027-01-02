@@ -3,7 +3,7 @@
 // Tout ce qui est écrit ou présenté comme du Coran sans passer par une référence est retiré, même exact : ici, « exact » ne se devine pas.
 // L'écriture simplifiée ci-dessous sert à RECONNAÎTRE un passage. Elle n'est jamais affichée, et ne prouve jamais qu'une voyelle est juste.
 
-import { CITATIONS } from './coran-citations.js';
+import { CITATIONS, SUPPLEMENT } from './coran-citations.js';
 
 // ── LES HUIT SORTES DE CONTENU ── (attribut data-contenu à l'écran ; champ « sorte » ici)
 export const SORTES = { coran: 'texte coranique arabe, tiré du corpus protégé', sens: 'traduction du sens, éditeur nommé', tafsir: 'commentaire d’un savant', citation: 'citation du Coran telle que l’écrit un ouvrage', savant: 'parole d’un savant', hadith: 'hadith du recueil contrôlé', question: 'texte écrit par la personne', ia: 'explication écrite par l’IA' };
@@ -23,22 +23,47 @@ export const motsNus = t => [...t.matchAll(MOT)].map(m => nue(m[0])).filter(Bool
 export const empreinte = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); } a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909); return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36); };
 // Deux citations aux mêmes mots (at-Tabari, 30:39, deux endroits) gardent chacune leur numéro : seule leur place dans le livre les distingue.
 // Devant une empreinte, « = » : ces mots sont justes ailleurs, seule l'écriture exacte de la copie (signes compris) est reconnue ; « ~ » : un petit alif écrit (graphie indo-pakistanaise) rend le mot juste ; « ?…:… » : mots qui se lisent, à une lettre près, dans un autre verset : le numéro n'est donné que si les huit premiers mots se suivent, sinon aucun.
-const FAUTIVES = new Map(); for (const [id, lieu, v, ...E] of CITATIONS) for (const s of E) { const [e, suite] = s.replace(/^[=~?]+/, '').split(':'), x = FAUTIVES.get(e); FAUTIVES.set(e, x ? { ...x, ids: [...x.ids, id] } : { id, ids: [id], lieu, v, sauf: s[0] === '~', suite }); }
-export const exacte = q => '=' + lie(q).normalize('NFC');
+const FAUTIVES = new Map(); for (const [id, lieu, v, ...E] of [...CITATIONS, ...SUPPLEMENT]) for (const s of E) { const [e, suite] = s.replace(/^[=~?]+/, '').split(':'), x = FAUTIVES.get(e); FAUTIVES.set(e, x ? { ...x, ids: [...x.ids, id] } : { id, ids: [id], lieu, v, sauf: s[0] === '~', suite }); }
+export const exacte = q => '=' + lie(q).replace(/\s+/g, ' ').normalize('NFC');
 /** Les copies fautives connues dans un texte : [{ a, b, id, lieu, v }]. Rien n'est corrigé. */
 export function fautives(t) {
   const M = [...t.matchAll(MOT)].map(m => ({ n: nue(m[0]), a: m.index, b: m.index + m[0].length })).filter(m => m.n), R = [];
   for (let i = 0; i + 2 < M.length; i++) for (const n of [3, 4]) { const f = M[i + n - 1]; if (!f) continue; const q = t.slice(M[i].a, f.b), y = FAUTIVES.get(empreinte(M.slice(i, i + n).map(m => m.n).join(' '))) || FAUTIVES.get(empreinte(exacte(q))); if (!y || (y.sauf && /[\u0670\u066e]/.test(q))) continue; const { sauf, suite, ...x } = y; if (suite && empreinte(M.slice(i, i + 8).map(m => m.n).join(' ')) !== suite) x.v = ''; const d = R.at(-1); if (d && d.id === x.id && M[i].a <= d.b) { d.b = Math.max(d.b, f.b); d.v ||= x.v; } else R.push({ a: M[i].a, b: f.b, ...x }); }
   return R;
 }
+// Les mots reconnus peuvent mordre sur le voisin d'une citation de deux mots : on se cale sur ses accolades
+export const caler = (t, a, b) => { const o = t.slice(a, b).search(/[{﴿]/), f = t.slice(a, b).search(/[}﴾]/); if (o >= 0 && f < 0) a += o; else if (f >= 0 && o < 0) b = a + f; else if (o >= 0 && f > o) { b = a + f; a += o; } return [a, b]; };
 /** Les mêmes, étendues à la citation entière (jusqu'à ses accolades) : [{ a, b, ids, lieu, v }]. Deux citations qui se touchent restent deux numéros. */
 export function citationsFautives(t) {
-  const R = []; for (const x of fautives(t)) { let { a, b } = x; const g = Math.max(t.lastIndexOf('{', a), t.lastIndexOf('﴿', a)), d = /[}﴾]/.exec(t.slice(b)); if (g >= 0 && d && !/[}﴾]/.test(t.slice(g, a)) && b + d.index - g < 600 && !/[{﴿]/.test(t.slice(b, b + d.index))) { a = g; b += d.index + 1; } const p = R.at(-1); if (p && (a <= p.b || (p.id === x.id && !/[.؟!\n}﴾]/.test(t.slice(p.b, a))))) { p.b = Math.max(p.b, b); p.ids = [...new Set([...p.ids, ...x.ids])]; } else R.push({ ...x, a, b }); }
+  const R = []; for (const x of fautives(t)) { let [a, b] = caler(t, x.a, x.b); const g = Math.max(t.lastIndexOf('{', a), t.lastIndexOf('﴿', a)), d = /[}﴾]/.exec(t.slice(b)); if (g >= 0 && d && !/[}﴾]/.test(t.slice(g, a)) && b + d.index - g < 600 && !/[{﴿]/.test(t.slice(b, b + d.index))) { a = g; b += d.index + 1; } const p = R.at(-1); if (p && (a <= p.b || (p.id === x.id && !/[.؟!\n}﴾]/.test(t.slice(p.b, a))))) { p.b = Math.max(p.b, b); p.ids = [...new Set([...p.ids, ...x.ids])]; } else R.push({ ...x, a, b }); }
   return R;
 }
+/** La marque des copies fautives d'un lot à traduire ('' s'il n'y en a pas) : elle entre dans la clé d'une traduction gardée. Une faute ajoutée au registre change la marque : l'ancienne traduction reste où elle est, mais n'est plus lue. */
+export const marqueCopies = textes => { const l = [...new Set(textes.flatMap(t => fautives(t).flatMap(x => x.ids)))].sort(); return l.length ? empreinte(l.join()) : ''; };
+/** Une traduction gardée, relue d'un seul tenant : chaque repère ⟦n⟧ est remplacé par son verset avant de chercher une copie fautive, pour voir celle qu'un repère coupe en deux. Le verset touché devient « … », les mots fautifs restés autour partent. Rend une copie. */
+export function recoller({ t, versets }) {
+  const V = (versets || []).map(v => [...(v || [])]), T = t.map(x => {
+    let plat = '', k = 0; const S = []; const poser = (s, n, a) => { S.push({ a: plat.length, b: plat.length + s.length, n, o: a }); plat += s; };
+    for (const m of x.matchAll(/⟦(\d+)⟧/g)) { poser(x.slice(k, m.index), 0, k); poser(V[m[1] - 1]?.[0] || '', +m[1], m.index); k = m.index + m[0].length; } if (!k) return x; poser(x.slice(k), 0, k);
+    const ote = []; for (const f of fautives(plat)) { const P = S.filter(s => s.a < f.b && s.b > f.a); if (!P.some(s => s.n)) continue; for (const s of P) if (s.n) { if (V[s.n - 1]) V[s.n - 1] = ['…', f.v]; } else ote.push([s.o + Math.max(s.a, f.a) - s.a, s.o + Math.min(s.b, f.b) - s.a]); }
+    let r = x; for (const [a, b] of ote.sort((p, q) => q[0] - p[0])) r = r.slice(0, a) + (r.slice(a, b).includes('\n') ? '\n' : ' ') + r.slice(b); return r;
+  }); return { t: T, versets: V };
+}
+/** Pour un texte montré au lecteur : la citation laisse « … » et, s'il est certain, le numéro du verset. */
+export function sansCopie(t) { let r = '', k = 0; for (const x of citationsFautives(t)) { r += t.slice(k, x.a) + '…' + (x.v ? ` (${x.v})` : ''); k = x.b; } return r + t.slice(k); }
 /** Pour un texte donné à une IA : la citation laisse la place au repère du verset officiel. Le reste de l'explication est transmis tel quel. */
 export function sansFautives(t) {
   const R = citationsFautives(t); let r = '', k = 0; for (const x of R) { r += t.slice(k, x.a) + `[citation non transmise, copie fautive${x.v ? ` : lire [[${x.v}]]` : ''}]`; k = x.b; } return { texte: r + t.slice(k), ids: [...new Set(R.flatMap(x => x.ids))] };
+}
+/** Une copie fautive coupée entre plusieurs lignes, paragraphes, titres ou messages : [{ id, v, morceaux: [{ i, a, b }] }], seulement celles qui passent d'un texte au suivant. (CORAN 04G) */
+export function fautivesJointes(T) {
+  const D = []; let t = ''; for (const x of T) { D.push(t.length); t += x + '\n'; }
+  return fautives(t).map(({ a, b, ...x }) => ({ ...x, morceaux: T.flatMap((y, i) => { const d = Math.max(a, D[i]), f = Math.min(b, D[i] + y.length); return d < f ? [{ i, a: d - D[i], b: f - D[i] }] : []; }) })).filter(x => x.morceaux.length > 1);
+}
+/** Les mêmes textes, sans les mots de ces citations coupées. Les autres textes sont rendus tels quels. */
+export function sansJointes(T) {
+  const R = T.map(() => []); for (const x of fautivesJointes(T)) x.morceaux.filter(m => ARABE.test(T[m.i].slice(m.a, m.b))).forEach((m, k) => R[m.i].push({ ...m, avis: k ? '[…]' : `[citation non transmise, copie fautive${x.v ? ` : lire [[${x.v}]]` : ''}]` }));
+  return T.map((t, i) => { let r = '', k = 0; for (const m of R[i].sort((x, y) => x.a - y.a)) { if (m.a < k) continue; r += t.slice(k, m.a) + m.avis; k = m.b; } return k ? r + t.slice(k) : t; });
 }
 
 // ── VOYELLES ── (repris de la phase 4F.2) pour refuser une formule courante écrite avec une voyelle contraire au mushaf
@@ -223,7 +248,9 @@ export function creerGarde({ textes, comptes }) {
     for (const g of groupes(l, t)) for (const [a, b, motif] of lang === 'ar' ? ressemblances(g, fort) : cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
     // Un verset coupé en petites lignes : les derniers mots de la ligne d'avant sont relus avec les premiers de celle-ci
     const queue = c.queue || []; if (queue.length && l.length) { const j = [...queue, ...l.slice(0, 14)], q = queue.length; for (const [a, b] of ressemblances(j, c.coupe ? '' : fort, c.coupe)) if (a < q && b > q) retirer(l[0].i, l[b - q - 1].f, 'coupee'); }
-    const etat = { annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
+    // Une copie fautive connue coupée par un retour à la ligne : trois ou quatre mots, gardés d'une ligne à l'autre même quand chaque ligne n'en porte qu'un
+    const tous = decoupe(t, 0).filter(m => !permis(m.i, m.f)), fil = c.fil || [], avec = (m, k, L) => { const e = t.slice(m.f, L[k + 1]?.i); return m.x + (/\p{L}/u.test(e) ? ' ' : e || ' '); }; if (fil.length && tous.length) { const tete = t.slice(0, tous[0].i), avant = fil.join('').trimEnd() + ' ' + (/\p{L}/u.test(tete) ? '' : tete), F = fautives(avant + tous.slice(0, 8).map(avec).join('')).filter(x => x.a < avant.length && x.b > avant.length); if (F.length) retirer(tous[0].i, tous[Math.min(3, tous.length) - 1].f, 'fautive'); }
+    const etat = { fil: [...fil, ...tous.slice(-3).map(avec)].slice(-3), annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
     return { retraits: R, etat };
   }
   const decoupe = (x, d) => [...x.matchAll(MOT)].filter(m => /[\u0621-\u064a\u0671-\u06d3\ufb50-\ufefc]/.test(m[0])).map(m => ({ x: m[0].replace(SANS, ''), q: squelette(m[0]), i: d + m.index, f: d + m.index + m[0].length }));
@@ -242,7 +269,7 @@ export function creerGarde({ textes, comptes }) {
   // Dans un PDF ou une copie, les lignes « > » qui suivent un verset exact sont l'édition publiée de son sens, posée par l'app : elles restent telles quelles
   function suivre(o) { let c = {}, retires = 0, edition = false; return { ligne(t) { if (o.cadres) { if (edition && /^>/.test(t) && !/[﴿﴾{}]/.test(t)) return { t, n: 0, motifs: [], etat: c }; const m = /^\s*>?\s*﴿([^﴿﴾]*)﴾(?:\{[\w-]+\})?\s*$/.exec(t); edition = !!m && !!cadreExact(m[1]); if (edition) { c = {}; return { t, n: 0, motifs: [], etat: c }; } } const y = ligne(t, o, c); c = y.etat; retires += y.n; return y; }, oublier() { c = {}; }, get retires() { return retires; } }; }
   // Un texte entier. Rend { texte, retires, motifs } ; l'original n'est jamais modifié
-  function proteger(texte, o) { const s = suivre(o), l = String(texte).split('\n').map(x => s.ligne(x)); return { texte: l.map(y => y.t).join('\n'), retires: s.retires, motifs: l.flatMap(y => y.motifs) }; }
+  function proteger(texte, o) { const s = suivre(o), T = String(texte).split('\n'), l = T.map(x => s.ligne(x)); for (const x of fautivesJointes(T)) for (const { i } of x.morceaux) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['fautive'] }; return { texte: l.map(y => y.t).join('\n'), retires: l.reduce((n, y) => n + y.n, 0), motifs: l.flatMap(y => y.motifs) }; }
   // Au fil de l'écriture : rien ne sort avant que sa ligne soit finie et contrôlée. Une conclusion déjà montrée ne pourrait plus être retirée avec sa preuve.
   function flux(o) {
     let reste = ''; const s = suivre(o);

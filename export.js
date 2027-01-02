@@ -230,7 +230,8 @@ const noteDe=(L,lang,origine)=>origine&&L.repTraduite?N().dire(lang,L.repTraduit
 async function nourExport({question,reponse,origine,date,lang,textes,L,toast}){
   const w=window.open('','_blank');                          // tout de suite, sinon le navigateur bloque la fenêtre
   if(w) w.document.write('<!DOCTYPE html><meta name="viewport" content="width=device-width"><title>Nour Islamia</title><body style="background:#FCFBF9">');
-  const [T,r]=await Promise.all([textes(),reponse]), hist=[{role:'user',content:question},{role:'assistant',content:r}];
+  const [T,r,g]=await Promise.all([textes(),reponse,import('./coran-garde.js').catch(()=>null)]); if(g) question=g.sansCopie(question||'');
+  const hist=[{role:'user',content:question},{role:'assistant',content:r}];
   const base={hist,L:T,lang,note:noteDe(T,lang,origine),iso:jourDe(date),date:N().date(lang,new Date(date))};
   const res=await Promise.race([embarquer(lang,question+r+JSON.stringify(T)),new Promise((_,ko)=>setTimeout(ko,6000))]).catch(parLiens);
   const doc=nourDocument({...base,...res});

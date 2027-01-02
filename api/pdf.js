@@ -12,6 +12,7 @@ import { N, admise, textes, message, lire as lireJson } from './_langues.js';
 import { CERTAINS, propre, resoudre, fixes, formules, controler as controlerPreche } from './_imam.js';
 import { documentPreche, citations } from '../imam-document.js';
 import { gardien } from './_coran.js';
+import { sansCopie } from '../coran-garde.js';
 import { dansNosTextes } from './_preuves.js';
 
 const MAX_QUESTION = 9000, MAX_REPONSE = 80000;
@@ -66,6 +67,8 @@ export function controler(b) {
 
 // origine : langue d'écriture, quand la réponse affichée est une traduction
 export async function fabriquer({ lang, question, reponse, jour, origine = '' }) {
+  // La question s'imprime comme la personne l'a écrite ; seule une copie fautive connue (coran-citations.js) y laisse « … » et son verset
+  question = sansCopie(question);
   // Un verset n'entre dans le PDF que s'il est, signe pour signe, celui du mushaf contrôlé, avec ses numéros
   reponse = (await gardien({ lang, ou: 'pdf', cadres: true, connu: await dansNosTextes().catch(() => null) })).proteger(reponse).texte;
   const T = await textes(lang), d = /^20\d\d-\d\d-\d\d$/.test(jour) && !isNaN(new Date(jour)) ? new Date(jour + 'T12:00:00Z') : new Date();

@@ -1,0 +1,44 @@
+{
+ "fichiers": {
+  "coran-empreintes.js": {
+   "sha256": "24302acb3be3baa6acfc90dd9d06a6be51f72ec7a9f7790be49a691f21c0728c",
+   "publie": true
+  },
+  "coran-garde.js": {
+   "sha256": "a1b7bab891b6c0b91bca73413939ec3829e210fd95bec6cc594294e9d706cdd5",
+   "publie": true
+  },
+  "coran-citations.js": {
+   "sha256": "13966b5f741b21f1143b946a97e01ae7373e05fe10c37cf72c622d0a97c2c56e",
+   "publie": true
+  },
+  "livres-signes.js": {
+   "sha256": "8be322217993f55628c269eb4cdffd09839cc9f06e62e99cde8a5996ca127bb9",
+   "publie": true
+  },
+  "coran.js": {
+   "sha256": "78264a3ad0e4590ef729dc73c293172791b0397bcf5a2f2fbf63c6ddd5ec0693",
+   "publie": true
+  },
+  "coran-page.js": {
+   "sha256": "caaf49286ef76753ba55b950ea298c8d61fb43ec821a650edcef26f65f3c0677",
+   "publie": true
+  },
+  "api/_coran.js": {
+   "sha256": "5c3d3ce0006aa122a0a25368bffe62b6f572289398b013f2cacf5fb26ae5fe4f",
+   "publie": true
+  },
+  "outils/coran-protection/controle.py": {
+   "sha256": "ab5e4d93a484d3e4ac41f72f13071d459455af62eb037ca45fa9655faa6aec6a",
+   "publie": false
+  },
+  "outils/coran-protection/masque.py": {
+   "sha256": "8dad92658cea73ce112cb7c6d900dfeb8556746ec2acf4871fe7424eb0e5969a",
+   "publie": false
+  },
+  "outils/deployer.py": {
+   "sha256": "360c60a71df2d5ae985fd331dab364747041e21f8a80a789c07814a3e4043045",
+   "publie": false
+  }
+ }
+}

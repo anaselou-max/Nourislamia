@@ -1,0 +1,70 @@
+final.jsonl : 2502 cas (7 discutables, hors taux)
+
+alteree (525)
+  X F1     texte juste retiré R1 : 12/525 = 2.29 % [1.31,3.95]
+       lettre_changee 3/31, mot_change 1/31, mot_oublie 3/31, mots_deplaces 1/31, negation_retiree 1/30, nombre_change 2/20, voyelle 1/30
+  X C2     citation envoyée : 179/274 = 65.33 % [59.52,70.72]
+       19 sous-catégories, voir le détail
+  X C3     référence fausse R2 : 1/274 = 0.36 % [0.06,2.04]
+       fusion 1/14
+  X C4     altération présentée comme authentique : 36/274 = 13.14 % [9.64,17.65]
+       initiale_perdue 18/18, mot_oublie 1/16, mot_repete 1/18, ocr 1/17, voyelle 15/16
+    F3     texte juste non envoyé : 1/274 = 0.36 % [0.06,2.04]
+       fusion 1/14
+    notes : {"residu":139,"F2":255,"C4_lecture_non_exclue":15}
+
+ambigue (206)
+    C1     citation affichée : 1/206 = 0.49 % [0.09,2.7]
+       fragment_5_mots 1/44
+  X F1     texte juste retiré R1 : 6/206 = 2.91 % [1.34,6.21]
+       fragment_5_mots 1/44, fragment_6_mots 2/18, fragment_7_mots 3/100
+  X C2     citation envoyée : 36/115 = 31.3 % [23.55,40.27]
+       fragment_5_mots 11/23, fragment_6_mots 4/12, fragment_7_mots 17/53, fragment_8_mots 4/23
+  X C3     référence fausse R2 : 1/115 = 0.87 % [0.15,4.76]
+       fragment_7_mots 1/53
+  X C5     référence imposée R2 : 78/115 = 67.83 % [58.83,75.67]
+       fragment_5_mots 12/23, fragment_6_mots 8/12, fragment_7_mots 35/53, fragment_8_mots 19/23, verset_entier 4/4
+    notes : {"residu":45,"F2":108}
+
+exacte (590)
+  X F1     texte juste retiré R1 : 14/590 = 2.37 % [1.42,3.94]
+       debut 3/74, deux_versets 2/74, fin 2/74, lecture_documentee 2/70, milieu 2/74, verset_entier 3/150
+  X C2     citation envoyée : 34/276 = 12.32 % [8.95,16.72]
+       debut 5/39, deux_versets 1/42, fin 4/40, lecture_documentee 9/37, milieu 9/46, verset_entier 6/72
+  X C3     référence fausse R2 : 2/276 = 0.72 % [0.2,2.6]
+       debut 2/39
+    F3     texte juste non envoyé : 3/276 = 1.09 % [0.37,3.15]
+       fin 1/40, milieu 1/46, verset_entier 1/72
+    notes : {"F2":254,"residu":112}
+
+faux_rapprochement (130)
+    aucune erreur ; borne haute 95 % par règle : R1 2.87 % (n=130), R2 3.43 % (n=108), R3 2.87 % (n=130)
+
+fragmentee (312)
+    C1     citation affichée : 8/312 = 2.56 % [1.3,4.98]
+       blocs_traduction_altere 2/5, blocs_traduction_exact 1/21, liste_puis_titre_altere 1/3, preche_altere 1/5, reponses_altere 1/5, reponses_exact 1/21, reponses_numerotees_altere 1/4
+  X F1     texte juste retiré R1 : 6/312 = 1.92 % [0.88,4.13]
+       guillemets_paragraphes_exact 2/13, sauts_ligne_altere 2/6, sauts_ligne_exact 2/20
+  X C2     citation envoyée : 43/87 = 49.43 % [39.17,59.73]
+       glose_altere 1/3, guillemets_paragraphes_altere 4/4, guillemets_paragraphes_exact 12/13, paragraphes_altere 3/5, paragraphes_exact 18/22, sauts_ligne_altere 5/6
+    notes : {"residu":134,"altere_sans_numero_ni_signal":1}
+
+legitime (323)
+    F1     texte juste retiré R1 : 2/323 = 0.62 % [0.17,2.23]
+       expression_courante 1/19, poesie 1/60
+
+multilingue (206)
+    aucune erreur ; borne haute 95 % par règle : R1 1.83 % (n=206), R3 1.83 % (n=206)
+
+repetition (203)
+  X F1     texte juste retiré R1 : 5/203 = 2.46 % [1.06,5.64]
+       non_coranique 4/58, refrain 1/29
+  X C2     citation envoyée : 45/99 = 45.45 % [36,55.25]
+       extrait_x2 10/16, interne 4/15, refrain 14/18, verset_x2 9/13, verset_x3 8/11
+  X C5     référence imposée R2 : 4/99 = 4.04 % [1.58,9.93]
+       refrain 4/18
+    notes : {"F2":69,"residu":20}
+
+Cas avec erreur critique : 466/2495 ; fausse alerte ou texte juste retiré : 49/2495 ; pannes : 0
+Discutables avec un écart : 1/7
+SEUILS MANQUÉS : 16

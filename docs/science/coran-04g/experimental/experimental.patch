@@ -1,0 +1,121 @@
+diff --git a/api/_traduire.js b/api/_traduire.js
+index 794ac0c..e1320f4 100644
+--- a/api/_traduire.js
++++ b/api/_traduire.js
+@@ -7,8 +7,8 @@ import { unFonds } from './_livres.js';
+ import { coranDans, nu } from './_imam.js';
+ import { structure, objet, LISTE } from './_ia.js';
+ import { base } from './_quota.js';
+-import { gardien } from './_coran.js';
+-import { caler, fautives, marqueCopies, recoller } from '../coran-garde.js';
++import { garde, gardien } from './_coran.js';
++import { caler, fautives, motsNus, marqueCopies, recoller } from '../coran-garde.js';
+ 
+ export const VERSION = 1;                                   // à augmenter pour tout faire retraduire
+ const erreur = code => Object.assign(new Error(code), { code });
+@@ -24,13 +24,33 @@ export async function morceau({ livre, bloc, lot, v }) {
+ }
+ // Une citation dont la copie numérique est fautive (coran-citations.js) ne part pas à l'IA et ne revient pas comme un verset : ﴿…﴾ et le lien du verset officiel. Le livre en arabe ne change pas.
+ function voiler(t, c) { for (const x of fautives(t)) { let [a, b] = caler(t, x.a, x.b); const g = t.lastIndexOf('{', a), d = t.indexOf('}', b); if (g >= 0 && d >= 0 && !/[{}]/.test(t.slice(g + 1, a) + t.slice(b, d))) { a = g; b = d + 1; } for (let i = c.length - 1; i >= 0; i--) if (c[i].a < b && c[i].b > a) { a = Math.min(a, c[i].a); b = Math.max(b, c[i].b); c.splice(i, 1); } c.push({ a, b, ref: x.v, fautive: 1 }); } c.sort((x, y) => x.a - y.a); }
++// (CORAN 04G) Un numéro n'est gardé que s'il est certain : ces mots, avec leurs voyelles, ne se lisent que dans ce verset, ou tout près du verset commenté. Une citation altérée ou retouchée reste en arabe, sans numéro, et ne part pas à l'IA.
++async function assurer(t, c, pres, accolades) {
++  const G = await garde(), [ps, pa] = pres.split(':').map(Number), ici = pres ? G.reference(`${ps}:${pa}`) : null;
++  for (const x of c) { if (x.fautive || !x.ref) continue; const L = G.situer(t.slice(x.a, x.b)); let R = L.map(y => y.ref); if (R.length > 1 && ici) { const P = R.filter(y => { const [s, a] = y.split(/[:-]/).map(Number); return s === ps && Math.abs(a - pa) <= 6; }); if (P.length === 1) R = P; }
++    // Des mots sans voyelles lus ailleurs : le verset commenté ne cède jamais sa place à un autre, et un ou deux mots ne prouvent rien seuls
++    const N = G.situer(t.slice(x.a, x.b).replace(/[\u064b-\u065f\u0670\u06d6-\u06ed]/g, '')).map(y => y.ref); if (R.length === 1 && ((ici && N.includes(ici.ref) && R[0] !== ici.ref) || (motsNus(t.slice(x.a, x.b)).length < 3 && N.length > 1 && R[0] !== ici?.ref))) R = []; x.ref = R.length === 1 && (/[{﴿﴾]/.test(t[x.a]) || !R[0].includes('-')) ? R[0] : ''; }
++  // Une citation entre ses signes forme un tout : ce qui n'en avait été reconnu qu'en partie la rejoint, sans numéro
++  for (const m of t.matchAll(accolades ? /\{([^{}]+)\}|﴿([^﴿﴾]+)﴾|﴾([^﴿﴾]+)﴿/g : /﴿([^﴿﴾]+)﴾|﴾([^﴿﴾]+)﴿/g)) {
++    const a = m.index, b = a + m[0].length; if (c.some(x => x.fautive ? a < x.b && b > x.a : x.a <= a && x.b >= b) || (m[0][0] === '{' && G.part(m[1]) < .5)) continue;
++    for (let i = c.length - 1; i >= 0; i--) if (c[i].a < b && c[i].b > a) c.splice(i, 1); const L = G.situer(t.slice(a, b)); c.push({ a, b, ref: L.length === 1 ? L[0].ref : '' });
++  }
++  for (const [a, b] of G.proches(t)) if (!c.some(x => a < x.b && b > x.a)) c.push({ a, b, ref: '' });
++  c.sort((x, y) => x.a - y.a);
++}
++// Une citation dont les accolades s'ouvrent dans un paragraphe et se ferment dans un autre : chaque morceau reste en arabe, sans numéro
++async function aCheval(T) {
++  const D = [], R = []; let t = ''; for (const x of T) { D.push(t.length); t += x + '\n'; }
++  for (const m of t.matchAll(/\{([^{}]{1,1200})\}|﴿([^﴿﴾]{1,1200})﴾/g)) { const a = m.index, b = a + m[0].length, L = T.map((x, i) => i).filter(i => D[i] < b && D[i] + T[i].length > a); if (L.length < 2 || (await garde()).part(m[1] || m[2]) < .5) continue; for (const i of L) (R[i] ||= []).push({ a: Math.max(0, a - D[i]), b: Math.min(T[i].length, b - D[i]), ref: '' }); }
++  return R;
++}
+ // Remplace chaque passage du Coran par un repère
+ export async function masquer(l, e) {
+-  const versets = [], textes = [];
+-  for (const m of l) {
++  const versets = [], textes = [], coupees = e.g === 'h' && e.nom !== 'Sahih al-Bukhari' ? [] : await aCheval(l.map(m => m.t));
++  for (const [i, m] of l.entries()) {
+     if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');       // ces livres citent aussi le Coran entre parenthèses
+-    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g !== 'h' || e.nom === 'Sahih al-Bukhari' }); voiler(m.t, c); let r = '', k = 0;
+-    for (const x of c) { versets.push([x.fautive ? '…' : m.t.slice(x.a, x.b).replace(/[{}]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
++    const pres = e.g === 't' ? m.ref : '', accolades = e.g !== 'h' || e.nom === 'Sahih al-Bukhari', c = await coranDans(m.t, { pres, accolades }); voiler(m.t, c); await assurer(m.t, c, /^\d+:\d+$/.test(pres) ? pres : '', accolades); for (const x of (coupees[i] || []).filter(x => !c.some(y => y.fautive && y.a < x.b && y.b > x.a))) { for (let k = c.length - 1; k >= 0; k--) if (c[k].a < x.b && c[k].b > x.a) c.splice(k, 1); c.push(x); } if (coupees[i]) c.sort((x, y) => x.a - y.a); let r = '', k = 0;
++    for (const x of c) { versets.push([x.fautive ? '…' : m.t.slice(x.a, x.b).replace(/[{}﴿﴾]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
+     textes.push((r + m.t.slice(k)).replace(/\{(\d+(?:\s*[-،]\s*\d+)*)\}/g, '($1)').replace(/\{/g, '« ').replace(/\}/g, ' »'));       // numéros de versets et paroles du Prophète : des signes que la traduction garde
+   }
+   return { textes, versets };
+diff --git a/coran-garde.js b/coran-garde.js
+index 0e19424..3a68fc3 100644
+--- a/coran-garde.js
++++ b/coran-garde.js
+@@ -245,12 +245,12 @@ export function creerGarde({ textes, comptes }) {
+     const l = decoupe(t, 0).filter(m => !permis(m.i, m.f) && !R.some(x => m.i < x[1] && m.f > x[0]));
+     if (R.length > 300) return { retraits: [[0, t.length, 'cadre']], etat: { annonce: false, queue: [] } };
+     // En arabe, tout le texte est arabe : le poids de rareté y retirait trop de phrases justes (30 au lieu de 17 sur le lot 03B). L'ancienne règle y reste, l'autre sert partout ailleurs.
+-    for (const g of groupes(l, t)) for (const [a, b, motif] of lang === 'ar' ? ressemblances(g, fort) : cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
++    const voir = g => (lang === 'ar' ? ressemblances(g, fort) : cachees(g, fort)); for (const g0 of groupes(l, t)) for (const g of [unefois(g0)]) for (const [a, b, motif] of g.length < g0.length && !voir(g0).length ? [] : voir(g)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
+     // Un verset coupé en petites lignes : les derniers mots de la ligne d'avant sont relus avec les premiers de celle-ci
+     const queue = c.queue || []; if (queue.length && l.length) { const j = [...queue, ...l.slice(0, 14)], q = queue.length; for (const [a, b] of ressemblances(j, c.coupe ? '' : fort, c.coupe)) if (a < q && b > q) retirer(l[0].i, l[b - q - 1].f, 'coupee'); }
+     // Une copie fautive connue coupée par un retour à la ligne : trois ou quatre mots, gardés d'une ligne à l'autre même quand chaque ligne n'en porte qu'un
+     const tous = decoupe(t, 0).filter(m => !permis(m.i, m.f)), fil = c.fil || [], avec = (m, k, L) => { const e = t.slice(m.f, L[k + 1]?.i); return m.x + (/\p{L}/u.test(e) ? ' ' : e || ' '); }; if (fil.length && tous.length) { const tete = t.slice(0, tous[0].i), avant = fil.join('').trimEnd() + ' ' + (/\p{L}/u.test(tete) ? '' : tete), F = fautives(avant + tous.slice(0, 8).map(avec).join('')).filter(x => x.a < avant.length && x.b > avant.length); if (F.length) retirer(tous[0].i, tous[Math.min(3, tous.length) - 1].f, 'fautive'); }
+-    const etat = { fil: [...fil, ...tous.slice(-3).map(avec)].slice(-3), annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
++    const etat = { fil: [...fil, ...tous.slice(-3).map(avec)].slice(-3), annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: !t.trim() || (!tous.length && t.length < 120) ? queue : [...(tous.length < 12 && !/\p{L}{3}/u.test(t.replace(/[\u0600-\u06ff]+/g, '')) ? queue : []), ...tous.filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 }))].slice(-12) };
+     return { retraits: R, etat };
+   }
+   const decoupe = (x, d) => [...x.matchAll(MOT)].filter(m => /[\u0621-\u064a\u0671-\u06d3\ufb50-\ufefc]/.test(m[0])).map(m => ({ x: m[0].replace(SANS, ''), q: squelette(m[0]), i: d + m.index, f: d + m.index + m[0].length }));
+@@ -260,6 +260,8 @@ export function creerGarde({ textes, comptes }) {
+   function suites(t, a, b) { const l = decoupe(t.slice(a, b), a), r = []; for (const m of l) { const d = r.at(-1); if (d && !/\p{Script=Latin}|\p{Script=Cyrillic}|\p{Script=Han}|\p{Script=Bengali}|\p{Script=Devanagari}/u.test(t.slice(d[1], m.i))) d[1] = m.f; else r.push([m.i, m.f]); } return r; }
+   function groupes(l, t) { const r = [], tc = cacher(t); for (const m of l) { if (tc[m.i] === '\u0001') { r.push([]); continue; } const d = r.at(-1); if (d?.length && !/[\p{Script=Latin}\p{Script=Cyrillic}\p{Script=Han}\p{Script=Bengali}\p{Script=Devanagari}.!؟?۔|]/u.test(t.slice(d.at(-1).f, m.i))) d.push(m); else r.push([m]); } return r.filter(x => x.length); }
+ 
++  // (CORAN 04G) « سبحان الله » dit trois fois reste ce qu'il est dit une fois : la répétition seule ne fait pas un verset
++  function unefois(g) { for (let p = 1; p <= 8 && 2 * p <= g.length; p++) if (g.every((m, i) => i < p || m.q === g[i - p].q)) return g.slice(0, p); return g; }
+   // La ligne entière part, jamais un morceau : sans lui, le reste de la phrase peut perdre sa négation, son exception ou son auteur et dire autre chose.
+   // Seules restent les références exactes du Coran, [[2:255]] ou le repère ⟦1⟧ d'une traduction : elles ouvrent le vrai verset.
+   const poserAvis = (t, avis) => retirerLigne(t, avis, [...new Set([...normaliser(t).matchAll(/\[\[(\d[^[\]\n]{0,80})\]\]|⟦\d+⟧/g)].filter(m => !m[1] || reference(m[1])).map(m => m[0]))].join(' '));
+@@ -268,8 +270,14 @@ export function creerGarde({ textes, comptes }) {
+   // Ligne après ligne, en se souvenant de ce qui précède : une annonce, un verset coupé en morceaux
+   // Dans un PDF ou une copie, les lignes « > » qui suivent un verset exact sont l'édition publiée de son sens, posée par l'app : elles restent telles quelles
+   function suivre(o) { let c = {}, retires = 0, edition = false; return { ligne(t) { if (o.cadres) { if (edition && /^>/.test(t) && !/[﴿﴾{}]/.test(t)) return { t, n: 0, motifs: [], etat: c }; const m = /^\s*>?\s*﴿([^﴿﴾]*)﴾(?:\{[\w-]+\})?\s*$/.exec(t); edition = !!m && !!cadreExact(m[1]); if (edition) { c = {}; return { t, n: 0, motifs: [], etat: c }; } } const y = ligne(t, o, c); c = y.etat; retires += y.n; return y; }, oublier() { c = {}; }, get retires() { return retires; } }; }
++  // (CORAN 04G) Un verset en morceaux sur plusieurs lignes : une fois tout le texte connu, les premières lignes partent aussi. Seulement des lignes voisines faites d'arabe, et seulement si le passage en traverse deux.
++  function enMorceaux(T, o) {
++    const fort = FORT.includes(o.lang) ? o.lang : '', R = new Set(); let g = [];
++    const vider = () => { if (new Set(g.map(m => m.ligne)).size > 1) for (const [a, b] of cachees(unefois(g), fort)) { const L = new Set(g.slice(a, b).map(m => m.ligne)); if (L.size > 1 && (b - a >= 5 || ![...L].every(seule))) L.forEach(i => R.add(i)); } g = []; }, seule = i => /^\s*(?:[-*•·]|[\d\u0660-\u0669]+[.)-])\s/.test(T[i]) || decoupe(T[i], 0).length < 2;      // une liste de noms n'est pas un verset en morceaux
++    T.forEach((t, i) => { const l = decoupe(t, 0), autre = t.replace(/[\u0600-\u06ff]+/g, ''); if (!l.length) { if (t.length >= 120) vider(); return; } if (/\p{L}{3}/u.test(autre) || /[\u2067\u2068\[﴿﴾]/.test(t) || l.length > 40) return vider(); g.push(...l.map(m => ({ ...m, ligne: i }))); if (g.length > 300 || /[.!؟?۔}]\s*$/.test(t)) vider(); }); vider(); return R;
++  }
+   // Un texte entier. Rend { texte, retires, motifs } ; l'original n'est jamais modifié
+-  function proteger(texte, o) { const s = suivre(o), T = String(texte).split('\n'), l = T.map(x => s.ligne(x)); for (const x of fautivesJointes(T)) for (const { i } of x.morceaux) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['fautive'] }; return { texte: l.map(y => y.t).join('\n'), retires: l.reduce((n, y) => n + y.n, 0), motifs: l.flatMap(y => y.motifs) }; }
++  function proteger(texte, o) { const s = suivre(o), T = String(texte).split('\n'), l = T.map(x => s.ligne(x)); for (const x of fautivesJointes(T)) for (const { i } of x.morceaux) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['fautive'] }; if (!o.cadres && !l.every(x => x.n)) for (const i of enMorceaux(T, o)) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['coupee'] }; return { texte: l.map(y => y.t).join('\n'), retires: l.reduce((n, y) => n + y.n, 0), motifs: l.flatMap(y => y.motifs) }; }
+   // Au fil de l'écriture : rien ne sort avant que sa ligne soit finie et contrôlée. Une conclusion déjà montrée ne pourrait plus être retirée avec sa preuve.
+   function flux(o) {
+     let reste = ''; const s = suivre(o);
+@@ -284,7 +292,22 @@ export function creerGarde({ textes, comptes }) {
+     const F = sansFautives(t); let n = F.ids.length; const texte = F.texte.replace(/[{﴿]([^{}﴿﴾]+)[}﴾]/g, (m, x) => { const l = decoupe(x, 0); if (!l.length) return m; const s = l.map(y => y.q).join(''); if (s && plat.includes(s) && !contredite(l, 0, l.length)) return m; if (l.length < 3 && !contredite(l, 0, l.length)) return m; n++; return '[…]'; });
+     return { texte, n };
+   }
+-  return { reference, passage, analyser, proteger, flux, suivre, elider, cadreExact };
++  // ── UNE CITATION DANS UN LIVRE ── (CORAN 04G) Tous les versets où ces mots se lisent, aux mêmes coupures et sans qu'une voyelle écrite le contredise. Aucun : ce texte n'est pas celui du mushaf. Plusieurs : le numéro n'est pas certain.
++  const rangDe = []; { let n = -1, s = 0, a = 0; for (const m of mots) { if (m.s !== s || m.a !== a) { n++; s = m.s; a = m.a; } rangDe.push(n); } }
++  function situer(t) {
++    const l = decoupe(t, 0).filter(m => m.q), s = l.map(m => m.q).join(''), R = new Map(); if (!s) return [];
++    for (let p = plat.indexOf(s), n = 0; p >= 0 && n < 400; p = plat.indexOf(s, p + 1), n++) {
++      if (!bords[p] || !bords[p + s.length]) continue; let k = motA(p), juste = true; const d = k;
++      for (const m of l) { while (mots[k] && !mots[k].q) k++; if (mots[k]?.q !== m.q) { let y = '', o = ''; while (mots[k] && y.length < m.q.length) { y += mots[k].q; o += mots[k].o; k++; } if (y !== m.q || contredit(m.x, o)) { juste = null; break; } continue; } if (contredit(m.x, mots[k].o)) { juste = false; break; } k++; }
++      if (juste) { const a = mots[d], b = mots[k - 1]; R.set(`${a.s}:${a.a}${b.a > a.a ? '-' + b.a : ''}`, rangDe[d]); }
++    }
++    return [...R].map(([ref, rang]) => ({ ref, rang }));
++  }
++  /** Les passages d'un texte arabe qui ressemblent à un verset sans être le sien : [a, b] */
++  const proches = t => groupes(decoupe(t, 0), t).flatMap(g => ressemblances(g, 'ar').map(([a, b]) => [g[a].i, g[b - 1].f]));
++  /** La part de ces mots qui se lit, à peu près, dans un même passage du mushaf */
++  const part = t => { const l = decoupe(t, 0); if (!l.length) return 0; const pris = new Set(); for (const [a, b] of [...ressemblances(l, '', true), ...(l.length > 2 ? rares(l, SEUILS.voyelles) : [])]) for (let i = a; i < b; i++) pris.add(i); return pris.size / l.length; };
++  return { situer, proches, part, reference, passage, analyser, proteger, flux, suivre, elider, cadreExact };
+ }
+ // L'avis prend la place de la ligne ; la puce, le titre, le retrait ou la rangée du tableau restent en forme
+ export function retirerLigne(t, avis, refs = '') {

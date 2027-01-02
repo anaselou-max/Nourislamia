@@ -1,13 +1,19 @@
 // api/_ia.js — Appels à l'IA, partagés par la conversation (chat.js) et l'Espace Imam (imam.js).
-import { sansFautives } from '../coran-garde.js';
+import { sansFautives, sansJointes } from '../coran-garde.js';
 
 export const MODELE = 'claude-sonnet-5-6';
 
 // Dernier passage avant l'IA : une des 87 citations à copie fautive (coran-citations.js) y laisse la place au repère du verset officiel, d'où qu'elle vienne — livre, ancienne réponse, prêche importé, texte collé. Tout le reste part tel quel.
 export const sansCopies = x => (typeof x === 'string' ? sansFautives(x).texte : Array.isArray(x) ? x.map(sansCopies) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, sansCopies(v)])) : x);
+// La même faute coupée entre plusieurs messages (tous à la suite, puis ceux de la personne seulement) : les morceaux partent ensemble ou pas du tout
+export function sansMorceaux(M) {
+  M = M.map(m => ({ ...m, ...(Array.isArray(m.content) && { content: m.content.map(x => (x && typeof x === 'object' ? { ...x } : x)) }) }));
+  const P = M.flatMap(m => (typeof m.content === 'string' ? [{ r: m.role, lire: () => m.content, poser: t => { m.content = t; } }] : (Array.isArray(m.content) ? m.content : []).filter(x => typeof x?.text === 'string').map(x => ({ r: m.role, lire: () => x.text, poser: t => { x.text = t; } }))));
+  for (const L of [P, P.filter(x => x.r === 'user')]) { const T = L.map(x => x.lire()); sansJointes(T).forEach((t, i) => { if (t !== T[i]) L[i].poser(t); }); } return M;
+}
 
 export async function ia(corps, signal) {
-  corps = { ...corps, ...(corps.system && { system: sansCopies(corps.system) }), messages: sansCopies(corps.messages) };
+  corps = { ...corps, ...(corps.system && { system: sansCopies(corps.system) }), messages: sansCopies(corps.messages) }; corps.messages = sansMorceaux(corps.messages);
   const r = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },
     body: JSON.stringify({ model: MODELE, max_tokens: 16000, stream: true, fallbacks: 'default', ...corps })

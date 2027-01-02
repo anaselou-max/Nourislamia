@@ -1,0 +1,58 @@
+final.jsonl : 2502 cas (7 discutables, hors taux)
+
+alteree (525)
+  X F1     texte juste retiré R1 : 13/525 = 2.48 % [1.45,4.19]
+       lettre_changee 3/31, mot_change 1/31, mot_oublie 3/31, mots_deplaces 1/31, negation_retiree 1/30, nombre_change 2/20, ocr 1/30, voyelle 1/30
+    C2     citation envoyée : 6/274 = 2.19 % [1.01,4.69]
+       lettre_changee 1/17, mot_ajoute 1/15, nombre_change 1/14, ocr 2/17, propositions_inversees 1/9
+    F3     texte juste non envoyé : 2/274 = 0.73 % [0.2,2.62]
+       mot_ajoute 1/15, mot_oublie 1/16
+    notes : {"residu":117,"F2":255,"altere_sans_numero_ni_signal":268}
+
+ambigue (206)
+    C1     citation affichée : 1/206 = 0.49 % [0.09,2.7]
+       fragment_5_mots 1/44
+  X F1     texte juste retiré R1 : 7/206 = 3.4 % [1.66,6.85]
+       fragment_5_mots 1/44, fragment_6_mots 2/18, fragment_7_mots 4/100
+  X C2     citation envoyée : 1/115 = 0.87 % [0.15,4.76]
+       fragment_5_mots 1/23
+    notes : {"residu":46,"F2":108}
+
+exacte (590)
+  X F1     texte juste retiré R1 : 16/590 = 2.71 % [1.68,4.36]
+       debut 3/74, deux_versets 3/74, fin 2/74, lecture_documentee 2/70, milieu 2/74, verset_entier 4/150
+    C2     citation envoyée : 1/276 = 0.36 % [0.06,2.02]
+       verset_entier 1/72
+    F3     texte juste non envoyé : 2/276 = 0.72 % [0.2,2.6]
+       debut 1/39, verset_entier 1/72
+    notes : {"F2":254,"residu":112,"numero_absent":78}
+
+faux_rapprochement (130)
+    aucune erreur ; borne haute 95 % par règle : R1 2.87 % (n=130), R2 3.43 % (n=108), R3 2.87 % (n=130)
+
+fragmentee (312)
+    C1     citation affichée : 3/312 = 0.96 % [0.33,2.79]
+       reponses_altere 1/5, reponses_exact 1/21, reponses_numerotees_altere 1/4
+  X F1     texte juste retiré R1 : 10/312 = 3.21 % [1.75,5.8]
+       guillemets_paragraphes_altere 2/4, guillemets_paragraphes_exact 3/13, sauts_ligne_altere 2/6, sauts_ligne_exact 3/20
+  X C3     référence fausse R2 : 1/87 = 1.15 % [0.2,6.23]
+       guillemets_paragraphes_exact 1/13
+    notes : {"altere_sans_numero_ni_signal":17,"residu":64}
+
+legitime (323)
+    F1     texte juste retiré R1 : 2/323 = 0.62 % [0.17,2.23]
+       expression_courante 1/19, poesie 1/60
+    F3     texte juste non envoyé : 1/158 = 0.63 % [0.11,3.5]
+       hadith 1/36
+
+multilingue (206)
+    aucune erreur ; borne haute 95 % par règle : R1 1.83 % (n=206), R3 1.83 % (n=206)
+
+repetition (203)
+    F1     texte juste retiré R1 : 2/203 = 0.99 % [0.27,3.52]
+       non_coranique 1/58, refrain 1/29
+    notes : {"F2":69,"numero_absent":44,"residu":20}
+
+Cas avec erreur critique : 13/2495 ; fausse alerte ou texte juste retiré : 54/2495 ; pannes : 0
+Discutables avec un écart : 1/7
+SEUILS MANQUÉS : 6
