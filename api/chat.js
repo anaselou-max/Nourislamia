@@ -7,7 +7,7 @@ import { origineAdmise, compte } from './_acces.js';
 import { ia } from './_ia.js';
 import { laisserPasser, passages, fichesLivres, connusLivres, versetExiste } from './_livres.js';
 import { chercher, connus, dansNosTextes, fiches, poser, replier, mettreDeCote, remettre } from './_preuves.js';
-import { gardien } from './_coran.js';
+import { gardien, HYBRIDE } from './_coran.js';
 
 const MAX_MESSAGES = 8, MAX_QUESTION = 8000, MAX_TRADUCTION = 40000, MAX_TOTAL = 160000;
 
@@ -78,7 +78,7 @@ export default async function handler(req, res) {
       // Sans la liste contrôlée, l'IA répond quand même, mais ne rapporte aucun hadith
       const trouves = await chercher(messages, arret.signal).catch(e => { if (arret.signal.aborted) throw e; console.error('[chat] recherche', e.message); return { hadiths: new Map(), versets: [] }; });
       laisserPasser(req); const P = await passages(trouves.versets, lang).catch(e => { console.error('[chat] livres', e.message); return new Map(); });
-      hadiths = fiches(trouves.hadiths); livres = fichesLivres(P); transmis = [...trouves.hadiths.keys(), ...P.keys()]; filtre = poser(trouves.hadiths, lang, false, P);
+      hadiths = fiches(trouves.hadiths); livres = fichesLivres(P); transmis = [...trouves.hadiths.keys(), ...P.keys()]; filtre = poser(trouves.hadiths, lang, false, P, HYBRIDE ? '\ue000…' : '…');
     } else {      // les hadiths repassent par leur repère : le texte, le degré et la référence sont posés de nouveau, dans la langue demandée
       const texte = replier(messages[0].content), c = mettreDeCote(texte), a = remettre(c.l), b = poser(await connus(texte), lang, true, await connusLivres(texte)); messages[0].content = c.texte;
       filtre = { ajouter: async t => b.ajouter(await a.ajouter(t.replace(/[\u2066-\u2069]/g, ''))),      // l'IA ne pose jamais les signes d'un hadith contrôlé
@@ -86,7 +86,7 @@ export default async function handler(req, res) {
     }
     const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths, livres });
     // Le Coran : dernière porte avant le lecteur, après toutes les autres transformations
-    const G = await gardien({ lang, ou: body.mode, reperes: question, connu: await dansNosTextes().catch(() => null) }), porte = G.flux(); let recu = ''; if (G.reviser && question) { const f = filtre, n = t => { recu += t; return t; }; filtre = { pose: f.pose, ajouter: async t => n(await f.ajouter(t)), finir: async () => n(await f.finir()) }; }
+    const G = await gardien({ lang, ou: body.mode, reperes: question, connu: await dansNosTextes().catch(() => null) }), porte = G.flux(); let recu = ''; if (G.reviser && question) { const f = filtre, n = t => { recu += t; return t.replace(/\ue000/g, ''); }; filtre = { pose: f.pose, ajouter: async t => n(await f.ajouter(t)), finir: async () => n(await f.finir()) }; }
     const flux = await ia({ system, messages }, arret.signal);
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');

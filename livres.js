@@ -206,7 +206,7 @@ export async function ouvrirLivres({ langue: choisie = 'fr', L, ou = '', toast, 
       return r;
     }
     // Une traduction gardée sur l'appareil avant ce contrôle repasse ici : la copie fautive y laisse « … » et le lien du verset
-    const rendre = (t, versets) => esc(sansCopie(t)).replace(/⟦(\d+)⟧/g, (_, k) => { let [ar, ref] = versets[k - 1] || []; const [f] = fautives(ar || ''); if (f) { ar = '…'; ref = f.v; } return ar ? `<span class="lv-cit" data-contenu="citation"><span lang="ar" dir="rtl">﴿${esc(ar)}﴾</span>${ref ? ` <button data-lv="verset" data-p="${esc(ref)}">\u2066(${ch(ref)})\u2069</button>` : ''}</span>` : ''; });
+    const rendre = (t, versets) => esc(sansCopie(t)).replace(/⟦(\d+)⟧/g, (_, k) => { let [ar, ref, , sr] = versets[k - 1] || []; const [f] = fautives(ar || ''); if (f) { ar = '…'; ref = f.v; } return ar ? `<span class="lv-cit" data-contenu="citation"><span lang="ar" dir="rtl">${sr === 'sr' ? `«${esc(ar)}»` : `﴿${esc(ar)}﴾`}</span>${ref ? ` <button data-lv="verset" data-p="${esc(ref)}">\u2066(${ch(ref)})\u2069</button>` : ''}</span>` : ''; });
     let a = 0, b = 0, plein = false, minuterie = 0, page = 0, sens = 1, colle = place.i;
     p.innerHTML = `<div class="lv-lecture"><div class="lv-avis"></div><div class="lv-texte"></div></div>`; const zone = p.firstChild, T = zone.querySelector('.lv-texte');
     const verset = async (ref, l) => { try { const q = await passageCoran(ref, l); return carte(q, { langue: l, L }); } catch (x) { return ''; } };

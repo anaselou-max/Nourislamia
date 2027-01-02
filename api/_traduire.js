@@ -29,10 +29,11 @@ async function masquerHybride(l, e, tel) {      // tel : garder l’écriture du
   const H = await hybride(), versets = [], textes = [], accolades = e.g !== 'h' || e.nom === 'Sahih al-Bukhari'; for (const m of l) if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');
   const coupes = H.aCheval(l.map(m => m.t), accolades);
   for (const [i, m] of l.entries()) {
-    const pres = e.g === 't' && /^\d+:\d+$/.test(m.ref) ? m.ref : '', c = H.zones(m.t, { pres, accolades, deja: await coranDans(m.t, { pres, accolades }) });
+    const pres = e.g === 't' && /^\d+:\d+$/.test(m.ref) ? m.ref : '', c = H.zones(m.t, { pres, accolades, tout: e.g === 't', deja: await coranDans(m.t, { pres, accolades }) });
     for (const x of coupes[i] || []) { const T = c.filter(y => y.a < x.b && y.b > x.a); if (T.length === 1 && T[0].a <= x.a && T[0].b >= x.b) continue; for (const y of T) { x.a = Math.min(x.a, y.a); x.b = Math.max(x.b, y.b); c.splice(c.indexOf(y), 1); } c.push({ ...x, ref: '' }); }
     voiler(m.t, c); let r = '', k = 0;
-    for (const x of c) { versets.push([x.fautive ? '…' : x.ref && !tel ? H.officiel({ a: x.a0, b: x.b0 }) : m.t.slice(x.a, x.b).replace(/[{}﴿﴾«»"“”]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
+    for (const x of c) { versets.push([x.fautive ? '…' : x.ref && !tel ? H.officiel({ a: x.a0, b: x.b0 }) : m.t.slice(x.a, x.b).replace(/[{}﴿﴾«»"“”]/g, '').trim(), x.ref, ...(x.ref || x.fautive ? [] : ['', 'sr'])]);      // sr : sans référence certaine, montré entre guillemets et non entre les signes du Coran
+      r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
     textes.push((r + m.t.slice(k)).replace(/\{(\d+(?:\s*[-،]\s*\d+)*)\}/g, '($1)').replace(/\{/g, '« ').replace(/\}/g, ' »'));
   }
   return { textes, versets };
@@ -60,7 +61,13 @@ export function defaut(source, rendu, langue) {
     if (source[i].length > 200 && t.length < source[i].length * (/^zh/.test(langue) ? .12 : .35)) return 'court';
     if (/[﴿﴾]/.test(t)) return 'verset';
     // (CORAN 04H) Un numéro de verset, ou une traduction du verset entre guillemets collée à son repère, que le texte ne portait pas
-    if (HYBRIDE) { const n = x => (x.replace(/⟦\d+⟧/g, '').replace(/[٠-٩۰-۹०-९০-৯]/g, c => '٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९০১২৩৪৫৬৭৮৯'.indexOf(c) % 10).match(/\d{1,3}\s?[:：]\s?\d{1,3}/g) || []).map(x => x.replace(/\s/g, '').replace('：', ':')), S = n(source[i]); if (n(t).some(x => !S.includes(x))) return 'numero'; if (t.replace(/⟦\d+⟧/g, '⟧').match(/⟧[\s:,،(]*[«"“「]/g)?.length > (source[i].replace(/⟦\d+⟧/g, '⟧').match(/⟧[\s:,،(]*[«"“「]/g)?.length || 0)) return 'verset'; if ((t.match(/⟦(\d+)⟧/g) || []).join() !== (source[i].match(/⟦(\d+)⟧/g) || []).join() && /^(?:ur|fa|ar)$/.test(langue)) return 'reperes'; }
+    if (HYBRIDE) {
+      const plie = x => x.replace(/[٠-٩۰-۹०-९০-৯]/g, c => '٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९০১২৩৪৫৬৭৮৯'.indexOf(c) % 10), sans = x => plie(x.replace(/⟦\d+⟧/g, '§')), S = new Set((sans(source[i]).match(/\d+/g) || [])), T = sans(t);
+      for (const m of T.matchAll(/(\d{1,3})\s?[:：]\s?(\d{1,3})/g)) if (!S.has(m[1]) || !S.has(m[2])) return 'numero';
+      for (const m of T.matchAll(/§[^§\d\n]{0,40}?(\d{1,3})(?!\d)|(?<!\d)(\d{1,3})[^§\d\n]{0,12}§/g)) if (!S.has(m[1] || m[2])) return 'numero';
+      if (t.replace(/⟦\d+⟧/g, '⟧').match(/⟧[\s:,،(]*[«"“「]/g)?.length > (source[i].replace(/⟦\d+⟧/g, '⟧').match(/⟧[\s:,،(]*[«"“「]/g)?.length || 0)) return 'verset';
+      if ((t.match(/⟦(\d+)⟧/g) || []).join() !== (source[i].match(/⟦(\d+)⟧/g) || []).join()) return 'reperes';      // deux citations échangées changent ce que chacune prouve
+    }
     // L'arabe laissé dans la traduction doit venir du texte
     if (!N.rtl(langue)) { const s = ` ${nu(source[i])} `; for (const m of t.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []) if (nu(m) && !s.includes(` ${nu(m)} `)) return 'arabe'; }
   }

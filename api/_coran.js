@@ -37,7 +37,7 @@ export async function gardien({ lang = 'fr', ou = '', reperes = false, ...plus }
   // Un texte entier, relu avec ses dépendances : { texte, retires, lignes : [{ texte, averti }] }
   const { dependance: douteux, incomplet } = (await textes(lang)).coran;
   if (G) return { ...(HYBRIDE && { reviser(t) {
-      const T0 = String(t).split('\n'), T = o.assembler ? o.assembler(T0) : T0, r = G.proteger(T.join('\n'), { ...o, detail: true }), R = r.lignes.map(x => ({ texte: x.t, averti: !!x.n })), partis = new Set(), U = [];
+      const T0 = String(t).split('\n'), T = o.assembler ? o.assembler(T0) : T0, r = G.proteger(T.join('\n'), { ...o, detail: true }), R = (T.forEach((x, i) => { const y = r.lignes[i]; for (const m of x.matchAll(/\ue000…/g)) { if (!y.n) { y.n = 1; y.ou = []; } (y.ou ||= []).push([m.index, m.index + 2]); } }), r.lignes.map(x => ({ texte: x.t.replace(/\ue000/g, ''), averti: !!x.n }))), partis = new Set(), U = [];
       // L'unité est la phrase entière, jamais un morceau de phrase : dans un paragraphe, les phrases qui ne touchent pas la citation restent
       T.forEach((x, i) => { const y = r.lignes[i], P = y.n && y.ou && !/^\s*(?:\||#)/.test(x) ? phrases(x, y.ou) : [[0, x.length]]; for (const [a, b] of P) { const ote = !!y.n && (P.length === 1 || y.ou.some(z => z[0] < b && z[1] > a)); if (ote) partis.add(U.length); U.push({ i, a, b, ote, x: y.n ? x.slice(a, b) : y.t, v: x.slice(a, b) }); } });
       if (partis.size) {

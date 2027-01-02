@@ -1,5 +1,7 @@
 # AGENTS 03 — comparer trois moteurs avec la vraie IA (préparé, NON lancé)
 
+> **Mise à jour CORAN 04H (02/01/2027)** : le programme à trois moteurs existe et tourne avec une fausse IA (`outils/coran-04h/essai-prive.mjs`). Moteurs, budget et arrêts à jour : `docs/science/coran-04h/04-ESSAI-REEL.md`. Toujours non lancé.
+
 02/01/2027. 0 $ dépensé. Rien ne part sans un accord écrit, un plafond et la clé. Les 52 questions réservées restent fermées.
 
 **Question posée** : une seule IA, aidée de contrôles gratuits, garde-t-elle mieux les conditions, exceptions et négations que le moteur en ligne, sans abîmer ses réponses ?

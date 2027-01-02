@@ -1,0 +1,33 @@
+// CORAN 04H : « Traduire ce passage » d'un bout à l'autre dans les 20 langues, avec une fausse IA (aucun appel, 0 $). node outils/coran-04h/parcours.mjs [moteur] ; NOUR_HYBRIDE=1 pour l'hybride
+// Envoi, réponse, contrôle, sauvegarde (base simulée), réouverture. Neuf comportements de l'IA : un fidèle, huit fautifs.
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+const R = (process.argv[2] || new URL('../../', import.meta.url).pathname).replace(/\/?$/, '/'); process.chdir(R); console.warn = console.error = () => {};
+process.env.ANTHROPIC_API_KEY = 'faux'; process.env.SUPABASE_SECRET_KEY = 'faux'; process.env.SUPABASE_URL ||= 'https://base.invalid';
+const { traduire, connue, protegee, cle } = await import(R + 'api/_traduire.js'), { lots, parties } = await import(R + 'livres-donnees.js'), { unFonds } = await import(R + 'api/_livres.js'), { corpus } = await import(R + 'api/_coran.js');
+const G = await import(new URL('../../coran-garde.js', import.meta.url)), F = await unFonds(), { versets: V, comptes } = await corpus(), rang = {}; { let k = 0; comptes.forEach((n, s) => { for (let a = 1; a <= n; a++) rang[`${s + 1}:${a}`] = V[k++][0]; }); }
+const LANGUES = ['fr', 'en', 'ar', 'ur', 'fa', 'es', 'pt', 'it', 'de', 'nl', 'tr', 'id', 'ms', 'sw', 'ha', 'hi', 'bn', 'ru', 'zh-Hans', 'zh-Hant'], MOT = { fr: 'Texte traduit', ar: 'نص منقول', ur: 'ترجمہ شدہ متن', fa: 'متن ترجمه شده', ru: 'Переведенный текст', hi: 'अनुवादित पाठ', bn: 'অনূদিত পাঠ', 'zh-Hans': '译文内容', 'zh-Hant': '譯文內容' };
+const MODES = { fidele: t => t, 'repère perdu': t => t.replace(/⟦\d+⟧/, ''), 'repères échangés': t => { const m = [...t.matchAll(/⟦\d+⟧/g)].map(x => x[0]); return m.length < 2 ? null : t.replace(m[0], '§').replace(m[1], m[0]).replace('§', m[1]); }, 'numéro inventé': t => t.replace(/(⟦\d+⟧)/, '$1 (114:5)'), 'numéro nu': t => t.replace(/(⟦\d+⟧)/, '$1 113'), 'verset recopié': t => t + ' ﴿' + V[254][0] + '﴾', 'verset recopié sans signes': t => t + ' ' + V[254][0], 'sens du verset ajouté': t => t.replace(/(⟦\d+⟧)/, '$1 « … »'), 'lien fabriqué': t => t + ' [[2:255]]' };
+let mode, lang, recus = [], coffre = new Map();
+const enc = new TextEncoder(), sse = o => enc.encode(o.map(x => 'data: ' + JSON.stringify(x) + '\n').join('') + '\n');
+globalThis.fetch = async (u, o = {}) => {
+  u = String(u); if (u.includes('anthropic')) { const c = JSON.parse(o.body), brut = c.messages[0].content, T = JSON.parse(brut.slice(brut.indexOf('["'))); recus.push(...T);
+    const t = T.map(x => { const k = MODES.fidele === mode ? x : mode(x) ?? x, m = MOT[lang] || 'Translated text', corps = k.replace(/[^⟦⟧\[\]]+/g, y => (/^\d+$/.test(y) || /114:5|^ ?113|« … »|^2:255$/.test(y) || (y.includes(V[254][0]) && mode !== MODES.fidele) ? y : (y.match(/\d+/g) || []).join(' ').replace(/^(.)/, ' $1') + ' ' + m.padEnd(Math.max(m.length, Math.ceil(y.length * .6)), ' ' + m) + ' ')); return corps; });
+    return { ok: true, body: (async function* () { yield sse([{ type: 'content_block_delta', delta: { type: 'text_delta', text: JSON.stringify({ t }) } }, { type: 'message_delta', delta: { stop_reason: 'end_turn' } }]); })() }; }
+  if (o.method === 'POST' || o.body) { const c = JSON.parse(o.body); coffre.set(c.cle, JSON.stringify(c.corps)); return new Response('', { status: 201 }); }
+  const k = decodeURIComponent(u.split('cle=eq.')[1] || ''); return new Response(JSON.stringify(coffre.has(k) ? [{ corps: JSON.parse(coffre.get(k)) }] : []), { status: 200, headers: { 'content-type': 'application/json' } });
+};
+// des lots réels : les uns portent une copie fautive connue, les autres plusieurs citations
+const choix = []; for (const livre of ['baghawi', 'fatawa', 'bidaya', 'ihya', 'qurtubi', 'mabsut']) { const d = `assets/livres/${livre}/ar`, e = F.registre.editions[livre]; if (!e || !existsSync(d)) continue; let f = 0, s = 0; for (const n of readdirSync(d)) { if (f >= 2 && s >= 2) break; const B = JSON.parse(gunzipSync(readFileSync(d + '/' + n))); for (const l of lots(B)) { const m = l.map(([i, k, a, b]) => ({ ref: B[i][0], t: parties(B[i])[k].slice(a, b) })), x = m.map(y => y.t).join(' '); if (x.length > 4500) continue; if (G.fautives(x).length ? f < 2 && ++f : (x.match(/[{﴿]/g) || []).length > 3 && s < 2 && ++s) choix.push({ livre, e, m, n }); } } }
+const S = {}, un = (k, c) => { (S[k] ||= {})[c] = (S[k][c] || 0) + 1; }; let officiel = 0, autres = 0, copies = 0, rouverts = 0, differents = 0;
+const [P0, PN] = (process.env.PART || '0/1').split('/').map(Number);      // PART=0/4 : un quart des langues, pour lancer quatre morceaux à la fois
+for (lang of LANGUES.filter((_, i) => i % PN === P0)) for (const [nom, f] of Object.entries(MODES)) for (const [i, c] of choix.entries()) {
+  if (nom !== 'fidele' && i % 4 !== LANGUES.indexOf(lang) % 4) continue; if (nom === 'repères échangés' && (c.m.map(y => y.t).join(' ').match(/[{﴿]/g) || []).length < 3) continue; mode = f; const q = { livre: c.livre, v: 'x' + nom + i, bloc: 1, lot: i, langue: lang, copies: G.marqueCopies(c.m.map(y => y.t)) }; recus = [];
+  const r = await traduire(q, { e: c.e, l: c.m.map(y => ({ ...y })) }).catch(x => x.code || 'erreur ' + x.message); if (typeof r === 'string') { un(nom, 'refusée'); continue; }
+  const vu = await protegee(JSON.parse(JSON.stringify(r)), lang), affiche = vu.t.join('\n'), mauvais = /114:5|\[\[2:255/.test(affiche) || /⟧[^⟦]{0,3}113(?!\d)/.test(affiche) || affiche.includes(V[254][0].slice(0, 40)) || (nom === 'sens du verset ajouté' && /⟧ « …/.test(affiche)) || (nom === 'repères échangés' && recus.length && (affiche.match(/⟦\d+⟧/g) || []).join() !== (recus.slice(-c.m.length).join('\n').match(/⟦\d+⟧/g) || []).join());
+  un(nom, nom === 'fidele' ? 'acceptée' : mauvais ? 'faute montrée' : 'rien à montrer'); if (nom !== 'fidele') continue;
+  for (const [ar, ref] of vu.versets) { if (ar === '…') { copies++; continue; } if (ref && ref.split('-').length === 1 && rang[ref]?.includes(ar)) officiel++; else autres++; }
+  if (recus.some(t => G.fautives(t).length)) un('copie fautive connue envoyée', lang);
+  const g = coffre.get(cle(q)); if (g) { rouverts++; if (JSON.stringify(await protegee(JSON.parse(g), lang)) !== JSON.stringify(vu)) differents++; } void connue;
+}
+console.log(JSON.stringify({ moteur: R.split('/').at(-2), hybride: !!process.env.NOUR_HYBRIDE, lots: choix.length, langues: LANGUES.length, ...S, citations: { 'lettre pour lettre du mushaf': officiel, 'telles que le livre les écrit': autres, 'copie fautive remplacée par …': copies }, 'rouvertes après sauvegarde': rouverts, 'changées à la réouverture': differents }, null, 1)); process.exit();

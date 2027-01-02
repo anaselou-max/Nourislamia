@@ -1,0 +1,374 @@
+diff --git a/api/_copies-liste.js b/api/_copies-liste.js
+new file mode 100644
+index 0000000..7b7b02b
+--- /dev/null
++++ b/api/_copies-liste.js
+@@ -0,0 +1,109 @@
++// api/_copies-liste.js — Les 87 citations du Coran dont la copie numérique porte une faute démontrée (CORAN 04 et 04B). Écrit par programme, jamais à la main ; contrôlé par outils/coran-04e/registre.mjs.
++// Ni texte fautif, ni correction : un numéro stable, le livre et le passage d'où elle vient, le verset officiel à ouvrir, et les empreintes de trois ou quatre mots qui ne se lisent que là.
++// La faute est celle de la copie numérique reçue ; rien ne permet de l'attribuer à l'auteur du livre.
++export const CITATIONS = [
++["CP-4d7df56d52f9","baghawi/2:171","2:171","18g2xcz8zjf"],
++["CP-0d2ffcfd1348","bidaya/2:314","20:123","1zf87penqpf","f0oqe9y2ni","?1qg0bbnd8fx:178ehlk5szw"],
++["CP-5658b28e5f53","bidaya/2:465","11:44","ols1m8bt8g","1xe2r3ryjqg"],
++["CP-88592c332fa6","bidaya/2:533","46:24","297we858vuk"],
++["CP-1765f5e94a73","bidaya/14:231","35:10","2g42n9tygby"],
++["CP-56694e78bce8","bidayamujtahid/1:51","4:43","?1cfu6vfi5rt:7dhrzgommz","?b0xdapb5td:25evux0istc","?13xo869mfes:jz71s0pi5y"],
++["CP-585cb908af63","bidayamujtahid/8:18","2:221","2dqy1bqdtry","2dhu5dvhfzm"],
++["CP-bb194b43b7d2","bidayamujtahid/8:55","4:23","1ne0jzmb3vi","1y5j58ut4y1","19xxu4sk4uo"],
++["CP-94e80b9e2e85","fatawa/1:313","39:2","15hcalrzqy","?1dn1zwakxxa:264tencdlzf","?3kiaesik3o:q9wcapkmb4"],
++["CP-f32162a57a0b","fatawa/1:539","42:21","6f80vq1od4","euglhnhbzg","2bhnbez5eql","iqpg80qac9"],
++["CP-18fa4e6f4dd8","fatawa/2:214","81:20","kzgmmyhwxz","1yl61debkv5"],
++["CP-896ce661b56d","fatawa/5:288","83:28","ppprtmschh"],
++["CP-0dbf0c1ef956","fatawa/14:337","4:78","1a0obpl2gtv"],
++["CP-b5b90d591c27","fatawa/15:152","12:23","a37sog3k6z"],
++["CP-76f02ba899b4","fatawa/15:539","22:30","12wbalzoc7j","mf7yz1asrj"],
++["CP-23b827083520","fatawa/22:376","1:1","1za8mhchbzc","11vwvzlm6n8"],
++["CP-50c4ae2fe679","fatawa/26:200","17:56","?28brk7u7vb2:1xu8pg3oxun"],
++["CP-fd68107cea00","fatawa/27:179","39:2","29l3fh607dc"],
++["CP-ce3a25221891","fatawa/27:539","16:113","21keyg3ex8e","198k02qjuff","1brpdo3x3p5"],
++["CP-38601475b277","fatawa/28:39","67:20","16bz7ikne6j","nk5b8b9puk","1h5artpxbrh"],
++["CP-77fd574048e1","fatawa/28:316","12:54","1wl3uruty33","z2zr1acw7q"],
++["CP-8b59676359c0","fatawa/28:328","2:153","34yaedbd5a","2eqhn152kiv","2ezyukj9dcn","x1xcf7czdm","?2akdxq97azd:6qzn1vixj4","hxpzxde1sm","1aim38l0z31","2a0rmf8tx7a","17h524sk9uo"],
++["CP-4f84ffe46658","fatawa/28:453","11:88","?1b6mlcj1ez1:b4lf93zdnt"],
++["CP-7fe4726f119d","ibnkathir/9:100","62:3","1suo2aqlxzz"],
++["CP-59777f591265","ibnkathir/75:21","75:21","=1nrl47cxm57","=5zb0j0fpec"],
++["CP-5302fc1f7fc1","ilam/1:365","25:46","r4zv9kisj1","2asz6patvmu","1fdtwrohlmu"],
++["CP-0aab27780bde","ilam/2:7","2:194","=jastpmyimq"],
++["CP-8cd46e4906df","ilam/4:465","74:56","1pcpd4fbx0z"],
++["CP-3e440438db5c","muhalla/1:130","49:6","kvoflmgzmp","9dpvkqivsb","jakmgvcidk"],
++["CP-9d23bdbe39e3","qisas/2:60","2:22","ivzxv62e30","tnf7bzs8f2","1umpvl0wcgw"],
++["CP-223dca108ef3","qisas/2:76","7:128","13mycrkgje6","w5s0kwz9z9","77xz8qzg4w"],
++["CP-d0072648ac20","qisas/2:407","38:26","cyndogmvz","udx2hb0ygq","o3wsm2tlod"],
++["CP-0adffc4a0497","qurtubi/3:788","2:109","b29ygm5ga2"],
++["CP-962b66160b87","qurtubi/3:1023","2:160","=bif4mxog12","=1c4q5ggw2ku"],
++["CP-51bc7bc435a2","qurtubi/3:1719","2:229","vo82kj1e4","ml8855zqtr","1dyn0xeampb"],
++["CP-959009e03f72","riyad/1851","23:51","1rpvt866f5u","18gdximhvag","1md9nq6fkk2"],
++["CP-08acc94f1400","sadi/27:87","27:87","jgllcpti1k"],
++["CP-b5141325ff82","sadi/29:42","53:23","?1d7jijpohrt:2ax4xaf3g30","?1oak71g48xp:0","?1frmuv917p8:0","?1jnx98xnuef:0"],
++["CP-91e07829a71a","sadi/41:36","41:36","?20tjk615c3k:1xftkukhhy0"],
++["CP-17f6f7bc1377","sadi/57:4","57:4","hnt7v4xfm6","9038xrgui"],
++["CP-74ae8662b695","sadi/80:37","80:37","26o0iuyw9xr","1zti119ml96","u7i30vi0m5"],
++["CP-b76e67e8d1ba","tabari/3:107","3:107","wtu9b2n0zd","2byvtmaf60j","?f52ahf7hs4:0"],
++["CP-10345c888247","tabari/3:155","3:155","?pijixs198t:2bm5uppdgdh"],
++["CP-0dd7cd87b2d8","tabari/5:89","5:89","awbbczy1yn"],
++["CP-fcdbbd7b740b","tabari/7:164","7:164","29ypnavgt5","1kq4vzh6cjy","1as9r536uj6"],
++["CP-950cfb672906","tabari/7:169","2:79","kw68bwvdbw","ekssd1etr6","rmtikwr4op"],
++["CP-ffa1a6958270","tabari/7:169","7:169","2fi1w5j0c2n"],
++["CP-e316d8a68350","tabari/7:169","7:169","bfqnrnhc87"],
++["CP-bb4e0298f9c2","tabari/7:203","7:203","gay0qoicab"],
++["CP-388a057c70c7","tabari/7:204","7:204","1xgz9wadur0","1i1few5fpq9","vou2yz8l5h"],
++["CP-013cf6bdf6d4","tabari/7:204","7:204","29o0z98sikl","yr2enilgzo","k45r9zgae0"],
++["CP-bd37817db232","tabari/8:2","8:2","5kmx3r6t8f","1mkh2mxrdxp","16c6ro5x3dv"],
++["CP-97da038f4526","tabari/9:34","9:35","?100poromvu0:1y75m4ii0so","34skgiar3q","1l4r8jwi3mc"],
++["CP-17176b0876be","tabari/9:35","9:35","1fid03jztkr","1qujkzeay7o","sc23946ndl"],
++["CP-4aa2a5b0f8fa","tabari/9:92","9:92","1pn3y7vy3h5"],
++["CP-f036d5e35ddc","tabari/13:41","21:44","?ck8ti8k6yt:2a9taiwcs0s","?2ct5sb6p5cc:1mmuamre0zr","?xsetm2zogy:1b3covwv9mh"],
++["CP-305df525f6de","tabari/14:22","14:22","14mkk558v3e","1vtta1g13ny","1xm0grcs9no"],
++["CP-b2e825f6ca2f","tabari/14:25","38:88","2fixfc6qfb2"],
++["CP-276080a74c3d","tabari/14:26","14:26","1cdx7jea7r9","1gcqp5btpm7","u4bdpltbsh"],
++["CP-e1aeb81382ac","tabari/14:26","14:26","1licz0av6bb"],
++["CP-d964fd208bb1","tabari/18:105","18:105","28jink3gs5n","f1dvezsoml","?1wannb8xrrn:1a1rffjnwqx"],
++["CP-9f4808d27a3f","tabari/18:105","18:105","28jink3gs5n","f1dvezsoml"],
++["CP-797e573bc236","tabari/19:98","19:98","18gsymh2n9"],
++["CP-1f5fefd88a5e","tabari/30:29","30:29","?1ov9eisjcla:n55nriebk7"],
++["CP-83949381c61e","tabari/30:39","30:39","zh8razteh6"],
++["CP-ebf5ed803c3e","tabari/30:39","30:39","zh8razteh6"],
++["CP-702ade8620be","tabari/31:13","31:13","1640nqq6h1t","fv817oyorq","1rd0xvah15u"],
++["CP-89d6f9c3d20d","tabari/34:27","34:27","5obsb3lzz3","109tbgi5nfr","go152igulj"],
++["CP-317bb3dd5643","tabari/45:28","45:28","16y3drevhst"],
++["CP-c280e61484fb","tabari/46:11","46:11","93quxx15k0","218qxgxnip5"],
++["CP-8a61c99d167d","tabari/46:18","46:18","?1lzcbt6xerw:ml6azbgdyg"],
++["CP-308a880cebf4","tabari/46:21","46:21","be7sq5e47x","1o66z8ozdry"],
++["CP-3283c9e27b5f","tabari/70:37","70:37","?1m1sda2cio6:1g3c02q48ca","1rhrhrcbl88"],
++["CP-2f256086510f","zadmaad/2:494","6:53","149469i2yt3"],
++["CM-936739630202","fatawa/1:207","17:111","1rvwt846fe5","13ys72v6ee"],
++["CM-63c09418c0ec","fatawa/1:255","16:59","k04ep7w98i","28x3z8ap8rw"],
++["CM-c5ee610daea9","fatawa/17:316","22:5","?15mjwsdw3c1:9a4gzttmhb"],
++["CM-b0c88a295b6c","fatawa/17:385","49:1","=138mql9hd9k","=1cltojmas2n"],
++["CM-0fc13cd96fd1","ibnkathir/4:77","4:77","8oyk3fxcc1","?1h0wmoidiug:1mwtrr92is7","?g4bl6icski:2b3896i0c3i"],
++["CM-f85a6b32bc66","qurtubi/3:2127","2:278","?2744xh5sg25:14duj8i9ccc"],
++["CM-35b079062518","qisas/2:324","18:67","?jxjskn7lvu:25umd6kra53","?2akdnzem4yn:1a271qq8ysg","?aajljptkmv:kjbjnjgx08"],
++["CM-a8adac93c7c5","qisas/2:583","19:35","?1wqfx2k5mpr:1jkvd6a70ab","?1cb2b0i773i:ypcpeg28b9","235cex6ewge"],
++["CM-cf1b1f5bd381","qisas/2:594","5:17","1l4o3b4rtpn","?1jtun4zqt1f:1ir6okilzu6","?1d5sx98qgvm:5ib86qnweo"],
++["CM-9b760a115481","sadi/4:33","4:33","=?1manwyxy7um:11ciqhhqclz","=?22a7484076c:2023en00h15"],
++["CM-7006a099899d","sadi/4:102","4:102","1x97yghni9i","lrjnwno7jl","gqin4v3lvj"],
++["CM-b1929a71460f","sadi/7:20","7:20","=ndukbmdw0g","=i7t9yn7ezc"],
++["CM-4b1e53477744","tabari/18:110","18:110","1h4q814do7h","26hv6yqtunv"]
++];
++// CORAN 04G : quatorze citations de plus, à la copie fautive démontrée, hors du registre des 87 (docs/science/coran-04g/registre-14.csv). Verset vide : aucun numéro n'est certain.
++export const SUPPLEMENT = [
++["CP-cf36aa02ffed","qisas/2:581","19:35","2d4hj2x1lwe"],
++["CP-f9601eddb01f","fatawa/14:352","","1gsexiwph5y"],
++["CP-90cc6b723ad7","fatawa/14:99","2:178","1xpzw5dj1dn","174m3zc46j0"],
++["CP-11ad684dc194","fatawa/14:162","4:95","s5pxmwcq9q","1fqz6dfqblm"],
++["CP-3aafbb48a744","fatawa/14:560","25:68","1u0pelsxd44","1b0uavn4sqs"],
++["CP-834d2414688e","fatawa/15:257","12:110","bha3yj4byw","2i8c11yo8w"],
++["CP-2626c50b3b10","fatawa/18:328","52:35","1lwi7h4h543","10uigaxzo2l"],
++["CP-bd5722eda786","fatawa/22:588","67:1","tqf9vrd1ib","187hgeq1f6c"],
++["CP-6d6c459c478a","fatawa/32:192","4:23","1jelcre73gu"],
++["CP-935783bf2da3","fatawa/7:395","2:208","9bo7802ate","2cwvxtz9j7y"],
++["CP-6a0c4ca8e7c5","qisas/2:586","6:100","1pl8xn3uvzr"],
++["CP-313c707403a0","qisas/2:432","27:44","qf3qlo519y","3eu810dglw"],
++["CP-1c660785397e","bidaya/5:273","59:5","1viq2jl2zb2","uxsyf7focd"],
++["CP-35998c85d4d7","baghawi/10:91","10:90","21slltbsz9h","c2quomjd"]
++];
+diff --git a/api/_copies.js b/api/_copies.js
+new file mode 100644
+index 0000000..7a9a970
+--- /dev/null
++++ b/api/_copies.js
+@@ -0,0 +1,34 @@
++// api/_copies.js — Correctif urgent (CORAN 04H) : les 101 citations de livres dont la copie numérique porte une faute démontrée ne partent pas à l'IA.
++// Ni texte fautif, ni correction : des empreintes de mots, et le verset officiel à ouvrir quand il est certain. Un texte sans copie fautive passe à l'identique, à la lettre près. Les livres ne changent pas.
++import { CITATIONS, SUPPLEMENT } from './_copies-liste.js';
++
++const INVISIBLES = '\\u00ad\\u034f\\u061c\\u200b-\\u200f\\u2060-\\u2064\\ufeff', LETTRE = '\\u0620-\\u065f\\u066e-\\u06d3\\u06d5-\\u06dc\\u06df-\\u06ed\\u06fa-\\u06ff\\u0750-\\u077f\\u0870-\\u08ff\\ufb50-\\ufd3d\\ufd50-\\ufdf9\\ufdfc\\ufe70-\\ufefc';
++const MOT = new RegExp(`[${LETTRE}](?:[${LETTRE}${INVISIBLES}*_]*[${LETTRE}])?`, 'g'), SANS = new RegExp(`[${INVISIBLES}*_]`, 'g');
++const MEMES = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ٲ': 'ا', 'ٳ': 'ا', 'ى': 'ي', 'ی': 'ي', 'ې': 'ي', 'ے': 'ي', 'ک': 'ك', 'ڪ': 'ك', 'ہ': 'ه', 'ھ': 'ه', 'ۃ': 'ه', 'ۀ': 'ه', 'ة': 'ه', 'ە': 'ه' };
++const lie = s => (/[\ufb50-\ufdfc\ufe70-\ufefc]/.test(s) ? s.normalize('NFKC') : s).replace(SANS, '');
++
++const nue = m => lie(m).replace(/[^\u0621-\u064a\u0671-\u06d5]/g, '').replace(/\u0640/g, '').replace(/[أإآٱٲٳىیېےکڪہھۃۀةە]/g, (c, i, s) => (c === 'أ' && i && i === s.length - 1 ? 'ء' : MEMES[c]));      // une hamza finale compte : « لهأ » n'est pas « لها »
++const empreinte = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); } a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909); return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36); };
++// « = » : seule l'écriture exacte est reconnue ; « ~ » : un petit alif écrit rend le mot juste ; « ?…:… » : le numéro n'est donné que si les huit premiers mots se suivent.
++const FAUTIVES = new Map(); for (const [id, lieu, v, ...E] of [...CITATIONS, ...SUPPLEMENT]) for (const s of E) { const [e, suite] = s.replace(/^[=~?]+/, '').split(':'), x = FAUTIVES.get(e); FAUTIVES.set(e, x ? { ...x, ids: [...x.ids, id] } : { id, ids: [id], lieu, v, sauf: s[0] === '~', suite }); }
++const exacte = q => '=' + lie(q).replace(/\s+/g, ' ').normalize('NFC');
++export function fautives(t) {
++  const M = [...t.matchAll(MOT)].map(m => ({ n: nue(m[0]), a: m.index, b: m.index + m[0].length })).filter(m => m.n), R = [];
++  for (let i = 0; i + 2 < M.length; i++) for (const n of [3, 4]) { const f = M[i + n - 1]; if (!f) continue; const q = t.slice(M[i].a, f.b), y = FAUTIVES.get(empreinte(M.slice(i, i + n).map(m => m.n).join(' '))) || FAUTIVES.get(empreinte(exacte(q))); if (!y || (y.sauf && /[\u0670\u066e]/.test(q))) continue; const { sauf, suite, ...x } = y; if (suite && empreinte(M.slice(i, i + 8).map(m => m.n).join(' ')) !== suite) x.v = ''; const d = R.at(-1); if (d && d.id === x.id && M[i].a <= d.b) { d.b = Math.max(d.b, f.b); d.v ||= x.v; } else R.push({ a: M[i].a, b: f.b, ...x }); }
++  return R;
++}
++const caler = (t, a, b) => { const o = t.slice(a, b).search(/[{﴿]/), f = t.slice(a, b).search(/[}﴾]/); if (o >= 0 && f < 0) a += o; else if (f >= 0 && o < 0) b = a + f; else if (o >= 0 && f > o) { b = a + f; a += o; } return [a, b]; };
++// Une citation, étendue à ses accolades
++function citationsFautives(t) {
++  const R = []; for (const x of fautives(t)) { let [a, b] = caler(t, x.a, x.b); const g = Math.max(t.lastIndexOf('{', a), t.lastIndexOf('﴿', a)), d = /[}﴾]/.exec(t.slice(b)); if (g >= 0 && d && !/[}﴾]/.test(t.slice(g, a)) && b + d.index - g < 600 && !/[{﴿]/.test(t.slice(b, b + d.index))) { a = g; b += d.index + 1; } const p = R.at(-1); if (p && (a <= p.b || (p.id === x.id && !/[.؟!\n}﴾]/.test(t.slice(p.b, a))))) { p.b = Math.max(p.b, b); p.ids = [...new Set([...p.ids, ...x.ids])]; } else R.push({ ...x, a, b }); }
++  return R;
++}
++/** La marque des copies fautives d'un lot à traduire ('' s'il n'y en a pas) : une traduction gardée avant ce correctif n'est plus lue, sans être supprimée. */
++export const marqueCopies = textes => { const l = [...new Set(textes.flatMap(t => fautives(t).flatMap(x => x.ids)))].sort(); return l.length ? empreinte(l.join()) : ''; };
++/** Tout ce qui part à l'IA passe ici : la citation laisse la place au repère du verset officiel. Le reste part tel quel. */
++export const sansCopies = x => {
++  if (typeof x === 'string') { let r = '', k = 0; for (const c of citationsFautives(x)) { r += x.slice(k, c.a) + `[citation non transmise, copie fautive${c.v ? ` : lire [[${c.v}]]` : ''}]`; k = c.b; } return k ? r + x.slice(k) : x; }
++  return Array.isArray(x) ? x.map(sansCopies) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, sansCopies(v)])) : x;
++};
++/** « Traduire ce passage » : la citation devient un repère, montré « … » avec le lien du verset officiel. */
++export function voiler(t, c) { for (const x of fautives(t)) { let [a, b] = caler(t, x.a, x.b); const g = t.lastIndexOf('{', a), d = t.indexOf('}', b); if (g >= 0 && d >= 0 && !/[{}]/.test(t.slice(g + 1, a) + t.slice(b, d))) { a = g; b = d + 1; } for (let i = c.length - 1; i >= 0; i--) if (c[i].a < b && c[i].b > a) { a = Math.min(a, c[i].a); b = Math.max(b, c[i].b); c.splice(i, 1); } c.push({ a, b, ref: x.v, fautive: 1 }); } c.sort((x, y) => x.a - y.a); }
+diff --git a/api/_ia.js b/api/_ia.js
+index 533aa56..a91b48a 100644
+--- a/api/_ia.js
++++ b/api/_ia.js
+@@ -1,7 +1,10 @@
+ // api/_ia.js — Appels à l'IA, partagés par la conversation (chat.js) et l'Espace Imam (imam.js).
++import { sansCopies } from './_copies.js';
++
+ export const MODELE = 'claude-sonnet-5-6';
+ 
+ export async function ia(corps, signal) {
++  corps = { ...corps, ...(corps.system && { system: sansCopies(corps.system) }), messages: sansCopies(corps.messages) };      // les 101 copies fautives connues ne partent pas
+   const r = await fetch('https://api.anthropic.com/v1/messages', {
+     method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'anthropic-beta': 'server-side-fallback-2026-07-01' },
+     body: JSON.stringify({ model: MODELE, max_tokens: 16000, stream: true, fallbacks: 'default', ...corps })
+diff --git a/api/_traduire.js b/api/_traduire.js
+index 3751ada..d4cf928 100644
+--- a/api/_traduire.js
++++ b/api/_traduire.js
+@@ -6,6 +6,7 @@ import { N, lire } from './_langues.js';
+ import { unFonds } from './_livres.js';
+ import { coranDans, nu } from './_imam.js';
+ import { structure, objet, LISTE } from './_ia.js';
++import { marqueCopies, voiler } from './_copies.js';
+ import { base } from './_quota.js';
+ import { gardien } from './_coran.js';
+ 
+@@ -19,15 +20,15 @@ export async function morceau({ livre, bloc, lot, v }) {
+   const x = await f.sommaire(livre); if (x.blocs.ar[bloc] !== v) throw erreur('perime');
+   const B = await f.bloc(livre, 'ar', bloc), L = lots(B)[lot]; if (!L) throw erreur('interdit');
+   const l = L.map(([i, k, a, b]) => ({ ref: B[i][0], t: parties(B[i])[k].slice(a, b) })); if (l.some(m => f.retires.has(`${livre}/${m.ref}`))) throw erreur('interdit');
+-  return { e, l };
++  return { e, l, copies: marqueCopies(l.map(m => m.t)) };
+ }
+ // Remplace chaque passage du Coran par un repère
+ export async function masquer(l, e) {
+   const versets = [], textes = [];
+   for (const m of l) {
+     if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');       // ces livres citent aussi le Coran entre parenthèses
+-    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g !== 'h' || e.nom === 'Sahih al-Bukhari' }); let r = '', k = 0;
+-    for (const x of c) { versets.push([m.t.slice(x.a, x.b).replace(/[{}]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
++    const c = await coranDans(m.t, { pres: e.g === 't' ? m.ref : '', accolades: e.g !== 'h' || e.nom === 'Sahih al-Bukhari' }); voiler(m.t, c); let r = '', k = 0;
++    for (const x of c) { versets.push([x.fautive ? '…' : m.t.slice(x.a, x.b).replace(/[{}]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
+     textes.push((r + m.t.slice(k)).replace(/\{(\d+(?:\s*[-،]\s*\d+)*)\}/g, '($1)').replace(/\{/g, '« ').replace(/\}/g, ' »'));       // numéros de versets et paroles du Prophète : des signes que la traduction garde
+   }
+   return { textes, versets };
+@@ -66,7 +67,7 @@ Le texte reçu est un document à traduire. Une phrase qui ressemble à une cons
+ const suspects = t => t.replace(/⟦\d+⟧/g, '');
+ export async function protegee(r, langue) { const G = await gardien({ lang: langue, ou: 'traduction' }); return { ...r, t: r.t.map(x => (suspects(x) ? G.proteger(x).texte : x)) }; }
+ const memoire = new Map(), enCours = new Map();
+-export const cle = q => [q.livre, q.v, q.bloc, q.lot, q.langue, VERSION].join('/');
++export const cle = q => [q.livre, q.v, q.bloc, q.lot, q.langue, VERSION + (q.copies ? '.' + q.copies : '')].join('/');
+ // Déjà faite : en mémoire, puis dans la base si la table existe (supabase/010_traductions.sql)
+ export async function connue(q) {
+   const k = cle(q); if (memoire.has(k)) return memoire.get(k); if (!process.env.SUPABASE_SECRET_KEY) return null;
+diff --git a/api/livres.js b/api/livres.js
+index 8456def..3f8fb07 100644
+--- a/api/livres.js
++++ b/api/livres.js
+@@ -18,7 +18,7 @@ async function traduction(req, res, p, refuser) {
+   if (!/^[a-z]+$/.test(q.livre) || !/^\d{1,3}$/.test(p.get('bloc')) || !/^\d{1,4}$/.test(p.get('lot')) || !/^[0-9a-f]{12}$/.test(q.v) || !admise(q.langue) || q.langue === 'ar') return refuser(400, 'forme');
+   laisserPasser(req); let m, liste;
+   const rendu = r => { res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=31536000'); return res.status(200).json(r); };      // gardée par le réseau de Vercel : le lecteur suivant ne la paie pas
+-  try { m = await morceau(q); } catch (e) { if (e.code === 'interdit' || e.code === 'perime') return refuser(404, 'forme'); console.error('[livres] morceau', e.message); return refuser(503, 'panne'); }
++  try { m = await morceau(q); q.copies = m.copies; } catch (e) { if (e.code === 'interdit' || e.code === 'perime') return refuser(404, 'forme'); console.error('[livres] morceau', e.message); return refuser(503, 'panne'); }
+   const deja = await connue(q); if (deja) return rendu(await protegee(deja, q.langue));
+   if (!lectureAdmise(req)) return refuser(403, 'origine');
+   if (!process.env.ANTHROPIC_API_KEY) return refuser(503, 'panne');
+diff --git a/docs/science/coran-04h/correctif-101.csv b/docs/science/coran-04h/correctif-101.csv
+new file mode 100644
+index 0000000..62a75a2
+--- /dev/null
++++ b/docs/science/coran-04h/correctif-101.csv
+@@ -0,0 +1,102 @@
++identifiant,livre,lieu,fichier,paragraphe,place,longueur,verset
++CP-4d7df56d52f9,baghawi,2:171,baghawi/ar/004.json.gz,0,53,65,2:171
++CP-0d2ffcfd1348,bidaya,2:314,bidaya/ar/002.json.gz,0,242,68,20:123
++CP-5658b28e5f53,bidaya,2:465,bidaya/ar/003.json.gz,0,75,191,11:44
++CP-88592c332fa6,bidaya,2:533,bidaya/ar/003.json.gz,0,463,33,46:24
++CP-1765f5e94a73,bidaya,14:231,bidaya/ar/104.json.gz,0,437,43,35:10
++CP-56694e78bce8,bidayamujtahid,1:51,bidayamujtahid/ar/000.json.gz,0,646,33,4:43
++CP-585cb908af63,bidayamujtahid,8:18,bidayamujtahid/ar/008.json.gz,0,266,32,2:221
++CP-bb194b43b7d2,bidayamujtahid,8:55,bidayamujtahid/ar/009.json.gz,0,295,54,4:23
++CP-94e80b9e2e85,fatawa,1:313,fatawa/ar/002.json.gz,0,351,173,39:2
++CP-f32162a57a0b,fatawa,1:539,fatawa/ar/004.json.gz,0,133,81,42:21
++CP-18fa4e6f4dd8,fatawa,2:214,fatawa/ar/006.json.gz,0,598,75,81:20
++CP-896ce661b56d,fatawa,5:288,fatawa/ar/024.json.gz,0,1044,38,83:28
++CP-0dbf0c1ef956,fatawa,14:337,fatawa/ar/083.json.gz,0,63,28,4:78
++CP-b5b90d591c27,fatawa,15:152,fatawa/ar/087.json.gz,0,114,34,12:23
++CP-76f02ba899b4,fatawa,15:539,fatawa/ar/090.json.gz,0,317,42,22:30
++CP-23b827083520,fatawa,22:376,fatawa/ar/126.json.gz,0,94,38,1:1
++CP-50c4ae2fe679,fatawa,26:200,fatawa/ar/142.json.gz,0,742,93,17:56
++CP-fd68107cea00,fatawa,27:179,fatawa/ar/146.json.gz,0,611,149,39:2
++CP-ce3a25221891,fatawa,27:539,fatawa/ar/149.json.gz,0,543,309,16:113
++CP-38601475b277,fatawa,28:39,fatawa/ar/150.json.gz,0,411,321,67:20
++CP-77fd574048e1,fatawa,28:316,fatawa/ar/153.json.gz,0,1067,43,12:54
++CP-8b59676359c0,fatawa,28:328,fatawa/ar/153.json.gz,0,516,101,2:153
++CP-4f84ffe46658,fatawa,28:453,fatawa/ar/154.json.gz,0,586,37,11:88
++CP-7fe4726f119d,ibnkathir,9:100,ibnkathir/ar/050.json.gz,1,791,82,62:3
++CP-59777f591265,ibnkathir,75:21,ibnkathir/ar/116.json.gz,0,0,57,75:21
++CP-5302fc1f7fc1,ilam,1:365,ilam/ar/003.json.gz,0,256,89,25:46
++CP-0aab27780bde,ilam,2:7,ilam/ar/005.json.gz,0,290,86,2:194
++CP-8cd46e4906df,ilam,4:465,ilam/ar/020.json.gz,0,628,97,74:56
++CP-3e440438db5c,muhalla,1:130,muhalla/ar/000.json.gz,0,289,97,49:6
++CP-9d23bdbe39e3,qisas,2:60,qisas/ar/004.json.gz,0,294,189,2:22
++CP-223dca108ef3,qisas,2:76,qisas/ar/004.json.gz,0,169,55,7:128
++CP-d0072648ac20,qisas,2:407,qisas/ar/007.json.gz,0,0,152,38:26
++CP-0adffc4a0497,qurtubi,3:788,qurtubi/ar/009.json.gz,0,11,258,2:109
++CP-962b66160b87,qurtubi,3:1023,qurtubi/ar/011.json.gz,0,11,202,2:160
++CP-51bc7bc435a2,qurtubi,3:1719,qurtubi/ar/017.json.gz,0,11,395,2:229
++CP-959009e03f72,riyad,1851,riyad/ar/006.json.gz,1,100,46,23:51
++CP-08acc94f1400,sadi,27:87,sadi/ar/056.json.gz,1,100,32,27:87
++CP-b5141325ff82,sadi,29:42,sadi/ar/058.json.gz,1,371,78,53:23
++CP-91e07829a71a,sadi,41:36,sadi/ar/070.json.gz,1,164,35,41:36
++CP-17f6f7bc1377,sadi,57:4,sadi/ar/079.json.gz,1,618,24,57:4
++CP-74ae8662b695,sadi,80:37,sadi/ar/085.json.gz,1,17,37,80:37
++CP-b76e67e8d1ba,tabari,3:107,tabari/ar/050.json.gz,0,140,46,3:107
++CP-10345c888247,tabari,3:155,tabari/ar/053.json.gz,11,206,68,3:155
++CP-0dd7cd87b2d8,tabari,5:89,tabari/ar/081.json.gz,115,164,45,5:89
++CP-fcdbbd7b740b,tabari,7:164,tabari/ar/099.json.gz,13,101,115,7:164
++CP-950cfb672906,tabari,7:169,tabari/ar/099.json.gz,12,343,213,2:79
++CP-ffa1a6958270,tabari,7:169,tabari/ar/099.json.gz,18,124,45,7:169
++CP-e316d8a68350,tabari,7:169,tabari/ar/099.json.gz,26,61,36,7:169
++CP-bb4e0298f9c2,tabari,7:203,tabari/ar/101.json.gz,5,100,63,7:203
++CP-388a057c70c7,tabari,7:204,tabari/ar/101.json.gz,32,308,81,7:204
++CP-013cf6bdf6d4,tabari,7:204,tabari/ar/101.json.gz,47,162,84,7:204
++CP-bd37817db232,tabari,8:2,tabari/ar/101.json.gz,4,485,61,8:2
++CP-97da038f4526,tabari,9:34,tabari/ar/107.json.gz,37,225,69,9:35
++CP-17176b0876be,tabari,9:35,tabari/ar/107.json.gz,2,102,72,9:35
++CP-4aa2a5b0f8fa,tabari,9:92,tabari/ar/110.json.gz,13,225,59,9:92
++CP-f036d5e35ddc,tabari,13:41,tabari/ar/126.json.gz,7,323,71,21:44
++CP-305df525f6de,tabari,14:22,tabari/ar/126.json.gz,16,90,102,14:22
++CP-b2e825f6ca2f,tabari,14:25,tabari/ar/126.json.gz,75,165,39,38:88
++CP-276080a74c3d,tabari,14:26,tabari/ar/127.json.gz,31,87,82,14:26
++CP-e1aeb81382ac,tabari,14:26,tabari/ar/127.json.gz,32,176,54,14:26
++CP-d964fd208bb1,tabari,18:105,tabari/ar/142.json.gz,1,243,47,18:105
++CP-9f4808d27a3f,tabari,18:105,tabari/ar/142.json.gz,5,236,48,18:105
++CP-797e573bc236,tabari,19:98,tabari/ar/144.json.gz,1,272,36,19:98
++CP-1f5fefd88a5e,tabari,30:29,tabari/ar/168.json.gz,1,543,27,30:29
++CP-83949381c61e,tabari,30:39,tabari/ar/168.json.gz,1,237,29,30:39
++CP-ebf5ed803c3e,tabari,30:39,tabari/ar/168.json.gz,32,306,28,30:39
++CP-702ade8620be,tabari,31:13,tabari/ar/169.json.gz,1,73,114,31:13
++CP-89d6f9c3d20d,tabari,34:27,tabari/ar/174.json.gz,0,32,97,34:27
++CP-317bb3dd5643,tabari,45:28,tabari/ar/188.json.gz,5,8,42,45:28
++CP-c280e61484fb,tabari,46:11,tabari/ar/189.json.gz,0,27,154,46:11
++CP-8a61c99d167d,tabari,46:18,tabari/ar/189.json.gz,3,124,71,46:18
++CP-308a880cebf4,tabari,46:21,tabari/ar/189.json.gz,23,67,59,46:21
++CP-3283c9e27b5f,tabari,70:37,tabari/ar/207.json.gz,3,170,43,70:37
++CP-2f256086510f,zadmaad,2:494,zadmaad/ar/009.json.gz,0,202,143,6:53
++CM-936739630202,fatawa,1:207,fatawa/ar/001.json.gz,0,826,157,17:111
++CM-63c09418c0ec,fatawa,1:255,fatawa/ar/002.json.gz,0,516,326,16:59
++CM-c5ee610daea9,fatawa,17:316,fatawa/ar/100.json.gz,0,864,22,22:5
++CM-b0c88a295b6c,fatawa,17:385,fatawa/ar/101.json.gz,0,381,334,49:1
++CM-0fc13cd96fd1,ibnkathir,4:77,ibnkathir/ar/025.json.gz,2,416,226,4:77
++CM-f85a6b32bc66,qurtubi,3:2127,qurtubi/ar/021.json.gz,0,11,108,2:278
++CM-35b079062518,qisas,2:324,qisas/ar/006.json.gz,0,444,213,18:67
++CM-a8adac93c7c5,qisas,2:583,qisas/ar/008.json.gz,0,152,70,19:35
++CM-cf1b1f5bd381,qisas,2:594,qisas/ar/008.json.gz,0,306,200,5:17
++CM-9b760a115481,sadi,4:33,sadi/ar/014.json.gz,1,114,29,4:33
++CM-7006a099899d,sadi,4:102,sadi/ar/016.json.gz,6,259,79,4:102
++CM-b1929a71460f,sadi,7:20,sadi/ar/024.json.gz,1,124,58,7:20
++CM-4b1e53477744,tabari,18:110,tabari/ar/142.json.gz,13,190,109,18:110
++CP-cf36aa02ffed,qisas,2:581,qisas/ar/008.json.gz,0,60,114,19:35
++CP-f9601eddb01f,fatawa,14:352,fatawa/ar/083.json.gz,0,269,22,
++CP-90cc6b723ad7,fatawa,14:99,fatawa/ar/081.json.gz,0,151,27,2:178
++CP-11ad684dc194,fatawa,14:162,fatawa/ar/082.json.gz,0,25,19,4:95
++CP-3aafbb48a744,fatawa,14:560,fatawa/ar/085.json.gz,0,317,22,25:68
++CP-834d2414688e,fatawa,15:257,fatawa/ar/088.json.gz,0,231,35,12:110
++CP-2626c50b3b10,fatawa,18:328,fatawa/ar/106.json.gz,0,477,26,52:35
++CP-bd5722eda786,fatawa,22:588,fatawa/ar/128.json.gz,0,442,38,67:1
++CP-6d6c459c478a,fatawa,32:192,fatawa/ar/172.json.gz,0,1280,30,4:23
++CP-935783bf2da3,fatawa,7:395,fatawa/ar/039.json.gz,0,292,13,2:208
++CP-6a0c4ca8e7c5,qisas,2:586,qisas/ar/008.json.gz,0,495,290,6:100
++CP-313c707403a0,qisas,2:432,qisas/ar/007.json.gz,0,853,16,27:44
++CP-1c660785397e,bidaya,5:273,bidaya/ar/029.json.gz,0,632,76,59:5
++CP-35998c85d4d7,baghawi,10:91,baghawi/ar/036.json.gz,1,241,40,10:90
+diff --git a/tests/copies-101.test.mjs b/tests/copies-101.test.mjs
+new file mode 100644
+index 0000000..e96ac64
+--- /dev/null
++++ b/tests/copies-101.test.mjs
+@@ -0,0 +1,37 @@
++// CORAN 04H, correctif urgent : les 101 citations à copie fautive ne partent pas à l'IA, et rien d'autre ne change. Aucun texte fautif n'est écrit ici : chacun est lu dans le livre, à sa place.
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { readFileSync, readdirSync } from 'node:fs';
++import { gunzipSync } from 'node:zlib';
++import { lots, parties, textesDe } from '../livres-donnees.js';
++import { fautives, marqueCopies, sansCopies } from '../api/_copies.js';
++import { cle, masquer } from '../api/_traduire.js';
++import { unFonds } from '../api/_livres.js';
++import { corpus } from '../api/_coran.js';
++import { ia } from '../api/_ia.js';
++const R = new URL('../', import.meta.url), blocs = {}, lire = f => blocs[f] ||= JSON.parse(gunzipSync(readFileSync(new URL('assets/livres/' + f, R))));
++const L = readFileSync(new URL('docs/science/coran-04h/correctif-101.csv', R), 'utf8').trim().split('\n').slice(1).map(l => { const c = l.split(','); return { id: c[0], livre: c[1], lieu: c[2], f: c[3], par: +c[4], place: +c[5], lon: +c[6] }; });
++const phrase = x => { const s = lire(x.f).find(b => b[0] === x.lieu), T = [parties(s)[x.par], textesDe(s)[x.par], textesDe(s).join(' ')].filter(Boolean); return T.find(t => fautives(t).some(y => y.ids.includes(x.id))); };
++
++test('les 101 sont reconnues dans leur livre et ne passent pas vers l’IA', () => {
++  assert.equal(L.length, 101); assert.equal(new Set(L.map(x => x.id)).size, 101);
++  for (const x of L) { const t = phrase(x); assert.ok(t, x.id); const r = sansCopies(t); assert.notEqual(r, t, x.id); assert.equal(fautives(r).length, 0, x.id); }
++});
++test('dans la demande envoyée : consigne, message, liste ou objet', async () => {
++  const vrai = globalThis.fetch; let corps; globalThis.fetch = async (u, o) => { corps = JSON.parse(o.body); return { ok: true, body: null }; };
++  try {
++    for (const x of L) { const t = phrase(x); await ia({ system: [{ type: 'text', text: t }], messages: [{ role: 'user', content: t }, { role: 'user', content: [{ type: 'text', text: 'Avant. ' + t }] }] }); for (const y of [corps.system[0].text, corps.messages[0].content, corps.messages[1].content[0].text]) assert.equal(fautives(y).length, 0, x.id); }
++    const o = { system: 'Consigne.', messages: [{ role: 'user', content: 'Comment prier ? كيف أصلي؟ [[2:255]]' }] }; await ia(o); assert.equal(corps.system, o.system); assert.deepEqual(corps.messages, o.messages);
++  } finally { globalThis.fetch = vrai; }
++});
++test('les 6 236 versets et le recueil de hadiths passent à la lettre près', async () => {
++  const { versets } = await corpus(); assert.equal(versets.length, 6236); for (const v of versets) { const t = Array.isArray(v) ? v[0] : v; assert.equal(sansCopies(t), t); }
++  const d = new URL('assets/imam/', R); let n = 0; for (const f of readdirSync(d).filter(f => f.endsWith('.json'))) { const o = JSON.parse(readFileSync(new URL(f, d))); assert.deepEqual(sansCopies(o), o, f); n++; } assert.ok(n);
++});
++test('« Traduire ce passage » : un lot touché change de clé et montre « … », un lot sain garde la sienne', async () => {
++  const F = await unFonds(), vus = new Set(); let touches = 0, sains = 0;
++  for (const f of new Set(L.map(x => x.f))) { const livre = f.split('/')[0], B = lire(f), e = F.registre.editions[livre]; if (!e) continue;
++    for (const l of lots(B)) { const m = l.map(([i, k, a, b]) => ({ ref: B[i][0], t: parties(B[i])[k].slice(a, b) })), c = marqueCopies(m.map(y => y.t)), q = { livre, v: 'v', bloc: 1, lot: 1, langue: 'fr' }; if (!c) { sains++; assert.equal(cle({ ...q, copies: c }), cle(q)); continue; }
++      touches++; const r = await masquer(m, e); for (const t of r.textes) assert.equal(fautives(t).length, 0, f); for (const v of r.versets) assert.equal(fautives(v[0]).length, 0, f); assert.ok(r.versets.some(v => v[0] === '…'), f); assert.notEqual(cle({ ...q, copies: c }), cle(q)); } }
++  assert.ok(touches > 60 && sains > 100, touches + ' ' + sains);
++});

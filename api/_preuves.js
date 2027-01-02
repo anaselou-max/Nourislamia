@@ -64,17 +64,18 @@ async function verifie(t) {
 }
 const PASSAGE = /[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc](?:[^\p{L}\n[\]]|[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc])*/gu, CITE = /«[^»\n]*»|“[^”\n]*”|﴿[^﴾\n]*﴾|"[^"\n]*"/g;
 const VOYELLES = /[\u064b-\u0652]/g;
-async function sansArabeLibre(s, lang) {
+async function sansArabeLibre(s, lang, vide = '…') {
   // En arabe, en ourdou et en persan, seules les citations sont contrôlées ; en ourdou et en persan, seulement si elles portent les voyelles de l'arabe
   const l = [...s.matchAll(ECRITURE_ARABE.includes(lang) ? CITE : PASSAGE)].map(m => m[0]).filter(x => lang === 'ar' || !ECRITURE_ARABE.includes(lang) || (x.match(VOYELLES) || []).length > x.length / 8);
-  for (const x of l) if (!await verifie(x)) s = s.replace(x.trim(), '…');
+  for (const x of l) if (!await verifie(x)) s = s.replace(x.trim(), () => vide + (vide.length > 1 ? /[.!?؟۔]*$/.exec(x.trim())[0] : ''));      // la fin de phrase reste, sinon la phrase suivante partirait avec elle
   return s;
 }
 
 // Rend { ajouter(morceau), finir() } : le texte à envoyer au lecteur, au fil de l'écriture. Seules les lignes douteuses attendent leur fin.
 // brut : le texte n'est pas de l'IA (une traduction d'une réponse déjà contrôlée), rien n'en est retiré
 // livres : les passages donnés à l'IA ; pose : ce qui a été réellement cité
-export function poser(liste, lang, brut = false, livres = new Map()) {
+// vide : ce qui reste à la place d'un texte arabe non contrôlé ; la version hybride y joint une marque invisible, pour que la relecture finale sache qu'une preuve est partie
+export function poser(liste, lang, brut = false, livres = new Map(), vide = '…') {
   let ligne = '', libre = false, attente = null, noms = null; const pose = new Set();
   const NUM = String.raw`\[\[\s*(?:h\s*:\s*)?((?:bukhari|muslim|abudawud|tirmidhi|nasai|ibnmajah)\s*:[^\]\n]*?)\s*\]\]`;
   const REPERE = new RegExp(NUM, 'gi'), SEUL = new RegExp(String.raw`^[\s>*•#-]*(?:\d+[.)]\s*)?[*]*${NUM}[\s.*]*$`, 'i'), CASSE = /\[\[\s*[hp]\s*:[^\]\n]*\]{0,2}/gi, LIVRE = /\[\[\s*p\s*:\s*([a-z]+)\s*:\s*(\d+:\d+)\s*\]\]/gi;
@@ -88,7 +89,7 @@ export function poser(liste, lang, brut = false, livres = new Map()) {
     s = s.replace(REPERE, (x, i) => { const h = trouver(i); if (h) pose.add(h.i); return h ? lieu({ k: 'h', ref: h.i }, lang, u) : ''; });
     for (const m of [...s.matchAll(LIVRE)]) { const k = `${m[1].toLowerCase()}/${m[2]}`, p = livres.get(k); if (p) pose.add(k); else console.warn('[chat] repère de livre retiré'); s = s.replace(m[0], p ? await reference(k, p, lang) : ''); }
     s = s.replace(CASSE, '');
-    return brut ? s : sansArabeLibre(s, lang);
+    return brut ? s : sansArabeLibre(s, lang, vide);
   };
   async function entiere(l) {
     const seul = SEUL.exec(l), t = tete(l), { sens, preuve: P } = await libelles();
