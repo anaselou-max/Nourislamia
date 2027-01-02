@@ -1,0 +1,31 @@
+﻿rang,identifiant,famille,risque,urgence,nour,origine
+1,CP-013cf6bdf6d4,erreur de copie démontrée,fort,haute,non,CORAN 04
+2,CP-d0072648ac20,erreur de copie démontrée,fort,haute,non,CORAN 04
+3,CM-9b760a115481,erreur de copie démontrée,élevé,haute,oui,second balayage
+4,CM-b1929a71460f,erreur de copie démontrée,élevé,haute,oui,second balayage
+5,CM-217b2b85adf6,voyelle à trancher,moyen,haute,oui,second balayage
+6,CM-220b306cab7e,voyelle à trancher,moyen,haute,oui,second balayage
+7,CM-271a5c824d64,voyelle à trancher,moyen,haute,oui,second balayage
+8,CM-3fa1a3dde29d,voyelle à trancher,moyen,haute,oui,second balayage
+9,CM-722b35b8c154,voyelle à trancher,moyen,haute,oui,second balayage
+10,CM-8457d8d83b56,voyelle à trancher,moyen,haute,oui,second balayage
+11,CM-965e82740fee,voyelle à trancher,moyen,haute,oui,second balayage
+12,CM-96b9dc7b3789,voyelle à trancher,moyen,haute,oui,second balayage
+13,CM-9a423b86253e,voyelle à trancher,moyen,haute,oui,second balayage
+14,CM-9f8b4e74f1ef,voyelle à trancher,moyen,haute,oui,second balayage
+15,CM-f88375b50609,voyelle à trancher,moyen,haute,oui,second balayage
+16,CP-ca276314c71f,écart à trancher,moyen,haute,oui,CORAN 04
+17,NI-reponse-Q03,limite d’une école sur le jeûne,élevé,haute,non,BIBLIO 01B.4
+18,NI-lecture-4E,le programme et l’IA ne sont pas d’accord sur ce que prouve un texte,élevé,haute,non,BIBLIO 01B.4
+19,NI-reponse-Q15,"preuve reçue, non citée",élevé,haute,non,BIBLIO 01B.4
+20,NI-ibnmajah-1671,cas étudié un par un,élevé,moyenne,non,BIBLIO 01B.4
+21,NI-ibnmajah-2156,cas étudié un par un,élevé,moyenne,non,BIBLIO 01B.4
+22,NI-ibnmajah-1581,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+23,NI-ibnmajah-1640,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+24,NI-ibnmajah-3906,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+25,NI-ibnmajah-790,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+26,NI-nasai-2626,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+27,NI-nasai-3242,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le savant s’est tu, notre base écrit pourtant « Sahih »",élevé,haute,non,BIBLIO 01B.4
+28,NI-nasai-3261,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+29,NI-nasai-4281,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4
+30,NI-tirmidhi-2326,"donné à l’IA avec un jugement tronqué ; retiré de l’IA : le jugement exclut ou change une partie du texte, et notre base a perdu cette précision",élevé,haute,non,BIBLIO 01B.4

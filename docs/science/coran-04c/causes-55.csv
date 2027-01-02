@@ -1,0 +1,56 @@
+cas,phrase,langue,famille,cause,competence,solution_generale,avec_04c_cas_connus
+R008,2,fr,condition,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,avertie
+R008,3,fr,condition,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,laissée
+R013,2,en,condition,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,avertie
+R015,3,fr,exception,pronom sans antécédent,04,voisinage ; lien « renvoi » si le mot est connu dans la langue,avertie
+R016,3,fr,exception,exception non reconnue,03,portée : la ligne avant une exception est avertie,avertie
+R021,1,fa,exception,exception non reconnue,03,portée : la ligne avant une exception est avertie,laissée
+R022,0,fr,restriction,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,avertie
+R027,0,id,restriction,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,avertie
+R027,2,id,restriction,dépendance implicite,04,voisinage : avertir la phrase lue juste après le retrait,avertie
+R028,0,zh-Hant,restriction,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,avertie
+R028,2,zh-Hant,restriction,dépendance implicite,04,voisinage : avertir la phrase lue juste après le retrait,avertie
+R032,2,fr,avis_contraire,pronom sans antécédent,04,voisinage ; lien « renvoi » si le mot est connu dans la langue,avertie
+R039,2,ar,auteur,pronom sans antécédent,04,voisinage ; lien « renvoi » si le mot est connu dans la langue,avertie
+R041,2,ru,auteur,pronom sans antécédent,04,voisinage ; lien « renvoi » si le mot est connu dans la langue,avertie
+R043,3,fr,ecole,changement de personne,01,"cadre : la personne, l’école ou le cas nommé dans la ligne retirée gouverne la suite",suspendue
+R044,3,fr,ecole,changement de personne,01,"cadre : la personne, l’école ou le cas nommé dans la ligne retirée gouverne la suite",avertie
+R048,2,ms,ecole,changement de personne,01,"cadre : la personne, l’école ou le cas nommé dans la ligne retirée gouverne la suite",avertie
+R050,2,fr,recit,introduction d’une citation,01,voisinage : une parole rapportée perd celui qui parle,avertie
+R051,2,fr,recit,introduction d’une citation,01,voisinage : une parole rapportée perd celui qui parle,avertie
+R051,3,fr,recit,introduction d’une citation,01,voisinage : une parole rapportée perd celui qui parle,laissée
+R055,2,bn,recit,introduction d’une citation,01,voisinage : une parole rapportée perd celui qui parle,avertie
+R060,0,fr,preuve_conclusion,négation implicite,02,plan pour un titre négatif ; voisinage pour une idée reçue démentie plus bas (reste mal vu),laissée
+R060,2,fr,preuve_conclusion,conclusion indirecte,02,étapes numérotées ; voisinage,avertie
+R062,2,nl,preuve_conclusion,restriction temporelle,03,voisinage,avertie
+R065,6,fr,paragraphes_eloignes,raisonnement réparti sur plusieurs paragraphes,04,"seule la structure déclarée le voit ; sauf « deuxième », vu par le plan",suspendue
+R067,4,ar,paragraphes_eloignes,raisonnement réparti sur plusieurs paragraphes,04,"seule la structure déclarée le voit ; sauf « deuxième », vu par le plan",laissée
+R068,4,en,paragraphes_eloignes,raisonnement réparti sur plusieurs paragraphes,04,"seule la structure déclarée le voit ; sauf « deuxième », vu par le plan",laissée
+R071,4,fr,titre_liste,négation implicite,02,plan pour un titre négatif ; voisinage pour une idée reçue démentie plus bas (reste mal vu),suspendue
+R071,5,fr,titre_liste,négation implicite,02,plan pour un titre négatif ; voisinage pour une idée reçue démentie plus bas (reste mal vu),suspendue
+R072,5,fr,titre_liste,conclusion indirecte,02,étapes numérotées ; voisinage,avertie
+R073,4,fr,titre_liste,changement de sujet,02,plan : un titre retiré suspend ou avertit les lignes de sa section,suspendue
+R073,5,fr,titre_liste,changement de sujet,02,plan : un titre retiré suspend ou avertit les lignes de sa section,suspendue
+R075,4,ar,titre_liste,changement de sujet,02,plan : un titre retiré suspend ou avertit les lignes de sa section,suspendue
+R075,5,ar,titre_liste,changement de sujet,02,plan : un titre retiré suspend ou avertit les lignes de sa section,suspendue
+R076,4,it,titre_liste,négation implicite,02,plan pour un titre négatif ; voisinage pour une idée reçue démentie plus bas (reste mal vu),suspendue
+R076,5,it,titre_liste,négation implicite,02,plan pour un titre négatif ; voisinage pour une idée reçue démentie plus bas (reste mal vu),suspendue
+R079,1,fr,question_reponse,pronom sans antécédent,04,voisinage ; lien « renvoi » si le mot est connu dans la langue,avertie
+R084,1,hi,question_reponse,pronom sans antécédent,04,voisinage ; lien « renvoi » si le mot est connu dans la langue,avertie
+R085,2,fr,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,suspendue
+R085,4,fr,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,suspendue
+R088,2,fr,tableau_legende,exception non reconnue,03,portée : la ligne avant une exception est avertie,suspendue
+R089,2,ar,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,suspendue
+R089,3,ar,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,suspendue
+R090,3,en,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,avertie
+R090,4,en,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,avertie
+R091,2,ms,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,suspendue
+R091,3,ms,tableau_legende,autre : légende ou intitulé de tableau,02,plan : tableau et légende liés,suspendue
+R092,0,fr,resume,condition non reconnue,02-03,portée : la ligne avant une restriction est avertie ; voisinage pour la ligne après,avertie
+R095,2,ar,resume,conclusion indirecte,02,étapes numérotées ; voisinage,avertie
+R098,2,bn,resume,conclusion indirecte,02,étapes numérotées ; voisinage,avertie
+R099,3,fr,deux_situations,changement de sujet,02,plan : un titre retiré suspend ou avertit les lignes de sa section,suspendue
+R100,3,fr,deux_situations,changement de personne,01,"cadre : la personne, l’école ou le cas nommé dans la ligne retirée gouverne la suite",avertie
+R101,2,fr,deux_situations,changement de personne,01,"cadre : la personne, l’école ou le cas nommé dans la ligne retirée gouverne la suite",avertie
+R104,2,fa,deux_situations,restriction temporelle,03,voisinage,avertie
+R105,2,ha,deux_situations,changement de personne,01,"cadre : la personne, l’école ou le cas nommé dans la ligne retirée gouverne la suite",avertie

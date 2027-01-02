@@ -1,0 +1,7 @@
+// node tests/coran-04c/comparer.mjs <lot.json> [etiquettes.json] — les six architectures, et les trois qualités de liens déclarés.
+import { readFileSync, existsSync } from 'node:fs'; import { aplatir, compter, ARCHI } from './mesurer.mjs'; import { consolider } from '../../outils/coran-04c/consolider.mjs'; import { parfaite, declaree, abimee } from './declarations.mjs';
+const X = aplatir(JSON.parse(readFileSync(process.argv[2]))), T = process.argv[3] && existsSync(process.argv[3]) && JSON.parse(readFileSync(process.argv[3])), R = { 'A publiée': ARCHI.A, 'B 04B': ARCHI.B, 'C règles': ARCHI.C };
+const S = { parfaits: parfaite, ...(T ? { 'déclarés par IA': x => declaree(x, T), 'abîmés': x => abimee(x, T) } : {}) };
+for (const m of 'DEF') for (const [n, f] of Object.entries(S)) R[`${m} liens ${n}`] = x => consolider(x.lignes, new Set(x.retirees), x.lang, f(x), m);
+console.log(X.length + ' retraits, ' + new Set(X.map(x => x.id)).size + ' textes'); console.table(Object.fromEntries(Object.entries(R).map(([k, f]) => [k, compter(X, f, process.argv[4] && k.startsWith(process.argv[4]) && process.argv[5] || undefined)])));
+const F = {}; for (const x of X) { const E = { B: ARCHI.B(x), C: ARCHI.C(x), ...(T ? { F: R['F liens déclarés par IA'](x) } : {}) }; x.attendu.forEach((a, i) => { if (a !== 'trompeuse') return; const o = F[x.famille] ||= { trompeuses: 0, B: 0, C: 0, ...(T ? { F: 0 } : {}) }; o.trompeuses++; for (const k in E) o[k] += E[k][i].etat === 'garder'; }); } console.log('Laissées, par famille'); console.table(F);

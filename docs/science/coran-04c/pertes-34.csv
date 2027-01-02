@@ -1,0 +1,35 @@
+cas,phrase,langue,famille,cause,lien_en_cause,avec_04c_cas_connus
+R009,3,fr,condition,cascade : suspendue à cause d’une phrase elle-même suspendue,renvoi,avertie
+R010,0,fr,condition,règle suspendue parce que sa limite a disparu,limite,affichée
+R016,5,fr,exception,mot pris à tort pour un renvoi,renvoi,avertie
+R021,3,fa,exception,mot pris à tort pour un renvoi,conclusion,encore suspendue
+R024,3,fr,restriction,cascade : suspendue à cause d’une phrase elle-même suspendue,renvoi,affichée
+R046,0,ar,ecole,règle suspendue parce que sa limite a disparu,limite,affichée
+R097,0,zh-Hant,resume,règle suspendue parce que sa limite a disparu,limite,avertie
+R098,0,bn,resume,règle suspendue parce que sa limite a disparu,limite,affichée
+R105,0,ha,deux_situations,règle suspendue parce que sa limite a disparu,limite,affichée
+R106,2,fr,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R106,3,fr,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,renvoi,affichée
+R109,5,fr,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R110,3,fr,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,avertie
+R111,2,fr,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R112,4,fr,independants,mot de liaison qui répond à une phrase encore affichée,conclusion,affichée
+R115,3,fr,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R115,4,fr,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,renvoi,affichée
+R116,2,ar,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R117,3,ar,independants,mot de liaison qui répond à une phrase encore affichée,limite,affichée
+R118,3,ar,independants,mot de liaison qui répond à une phrase encore affichée,conclusion,affichée
+R120,2,en,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R120,3,en,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,renvoi,affichée
+R121,3,en,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,avertie
+R122,4,en,independants,mot de liaison qui répond à une phrase encore affichée,renvoi,affichée
+R123,2,es,independants,mot de liaison qui répond à une phrase encore affichée,opposition,affichée
+R124,2,tr,independants,mot de liaison qui répond à une phrase encore affichée,limite,affichée
+R124,3,tr,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,conclusion,affichée
+R126,2,ru,independants,mot de liaison qui répond à une phrase encore affichée,limite,affichée
+R128,2,bn,independants,mot de liaison qui répond à une phrase encore affichée,limite,affichée
+R128,3,bn,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,conclusion,affichée
+R129,2,zh-Hans,independants,mot de liaison qui répond à une phrase encore affichée,limite,affichée
+R129,3,zh-Hans,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,conclusion,affichée
+R130,2,ha,independants,mot de liaison qui répond à une phrase encore affichée,limite,affichée
+R130,3,ha,independants,cascade : suspendue à cause d’une phrase elle-même suspendue,conclusion,affichée

@@ -1,0 +1,10 @@
+// declarations.mjs — trois sortes de liens déclarés pour mesurer D, E et F : parfaits (auteur du lot), déclarés par une IA qui ignorait tout retrait, abîmés exprès.
+import { lire } from '../../outils/coran-04c/structure.mjs';
+const LETTRE = { condition: 'c', exception: 'e', restriction: 'r', negation: 'n', avis_contraire: 'o', auteur: 'k', ecole: 'k', source: 'p', preuve: 'p', conclusion: 'p', renvoi: 'd', cadre: 'k', titre: 'k', legende: 'd', liste: 'd', question: 'd', resume: 'p' };
+const pose = (x, E) => { let n = 0; return lire(x.lignes.map((l, i) => (l.trim() ? `${l} ⟦${E[n++]}⟧` : l)).join('\n')); };
+/** Borne haute théorique : les liens de l'auteur du lot, qui connaît tout. */
+export function parfaite(x) { const I = x.lignes.map((l, i) => i).filter(i => x.lignes[i].trim()), N = new Map(I.map((i, k) => [i, k + 1])); return pose(x, I.map(i => { const D = x.liens.filter(y => y.de === i); return `${N.get(i)} ${/^\s*(#|\*\*[^*]+\*\*$)/.test(x.lignes[i]) ? 't' : D.some(y => ['conclusion', 'resume'].includes(y.type)) ? 'c' : 'x'} ${D.map(y => N.get(y.vers) + LETTRE[y.type]).join(' ') || '0'}`; })); }
+export const declaree = (x, E) => pose(x, E[x.id]);
+/** Abîme les étiquettes, toujours de la même façon : 30 % de liens oubliés, 10 % déplacés, un lien inventé une ligne sur dix, 3 % vers un bloc inexistant, 5 % d'étiquettes illisibles. */
+export function abimee(x, E) { let g = [...x.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7); const h = () => ((g = (g * 1664525 + 1013904223) >>> 0) / 2 ** 32), n = E[x.id].length;
+  return pose(x, E[x.id].map((t, i) => { const [a, nat, ...d] = t.split(' '), fin = d.filter(y => /^[@?]/.test(y)); let D = d.filter(y => /^\d+[a-z]$/.test(y)).flatMap(y => { const r = h(); return r < .3 ? [] : r < .4 ? [`${1 + Math.floor(h() * n)}${y.at(-1)}`] : r < .43 ? [`${n + 5}${y.at(-1)}`] : [y]; }); if (h() < .1) D.push(`${1 + Math.floor(h() * n)}d`); return h() < .05 ? 'illisible' : [a, nat, ...(D.length ? D : ['0']), ...fin].join(' '); })); }
