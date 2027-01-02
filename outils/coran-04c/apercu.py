@@ -9,7 +9,7 @@ MODULES = ['outils/coran-04b/strategies.mjs', 'outils/coran-04b/graphe.mjs', 'ou
 def construire():
     commit, c, _ = A.construire('A'); del c['essai-coran/menu.js']; avant = set(c)
     c['index.html'] = c['index.html'].replace(b'/essai-coran/menu.js', b'/essai-sens/menu.js'); lire = lambda f: open(os.path.join(RACINE, f), 'rb').read()
-    for f, d in (('menu.js', '04c'), ('avis.js', '04c')): c['essai-sens/' + f] = lire(f'outils/coran-{d}/apercu/' + f).replace(b'@@COMMIT@@', commit[:7].encode())
+    for f, d in (('menu.js', '04c'), ('avis.js', '04b')): c['essai-sens/' + f] = lire(f'outils/coran-{d}/apercu/' + f).replace(b'@@COMMIT@@', commit[:7].encode())
     c['essai-sens/signaux.json'] = subprocess.check_output(['node', RACINE + '/outils/coran-04c/signaux.mjs'], stderr=subprocess.DEVNULL); assert len(json.loads(c['essai-sens/signaux.json'])) == 87
     for f in MODULES: c[f] = lire(f)
     print('ajoutés :', ', '.join(sorted(set(c) - avant))); return commit, c
