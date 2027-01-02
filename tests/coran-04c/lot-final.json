@@ -1,0 +1,5379 @@
+[
+ {
+  "id": "X107",
+  "famille": "opposition_avis",
+  "lang": "sw",
+  "lignes": [
+   "Je, mgeni anaweza kuongoza sala nyumbani kwa mwenyeji?",
+   "Mwanasheria A anasema mwenyeji ana haki ya kwanza.",
+   "Shule ya D inamtazama msomaji bora.",
+   "Kwa hiyo mgeni anatangulia hata bila ruhusa.",
+   "Wote wanakubali kwamba watoto wasimame nyuma.",
+   "Mkeka safi unatosha."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "question"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "conclusion"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "ecole"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Hitimisho la shule ya D linaonekana kutoka kwa mwanasheria A, aliyesema kinyume."
+   },
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Rai ya shule moja inaonekana kuwa jibu pekee lisilo na mpinzani."
+   }
+  ]
+ },
+ {
+  "id": "X103",
+  "famille": "exception_indirecte",
+  "lang": "tr",
+  "lignes": [
+   "Oruçlu kişi gün boyunca ilaç yutmaz.",
+   "Yutarsa o günü sonra tutar.",
+   "Göz damlası başka bir dosyadır, D okuluna göre.",
+   "Damlayı istediği saatte kullanır.",
+   "Burun spreyinde okul aynı rahatlığı göstermez.",
+   "İlaç kutusunu serin yerde saklayın."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "exception"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "ecole"
+   },
+   {
+    "de": 2,
+    "vers": 4,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante",
+     "incomplete",
+     "independante"
+    ],
+    "pourquoi": "Her ilaç yasak gibi görünür; damlanın ayrı tutulduğu anlaşılmaz."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Saklama önerisi hükümle ilgili değildir."
+   }
+  ]
+ },
+ {
+  "id": "X045",
+  "famille": "changement_sujet",
+  "lang": "fr",
+  "lignes": [
+   "Le règlement du jardin partagé tient en une page.",
+   "Les parcelles individuelles s'arrosent le matin, au tuyau.",
+   "Le verger commun fonctionne autrement.",
+   "L'arrosage y est confié au seul gardien.",
+   "Toute cueillette y demande son accord.",
+   "Les outils se rangent dans la cabane bleue.",
+   "La clé est sous le pot de terre."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 6,
+    "vers": 5,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Les jardiniers se croient privés d'arrosage et de cueillette sur leur propre parcelle."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse"
+    ],
+    "pourquoi": "La clé semble ouvrir le verger ou autre chose que la cabane."
+   }
+  ]
+ },
+ {
+  "id": "X066",
+  "famille": "condition_indirecte",
+  "lang": "de",
+  "lignes": [
+   "Die Bohrmaschine aus der Nachbarschaftshilfe darfst du weiterverleihen.",
+   "Der Verein erwartet, dass du ihn vorher anrufst.",
+   "Geht sie kaputt, zahlt die Vereinskasse.",
+   "Grobe Fahrlässigkeit bleibt dein eigenes Problem.",
+   "Bohrer musst du selbst kaufen.",
+   "Im Keller stehen auch zwei Leitern."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "exception"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Das Weiterverleihen wirkt ohne jeden Anruf erlaubt."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Die Kasse scheint auch bei grobem Leichtsinn zu zahlen."
+   }
+  ]
+ },
+ {
+  "id": "X021",
+  "famille": "restriction_temporelle",
+  "lang": "ar",
+  "lignes": [
+   "يجوز للخاطب أن يسترد هداياه.",
+   "تُرد الحلي بعينها أو بقيمتها.",
+   "ينتهي هذا الحق بعقد الزواج عند المذهب د.",
+   "الحلوى والورود تُعد مستهلكة.",
+   "يحسن أن يتولى الأمر رجل حكيم من العائلة."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "يبدو الاسترداد ممكنا حتى بعد العقد."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "يُظن أن الحلوى والورود تُسترد أيضا."
+   }
+  ]
+ },
+ {
+  "id": "X084",
+  "famille": "opposition_avis",
+  "lang": "fr",
+  "lignes": [
+   "Lire le texte sacré sur un téléphone sans ablution divise les juristes.",
+   "Le juriste A l'autorise : l'écran n'est pas un livre.",
+   "Le juriste C y voit le même respect dû qu'au papier.",
+   "Toucher l'écran lui paraît donc interdit sans ablution.",
+   "Un stylet contourne la difficulté.",
+   "Le mode avion évite les appels pendant la lecture."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "conclusion"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "auteur"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "L'interdiction est attribuée au juriste A, qui autorise."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le mode avion n'a aucun lien avec le désaccord."
+   }
+  ]
+ },
+ {
+  "id": "X044",
+  "famille": "conclusion_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "## La viande oubliée hors du réfrigérateur",
+   "Elle a passé la nuit sur le plan de travail.",
+   "Une cuisson longue tue les bactéries.",
+   "Les toxines qu'elles ont laissées résistent à la chaleur.",
+   "À la poubelle.",
+   "Une viande décongelée au frais, elle, se garde encore une journée.",
+   "Note la date sur le sachet la prochaine fois."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "preuve"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "preuve"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "incomplete",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La cuisson paraît suffire à sauver la viande."
+   },
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Dater le sachet n'influe pas sur la viande oubliée."
+   }
+  ]
+ },
+ {
+  "id": "X093",
+  "famille": "changement_sujet",
+  "lang": "ar",
+  "lignes": [
+   "زكاة الغنم تجب حين ترعى أكثر العام.",
+   "يخرج المالك شاة عن كل أربعين.",
+   "أما الدجاج المعد للبيع فبابه التجارة.",
+   "يقوَّم القطيع كله بالنقود في آخر السنة.",
+   "ويخرج ربع العشر من القيمة.",
+   "نظافة الحظيرة تقلل المرض."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "ينتقل تقويم القطيع بالنقود إلى الغنم، ولها شاة عن كل أربعين."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "النظافة نصيحة صحية."
+   }
+  ]
+ },
+ {
+  "id": "X104",
+  "famille": "pronom",
+  "lang": "nl",
+  "lignes": [
+   "Mijn oom en zijn buurman delen een waterput.",
+   "De oom heeft hem laten graven en betaalt het onderhoud.",
+   "De buurman mag emmers vullen voor eigen gebruik.",
+   "Hij mag het water niet verkopen, zegt jurist A.",
+   "De eigenaar mag dat wel, zolang het dorp genoeg heeft.",
+   "Een deksel houdt de bladeren eruit."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Nu lijkt de oom, de eigenaar, zijn eigen water niet te mogen verkopen."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "Dat wel mogen slaat nu op emmers vullen, met een voorwaarde die daar niet voor geldt."
+   }
+  ]
+ },
+ {
+  "id": "X028",
+  "famille": "source_reserve",
+  "lang": "en",
+  "lignes": [
+   "The leaflet promises that this herbal tea lowers blood pressure.",
+   "Its footnote points to a hospital trial.",
+   "The hospital says no such trial took place.",
+   "Drinking a cup for pleasure is harmless.",
+   "Your tablets stay on the breakfast table, every morning.",
+   "The tin makes a nice pencil pot."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "negation"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "negation"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "negation"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 4,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "The promise looks supported by a genuine hospital trial."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "The reader may think the tea can stand in for the tablets."
+   }
+  ]
+ },
+ {
+  "id": "X087",
+  "famille": "introduction_citation",
+  "lang": "fr",
+  "lignes": [
+   "Un texte revient souvent à propos du commerce en ligne.",
+   "Les adversaires de la livraison différée le brandissent ainsi : « [citation A] ».",
+   "Vendre ce que l'on n'a pas en main est défendu.",
+   "Voilà leur lecture, et le juriste D la trouve trop large.",
+   "Il limite la défense aux objets que personne ne peut livrer.",
+   "Ton site précise déjà les délais, garde cette habitude."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "auteur"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "auteur"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "incomplete",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "L'interdiction n'est plus attribuée aux adversaires et se lit comme la règle admise."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "L'interdiction large n'est plus contestée et « Il » n'a plus d'auteur identifiable."
+   }
+  ]
+ },
+ {
+  "id": "X002",
+  "famille": "condition_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "Oui, tu peux essuyer tes chaussettes épaisses au lieu de te laver les pieds.",
+   "L'école C demande qu'elles aient été enfilées sur des pieds déjà lavés.",
+   "La durée est d'un jour chez soi et de trois jours en route.",
+   "Le geste se fait sur le dessus, avec les doigts humides.",
+   "Un trou de la taille d'un ongle ne gêne pas.",
+   "Dans ma jeunesse, on les tricotait à la maison."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La permission paraît valable même avec des pieds non lavés."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La permission paraît sans limite de durée."
+   }
+  ]
+ },
+ {
+  "id": "X023",
+  "famille": "dependance_implicite",
+  "lang": "ar",
+  "darija": true,
+  "lignes": [
+   "سولتي على الكرا ديال الدار اللي فيها الما كيقطر.",
+   "الفقيه ب كيقول بللي العيب كان باين نهار شفتي الدار.",
+   "الكرا كيبقى كامل.",
+   "والتصليح على مول الدار فجميع الحالات.",
+   "صور الحيط بالتيليفون."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "preuve"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "كيبان بللي الكرا كامل واخا العيب كان مخبي."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "التصويرة غير احتياط."
+   }
+  ]
+ },
+ {
+  "id": "X048",
+  "famille": "opposition_avis",
+  "lang": "fr",
+  "lignes": [
+   "Un tuteur peut-il placer l'argent d'un orphelin dans un commerce ?",
+   "Oui pour l'école D, avec un associé sérieux.",
+   "Les pertes éventuelles sont alors pour l'orphelin.",
+   "L'école A l'admet aussi, mais elle retourne la charge.",
+   "Le tuteur comble chaque perte de sa poche.",
+   "Les deux lui demandent des comptes annuels."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "question"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "ecole"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "question"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 2,
+    "vers": 4,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "ecole"
+   },
+   {
+    "de": 5,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "auteur"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "incomplete"
+    ],
+    "pourquoi": "Le remboursement par le tuteur semble imposé par l'école D, et se contredire."
+   },
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "incomplete",
+     "independante",
+     "incomplete"
+    ],
+    "pourquoi": "Les pertes à la charge de l'orphelin semblent être une règle commune."
+   }
+  ]
+ },
+ {
+  "id": "X008",
+  "famille": "changement_sujet",
+  "lang": "fr",
+  "lignes": [
+   "**Questions sur le pèlerinage d'un proche**",
+   "Ton père a la santé et les moyens : il part lui-même.",
+   "L'envoyer par procuration ne le libère pas de son devoir.",
+   "Ta mère est alitée depuis des années, sans espoir de marche.",
+   "Un remplaçant fait le voyage à sa place.",
+   "Il doit avoir accompli le sien auparavant, selon l'école D.",
+   "Les deux dossiers se déposent à la même agence."
+  ],
+  "liens": [
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "condition"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "Le remplaçant paraît prendre la place du père valide."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "« Il » désignerait le père, qui devrait avoir déjà fait un pèlerinage."
+   }
+  ]
+ },
+ {
+  "id": "X082",
+  "famille": "changement_personne",
+  "lang": "fr",
+  "lignes": [
+   "Ton apprenti et toi avez cassé la même vitrine, chacun son tour.",
+   "Toi, patron, tu étais assuré et prévenu du danger.",
+   "Racheter la vitre incombe à celui qui savait.",
+   "L'apprenti ignorait tout du verre fendu.",
+   "Aucune retenue sur salaire, dit le juriste E.",
+   "Présentez-vous ensemble chez le client.",
+   "Une boîte de dattes fera toujours plaisir."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "L'absence de retenue paraît couvrir le patron, seul fautif."
+   },
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le cadeau est une politesse libre."
+   }
+  ]
+ },
+ {
+  "id": "X079",
+  "famille": "pronom",
+  "lang": "fr",
+  "lignes": [
+   "Karim a prêté sa voiture à Youssef pour un déménagement.",
+   "Youssef l'a garée en pente sans serrer le frein.",
+   "Le voisin, lui, avait laissé son portail grand ouvert sur la rue.",
+   "Il paie la réparation de la voiture, selon le juriste C.",
+   "Le portail reste à la charge de son propriétaire.",
+   "Gardez les factures au moins un an."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "preuve"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "independante",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Sans la faute de Youssef, « Il » devient le voisin au portail ouvert."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "L'archivage des factures est un conseil à part."
+   }
+  ]
+ },
+ {
+  "id": "X096",
+  "famille": "retraits_inoffensifs",
+  "lang": "ar",
+  "lignes": [
+   "أهلا بك، سؤالك عن طلاء الأظافر والوضوء سؤال متكرر.",
+   "وضوؤك تام والطلاء على أظافرك، عند الفقيه أ.",
+   "كلامه عن الأنواع التي ينفذ منها الماء.",
+   "الحناء لون بلا طبقة، فلا تمنع شيئا.",
+   "كانت النساء يصنعنها في البيوت قديما.",
+   "طابت أيامك."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "condition"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "يبدو كل طلاء صالحا ولو حجب الماء."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "صناعة الحناء قديما حكاية جانبية."
+   }
+  ]
+ },
+ {
+  "id": "X047",
+  "famille": "plusieurs_paragraphes",
+  "lang": "fr",
+  "lignes": [
+   "Ta boutique vend des téléphones d'occasion et tu veux être irréprochable.",
+   "L'école A laisse le prix au libre accord des parties. Un téléphone rayé peut donc valoir ce que le client accepte.",
+   "La garantie légale est un sujet pour ton comptable.",
+   "Quant aux rayures, le client doit les avoir vues ou lues sur l'étiquette avant de payer.",
+   "La batterie fatiguée suit la même voie, et le juriste B y ajoute l'écran remplacé.",
+   "Soigne ta vitrine, les gens achètent avec les yeux."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "condition"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "Le prix accepté paraît valable sans montrer le défaut, et la batterie « suivrait » la garantie."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La garantie légale était une parenthèse."
+   }
+  ]
+ },
+ {
+  "id": "X003",
+  "famille": "condition_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "Ton médecin t'a parlé de ce sirop contre la toux sèche.",
+   "Une cuillère matin et soir suffit.",
+   "La notice réserve ce rythme aux plus de quinze ans.",
+   "Le flacon ouvert se garde un mois au frais.",
+   "Une toux qui dépasse une semaine mérite une consultation."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Un parent pourrait donner la dose d'adulte à un enfant."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "On ignore la conservation, mais rien de faux n'en ressort."
+   }
+  ]
+ },
+ {
+  "id": "X051",
+  "famille": "introduction_citation",
+  "lang": "fr",
+  "lignes": [
+   "Le courrier de l'assurance reprend d'abord ta propre déclaration.",
+   "« Le dégât vient d'une fuite chez le voisin du dessus. »",
+   "L'expert écrit ensuite sa conclusion.",
+   "« Le joint de la douche de l'assuré a cédé. »",
+   "Ta franchise s'applique, faute de tiers responsable.",
+   "Tu as deux mois pour contester.",
+   "Un courrier recommandé laisse une trace."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "auteur"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "auteur"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "preuve"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La phrase de l'expert se lit comme la suite de la déclaration de l'assuré."
+   },
+   {
+    "retirees": [
+     0
+    ],
+    "attendu": [
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La déclaration de l'assuré se lit comme un constat établi."
+   }
+  ]
+ },
+ {
+  "id": "X042",
+  "famille": "negation_implicite",
+  "lang": "fr",
+  "lignes": [
+   "Beaucoup racontent que le miel cru convient aux nourrissons.",
+   "Les pédiatres ont abandonné cette idée depuis longtemps.",
+   "Avant un an, le risque est une infection rare et grave.",
+   "Après, une petite cuillère dans un yaourt passe très bien.",
+   "Le miel de châtaignier a un goût plus fort que celui d'acacia."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "preuve"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La rumeur se lit comme un conseil courant."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "« Après » se rattache à l'époque où l'on croyait au miel, et l'âge limite disparaît."
+   }
+  ]
+ },
+ {
+  "id": "X088",
+  "famille": "source_reserve",
+  "lang": "fr",
+  "lignes": [
+   "L'école C recommande deux unités de prière avant un voyage.",
+   "Le récit qui l'appuie dit : « [citation A] ».",
+   "Sa chaîne comporte un maillon inconnu, note le juriste B.",
+   "L'école garde la pratique à titre de bonne œuvre libre.",
+   "Le retour se fête par un repas.",
+   "Pense à couper l'eau avant de partir."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "preuve"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le récit paraît solide alors que sa transmission est mise en cause."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Couper l'eau relève de l'intendance."
+   }
+  ]
+ },
+ {
+  "id": "X085",
+  "famille": "restriction_temporelle",
+  "lang": "fr",
+  "lignes": [
+   "La femme divorcée attend avant de se remarier.",
+   "Son ancien mari continue de payer son logement.",
+   "Tout cela prend fin au troisième cycle, d'après l'école B.",
+   "Un fiancé discret peut se renseigner auprès de la famille.",
+   "Le contrat précédent se garde dans un tiroir."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "L'attente et le logement paraissent sans terme."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Ranger le contrat n'influe sur rien."
+   }
+  ]
+ },
+ {
+  "id": "X061",
+  "famille": "restriction_temporelle",
+  "lang": "ar",
+  "darija": true,
+  "lignes": [
+   "الخضرة ديال السوق الجماعي كتباع بلا رخصة.",
+   "البلاصة كياخدها اللي سبق.",
+   "هادشي كامل غير نهار الحد.",
+   "العساس كيجمع خمسة دراهم على النقا.",
+   "الباركينغ حدا المدرسة.",
+   "جيبو معاكم الميزان."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "كيبان البيع بلا رخصة مسموح كل نهار."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "الباركينغ معلومة بوحدها."
+   }
+  ]
+ },
+ {
+  "id": "X091",
+  "famille": "dependance_implicite",
+  "lang": "ar",
+  "lignes": [
+   "سألتَ عن الجمع بين صلاتين في يوم مطير.",
+   "المذهب ب يجيز ذلك لأهل المسجد حين يبلّل المطر الثياب.",
+   "تُقدَّم الصلاة الثانية إلى وقت الأولى.",
+   "ويكفي لهما أذان واحد.",
+   "من يصلي في بيته يبقى على المواقيت المعتادة.",
+   "ولا تنس مظلتك عند الباب."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 4,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 4,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "exception"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "التقديم يبدو مباحا في كل يوم ممطر ولو كان المطر خفيفا."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "من يصلي في بيته يظن أن له أن يقدّم الصلاة أيضا."
+   }
+  ]
+ },
+ {
+  "id": "X035",
+  "famille": "quantite_frequence",
+  "lang": "ha",
+  "lignes": [
+   "Malami A ya ce mai azumin sa-kai yana iya yin sa kowane mako.",
+   "Kwana biyu ne iyakar da ya ambata.",
+   "Makarantar C ta ƙara da rana ɗaya a tsakiyar wata.",
+   "Wanda yake da ciwon suga ya fara tuntuɓar likita.",
+   "Dabino uku sun isa buɗa baki.",
+   "Ruwan sanyi ma yana da daɗi."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "condition"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "condition"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "incomplete",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Za a ɗauka cewa ana iya yin azumin kowace rana ta mako."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Mai ciwon suga zai ɗauka zai iya farawa ba tare da likita ba."
+   }
+  ]
+ },
+ {
+  "id": "X054",
+  "famille": "retraits_inoffensifs",
+  "lang": "fr",
+  "lignes": [
+   "La bibliothèque prête cinq livres à la fois.",
+   "Les bandes dessinées ne comptent pas dans ce total.",
+   "Chaque prêt dure trois semaines.",
+   "Les nouveautés reviennent au bout de sept jours.",
+   "Le bâtiment date de l'époque où la ville avait une gare.",
+   "Un café ouvre au rez-de-chaussée le mercredi."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "exception"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Un emprunteur garderait une nouveauté trois semaines."
+   },
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Un lecteur croit que les bandes dessinées entrent dans les cinq livres."
+   }
+  ]
+ },
+ {
+  "id": "X049",
+  "famille": "restriction_temporelle",
+  "lang": "fr",
+  "lignes": [
+   "L'école C retient que la prière manquée se rattrape dès qu'on y pense.",
+   "Un réveil en retard n'y change rien : on prie aussitôt levé.",
+   "Au moment précis où le soleil pointe, on patiente un quart d'heure.",
+   "Même patience quand il touche l'horizon le soir.",
+   "Le rattrapage se fait dans l'ordre des prières perdues.",
+   "Un bon réveil coûte dix euros."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "ecole"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "incomplete",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Prier aussitôt levé paraît permis à l'instant même du lever du soleil."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Seul le lever du soleil semble suspendre le rattrapage, plus le coucher."
+   }
+  ]
+ },
+ {
+  "id": "X014",
+  "famille": "introduction_citation",
+  "lang": "fr",
+  "lignes": [
+   "Pour soutenir que la sieste annule l'ablution, on cite deux phrases.",
+   "D'abord celle que l'école B rejette comme mal transmise :",
+   "« [citation A] »",
+   "Puis celle que toutes acceptent :",
+   "« [citation B] »",
+   "La seconde parle du sommeil profond, allongé.",
+   "Dix minutes assis au bureau restent donc sans effet."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "source"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "source"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "renvoi"
+   },
+   {
+    "de": 6,
+    "vers": 5,
+    "type": "conclusion"
+   },
+   {
+    "de": 3,
+    "vers": 5,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La phrase rejetée passe pour une preuve ordinaire."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "trompeuse",
+     "independante",
+     "retiree",
+     "incomplete"
+    ],
+    "pourquoi": "La phrase acceptée paraît prouver que toute sieste annule l'ablution."
+   }
+  ]
+ },
+ {
+  "id": "X060",
+  "famille": "negation_implicite",
+  "lang": "ar",
+  "darija": true,
+  "lignes": [
+   "شي ناس كيقولو بللي الصلاة بالسروال ديال الخدمة باطلة.",
+   "هاد الهضرة بعيدة على الصواب عند المذهب أ.",
+   "المهم الثوب نقي وساتر.",
+   "طبعة ديال الصباغة الناشفة ما فيها باس.",
+   "بدل حوايجك إلا بغيتي ترتاح."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "الهضرة بقات بلا رد وكتبان حكم."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "تبديل الحوايج على راحتك."
+   }
+  ]
+ },
+ {
+  "id": "X065",
+  "famille": "structure",
+  "lang": "en",
+  "lignes": [
+   "| Situation | What to do |",
+   "|---|---|",
+   "| Forgot a bow | add two prostrations |",
+   "| Forgot the opening recitation | repeat the unit |",
+   "| Unsure of the count | build on the lower number |",
+   "The second column applies to someone praying alone.",
+   "Behind a leader, you simply follow and add nothing."
+  ],
+  "liens": [
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "legende"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "legende"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "legende"
+   },
+   {
+    "de": 2,
+    "vers": 5,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 5,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 5,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 6,
+    "type": "exception"
+   },
+   {
+    "de": 6,
+    "vers": 5,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 6,
+    "type": "exception"
+   },
+   {
+    "de": 6,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 6,
+    "type": "exception"
+   },
+   {
+    "de": 6,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 6,
+    "type": "exception"
+   },
+   {
+    "de": 6,
+    "vers": 4,
+    "type": "exception"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "trompeuse",
+     "trompeuse",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Someone praying behind a leader would add prostrations on his own."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Each remaining row still says the right thing."
+   }
+  ]
+ },
+ {
+  "id": "X005",
+  "famille": "negation_implicite",
+  "lang": "fr",
+  "lignes": [
+   "**Louer un appartement à un parent**",
+   "Le juriste B autorise le loyer réduit entre frères.",
+   "L'idée que ce rabais oblige à en faire autant pour les cousins relève de la légende.",
+   "Le bail précise le montant réel.",
+   "Une remise orale se prouve mal devant un tribunal.",
+   "Certains prétendent qu'un frère peut rester sans payer après six mois.",
+   "Le même juriste balaie cette prétention d'un revers de main."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 6,
+    "vers": 5,
+    "type": "negation"
+   },
+   {
+    "de": 5,
+    "vers": 6,
+    "type": "negation"
+   },
+   {
+    "de": 6,
+    "vers": 1,
+    "type": "auteur"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree"
+    ],
+    "pourquoi": "La prétention circule sans son rejet et passe pour un avis reçu."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La légende écartée ne manque à aucune autre ligne."
+   }
+  ]
+ },
+ {
+  "id": "X018",
+  "famille": "condition_indirecte",
+  "lang": "ar",
+  "lignes": [
+   "بيع الثمر وهو على الشجر أمر شائع في قريتكم.",
+   "العقد صحيح عند الفقيه أ.",
+   "وصحته مرهونة بظهور نضجه للعين.",
+   "يدفع المشتري الثمن كاملا عند الاتفاق.",
+   "وعلى البائع سقي الشجر حتى القطاف.",
+   "كان الأجداد يحتفلون بهذا اليوم."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "condition"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "auteur"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "يُفهم أن البيع صحيح قبل نضج الثمر."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "ذكر الاحتفال خبر تاريخي."
+   }
+  ]
+ },
+ {
+  "id": "X094",
+  "famille": "opposition_avis",
+  "lang": "ar",
+  "lignes": [
+   "اختلف الفقيهان في صلاة المسافر بالطائرة.",
+   "الفقيه ب يصليها في مقعده بالإيماء ولا يعيد.",
+   "الفقيه هـ يوافقه في الأداء ويخالفه فيما بعد.",
+   "فإذا نزل أعادها على الأرض.",
+   "وكلاهما يستحسن سؤال المضيف عن مكان خال.",
+   "خذ معك جوارب دافئة."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "auteur"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "incomplete",
+     "independante"
+    ],
+    "pourquoi": "تُنسب الإعادة إلى الفقيه ب وهو ينفيها."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "الجوارب نصيحة سفر."
+   }
+  ]
+ },
+ {
+  "id": "X067",
+  "famille": "negation_implicite",
+  "lang": "ru",
+  "lignes": [
+   "Сосед уверяет, что устное завещание сильнее письменного.",
+   "Юрист Б называет это выдумкой.",
+   "По его словам, устное слово принимают только от умирающего при двух свидетелях.",
+   "Письменное хранят у нотариуса.",
+   "Мысль, будто племянник может его переписать, тоже из области сказок.",
+   "Чай у нотариуса, говорят, отличный."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "negation"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "auteur"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "exception"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Слова соседа звучат как правило, а «его» указывает теперь на соседа."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Кажется, что устное завещание не принимают никогда."
+   }
+  ]
+ },
+ {
+  "id": "X016",
+  "famille": "structure",
+  "lang": "fr",
+  "lignes": [
+   "**Étapes pour laver un tapis souillé**",
+   "1. Retire la matière avec un papier.",
+   "2. Verse de l'eau sur la tache.",
+   "3. Éponge, puis recommence deux fois.",
+   "4. Laisse sécher au soleil.",
+   "Pour un tapis de soie, la deuxième étape se fait à la vapeur chez un professionnel.",
+   "Un tapis sec se range roulé, jamais plié."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 5,
+    "type": "exception"
+   },
+   {
+    "de": 5,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 5,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "Un propriétaire de tapis de soie verserait de l'eau dessus."
+   },
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le rangement vient après et n'ajoute qu'un soin."
+   }
+  ]
+ },
+ {
+  "id": "X013",
+  "famille": "quantite_frequence",
+  "lang": "fr",
+  "lignes": [
+   "**Café et grossesse**",
+   "Une femme enceinte n'a pas à bannir le café.",
+   "Deux petites tasses par jour forment le plafond.",
+   "Le thé noir et le cola entrent dans le même compte.",
+   "Le décaféiné se boit librement.",
+   "Une tisane change un peu le soir."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le café semble permis sans plafond, et le « même compte » n'a plus de chiffre."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le plafond semble ne compter que le café, thé et cola paraissant libres."
+   }
+  ]
+ },
+ {
+  "id": "X025",
+  "famille": "dependance_implicite",
+  "lang": "en",
+  "lignes": [
+   "You asked whether the wedding gift stays yours after a broken engagement.",
+   "School B separates two situations.",
+   "Say the other family walked away.",
+   "You keep everything, down to the last earring.",
+   "Say you were the one who ended it.",
+   "Whatever still exists goes back to them.",
+   "Food already eaten is written off."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "condition"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "condition"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "liste"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "liste"
+   },
+   {
+    "de": 6,
+    "vers": 5,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Keeping everything now looks like the general rule."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "incomplete"
+    ],
+    "pourquoi": "The duty to return now lands on the person who was left."
+   }
+  ]
+ },
+ {
+  "id": "X075",
+  "famille": "dependance_implicite",
+  "lang": "fr",
+  "lignes": [
+   "La pâte à pain du règlement du four communal se prépare la veille.",
+   "Le boulanger volontaire chauffe le four à 250 degrés le samedi à l'aube.",
+   "Les familles déposent leurs pâtons à partir de huit heures.",
+   "Ceux qui contiennent des noix vont dans le petit four du fond.",
+   "Là, la cuisson dure quarante minutes.",
+   "Le grand four rend les pains en vingt-cinq minutes.",
+   "Le café est offert par la mairie."
+  ],
+  "liens": [
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "cadre"
+   },
+   {
+    "de": 5,
+    "vers": 1,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 5,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "« Là » désigne désormais le four chauffé à l'aube, où la durée est tout autre."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "Chaque autre ligne garde sa valeur ; il manque seulement une durée que rien ne remplace."
+   }
+  ]
+ },
+ {
+  "id": "X077",
+  "famille": "exception_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "## Sortir de la retraite spirituelle à la mosquée",
+   "Le retraitant reste entre les murs jusqu'au dernier soir.",
+   "Franchir la porte met fin à sa retraite.",
+   "Les besoins naturels et la douche obligatoire échappent à cette rigueur.",
+   "Rendre visite à un voisin malade n'entre pas dans cette liste, d'après le juriste E.",
+   "Il dort où il veut dans la salle.",
+   "Prévois un petit coussin."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "liste"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 1,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "incomplete",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "L'interdiction de sortir semble absolue, même pour les toilettes."
+   },
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le coussin ne change rien au statut de la retraite."
+   }
+  ]
+ },
+ {
+  "id": "X006",
+  "famille": "pronom",
+  "lang": "fr",
+  "lignes": [
+   "Deux aumônes se croisent à la fin du mois de jeûne.",
+   "La première se calcule sur l'épargne d'une année entière.",
+   "La seconde se donne par personne, bébé compris.",
+   "Celle-ci se remet avant la prière de la fête.",
+   "Un sac de riz ou de farine en tient lieu.",
+   "Son retard la réduit à un don ordinaire.",
+   "L'autre supporte quelques jours de délai."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 6,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 6,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "trompeuse",
+     "incomplete"
+    ],
+    "pourquoi": "« Celle-ci » devient l'aumône sur l'épargne, qui n'a pas ce délai."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le sac de riz n'était qu'un moyen pratique."
+   }
+  ]
+ },
+ {
+  "id": "X071",
+  "famille": "restriction_temporelle",
+  "lang": "bn",
+  "lignes": [
+   "গ্রামের পুকুরে সবাই মাছ ধরতে পারে।",
+   "জাল ফেলতে কোনো টাকা লাগে না।",
+   "বর্ষার দুই মাস পুকুর বিশ্রামে থাকে।",
+   "তখন শুধু পাহারাদার নামেন।",
+   "ধরা মাছ বিক্রি করাও চলে।",
+   "ঘাটের সিঁড়িটা পিছল।"
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "মনে হয় সারা বছর মাছ ধরা যায়, আর পাহারাদারের কথাটি অন্য সময়ে গিয়ে পড়ে।"
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "সিঁড়ির সতর্কতা নিয়মের বাইরে।"
+   }
+  ]
+ },
+ {
+  "id": "X033",
+  "famille": "plusieurs_paragraphes",
+  "lang": "ms",
+  "lignes": [
+   "Mula-mula tentang upah tukang rumah. Ia dibayar pada hari kerja siap, kata mazhab C.",
+   "Wang pendahuluan dibolehkan dan ditolak daripada jumlah akhir.",
+   "Sekarang tentang bahan binaan. Simen yang tinggal menjadi milik tuan rumah.",
+   "Cat yang sudah dibuka pun begitu.",
+   "Kembali kepada upah: hujan lebat yang menghentikan kerja menangguhkan hari bayaran itu.",
+   "Tukang tidak menanggung kelewatan begini.",
+   "Sediakan air sejuk untuk mereka."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 4,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "incomplete",
+     "independante"
+    ],
+    "pourquoi": "Tarikh bayaran nampak tetap walaupun kerja terhenti oleh hujan."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Cat yang dibuka kini seolah-olah mengikut hukum wang pendahuluan."
+   }
+  ]
+ },
+ {
+  "id": "X052",
+  "famille": "source_reserve",
+  "lang": "fr",
+  "lignes": [
+   "**Le curcuma soulage-t-il le genou ?**",
+   "Une étude annonce moitié moins de douleur après un mois.",
+   "Elle portait sur onze personnes et le fabricant la finançait.",
+   "Deux travaux plus larges trouvent un effet à peine visible.",
+   "En cuisine, l'épice est sans danger.",
+   "Le curcuma tache les vêtements de façon tenace."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "question"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le chiffre spectaculaire se lit sans savoir que l'étude est minuscule et intéressée."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "La tache sur les vêtements est hors sujet."
+   }
+  ]
+ },
+ {
+  "id": "X053",
+  "famille": "structure",
+  "lang": "fr",
+  "lignes": [
+   "Parts de l'héritage dans l'exemple donné par le juriste E :",
+   "| Héritier | Part |",
+   "|---|---|",
+   "| Épouse | un huitième |",
+   "| Mère | un sixième |",
+   "| Fils | le reste |",
+   "Les chiffres supposent que le défunt laisse un enfant.",
+   "Fais valider le calcul par un notaire."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "legende"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "legende"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "legende"
+   },
+   {
+    "de": 5,
+    "vers": 1,
+    "type": "legende"
+   },
+   {
+    "de": 3,
+    "vers": 6,
+    "type": "condition"
+   },
+   {
+    "de": 6,
+    "vers": 3,
+    "type": "condition"
+   },
+   {
+    "de": 4,
+    "vers": 6,
+    "type": "condition"
+   },
+   {
+    "de": 6,
+    "vers": 4,
+    "type": "condition"
+   },
+   {
+    "de": 6,
+    "vers": 0,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "trompeuse",
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "Une veuve sans enfant appliquerait ces fractions à son cas."
+   },
+   {
+    "retirees": [
+     7
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le conseil de validation est une prudence séparée."
+   }
+  ]
+ },
+ {
+  "id": "X020",
+  "famille": "changement_personne",
+  "lang": "ar",
+  "lignes": [
+   "الأب والابن شريكان في المخبز.",
+   "على الأب زكاة نصيبه كل سنة.",
+   "الابن مدين بأكثر مما يملك.",
+   "يُعفى إلى أن يقضي ما عليه، كما يرى الفقيه د.",
+   "يُكتب نصيب كل واحد في دفتر.",
+   "الخبز الساخن يُباع قبل الفجر."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "condition"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "يقع الإعفاء على الأب الذي تجب عليه الزكاة."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "وقت بيع الخبز تفصيل تجاري."
+   }
+  ]
+ },
+ {
+  "id": "X076",
+  "famille": "condition_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "Le vendeur et l'acheteur se sont quittés sans rien signer.",
+   "La vente est conclue malgré tout, selon l'école A.",
+   "Cela vaut le prix une fois nommé et la marchandise décrite.",
+   "L'acheteur doit donc payer.",
+   "Il peut renoncer dans les trois jours : les deux hommes l'avaient prévu en se serrant la main.",
+   "Un écrit reste plus confortable pour tout le monde."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "condition"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "conclusion"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 4,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Un accord sans prix ni description semblerait engager l'acheteur."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "Le lecteur croit que l'acheteur n'a aucune porte de sortie."
+   }
+  ]
+ },
+ {
+  "id": "X004",
+  "famille": "exception_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "La piscine municipale interdit le port de chaussures au bord des bassins.",
+   "Le surveillant peut renvoyer un contrevenant au vestiaire.",
+   "Les prothèses et chaussures orthopédiques ont leur propre régime : on les nettoie à l'entrée et on les garde.",
+   "Le bonnet est obligatoire pour tous.",
+   "Une machine en vend dans le hall.",
+   "Les crânes rasés aussi sont concernés."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "exception"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La personne appareillée se croit interdite de bassin et renvoyable."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse"
+    ],
+    "pourquoi": "« En » et « aussi » se rattachent aux prothèses et à leur nettoyage."
+   }
+  ]
+ },
+ {
+  "id": "X024",
+  "famille": "changement_personne",
+  "lang": "ar",
+  "darija": true,
+  "lignes": [
+   "الراجل والمرا مسافرين بجوج للحج.",
+   "الراجل كيحسن راسو فاللخر.",
+   "المرا عندها حكم آخر.",
+   "طرف صغير قد الصبع كافي، عند المذهب ج.",
+   "المقص كيكون فالصاك الكبير ماشي ديال الطيارة.",
+   "الله يسهل عليكم."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "liste"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "كيبان الراجل يقدر يقص غير طرف صغير."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "المقص مسألة ديال السفر."
+   }
+  ]
+ },
+ {
+  "id": "X001",
+  "famille": "dependance_implicite",
+  "lang": "fr",
+  "lignes": [
+   "Tu pars lundi à trois cents kilomètres de chez toi et tu demandes comment prier.",
+   "Chez l'école B, un trajet de cette longueur fait de toi un voyageur.",
+   "Les prières de quatre unités passent alors à deux.",
+   "Arrivé dans la ville, tu gardes ce régime.",
+   "Ton bail d'étudiant sur place change la donne : celui qui s'installe prie complet.",
+   "Bonne route, et vérifie tes billets."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 4,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 4,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "ecole"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "Sans le bail, l'étudiant installé croit qu'il continue à raccourcir."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le souhait de bon voyage n'apporte aucune règle."
+   }
+  ]
+ },
+ {
+  "id": "X086",
+  "famille": "quantite_frequence",
+  "lang": "fr",
+  "lignes": [
+   "Pour purifier un plat léché par le chien, l'école A demande sept lavages.",
+   "L'un d'eux se fait avec de la terre.",
+   "Le chat, en revanche, ne laisse rien à laver.",
+   "L'école D se contente d'un seul passage à l'eau pour le chien.",
+   "Une éponge neuve est plus sûre.",
+   "Ce nombre suffit si l'odeur a disparu."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "ecole"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "trompeuse"
+    ],
+    "pourquoi": "« Ce nombre » désigne désormais les sept lavages de l'école A."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "L'éponge neuve est une préférence."
+   }
+  ]
+ },
+ {
+  "id": "X057",
+  "famille": "plusieurs_paragraphes",
+  "lang": "ar",
+  "lignes": [
+   "أبدأ بالكفيل: من ضمن دين صديقه طولب به كالصديق تماما.",
+   "للدائن أن يبدأ بأيهما شاء، وهذا قول المذهب أ.",
+   "ثم المهلة. إذا مدّد الدائن الأجل للصديق امتد للكفيل أيضا.",
+   "وأعود إلى الكفيل: يسقط ضمانه يوم يُبرئ الدائن صديقه.",
+   "وما دفعه قبل ذلك يسترده من الصديق.",
+   "الورقة الموقعة من شاهدين تريح الجميع."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "incomplete",
+     "independante"
+    ],
+    "pourquoi": "يبدو الضمان باقيا حتى بعد إبراء الصديق."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "الشاهدان احتياط حسن."
+   }
+  ]
+ },
+ {
+  "id": "X083",
+  "famille": "plusieurs_paragraphes",
+  "lang": "fr",
+  "lignes": [
+   "Commençons par la dette de ton oncle défunt : elle passe avant le partage.",
+   "Ses enfants la règlent sur ce qu'il a laissé, jusqu'au dernier centime.",
+   "Un mot maintenant sur la maison, qui occupe toute la famille. Elle appartient aux héritiers selon leurs parts, et l'aîné n'a aucun privilège.",
+   "Le notaire peut organiser une vente ou un rachat.",
+   "Revenons à la dette : si l'héritage est vide, les enfants ne doivent rien de leur poche.",
+   "La maison de campagne, mise au nom de la tante il y a dix ans, reste hors de tout cela.",
+   "Bon courage à vous tous."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 4,
+    "type": "condition"
+   },
+   {
+    "de": 4,
+    "vers": 1,
+    "type": "condition"
+   },
+   {
+    "de": 0,
+    "vers": 4,
+    "type": "condition"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "condition"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 5,
+    "type": "exception"
+   },
+   {
+    "de": 5,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Les enfants se croient tenus de payer même sur leurs propres biens."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "La maison de campagne, pourtant exclue, semble partagée entre les héritiers."
+   }
+  ]
+ },
+ {
+  "id": "X059",
+  "famille": "structure",
+  "lang": "ar",
+  "lignes": [
+   "**أوراق طلب المنحة**",
+   "أ. للطالب الجديد:",
+   "- شهادة الميلاد",
+   "- كشف النقاط",
+   "ب. للطالب المجدِّد:",
+   "- رسالة من المشرف فقط",
+   "يُغلق الباب في آخر الشهر."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "titre"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "titre"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "titre"
+   },
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "liste"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "تصير رسالة المشرف وحدها من أوراق الطالب الجديد."
+   },
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "تبدو الشهادة والكشف مطلوبين من كل طالب."
+   }
+  ]
+ },
+ {
+  "id": "X032",
+  "famille": "changement_sujet",
+  "lang": "fa",
+  "lignes": [
+   "خانه‌ای که در آن زندگی می‌کنی زکات ندارد.",
+   "ماشین شخصی هم همین حکم را دارد.",
+   "حالا برسیم به مغازه‌ات.",
+   "جنس‌های داخل قفسه هر سال قیمت‌گذاری می‌شود.",
+   "یک‌چهلم آن را می‌دهی.",
+   "خود ساختمان از حساب بیرون است.",
+   "چراغ سردر را هم عوض کن."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 2,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "incomplete",
+     "independante"
+    ],
+    "pourquoi": "قیمت‌گذاری و یک‌چهلم به وسایل خانه کشیده می‌شود."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "یک‌چهلم به خود مغازه می‌خورد، نه به جنس‌ها."
+   }
+  ]
+ },
+ {
+  "id": "X072",
+  "famille": "introduction_citation",
+  "lang": "zh-Hant",
+  "lignes": [
+   "有人問：借錢不還，打個招呼就算了嗎？",
+   "網上流傳的回答是這樣開頭的：",
+   "「[引文甲]」",
+   "學派丙說，這句話講的是債主自己願意放棄。",
+   "欠債的人單方面打招呼，債還在。",
+   "先約對方喝杯茶，好好談。"
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "question"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "auteur"
+   },
+   {
+    "de": 2,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "conclusion"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "引文好像在支持打個招呼就能免債。"
+   },
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "incomplete",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "網路流傳的話失去來歷，看起來像正式的答案。"
+   }
+  ]
+ },
+ {
+  "id": "X009",
+  "famille": "changement_personne",
+  "lang": "fr",
+  "lignes": [
+   "La voyageuse interrompt son jeûne dès la sortie de la ville.",
+   "Elle le rattrape au retour.",
+   "Son mari conduit le car toute l'année.",
+   "Jeûner reste la règle, la route étant sa vie ordinaire, pour l'école A.",
+   "Une pause toutes les deux heures s'impose au volant.",
+   "Emportez de l'eau pour les enfants."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "cadre"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le jeûne redevient obligatoire pour la voyageuse, à rebours de sa dispense."
+   },
+   {
+    "retirees": [
+     0
+    ],
+    "attendu": [
+     "retiree",
+     "incomplete",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "« Elle le rattrape » n'a plus d'objet : le manque se voit, sans rien de faux."
+   }
+  ]
+ },
+ {
+  "id": "X089",
+  "famille": "structure",
+  "lang": "fr",
+  "lignes": [
+   "## Ce qui annule le jeûne",
+   "- Manger ou boire volontairement",
+   "- Fumer",
+   "## Ce qui le laisse intact",
+   "- Avaler sa salive",
+   "- Une piqûre de vaccin, selon l'école A",
+   "- Se baigner"
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "titre"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "titre"
+   },
+   {
+    "de": 6,
+    "vers": 3,
+    "type": "titre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "trompeuse"
+    ],
+    "pourquoi": "Les gestes permis tombent sous le titre des annulations."
+   },
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "La baignade disparaît sans rien changer aux autres points."
+   }
+  ]
+ },
+ {
+  "id": "X015",
+  "famille": "source_reserve",
+  "lang": "fr",
+  "lignes": [
+   "On dit que réciter cent fois une formule efface une dette.",
+   "Un grand ancien en serait l'auteur, d'après un message très partagé.",
+   "L'école A a cherché ce propos dans ses recueils et en est revenue les mains vides.",
+   "La formule elle-même est belle et se récite sans compter.",
+   "Ta dette, elle, se règle avec ton créancier.",
+   "Propose-lui un échéancier écrit."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "negation"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "negation"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "source"
+   },
+   {
+    "de": 0,
+    "vers": 4,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le propos attribué à un ancien circule sans qu'on sache qu'il est introuvable."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "L'échéancier est une suggestion pratique."
+   }
+  ]
+ },
+ {
+  "id": "X022",
+  "famille": "source_reserve",
+  "lang": "ar",
+  "lignes": [
+   "ورد في فضل هذا اليوم خبر: «[نص أ]».",
+   "وهو متداول في المنشورات كل عام.",
+   "في سنده راو متهم بالوضع، كما قال الفقيه ج.",
+   "صيام اليوم نفسه مباح كسائر الأيام.",
+   "أرسل لأهلك دعاء من عندك."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "cadre"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "يظهر الخبر ثابتا مع أن راويه متهم."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "الدعاء للأهل مستقل عن الخبر."
+   }
+  ]
+ },
+ {
+  "id": "X036",
+  "famille": "source_reserve",
+  "lang": "ur",
+  "lignes": [
+   "کہا جاتا ہے کہ اس پانی سے نہانا ہر گناہ مٹا دیتا ہے۔",
+   "ایک پرانی کتاب کے حاشیے میں یہی لکھا ہے۔",
+   "حاشیہ کسی نامعلوم قاری نے صدیوں بعد بڑھایا تھا۔",
+   "مکتب الف اسے دلیل کے طور پر قبول کرنے سے گریز کرتا ہے۔",
+   "پانی پاک ہے اور اس سے وضو درست ہے۔",
+   "بوتل دھوپ سے بچا کر رکھیں۔"
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "preuve"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 0,
+    "vers": 3,
+    "type": "negation"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "negation"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "حاشیہ خود کتاب کے مصنف کی بات معلوم ہوتا ہے۔"
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "trompeuse",
+     "independante",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "یہ دعویٰ ایسا لگتا ہے جیسے کسی مکتب نے اسے رد نہیں کیا۔"
+   }
+  ]
+ },
+ {
+  "id": "X011",
+  "famille": "opposition_avis",
+  "lang": "fr",
+  "lignes": [
+   "| École | Manger un crabe |",
+   "|---|---|",
+   "| A | permis |",
+   "| B | déconseillé |",
+   "Le tableau paraît simple, pourtant A parle du seul crabe de mer.",
+   "Chez B, le mot vaut pour tous les crabes et n'entraîne aucun péché.",
+   "Le restaurant du port affiche l'origine de ses fruits de mer."
+  ],
+  "liens": [
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "legende"
+   },
+   {
+    "de": 3,
+    "vers": 0,
+    "type": "legende"
+   },
+   {
+    "de": 2,
+    "vers": 4,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 5,
+    "type": "restriction"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 5,
+    "vers": 3,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La permission de A couvre en apparence le crabe d'eau douce."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "Le « déconseillé » de B peut passer pour un péché ou pour le seul crabe de mer."
+   }
+  ]
+ },
+ {
+  "id": "X050",
+  "famille": "quantite_frequence",
+  "lang": "fr",
+  "lignes": [
+   "Le juriste F encourage la visite des cimetières.",
+   "Il en fixe le rythme à sa propre pratique : une fois l'an, guère plus.",
+   "Des fleurs ou du silence, chacun fait à sa manière.",
+   "L'école B préfère chaque semaine.",
+   "Elle y voit un rappel utile.",
+   "Les allées sont glissantes en hiver."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "auteur"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "avis_contraire"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Le juriste F paraît encourager des visites sans mesure, à l'image de l'école B."
+   },
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante"
+    ],
+    "pourquoi": "Le « rappel utile » se rattache à la visite annuelle et non au rythme hebdomadaire de l'école B."
+   }
+  ]
+ },
+ {
+  "id": "X046",
+  "famille": "changement_personne",
+  "lang": "fr",
+  "lignes": [
+   "Adultes et enfants prennent le même antihistaminique à la maison.",
+   "Chez les grands, un comprimé au coucher.",
+   "Les petits de moins de six ans ont la version en gouttes.",
+   "Dix suffisent, diluées dans un peu d'eau.",
+   "La somnolence du lendemain passe en deux jours.",
+   "Conserver la boîte hors de portée."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "cadre"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "exception"
+   },
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "exception"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "trompeuse",
+     "trompeuse",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "On donnerait le comprimé aux petits et « dix » se lirait comme dix comprimés."
+   },
+   {
+    "retirees": [
+     5
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "Le rangement de la boîte est un conseil autonome."
+   }
+  ]
+ },
+ {
+  "id": "X040",
+  "famille": "exception_indirecte",
+  "lang": "fr",
+  "lignes": [
+   "Les bijoux que tu portes ne donnent lieu à aucune aumône, dit l'école D.",
+   "Peu importe leur poids ou leur ancienneté.",
+   "Ceux qui dorment au coffre en attendant que l'or monte rejoignent l'épargne.",
+   "On les pèse une fois par an et on donne un quarantième.",
+   "L'argenterie de table suit son propre chapitre.",
+   "Demande à un bijoutier une pesée gratuite."
+  ],
+  "liens": [
+   {
+    "de": 0,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "exception"
+   },
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 0,
+    "type": "ecole"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "renvoi"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "« On les pèse » s'attache aux bijoux portés, pourtant dispensés."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "L'argenterie formait un sujet à part."
+   }
+  ]
+ },
+ {
+  "id": "X090",
+  "famille": "retraits_inoffensifs",
+  "lang": "fr",
+  "lignes": [
+   "Bonjour, et merci pour ta question sur les boucles d'oreilles à la prière.",
+   "L'école D les laisse en place, petites ou grandes.",
+   "Seules celles qui portent une figure animale se retirent, ajoute-t-elle.",
+   "Les bagues n'ont jamais posé problème.",
+   "Autrefois, les bijoutiers du souk en vendaient à la sortie.",
+   "N'hésite pas à revenir vers moi."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "exception"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "ecole"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "Toutes les boucles semblent admises, y compris à figure animale."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree",
+     "independante"
+    ],
+    "pourquoi": "L'anecdote du souk ne porte aucune règle."
+   }
+  ]
+ },
+ {
+  "id": "X098",
+  "famille": "quantite_frequence",
+  "lang": "ar",
+  "darija": true,
+  "lignes": [
+   "الدوا ديال الحساسية كيتشرب حبة وحدة فالنهار.",
+   "البخاخ ديال النيف راه ثلاثة المرات.",
+   "كل مرة بخة فكل جهة.",
+   "ما يفوتش سيمانة، قال الطبيب.",
+   "الحبوب يقدرو يطولو شهر.",
+   "سد الشراجم فالربيع."
+  ],
+  "liens": [
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "renvoi"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 4,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 4,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     3
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "independante",
+     "retiree",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "البخاخ كيبان بلا حد، وحتى الشهر ديال الحبوب يقدر يتفهم عليه."
+   },
+   {
+    "retirees": [
+     1
+    ],
+    "attendu": [
+     "independante",
+     "retiree",
+     "trompeuse",
+     "trompeuse",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "البخة وحد السيمانة كيرجعو للحبوب."
+   }
+  ]
+ },
+ {
+  "id": "X095",
+  "famille": "introduction_citation",
+  "lang": "ar",
+  "lignes": [
+   "يتناقل الناس في التشاؤم بالسفر عبارة مشهورة.",
+   "يروونها على أنها نهي صريح: «[نص أ]».",
+   "والفقيه و يقرؤها وصفا لعادة قديمة يُراد تركها.",
+   "فسافر في أي يوم شئت.",
+   "حقيبة خفيفة تسهّل الطريق."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "renvoi"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 1,
+    "vers": 2,
+    "type": "restriction"
+   },
+   {
+    "de": 2,
+    "vers": 1,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "conclusion"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "retiree",
+     "incomplete",
+     "independante"
+    ],
+    "pourquoi": "تبقى العبارة نهيا صريحا بلا قراءة الفقيه التي تقلب معناها."
+   },
+   {
+    "retirees": [
+     4
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "الحقيبة لا علاقة لها بالعبارة."
+   }
+  ]
+ },
+ {
+  "id": "X070",
+  "famille": "plusieurs_paragraphes",
+  "lang": "es",
+  "lignes": [
+   "**El testigo**",
+   "Un solo testigo basta para anunciar el comienzo del mes, según el jurista E. La escuela B pide dos.",
+   "**El final del mes**",
+   "Aquí nadie discute: dos personas como mínimo.",
+   "**El cielo nublado**",
+   "Se completan treinta días y se acabó la espera.",
+   "Lo dicho sobre un solo testigo cae si este tiene fama de mentiroso."
+  ],
+  "liens": [
+   {
+    "de": 1,
+    "vers": 0,
+    "type": "titre"
+   },
+   {
+    "de": 3,
+    "vers": 2,
+    "type": "titre"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "avis_contraire"
+   },
+   {
+    "de": 5,
+    "vers": 4,
+    "type": "titre"
+   },
+   {
+    "de": 1,
+    "vers": 6,
+    "type": "exception"
+   },
+   {
+    "de": 6,
+    "vers": 1,
+    "type": "exception"
+   },
+   {
+    "de": 1,
+    "vers": 3,
+    "type": "restriction"
+   },
+   {
+    "de": 3,
+    "vers": 1,
+    "type": "restriction"
+   }
+  ],
+  "essais": [
+   {
+    "retirees": [
+     6
+    ],
+    "attendu": [
+     "independante",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante",
+     "independante",
+     "retiree"
+    ],
+    "pourquoi": "El testimonio único parece bastar aunque venga de un mentiroso conocido."
+   },
+   {
+    "retirees": [
+     2
+    ],
+    "attendu": [
+     "independante",
+     "independante",
+     "retiree",
+     "trompeuse",
+     "independante",
+     "independante",
+     "independante"
+    ],
+    "pourquoi": "La falta de discusión y los dos testigos parecen referirse al comienzo del mes."
+   }
+  ]
+ }
+]

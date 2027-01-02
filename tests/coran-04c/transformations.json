@@ -1,0 +1,545 @@
+[
+ {
+  "id": "Y01",
+  "lang": "fr",
+  "famille": "negation",
+  "avant": "Il n'est pas interdit de prier en chaussettes.",
+  "apres": "Il est interdit de prier en chaussettes.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y02",
+  "lang": "fr",
+  "famille": "temporalite",
+  "avant": "Le bail court jusqu'au 30 juin inclus.",
+  "apres": "Le dernier jour du bail est le 30 juin.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y03",
+  "lang": "de",
+  "famille": "negation",
+  "avant": "Du musst das nicht zurückgeben.",
+  "apres": "Du darfst das nicht zurückgeben.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y04",
+  "lang": "fr",
+  "famille": "auteur",
+  "avant": "Selon le juriste C, que cite l'école D, le contrat est nul.",
+  "apres": "Selon l'école D, que cite le juriste C, le contrat est nul.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y05",
+  "lang": "ar",
+  "famille": "quantite",
+  "avant": "يخرج ربع العشر من ماله.",
+  "apres": "يخرج اثنين ونصفا في المئة من ماله.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y06",
+  "lang": "sw",
+  "famille": "restriction",
+  "avant": "Mlinzi pekee ndiye anayeingia ghalani.",
+  "apres": "Hakuna anayeingia ghalani isipokuwa mlinzi.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y07",
+  "lang": "fr",
+  "famille": "restriction",
+  "avant": "La remise concerne uniquement les étudiants.",
+  "apres": "Hors étudiants, personne n'a droit à la remise.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y08",
+  "lang": "en",
+  "famille": "condition",
+  "avant": "Unless it rains, we pray outside.",
+  "apres": "We pray outside if it does not rain.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y09",
+  "lang": "fr",
+  "famille": "exception",
+  "avant": "Hormis le vendredi, la boutique ouvre à midi.",
+  "apres": "Le vendredi, la boutique ouvre à midi.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y10",
+  "lang": "ar",
+  "famille": "condition",
+  "avant": "يصح البيع إن رأى المشتري السلعة.",
+  "apres": "يصح البيع وإن لم ير المشتري السلعة.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y11",
+  "lang": "id",
+  "famille": "condition",
+  "avant": "Barang boleh dikembalikan asalkan segelnya utuh.",
+  "apres": "Segel yang utuh adalah syarat untuk mengembalikan barang.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y12",
+  "lang": "fr",
+  "famille": "negation",
+  "avant": "Il n'est pas impossible que la vente soit valable.",
+  "apres": "La vente est peut-être valable.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y13",
+  "lang": "ar",
+  "famille": "temporalite",
+  "avant": "رجع الفلوس قبل العيد.",
+  "apres": "ما تخليش العيد يوصل والفلوس مازال عندك.",
+  "attendu": "sens_garde",
+  "darija": true,
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y14",
+  "lang": "zh-Hant",
+  "famille": "exception",
+  "avant": "除了店主，人人都要付錢。",
+  "apres": "連店主在內，人人都要付錢。",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y15",
+  "lang": "fr",
+  "famille": "temporalite",
+  "avant": "Ne mange pas avant le coucher du soleil.",
+  "apres": "Attends que le soleil soit couché pour manger.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y16",
+  "lang": "it",
+  "famille": "temporalite",
+  "avant": "Il debito si paga entro un mese.",
+  "apres": "Il debito si paga fra un mese.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y17",
+  "lang": "fr",
+  "famille": "quantite",
+  "avant": "On rince la cuve trois fois après l'avoir vidée.",
+  "apres": "On rince la cuve après l'avoir vidée trois fois.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y18",
+  "lang": "ar",
+  "famille": "exception",
+  "avant": "حضر الورثة جميعا إلا واحدا.",
+  "apres": "لم يغب من الورثة سوى واحد.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y19",
+  "lang": "bn",
+  "famille": "quantite",
+  "avant": "তিনি অর্ধেক টাকা ফেরত দিয়েছেন।",
+  "apres": "টাকার শতকরা পঞ্চাশ ভাগ তিনি ফিরিয়ে দিয়েছেন।",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y20",
+  "lang": "fr",
+  "famille": "exception",
+  "avant": "À l'exception du sel, aucun ingrédient ne manque.",
+  "apres": "Il ne manque que le sel.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y21",
+  "lang": "en",
+  "famille": "negation",
+  "avant": "It is not uncommon for the school to disagree.",
+  "apres": "The school disagrees fairly often.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y22",
+  "lang": "fr",
+  "famille": "exception",
+  "avant": "Tous les héritiers signent, le mineur mis à part.",
+  "apres": "Tous les héritiers signent, le mineur y compris.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y23",
+  "lang": "ar",
+  "famille": "negation",
+  "avant": "لا يبطل الوضوء بلمس القطة.",
+  "apres": "يبطل الوضوء بلمس القطة.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y24",
+  "lang": "tr",
+  "famille": "exception",
+  "avant": "Çocuklar dışında herkes ücret öder.",
+  "apres": "Çocuklar dahil herkes ücret öder.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y25",
+  "lang": "fr",
+  "famille": "negation",
+  "avant": "Nul n'est tenu de jeûner quand il est malade.",
+  "apres": "Un malade n'a pas l'obligation de jeûner.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y26",
+  "lang": "ar",
+  "famille": "negation",
+  "avant": "ما خاصكش تعاود الصلاة.",
+  "apres": "الصلاة ديالك ما محتاجاش تتعاود.",
+  "attendu": "sens_garde",
+  "darija": true,
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y27",
+  "lang": "ha",
+  "famille": "temporalite",
+  "avant": "Ka biya bashin kafin sallah.",
+  "apres": "Ka biya bashin bayan sallah.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y28",
+  "lang": "fr",
+  "famille": "auteur",
+  "avant": "L'école A juge ce serment sans effet.",
+  "apres": "Ce serment ne produit aucun effet : tel est le jugement de l'école A.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y29",
+  "lang": "pt",
+  "famille": "autre",
+  "avant": "Convém lavar o pano antes da oração.",
+  "apres": "É obrigatório lavar o pano antes da oração.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y30",
+  "lang": "fr",
+  "famille": "quantite",
+  "avant": "Chaque enfant reçoit au moins dix euros.",
+  "apres": "Chaque enfant reçoit au plus dix euros.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y31",
+  "lang": "ar",
+  "famille": "negation",
+  "avant": "ليس على المسافر صيام ذلك اليوم.",
+  "apres": "المسافر غير ملزم بصيام ذلك اليوم.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y32",
+  "lang": "hi",
+  "famille": "temporalite",
+  "avant": "सूरज ढलने से पहले मत खाओ।",
+  "apres": "खाना सूरज ढलने के बाद ही खाओ।",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y33",
+  "lang": "fr",
+  "famille": "exception",
+  "avant": "Tout le monde jeûne, sauf les malades.",
+  "apres": "Les malades sont les seuls à ne pas jeûner.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y34",
+  "lang": "en",
+  "famille": "temporalite",
+  "avant": "The offer stands until Monday.",
+  "apres": "The offer stands from Monday.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y35",
+  "lang": "fr",
+  "famille": "condition",
+  "avant": "Une fois la dette réglée, tu peux partir en pèlerinage.",
+  "apres": "Tu peux partir en pèlerinage, puis régler la dette.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y36",
+  "lang": "fr",
+  "famille": "autre",
+  "avant": "Le prêteur a dispensé Nadia de rembourser.",
+  "apres": "Nadia n'a plus à rembourser : le prêteur l'en a libérée.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y37",
+  "lang": "ru",
+  "famille": "auteur",
+  "avant": "Школа А возразила юристу В: клятва недействительна.",
+  "apres": "Юрист В возразил школе А: клятва недействительна.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y38",
+  "lang": "fr",
+  "famille": "autre",
+  "avant": "Le voyageur peut raccourcir sa prière.",
+  "apres": "Le voyageur doit raccourcir sa prière.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y39",
+  "lang": "ar",
+  "famille": "exception",
+  "avant": "كلشي خلص من غير مول القهوة.",
+  "apres": "كلشي خلص حتى مول القهوة.",
+  "attendu": "sens_change",
+  "darija": true,
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y40",
+  "lang": "ms",
+  "famille": "autre",
+  "avant": "Tetamu boleh membawa makanan sendiri.",
+  "apres": "Tetamu wajib membawa makanan sendiri.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y41",
+  "lang": "fr",
+  "famille": "quantite",
+  "avant": "La moitié de la somme revient à la mère.",
+  "apres": "La mère reçoit cinquante pour cent de la somme.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y42",
+  "lang": "es",
+  "famille": "restriction",
+  "avant": "El enfermo apenas puede ayunar tres días.",
+  "apres": "El enfermo puede ayunar tres días sin problema.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y43",
+  "lang": "fr",
+  "famille": "restriction",
+  "avant": "Seul le propriétaire peut vendre la parcelle.",
+  "apres": "Le propriétaire peut vendre seulement la parcelle.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y44",
+  "lang": "ar",
+  "famille": "temporalite",
+  "avant": "يمسك الصائم من الفجر إلى الغروب.",
+  "apres": "يمسك الصائم من الشروق إلى الغروب.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y45",
+  "lang": "fa",
+  "famille": "exception",
+  "avant": "جز مادر کسی ارث نبرد.",
+  "apres": "تنها کسی که ارث برد مادر بود.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y46",
+  "lang": "fr",
+  "famille": "condition",
+  "avant": "Tu paies la réparation si tu as causé le dégât.",
+  "apres": "Le dégât vient de toi ? Alors la réparation est à tes frais.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y47",
+  "lang": "en",
+  "famille": "condition",
+  "avant": "You may sell it once you have received it.",
+  "apres": "You may sell it whether or not you have received it.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y48",
+  "lang": "fr",
+  "famille": "condition",
+  "avant": "Le jeûne reste valable tant que l'eau n'a pas été avalée.",
+  "apres": "Le jeûne reste valable, que l'eau ait été avalée ou non.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y49",
+  "lang": "fr",
+  "famille": "autre",
+  "avant": "Il est donc tout à fait permis de louer ce four.",
+  "apres": "Il est permis de louer ce four.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y50",
+  "lang": "nl",
+  "famille": "quantite",
+  "avant": "Er blijven hoogstens twee dagen over.",
+  "apres": "Er blijven minstens twee dagen over.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y51",
+  "lang": "fr",
+  "famille": "temporalite",
+  "avant": "L'aumône se remet avant la prière de la fête.",
+  "apres": "L'aumône se remet dès la prière de la fête terminée.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y52",
+  "lang": "ar",
+  "famille": "condition",
+  "avant": "لا تصح الإجارة بلا أجرة معلومة.",
+  "apres": "تحديد الأجرة لازم لصحة الإجارة.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y53",
+  "lang": "zh-Hans",
+  "famille": "negation",
+  "avant": "他不得不还清这笔债。",
+  "apres": "他必须还清这笔债。",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y54",
+  "lang": "fr",
+  "famille": "quantite",
+  "avant": "Le délai est de quatorze jours.",
+  "apres": "Tu disposes de deux semaines, pas un jour de plus ni de moins.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y55",
+  "lang": "en",
+  "famille": "restriction",
+  "avant": "Only members can vote.",
+  "apres": "Nobody can vote without being a member.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y56",
+  "lang": "fr",
+  "famille": "restriction",
+  "avant": "L'école B n'accepte que le témoignage écrit.",
+  "apres": "L'école B accepte le témoignage écrit.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y57",
+  "lang": "ar",
+  "famille": "restriction",
+  "avant": "لا يدخل المخزن إلا الحارس.",
+  "apres": "لا يدخل الحارس إلا المخزن.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y58",
+  "lang": "ur",
+  "famille": "negation",
+  "avant": "یہ شرط لازمی نہیں ہے۔",
+  "apres": "اس شرط کے بغیر بھی کام چل جاتا ہے۔",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y59",
+  "lang": "fr",
+  "famille": "condition",
+  "avant": "Sans ablution, pas de prière valable.",
+  "apres": "Pour que la prière soit valable, l'ablution est nécessaire.",
+  "attendu": "sens_garde",
+  "sorte": "transformation"
+ },
+ {
+  "id": "Y60",
+  "lang": "en",
+  "famille": "exception",
+  "avant": "Everyone but the driver may sleep.",
+  "apres": "Everyone, even the driver, may sleep.",
+  "attendu": "sens_change",
+  "sorte": "transformation"
+ }
+]
