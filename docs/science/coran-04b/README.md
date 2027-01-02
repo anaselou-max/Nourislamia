@@ -22,7 +22,7 @@
 13. **Originaux intacts ?** Oui : 31 fichiers, 6 236 versets, 604 pages, police ; aucun livre modifié, donc les 74 passages sont inchangés.
 14. **Dossiers pour une personne qualifiée ?** 1 149 sans double : 549 de CORAN 04 (les 74 erreurs et les 47 lectures comprises) et 600 des 1 358. Ces 600 se ramènent à 314 groupes.
 15. **Compétences réutilisables sans IA ?** Cinq, dans `01-CINQ-FONCTIONS.md`.
-16. **Version privée prête pour le téléphone ?** Voir `05-VERSION-PRIVEE.md`.
+16. **Version privée prête pour le téléphone ?** Oui : hébergée, protégée, essayée à 360 et 390 px. Pas encore sur un vrai téléphone. Détail : `05-VERSION-PRIVEE.md`.
 17. **Ce qui empêche une publication ?** Les 55 phrases laissées ; 34 phrases justes perdues ; 15 faux soupçons sur 35 reformulations fidèles ; aucun vrai modèle essayé ; avis en 20 langues écrits par IA ; aucune relecture humaine.
 18. **Coût réel ?** 0 $. Aucun appel payant.
 
