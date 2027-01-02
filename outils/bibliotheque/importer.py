@@ -455,3 +455,6 @@ def une(cle, e, src):
 
 if __name__ == '__main__':
     main()
+    # CORAN 04D : une copie fautive connue qui bouge, se propage ou apparaît se voit ici. Rien n'est corrigé ; l'import n'est pas à publier tant qu'une alerte reste sans examen.
+    import subprocess
+    if '--simuler' not in sys.argv: sys.exit(subprocess.call(['node', str(pathlib.Path(__file__).resolve().parents[1] / 'coran-04d' / 'reimport.mjs')]))
