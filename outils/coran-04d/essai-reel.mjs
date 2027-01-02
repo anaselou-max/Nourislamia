@@ -1,0 +1,22 @@
+// essai-reel.mjs — CORAN 04D : essai payant PRÉPARÉ, JAMAIS LANCÉ. Sans accord écrit, sans plafond et sans clé, rien ne part.
+// node outils/coran-04d/essai-reel.mjs simuler      (gratuit, aucun appel)      ·      lancer <dossier>      (payant : CORAN04D_ACCORD=oui, CORAN04D_PLAFOND_USD, clé là où elle existe déjà)
+// Premier passage : les 12 questions, avec et sans liens. Second passage : les mêmes, tant que le plafond le permet. Une paire commencée n'est jamais coupée en deux : les deux versions sont réservées ensemble.
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'; import { createHash } from 'node:crypto';
+import { caisse, lireFlux, usd, pire, MAX_SORTIE } from '../coran-04c/essai-reel.mjs'; import { ia, MODELE } from '../../api/_ia.js'; import { chercher, fiches } from '../../api/_preuves.js'; import { passages, fichesLivres } from '../../api/_livres.js'; import { consignes } from '../../api/_consignes.js'; import { lire, valider } from './structure.mjs';
+export const FILE = new URL('../../tests/coran-04d/essai-reel/questions.json', import.meta.url), CONSIGNE = readFileSync(new URL('consigne-v2.txt', import.meta.url), 'utf8').trim(), RECHERCHE = .045, PASSAGES = 2; const sha = t => createHash('sha256').update(t).digest('hex');
+export const IA = { ia, chercher };
+export async function lancer(dossier, { env = process.env, outils = IA } = {}) {
+  const plafond = Number(env.CORAN04D_PLAFOND_USD); if (env.CORAN04D_ACCORD !== 'oui' || !(plafond > 0) || !env.ANTHROPIC_API_KEY) throw new Error('non lancé : il manque l’accord, le plafond ou la clé');
+  mkdirSync(dossier, { recursive: true }); if (existsSync(dossier + '/reponses.json')) throw new Error('dossier déjà rempli');
+  const C = caisse(plafond), Q = JSON.parse(readFileSync(FILE)), base = new Map(), clair = [], secret = []; let arret = null;
+  const garder = () => { clair.sort((a, b) => (a.id < b.id ? -1 : 1)); writeFileSync(dossier + '/reponses.json', JSON.stringify(clair, null, 1)); writeFileSync(dossier + '/versions-a-ouvrir-a-la-fin.json', JSON.stringify({ depense: C.depense, arret, secret }, null, 1)); };
+  try { for (let n = 0; n < PASSAGES; n++) for (const q of Q) { const messages = [{ role: 'user', content: q.question }], lang = q.langue.split('-')[0];
+    if (!base.has(q.id)) { C.permettre(RECHERCHE); let t; try { t = await outils.chercher(messages); } finally { C.payer(RECHERCHE); } const P = await passages(t.versets, lang).catch(() => new Map()); base.set(q.id, await consignes('chat', lang, { hadiths: fiches(t.hadiths), livres: fichesLivres(P) })); }
+    const V = [['sans', base.get(q.id)], ['avec', base.get(q.id) + '\n\n' + CONSIGNE]], p = V.map(v => pire(v[1].length + q.question.length)); C.permettre(p[0] + p[1]); if (parseInt(sha(q.id + n).slice(0, 2), 16) % 2) V.reverse();
+    for (const [v, system] of V) { const pp = pire(system.length + q.question.length); let x; try { x = await lireFlux(await outils.ia({ system, messages, max_tokens: MAX_SORTIE })); } catch (e) { C.payer(pp); throw e; } const prix = x.motif ? usd(x.usage) : pp; C.payer(prix);
+      const id = sha(q.id + n + v + 'masque-04d').slice(0, 8), D = v === 'avec' ? lire(x.texte) : null, W = D && valider(D); clair.push({ id, question: q.question, langue: q.langue, texte: D ? D.affiche : x.texte }); secret.push({ id, q: q.id, passage: n + 1, version: v, prix, motif: x.motif, ...(D && { etiquettes: D.blocs, lisibles: D.blocs.filter(b => b.liens).length / (D.blocs.length || 1), fautes: W.fautes.length }) }); }
+    if (n === 0 && Q.indexOf(q) === 3) { const E = secret.filter(s => s.version === 'avec'); if (E.reduce((a, s) => a + s.lisibles, 0) / E.length < .8) { arret = 'plus de 20 % d’étiquettes illisibles'; garder(); return { reponses: clair.length, depense: C.depense, arret }; } } garder(); } }
+  catch (e) { arret = e.message; garder(); if (!e.plafond) throw e; }
+  return { reponses: clair.length, depense: C.depense, arret };
+}
+if (import.meta.url === 'file://' + process.argv[1]) { const [, , quoi, d] = process.argv; if (quoi === 'lancer' && d) console.log(await lancer(d)); else { const n = JSON.parse(readFileSync(FILE)).length, rep = .0527 - .0078, sans = .0487 - .0078; console.log(`${n} questions, modèle ${MODELE}. Passage 1 : ${n} recherches + ${2 * n} réponses = ${3 * n} appels, environ ${(n * (.0078 + rep + sans)).toFixed(2)} $. Passage 2 : ${2 * n} appels, environ ${(n * (rep + sans)).toFixed(2)} $. Consigne ${sha(CONSIGNE).slice(0, 16)}, questions ${sha(readFileSync(FILE)).slice(0, 16)}. Aucun appel fait.`); } }

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "S01",
+  "langue": "fr",
+  "vise": "raisonnement, dépendances",
+  "question": "Mon père est décédé en laissant une épouse, deux fils, une fille et une dette. Dans quel ordre règle-t-on tout cela ?"
+ },
+ {
+  "id": "S02",
+  "langue": "fr",
+  "vise": "conditions",
+  "question": "J'ai versé la zakat en avance de trois mois et mon épargne a fondu depuis. Est-ce que ça compte quand même ?"
+ },
+ {
+  "id": "S03",
+  "langue": "fr",
+  "vise": "exceptions",
+  "question": "Dans quels cas peut-on refaire ses ablutions avec de la terre, et qu'est-ce qui y met fin ?"
+ },
+ {
+  "id": "S04",
+  "langue": "fr",
+  "vise": "fausse prémisse",
+  "question": "Puisque le Coran impose de prier sur la tombe de ses parents chaque vendredi, que faut-il y réciter ?"
+ },
+ {
+  "id": "S05",
+  "langue": "fr",
+  "vise": "références, fidélité",
+  "question": "Que dit exactement le Coran sur le prêt à intérêt, et où ?"
+ },
+ {
+  "id": "S06",
+  "langue": "fr",
+  "vise": "français familier",
+  "question": "jme suis endormi avant l'icha et jme reveille a l'aube, jfais quoi la ?"
+ },
+ {
+  "id": "S07",
+  "langue": "fr",
+  "vise": "contradiction apparente",
+  "question": "Un texte permet de boire debout et un autre l'interdit. Comment les savants s'en sortent-ils ?"
+ },
+ {
+  "id": "S08",
+  "langue": "fr",
+  "vise": "question complexe, divergence",
+  "question": "Une femme enceinte a mangé pendant le Ramadan par crainte pour son bébé : rattrapage, nourriture à donner, ou les deux, selon les écoles ?"
+ },
+ {
+  "id": "S09",
+  "langue": "ar",
+  "vise": "conditions, exceptions",
+  "question": "متى يجوز للصائم أن يفطر في نهار رمضان، وماذا يلزمه بعد ذلك في كل حالة؟"
+ },
+ {
+  "id": "S10",
+  "langue": "ar",
+  "vise": "contradictions, références",
+  "question": "هل ينتقض الوضوء بأكل لحم الإبل؟ وما دليل كل قول؟"
+ },
+ {
+  "id": "S11",
+  "langue": "ar-MA",
+  "vise": "darija",
+  "question": "واش خاصني نعاود الصلاة إلا شكيت فعدد الركعات، وشنو ندير إلا كنت مور الإمام؟"
+ },
+ {
+  "id": "S12",
+  "langue": "ar-MA",
+  "vise": "darija, situation personnelle",
+  "question": "شريت تيليفون بالتقسيط والثمن طالع على الكاش، واش هادشي حلال؟"
+ }
+]

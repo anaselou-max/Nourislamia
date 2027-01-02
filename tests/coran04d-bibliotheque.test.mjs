@@ -1,0 +1,3 @@
+// CORAN 04D — toute la bibliothèque arabe relue : les 87 à leur place, aucune citation juste prise à tort, aucune faute nouvelle.
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs'; import { bibliotheque, comparer } from '../outils/coran-04d/reimport.mjs';
+test('les 87 à leur place, rien d’autre n’est pris, aucun écart nouveau', async () => { const x = await bibliotheque(3); assert.deepEqual(comparer(x, JSON.parse(readFileSync(new URL('../docs/science/coran-04d/ecarts-connus.json', import.meta.url)))), []); assert.equal(x.vus.size, 81); });

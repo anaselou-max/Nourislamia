@@ -5,7 +5,11 @@
    "publie": true
   },
   "coran-garde.js": {
-   "sha256": "444ecfb4830b46e676fcf01b942ef0131002988e1199f7b06a481ba6848fa327",
+   "sha256": "82fa75343596448467fe2b2903920ef04df04502fb782d5c20d8a930f51a74e5",
+   "publie": true
+  },
+  "coran-citations.js": {
+   "sha256": "7a1a57ffce4d73d1cd77ec0e23e542e205baa1a625411a67f417d287eacb83d1",
    "publie": true
   },
   "coran.js": {
@@ -21,7 +25,7 @@
    "publie": true
   },
   "outils/coran-protection/controle.py": {
-   "sha256": "f5d302a203e52487de955e0ccc45005abc8e110aab2ab6594a8007b2819e8cdb",
+   "sha256": "53949098b0ada3a27336fff597fea1dda72009d656dcf6f022f5c68ffa565d8f",
    "publie": false
   },
   "outils/coran-protection/masque.py": {
@@ -29,7 +33,7 @@
    "publie": false
   },
   "outils/deployer.py": {
-   "sha256": "662f13e7cb8373769aae5799cdce83b8dad4d659e567aaf947492fd6e627c2ba",
+   "sha256": "8ba07c3f71e6c7127d787b86229f1357b91050875e7498cda7b2d4679ce56177",
    "publie": false
   }
  }

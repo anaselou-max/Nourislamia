@@ -7,7 +7,8 @@ const R = new URL('../../', import.meta.url), lire = f => gunzipSync(readFileSyn
 const REVUS = { 'CM-9b760a115481': '4:33' };
 export function les87() { const A = registre.filter(x => [12, 13, 14].includes(+x.categorie)).map(x => { const c = citations(x.fichier, lire(x.fichier)).find(c => c.id === x.identifiant); return { id: x.identifiant, livre: x.livre, fichier: x.fichier, ref: x.repere, v: c?.verset.split('–')[0], brut: c && JSON.parse('"' + c.citation + '"') }; });
   return [...A, ...treize().map(x => ({ id: x.id, livre: x.livre, fichier: `${x.livre}/ar/${x.fichier}`, ref: x.ref, v: x.v, brut: x.brut?.split('"],[')[0].replace(/\\"/g, '"') }))].map(x => ({ ...x, v: REVUS[x.id] || x.v })); }
-export const textesArabes = function* () { for (const l of readdirSync(new URL('assets/livres/', R))) { let F; try { F = readdirSync(new URL(`assets/livres/${l}/ar/`, R)); } catch { continue; } for (const f of F) { const B = JSON.parse(lire(`${l}/ar/${f}`)); for (const s of (Array.isArray(B) ? B : Object.values(B))) if (Array.isArray(s)) for (const t of textesDe(s)) yield { livre: l, fichier: `${l}/ar/${f}`, ref: String(s[0]), t }; } } };
+export const livresArabes = () => readdirSync(new URL('assets/livres/', R)).flatMap(l => { try { return readdirSync(new URL(`assets/livres/${l}/ar/`, R)).map(f => `${l}/ar/${f}`); } catch { return []; } });
+export const textesArabes = function* (F = livresArabes()) { for (const f of F) { const B = JSON.parse(lire(f)); for (const s of (Array.isArray(B) ? B : Object.values(B))) if (Array.isArray(s)) for (const t of textesDe(s)) yield { livre: f.split('/')[0], fichier: f, ref: String(s[0]), t }; } };
 const suites = t => { const m = motsNus(t); return [3, 4].flatMap(n => m.slice(n - 1).map((_, i) => m.slice(i, i + n).join(' '))); };
 export function fabriquer() {
   const X = les87().filter(x => x.brut), cand = new Map(); X.forEach(x => { x.w = suites(x.brut); x.w.forEach(w => cand.set(w, [])); });

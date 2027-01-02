@@ -16,10 +16,10 @@ REFERENCE = 'docs/science/coran-02/reference'
 TEXTE = [f'assets/coran/texte/{i:02d}.json' for i in range(1, 32)]
 IMPORT = '890798b'
 FIGES = ['assets/coran/UthmanicHafs-v-3.0.ttf', 'assets/fonts/scheherazade-new-arabic-400-normal.woff2', 'assets/fonts/scheherazade-new-arabic-700-normal.woff2']
-CODE = ['coran-empreintes.js', 'coran-garde.js', 'coran.js', 'coran-page.js', 'api/_coran.js', 'outils/coran-protection/controle.py', 'outils/coran-protection/masque.py', 'outils/deployer.py']
+CODE = ['coran-empreintes.js', 'coran-garde.js', 'coran-citations.js', 'coran.js', 'coran-page.js', 'api/_coran.js', 'outils/coran-protection/controle.py', 'outils/coran-protection/masque.py', 'outils/deployer.py']
 # Les modules qui portent la voix de l'IA changent souvent : chacun doit seulement passer encore par la protection commune
 PORTES = {'api/chat.js': ['gardien(', 'porte.ajouter(await filtre.ajouter(', 'porte.finir()'], 'api/savants.js': ['morceaux(await gardien(', 'porte.finir()', 'await relue(corps'], 'api/imam.js': ['gardien(', 'creerLecteur(admis, dire, G.suivre())'],
-          'api/_imam.js': ['await corpus()', 'gardien('], 'api/_traduire.js': ['gardien(', 'G.proteger('], 'api/livres.js': ['await protegee(deja'], 'api/_livres.js': ['elider('], 'api/pdf.js': ['cadres: true', '.proteger(reponse)'],
+          'api/_imam.js': ['await corpus()', 'gardien(', "'fautive'"], 'api/_traduire.js': ['gardien(', 'G.proteger(', 'voiler(m.t, c)'], 'api/livres.js': ['await protegee(deja'], 'api/_livres.js': ['elider('], 'api/pdf.js': ['cadres: true', '.proteger(reponse)'],
           'index.html': ['await protegerCoran(b.r', 'v.texte=l.coran.retiree'], 'imam.js': ['m.conforme(', 'vueSure(p)'], 'vercel.json': ['assets/coran/index.json,assets/coran/texte/*.json,assets/livres', 'contenus/commun.json,assets/coran/texte/*.json}']}
 # Valeurs écrites dans l'audit CORAN 01 et rappelées par le propriétaire. Une différence se lit, s'explique, et ne se remplace pas.
 ANNONCE = {'corpus': 'c993841bab9684f05345a819b45152ed484c2cea81ad5ee2ac5a232b1ae62925', 'versets': 'b9e186d02e97214aa66f68cc405e1fe0d345ea0e9e7cf4ce88d014305437cbef',
