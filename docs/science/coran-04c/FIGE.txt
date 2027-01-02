@@ -18,3 +18,5 @@ ca59ec2d8c05378c0d2fda1f422457036c77e10301e35f08f6840aff0ce3d74b  validation.jso
 78b32e2063086c1a9d08490b72e0891a36b8848b28f6f0cb39c2196c8e31702b  redacteur/etiquettes.json
 755f811de358e2cb157766d2467cfd0bc31d8ab1eb33867f08f74736985545a8  lecteur2/avis.json
 b747a3706bcbf5a4a1e9f1359d9b0cf630d64c273d7152e009fec06e29967364  agent05/transformations.json
+# Après la mesure : structure.mjs modifié une fois (un « ⟧ » en trop restait affiché). Mesure refaite : résultats identiques. Nouvelle empreinte :
+39b4954ef88ea18ab5fd61076ae06d1e0be739c22877a9ca9e27a75a0c52587d  outils/coran-04c/structure.mjs

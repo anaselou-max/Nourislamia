@@ -8,7 +8,7 @@ const ETIQ = /\s*⟦(\d{1,3}) ([a-z])((?: (?:0|\d{1,3}[a-z]))*)((?: @[\p{L}\p{M}
 /** Sépare le texte affiché et la déclaration. Une étiquette illisible est retirée de l'affichage et notée : elle n'apparaît jamais au lecteur. */
 export function lire(brut) {
   const lignes = [], blocs = [], fautes = [];
-  brut.split('\n').forEach((l, i) => { const m = ETIQ.exec(l), texte = m ? l.slice(0, m.index) : l.replace(/\s*⟦[^⟧\n]*(?:⟧|$)/gu, ''); lignes.push(texte); if (!texte.trim()) return;
+  brut.split('\n').forEach((l, i) => { const m = ETIQ.exec(l), texte = m ? l.slice(0, m.index) : l.replace(/\s*⟦[^⟧\n]*(?:⟧|$)/gu, '').replace(/[⟦⟧]/gu, '').trimEnd(); lignes.push(texte); if (!texte.trim()) return;
     if (!m) { fautes.push({ ligne: i, faute: 'étiquette absente ou illisible' }); blocs.push({ ligne: i, id: null, nature: null, liens: null }); return; }
     blocs.push({ ligne: i, id: +m[1], nature: m[2], liens: m[3].trim().split(' ').filter(x => x && x !== '0').map(x => ({ id: parseInt(x, 10), type: x.replace(/\d/g, '') })), aucun: / 0(?= |$)/.test(m[3]) || !m[3].trim(), auteur: m[4].trim().slice(1).replace(/_/g, "-") || null, aClarifier: !!m[5], sources: [...texte.matchAll(/\[\[([^\]]+)\]\]/g)].map(x => x[1]) }); });
   return { lignes, blocs, fautes };
