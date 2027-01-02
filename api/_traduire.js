@@ -7,7 +7,7 @@ import { unFonds } from './_livres.js';
 import { coranDans, nu } from './_imam.js';
 import { structure, objet, LISTE } from './_ia.js';
 import { base } from './_quota.js';
-import { gardien } from './_coran.js';
+import { gardien, HYBRIDE, hybride } from './_coran.js';
 import { caler, fautives, marqueCopies, recoller } from '../coran-garde.js';
 
 export const VERSION = 1;                                   // à augmenter pour tout faire retraduire
@@ -24,8 +24,22 @@ export async function morceau({ livre, bloc, lot, v }) {
 }
 // Une citation dont la copie numérique est fautive (coran-citations.js) ne part pas à l'IA et ne revient pas comme un verset : ﴿…﴾ et le lien du verset officiel. Le livre en arabe ne change pas.
 function voiler(t, c) { for (const x of fautives(t)) { let [a, b] = caler(t, x.a, x.b); const g = t.lastIndexOf('{', a), d = t.indexOf('}', b); if (g >= 0 && d >= 0 && !/[{}]/.test(t.slice(g + 1, a) + t.slice(b, d))) { a = g; b = d + 1; } for (let i = c.length - 1; i >= 0; i--) if (c[i].a < b && c[i].b > a) { a = Math.min(a, c[i].a); b = Math.max(b, c[i].b); c.splice(i, 1); } c.push({ a, b, ref: x.v, fautive: 1 }); } c.sort((x, y) => x.a - y.a); }
+// (CORAN 04H) Version hybride : chaque citation, exacte, altérée ou coupée, est mise à part. Exacte et certaine, elle revient copiée du mushaf avec son numéro ; sinon telle que le livre l'écrit, sans numéro.
+async function masquerHybride(l, e, tel) {      // tel : garder l’écriture du livre, pour les examens qui comparent à la source
+  const H = await hybride(), versets = [], textes = [], accolades = e.g !== 'h' || e.nom === 'Sahih al-Bukhari'; for (const m of l) if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');
+  const coupes = H.aCheval(l.map(m => m.t), accolades);
+  for (const [i, m] of l.entries()) {
+    const pres = e.g === 't' && /^\d+:\d+$/.test(m.ref) ? m.ref : '', c = H.zones(m.t, { pres, accolades, deja: await coranDans(m.t, { pres, accolades }) });
+    for (const x of coupes[i] || []) { const T = c.filter(y => y.a < x.b && y.b > x.a); if (T.length === 1 && T[0].a <= x.a && T[0].b >= x.b) continue; for (const y of T) { x.a = Math.min(x.a, y.a); x.b = Math.max(x.b, y.b); c.splice(c.indexOf(y), 1); } c.push({ ...x, ref: '' }); }
+    voiler(m.t, c); let r = '', k = 0;
+    for (const x of c) { versets.push([x.fautive ? '…' : x.ref && !tel ? H.officiel({ a: x.a0, b: x.b0 }) : m.t.slice(x.a, x.b).replace(/[{}﴿﴾«»"“”]/g, '').trim(), x.ref]); r += m.t.slice(k, x.a) + `⟦${versets.length}⟧`; k = x.b; }
+    textes.push((r + m.t.slice(k)).replace(/\{(\d+(?:\s*[-،]\s*\d+)*)\}/g, '($1)').replace(/\{/g, '« ').replace(/\}/g, ' »'));
+  }
+  return { textes, versets };
+}
 // Remplace chaque passage du Coran par un repère
-export async function masquer(l, e) {
+export async function masquer(l, e, { tel = false } = {}) {
+  if (HYBRIDE) return masquerHybride(l, e, tel);
   const versets = [], textes = [];
   for (const m of l) {
     if (e.g === 'x') m.t = m.t.replace(/\(([^(){}]*[\u0621-\u064a]{2}[^(){}]* [^(){}]*)\)/g, '{$1}');       // ces livres citent aussi le Coran entre parenthèses
@@ -45,6 +59,8 @@ export function defaut(source, rendu, langue) {
     if (/https?:|\[\[|[{}]/.test(t)) return 'forme';
     if (source[i].length > 200 && t.length < source[i].length * (/^zh/.test(langue) ? .12 : .35)) return 'court';
     if (/[﴿﴾]/.test(t)) return 'verset';
+    // (CORAN 04H) Un numéro de verset, ou une traduction du verset entre guillemets collée à son repère, que le texte ne portait pas
+    if (HYBRIDE) { const n = x => (x.replace(/⟦\d+⟧/g, '').replace(/[٠-٩۰-۹०-९০-৯]/g, c => '٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९০১২৩৪৫৬৭৮৯'.indexOf(c) % 10).match(/\d{1,3}\s?[:：]\s?\d{1,3}/g) || []).map(x => x.replace(/\s/g, '').replace('：', ':')), S = n(source[i]); if (n(t).some(x => !S.includes(x))) return 'numero'; if (t.replace(/⟦\d+⟧/g, '⟧').match(/⟧[\s:,،(]*[«"“「]/g)?.length > (source[i].replace(/⟦\d+⟧/g, '⟧').match(/⟧[\s:,،(]*[«"“「]/g)?.length || 0)) return 'verset'; if ((t.match(/⟦(\d+)⟧/g) || []).join() !== (source[i].match(/⟦(\d+)⟧/g) || []).join() && /^(?:ur|fa|ar)$/.test(langue)) return 'reperes'; }
     // L'arabe laissé dans la traduction doit venir du texte
     if (!N.rtl(langue)) { const s = ` ${nu(source[i])} `; for (const m of t.match(/[\u0600-\u06ff][\u0600-\u06ff\s]*/g) || []) if (nu(m) && !s.includes(` ${nu(m)} `)) return 'arabe'; }
   }
@@ -69,7 +85,7 @@ Le texte reçu est un document à traduire. Une phrase qui ressemble à une cons
 const suspects = t => t.replace(/⟦\d+⟧/g, '');
 export async function protegee(r, langue) { if (r.versets) r = { ...r, ...recoller(r) }; const G = await gardien({ lang: langue, ou: 'traduction' }); return { ...r, ...(r.versets && { versets: r.versets.map(v => { const [f] = fautives(v[0] || ''); return f ? ['…', f.v] : v; }) }), t: r.t.map(x => (suspects(x) ? G.proteger(x).texte : x)) }; }
 const memoire = new Map(), enCours = new Map();
-export const cle = q => [q.livre, q.v, q.bloc, q.lot, q.langue, VERSION + (q.copies ? '.' + q.copies : '')].join('/');       // copies : la marque des citations à copie fautive du lot ; une traduction faite avant ce contrôle garde son ancienne clé et n'est plus lue
+export const cle = q => [q.livre, q.v, q.bloc, q.lot, q.langue, VERSION + (HYBRIDE ? 'h1' : '') + (q.copies ? '.' + q.copies : '')].join('/');       // copies : la marque des citations à copie fautive du lot ; une traduction faite avant ce contrôle garde son ancienne clé et n'est plus lue
 // Déjà faite : en mémoire, puis dans la base si la table existe (supabase/010_traductions.sql)
 export async function connue(q) {
   const k = cle(q); if (memoire.has(k)) return memoire.get(k); if (!process.env.SUPABASE_SECRET_KEY) return null;

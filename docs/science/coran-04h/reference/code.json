@@ -1,0 +1,56 @@
+{
+ "fichiers": {
+  "coran-empreintes.js": {
+   "sha256": "24302acb3be3baa6acfc90dd9d06a6be51f72ec7a9f7790be49a691f21c0728c",
+   "publie": true
+  },
+  "coran-garde.js": {
+   "sha256": "1b8319c86c9814220312f1484b7105504c2a1eb0464ffd00d8df9a6611c7c6b1",
+   "publie": true
+  },
+  "coran-citations.js": {
+   "sha256": "13966b5f741b21f1143b946a97e01ae7373e05fe10c37cf72c622d0a97c2c56e",
+   "publie": true
+  },
+  "coran-hybride.js": {
+   "sha256": "cb48ac2c017f61804b9a1f0ea224ab52ed52c3ccc519e3c04c9a3b64ea08f69d",
+   "publie": true
+  },
+  "livres-signes.js": {
+   "sha256": "8be322217993f55628c269eb4cdffd09839cc9f06e62e99cde8a5996ca127bb9",
+   "publie": true
+  },
+  "coran.js": {
+   "sha256": "78264a3ad0e4590ef729dc73c293172791b0397bcf5a2f2fbf63c6ddd5ec0693",
+   "publie": true
+  },
+  "coran-page.js": {
+   "sha256": "caaf49286ef76753ba55b950ea298c8d61fb43ec821a650edcef26f65f3c0677",
+   "publie": true
+  },
+  "api/_coran.js": {
+   "sha256": "24c586ae90b152213c746406de65683481874ed04a833f8f019fb0e7a2a351ed",
+   "publie": true
+  },
+  "api/_sens.js": {
+   "sha256": "80a4df1f0b7bd059b4d5c54d35059e498c2503cc700fad60410ebba23f495c0f",
+   "publie": true
+  },
+  "api/_mots.js": {
+   "sha256": "e02a79006804fcc78f9753a4557dee7df400dbbd3589915a3a4e2e694b1b7f04",
+   "publie": true
+  },
+  "outils/coran-protection/controle.py": {
+   "sha256": "a7257a2ed4c9b2b7a070668b5e6302c221b105014c5cc4604512c1ece60261be",
+   "publie": false
+  },
+  "outils/coran-protection/masque.py": {
+   "sha256": "8dad92658cea73ce112cb7c6d900dfeb8556746ec2acf4871fe7424eb0e5969a",
+   "publie": false
+  },
+  "outils/deployer.py": {
+   "sha256": "a3cef081ee6ffb4021eb700f6350e9ab9ec02c80e7b0580f4bd930089143f150",
+   "publie": false
+  }
+ }
+}

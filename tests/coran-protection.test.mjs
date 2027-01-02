@@ -24,7 +24,7 @@ test('le corpus, sa police et leurs empreintes sont exactement ceux de l\'audit'
   assert.equal(sha(V.map(x => `${x.s}:${x.a}\t${x.t}\n`).join('')), VERSETS); assert.equal(sha(lis('assets/coran/UthmanicHafs-v-3.0.ttf')), POLICE);
 });
 test('la publication s\'arrête à une lettre, une voyelle, un fichier, un rendu ou un contrôle changé, même si les empreintes du dépôt changent aussi', () => {
-  const r = JSON.parse(execFileSync('python3', [new URL('./coran-hostile/publication.py', import.meta.url).pathname], { encoding: 'utf8', maxBuffer: 1e8, env: { ...process.env, NOUR_CORAN_REFERENCE: 'docs/science/coran-04g/reference' } }));      // CORAN 04E : candidat, pas encore validé par le propriétaire
+  const r = JSON.parse(execFileSync('python3', [new URL('./coran-hostile/publication.py', import.meta.url).pathname], { encoding: 'utf8', maxBuffer: 1e8, env: { ...process.env, NOUR_CORAN_REFERENCE: 'docs/science/coran-04h/reference' } }));      // CORAN 04H : candidat, pas encore validé par le propriétaire
   const passent = ['intact', 'sceaux absents, version d’essai', 'contrôle changé aussi, sans sceau, essai'];      // le dernier : sans sceau gardé dehors, un dépôt entièrement réécrit n'est pas vu
   for (const [k, l] of Object.entries(r)) assert.equal(l.length === 0, passent.includes(k), k);
   assert.match(lis('outils/deployer.py').toString(), /controler_coran\(contenus, cible == 'production'\)/);

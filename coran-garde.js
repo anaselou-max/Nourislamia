@@ -104,11 +104,13 @@ const FORT = ['ar', 'ur', 'fa'];
 export const SEUILS = { seul: 40, forme: 28, voyelles: 22 };
 
 // textes : les 6 236 versets, dans l'ordre ; comptes : le nombre de versets de chaque sourate. Le corpus doit avoir été contrôlé avant (empreintes).
-export function creerGarde({ textes, comptes }) {
+// hybride (CORAN 04H, éteint par défaut) : le trait d'allongement « ـ » ne cache plus un mot, une répétition pure n'est pas un verset
+export function creerGarde({ textes, comptes, hybride = false }) {
+  const sq = hybride ? m => squelette(m).replace(/\u0640/g, '') : squelette;
   if (textes.length !== 6236 || comptes.length !== 114 || comptes.reduce((a, b) => a + b, 0) !== 6236) throw new Error('corpus incomplet : protection impossible');
   // plat : tous les squelettes à la suite, une barre entre les sourates ; debut : où commence chaque mot
   let plat = ''; const mots = [], debut = [], place = new Map(); let r = 0;
-  comptes.forEach((n, s) => { for (let a = 1; a <= n; a++, r++) for (const o of textes[r].split(' ')) { const q = squelette(o); if (!/[\u0621-\u064a\u0671]/.test(o)) continue; if (q) { if (!place.has(q)) place.set(q, []); place.get(q).push(mots.length); } debut.push(plat.length); mots.push({ o, q, s: s + 1, a }); plat += q; } plat += '|'; });
+  comptes.forEach((n, s) => { for (let a = 1; a <= n; a++, r++) for (const o of textes[r].split(' ')) { const q = sq(o); if (!/[\u0621-\u064a\u0671]/.test(o)) continue; if (q) { if (!place.has(q)) place.set(q, []); place.get(q).push(mots.length); } debut.push(plat.length); mots.push({ o, q, s: s + 1, a }); plat += q; } plat += '|'; });
   const motA = p => { let a = 0, b = debut.length - 1; while (a < b) { const m = (a + b + 1) >> 1; debut[m] <= p ? a = m : b = m - 1; } return a; };
 
   const bords = new Uint8Array(plat.length + 2); debut.forEach(p => { bords[p] = 1; }); for (let i = 0; i < plat.length; i++) if (plat[i] === '|') bords[i] = 1;
@@ -219,6 +221,8 @@ export function creerGarde({ textes, comptes }) {
     for (const m of chiffres(t).matchAll(/\((\d{1,3})\s?:\s?(\d{1,3})(?:\s?[-–—]\s?(\d{1,3}))?\)/g)) if (!reference(m[0].slice(1, -1)) && t.length === chiffres(t).length && !permis(m.index, m.index + 1) && ((+m[1] > 23 || +m[2] > 59) || new RegExp(LIVRE, 'iu').test(t))) retirer(m.index, m.index + m[0].length, 'reference');
     // Une copie fautive connue, même sans guillemets ni annonce
     for (const x of fautives(t)) if (!permis(x.a, x.b)) retirer(x.a, x.b, 'fautive');
+    // (CORAN 04H) De l'arabe suivi de sa référence, « … (94:6) », est donné pour un verset, même court
+    if (hybride && !fort) for (const m of chiffres(t).length === t.length ? chiffres(t).matchAll(/[\u0621-\u064a\u0671][\u0600-\u06ff\s،]*[»”"›」』*)﴾﴿}\]\s]{0,6}[(\[（]\s*(?:\p{L}[\p{L}’'-]*\.?\s*){0,3}(\d{1,3})\s?[:：]\s?(\d{1,3})(?:\s?[-–]\s?\d{1,3})?\s*[)\]）]/gu) : []) if (!permis(m.index, m.index + 1) && reference(`${m[1]}:${m[2]}`) && !/\p{Script=Latin}/u.test(m[0].replace(/[(\[（].*/su, '')) && !new RegExp(LIVRE, 'iu').test(m[0].replace(/[(\[（].*/su, ''))) { const l = decoupe(m[0].replace(/[(\[（].*/su, ''), m.index); if (l.length > 1) retirer(l[0].i, l.at(-1).f, 'annoncee'); }
     // Les signes du Coran : ﴿ ﴾, dans un sens ou dans l'autre, et les accolades
     for (let i = 0; i < t.length; i++) { const o = t[i]; if (!'﴿﴾{'.includes(o) || permis(i, i + 1)) continue; let f = t.slice(i + 1).search(o === '{' ? /\}/ : /[﴿﴾]/); const b = f < 0 ? t.length : i + 1 + f + 1, x = t.slice(i + 1, f < 0 ? b : b - 1); if (o === '{' && !arabe(x)) continue; const exact = cadres && o === '﴿' && f >= 0 && cadreExact(x); if (exact) { const e = /^\{[\w-]+\}/.exec(t.slice(b)); libre.push([i, b + (e ? e[0].length : 0)]); } else retirer(i, b, 'cadre'); i = b - 1; }
     // Une parole annoncée comme venant d'Allah ou du Coran
@@ -245,15 +249,24 @@ export function creerGarde({ textes, comptes }) {
     const l = decoupe(t, 0).filter(m => !permis(m.i, m.f) && !R.some(x => m.i < x[1] && m.f > x[0]));
     if (R.length > 300) return { retraits: [[0, t.length, 'cadre']], etat: { annonce: false, queue: [] } };
     // En arabe, tout le texte est arabe : le poids de rareté y retirait trop de phrases justes (30 au lieu de 17 sur le lot 03B). L'ancienne règle y reste, l'autre sert partout ailleurs.
-    for (const g of groupes(l, t)) for (const [a, b, motif] of lang === 'ar' ? ressemblances(g, fort) : cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
+    for (const g0 of groupes(l, t)) for (const g of [hybride ? unefois(g0) : g0]) for (const [a, b, motif] of g.length < g0.length && !(lang === 'ar' ? ressemblances(g0, fort) : cachees(g0, fort)).length ? [] : lang === 'ar' ? ressemblances(g, fort) : cachees(g, fort)) { const i = g[a].i, f = g[b - 1].f; if (!connu?.(t.slice(g[0].i, g.at(-1).f), contredite(g, a, b))) retirer(i, f, motif); }
     // Un verset coupé en petites lignes : les derniers mots de la ligne d'avant sont relus avec les premiers de celle-ci
-    const queue = c.queue || []; if (queue.length && l.length) { const j = [...queue, ...l.slice(0, 14)], q = queue.length; for (const [a, b] of ressemblances(j, c.coupe ? '' : fort, c.coupe)) if (a < q && b > q) retirer(l[0].i, l[b - q - 1].f, 'coupee'); }
+    const queue = c.queue || []; if (queue.length && l.length) { const j = [...queue, ...l.slice(0, 14)], q = queue.length; for (const [a, b] of ressemblances(j, c.coupe ? '' : fort, c.coupe)) if (a < q && b > q && (!hybride || (!c.clos && suit(queue, l, b - q)))) retirer(l[0].i, l[b - q - 1].f, 'coupee'); }
     // Une copie fautive connue coupée par un retour à la ligne : trois ou quatre mots, gardés d'une ligne à l'autre même quand chaque ligne n'en porte qu'un
     const tous = decoupe(t, 0).filter(m => !permis(m.i, m.f)), fil = c.fil || [], avec = (m, k, L) => { const e = t.slice(m.f, L[k + 1]?.i); return m.x + (/\p{L}/u.test(e) ? ' ' : e || ' '); }; if (fil.length && tous.length) { const tete = t.slice(0, tous[0].i), avant = fil.join('').trimEnd() + ' ' + (/\p{L}/u.test(tete) ? '' : tete), F = fautives(avant + tous.slice(0, 8).map(avec).join('')).filter(x => x.a < avant.length && x.b > avant.length); if (F.length) retirer(tous[0].i, tous[Math.min(3, tous.length) - 1].f, 'fautive'); }
-    const etat = { fil: [...fil, ...tous.slice(-3).map(avec)].slice(-3), annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
+    const etat = { ...(hybride && { clos: t.trim() ? /[}﴾»"”)\]][\s.،,;؛:!؟?۔*_]*$/.test(t) : c.clos }), fil: [...fil, ...tous.slice(-3).map(avec)].slice(-3), annonce: suite || (!!c.annonce && !t.trim()), coupe: t.trim() ? R.some(x => !/[.!؟?۔]/.test(t.slice(x[0])) && !/[\p{L}]/u.test(t.slice(x[1]))) : c.coupe, queue: t.trim() ? decoupe(t, 0).filter(m => !permis(m.i, m.f)).slice(-12).filter(m => t.length - m.f < 200).map(m => ({ ...m, i: -1, f: -1 })) : queue };
     return { retraits: R, etat };
   }
-  const decoupe = (x, d) => [...x.matchAll(MOT)].filter(m => /[\u0621-\u064a\u0671-\u06d3\ufb50-\ufefc]/.test(m[0])).map(m => ({ x: m[0].replace(SANS, ''), q: squelette(m[0]), i: d + m.index, f: d + m.index + m[0].length }));
+  // (CORAN 04H) Un ou deux mots au début d'une ligne ne prolongent un verset que s'ils le suivent vraiment dans le mushaf : « وقال » après une citation n'en fait pas partie
+  const suit = (u, v, n) => { if (n > 2) return true; const x = [...u.slice(-2), ...v.slice(0, n)]; return x.length > n && !!x[x.length - n].q && aligne(x, 0, x.length); };
+  const unefois = g => { for (let p = 1; p <= 8 && 2 * p <= g.length; p++) if (g.every((m, i) => i < p || m.q === g[i - p].q)) return g.slice(0, p); return g; };
+  // (CORAN 04H) Un verset écrit en petits morceaux, d'une ligne à l'autre, parfois séparés par leur traduction : relu une fois tout le texte connu. Seulement si les mots pèsent le poids d'un verset ; une liste de noms, un mot par ligne, n'en est pas un.
+  function enMorceaux(T, o) {
+    const fort = FORT.includes(o.lang) ? o.lang : '', R = new Set(); let g = [];
+    const vider = () => { if (new Set(g.map(m => m.n)).size > 1) for (const [a, b] of rares(unefois(g), fort ? SEUILS.seul : SEUILS.voyelles)) { const L = [...new Set(g.slice(a, b).map(m => m.n))]; if (L.length > 1 && b - a >= 5 && (b - a) / L.length >= 2 && (b - a) / g.length >= .5) L.forEach(i => R.add(i)); } g = []; };
+    T.forEach((t, i) => { const l = decoupe(t, 0), autre = t.replace(/[\u0600-\u06ff]+/g, ''); if (!l.length) { if (t.length >= 120) vider(); return; } if (/\p{L}{3}/u.test(autre) || /[\u2067\u2068\[﴿﴾]/.test(t) || l.length > 40) return vider(); g.push(...l.map(m => ({ ...m, n: i }))); if (g.length > 200 || /[}﴾»"”)\].!؟?۔][\s*_]*$/.test(t)) vider(); }); vider(); return R;
+  }
+  const decoupe = (x, d) => [...x.matchAll(MOT)].filter(m => /[\u0621-\u064a\u0671-\u06d3\ufb50-\ufefc]/.test(m[0])).map(m => ({ x: m[0].replace(SANS, ''), q: sq(m[0]), i: d + m.index, f: d + m.index + m[0].length }));
   // En ourdou et en persan : la plupart de ces mots sont-ils des mots du mushaf ?
   const enArabe = x => { const l = decoupe(x, 0).filter(m => m.q.length > 1); return l.length > 1 && l.filter(m => place.has(m.q)).length / l.length >= .7; };
   // Les suites arabes d'une phrase écrite dans une autre écriture, avec leurs guillemets
@@ -264,12 +277,12 @@ export function creerGarde({ textes, comptes }) {
   // Seules restent les références exactes du Coran, [[2:255]] ou le repère ⟦1⟧ d'une traduction : elles ouvrent le vrai verset.
   const poserAvis = (t, avis) => retirerLigne(t, avis, [...new Set([...normaliser(t).matchAll(/\[\[(\d[^[\]\n]{0,80})\]\]|⟦\d+⟧/g)].filter(m => !m[1] || reference(m[1])).map(m => m[0]))].join(' '));
   const normaliser = t => t.replace(/\[\[([^[\]\n]{1,80})\]\]|\[\s*(qur['’]?an\s*:[^[\]\n]{1,40})\]/gi, (m, a, b) => { const x = !/^\s*[hpda]\s*:/i.test(a || '') && reference(a || b); return x ? `[[${x.ref}]]` : m; });
-  function ligne(t, o, c) { const { retraits, etat } = analyser(t, o, c); return { t: normaliser(retraits.length ? poserAvis(t, o.avis) : t), n: retraits.length, motifs: retraits.map(x => x[2]), etat }; }
+  function ligne(t, o, c) { let { retraits, etat } = analyser(t, o, c); if (o.citees) for (const [a, b] of o.citees(t, o.connu)) if (!retraits.some(x => x[0] < b && x[1] > a)) retraits.push([a, b, 'annoncee']); if (retraits.length && o.remplacer) { const x = o.remplacer(t, retraits); if (x) { const y = analyser(x, o, c); if (!y.retraits.length) return { t: normaliser(x), n: 0, motifs: [], etat: { ...y.etat, queue: etat.queue, coupe: etat.coupe, fil: etat.fil, clos: etat.clos }, remplacee: 1 }; } } return { t: normaliser(retraits.length ? poserAvis(t, o.avis) : t), n: retraits.length, motifs: retraits.map(x => x[2]), etat, ...(o.detail && { ou: retraits }) }; }
   // Ligne après ligne, en se souvenant de ce qui précède : une annonce, un verset coupé en morceaux
   // Dans un PDF ou une copie, les lignes « > » qui suivent un verset exact sont l'édition publiée de son sens, posée par l'app : elles restent telles quelles
   function suivre(o) { let c = {}, retires = 0, edition = false; return { ligne(t) { if (o.cadres) { if (edition && /^>/.test(t) && !/[﴿﴾{}]/.test(t)) return { t, n: 0, motifs: [], etat: c }; const m = /^\s*>?\s*﴿([^﴿﴾]*)﴾(?:\{[\w-]+\})?\s*$/.exec(t); edition = !!m && !!cadreExact(m[1]); if (edition) { c = {}; return { t, n: 0, motifs: [], etat: c }; } } const y = ligne(t, o, c); c = y.etat; retires += y.n; return y; }, oublier() { c = {}; }, get retires() { return retires; } }; }
   // Un texte entier. Rend { texte, retires, motifs } ; l'original n'est jamais modifié
-  function proteger(texte, o) { const s = suivre(o), T = String(texte).split('\n'), l = T.map(x => s.ligne(x)); for (const x of fautivesJointes(T)) for (const { i } of x.morceaux) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['fautive'] }; return { texte: l.map(y => y.t).join('\n'), retires: l.reduce((n, y) => n + y.n, 0), motifs: l.flatMap(y => y.motifs) }; }
+  function proteger(texte, o) { const s = suivre(o), T = String(texte).split('\n'), l = T.map(x => s.ligne(x)); for (const x of fautivesJointes(T)) for (const { i } of x.morceaux) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['fautive'] }; if (hybride && !o.cadres) for (const i of enMorceaux(T, o)) if (!l[i].n) l[i] = { ...l[i], t: poserAvis(T[i], o.avis), n: 1, motifs: ['coupee'] }; return { texte: l.map(y => y.t).join('\n'), retires: l.reduce((n, y) => n + y.n, 0), motifs: l.flatMap(y => y.motifs), ...(o.detail && { lignes: l }) }; }
   // Au fil de l'écriture : rien ne sort avant que sa ligne soit finie et contrôlée. Une conclusion déjà montrée ne pourrait plus être retirée avec sa preuve.
   function flux(o) {
     let reste = ''; const s = suivre(o);
@@ -284,7 +297,7 @@ export function creerGarde({ textes, comptes }) {
     const F = sansFautives(t); let n = F.ids.length; const texte = F.texte.replace(/[{﴿]([^{}﴿﴾]+)[}﴾]/g, (m, x) => { const l = decoupe(x, 0); if (!l.length) return m; const s = l.map(y => y.q).join(''); if (s && plat.includes(s) && !contredite(l, 0, l.length)) return m; if (l.length < 3 && !contredite(l, 0, l.length)) return m; n++; return '[…]'; });
     return { texte, n };
   }
-  return { reference, passage, analyser, proteger, flux, suivre, elider, cadreExact };
+  return { reference, passage, analyser, proteger, flux, suivre, elider, cadreExact, interne: { mots, plat, bords, motA, decoupe, groupes, ressemblances, rares, suit, seuils: SEUILS } };
 }
 // L'avis prend la place de la ligne ; la puce, le titre, le retrait ou la rangée du tableau restent en forme
 export function retirerLigne(t, avis, refs = '') {

@@ -16,7 +16,7 @@ REFERENCE = 'docs/science/coran-02/reference'
 TEXTE = [f'assets/coran/texte/{i:02d}.json' for i in range(1, 32)]
 IMPORT = '890798b'
 FIGES = ['assets/coran/UthmanicHafs-v-3.0.ttf', 'assets/fonts/scheherazade-new-arabic-400-normal.woff2', 'assets/fonts/scheherazade-new-arabic-700-normal.woff2']
-CODE = ['coran-empreintes.js', 'coran-garde.js', 'coran-citations.js', 'livres-signes.js', 'coran.js', 'coran-page.js', 'api/_coran.js', 'outils/coran-protection/controle.py', 'outils/coran-protection/masque.py', 'outils/deployer.py']
+CODE = ['coran-empreintes.js', 'coran-garde.js', 'coran-citations.js', 'coran-hybride.js', 'livres-signes.js', 'coran.js', 'coran-page.js', 'api/_coran.js', 'api/_sens.js', 'api/_mots.js', 'outils/coran-protection/controle.py', 'outils/coran-protection/masque.py', 'outils/deployer.py']
 # Les modules qui portent la voix de l'IA changent souvent : chacun doit seulement passer encore par la protection commune
 PORTES = {'api/chat.js': ['gardien(', 'porte.ajouter(await filtre.ajouter(', 'porte.finir()'], 'api/savants.js': ['morceaux(await gardien(', 'porte.finir()', 'await relue(corps'], 'api/imam.js': ['gardien(', 'creerLecteur(admis, dire, G.suivre())'],
           'api/_imam.js': ['await corpus()', 'gardien(', "'fautive'"], 'api/_traduire.js': ['gardien(', 'G.proteger(', 'voiler(m.t, c)'], 'api/livres.js': ['await protegee(deja'], 'api/_livres.js': ['elider('], 'api/_ia.js': ['messages: sansCopies(corps.messages)'], 'api/pdf.js': ['cadres: true', '.proteger(reponse)'],

@@ -86,7 +86,7 @@ export default async function handler(req, res) {
     }
     const system = await consignes(body.mode, lang, { rubrique: body.rubrique || '', hadiths, livres });
     // Le Coran : dernière porte avant le lecteur, après toutes les autres transformations
-    const G = await gardien({ lang, ou: body.mode, connu: await dansNosTextes().catch(() => null) }), porte = G.flux();
+    const G = await gardien({ lang, ou: body.mode, reperes: question, connu: await dansNosTextes().catch(() => null) }), porte = G.flux(); let recu = ''; if (G.reviser && question) { const f = filtre, n = t => { recu += t; return t; }; filtre = { pose: f.pose, ajouter: async t => n(await f.ajouter(t)), finir: async () => n(await f.finir()) }; }
     const flux = await ia({ system, messages }, arret.signal);
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
@@ -102,6 +102,8 @@ export default async function handler(req, res) {
         else if (e.type === 'message_start') ecrire({ type: e.type, message: { usage: e.message?.usage } });
         else if (e.type === 'message_delta') {
           dire(porte.ajouter(await filtre.finir()) + porte.finir());
+          // CORAN 04H (éteint par défaut) : la réponse finie est relue d'un seul tenant ; ce qui dépendait d'un passage retiré part ou porte un avis
+          if (G.reviser && question) { const v = G.reviser(recu).texte; if (v !== dit) { dit = v; ecrire({ type: 'nour_revision', texte: v }); } }
           if (question) { const manque = await sansPreuve(dit, filtre.pose, lang); if (manque) dire('\n\n' + manque); ecrire({ type: 'nour_preuves', transmis, cites: [...filtre.pose] }); }      // le lecteur seul reçoit cette trace ; rien n'est écrit au journal
           ecrire({ type: e.type, delta: { stop_reason: e.delta?.stop_reason }, usage: e.usage }); }
         else if (e.type === 'error') throw new Error('flux ' + e.error?.type);
